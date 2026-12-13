@@ -1,0 +1,53 @@
+# Reprise de Sereniiti dans MotMiroir
+
+Inventaire du 14 décembre 2026. L’ancien nom désigne ici les sources d’archives. Le nouveau projet utilise **MotMiroir**.
+
+## Localiser les éléments récupérés
+
+Le répertoire local `archives-locales/` est exclu du dépôt. Les clones conservent leurs références d’origine. Les fichiers de travail n’ont pas été exécutés. Voir les [révisions récupérées](revisions-sources.json). Les dépôts privés exigent les accès d’origine.
+
+| Sous-dossier de github/ | Utilité pour la reprise |
+|---|---|
+| [monorepo](https://github.com/Sereniiti/monorepo) | Application React Native, écrans, ressources, rapport et APK. Examiner les parcours et composants de saisie. |
+| [app](https://github.com/Sereniiti/app) et [pages](https://github.com/Sereniiti/pages) | Premier client et contenus TypeScript. |
+| [models-exploration](https://github.com/Sereniiti/models-exploration) | Notebooks, exports des phrases, comparaison des expériences. |
+| [ai-models](https://github.com/Sereniiti/ai-models) | N-grammes, classification binaire et multiclasse, validation croisée. |
+| [models](https://github.com/Sereniiti/models) et [PyTorch](https://github.com/Sereniiti/PyTorch) | Pistes DistilBERT et PyTorch. Les pointeurs DVC ne garantissent pas la disponibilité de tous les objets distants. |
+| [backend](https://github.com/Sereniiti/backend) et [lambda-bert](https://github.com/Sereniiti/lambda-bert) | Services d’inférence historiques. Ne pas réactiver les anciens déploiements. |
+| [communication](https://github.com/Sereniiti/communication) | Dépôt vide lors de la reprise. |
+| [Bert-in-React-Native-with-TensorFlow.js](https://github.com/thibaut-d/Bert-in-React-Native-with-TensorFlow.js) | Prototype personnel BERT sur mobile. Distinguer le prototype et le modèle léger retenu à l’époque. |
+
+La commande `python outils/restaurer_sources.py` permet à une personne habilitée de retrouver ces révisions dans un nouveau clone. Elle ne modifie aucun dossier déjà présent. Elle ne télécharge pas les données Drive.
+
+### Autres sources locales
+
+- `drive/Sereniiti/AI/DSTI/` contient notamment le wireframe PDF, les notebooks, les exports CSV, un dossier best_model et les expériences BERT. Vérifier le vocabulaire et les prétraitements avant de tenter de réutiliser les poids.
+- `drive/Sereniiti/` contient également les supports produit, les anciens visuels, les blocs pédagogiques et les présentations. Les anciens noms et visuels ne sont pas repris pour la nouvelle identité.
+- `drive/Sereniiti - Extract/` est une archive privée distincte. Ne pas employer ces conversations dans un corpus d’apprentissage ou une démonstration.
+- `documents/` contient des extraits textuels des documents de conception et présentations. Les originaux Drive restent les références pour les visuels et la mise en page.
+- `seedwy/` contient l’article sur le choix du modèle et la leçon bilingue avec ses illustrations. [Cours en ligne](https://seedwy.com/cours/superieur/data-sciences/nlp-real-project/).
+- `inventaire.json` distingue les 432 fichiers copiés et vérifiés par SHA-256 des 68 raccourcis vers les documents Google natifs. Ces raccourcis demandent le lecteur Drive d’origine. `liens-drive.json` contient les correspondances Web candidates, parfois ambiguës. `pieces-jointes.md` renvoie aux courriels pertinents. Les pièces ne sont pas toutes téléchargées.
+
+## Contrôle de l’export 0.0.2
+
+Fichier du 25 juillet 2021 dans `drive/Sereniiti/AI/`. Le CSV disponible dans `github/models-exploration/Ayman/final/` possède la même empreinte. Les classeurs Drive plus récents restent à comparer ligne à ligne. Leur nombre de lignes de grille n’est pas un décompte d’exemples annotés.
+
+| Mesure | Résultat |
+|---|---:|
+| Colonnes | 68 |
+| Lignes hors en-tête | 11 301 |
+| Texte français présent après suppression des espaces aux extrémités | 11 300 |
+| Formulations françaises distinctes après strip et casefold | 11 043 |
+| Occurrences supplémentaires de formulations identiques | 257 |
+| Groupes de formulations avec plusieurs notes | 57 |
+
+Les notes de 0 à 5 comptent respectivement 1 651, 2 182, 2 129, 112, 3 998 et 1 229 lignes. Une note 3 est rare. Examiner le sens des étiquettes et les désaccords avant un rééquilibrage. Préserver la version brute. Une divergence peut refléter un contexte différent.
+
+Empreinte SHA-256 de référence : `26ffcf35adb49793a2d11890de8cdc2bd8e43432b403ad5a4c39f5e481ee9f9e`.
+
+## Ordre de reprise
+
+1. Vérifier attribution et droits d’utilisation des annotations, du code et des modèles avec les contributeurs concernés.
+2. Comparer les classeurs aux exports, examiner les 57 groupes, figer le schéma et séparer les ensembles sans fuite.
+3. Reproduire une référence légère et documenter les écarts entre Python et le navigateur.
+4. Mettre en ligne une démo sur exemples fictifs après vérification du trafic réseau et des droits. Ouvrir ensuite les retours et le second avis selon le [cahier des charges](cahier-des-charges.md).

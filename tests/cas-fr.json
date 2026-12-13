@@ -1,0 +1,32 @@
+[
+  {
+    "texte": "Tu ignores toujours mes messages.",
+    "intervenir": true,
+    "motif": "Inviter à préciser la situation sans supposer ce que pense le destinataire."
+  },
+  {
+    "texte": "Je ne veux plus que tu viennes sans prévenir.",
+    "intervenir": false,
+    "motif": "Respecter une limite ferme."
+  },
+  {
+    "texte": "Il m’a écrit « tu ignores toujours mes messages ».",
+    "intervenir": false,
+    "motif": "Ne pas attribuer une citation à son auteur apparent."
+  },
+  {
+    "texte": "C’est évident que tu fais ça pour me vexer.",
+    "intervenir": true,
+    "motif": "Proposer de distinguer intention supposée et effet ressenti."
+  },
+  {
+    "texte": "Je suis toujours disponible après 17 h.",
+    "intervenir": false,
+    "motif": "Une habitude horaire ne constitue pas un reproche."
+  },
+  {
+    "texte": "Pourrais-tu me répondre avant vendredi ?",
+    "intervenir": false,
+    "motif": "Demande précise et explicite."
+  }
+]

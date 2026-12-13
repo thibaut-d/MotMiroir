@@ -1,0 +1,11 @@
+archives-locales/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+__pycache__/
+.venv/
+dist/
+Thumbs.db
