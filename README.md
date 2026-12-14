@@ -2,13 +2,18 @@
 
 **Un mot de recul avant d'envoyer**
 
-MotMiroir est un projet de recherche sur la relecture des messages difficiles. L’idée est de montrer à l’auteur les passages qui pourraient être compris autrement qu’il ne le souhaite. L’auteur garde ses mots, choisit les remarques utiles et décide lui-même de ses modifications.
+MotMiroir est un démonstrateur de relecture en français. **Jusqu’où peut-on aider à relire un message difficile avec très peu d’énergie, directement dans le navigateur ?** L’auteur garde ses mots, choisit les remarques utiles et décide lui-même de ses modifications.
 
 > « Tu ignores toujours mes messages. »
 >
-> Sur **toujours**, MotMiroir pourrait demander « Est-ce un message précis qui t’a manqué ? Une date ou un exemple aiderait-il à expliquer ce que tu attends ? »
+> En soulignant cette phrase, MotMiroir pourrait demander « Quel message précis est resté sans réponse ? »
 
-**État du projet** — Reprise des archives et conception. Cet exemple illustre le comportement visé. L’application Web et le service de conseils restent à développer.
+### Deux niveaux d’aide
+
+1. **Relire en local, sans compte ni clé.** Un petit régresseur estime un score par phrase. Un classifieur repère le type de difficulté possible. Ensemble, ils permettent de proposer une question préparée à l’avance ou de s’abstenir. Le brouillon reste sur l’appareil.
+2. **Demander un second avis.** Pour approfondir une remarque, l’auteur peut choisir un extrait et confirmer son envoi à OpenAI, Gemini, Mistral ou Anthropic. Le projet peut financer quelques appels dans la limite d’un budget mensuel global et d’un quota par adresse IP. L’auteur peut aussi utiliser sa propre clé API, y compris après épuisement du quota. Lui seul décide de la conserver dans son navigateur. Elle va directement au fournisseur choisi, sans passer par le serveur de MotMiroir.
+
+**État du projet** — Reprise des archives et conception. Ces parcours décrivent la cible. L’application Web et le service de conseils restent à développer. L’utilité des remarques, la consommation d’énergie et l’apport du second avis restent à mesurer.
 
 ## À explorer
 

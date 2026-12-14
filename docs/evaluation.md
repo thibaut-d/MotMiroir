@@ -24,11 +24,15 @@ Régler les seuils sur validation à un taux de fausses alertes comparable. Mesu
 
 ## 3. Quels conseils conserver ?
 
+Comparer d’abord le régresseur seul, le classifieur seul et leur combinaison sur les mêmes phrases, avec le même répertoire de questions et à taux de fausses alertes comparable. Mesurer la part des passages pertinents qui reçoivent une question jugée utile par les lecteurs. Compter aussi les interventions inutiles et les occasions manquées. Cette comparaison doit permettre de juger l’aide locale indépendamment du recours à un service externe.
+
 Sur des passages fictifs fixes, comparer une question locale et les réponses de deux LLM avec le même contexte et la même limite de sortie. Conserver aussi une option « aucun conseil ». Masquer la provenance, randomiser l’ordre et autoriser les égalités. Faire noter l’utilité, la fidélité à l’intention, la présence de jugement, les intentions inventées et les réécritures imposées. Mesurer le taux de préférence et le coût par conseil utile, avec numérateurs et dénominateurs. Signaler les cas où aucun conseil ne convient.
 
 Un essai volontaire en ligne mesure une autre chose. Les personnes qui demandent un avis distant ont fait un choix. Leurs votes ne suffisent pas à établir la supériorité du LLM. Conserver les résultats du pilote séparément, sans reconstruire les messages.
 
 ## 4. Mesures techniques et publication
+
+- Rejouer une séquence fixe de saisie et de corrections dans l’éditeur, analyse désactivée puis activée. Répéter à luminosité et conditions réseau constantes. Mesurer l’énergie consommée sur l’appareil en joules par séance, publier l’instrument utilisé, la dispersion et l’écart entre les deux modes. Séparer premier chargement et modèle en cache. Si seules les durées sont disponibles, indiquer que l’énergie reste inconnue. Une mesure sur l’appareil exclut les centres de données des fournisseurs.
 
 - Sur un téléphone modeste et un ordinateur, mesurer poids transféré à froid et à chaud, mémoire, durée du premier chargement et latences p50/p95. Vérifier la parité entre l’inférence locale et la référence sur des phrases fictives.
 - Pour un scénario de rédaction identique, compter les recalculs et appels réseau. Comparer local seul, second avis à la demande et une référence théorique d’appel par phrase. Donner le coût initial d’augmentation, les jetons et le coût marginal. Éviter toute conclusion carbone sans mesure adaptée.
