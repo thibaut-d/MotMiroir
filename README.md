@@ -36,4 +36,4 @@ La première commande utilise des phrases fictives. La deuxième lit le CSV hist
 
 ## Confidentialité
 
-Le corpus, les historiques Git d’origine, les documents de travail et les poids sont conservés à part dans `archives-locales/`, exclu de Git. Les travaux antérieurs impliquent plusieurs contributeurs. La publication éventuelle de chaque élément dépend de ses droits de réutilisation. Aucun message d’utilisateur n’est nécessaire pour participer à la conception.
+Le corpus, les historiques Git d’origine, les documents de travail et les poids sont conservés à part dans `archives-locales/`, exclu de Git. L’auteur de MotMiroir a rédigé les documents de conception et les annotations, avec des apports de psychologues. Les questions et les contenus pédagogiques seront réécrits plutôt que repris. L’ancien nom, ses visuels et le code d’autres contributeurs ne sont pas réutilisés tels quels. Voir les [droits de réutilisation](docs/reprise.md#droits-de-réutilisation). Aucun message d’utilisateur n’est nécessaire pour participer à la conception.

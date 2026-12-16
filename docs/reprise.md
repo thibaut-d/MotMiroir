@@ -45,9 +45,15 @@ Les notes de 0 à 5 comptent respectivement 1 651, 2 182, 2 129, 112, 3 998 et 1
 
 Empreinte SHA-256 de référence : `26ffcf35adb49793a2d11890de8cdc2bd8e43432b403ad5a4c39f5e481ee9f9e`.
 
+## Droits de réutilisation
+
+L’auteur de MotMiroir a rédigé les documents de conception et les annotations du corpus, avec des apports de psychologues. Les formulations de questions et les contenus pédagogiques sont trop sommaires pour être repris tels quels. Ils servent de point de départ et seront réécrits. En cas de doute sur une partie du corpus, la réannoter ou la réécrire plutôt que bloquer le projet.
+
+Le nom Sereniiti et ses visuels ne sont pas réutilisés. Le code et les notebooks d’autres contributeurs, par exemple dans `models-exploration`, ne sont repris qu’après réécriture.
+
 ## Ordre de reprise
 
-1. Vérifier attribution et droits d’utilisation des annotations, du code et des modèles avec les contributeurs concernés.
-2. Comparer les classeurs aux exports, examiner les 57 groupes, figer le schéma et séparer les ensembles sans fuite.
-3. Reproduire une référence légère et documenter les écarts entre Python et le navigateur.
-4. Mettre en ligne une démo sur exemples fictifs après vérification du trafic réseau et des droits. Ouvrir ensuite les retours et le second avis selon le [cahier des charges](cahier-des-charges.md).
+1. Comparer les classeurs aux exports, examiner les 57 groupes, figer le schéma et séparer les ensembles sans fuite.
+2. Reproduire une référence légère et documenter les écarts entre Python et le navigateur.
+3. Réécrire les questions associées aux catégories retenues et les faire relire.
+4. Mettre en ligne une démo sur exemples fictifs après vérification du trafic réseau. Ouvrir ensuite les retours et le second avis selon le [cahier des charges](cahier-des-charges.md).
