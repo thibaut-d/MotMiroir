@@ -11,6 +11,32 @@ RACINE = Path(__file__).resolve().parents[1]
 FICHIER = "sereniiti-sentences-0.0.2-20210725-170331.csv"
 HISTORIQUE = RACINE / "archives-locales" / "drive" / "Sereniiti" / "AI" / FICHIER
 DEMO = RACINE / "tests" / "exemple.csv"
+NOTES = {"0", "1", "2", "3", "4", "5"}
+APOSTROPHES = str.maketrans({"\u2019": "'", "\u2018": "'", "\u02bc": "'"})
+
+
+def normaliser(texte):
+    """Casse, espaces, apostrophes et ponctuation finale ignorés."""
+    texte = " ".join(texte.translate(APOSTROPHES).casefold().split())
+    return texte.rstrip(" .?!…").rstrip()
+
+
+def resumer_groupes(groupes, avec_folds):
+    doublons = [g for g in groupes.values() if len(g) > 1]
+    notes = [{n for n, _ in g if n in NOTES} for g in doublons]
+    resume = {
+        "fr_distinctes": len(groupes),
+        "groupes_doublons": len(doublons),
+        "groupes_notes_divergentes": sum(len(n) > 1 for n in notes),
+        "groupes_ecart_2_ou_plus": sum(
+            len(n) > 1 and max(map(int, n)) - min(map(int, n)) >= 2 for n in notes
+        ),
+    }
+    if avec_folds:
+        resume["groupes_sur_plusieurs_folds"] = sum(
+            len({f for _, f in g}) > 1 for g in doublons
+        )
+    return resume
 
 
 def audit(path):
@@ -20,6 +46,8 @@ def audit(path):
     if not {"fr", "rating"} <= set(fields):
         raise ValueError("Colonnes fr et rating requises")
     phrases = {}
+    normalisees = {}
+    avec_folds = "fivefold" in fields
     counts = Counter()
     lignes = vides = invalides = 0
     for row in reader:
@@ -28,12 +56,14 @@ def audit(path):
             raise ValueError(f"Colonnes décalées dans l’enregistrement {lignes}")
         texte = row["fr"].strip().casefold()
         note = row["rating"].strip()
-        if note in {"0", "1", "2", "3", "4", "5"}:
+        if note in NOTES:
             counts[note] += 1
         else:
             invalides += 1
         if texte:
             phrases.setdefault(texte, set()).add(note)
+            fold = row["fivefold"].strip() if avec_folds else ""
+            normalisees.setdefault(normaliser(texte), []).append((note, fold))
         else:
             vides += 1
     return {
@@ -46,6 +76,7 @@ def audit(path):
         "groupes_notes_divergentes": sum(len(notes) > 1 for notes in phrases.values()),
         "notes_par_valeur": dict(sorted(counts.items())),
         "notes_hors_echelle_ou_vides": invalides,
+        "normalise": resumer_groupes(normalisees, avec_folds),
     }
 
 

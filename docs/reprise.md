@@ -45,6 +45,31 @@ Les notes de 0 à 5 comptent respectivement 1 651, 2 182, 2 129, 112, 3 998 et 1
 
 Empreinte SHA-256 de référence : `26ffcf35adb49793a2d11890de8cdc2bd8e43432b403ad5a4c39f5e481ee9f9e`.
 
+### Doublons et notes divergentes
+
+Examen du 17 décembre 2026. Le corpus traduit en français des phrases sources anglaises. Parmi les 231 formulations répétées, 174 gardent une note unique. Les 57 groupes divergents ne diffèrent que d’un point, sauf deux. Les paires les plus fréquentes sont 0/1 (18 groupes), 4/5 (18) et 1/2 (15).
+
+| Cause | Groupes |
+|---|---:|
+| Sources anglaises distinctes réunies par une même traduction | 36 |
+| Même phrase anglaise annotée deux fois | 15 |
+| Pseudo-sentiments, « je me sens » suivi d’une interprétation | 4 |
+| Écart de deux points ou plus | 2 |
+
+Le premier cas relève du bruit de traduction plutôt que d’un désaccord. Le deuxième permet de mesurer l’accord entre annotations. Les pseudo-sentiments reçoivent tantôt `denial`, tantôt `feeling`, avec des notes de 2 à 5. Cette règle reste à écrire. Dans 31 des 57 groupes, les colonnes `tips` diffèrent aussi. Elles fournissent les étiquettes historiques du classifieur et demandent la même révision que les notes. Le corpus contient aussi des propos haineux, à exclure de tout exemple affiché.
+
+L’audit applique une seconde normalisation qui ignore aussi les variantes d’apostrophe et la ponctuation finale.
+
+| Mesure normalisée | Résultat |
+|---|---:|
+| Formulations distinctes | 10 934 |
+| Groupes de formulations répétées | 310 |
+| Groupes avec plusieurs notes | 109 |
+| Groupes avec un écart de deux points ou plus | 4 |
+| Groupes répartis sur plusieurs valeurs de `fivefold` | 244 |
+
+La validation croisée historique place donc souvent une même formulation dans l’entraînement et dans le test. Ses scores sont optimistes et ne servent pas de référence. Séparer à nouveau les ensembles par groupes. Fusionner chaque groupe pour la cible française et conserver les notes brutes à côté. Vérifier si la note 3 signifie un contexte insuffisant plutôt qu’un niveau intermédiaire. Le détail par phrase reste dans `archives-locales/analyses/`.
+
 ## Droits de réutilisation
 
 L’auteur de MotMiroir a rédigé les documents de conception et les annotations du corpus, avec des apports de psychologues. Les formulations de questions et les contenus pédagogiques sont trop sommaires pour être repris tels quels. Ils servent de point de départ et seront réécrits. En cas de doute sur une partie du corpus, la réannoter ou la réécrire plutôt que bloquer le projet.
@@ -53,7 +78,7 @@ Le nom Sereniiti et ses visuels ne sont pas réutilisés. Le code et les noteboo
 
 ## Ordre de reprise
 
-1. Comparer les classeurs aux exports, examiner les 57 groupes, figer le schéma et séparer les ensembles sans fuite.
+1. Comparer les classeurs aux exports, écrire la règle des pseudo-sentiments, fusionner les groupes, figer le schéma et séparer les ensembles sans fuite.
 2. Reproduire une référence légère et documenter les écarts entre Python et le navigateur.
 3. Réécrire les questions associées aux catégories retenues et les faire relire.
 4. Mettre en ligne une démo sur exemples fictifs après vérification du trafic réseau. Ouvrir ensuite les retours et le second avis selon le [cahier des charges](cahier-des-charges.md).
