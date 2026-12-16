@@ -2,7 +2,7 @@
 
 **Un mot de recul avant d'envoyer**
 
-Cadrage du 14 décembre 2026. Le démonstrateur doit permettre d’évaluer ce qu’un petit régresseur et un classifieur exécutés dans le navigateur apportent à la relecture en français, à faible consommation d’énergie. Mesurer ensuite le bénéfice supplémentaire d’un avis externe facultatif. Le logiciel, ses choix d’architecture et ses expériences ont vocation à être présentés ouvertement. Les archives conservent leurs restrictions d’origine.
+Cadrage du 14 décembre 2026. Le démonstrateur doit permettre d’évaluer ce qu’un petit régresseur et un classifieur exécutés dans le navigateur apportent à la relecture en français, à faible consommation d’énergie. Mesurer ensuite le bénéfice supplémentaire d’un avis externe facultatif. Le logiciel, ses choix d’architecture et ses expériences ont vocation à être présentés ouvertement. Les archives restent privées. L’ancien nom, ses visuels et le code d’autres contributeurs ne sont pas repris tels quels.
 
 ## 1. Expérience attendue
 
@@ -34,7 +34,7 @@ Retours      Vote volontaire → compteurs agrégés du projet
 
 **Application statique.** Poids, polices, scripts et vocabulaire de même origine. Tester d’abord la référence historique à n-grammes et une petite tête de classification. Vérifier la parité entre Python et le navigateur sur des exemples fictifs avant de choisir l’export. Comparer WASM et une implémentation plus simple selon la compatibilité, le poids et la latence. Versionner ensemble le prétraitement, le vocabulaire, le modèle, les seuils et les conseils. Mettre en cache ces seuls éléments. Ne pas conserver les brouillons après fermeture.
 
-**Conseils locaux.** Le régresseur estime la note historique de non-violence de 0 à 5. Cette estimation interne aide à décider s’il faut intervenir. Le classifieur identifie un motif possible, par exemple une généralisation ou une intention prêtée à autrui. Vérifier les annotations disponibles pour ces motifs et les compléter si nécessaire. Calibrer les seuils sur validation. En cas d’incertitude, s’abstenir. Associer aux catégories retenues des questions courtes relues par des personnes. Supprimer les répétitions.
+**Conseils locaux.** Le régresseur estime la note historique de non-violence de 0 à 5. Cette estimation interne aide à décider s’il faut intervenir. Le classifieur identifie un motif possible, par exemple une généralisation ou une intention prêtée à autrui. Vérifier les annotations disponibles pour ces motifs et les compléter si nécessaire. Calibrer les seuils sur validation. En cas d’incertitude, s’abstenir. Rédiger pour les catégories retenues de nouvelles questions courtes, sans reprendre telles quelles les formulations historiques, et les faire relire par des personnes. Supprimer les répétitions.
 
 **Retours.** Choix « Utile », « Hors sujet », « Trop intrusif », « Je préfère ma formulation » et « Il manque un conseil ». Avant l’envoi, afficher les seuls champs admis, à savoir version, catégorie, type de conseil et vote. Valider ces valeurs côté serveur avec des listes fermées. Rejeter les champs supplémentaires. Agréger sans enregistrer le texte, sa signature, la réponse, la clé ou un identifiant persistant du rédacteur. Désactiver la journalisation des corps de requêtes. Prévoir un canal séparé pour le signalement de bugs sur exemple fictif.
 
@@ -60,11 +60,11 @@ Si une limite est atteinte, expliquer laquelle et proposer de poursuivre en loca
 
 | Étape | Critère de réception |
 |---|---|
-| Données | Vérifier les droits, documenter la provenance, reproduire l’audit, constituer un test humain gelé. |
+| Données | Documenter la provenance, réannoter ou réécrire les parties douteuses, reproduire l’audit, constituer un test humain gelé. |
 | Démo locale | Saisie, annotation, désactivation des conseils, navigation clavier et copie sur ordinateur et téléphone. Après chargement, l’analyse reste utilisable hors connexion. Aucun brouillon dans le réseau ou le stockage. |
 | Recherche | Comparer les modèles et les conseils sur les mêmes cas. Publier le protocole, les coûts, les échecs et les limites dans « Comment ça marche ». |
 | Pilote | Tester le quota d’une IP pendant qu’une autre reste éligible, puis le plafond global sous appels concurrents de plusieurs IP et fournisseurs. Vérifier le renouvellement et l’absence de bascule automatique. Avec une clé fictive, contrôler les destinations réseau, les journaux, la mémorisation facultative et l’effacement après rechargement. Tester les votes sans texte, l’annulation et les pannes. |
-| Ouverture | Revoir la licence, les droits sur les poids et exemples, les journaux, les dépendances et la présence de secrets dans l’historique avant publication. |
+| Ouverture | Revoir la licence, les droits sur les poids et exemples, les journaux, les dépendances, l’absence de l’ancien nom et de ses visuels, et la présence de secrets dans l’historique avant publication. |
 
 ## 5. Sobriété
 
