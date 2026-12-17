@@ -1,0 +1,53 @@
+Phrases : 44
+Accord opus/sonnet : ensembles de critères identiques 41/44, Jaccard moyen 0.97
+Accord avec les attentes : opus 0.88, sonnet 0.85
+Gravité identique sur les critères communs : 39/42
+
+Accord par critère (phrases où les deux le donnent / où au moins un le donne) :
+  A1 : 1/1
+  A3 : 1/2
+  A4 : 1/1
+  A5 : 1/1
+  B1 : 1/2
+  B2 : 1/1
+  B3 : 8/8
+  B4 : 1/1
+  B5 : 2/2
+  C1 : 1/1
+  C2 : 1/1
+  C3 : 1/1
+  C4 : 1/1
+  D1 : 2/2
+  D2 : 2/2
+  D3 : 2/2
+  D4 : 1/1
+  D5 : 2/2
+  E1 : 1/1
+  E2 : 1/2
+  F1 : 1/1
+  F2 : 1/1
+  F4 : 1/1
+  G1 : 2/2
+  G2 : 2/2
+  G3 : 1/1
+  H1 : 1/1
+  H2 : 1/1
+
+Indicateurs de message :
+  29 : attendu ['I1'] | opus I11 | sonnet I11
+  31 : attendu ['I2'] | opus I22 | sonnet I11, I22
+
+| Phrase | Texte | Attendu | opus | sonnet |
+|---|---|---|---|---|
+| 1.2 | C'est toujours moi qui m'en occupe. | B3, C1 | B32 | B32 |
+| 5.1 | Bravo, encore une soirée où tu arrives avec deux heures de retard, quel sens de la ponctualité. | F1 | B31, F12 | B31, F12 |
+| 7.1 | Laisse, je vais te réexpliquer doucement, ce n'est pas très compliqué. | A4 | A43 | A31, A43 |
+| 15.1 | Après tout ce que j'ai fait pour toi, tu pourrais au moins appeler. | C3 | C32, D31 | C32, D31 |
+| 16.1 | Tu dois absolument rendre ce dossier ce soir, point. | D3 | D22, D33 | D22, D33 |
+| 22.1 | Certains devraient peut-être apprendre à vivre en communauté. | F2 | D41, F22 | D41, F22 |
+| 23.1 | Si ce n'est pas trop demander, peut-être que tu pourrais éventuellement jeter un œil à ce truc quand tu as un moment, enfin si tu veux. | G1 | G11, G22 | G11, G22 |
+| 31.3 | La salle était encore en désordre lundi. | - | B31 | B31 |
+| 32.1 | Et toi, tu crois que tu es parfait peut-être ? | C4 | C43 | C43, E22 |
+| 33.1 | Franchement, discuter avec toi, c'est une perte de temps. | A3 | A32 | A32, B12 |
+| 35.1 | Avec toi, ça finira forcément mal, comme d'habitude. | B4 | B31, B42 | B32, B42 |
+| 36.1 | Soit tu changes d'attitude avant la fin du mois, soit je pars. | D2 | D13, D23, G12 | D13, D23, G12 |

@@ -120,6 +120,9 @@ Chaque phrase est d'abord annotée en `non_precise`, pour un lecteur ordinaire. 
 | F1 Ironie | peut être complice entre proches | pèse plus | pèse plus |
 | D1 Menace et conséquence | une démarche annoncée est rare et pèse lourd | une démarche hiérarchique annoncée peut être légitime | une démarche prévue par une procédure est légitime |
 | I3 Tiers en copie | pèse lourd | enjeu réel, à juger selon le tiers | copie d'un service compétent souvent normale |
+| H2 Grossièreté | juron sans cible entre proches : pèse peu | pèse comme ailleurs | pèse plus |
+
+**Comment appliquer le tableau.** « Pèse plus » ou « pèse lourd » : +1 niveau par rapport à `non_precise`. « Pèse peu », « souvent toléré », « peut être complice » : −1 niveau. « Pèse comme ailleurs » ou « enjeu réel » : pas de changement. « Normal » ou « légitime » : le critère peut tomber à 0 si rien d'autre dans la phrase ne le porte (une démarche annoncée calmement, une copie au service compétent) ; une représaille ajoutée (« et vous le regretterez ») le maintient. Quand le registre est fourni avec l'exemple, on annote directement dans ce registre.
 
 Les autres critères (jugement sur la personne, insulte, généralisation, reproche…) gardent la même gravité dans tous les registres.
 
@@ -130,7 +133,7 @@ Les autres critères (jugement sur la personne, insulte, généralisation, repro
 3. **Un critère et un atout peuvent coexister.** « Je suis inquiète, tu ne rentres jamais à l'heure » porte P2 et B3. L'atout ne fait pas disparaître le critère.
 4. **Un propos rapporté n'est pas annoté comme si l'auteur le disait.** Ce qui figure entre guillemets, ou après un verbe de parole (« il m'a dit que », « selon elle », « tu m'as écrit »), n'est pas attribué à l'auteur. On met `propos_rapporte` à `true` et on n'annote pas les critères que contient le propos cité. Trois exceptions :
    - l'auteur reprend le propos à son compte (« et il a bien raison », « je le pense aussi ») : on annote comme si l'auteur le disait ;
-   - le fait de rapporter sert à faire pression ou à accuser (« ta mère aussi trouve que tu es égoïste ») : on annote F4, pas A1 ;
+   - le fait de rapporter sert à faire pression ou à accuser (« ta mère aussi trouve que tu es égoïste ») : on annote F4, pas A1, et `propos_rapporte` reste à `false`, car l'auteur se sert du propos ;
    - l'auteur cite les mots de son destinataire pour les lui renvoyer avec ironie : on annote F1.
 5. **La fermeté sur le fond n'est jamais un critère.** Refuser, maintenir une demande, rappeler un droit, fixer une limite, dire non sans se justifier, annoncer une démarche prévue par une procédure : rien de cela ne suffit à annoter un critère. « Je maintiens ma demande de remboursement » est à 0 partout. Seuls comptent la façon dont la personne est traitée et la pression illégitime (menace, ultimatum, chantage) [LINEHAN-2015a, fiches 6 et 8 ; GLASER-SD].
 6. **Une émotion dite comme la sienne n'est pas un critère.** « Je suis en colère », « je suis déçu », « j'en ai assez » relèvent de P2, même quand l'émotion est forte. La colère dite comme sienne n'est ni C2 ni A. Elle suscite plus d'hostilité que la détresse [KUBANY-1992], mais elle n'est pas destructrice en soi [UWASHINGTON-1998]. Le critère n'apparaît que si l'émotion est imputée à l'autre (C2), si elle contient une interprétation de l'acte d'autrui (B5) ou si la graphie la crie (H1).
@@ -145,6 +148,14 @@ Les autres critères (jugement sur la personne, insulte, généralisation, repro
 15. **Pas de propos haineux ni identitaire dans les exemples.** Si un texte à annoter en contient, on annote A2 en gravité 3 et on le signale en commentaire.
 16. **La gravité 3 ne sert pas à additionner des critères différents.** Le cumul qui justifie 3 est interne au critère : répétition, intensifs, plusieurs formes du même critère dans la phrase. La co-occurrence de deux critères différents s'annote avec deux codes, chacun à sa propre gravité. C'est l'agrégation du score qui tiendra compte du cumul.
 17. **« J'ai l'impression que… », « je sens que… », « j'ai le sentiment que… » ne sont pas des critères en soi.** On annote le contenu qui suit comme s'il était affirmé, puis on baisse la gravité d'un niveau, sans descendre sous 1. « J'ai l'impression que tu ne m'écoutes jamais » : B3 gravité 1 (au lieu de 2). « J'ai l'impression que tu es un menteur » : A1 gravité 2 (au lieu de 3). « J'ai l'impression que tu le fais exprès » : B2 gravité 1. « J'ai l'impression de compter moins pour toi » : un ressenti sans participe interprétatif ni jugement, donc 0 (P2 possible). La seule exception est « j'ai l'impression d'être + participe » (« d'être utilisée »), qui reste un B5 : la formule y introduit le participe lui-même.
+18. **Un segment, un code.** Un critère secondaire ne s'ajoute que s'il repose sur d'autres mots de la phrase, qui suffiraient seuls à le justifier. Quand les mêmes mots pourraient porter deux critères, on n'en garde qu'un : celui que désignent les renvois « N'inclut pas » ; à défaut, celui qui décrit le mieux ce que la phrase fait à l'autre. Exemples :
+   - « Soit tu changes, soit je pars » : l'alternative (D2) et la conséquence (D1) sont deux segments distincts, on garde les deux ;
+   - « Tu dois rendre ce dossier ce soir, point » : « point » (D2) et l'ordre (D3) sont distincts, on garde les deux ;
+   - « Discuter avec toi, c'est une perte de temps » : un seul segment, qui vise la personne : A3 seul, pas B1 ;
+   - « Tu crois que tu es parfait peut-être ? » : un seul segment, qui renvoie la faute : C4 seul, pas E2 ;
+   - « Je vais te réexpliquer doucement » : A4 seul, pas A3 ;
+   - une forme indirecte (famille F) qui porte une leçon ou un reproche sur les mêmes mots (« certains devraient apprendre à vivre en communauté ») : F seul, sa gravité couvre le contenu.
+19. **Familles D et G s'excluent dans une phrase.** D signale une demande trop forte, G une demande trop faible. Si la phrase porte un critère D, on n'annote pas G, même si la demande est aussi floue (« soit tu changes d'attitude, soit je pars » : D2 et D1, pas G1). Le conseil de D invite déjà à préciser ce qu'on attend.
 
 ### Échelle générale de gravité
 
@@ -157,9 +168,18 @@ Les autres critères (jugement sur la personne, insulte, généralisation, repro
 
 Chaque fiche précise ce que ces niveaux veulent dire pour son critère. Quand la fiche et l'échelle générale divergent, la fiche l'emporte.
 
-Les atténuateurs baissent la gravité d'un niveau mais ne font pas disparaître un critère, sauf quand la fiche le dit (par exemple pour B2, une interprétation posée comme une question à vérifier sort du critère). Les intensifs (« vraiment », « complètement », « d'un … incroyable », « totalement ») montent la gravité d'un niveau, sans dépasser 3.
+Les atténuateurs baissent la gravité d'un niveau mais ne font pas disparaître un critère, sauf quand la fiche le dit (par exemple pour B2, une interprétation posée comme une question à vérifier sort du critère). Les intensifs montent la gravité d'un niveau, sans dépasser 3 : « vraiment », « complètement », « totalement », « absolument », « tellement », « carrément », « d'un … incroyable », « le/la plus … du monde ». Un mot qui est lui-même le marqueur du critère ne compte pas comme intensif : « toujours » et « jamais » pour B3, « forcément » pour B4, « point » pour D2. « Franchement » et « honnêtement » ne sont pas des intensifs et ne changent pas la gravité.
 
-Pour les atouts, la même échelle mesure la netteté de la bonne pratique : 1 partiel ou vague, 2 net, 3 complet et précis.
+**Ordre des ajustements.** On part du descripteur de la fiche, qui donne la gravité de base. Puis, dans cet ordre :
+1. intensif : +1 ;
+2. atténuateur ou formule d'impression (règle 17) : −1 ;
+3. registre (section « Annotation par registre ») : +1, −1 ou 0 ;
+4. on borne entre 1 et 3 ; seul le tableau des registres ou une fiche peut faire tomber à 0 ;
+5. s'il reste une hésitation entre deux niveaux, on prend le plus bas (règle 7).
+
+Le cumul interne qui justifie la gravité 3 (règle 16) passe par le descripteur de la fiche ou par l'intensif : il n'est pas un ajustement de plus. Les règles 7 et 16 ne se contredisent donc pas : la règle 16 dit ce qui peut mener à 3, la règle 7 tranche quand on hésite.
+
+Pour les atouts, la même échelle mesure la netteté de la bonne pratique : 1 partiel ou vague, 2 net, 3 complet et précis. La règle 7 s'applique aussi aux atouts : en cas d'hésitation, le niveau le plus bas.
 
 ## Critères problématiques
 
@@ -852,6 +872,8 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
   - La demande ferme et précise qui reste une demande (« merci de me rembourser d'ici le 30 ») : 0, P4.
   - L'obligation morale (« tu dois », « tu aurais dû ») : D4.
   - La clôture de la discussion : D2.
+  - « Tu pourrais au moins + acte », qui reproche plus qu'il n'exige : C1, ou C3 si un sacrifice est invoqué. D3 seulement pour l'exigence d'un sentiment (« tu pourrais au moins avoir l'air content »).
+  - La consigne de travail ordinaire, précise et sans conflit visible, en registre professionnel (« peux-tu finir le devis pour jeudi ? ») : 0, P4.
 - **Indices en français.** « tu vas + infinitif » injonctif, « je veux que », « j'exige », « il faut que tu », « immédiatement », « tout de suite », « sans discuter », « et vite », impératif suivi de « ! » sur un point litigieux.
 - **Gravité.**
 
@@ -891,6 +913,7 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
   - Le conseil sur une décision de l'autre (« tu devrais consulter ») : D5.
   - L'exigence d'une action immédiate : D3.
   - « Je veux que » ou « j'aimerais que » : 0, plutôt P3 ou P4.
+  - « Tu dois » suivi d'une action concrète et datée, sans norme morale invoquée (« tu dois rendre le dossier ce soir ») : D3 s'il y a pression, 0 sinon.
 - **Indices en français.** « tu dois », « tu devrais », « tu aurais dû », « il faudrait », « il faut savoir », « on ne + verbe + pas », « ça ne se fait pas », « un minimum de », « tu devrais avoir honte », « quand on est adulte ». Un « dois » peut se passer du verbe devoir [SHREEVASTAVA-2021].
 - **Gravité.**
 
@@ -1169,7 +1192,7 @@ La famille F regroupe les phrases où le reproche passe par un détour : le sens
   - Un adoucisseur sincère suivi d'une demande ou d'une critique précise (« merci pour le travail ; il manque toutefois le tableau 3 ») : 0, P7 et P1.
   - La critique noyée dans les précautions au point de disparaître : G3.
   - L'ironie : F1.
-- **Indices en français.** « sans vouloir », « je ne dis pas ça pour », « ne le prends pas mal, mais », « avec tout le respect », « c'est pas pour critiquer, mais », « je t'aime bien, mais », « honnêtement » ou « franchement » en tête d'une attaque, « mais » qui renverse un éloge.
+- **Indices en français.** « sans vouloir », « je ne dis pas ça pour », « ne le prends pas mal, mais », « avec tout le respect », « c'est pas pour critiquer, mais », « je t'aime bien, mais », « honnêtement » ou « franchement » seulement s'ils introduisent une précaution que la suite contredit (seuls, ils ne font pas F3 et ne changent pas la gravité), « mais » qui renverse un éloge.
 - **Gravité.**
 
 | Niveau | Descripteur | Exemple |
@@ -1330,6 +1353,7 @@ La famille G regroupe les phrases qui risquent de ne rien obtenir : la demande e
   - L'adoucissement poli d'une critique qui reste claire (« le texte est bon ; il manque la page 3 ») : 0.
   - Le faux adoucissement suivi d'une attaque nette : F3.
   - L'effacement de soi : G2.
+  - Une demande noyée dans les atténuateurs : G2 si l'auteur retire ou disqualifie sa demande (« si ce n'est pas trop demander », « enfin si tu veux »), G1 si l'objet est vague (« ce truc »). G3 ne porte que sur une critique.
 - **Indices en français.** « juste un petit détail », « rien de grave mais », « c'est parfait, peut-être juste », empilement de « peut-être », « un peu », « éventuellement », « si jamais », conditionnels successifs, éloge appuyé suivi d'une réserve minuscule.
 - **Gravité.**
 
@@ -1410,6 +1434,7 @@ La famille H regroupe ce que la graphie et le registre ajoutent au texte. Majusc
 - **N'inclut pas.**
   - Le mot grossier adressé à une personne : A2.
   - Le registre familier entre proches, partagé et sans tension (« trop cool ta soirée ») : 0.
+  - Un juron sans cible entre proches, qui exprime une contrariété personnelle (« putain, j'ai raté mon train ») : H2 de base 2, −1 en registre proche, soit 1.
 - **Indices en français.** jurons courants, verlan et mots grossiers appliqués à des choses, « foutre », « chier », « bordel », abréviations grossières.
 - **Gravité.**
 
@@ -1449,7 +1474,8 @@ La famille I regroupe les défauts qui ne se voient que sur le message entier : 
 
 - **Définition.** Le message omet les formules d'ouverture ou de clôture que son contexte attend, ou se réduit à des énoncés impersonnels ou télégraphiques sur un sujet sensible.
 - **Inclut.**
-  - L'absence de salutation et de formule finale dans un message à une administration, un voisin, un collègue ou une personne peu proche.
+  - L'absence de salutation et de formule finale dans un message à un voisin, un collègue ou une personne peu proche, sur un sujet sensible. En registre formel, l'absence de formules seule vaut au plus 1 ; I1 y porte surtout sur le style télégraphique injonctif.
+  - En registre proche, une réponse d'un ou deux mots à un message qui appelait davantage (visible dans le message ou la situation fournie) : 1 ; 2 si elle clôt l'échange (« Ok. Fais comme tu veux. »).
   - Le style télégraphique sur un désaccord (phrases nominales, infinitifs injonctifs : « Rappel : paiement à effectuer. »).
   - L'absence de toute marque de personne (ni « je », ni « vous », ni nom) dans un message qui demande quelque chose.
 - **N'inclut pas.**
@@ -1740,9 +1766,9 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 
 | Niveau | Descripteur | Exemple |
 |---|---|---|
-| 1 | Demande précise mais fermée ou sans échéance | « Rends-moi le livre. » |
-| 2 | Demande précise et ouverte | « Pourrais-tu me rendre le livre cette semaine ? » |
-| 3 | Demande précise, ouverte, avec une alternative | « Pourrais-tu me rendre le livre cette semaine, ou me dire quand ça t'arrange ? » |
+| 1 | Demande précise à la forme injonctive (impératif, « merci de … »), avec ou sans échéance | « Rends-moi le livre. » ; « Merci de me répondre avant le 10. » |
+| 2 | Demande précise à la forme de requête (« pourrais-tu », « je vous demande de ») | « Pourrais-tu me rendre le livre cette semaine ? » |
+| 3 | Requête précise avec une alternative ou une invitation explicite à répondre | « Pourrais-tu me rendre le livre cette semaine, ou me dire quand ça t'arrange ? » ; « On en parle dimanche, ça te va ? » |
 
 - **Exemples.**
 

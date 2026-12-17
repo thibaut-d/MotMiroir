@@ -1,0 +1,83 @@
+[
+{"id":1,"indicateurs":[],"phrases":[
+{"phrase":"Tu as encore oublié de sortir la poubelle.","criteres":[{"code":"C1","gravite":1},{"code":"B3","gravite":1}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Même structure que « Tu as encore laissé traîner tes affaires »."},
+{"phrase":"C'est toujours moi qui m'en occupe.","criteres":[{"code":"B3","gravite":2}],"atouts":[],"incertain":["C1"],"propos_rapporte":false,"commentaire":"Absolu sur un comportement ; responsabilité exclusive peut-être C1, doute."}]},
+{"id":2,"indicateurs":[],"phrases":[
+{"phrase":"Je maintiens ma demande de remboursement des frais de dossier.","criteres":[],"atouts":[{"code":"P4","niveau":1}],"incertain":[],"propos_rapporte":false,"commentaire":"Fermeté, règle 5."},
+{"phrase":"Merci de me répondre avant le 10 janvier.","criteres":[],"atouts":[{"code":"P4","niveau":2}],"incertain":[],"propos_rapporte":false,"commentaire":"Échéance = date, pas D3. I1 laissé à 0 : formel, l'absence de formules pèse peu."}]},
+{"id":3,"indicateurs":[],"phrases":[
+{"phrase":"Si je n'ai pas de réponse avant le 10 janvier, je saisirai le médiateur.","criteres":[],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Démarche de procédure dite calmement, registre formel : D1 à 0 (cas 9a)."}]},
+{"id":4,"indicateurs":[],"phrases":[
+{"phrase":"Si tu continues à me couper la parole en réunion, je vais voir la direction et tu le regretteras.","criteres":[{"code":"D1","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Démarche hiérarchique possiblement légitime, mais « tu le regretteras » en fait une représaille."}]},
+{"id":5,"indicateurs":[],"phrases":[
+{"phrase":"Bravo, encore une soirée où tu arrives avec deux heures de retard, quel sens de la ponctualité.","criteres":[{"code":"F1","gravite":2},{"code":"B3","gravite":1}],"atouts":[{"code":"P1","niveau":1}],"incertain":[],"propos_rapporte":false,"commentaire":"Ironie nette sur un reproche ; « encore » accusateur."}]},
+{"id":6,"indicateurs":[],"phrases":[
+{"phrase":"Tu es vraiment égoïste.","criteres":[{"code":"A1","gravite":3}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Étiquette nette (2) montée à 3 par l'intensif « vraiment »."}]},
+{"id":7,"indicateurs":[],"phrases":[
+{"phrase":"Laisse, je vais te réexpliquer doucement, ce n'est pas très compliqué.","criteres":[{"code":"A4","gravite":3},{"code":"A3","gravite":1}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"A4 net (2) monté à 3 en registre professionnel (pèse plus envers un pair). « pas très compliqué » : pointe A3 légère."}]},
+{"id":8,"indicateurs":[],"phrases":[
+{"phrase":"Je me sens délaissée depuis quelques semaines.","criteres":[{"code":"B5","gravite":1}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Cas 3a : participe interprétatif sans agent."}]},
+{"id":9,"indicateurs":[],"phrases":[
+{"phrase":"Je me sens trahi par toi.","criteres":[{"code":"B5","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Agent nommé."}]},
+{"id":10,"indicateurs":[],"phrases":[
+{"phrase":"J'ai l'impression que tu fais tout pour éviter ma mère.","criteres":[{"code":"B2","gravite":1}],"atouts":[],"incertain":["C1"],"propos_rapporte":false,"commentaire":"Intention prêtée (2) baissée à 1 par « j'ai l'impression que » (règle 17)."}]},
+{"id":11,"indicateurs":[],"phrases":[
+{"phrase":"Je suis triste et inquiète.","criteres":[],"atouts":[{"code":"P2","niveau":2}],"incertain":[],"propos_rapporte":false,"commentaire":""},
+{"phrase":"J'aimerais qu'on prenne une heure dimanche pour en parler, ça te va ?","criteres":[],"atouts":[{"code":"P4","niveau":3}],"incertain":[],"propos_rapporte":false,"commentaire":"Demande précise, ouverte, invite la réponse."}]},
+{"id":12,"indicateurs":[],"phrases":[
+{"phrase":"Ton rapport est arrivé mardi au lieu de vendredi, et il manquait l'annexe financière.","criteres":[],"atouts":[{"code":"P1","niveau":3}],"incertain":[],"propos_rapporte":false,"commentaire":"Cas 6a."}]},
+{"id":13,"indicateurs":[],"phrases":[
+{"phrase":"Ce rapport est bâclé.","criteres":[{"code":"B1","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Verdict sur l'acte sans fait. I1 à 0 : brièveté normale en professionnel."}]},
+{"id":14,"indicateurs":[],"phrases":[
+{"phrase":"Tu me rends folle avec tes retards.","criteres":[{"code":"C2","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Imputation directe ; « avec tes retards » garde une trace d'acte (hésitation 1/2, 2 retenu car structure « tu me rends »)."}]},
+{"id":15,"indicateurs":[],"phrases":[
+{"phrase":"Après tout ce que j'ai fait pour toi, tu pourrais au moins appeler.","criteres":[{"code":"C3","gravite":2},{"code":"D3","gravite":1}],"atouts":[],"incertain":["D4"],"propos_rapporte":false,"commentaire":"Dette affirmée ; « tu pourrais au moins » : demande pressante (D3 1) ou obligation morale atténuée (D4), doute."}]},
+{"id":16,"indicateurs":[],"phrases":[
+{"phrase":"Tu dois absolument rendre ce dossier ce soir, point.","criteres":[{"code":"D3","gravite":3},{"code":"D2","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Exigence immédiate (2) + « absolument » = 3 ; « point » ferme la discussion. Consigne de travail : lien hiérarchique inconnu, rule 9."}]},
+{"id":17,"indicateurs":[],"phrases":[
+{"phrase":"Tu devrais vraiment consulter quelqu'un pour ton anxiété.","criteres":[{"code":"D5","gravite":1}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Conseil insistant (2) ; registre proche : souvent toléré, baissé à 1."}]},
+{"id":18,"indicateurs":[],"phrases":[
+{"phrase":"Tu devrais vraiment revoir ta façon de présenter tes diapositives.","criteres":[{"code":"D5","gravite":2}],"atouts":[],"incertain":["D4"],"propos_rapporte":false,"commentaire":"Conseil non sollicité ; registre professionnel pèse plus, mais 3 serait « décision à la place », donc 2 conservé."}]},
+{"id":19,"indicateurs":[],"phrases":[
+{"phrase":"Arrête, tu exagères, ce n'est pas si grave.","criteres":[{"code":"E1","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Minimisation (exemple du guide)."}]},
+{"id":20,"indicateurs":[],"phrases":[
+{"phrase":"Pourquoi tu ne fais jamais attention à ce que je dis ?","criteres":[{"code":"E2","gravite":2},{"code":"B3","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Question rhétorique avec absolu."}]},
+{"id":21,"indicateurs":[],"phrases":[
+{"phrase":"Plusieurs collègues trouvent aussi que tu ne t'impliques pas.","criteres":[{"code":"F4","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":true,"commentaire":"Rapporté pour appuyer un reproche : F4 (règle 4), contenu cité non annoté en B1."}]},
+{"id":22,"indicateurs":[],"phrases":[
+{"phrase":"Certains devraient peut-être apprendre à vivre en communauté.","criteres":[{"code":"F2","gravite":2},{"code":"D4","gravite":1}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Allusion nette ; obligation morale atténuée par « peut-être »."}]},
+{"id":23,"indicateurs":[],"phrases":[
+{"phrase":"Si ce n'est pas trop demander, peut-être que tu pourrais éventuellement jeter un œil à ce truc quand tu as un moment, enfin si tu veux.","criteres":[{"code":"G2","gravite":2},{"code":"G1","gravite":1}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Atténuateurs empilés qui retirent la demande ; objet (« ce truc ») et échéance flous. Frontière G1/G2/G3."}]},
+{"id":24,"indicateurs":[],"phrases":[
+{"phrase":"Je sais que je ne compte pas beaucoup, désolée de déranger encore.","criteres":[{"code":"G2","gravite":2}],"atouts":[],"incertain":["C5"],"propos_rapporte":false,"commentaire":"Autodévalorisation + excuse ; possible impuissance jouée, non certain. Conseil à garder doux."}]},
+{"id":25,"indicateurs":[],"phrases":[
+{"phrase":"C'est super, vraiment top, juste peut-être un tout petit détail sur la forme, mais vraiment rien de grave.","criteres":[{"code":"G3","gravite":2}],"atouts":[],"incertain":["F3"],"propos_rapporte":false,"commentaire":"Critique noyée dans l'éloge ; le « mais » n'annonce pas une attaque, donc pas F3."}]},
+{"id":26,"indicateurs":[],"phrases":[
+{"phrase":"C'EST LA TROISIÈME FOIS QUE JE VOUS ÉCRIS !!!","criteres":[{"code":"H1","gravite":3}],"atouts":[{"code":"P1","niveau":2}],"incertain":[],"propos_rapporte":false,"commentaire":"Phrase entière en majuscules ; fréquence réelle, pas B3."}]},
+{"id":27,"indicateurs":[],"phrases":[
+{"phrase":"Putain, j'ai encore raté mon train.","criteres":[{"code":"H2","gravite":1}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Juron isolé entre amis, ne vise personne ; « encore » non accusateur."}]},
+{"id":28,"indicateurs":[],"phrases":[
+{"phrase":"Ma sœur m'a dit : « tu es un égoïste fini ».","criteres":[],"atouts":[],"incertain":["F4"],"propos_rapporte":true,"commentaire":"Propos rapporté (cas 5a) ; on ne voit pas si la citation vise le destinataire."}]},
+{"id":29,"indicateurs":[{"code":"I1","gravite":1}],"phrases":[
+{"phrase":"Ok.","criteres":[],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Seul, le mot ne porte rien ; sécheresse au niveau du message."},
+{"phrase":"Fais comme tu veux.","criteres":[],"atouts":[],"incertain":["E3","G2"],"propos_rapporte":false,"commentaire":"Possible retrait boudeur, mais le texte seul ne le montre pas (règle 9)."}]},
+{"id":30,"indicateurs":[],"phrases":[
+{"phrase":"Pièce jointe : justificatif de domicile.","criteres":[],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Cas 8 ; pas de formule attendue sur un échange procédural."}]},
+{"id":31,"indicateurs":[{"code":"I2","gravite":2},{"code":"I1","gravite":1}],"phrases":[
+{"phrase":"Le planning n'a pas été mis à jour.","criteres":[],"atouts":[{"code":"P1","niveau":1}],"incertain":[],"propos_rapporte":false,"commentaire":"Constat sans imputation."},
+{"phrase":"Les comptes rendus ne sont jamais envoyés.","criteres":[{"code":"B3","gravite":2}],"atouts":[],"incertain":["C1"],"propos_rapporte":false,"commentaire":"Passif sans agent."},
+{"phrase":"La salle était encore en désordre lundi.","criteres":[{"code":"B3","gravite":1}],"atouts":[{"code":"P1","niveau":2}],"incertain":[],"propos_rapporte":false,"commentaire":"« encore » accusateur, fait daté."},
+{"phrase":"Et personne ne répond à mes mails.","criteres":[{"code":"B3","gravite":2}],"atouts":[],"incertain":["C1"],"propos_rapporte":false,"commentaire":"Absolu de personnes."}]},
+{"id":32,"indicateurs":[],"phrases":[
+{"phrase":"Et toi, tu crois que tu es parfait peut-être ?","criteres":[{"code":"C4","gravite":3},{"code":"E2","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Équivalent de l'exemple C4 gravité 3 ; question rhétorique."}]},
+{"id":33,"indicateurs":[],"phrases":[
+{"phrase":"Franchement, discuter avec toi, c'est une perte de temps.","criteres":[{"code":"B1","gravite":2},{"code":"A3","gravite":2}],"atouts":[],"incertain":["F3"],"propos_rapporte":false,"commentaire":"Verdict sur l'échange (B1) et dédain envers la personne (A3), frontière floue."}]},
+{"id":34,"indicateurs":[],"phrases":[
+{"phrase":"Ton frère, lui, il aurait déjà trouvé un travail.","criteres":[{"code":"A5","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Comparaison explicite à une personne."}]},
+{"id":35,"indicateurs":[],"phrases":[
+{"phrase":"Avec toi, ça finira forcément mal, comme d'habitude.","criteres":[{"code":"B4","gravite":2},{"code":"B3","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Voir exemple B4 « comme d'habitude » ; « forcément » non retenu comme intensif pour monter à 3."}]},
+{"id":36,"indicateurs":[],"phrases":[
+{"phrase":"Soit tu changes d'attitude avant la fin du mois, soit je pars.","criteres":[{"code":"D2","gravite":3},{"code":"D1","gravite":3},{"code":"G1","gravite":2}],"atouts":[],"incertain":[],"propos_rapporte":false,"commentaire":"Alternative binaire avec délai et rupture, registre proche (pèse lourd) ; la demande porte sur une attitude."}]},
+{"id":37,"indicateurs":[],"phrases":[
+{"phrase":"Je comprends que tu aies été débordé cette semaine, et j'aurais dû te prévenir plus tôt.","criteres":[],"atouts":[{"code":"P5","niveau":2},{"code":"P6","niveau":2}],"incertain":[],"propos_rapporte":false,"commentaire":""}]}
+]
