@@ -32,28 +32,28 @@ python outils/verifier_connaissances.py
 | Famille | Fiche | Statut |
 |---|---|---|
 | CNV et approches proches | `cnv` | rédigée |
-| | `message-je-gordon` | à rédiger |
-| | `approche-centree-personne` | à rédiger |
-| | `gottman` | à rédiger |
-| | `desc-affirmation-de-soi` | à rédiger |
-| | `eft-johnson` | à rédiger |
-| | `espere-salome` | à rédiger |
-| | `faber-mazlish` | à rédiger |
-| Conflit, négociation, feedback | `negociation-raisonnee` | à rédiger |
-| | `conversations-difficiles` | à rédiger |
-| | `conversations-cruciales` | à rédiger |
-| | `feedback-sbi` | à rédiger |
-| | `radical-candor` | à rédiger |
-| Approches cliniques | `distorsions-cognitives` | à rédiger |
-| | `dear-man-tcd` | à rédiger |
-| | `entretien-motivationnel` | à rédiger |
-| Approches populaires à preuve faible | `analyse-transactionnelle` | à rédiger |
-| | `triangle-karpman` | à rédiger |
-| | `process-communication` | à rédiger |
-| Fondations | `palo-alto` | à rédiger |
-| | `politesse-face` | à rédiger |
-| | `communication-ecrite` | à rédiger |
-| Compétences psychosociales | `cps-oms` | à rédiger |
-| | `cps-sante-publique-france` | à rédiger |
-| | `casel` | à rédiger |
-| Classification automatique | `taxonomies-tal` | à rédiger |
+| | `message-je-gordon` | rédigée |
+| | `approche-centree-personne` | rédigée |
+| | `gottman` | rédigée |
+| | `desc-affirmation-de-soi` | rédigée |
+| | `eft-johnson` | rédigée |
+| | `espere-salome` | rédigée |
+| | `faber-mazlish` | rédigée |
+| Conflit, négociation, feedback | `negociation-raisonnee` | rédigée |
+| | `conversations-difficiles` | rédigée |
+| | `conversations-cruciales` | rédigée |
+| | `feedback-sbi` | rédigée |
+| | `radical-candor` | rédigée |
+| Approches cliniques | `distorsions-cognitives` | rédigée |
+| | `dear-man-tcd` | rédigée |
+| | `entretien-motivationnel` | rédigée |
+| Approches populaires à preuve faible | `analyse-transactionnelle` | rédigée |
+| | `triangle-karpman` | rédigée |
+| | `process-communication` | rédigée |
+| Fondations | `palo-alto` | rédigée |
+| | `politesse-face` | rédigée |
+| | `communication-ecrite` | rédigée |
+| Compétences psychosociales | `cps-oms` | rédigée |
+| | `cps-sante-publique-france` | rédigée |
+| | `casel` | rédigée |
+| Classification automatique | `taxonomies-tal` | rédigée |
