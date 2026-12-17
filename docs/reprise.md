@@ -70,6 +70,73 @@ L’audit applique une seconde normalisation qui ignore aussi les variantes d’
 
 La validation croisée historique place donc souvent une même formulation dans l’entraînement et dans le test. Ses scores sont optimistes et ne servent pas de référence. Séparer à nouveau les ensembles par groupes. Fusionner chaque groupe pour la cible française et conserver les notes brutes à côté. Vérifier si la note 3 signifie un contexte insuffisant plutôt qu’un niveau intermédiaire. Le détail par phrase reste dans `archives-locales/analyses/`.
 
+### Étiquettes historiques
+
+Effectifs des étiquettes du classifieur dans l’export 0.0.2 (11 301 lignes ; une ligne peut en porter plusieurs). Le sens de chaque étiquette n’est documenté que par son nom : le guide d’annotation historique reste à retrouver. Les colonnes `step_facts`, `step_emotions`, `step_needs` et `step_proposals` suivent les quatre étapes de la CNV.
+
+| Étiquette | Lignes |
+|---|---|
+| `tip_fact` | 2163 |
+| `tip_generalisation` | 1979 |
+| `tip_feeling` | 1951 |
+| `tip_reproach` | 1938 |
+| `tip_morality` | 1688 |
+| `tip_labelling` | 1559 |
+| `tip_provocation` | 1055 |
+| `tip_unsolicited` | 982 |
+| `tip_empathy` | 893 |
+| `tip_clarity` | 849 |
+| `tip_realistic` | 828 |
+| `tip_activity` | 820 |
+| `tip_action` | 802 |
+| `tip_person` | 781 |
+| `tip_where` | 779 |
+| `tip_why` | 768 |
+| `tip_howmany` | 673 |
+| `tip_when` | 670 |
+| `tip_positive` | 547 |
+| `tip_positivebias` | 545 |
+| `tip_selfempathy` | 525 |
+| `tip_denial` | 362 |
+| `tip_interpretation` | 349 |
+| `tip_need` | 338 |
+| `tip_negative` | 310 |
+| `tip_dialogue` | 301 |
+| `tip_comparison` | 226 |
+| `tip_thismany` | 147 |
+| `tip_deserves` | 133 |
+| `tip_time` | 123 |
+| `tip_unavailable` | 89 |
+| `tip_objective` | 85 |
+| `tip_who` | 78 |
+| `tip_location` | 72 |
+| `tip_demand` | 72 |
+| `tip_sacrifice` | 68 |
+| `tip_what` | 64 |
+| `tip_unrealistic` | 32 |
+| `tip_duality` | 5 |
+
+Regroupements `group_*` :
+
+| Étiquette | Lignes |
+|---|---|
+| `group_judgemental` | 4084 |
+| `group_fault` | 2343 |
+| `group_fact` | 2163 |
+| `group_feeling` | 2131 |
+| `group_empathy` | 1785 |
+| `group_provocation` | 1055 |
+| `group_unsolicited` | 982 |
+| `group_realistic` | 828 |
+| `group_unprecise` | 619 |
+| `group_positive` | 547 |
+| `group_positivebias` | 545 |
+| `group_need` | 338 |
+| `group_negative` | 310 |
+| `group_precise` | 261 |
+| `group_demanding` | 72 |
+| `group_unrealistic` | 32 |
+
 ## Droits de réutilisation
 
 L’auteur de MotMiroir a rédigé les documents de conception et les annotations du corpus, avec des apports de psychologues. Les formulations de questions et les contenus pédagogiques sont trop sommaires pour être repris tels quels. Ils servent de point de départ et seront réécrits. En cas de doute sur une partie du corpus, la réannoter ou la réécrire plutôt que bloquer le projet.

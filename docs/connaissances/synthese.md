@@ -4,7 +4,7 @@ Rédigée le 2026-12-17, après les 26 fiches du dossier [approches](approches/)
 
 ## 1. Objet et mode d’emploi
 
-Cette synthèse prépare trois décisions de conception de MotMiroir : la liste des catégories du classifieur multi-étiquettes, la définition et l’échelle du score du régresseur, et les pistes de conseils génériques associés à chaque catégorie. Elle **propose sans trancher**. Toutes les décisions reviennent au porteur du projet. La section 8 les rassemble, classées par importance.
+Cette synthèse prépare trois décisions de conception de MotMiroir : la liste des catégories du classifieur multi-étiquettes, la définition et l’échelle du score du régresseur, et les pistes de conseils génériques associés à chaque catégorie. Elle **propose sans trancher**. Toutes les décisions reviennent au porteur du projet. La section 8 rassemble les principales, classées par importance ; les questions plus fines restent dans la section 6.
 
 **Plan.** Le tableau des phénomènes (section 2) précède les accords et désaccords (3), ce qui est propre à l’écrit (4), l’échelle du score (5), les catégories candidates (6), la confrontation avec les étiquettes historiques (7) et les questions de décision (8).
 
@@ -31,7 +31,7 @@ Lecture des rédacteurs : le regroupement en familles et les noms neutres sont u
 | **Insulte, injure** | gottman : mépris [WILDE-2026] ; eft-johnson : étiquette, insulte [JOHNSON-2008, p. 123] ; dear-man-tcd : attaque [LINEHAN-2015a, fiche 6] ; politesse-face : impolitème [KERBRAT-ORECCHIONI-2010, p. 30-31] ; taxonomies-tal : insulte, injure [PERSPECTIVE-SD ; OLLAGNIER-2022, p. 871] ; cps-sante-publique-france : insulte, vocabulaire grossier [SPF-2025, p. 153-154] | Ne pas compter sur une formule de politesse pour neutraliser une attaque forte [KERBRAT-ORECCHIONI-2010, p. 14-15] | Une métaphore animale dégrade plus qu’une accusation de même force [KERBRAT-ORECCHIONI-2010, p. 31-32] |
 | **Mépris, moquerie, rabaissement** | gottman : mépris, le plus destructeur des quatre cavaliers [WILDE-2026] ; conversations-cruciales : attaque, rabaissement [KOLB-2026] ; dear-man-tcd : mépris [LINEHAN-2015a, fiche 6] ; message-je-gordon : ridiculiser [GORDON-2018] ; radical-candor : agressivité odieuse [SCOTT-2015] ; taxonomies-tal : méprisant, dénigrement [PRICE-2020 ; OLLAGNIER-2022, p. 871] ; cps-sante-publique-france : intention de rabaisser [SPF-2025, p. 154] | Culture d’appréciation [GOTTMAN-INSTITUTE-2013] ; écrire sans se rabaisser ni rabaisser l’autre [VOS-2022, p. 3 et 26] | analyse-transactionnelle le rattache à une position de vie, lecture de la fiche à partir de [VOS-2022, p. 3] |
 | **Condescendance, aide imposée** | taxonomies-tal : condescendant, paternaliste [WANG-2019, p. 3711 ; PRICE-2020 ; PEREZ-ALMENDROS-2020] ; message-je-gordon : louer, qui peut sembler condescendant [GORDON-2018] ; triangle-karpman : posture de Sauveur [EMERALD-2015] ; politesse-face : hyperpolitesse [KERBRAT-ORECCHIONI-2010, p. 7] | Proposer son aide par une question [EMERALD-2015] | La condescendance dépend du statut des interlocuteurs [WANG-2019, p. 3711] |
-| **Comparaison dévalorisante** | cnv : comparaison [ROSENBERG-2015, p. 18-19] ; cps-sante-publique-france : vocabulaire dévalorisant par comparaison [SPF-2025, p. 153-154] | Aucun conseil propre | Le retour comparant aux autres n’a pas d’effet significatif sur la performance [KLUGER-1996] |
+| **Comparaison dévalorisante** | cnv : comparaison [ROSENBERG-2015, p. 18-19] ; cps-sante-publique-france : vocabulaire dévalorisant par comparaison [SPF-2025, p. 153-154] | Aucun conseil propre | Le retour comparant aux autres ne modifie pas significativement l’effet du retour sur la performance, dans la méta-analyse [KLUGER-1996] |
 
 ### 2.2 Ce qui présente une interprétation comme une certitude
 
@@ -109,7 +109,7 @@ Lecture des rédacteurs : le regroupement en familles et les noms neutres sont u
 
 **Viser l’acte, pas la personne.** C’est le point le plus partagé : au moins seize fiches le formulent (tableau 2.1). Il est aussi le mieux étayé hors des approches : un retour qui détourne l’attention de la tâche vers le soi améliore moins la performance [KLUGER-1996, p. 254], et la critique de la personne suscite plus d’impuissance que celle de la démarche chez de jeunes enfants [KAMINS-1999]. Le conseil associé, décrire un acte situé, est commun à des approches sans filiation entre elles [ROSENBERG-2015, p. 30-32 ; CCL-2025 ; JAIN-SD ; ROBINSON-2021].
 
-**La menace et l’ultimatum durcissent l’échange.** Dix fiches les nomment, qu’elles viennent de la relation de couple, de la négociation, de la clinique, de la linguistique ou du TAL (tableau 2.4).
+**La menace et l’ultimatum durcissent l’échange.** Dix fiches nomment la menace, quatre l’ultimatum, qu’elles viennent de la relation de couple, de la négociation, de la clinique, de la linguistique ou du TAL (tableau 2.4).
 
 **Les absolus et la généralisation.** La généralisation est nommée par des approches relationnelles, cliniques et éducatives [ROSENBERG-2015, p. 31 ; PANGANIBAN-2022 ; CRC-SD ; ROBINSON-2021 ; SPF-2025, p. 153-154]. Gottman et la CNV s’accordent : un énoncé en « je » qui contient une généralisation reste un reproche [WILDE-2013 ; ROSENBERG-2015, p. 31].
 
@@ -145,7 +145,7 @@ Lecture des rédacteurs : le regroupement en familles et les noms neutres sont u
 | Pensée en tout ou rien | distorsions-cognitives [ROBINSON-2021] | Proche de l’ultimatum quand elle vise l’autre |
 | Transmission des reproches d’un tiers | radical-candor [SCOTT-2015] | Plutôt pour le LLM |
 | Réponse à côté de la question | analyse-transactionnelle [JOHNSTON-SD] | Suppose de connaître le message reçu |
-| Mauvais canal pour le type du destinataire | process-communication [WIKIPEDIA-2026] | Non retenu : typologie non validée [NASH-1984] |
+| Mauvais canal pour le type du destinataire | process-communication [WIKIPEDIA-2026] | À écarter, selon les rédacteurs : typologie non validée [NASH-1984] |
 | Urgence et surprécision comme signes de stress | process-communication [BASTIANELLI-2013, p. 31] | Indices secondaires au plus |
 | Marques graphiques, emoji incongruent, point final, fautes de frappe | communication-ecrite [TURNAGE-2007 ; HAND-2022 ; GUNRAJ-2016 ; BLUNDEN-2020] | Traits du score plutôt que catégories |
 | Discours rapporté (citer un propos sans le prendre à son compte) | taxonomies-tal [CHIRIL-2020] | Motif d’abstention, conforme au cahier des charges |
@@ -253,7 +253,7 @@ Le cahier des charges demande qu’une limite clairement posée puisse rester fe
 - La négociation raisonnée sépare les personnes du problème [GLASER-SD]. Les négociateurs prosociaux obtiennent de meilleurs résultats communs seulement quand leur résistance à céder est élevée [DEDREU-2000].
 - La candeur radicale fait de la gentillesse qui se tait l’erreur la plus courante [SCOTT-2015].
 - L’affirmation de soi a un coût social : elle peut réduire la sympathie [WILDMAN-1986] ou la considération [LOWE-1986] prêtées à son auteur. Les deux études divergent sur l’effet d’un commentaire empathique.
-- La parole affirmée d’une femme est plus souvent rejetée, selon une enquête de l’entreprise qui diffuse *Crucial Conversations* [CRUCIAL-LEARNING-SD], et les critiques de personnalité visent davantage les femmes dans des évaluations [SNYDER-2014]. Ces deux sources ne sont pas des études publiées dans des revues.
+- La parole affirmée d’une femme provoque un rejet social plus fort, selon une enquête de l’entreprise qui diffuse *Crucial Conversations* [CRUCIAL-LEARNING-SD], et les critiques de personnalité visent davantage les femmes dans des évaluations [SNYDER-2014]. Ces deux sources ne sont pas des études publiées dans des revues.
 
 Lecture des rédacteurs : un régresseur entraîné sur des jugements naïfs risque de colorer « je maintiens ma demande de remboursement » comme une agression, ou de colorer plus volontiers l’affirmation venant de certaines personnes. Trois garde-fous sont envisageables.
 1. Dans le guide d’annotation, définir la difficulté par l’hostilité envers la personne et la pression illégitime (menace, ultimatum), pas par la fermeté du fond.
@@ -270,7 +270,7 @@ Arguments du corpus pour un seuil prudent :
 - un propos rapporté contient des mots blessants sans l’être [CHIRIL-2020] ;
 - le poids d’un acte dépend de facteurs absents de la phrase [HOLTGRAVES-1992 ; ZORN-2021].
 
-Argument en sens inverse : les destinataires lisent plus négativement que les auteurs [BYRON-2008 ; ZORN-2021], et les auteurs surestiment la clarté de leur ton [KRUGER-2005]. Un seuil trop haut laisserait passer des phrases que l’auteur croit neutres.
+Argument en sens inverse : les destinataires lisent un courriel qui les a affectés plus négativement que des observateurs neutres [ZORN-2021], comme Byron le proposait en théorie [BYRON-2008], et les auteurs surestiment la clarté de leur ton [KRUGER-2005]. Un seuil trop haut laisserait passer des phrases que l’auteur croit neutres.
 
 Lecture des rédacteurs, à confirmer : fixer le seuil de couleur sur validation, à un niveau de précision élevé, par exemple pour que la grande majorité des phrases colorées soient jugées difficiles par la majorité des annotateurs. Fixer un second seuil, plus haut, pour afficher une catégorie plutôt que le conseil général de relecture. Placer en abstention les phrases entre guillemets ou introduites par un verbe de parole.
 
@@ -287,7 +287,7 @@ Lecture des rédacteurs. Le score pourrait mesurer **le risque qu’un lecteur o
 
 ### 6.1 Principes de découpage
 
-Le nombre de catégories doit rester limité. L’accord entre annotateurs chute dès qu’on dépasse une étiquette binaire ou qu’on entre dans l’ironie et l’intention [VIDGEN-2020]. Il reste faible sur des attributs fins comme le mépris, la condescendance ou le sarcasme (α de 0,31 à 0,39) [PRICE-2020, p. 119-120]. Pour les distorsions cognitives, deux annotateurs ne s’accordent que sur 33,7 % des types, contre 61 % sur la seule présence d’une distorsion [SHREEVASTAVA-2021]. Montrer une définition aux annotateurs n’améliore pas l’accord sur la haine [ROSS-2016]. À l’inverse, des annotateurs formés atteignent des accords élevés sur peu de catégories bien définies [CHIRIL-2020, section 4 ; OLLAGNIER-2024a].
+Le nombre de catégories doit rester limité. L’accord entre annotateurs est souvent faible, surtout au-delà d’une étiquette binaire, et l’ironie et l’intention sont particulièrement difficiles à annoter [VIDGEN-2020]. Il reste faible sur des attributs fins comme le mépris, la condescendance ou le sarcasme (α de 0,31 à 0,39) [PRICE-2020, p. 119-120]. Pour les distorsions cognitives, deux annotateurs ne s’accordent que sur 33,7 % des types, contre 61 % sur la seule présence d’une distorsion [SHREEVASTAVA-2021]. Montrer une définition aux annotateurs n’améliore pas l’accord sur la haine [ROSS-2016]. À l’inverse, des annotateurs formés atteignent des accords élevés sur peu de catégories bien définies, mais sur de petits échantillons [CHIRIL-2020, section 4 ; OLLAGNIER-2024a].
 
 Lecture des rédacteurs : d’où quatre principes.
 1. Définir chaque catégorie par ce qu’elle fait au destinataire, avec des marqueurs repérables dans la phrase.
@@ -308,12 +308,12 @@ Les dix candidates ci-dessous couvrent l’essentiel des phénomènes du tableau
 
 **Approches d’appui.** Seize fiches (tableau 2.1), dont cnv, gottman, feedback-sbi, distorsions-cognitives, entretien-motivationnel, politesse-face et taxonomies-tal.
 
-**Niveau de preuve : B.** Justification : une expérience contrôlée compare des critiques portant sur la personne et sur la démarche, avec plus de réactions d’impuissance pour les premières [KAMINS-1999]. Une méta-analyse montre que les retours qui menacent l’estime de soi ou détournent l’attention vers le soi améliorent moins la performance [KLUGER-1996]. Des expériences par scénarios jugent les énoncés accusateurs en « tu » plus aversifs [KUBANY-1992 ; ROGERS-2018]. Le niveau A n’est pas atteint : ces études portent sur des enfants, sur la performance ou sur des réactions anticipées, jamais sur la réception d’un message écrit privé par un adulte. L’étude de Kamins et Dweck n’est connue que par son résumé.
+**Niveau de preuve : B, fragile.** Justification : une expérience contrôlée compare des critiques portant sur la personne et sur la démarche, avec plus de réactions d’impuissance pour les premières [KAMINS-1999]. Une méta-analyse montre que les retours qui menacent l’estime de soi ou détournent l’attention vers le soi améliorent moins la performance [KLUGER-1996]. Des expériences par scénarios jugent les énoncés accusateurs en « tu » plus aversifs [KUBANY-1992 ; ROGERS-2018] ; elles manipulent le pronom et le blâme, pas l’étiquette sur la personne. Le niveau A n’est pas atteint : ces études portent sur des enfants, sur la performance ou sur des réactions anticipées, jamais sur la réception d’un message écrit privé par un adulte. L’étude de Kamins et Dweck n’est connue que par son résumé.
 
 **Piste de conseil.** Décrire l’acte précis et daté qui pose problème, plutôt que ce que l’autre « est ». Exemple : *Le dossier devait partir lundi ; il est parti jeudi.*
 
 **Questions ouvertes.**
-- L’insulte forme-t-elle une catégorie à part ? Elle est très fiable à annoter, mais rare dans un brouillon privé (lecture de la fiche `taxonomies-tal`).
+- L’insulte forme-t-elle une catégorie à part ? Elle est un attribut distinct dans les outils de modération [PERSPECTIVE-SD], mais serait rare dans un brouillon privé (lecture de la fiche `taxonomies-tal`).
 - Un jugement positif sur la personne est-il hors champ ? Le corpus suggère de ne pas le colorer (section 3.2).
 - L’étiquette sur soi (« je suis nul ») est-elle exclue ? La fiche `distorsions-cognitives` le recommande, car elle peut traduire une souffrance.
 
@@ -385,7 +385,7 @@ Les dix candidates ci-dessous couvrent l’essentiel des phénomènes du tableau
 
 **Approches d’appui.** Dix fiches pour le reproche, plus celles qui traitent l’émotion imputée, la question de qui a commencé et la défensive (tableau 2.3).
 
-**Niveau de preuve : B, fragile.** Justification : deux études font juger des formulations manipulées. Les énoncés accusateurs en « tu » sont jugés plus aversifs que les énoncés affirmés en « je » [KUBANY-1992]. Dans des messages écrits de conflit, les formulations en « je » sont jugées moins susceptibles de provoquer la défensive (ηp² = 0,59) [ROGERS-2018]. Un essai randomisé montre qu’un style d’aidant confrontant, qui inclut le blâme, suscite plus de résistance [MILLER-1993]. Les réserves sont fortes : réactions anticipées, étudiants ou lycéens, manipulation du pronom plutôt que du blâme lui-même, contexte clinique pour le troisième essai. Bippus et Young ne trouvent pas de différence entre messages-je et messages-tu pour les émotions négatives, selon une source secondaire [BIPPUS-2005].
+**Niveau de preuve : B, fragile.** Justification : deux études font juger des formulations manipulées. Les énoncés accusateurs en « tu » sont jugés plus aversifs que les énoncés affirmés en « je » [KUBANY-1992]. Dans des messages écrits de conflit, les formulations en « je » sont jugées moins susceptibles de provoquer la défensive (ηp² = 0,59) [ROGERS-2018]. Un essai randomisé montre qu’un style d’aidant confrontant, qui inclut le blâme, suscite plus de résistance [MILLER-1993]. Les réserves sont fortes : réactions anticipées, étudiants ou lycéens, manipulation du pronom plutôt que du blâme lui-même, contexte clinique pour le troisième essai. Les études de Kubany et de Miller ne sont connues que par leur résumé. Bippus et Young ne trouvent pas de différence entre messages-je et messages-tu pour les émotions négatives, selon une source secondaire [BIPPUS-2005].
 
 **Piste de conseil.** Dire l’effet produit sur soi plutôt que la faute de l’autre, et mentionner sa propre part si elle existe. Exemple : *Le retard du traiteur m’a mise en difficulté ; j’aurais dû confirmer la date par écrit, moi aussi.*
 
@@ -423,7 +423,7 @@ Les dix candidates ci-dessous couvrent l’essentiel des phénomènes du tableau
 
 **Approches d’appui.** Sept fiches pour l’ordre sec, six pour l’obligation et la leçon, quatre pour le conseil non sollicité (tableau 2.4).
 
-**Niveau de preuve : B, fragile.** Justification : un essai randomisé auprès de 42 buveurs à problème montre qu’un style directif et confrontant suscite plus de résistance [MILLER-1993]. Des méta-analyses de processus relient la persuasion sans permission à plus de discours de défense du statu quo, avec des effets faibles (r = 0,07 à 0,16) et corrélationnels [MAGILL-2014 ; MAGILL-2018]. Une expérience montre que des étudiants qui reçoivent une écoute active se sentent mieux compris que ceux qui reçoivent des conseils, sans différence de satisfaction [WEGER-2014]. Ces études portent sur l’oral, en clinique ou en laboratoire. Elles ne sont connues que par leur résumé.
+**Niveau de preuve : B, fragile.** Justification : un essai randomisé auprès de 42 buveurs à problème montre qu’un style directif et confrontant suscite plus de résistance [MILLER-1993]. Des méta-analyses de processus relient les comportements non conformes de l’aidant, dont la persuasion sans permission, à plus de discours de défense du statu quo, avec des effets faibles (r = 0,07 à 0,16) et corrélationnels [MAGILL-2014 ; MAGILL-2018]. Une expérience montre que des étudiants qui reçoivent une écoute active se sentent mieux compris que ceux qui reçoivent des conseils, sans différence de satisfaction [WEGER-2014]. Ces études portent sur l’oral, en clinique ou en laboratoire. Elles ne sont connues que par leur résumé.
 
 **Piste de conseil.** Dire ce que l’on souhaite (« j’aimerais que… ») plutôt que ce que l’autre « doit », et demander avant de conseiller. Exemple : *Est-ce que tu veux mon avis sur ce travail, ou plutôt que je t’écoute ?*
 
@@ -462,12 +462,12 @@ Les dix candidates ci-dessous couvrent l’essentiel des phénomènes du tableau
 
 **Approches d’appui.** gottman, message-je-gordon, conversations-cruciales, politesse-face, communication-ecrite, taxonomies-tal, desc-affirmation-de-soi, espere-salome, analyse-transactionnelle, cps-sante-publique-france (tableau 2.6).
 
-**Niveau de preuve : B, pour le risque de malentendu.** Justification : cinq expériences montrent que des lecteurs n’identifient pas le sarcasme par courriel mieux que le hasard, alors que les auteurs s’attendent à être compris [KRUGER-2005]. Une réplication partielle confirme l’excès de confiance [RIORDAN-2016]. Le niveau tombe à C pour l’hostilité perçue : le sarcasme est l’attribut où un modèle fait moins bien que les annotateurs [PRICE-2020, p. 121], et l’ironie fait partie des catégories les plus difficiles à annoter [VIDGEN-2020].
+**Niveau de preuve : B, pour le risque de malentendu.** Justification : dans une série d’expériences, les auteurs surestiment la part de leurs messages ironiques ou sérieux que le lecteur comprendra ; dans l’une d’elles, les lecteurs n’identifient pas le sarcasme par courriel mieux que le hasard [KRUGER-2005]. Une réplication partielle confirme l’excès de confiance [RIORDAN-2016]. Le niveau tombe à C pour l’hostilité perçue : le sarcasme est l’attribut où un modèle fait moins bien que les annotateurs [PRICE-2020, p. 121], et l’ironie fait partie des catégories les plus difficiles à annoter [VIDGEN-2020].
 
 **Piste de conseil.** Dire directement ce qui pose problème : l’ironie ne se lit pas à l’écrit. Exemple : *J’attendais ta réponse mardi ; ce retard m’a gênée pour la suite.*
 
 **Questions ouvertes.**
-- L’ironie est souvent indétectable dans une phrase isolée [WANG-2019, p. 3712]. Faut-il la confier au LLM et garder au classifieur les marqueurs explicites (« bravo pour… », « merci pour ta réponse… » suivis d’un trait négatif) ?
+- L’ironie est difficile à annoter [VIDGEN-2020], et la condescendance, autre forme indirecte, est souvent indétectable dans un énoncé isolé [WANG-2019, p. 3712]. Faut-il la confier au LLM et garder au classifieur les marqueurs explicites (« bravo pour… », « merci pour ta réponse… » suivis d’un trait négatif) ?
 - L’humour complice entre proches doit-il rester hors champ ? Les auteurs surestiment l’effet comique perçu [KRUGER-2005].
 
 ### 6.11 Catégorie 10 — Demande effacée ou floue
@@ -492,6 +492,8 @@ Les dix candidates ci-dessous couvrent l’essentiel des phénomènes du tableau
 
 ### 6.12 Pistes écartées ou à conditions
 
+Ces pistes sont proposées à l’écart par les rédacteurs ; la décision revient au porteur du projet.
+
 | Piste | Raison (lecture des rédacteurs) |
 |---|---|
 | **Pseudo-sentiment** comme catégorie | Désaccord net entre approches [ROSENBERG-2015, p. 41-43 ; JOHNSON-2008, p. 132 et 139 ; WILDE-2013] ; aucune étude ne valide la catégorie (fiche `cnv`). Le problème réel, le blâme ou l’intention prêtée, est couvert par les catégories 4 et 5. La règle d’annotation reste à écrire, comme le note l’audit dans [reprise.md](../reprise.md). |
@@ -508,20 +510,20 @@ Lecture des rédacteurs : si l’accord mesuré est faible, les dix catégories 
 
 | Catégorie resserrée | Regroupe | Niveau |
 |---|---|---|
-| Attaque de la personne | 1 et 2 | B |
+| Attaque de la personne | 1 et 2 | B fragile pour le jugement, C pour le mépris |
 | Généralisation et certitude | 3 et 4 | C |
 | Reproche | 5 | B, fragile |
 | Pression | 6 et 7 | C pour la menace, B fragile pour l’injonction |
 | Écoute manquée | 8 | C |
 | Indirect | 9 | B pour le malentendu |
 
-La catégorie 10 resterait hors du rouge, quelle que soit la version.
+Dans les deux versions, les rédacteurs proposent de laisser la catégorie 10 hors du rouge ; ce point reste à décider (section 6.11 et question 1 de la section 8).
 
 ### 6.14 Récapitulatif
 
-| N° | Catégorie | Niveau | Repérable dans la phrase | Colore en rouge |
+| N° | Catégorie | Niveau | Repérable dans la phrase | Colorerait en rouge (proposition) |
 |---|---|---|---|---|
-| 1 | Jugement sur la personne | B | Oui | Oui |
+| 1 | Jugement sur la personne | B, fragile | Oui | Oui |
 | 2 | Mépris et condescendance | C | Souvent | Oui |
 | 3 | Généralisation | C | Oui, lexical | Oui |
 | 4 | Interprétation présentée comme une certitude | C | Souvent | Oui |
@@ -534,7 +536,7 @@ La catégorie 10 resterait hors du rouge, quelle que soit la version.
 
 ## 7. Confrontation avec les étiquettes historiques
 
-**Avertissement.** Les rédacteurs ne connaissent que les noms des colonnes et leurs effectifs, d’après les agrégats du corpus historique tenus dans des notes de travail non publiées. L’audit de [reprise.md](../reprise.md) en donne une partie. Le sens attribué ci-dessous à chaque étiquette est déduit de son nom : c’est une lecture des rédacteurs, à vérifier dans le guide d’annotation historique. Plusieurs noms sont ambigus.
+**Avertissement.** Les rédacteurs ne connaissent que les noms des colonnes et leurs effectifs, d’après les agrégats publiés dans [reprise.md](../reprise.md), section « Étiquettes historiques ». Le sens attribué ci-dessous à chaque étiquette est déduit de son nom : c’est une lecture des rédacteurs, à vérifier dans le guide d’annotation historique. Plusieurs noms sont ambigus.
 
 ### 7.1 Étiquettes `tip_*`
 
@@ -583,10 +585,10 @@ Lecture des rédacteurs : la réutilisation des étiquettes historiques demande 
 
 ## 8. Questions pour le porteur du projet
 
-Classées par importance, de la décision qui conditionne les autres à celles qui peuvent attendre.
+Classées par importance, de la décision qui conditionne les autres à celles qui peuvent attendre. Les questions ouvertes propres à chaque catégorie (section 6) n’y sont pas toutes reprises ; elles peuvent se trancher lors de la rédaction du guide d’annotation.
 
 1. **Que mesure le score ?** Le risque qu’un lecteur reçoive la phrase comme une attaque ou une pression (proposition de la section 5.6), une dureté absolue, ou aussi le risque que le message échoue ? La réponse décide du sort de la catégorie 10 et de la place de l’ironie.
-2. **Comment protéger la fermeté ?** Accepter le principe que maintenir une demande, refuser ou rappeler un droit ne colore jamais une phrase, et le traduire dans le guide d’annotation et dans des paires d’exemples tests (section 5.4) ?
+2. **Comment protéger la fermeté ?** Accepter le principe que maintenir une demande, refuser ou rappeler un droit ne suffit jamais à colorer une phrase, et le traduire dans le guide d’annotation et dans des paires d’exemples tests (section 5.4) ?
 3. **Quelle échelle ?** Garder 0 à 5 inversé, passer à trois niveaux avec une classe incertaine, ou réannoter pour obtenir une part de lecteurs gênés (section 5.3) ? Que faire des 112 lignes notées 3 ?
 4. **Combien de catégories ?** Partir des dix candidates et fusionner après mesure de l’accord, ou partir de la version à six (section 6.13) ? Quel seuil d’accord exiger avant d’adopter une catégorie, et sur combien d’exemples inventés ?
 5. **Quel seuil d’abstention ?** Viser une précision élevée pour la couleur et un second seuil pour afficher une catégorie (section 5.5) ? Accepter de manquer des phrases que l’auteur croit neutres ?
