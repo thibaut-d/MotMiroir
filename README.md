@@ -10,12 +10,12 @@ MotMiroir aide à écrire en français dans des situations potentiellement diffi
 
 ### Deux IA, deux niveaux d’aide
 
-1. **Relire en local, sans compte ni clé.** Une petite IA embarquée dans le navigateur attribue un score à chaque phrase. Les phrases potentiellement problématiques sont colorées en nuances de rouge selon ce score. En cliquant sur une phrase, l’auteur voit la ou les catégories de problème repérées par un classifieur et un conseil générique pour chacune. Le brouillon reste sur l’appareil.
+1. **Relire en local, sans compte ni clé.** Une petite IA embarquée dans le navigateur attribue un score à chaque phrase. Les phrases potentiellement problématiques sont colorées en nuances de rouge selon ce score. En cliquant sur une phrase, l’auteur voit le ou les critères repérés, par exemple une généralisation ou une menace, et un conseil générique pour chacun. Le brouillon reste sur l’appareil.
 2. **Aller plus loin avec un LLM.** L’auteur peut activer le grand modèle de langage de son choix, chez OpenAI, Gemini, Mistral ou Anthropic, et voir ce qu’il apporte de plus que l’IA locale. Il utilise sa propre clé API, qui va directement au fournisseur sans passer par le serveur de MotMiroir. Pour la démonstration, le projet finance aussi quelques appels, limités par utilisateur et par mois ainsi que par un budget mensuel global. Chaque envoi est confirmé par l’auteur.
 
 MotMiroir n’est pas une application de communication non violente (CNV). Le projet historique en partait. La refonte s’appuie sur plusieurs approches de la communication interpersonnelle et des compétences psychosociales, et remet en question le cadre initial là où les connaissances le justifient.
 
-**État du projet** — Refonte du projet historique, reprise des archives et conception. Ces parcours décrivent la cible. L’application Web, les catégories de problèmes et leurs conseils restent à définir et à développer. L’utilité des remarques, la consommation d’énergie et l’apport du LLM restent à mesurer.
+**État du projet** — Refonte du projet historique, reprise des archives et conception. Ces parcours décrivent la cible. La [taxonomie des critères](docs/taxonomie.md) est en cours de définition ; l’application Web, la base d’apprentissage collaborative et les conseils restent à développer. L’utilité des remarques, la consommation d’énergie et l’apport du LLM restent à mesurer.
 
 ## À explorer
 

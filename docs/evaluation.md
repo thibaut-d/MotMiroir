@@ -24,7 +24,7 @@ Régler les seuils sur validation à un taux de fausses alertes comparable. Mesu
 
 ## 3. Quels conseils conserver ?
 
-Comparer d’abord le régresseur seul, le classifieur seul et leur combinaison sur les mêmes phrases, avec le même répertoire de catégories et de conseils et à taux de fausses alertes comparable. Mesurer la part des passages pertinents qui reçoivent une catégorie juste et un conseil jugé utile par les lecteurs. Compter aussi les interventions inutiles et les occasions manquées. Cette comparaison doit permettre de juger l’aide locale indépendamment du recours à un service externe.
+Comparer d’abord un score appris directement, un score composite calculé à partir des critères et leur combinaison sur les mêmes phrases, avec le même répertoire de catégories et de conseils et à taux de fausses alertes comparable. Mesurer la part des passages pertinents qui reçoivent une catégorie juste et un conseil jugé utile par les lecteurs. Compter aussi les interventions inutiles et les occasions manquées. Cette comparaison doit permettre de juger l’aide locale indépendamment du recours à un service externe.
 
 Sur des passages fictifs fixes, comparer le résultat local, catégories et conseils, et les réponses de deux LLM avec le même contexte et la même limite de sortie. Conserver aussi une option « aucun conseil ». Masquer la provenance, randomiser l’ordre et autoriser les égalités. Faire noter l’utilité, la fidélité à l’intention, la présence de jugement, les intentions inventées et les réécritures imposées. Mesurer le taux de préférence et le coût par conseil utile, avec numérateurs et dénominateurs. Signaler les cas où aucun conseil ne convient.
 
