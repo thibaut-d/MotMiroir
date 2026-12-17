@@ -31,7 +31,7 @@ python outils/verifier_connaissances.py
 
 | Famille | Fiche | Statut |
 |---|---|---|
-| CNV et approches proches | `cnv` | à rédiger |
+| CNV et approches proches | `cnv` | rédigée |
 | | `message-je-gordon` | à rédiger |
 | | `approche-centree-personne` | à rédiger |
 | | `gottman` | à rédiger |
