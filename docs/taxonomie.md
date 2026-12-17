@@ -28,7 +28,7 @@ Décisions du porteur sur les questions ouvertes, le 17 décembre 2026 :
 13. **Sous-affirmation (famille G) : une autre couleur.** Elle est soulignée dans une teinte distincte du rouge et reste hors du score rouge, qui garde un seul sens : le risque de blesser ou de braquer.
 14. **Pas de double comptage à neutraliser.** Phrases et message sont deux niveaux séparés : on annote les deux, et rien ne se cumule dans un même chiffre.
 15. **Plancher pour tout critère.** Dès qu'un critère est présent, la phrase reste soulignée : les atouts éclaircissent la teinte, ils ne la font jamais disparaître.
-16. **Pas de contexte en V1.** Le modèle juge la phrase pour un lecteur ordinaire, sans connaître la relation. Les critères sensibles au contexte (I1, A4, D5) gardent une pondération prudente et leur conseil le signale. Le champ `contexte` des annotations est conservé pour plus tard.
+16. **Trois registres, plus « non précisé ».** L'utilisateur peut indiquer, sans obligation, le registre de son message : **proche** (couple, famille, amis), **professionnel** (collègues, hiérarchie, clients, associations) ou **formel** (administration, entreprise, bailleur, inconnu). Par défaut, « non précisé » juge pour un lecteur ordinaire. Le modèle local reçoit le registre en entrée. Le rapport de force (écrire à quelqu'un qui a du pouvoir sur soi) est un autre axe, renvoyé à plus tard.
 17. **Disproportion (I4) apprise des annotations.** Pas de seuil fixe : le modèle apprend I4 à partir des annotations, en s'aidant des indices de la fiche. On vérifie qu'il ne signale ni les recours longs mais justifiés, ni les messages chaleureux.
 18. **Cas difficiles dans le test gelé.** Les cas difficiles et les paires de fermeté forment le noyau d'un sous-ensemble du test gelé, élargi ensuite à une centaine de variantes écrites et annotées par des personnes. Ils restent dans ce guide pour le LLM annotateur, mais aucune variante n'en est générée pour l'entraînement.
 19. **« J'ai l'impression que… » : selon le contenu.** La formule ne déclenche rien en soi. On annote ce qui suit comme si c'était affirmé, puis on baisse la gravité d'un niveau, sans descendre sous 1 (règle 17).
@@ -88,11 +88,12 @@ Une annotation de phrase contient les champs suivants. Les noms de champs sont i
 }
 ```
 
-Une annotation de message contient le contexte, les indicateurs de la famille I et la liste des annotations de phrases :
+Une annotation de message contient le registre, les indicateurs de la famille I et la liste des annotations de phrases :
 
 ```json
 {
-  "contexte": "couple",
+  "registre": "proche",
+  "relation": "couple",
   "indicateurs": [{"code": "I2", "gravite": 1}],
   "incertain": [],
   "phrases": ["…"]
@@ -103,7 +104,24 @@ Une annotation de message contient le contexte, les indicateurs de la famille I 
 - `incertain` liste les codes dont la présence est douteuse (règle 8). Ils ne sont pas annotés dans `criteres`.
 - `propos_rapporte` vaut `true` quand toute la phrase, ou sa partie problématique, est un propos rapporté (règle 4).
 - `commentaire` est libre et facultatif. Il est utile pour la relecture humaine, surtout pour justifier une gravité 3 ou un cas limite.
-- `contexte` prend l'une des valeurs `couple`, `famille`, `travail`, `voisinage`, `administration`, `amis`, ou `inconnu`. Il se déduit du message (vouvoiement, objet, formules) ou est fourni avec l'exemple. Il n'est jamais deviné au-delà de ce que le texte montre.
+- `registre` prend l'une des valeurs `proche`, `professionnel`, `formel` ou `non_precise` (décision 16). C'est celui que l'auteur aurait choisi ; il est fourni avec l'exemple.
+- `relation` précise la relation (`couple`, `famille`, `amis`, `travail`, `voisinage`, `administration`, `inconnu`). Elle sert à équilibrer les exemples et à préparer une spécialisation future ; le modèle V1 ne l'utilise pas.
+- Le voisinage se range en `formel` quand il y a un différend ou peu de liens, en `proche` quand les voisins sont amis.
+
+### Annotation par registre
+
+Chaque phrase est d'abord annotée en `non_precise`, pour un lecteur ordinaire. Le LLM vérifie ensuite si un critère sensible au registre change de gravité dans chacun des trois registres, et n'enregistre une annotation supplémentaire que si c'est le cas. Les critères sensibles au registre sont :
+
+| Critère | Proche | Professionnel | Formel |
+|---|---|---|---|
+| I1 Sécheresse | pèse plus : un « Ok. » froid se remarque | brièveté normale sur un sujet courant | sécheresse normale ; l'absence de formules pèse peu |
+| A4 Condescendance | pèse comme ailleurs | pèse plus, surtout envers un pair | pèse plus envers un agent ou un client |
+| D5 Conseil non sollicité | souvent toléré | pèse plus | pèse plus |
+| F1 Ironie | peut être complice entre proches | pèse plus | pèse plus |
+| D1 Menace et conséquence | une démarche annoncée est rare et pèse lourd | une démarche hiérarchique annoncée peut être légitime | une démarche prévue par une procédure est légitime |
+| I3 Tiers en copie | pèse lourd | enjeu réel, à juger selon le tiers | copie d'un service compétent souvent normale |
+
+Les autres critères (jugement sur la personne, insulte, généralisation, reproche…) gardent la même gravité dans tous les registres.
 
 ### Règles générales d'annotation
 
@@ -1425,7 +1443,7 @@ La famille I regroupe les défauts qui ne se voient que sur le message entier : 
 
 **Ce qui la distingue des familles de phrase.** Une phrase garde ses propres critères : une menace de publication s'annote D1 dans la phrase et I3 au niveau du message ; une phrase qui revient sur un grief ancien peut porter C1 et contribuer à I2. L'agrégation devra éviter de compter deux fois la même chose (voir les questions nouvelles en fin de document). I ne juge pas la structure du message : l'absence de besoin, de sentiment ou de demande n'est pas un indicateur (décision 7).
 
-**Contexte attendu.** Les indicateurs I1 et I4 dépendent de ce que le contexte attend. On le déduit du message : vouvoiement, objet, destinataire institutionnel, premier contact, ou au contraire échange suivi entre proches. Un texto entre conjoints n'attend ni formule d'ouverture ni de clôture. Un courrier à une administration, un premier message à un voisin ou un message à un collègue sur un désaccord en attendent une.
+**Contexte attendu.** Les indicateurs I1 et I4 dépendent de ce que le contexte attend. On part du registre (décision 16) ; en `non_precise`, on le déduit du message : vouvoiement, objet, destinataire institutionnel, premier contact, ou au contraire échange suivi entre proches. Un texto entre conjoints n'attend ni formule d'ouverture ni de clôture. Un courrier à une administration, un premier message à un voisin ou un message à un collègue sur un désaccord en attendent une.
 
 #### I1 — Sécheresse
 
