@@ -4,7 +4,7 @@
 
 ## En bref
 
-*Difficult Conversations: How to Discuss What Matters Most* (1999) est l’œuvre de Douglas Stone, Bruce Patton et Sheila Heen, du Harvard Negotiation Project, le laboratoire qui a produit *Getting to Yes* [STONE-1999 ; CRC-SD]. Une édition du dixième anniversaire est parue en 2010. Le livre vise toute conversation que l’on préférerait éviter : demander une augmentation, se plaindre du chien d’un voisin, parler d’une rupture, d’une faute ou d’une maladie dans la famille [CRC-SD]. Il n’est pas propre au travail. Son idée centrale : toute conversation difficile en contient trois, sur ce qui s’est passé, sur les émotions et sur l’identité de chacun. Il faut passer d’une conversation qui cherche à convaincre ou à juger à une « conversation d’apprentissage » [CRC-SD].
+*Difficult Conversations: How to Discuss What Matters Most* (1999) est l’œuvre de Douglas Stone, Bruce Patton et Sheila Heen, du Harvard Negotiation Project, le laboratoire qui a produit *Getting to Yes* [STONE-1999 ; CRC-SD]. Une édition du dixième anniversaire est parue en 2010. Le livre vise toute conversation que l’on préférerait éviter, comme demander une augmentation ou se plaindre à un voisin de son chien qui aboie [CRC-SD]. Il n’est donc pas propre au travail, même si le résumé consulté ne détaille pas les situations de couple ou de famille. Son idée centrale : toute conversation difficile en contient trois, sur ce qui s’est passé, sur les émotions et sur l’identité de chacun. Il faut passer d’une conversation qui cherche à convaincre ou à juger à une « conversation d’apprentissage » [CRC-SD].
 
 ## Modèle
 

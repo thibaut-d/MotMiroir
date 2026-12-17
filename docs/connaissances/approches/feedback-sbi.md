@@ -4,14 +4,14 @@
 
 ## En bref
 
-Le modèle SBI (*Situation-Behavior-Impact*, situation-comportement-impact) est un outil du Center for Creative Leadership (CCL), organisme américain de formation au leadership. Il a été diffusé notamment par le guide *Feedback That Works* (2000), dont Sloan R. Weitzel est l’auteure principale [WEITZEL-2000]. Il structure un retour sur le comportement d’une personne : la situation précise, le comportement observable, puis son impact. Une variante récente ajoute une question sur l’intention (SBII) [CCL-2025]. Le modèle est pensé pour le travail, du manager vers le collaborateur ou entre collègues. Cette fiche le confronte à la recherche sur le feedback, en particulier à la méta-analyse de Kluger et DeNisi (1996). Selon celle-ci, le feedback améliore la performance en moyenne, mais la dégrade dans plus d’un tiers des cas, notamment quand il détourne l’attention de la tâche vers la personne [KLUGER-1996].
+Le modèle SBI (*Situation-Behavior-Impact*, situation-comportement-impact) est un outil du Center for Creative Leadership (CCL), organisme américain de formation au leadership. Il a été diffusé notamment par le guide *Feedback That Works* (2000), rédigé par Sloan R. Weitzel [WEITZEL-2000]. Il structure un retour sur le comportement d’une personne : la situation précise, le comportement observable, puis son impact. Une variante récente ajoute une question sur l’intention (SBII) [CCL-2025]. Le modèle est pensé pour le travail, du manager vers le collaborateur ou entre collègues. Cette fiche le confronte à la recherche sur le feedback, en particulier à la méta-analyse de Kluger et DeNisi (1996). Selon celle-ci, le feedback améliore la performance en moyenne, mais la dégrade dans plus d’un tiers des cas, notamment quand il détourne l’attention de la tâche vers la personne [KLUGER-1996].
 
 ## Modèle
 
 **SBI** [CCL-2025] :
 1. **Situation** : situer le moment et le lieu précis, plutôt qu’une référence vague (« ce matin, à la réunion de 11 h »).
 2. **Comportement** : décrire seulement ce qui a été observé, sans opinion ni jugement. Au lieu de dire que quelqu’un est grossier, dire qu’il a interrompu une collègue pendant sa présentation.
-3. **Impact** : dire l’effet que ce comportement a eu sur soi, avec un mot d’émotion, positif pour un retour positif (fier, impressionné), négatif quand un comportement doit changer (inquiet, agacé).
+3. **Impact** : dire l’effet que ce comportement a eu sur soi, avec un mot d’émotion, positif pour un retour positif (fier, impressionné), négatif quand un comportement doit changer (préoccupé, inquiet).
 4. **Intention** (variante SBII) : demander à la personne ce qu’elle cherchait à faire, puis écouter. Le but est de faire apparaître l’écart entre intention et impact, et de transformer le retour en échange [CCL-2025].
 
 **Ce que le modèle écarte.** Les jugements et suppositions sur la personne (« paresseux », « s’en fiche », « pas un esprit d’équipe ») et le langage vague [CCL-2025]. Le CCL affirme que la méthode réduit l’anxiété de celui qui donne le retour et la défensive de celui qui le reçoit. Il ne publie pas les études qui le montreraient [CCL-2025].

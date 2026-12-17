@@ -17,7 +17,7 @@ Le Collaborative for Academic, Social, and Emotional Learning (CASEL) est une or
 
 **Contextes.** Le cadre de 2020 situe ces compétences dans des cercles : classes, écoles, familles et communautés. Il les relie à un objectif d’équité éducative [CASEL-2020].
 
-**Programmes.** Les programmes SEL sont des interventions scolaires, souvent menées par les enseignants. Durlak et ses collègues ont dégagé quatre pratiques recommandées, résumées par l’acronyme SAFE : activités séquencées, apprentissage actif, temps focalisé sur les compétences, objectifs explicites [DURLAK-2011]. Ces critères ont été repris par Santé publique France (voir la fiche `cps-sante-publique-france`). Parmi les programmes les plus étudiés figurent Second Step, Positive Action, PATHS, le Good Behavior Game, Incredible Years et RULER [CIPRIANO-2023].
+**Programmes.** Les programmes SEL sont des interventions scolaires, souvent menées par les enseignants. Durlak et ses collègues ont dégagé quatre pratiques recommandées, résumées par l’acronyme SAFE : activités séquencées, apprentissage actif, temps focalisé sur les compétences, objectifs explicites [DURLAK-2011]. Ces critères ont été repris par Santé publique France dans son référentiel de 2022 [SPF-2022, p. 25-26]. Parmi les programmes les plus étudiés figurent Second Step, Positive Action, PATHS, le Good Behavior Game, Incredible Years et RULER [CIPRIANO-2023].
 
 **Rapport aux autres cadres.** Le SEL est l’un des termes concurrents pour désigner les compétences psychosociales. On trouve aussi *life skills* dans la promotion de la santé, et « compétences socio-émotionnelles » chez les économistes et à l’OCDE [SPF-2022, p. 14]. L’OMS recommande depuis 2020 des interventions universelles de type SEL pour les adolescents [WHO-2020, recommandation A].
 
@@ -58,7 +58,12 @@ Aucune. Le CASEL ne classe ni les formulations ni les comportements par gravité
 
 ## Preuves disponibles
 
-**Niveau retenu : A**, pour les programmes SEL scolaires universels. Plusieurs méta-analyses d’essais contrôlés concordent sur des effets positifs, y compris sur les relations entre pairs et les comportements sociaux. Les effets sont faibles à modérés, mesurés surtout par questionnaire, et probablement surestimés par le biais de publication. Le niveau ne s’applique pas au cadre « CASEL 5 » comme découpage, qui n’a pas été validé en tant que tel.
+**Niveau retenu : A**, pour les programmes SEL scolaires universels. Le barème porte sur l’efficacité sur la communication ou les relations. Plusieurs méta-analyses d’études contrôlées concordent sur des effets positifs qui relèvent bien de ce critère, et pas seulement sur les résultats scolaires : relations entre pairs (g = 0,22), comportements prosociaux (g = 0,18) et comportements externalisés comme l’agression [CIPRIANO-2023] ; comportement social positif et problèmes de conduite [DURLAK-2011 ; ZHAO-2025]. Le niveau A est néanmoins fragile, pour quatre raisons :
+- les effets sont faibles ;
+- ils sont mesurés surtout par questionnaire, non par l’observation de la façon dont les élèves se parlent ;
+- ils sont probablement surestimés par le biais de publication, et plus faibles dans les essais randomisés que dans les études quasi expérimentales, du moins pour les résultats scolaires [ZHAO-2025] ;
+- ils portent sur des enfants et des adolescents en classe, pas sur des adultes qui écrivent un message.
+Le niveau ne s’applique pas au cadre « CASEL 5 » comme découpage, qui n’a pas été validé en tant que tel.
 
 - **Durlak et al., 2011.** Méta-analyse de 213 programmes universels, 270 034 élèves de la maternelle au lycée. Effets significatifs sur les compétences sociales et émotionnelles, les attitudes, les comportements et les résultats scolaires, soit un gain de 11 points de percentile [DURLAK-2011]. Tailles d’effet rapportées par une source secondaire : compétences g = 0,57 ; attitudes 0,23 ; comportement social positif 0,24 ; problèmes de conduite 0,22 ; détresse émotionnelle 0,24 ; résultats scolaires 0,27 [ZHAO-2025]. Les programmes respectant les pratiques SAFE et sans problème de mise en œuvre obtiennent de meilleurs résultats [DURLAK-2011].
 - **Taylor et al., 2017.** 82 interventions, 97 406 élèves, dont 38 interventions hors des États-Unis. Suivi de 6 mois à 18 ans après l’intervention. Les effets persistent sur les compétences, les attitudes et le bien-être, de façon semblable selon l’origine et le milieu social. Le gain de compétences à la fin de l’intervention est le meilleur prédicteur du bien-être ultérieur [TAYLOR-2017].

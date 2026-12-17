@@ -51,8 +51,8 @@ Ces travaux sont surtout descriptifs. Quelques recommandations découlent des r�
 
 - **Relire son message en adoptant le ton inverse.** Dans une expérience, lire à voix haute ses phrases sarcastiques sur un ton sérieux, et inversement, a fait disparaître l’excès de confiance des auteurs [KRUGER-2005]. Lecture des rédacteurs : le conseil d’écriture serait de relire sa phrase comme si elle était dite sur un ton froid ou agacé.
 - **Réserver le courriel au contenu, et se méfier de l’ironie et de l’humour.** Interrogé sur l’étude, Epley recommande de distinguer ce qui passe bien par courriel (surtout le contenu) de ce qui passe mal (surtout les émotions et le ton) [BIANCHI-2006 ; KRUGER-2005]. *Je préfère t’en parler de vive voix : peux-tu m’appeler demain ?*
-- **Former aussi à la réception.** Zorn recommande d’enseigner que les lecteurs ajoutent souvent de la négativité, de tenir compte du pouvoir et du climat de l’organisation, et de faire relire un message difficile par un collègue [ZORN-2021].
-- **Expliciter le ton et la relation par les mots.** Des courriels plus personnels et moins secs, avec formules d’ouverture et de clôture, réduisent les occasions de lecture hostile [ZORN-2021 ; ROMAIN-2016]. *Bonjour Claire, merci pour ton travail sur ce dossier. Pourrais-tu m’envoyer les chiffres d’ici jeudi ? Belle journée.*
+- **Former aussi à la réception.** Zorn juge insuffisants les conseils d’étiquette habituels, comme faire relire un message difficile par un collègue. Il recommande d’enseigner aussi que les lecteurs ajoutent souvent de la négativité, et de tenir compte du pouvoir et du climat de l’organisation [ZORN-2021].
+- **Expliciter le ton et la relation par les mots.** Les messages courts et impersonnels sont les plus exposés à une lecture hostile [ZORN-2021], et l’absence de formules de politesse fait monter la tension [ROMAIN-2016]. Lecture des rédacteurs : un courriel plus personnel, avec formules d’ouverture et de clôture, devrait réduire ce risque ; cela n’a pas été testé. *Bonjour Claire, merci pour ton travail sur ce dossier. Pourrais-tu m’envoyer les chiffres d’ici jeudi ? Belle journée.*
 - **Utiliser les émoticônes comme adoucisseurs, avec prudence.** Elles adoucissent une requête ou une correction dans des courriels professionnels réels [SKOVHOLT-2014]. Un emoji négatif rend une plainte écrite plus douce et plus polie [RUYTENBEEK-2022]. Un emoji incongruent nuit à la clarté [HAND-2022]. Les émoticônes elles-mêmes sont souvent ambiguës, et leur autorisation n’a pas réduit l’excès de confiance des auteurs dans une expérience complémentaire [KRUGER-2005].
 - **Exprimer aussi le point de vue de l’autre.** Dans des messages d’ouverture écrits en situation de conflit, exprimer la perspective du destinataire réduit autant la défensive attendue que la formulation en « je » [ROGERS-2018].
 
@@ -73,7 +73,7 @@ Lecture des rédacteurs : pour un régresseur qui ne voit que la phrase, les fac
 ## Limites et critiques
 
 - **Études de laboratoire avec des étudiants.** Les expériences de Kruger et ses collègues portent sur des étudiants américains, des phrases imposées ou des sujets anodins, et l’ironie plutôt que le conflit. Les auteurs reconnaissent que leurs conditions diffèrent de la vie courante. Elles interdisaient notamment les émoticônes, même si une étude complémentaire suggère que cela ne change pas le résultat [KRUGER-2005].
-- **Biais de négativité : théorie et données partielles.** L’article de Byron est théorique ; ses propositions sur les modérateurs sont des prédictions [BYRON-2008]. L’étude de Sillars et Zorn porte sur des courriels déjà choisis par les participants parce qu’ils avaient suscité une émotion négative. Elle ne dit pas si tous les courriels sont lus plus négativement [SILLARS-2021 ; ZORN-2021].
+- **Biais de négativité : théorie et données partielles.** L’article de Byron est théorique ; ses propositions sur les modérateurs sont des prédictions [BYRON-2008]. L’étude de Sillars et Zorn porte sur des courriels déjà choisis par les participants parce qu’ils avaient suscité une émotion négative. Elle ne dit pas si tous les courriels sont lus plus négativement [SILLARS-2021 ; ZORN-2021]. Elle trouve aussi que la lecture des destinataires n’est que faiblement liée aux traits du message, y compris le langage négatif et le *flaming* [SILLARS-2021]. Les traits visibles dans le texte n’expliquent donc qu’une petite part de la lecture hostile.
 - **La thèse des indices manquants est contestée.** Walther reproche aux premières expériences d’ignorer le temps et le développement de la relation. Il montre que des groupes en ligne atteignent, sur plusieurs semaines, des niveaux relationnels proches de ceux du face-à-face [WALTHER-1992a ; WALTHER-1992b]. Les expériences de Siegel et ses collègues portaient sur des groupes réunis pour une tâche de décision [SIEGEL-1986].
 - **Le *flaming* est mal défini.** Faute de définition opérationnelle partagée, les études ne mesurent pas toutes la même chose [OSULLIVAN-2003].
 - **Désinhibition : surtout un cadre conceptuel.** Les six facteurs de Suler sont proposés, non mesurés dans l’article [SULER-2004]. L’expérience de Lapidot-Lefler et Barak en teste trois et trouve que l’absence de contact visuel compte le plus [LAPIDOT-LEFLER-2012].
@@ -123,7 +123,7 @@ L’asynchronie décrite par Suler suggère aussi un conseil de délai avant l�
 **Ce qui ne s’applique pas à un message écrit.** Rien : c’est la fiche de l’écrit. En revanche, les résultats sur les SMS (point final) ne valent pas forcément pour un courriel ou une lettre administrative. Le support devrait être connu avant de conseiller sur la ponctuation.
 
 **Accords et désaccords avec d’autres approches.**
-- **Palo Alto.** L’axiome sur la communication analogique prévoit que l’écrit perd ce qui porte la relation. Les études de Kruger et de Walther et D’Addario le confirment pour le ton, mais Walther montre que la relation se reconstruit dans le temps par le texte (voir `palo-alto`).
+- **Palo Alto.** Selon la lecture courante de l’axiome sur la communication analogique, l’écrit perd ce qui porte la relation. Les études de Kruger et de Walther et D’Addario le confirment pour le ton, mais Walther montre que la relation se reconstruit dans le temps par le texte (voir `palo-alto`).
 - **Politesse et face.** Les études sur les emojis et sur les courriels universitaires utilisent la notion d’adoucisseur. Elles montrent qu’à l’écrit, emojis et formules de politesse jouent le rôle que tiennent l’intonation et les gestes à l’oral (voir `politesse-face`).
 - **CNV et message-je.** Le seul test écrit de la formulation en « je » trouve un effet favorable [ROGERS-2018], mais l’expression de la perspective de l’autre a un effet aussi fort. Ce second levier est moins central dans la CNV, du côté de l’expression (voir `cnv`). Le biais de lecture négative suggère aussi qu’un sentiment exprimé par écrit peut être lu comme un reproche.
 
@@ -152,7 +152,7 @@ L’asynchronie décrite par Suler suggère aussi un conseil de délai avant l�
 - WALTHER-1992a : résumé ou notice seulement
 - WALTHER-1992b : résumé ou notice seulement
 - WALTHER-2001 : résumé ou notice seulement
-- ZORN-2021 : partiellement lu (consulté par extraits)
+- ZORN-2021 : lu en entier
 
 ## À vérifier dans l’ouvrage
 

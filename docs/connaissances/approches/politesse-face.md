@@ -8,7 +8,7 @@ La théorie de la politesse linguistique part de la notion de « face » du soci
 
 ## Modèle
 
-**Face et figuration (Goffman).** Dans l’essai *On Face-Work*, repris dans *Interaction Ritual* (1967), la face est la valeur sociale positive qu’une personne revendique à travers la ligne de conduite que les autres lui prêtent. Le travail de figuration (*face-work*) désigne ce que chacun fait pour que personne, soi compris, ne perde la face : éviter les situations menaçantes, réparer après un incident. Goffman décrit une interaction ordinaire qu’il appelle « ordre de l’interaction » [GOFFMAN-1967]. Cet essai n’a été consulté que par sa notice.
+**Face et figuration (Goffman).** Dans l’essai *On Face-Work*, repris dans *Interaction Ritual* (1967), la face est la valeur sociale positive qu’une personne revendique à travers la ligne de conduite que les autres lui prêtent. Le travail de figuration (*face-work*) désigne ce que chacun fait pour que personne, soi compris, ne perde la face : éviter les situations menaçantes, réparer après un incident [GOFFMAN-1967]. Cet essai n’a été consulté que par sa notice.
 
 **Deux faces (Brown et Levinson).** Brown et Levinson distinguent [BROWN-1987 ; KERBRAT-ORECCHIONI-2010, p. 3-4] :
 - la **face négative** : le désir de ne pas être entravé, de garder son territoire et sa liberté d’action ;
@@ -85,7 +85,7 @@ Lecture des rédacteurs : ces facteurs suggèrent une échelle à plusieurs dime
 **Niveau retenu : sans objet.** La théorie de la politesse est un modèle descriptif de la langue en usage. Elle ne propose pas d’intervention dont on pourrait mesurer l’efficacité sur la communication ou les relations. Plusieurs de ses prédictions ont en revanche été testées.
 
 - **Facteurs du poids du FTA.** Étude par scénarios auprès de participants américains et coréens : la distance, le pouvoir et l’imposition contribuent significativement à la politesse des requêtes produites ; interactions entre facteurs ; différences de pondération selon la culture et le genre [HOLTGRAVES-1992]. Les effectifs n’ont pas été consultés.
-- **Détection automatique de la politesse.** Danescu-Niculescu-Mizil et ses collègues annotent un corpus de requêtes (Wikipédia, Stack Exchange) et construisent un classifieur à partir de traits inspirés de la théorie : indirection, déférence, impersonnalisation, modalité. Le classifieur approche la performance humaine et fonctionne d’un domaine à l’autre. Ils observent que les éditeurs polis ont plus de chances d’être élus, mais deviennent moins polis une fois promus [DANESCU-NICULESCU-MIZIL-2013]. Cette étude, en anglais, relève aussi de la fiche `taxonomies-tal`.
+- **Détection automatique de la politesse.** Danescu-Niculescu-Mizil et ses collègues annotent un corpus de requêtes (Wikipédia, Stack Exchange) et construisent un classifieur à partir de traits inspirés de la théorie : indirection, déférence, impersonnalisation, modalité. Le classifieur approche la performance humaine dans le domaine d’entraînement (83,8 % contre 86,7 % sur Wikipédia) et se transpose à l’autre domaine avec une perte nette [DANESCU-NICULESCU-MIZIL-2013, p. 255]. Ils observent que les éditeurs polis ont plus de chances d’être élus, mais deviennent moins polis une fois promus [DANESCU-NICULESCU-MIZIL-2013]. Cette étude, en anglais, relève aussi de la fiche `taxonomies-tal`.
 - **Plaintes écrites en français.** Deux expériences sur des plaintes inspirées de tweets authentiques en français : le nombre et le type de composantes explicitées modifient la force, l’insatisfaction, l’impolitesse et le caractère offensant perçus. Un emoji négatif rend la plainte plus douce et plus polie [RUYTENBEEK-2022]. C’est l’étude la plus proche de MotMiroir trouvée pour cette fiche : français, écrit, réception mesurée. Les effectifs n’ont pas été consultés.
 - **Courriels universitaires en français.** Analyse qualitative d’un fil de courriels en copie dans un département universitaire. L’absence de formules de politesse, les directives impersonnelles et les termes dépréciatifs font monter la tension ; la copie à des témoins accroît la menace pour la face [ROMAIN-2016]. C’est une étude de cas, sans mesure de réception.
 - **Études sur des formulations précises.** Aucune étude retrouvée ne mesure, en français, l’effet d’un adoucisseur précis (conditionnel, minimisateur, désarmeur) sur la réception d’une critique écrite. Les travaux de Kerbrat-Orecchioni sont des analyses de corpus, sans mesure de perception.
@@ -118,7 +118,7 @@ Cette section est une interprétation des rédacteurs, distincte de ce que disen
 - BROWN-1987 : résumé ou notice seulement
 - CULPEPER-1996 : résumé ou notice seulement
 - CULPEPER-2003 : résumé ou notice seulement
-- DANESCU-NICULESCU-MIZIL-2013 : résumé ou notice seulement
+- DANESCU-NICULESCU-MIZIL-2013 : partiellement lu (sections 1 à 4 et résultats de la section 5)
 - GOFFMAN-1967 : résumé ou notice seulement
 - HOLTGRAVES-1992 : résumé ou notice seulement
 - KERBRAT-ORECCHIONI-1992 : cité de seconde main par KERBRAT-ORECCHIONI-2010

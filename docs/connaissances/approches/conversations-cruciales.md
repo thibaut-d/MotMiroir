@@ -4,7 +4,7 @@
 
 ## En bref
 
-*Crucial Conversations: Tools for Talking When Stakes Are High* a été publié en 2002 par Kerry Patterson, Joseph Grenny, Ron McMillan et Al Switzler, fondateurs de l’entreprise de formation VitalSmarts, devenue Crucial Learning. La 3e édition (2022) ajoute Emily Gregory et place Joseph Grenny en tête [GRENNY-2022 ; KOLB-2026]. Une conversation cruciale réunit trois éléments : des enjeux élevés, des opinions divergentes et des émotions fortes [KOLB-2026]. Le livre et la formation visent surtout le travail et les organisations, notamment le soin et la sécurité des patients. Les auteurs revendiquent aussi des usages familiaux et conjugaux. L’idée centrale : quand la sécurité de l’échange se perd, chacun se réfugie dans le silence ou la violence verbale ; il faut alors restaurer la sécurité pour que le sens circule à nouveau.
+*Crucial Conversations: Tools for Talking When Stakes Are High* a été publié en 2002 par Kerry Patterson, Joseph Grenny, Ron McMillan et Al Switzler, fondateurs de l’entreprise de formation VitalSmarts, devenue Crucial Learning. La 3e édition (2022) ajoute Emily Gregory et place Joseph Grenny en tête [GRENNY-2022 ; KOLB-2026]. Une conversation cruciale réunit trois éléments : des enjeux élevés, des opinions divergentes et des émotions fortes [KOLB-2026]. Le livre et la formation visent surtout le travail et les organisations, notamment le soin et la sécurité des patients. Le résumé consulté parle de relations en général, mais ses exemples viennent du travail et du bénévolat [KOLB-2026] ; la place faite au couple et à la famille dans l’ouvrage reste à vérifier. L’idée centrale : quand la sécurité de l’échange se perd, chacun se réfugie dans le silence ou la violence verbale ; il faut alors restaurer la sécurité pour que le sens circule à nouveau.
 
 ## Modèle
 
@@ -13,7 +13,7 @@
 **Silence et violence.** Quand on ne se sent plus en sécurité, on réagit par la fuite ou le combat [KOLB-2026 ; PAHL-2022] :
 - le **silence** : éviter le sujet, retenir son avis, masquer ce que l’on pense (ironie, édulcoration) ;
 - la **violence** verbale : contrôler, étiqueter, attaquer, rabaisser, hausser le ton pour imposer son point de vue.
-Le délai entre l’apparition d’un problème et son traitement honnête est présenté comme un indicateur de santé d’une équipe ou d’une relation [KOLB-2026].
+Le délai entre l’apparition d’un problème et son traitement honnête (*lag time*) compte aussi : plus on attend, plus la situation s’envenime [KOLB-2026].
 
 **La sécurité.** Elle repose sur deux conditions [PAHL-2022 ; KOLB-2026] :
 - le **but commun** : l’autre croit que l’on se soucie de ses intérêts, pas seulement des siens ;
@@ -84,7 +84,7 @@ Lecture des rédacteurs, à confirmer : on pourrait distinguer deux axes plutôt
 - **Conflit d’intérêts.** Les auteurs vendent la formation qu’ils évaluent. Aucune évaluation indépendante contrôlée n’a été retrouvée.
 - **Le mode tentatif peut desservir.** Le modèle conseille de parler sur un mode tentatif [KOLB-2026]. Le résumé consulté ne dit pas jusqu’où atténuer. La recherche sur le langage « sans pouvoir » (hésitations, atténuations) n’a pas pu être consultée pour cette fiche. Le risque qu’un message trop prudent paraisse faible reste donc une question ouverte, non une conclusion.
 - **Inégalités de réception.** L’entreprise a elle-même publié une enquête selon laquelle une parole affirmée provoque un rejet social plus fort quand elle vient d’une femme [CRUCIAL-LEARNING-SD]. Le modèle conseille la même démarche à tous, sans tenir compte de cette inégalité.
-- **Pensé pour l’organisation.** Les exemples et les études portent surtout sur le travail, en particulier sur le soin. La transposition au couple, à la famille ou au voisinage est revendiquée, mais elle n’a pas été évaluée.
+- **Pensé pour l’organisation.** Les exemples et les études portent surtout sur le travail, en particulier sur le soin. La transposition au couple, à la famille, au voisinage ou aux échanges avec une administration n’a pas été évaluée. Les exemples de cette fiche qui portent sur ces situations sont des transpositions des rédacteurs.
 - **Pensé pour un dialogue.** Observer les signes de perte de sécurité, contraster au bon moment et encourager les tests supposent un échange en direct.
 
 ## Preuves disponibles

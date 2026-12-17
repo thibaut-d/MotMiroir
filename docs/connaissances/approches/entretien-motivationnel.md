@@ -1,6 +1,6 @@
 # Entretien motivationnel (Miller et Rollnick)
 
-> Fiche du corpus de connaissances MotMiroir · rédigée le 2026-12-17 · niveau de preuve : A
+> Fiche du corpus de connaissances MotMiroir · rédigée le 2026-12-17 · niveau de preuve : B
 
 ## En bref
 
@@ -61,7 +61,7 @@ L’entretien motivationnel juge les propos de l’*aidant*, pas ceux du client.
 
 L’approche propose une gradation mesurée, mais elle porte sur l’aidant. Le MITI 4 note sur une échelle de 1 à 5 quatre dimensions globales : susciter le discours-changement, atténuer le discours-maintien, partenariat, empathie. Il compte aussi la fréquence des comportements conformes et non conformes [MOYERS-2016].
 
-Côté effets, les méta-analyses de processus indiquent un ordre. Les comportements non conformes (confrontation, persuasion sans permission) sont associés à plus de discours-maintien [MAGILL-2014 ; MAGILL-2018]. Le discours-maintien est associé à de moins bons résultats [MAGILL-2014 ; MAGILL-2018]. Dans un essai cité par Miller et Rose, le style confrontant produit environ deux fois moins de discours-changement et deux fois plus de résistance que le style motivationnel. La résistance prédit la consommation d’alcool jusqu’à deux ans [MILLER-2009].
+Côté effets, les méta-analyses de processus indiquent un ordre. Les comportements non conformes (confrontation, persuasion sans permission) sont associés à plus de discours-maintien [MAGILL-2014 ; MAGILL-2018]. Le discours-maintien est associé à de moins bons résultats [MAGILL-2014 ; MAGILL-2018]. Dans un essai cité par Miller et Rose, le style confrontant produit environ deux fois moins de discours-changement et deux fois plus de résistance que le style motivationnel. La résistance prédit la consommation d’alcool jusqu’à deux ans [MILLER-2009]. Un autre essai randomisé, auprès de 42 buveurs à problème, montre que le style directif et confrontant suscite plus de résistance que le style centré sur le client ; plus le thérapeute confronte, plus le client boit à un an [MILLER-1993].
 
 Lecture des rédacteurs, à confirmer : transposée à un message, la gradation irait de la question ouverte et du reflet, puis à l’information donnée avec permission, au conseil non sollicité, enfin à la confrontation (blâme, honte, mise en garde). Cette lecture suppose que la réponse d’un destinataire ordinaire ressemble à celle d’un client en consultation, ce qui n’a pas été testé.
 
@@ -76,8 +76,9 @@ Lecture des rédacteurs, à confirmer : transposée à un message, la gradation 
 
 ## Preuves disponibles
 
-**Niveau retenu : A.** Plusieurs méta-analyses d’essais contrôlés trouvent des effets sur le changement de comportement, et des méta-analyses de processus relient le langage de l’aidant à celui du client. Deux réserves : les effets sont petits et la qualité souvent faible [FROST-2018], et ils portent sur le changement de comportements de santé, non sur les relations entre proches ou collègues.
+**Niveau retenu : B.** Le barème porte sur l’efficacité sur la communication ou les relations. Les méta-analyses d’essais contrôlés, nombreuses, mesurent le changement de comportements de santé (alcool, drogues, activité physique), pas la communication ni la relation : elles justifieraient le niveau A pour ce critère-là seulement, avec des effets petits et une qualité souvent faible [HETTEMA-2005 ; FROST-2018]. Sur la communication elle-même, la meilleure preuve est plus mince. Au moins un essai randomisé compare deux styles d’aidant et mesure la réaction verbale du client : la confrontation suscite plus de résistance [MILLER-1993]. Les méta-analyses de processus relient le langage de l’aidant à celui du client, mais elles reposent sur des corrélations observées au sein des séances, non sur une répartition aléatoire des formulations [MAGILL-2014 ; MAGILL-2018]. Une première version de la fiche retenait A ; la relecture l’a abaissé à B pour cette raison.
 
+- **Essai randomisé sur le style de l’aidant, 1993.** 42 buveurs à problème répartis entre un bilan motivationnel avec conseil directif et confrontant, le même bilan avec conseil centré sur le client, et une liste d’attente. Les deux styles réduisent autant la consommation, mais le style confrontant suscite significativement plus de résistance, qui prédit de moins bons résultats à un an [MILLER-1993]. Lu dans le résumé seulement ; petit effectif.
 - **Méta-analyse, 2005.** 72 essais cliniques sur divers problèmes. Effet moyen entre groupes de 0,77 à court terme, ramené à 0,30 au suivi jusqu’à un an [HETTEMA-2005].
 - **Revue de revues, 2018.** 104 revues, dont 39 méta-analyses. Des effets bénéfiques petits, de qualité modérée, à court terme (moins de six mois), apparaissent dans 11 comparaisons sur 155 (7 %). Ils portent sur l’alcool, les drogues et l’activité physique [FROST-2018].
 - **L’hypothèse technique, 2014.** 12 études. Les comportements conformes de l’aidant sont associés à plus de discours-changement (r = 0,26). Les comportements non conformes sont associés à moins de discours-changement (r = −0,17) et à plus de discours-maintien (r = 0,07). Le discours-maintien est associé à un moins bon résultat [MAGILL-2014].
@@ -124,6 +125,7 @@ L’IA LLM pourrait proposer un reflet de la position de l’autre, à partir du
 - MAGILL-2014 : résumé ou notice seulement
 - MAGILL-2018 : résumé ou notice seulement
 - MAGILL-2019 : résumé ou notice seulement
+- MILLER-1993 : résumé ou notice seulement
 - MILLER-2009 : partiellement lu (environ 85 % du texte)
 - MILLER-2013 : partiellement lu (chapitre 1, p. 3-13)
 - MILLER-2023 : résumé ou notice seulement

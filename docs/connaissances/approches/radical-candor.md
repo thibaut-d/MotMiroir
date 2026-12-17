@@ -4,7 +4,7 @@
 
 ## En bref
 
-*Radical Candor* est un cadre de management proposé par Kim Scott, ancienne cadre de Google et d’Apple, puis coach de dirigeants. Il a d’abord été présenté dans un article de la *First Round Review* en 2015 [SCOTT-2015], puis dans un livre en 2017, révisé en 2019 [SCOTT-2017]. Une entreprise de formation du même nom le diffuse, avec des marques déposées pour ses termes [RADICAL-CANDOR-SD]. Le cadre est pensé pour la relation entre un manager et son équipe. Son idée centrale : un bon retour combine deux dimensions, se soucier personnellement de l’autre et le défier directement. L’échec le plus courant n’est pas la brutalité, mais la gentillesse qui se tait. C’est une approche populaire, fondée sur l’expérience de l’autrice. Les preuves empiriques sont minces (voir « Preuves disponibles »).
+*Radical Candor* est un cadre de management proposé par Kim Scott, ancienne cadre de Google et d’Apple, puis coach de dirigeants [SCOTT-2015]. Il a d’abord été présenté dans un article de la *First Round Review* en 2015 [SCOTT-2015], puis dans un livre en 2017, révisé en 2019 [SCOTT-2017]. Une entreprise de formation du même nom le diffuse, avec des marques déposées pour ses termes [RADICAL-CANDOR-SD]. Le cadre est pensé pour la relation entre un manager et son équipe. Son idée centrale : un bon retour combine deux dimensions, se soucier personnellement de l’autre et le défier directement. L’échec le plus courant n’est pas la brutalité, mais la gentillesse qui se tait. C’est une approche populaire, fondée sur l’expérience de l’autrice. Les preuves empiriques sont minces (voir « Preuves disponibles »).
 
 ## Modèle
 
@@ -65,7 +65,7 @@ Lecture des rédacteurs, à confirmer : pour MotMiroir, la dimension utile est l
 
 **Niveau retenu : C**, et dans le bas de ce niveau. Une seule étude empirique retrouvée mesure la notion, de façon corrélationnelle. Aucun essai ni étude quasi expérimentale n’évalue le cadre ou sa formation.
 
-- **Étude corrélationnelle multiniveau, 2022.** 328 salariés de 81 équipes dans 42 entreprises sud-coréennes. Au niveau individuel, le lien entre candeur radicale perçue et performance passe entièrement par le comportement de feedback [JUNG-2022]. Données transversales, lues dans le résumé seulement ; la mesure de la candeur radicale n’a pas été vérifiée.
+- **Étude corrélationnelle multiniveau, 2022.** 328 salariés de 81 équipes dans 42 entreprises sud-coréennes. Au niveau individuel, le lien entre candeur radicale perçue et performance passe entièrement par le comportement de feedback [JEONG-2022]. Données transversales, lues dans le résumé seulement ; la mesure de la candeur radicale n’a pas été vérifiée.
 - **Article conceptuel, 2016.** Vich et Kim définissent la candeur radicale comme un engagement proactif et bienveillant dans un retour direct et désagréable. Ils discutent ses bénéfices possibles dans les organisations, sans données propres [VICH-2016].
 - **Études sur des formulations précises.** Aucune étude retrouvée ne compare la réception d’un message « franc et attentionné » à celle d’un message enrobé ou agressif.
 - **Ce qui n’a jamais été testé**, à notre connaissance : l’effet d’une formation au cadre ; la validité des quatre quadrants comme description des comportements ; l’affirmation selon laquelle l’empathie ruineuse serait l’erreur la plus fréquente.
@@ -93,7 +93,7 @@ L’enrobage excessif et la flatterie insincère sont difficiles à détecter da
 
 ## Sources
 
-- JUNG-2022 : résumé ou notice seulement
+- JEONG-2022 : résumé ou notice seulement
 - KLUGER-1996 : partiellement lu (résumé, méthode, résultats des modérateurs et tableau 2)
 - RADICAL-CANDOR-SD : lu en entier
 - SCOTT-2015 : partiellement lu (consulté par extraits)

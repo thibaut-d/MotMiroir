@@ -4,7 +4,7 @@
 
 ## En bref
 
-Jacques Salomé, psychosociologue et écrivain français né en 1935, a découvert la psychologie humaniste au Canada. Il a dirigé un centre de formation aux relations humaines de 1972 à 1984 et tenu longtemps une chronique dans *Psychologies magazine* [WIKIPEDIA-2026a]. Il a nommé sa méthode ESPERE, pour « Énergie Spécifique Pour une Écologie Relationnelle Essentielle ». Elle vise les difficultés de communication et de relation et recourt à des approches symboliques et à des visualisations [WIKIPEDIA-2026a]. Ses livres, très diffusés dans le monde francophone, proposent des « règles d’hygiène relationnelle », notamment pour l’école [SALOME-2004]. La méthode est populaire, mais aucune évaluation publiée n’a été retrouvée.
+Jacques Salomé, psychosociologue et écrivain français né en 1935, a découvert la psychologie humaniste au Canada. Il a créé en 1972 un centre de formation aux relations humaines et tenu une chronique dans *Psychologies magazine* [WIKIPEDIA-2026a]. Il a nommé sa méthode ESPERE, pour « Énergie Spécifique Pour une Écologie Relationnelle Essentielle ». Elle vise les difficultés de communication et de relation et recourt à des approches symboliques et à des visualisations [WIKIPEDIA-2026a]. Ses livres, très diffusés dans le monde francophone, proposent d’apprendre des règles relationnelles, notamment à l’école [SALOME-2004 ; WIKIPEDIA-2026a]. La méthode est populaire, mais aucune évaluation publiée n’a été retrouvée.
 
 ## Modèle
 
@@ -38,6 +38,8 @@ Les exemples sont inventés, sauf mention.
 
 ## Ce qu’elle conseille
 
+Les exemples sont adaptés de la fiche lue.
+
 - **Remplacer le « tu » accusateur par un message en « je »** : « je suis en colère » plutôt que « tu me mets en colère » [ACLYON-2021].
 - **Dire son désir comme le sien** : *Je suis dérangé par la télé, je te demande de l’éteindre. Oui, c’est mon désir à moi.* [ACLYON-2021]
 - **Parler en son nom et inviter l’autre** : *J’ai aimé ce film parce que… Et toi, qu’en as-tu pensé ?* [ACLYON-2021]
@@ -56,13 +58,13 @@ Le principe « c’est moi qui me blesse » [ACLYON-2021] place une partie de la
 ## Limites et critiques
 
 - **Absence de preuves.** Aucune étude publiée évaluant la méthode ESPERE n’a été retrouvée, ni en français ni en anglais.
-- **Simplisme reproché.** Selon l’article de Wikipédia, *L’Express* juge la méthode peut-être simpliste. Elle serait plébiscitée par le grand public mais écartée par les psychologues les plus exigeants. Salomé reconnaîtrait lui-même ce reproche de simplification [WIKIPEDIA-2026a].
+- **Simplisme reproché.** Selon l’article de Wikipédia, *L’Express* juge que la méthode peut sembler simpliste : très bien accueillie par le grand public, elle serait dénigrée par les psychologues les plus orthodoxes. D’après un autre média cité par l’article, Salomé admet que les relations humaines sont plus complexes que ses livres ne le laissent paraître [WIKIPEDIA-2026a].
 - **« C’est moi qui me blesse ».** Ce principe responsabilise le récepteur [ACLYON-2021]. Appliqué à une personne qui subit des propos blessants, il peut revenir à lui faire porter la faute. La fiche lue nuance pourtant : elle souligne que les victimes d’agression verbale se taisent souvent par peur, et invite à recadrer l’agresseur [ACLYON-2021].
 - **Source secondaire unique.** La présentation repose sur une fiche pédagogique qui mêle Salomé, Rosenberg et Eleanor Roosevelt. Le contenu exact des règles chez Salomé reste à vérifier.
 
 ## Preuves disponibles
 
-**Niveau retenu : D.** Aucune étude publiée sur l’efficacité de la méthode ESPERE n’a été retrouvée. Le chiffre de 65 000 personnes formées et la large diffusion des livres [WIKIPEDIA-2026a] ne sont pas des preuves d’efficacité.
+**Niveau retenu : D.** Aucune étude publiée sur l’efficacité de la méthode ESPERE n’a été retrouvée. Le chiffre d’environ 65 000 personnes formées en une trentaine d’années et la large diffusion des livres [WIKIPEDIA-2026a] ne sont pas des preuves d’efficacité.
 
 - **Études sur des formulations précises.** Les principes de Salomé recoupent des formulations testées ailleurs. Remplacer le « tu » accusateur par un « je » réduit la défensive attendue dans des messages écrits [ROGERS-2018]. Ces études ne portent pas sur ESPERE.
 - **Ce qui n’a jamais été testé.** La méthode elle-même, la visualisation par objets, et la règle « ne pas parler sur l’autre » comme telle.
@@ -99,7 +101,7 @@ Le « parler sur l’autre » recouvre l’étiquette et la critique du caractè
 
 ## À vérifier dans l’ouvrage
 
-- [SALOME-2004] : la liste exacte des règles d’hygiène relationnelle et leur formulation. La fiche repose sur une adaptation scolaire.
+- [SALOME-2004] : la liste exacte des règles relationnelles et leur formulation. La fiche repose sur une adaptation scolaire.
 - Un ouvrage de Salomé décrivant l’écharpe relationnelle : vérifier l’image et ce qu’elle implique pour la responsabilité de chacun dans un échange écrit.
 - Salomé et Galland, *Si je m’écoutais je m’entendrais* (Éditions de l’Homme, 1990) : le traitement de l’expression des sentiments, notamment si Salomé distingue sentiment et jugement comme la CNV.
 - Un ouvrage de Salomé : le sens exact de « c’est moi qui me blesse » et ses limites, en particulier face à des propos humiliants.

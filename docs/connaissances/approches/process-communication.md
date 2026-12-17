@@ -86,7 +86,7 @@ Cette section est une interprétation des rédacteurs, distincte de ce que disen
 
 ## Sources
 
-- BASTIANELLI-2013 : partiellement lu (introduction, cadre théorique, méthode, p. 30-32)
+- BASTIANELLI-2013 : partiellement lu (résumé, introduction, cadre théorique, méthode et références, p. 30-32 et 37)
 - KAHLER-1975 : cité de seconde main par BASTIANELLI-2013
 - KAHLER-2008 : résumé ou notice seulement
 - LEFEBVRE-2023 : résumé ou notice seulement

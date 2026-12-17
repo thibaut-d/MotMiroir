@@ -1,6 +1,6 @@
 # Méthode Gordon : message-je, écoute active et résolution sans perdant
 
-> Fiche du corpus de connaissances MotMiroir · rédigée le 2026-12-17 · niveau de preuve : C
+> Fiche du corpus de connaissances MotMiroir · rédigée le 2026-12-17 · niveau de preuve : B
 
 ## En bref
 
@@ -69,13 +69,13 @@ Lecture des rédacteurs, à confirmer : on pourrait ordonner, du plus léger au 
 
 - **Le pronom ne suffit pas.** Gottman et Silver jugent qu’un énoncé en « je » comme « je pense que tu es égoïste » n’a rien de doux [WIKIPEDIA-2026b ; GOTTMAN-1999, p. 164-165]. Gordon le reconnaît en partie avec le changement de vitesse [GORDON-SD].
 - **Formules alternatives.** L’Ohio Commission on Dispute Resolution craint que les énoncés « je veux » poussent à la négociation sur positions. Elle propose un modèle en quatre parties qui finit par une invitation à chercher ensemble [WIKIPEDIA-2026b].
-- **L’écoute active contestée chez les couples.** L’équipe de Gottman a observé que les couples stables reformulaient rarement en plein conflit et que l’écoute active ne prédisait pas la réussite du mariage [UWASHINGTON-1998 ; GOTTMAN-1998]. Stanley, Bradbury et Markman ont jugé cette conclusion prématurée [STANLEY-2000]. Voir la fiche `gottman`.
+- **L’écoute active contestée chez les couples.** L’équipe de Gottman a observé que les couples stables reformulaient rarement en plein conflit et que l’écoute active ne prédisait pas la réussite du mariage [UWASHINGTON-1998 ; GOTTMAN-1998]. Stanley, Bradbury et Markman ont jugé cette conclusion prématurée [STANLEY-2000].
 - **Preuves surtout auto-déclarées.** Le récit des origines s’appuie sur la mémoire de Gordon, des retours de formateurs et l’adoption du modèle par d’autres programmes, pas sur des études décrites [GORDON-SD].
 - **Cadre parent-enfant.** Le modèle a été pensé pour des relations où l’un détient l’autorité (parent, enseignant, chef). Les textes lus ne disent pas comment il s’applique entre égaux ou face à une administration.
 
 ## Preuves disponibles
 
-**Niveau retenu : C.** Il existe une méta-analyse ancienne du programme P.E.T., mais ses résultats sur les enfants sont nuls juste après la formation. Elle repose sur des études surtout non cliniques, de rigueur jugée faible par la méta-analyse suivante. Les expériences sur le message-je ne testent pas le programme. Leurs résultats sont discordants.
+**Niveau retenu : B** (C dans la première version). Le programme P.E.T. a fait l’objet d’études avec groupe contrôle : 26 dans une méta-analyse de 1990, connue de seconde main, et quatre retenues, avec des critères plus stricts, par la méta-analyse de 2006 [LUNDAHL-2006]. Le barème exclut donc C, réservé aux études sans groupe contrôle. Le niveau A n’est pas retenu : les résultats sur les enfants sont nuls juste après la formation, les études sont anciennes, surtout non cliniques et de rigueur jugée faible [LUNDAHL-2006]. Ce niveau porte sur le programme parental. Les expériences sur le message-je ne testent pas le programme, et leurs résultats sont discordants.
 
 - **Méta-analyse du programme P.E.T. (1990).** Cedar et Levant regroupent 26 études. Selon Lundahl et ses collègues, l’effet sur les enfants est quasi nul juste après la formation (ES = 0,03), petit à moyen sur le comportement des parents (ES = 0,37), moyen sur le comportement des enfants au suivi (ES = 0,53) [LUNDAHL-2006 ; CEDAR-1990]. Ces chiffres sont connus de seconde main.
 - **Méta-analyse des formations parentales (2006).** Lundahl et ses collègues retiennent 63 études. Les programmes non comportementaux, dont quatre études fondées sur P.E.T., ont des effets du même ordre que les programmes comportementaux. Ils sont pourtant moins rigoureux, portent surtout sur des échantillons non cliniques, et quatre études seulement ont un suivi. Les auteurs refusent de conclure qu’ils se valent [LUNDAHL-2006].
@@ -92,7 +92,7 @@ Cette section est une interprétation des rédacteurs, distincte de ce que disen
 
 **Pour les catégories.** Les douze obstacles forment un inventaire de **réponses** qui bloquent. Ils sont utiles quand l’auteur répond à quelqu’un qui vient de se confier ou de se plaindre : conseil non sollicité, réassurance qui minimise, interprétation psychologique, question en « pourquoi », ironie. Ces catégories manquent dans la CNV, plus centrée sur l’expression. Le message-tu accusateur et l’étiquette recoupent d’autres approches et sont repérables dans une phrase.
 
-**Pour le score.** La notion de possession du problème suggère qu’une même phrase n’a pas le même poids selon que l’auteur exprime sa gêne ou répond à la détresse de l’autre. Un classifieur phrase par phrase ne voit pas ce contexte. L’IA LLM, qui lit le message entier et éventuellement le message reçu, peut en tenir compte.
+**Pour le score.** La notion de possession du problème suggère qu’une même phrase n’a pas le même poids selon que l’auteur exprime sa gêne ou répond à la détresse de l’autre. Un classifieur phrase par phrase ne voit pas ce contexte. Un modèle de langage qui lit le message entier, et éventuellement le message reçu, peut en tenir compte.
 
 **Pour les conseils.** Le message-je en trois parties donne un gabarit court et lisible : fait, effet concret, sentiment. L’élément « effet concret » est absent de la CNV. Il peut aider à justifier une demande au travail ou face à une administration sans dévoiler ses émotions. Le changement de vitesse se traduit mal à l’écrit, mais un conseil peut inviter à prévoir une phrase d’écoute : *Je comprends que tu aies peu de temps en ce moment.*
 

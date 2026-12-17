@@ -16,7 +16,7 @@ Cette section s’appuie sur les fiches du module d’efficacité interpersonnel
 - l’efficacité **sur le respect de soi** : agir selon ses valeurs et se sentir capable.
 Avant d’agir, on se demande lequel des trois compte le plus dans cette situation. Pour chacun, on se demande comment on veut que l’échange se termine, que l’on obtienne ou non ce que l’on voulait [LINEHAN-2015a, fiches 3 et 4].
 
-**Obstacles.** Le module recense ce qui empêche d’être efficace : manque de savoir-faire, pensées inquiètes, émotions trop fortes, indécision, environnement défavorable. Il recense aussi des croyances qui freinent la demande. Par exemple, croire que l’autre devrait deviner ce que l’on veut, ou que refuser est toujours égoïste [LINEHAN-2015a, fiches 2 et 2a].
+**Obstacles.** Le module recense ce qui empêche d’être efficace. Cela va du manque de savoir-faire aux émotions trop fortes, en passant par un environnement défavorable. Il signale aussi des croyances qui freinent la demande, par exemple l’idée que l’autre devrait deviner ce que l’on veut [LINEHAN-2015a, fiches 2 et 2a].
 
 **DEAR MAN, pour l’objectif.** Sept consignes, résumées ici :
 - **D**écrire la situation en s’en tenant aux faits ;
@@ -27,11 +27,11 @@ Avant d’agir, on se demande lequel des trois compte le plus dans cette situati
 - **A**voir l’air assuré ;
 - **N**égocier, en proposant ou en demandant d’autres solutions, ou en retournant le problème à l’autre (« que proposes-tu ? ») [LINEHAN-2015a, fiche 5].
 
-**GIVE, pour la relation.** Être doux (**G**entle) : pas d’attaque, pas de menace, pas de jugement moralisateur, pas de mépris, et savoir accepter un refus. Se montrer **I**ntéressé par le point de vue de l’autre. **V**alider, c’est-à-dire montrer que l’on comprend ce que l’autre ressent et pense. Adopter une manière **E**asy, légère, un peu d’humour, une approche qui ne force pas [LINEHAN-2015a, fiche 6]. La fiche 6a détaille six niveaux de validation, de l’attention portée à l’autre jusqu’au fait de le traiter en égal, en passant par le reflet de ce qu’il a dit et la reconnaissance de ce qui, dans sa réaction, est compréhensible [LINEHAN-2015a, fiche 6a].
+**GIVE, pour la relation.** Être doux (**G**entle) : pas d’attaque, pas de menace, pas de jugement moralisateur, pas de mépris, et savoir accepter un refus. Se montrer **I**ntéressé par le point de vue de l’autre. **V**alider, c’est-à-dire montrer que l’on comprend ce que l’autre ressent et pense. Adopter une manière **E**asy, légère, un peu d’humour, une approche qui ne force pas [LINEHAN-2015a, fiche 6]. La fiche 6a distingue plusieurs niveaux de validation, qui vont de l’attention portée à l’autre à la reconnaissance de ce qui, dans sa réaction, est compréhensible [LINEHAN-2015a, fiche 6a].
 
 **FAST, pour le respect de soi.** Être juste (**F**air) envers soi et envers l’autre. Ne pas s’excuser à l’excès (**A**pologies) : ni d’exister, ni de demander, ni d’être en désaccord. S’en tenir à ses valeurs (**S**tick to values). Être vrai (**T**ruthful) : ne pas mentir, ne pas jouer l’impuissance, ne pas exagérer [LINEHAN-2015a, fiche 7].
 
-**L’intensité de la demande.** Avant de demander ou de refuser, on décide de sa fermeté. Linehan propose une échelle en dix niveaux, de « ne rien demander, ne pas même suggérer » jusqu’à « ne pas accepter de refus ». Le choix du niveau dépend de plusieurs facteurs : capacité de l’autre à donner ce qu’on demande, priorités, respect de soi, droits moraux et légaux, rapport d’autorité, nature de la relation, effets à court et long terme, réciprocité, préparation, moment choisi [LINEHAN-2015a, fiche 8].
+**L’intensité de la demande.** Avant de demander ou de refuser, on décide de sa fermeté. Linehan propose une échelle en dix niveaux, de « ne rien demander, ne pas même suggérer » jusqu’à « ne pas accepter de refus ». Le choix du niveau dépend d’une série de facteurs, par exemple la capacité de l’autre à donner ce qu’on demande, le rapport d’autorité ou la nature de la relation [LINEHAN-2015a, fiche 8]. La fiche n’est pas reproduite ici.
 
 **Le reste du module.** La 2e édition ajoute la construction et la fin des relations, la pleine conscience d’autrui et une partie « chemin du milieu » : pensée dialectique, validation, stratégies de changement du comportement d’autrui [LINEHAN-2015a, sommaire].
 
@@ -82,7 +82,7 @@ Lecture des rédacteurs, à confirmer : l’approche distingue deux axes que l�
 
 ## Preuves disponibles
 
-**Niveau retenu : B.** La TCD dans son ensemble a fait l’objet de plusieurs essais randomisés et d’une revue Cochrane, avec une qualité de preuve jugée basse sur la plupart des critères. Certains essais montrent un effet sur le fonctionnement psychosocial. Le module d’efficacité interpersonnelle n’a été testé isolément que dans une étude pilote. Il n’existe pas d’essai sur ses effets sur la communication.
+**Niveau retenu : B.** La TCD dans son ensemble a fait l’objet de plusieurs essais randomisés et d’une revue Cochrane, avec une qualité de preuve jugée basse sur la plupart des critères. Certains essais montrent un effet sur le fonctionnement psychosocial. Le module d’efficacité interpersonnelle n’a été testé isolément que dans une étude pilote. Il n’existe pas d’essai sur ses effets sur la communication. Le critère du barème le plus proche, le fonctionnement psychosocial, a bien fait l’objet d’une méta-analyse, mais pour la TCD entière et sur des preuves de faible qualité [STOREBO-2020] : cela ne justifie pas le niveau A.
 
 - **Premier essai randomisé, 1991.** Chez des femmes suicidaires ayant un trouble de la personnalité limite, la TCD réduit, par rapport au traitement habituel, la fréquence et la gravité des gestes suicidaires et le nombre de jours d’hospitalisation. Elle ne change pas la dépression ni le désespoir [LINEHAN-1991].
 - **Revue Cochrane, 2020.** Storebø et ses collègues incluent 75 essais randomisés (4 507 participants), dont un tiers sur la TCD. Contre le traitement habituel, la TCD réduit la sévérité du trouble (DMS −0,60 ; 3 essais, 149 participants), l’automutilation (DMS −0,28 ; 7 essais) et améliore le fonctionnement psychosocial (DMS −0,36 ; 6 essais, 225 participants). Tous ces résultats reposent sur des preuves de faible qualité. Les différents types de psychothérapie ne se distinguent pas nettement entre eux [STOREBO-2020].

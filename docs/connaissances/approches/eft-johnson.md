@@ -4,7 +4,7 @@
 
 ## En bref
 
-La thérapie centrée sur les émotions pour les couples (*Emotionally Focused Therapy*, EFT ou EFCT) a été développée par la psychologue canadienne Sue Johnson, d’abord avec Les Greenberg (voir « À vérifier dans l’ouvrage »). C’est une thérapie de couple brève, fondée sur la théorie de l’attachement [WIEBE-2016]. Elle considère la détresse du couple comme un cycle d’interactions négatives entretenu par des peurs d’attachement : peur de ne pas compter, d’être abandonné ou de décevoir. Elle aide les partenaires à passer des émotions de surface, comme la colère ou le blâme, aux émotions plus vulnérables qu’elles recouvrent, puis à exprimer leurs besoins d’attachement. Johnson en a tiré un livre grand public, *Hold Me Tight* [JOHNSON-2008]. C’est l’approche de la famille la mieux soutenue par des essais contrôlés.
+La thérapie centrée sur les émotions pour les couples (*Emotionally Focused Therapy*, EFT ou EFCT) a été développée par la psychologue canadienne Sue Johnson, d’abord avec Les Greenberg : leur premier essai randomisé date de 1985 [JACKSON-2026]. C’est une thérapie de couple brève, fondée sur la théorie de l’attachement [WIEBE-2016]. Elle considère la détresse du couple comme un cycle d’interactions négatives entretenu par des peurs d’attachement : peur de ne pas compter, d’être abandonné ou de décevoir. Elle aide les partenaires à passer des émotions de surface, comme la colère ou le blâme, aux émotions plus vulnérables qu’elles recouvrent, puis à exprimer leurs besoins d’attachement. Johnson en a tiré un livre grand public, *Hold Me Tight* [JOHNSON-2008]. C’est l’approche de la famille la mieux soutenue par des essais contrôlés.
 
 ## Modèle
 
@@ -68,12 +68,12 @@ Le critère est donc le passage de l’accusation au dévoilement de soi, et non
 
 ## Preuves disponibles
 
-**Niveau retenu : A.** Plusieurs méta-analyses d’essais randomisés concordent sur un effet moyen à fort sur la satisfaction conjugale à la fin du traitement. Ce niveau porte sur l’efficacité de la thérapie, pas sur la valeur de ses conseils de formulation hors thérapie.
+**Niveau retenu : A.** Plusieurs méta-analyses concordent sur un effet moyen à fort sur la satisfaction conjugale à la fin du traitement. La principale, limitée aux essais randomisés, est signée par une équipe universitaire extérieure à l’école de l’EFT [RATHGEBER-2019]. C’est ce qui distingue ce cas de méta-analyses conduites par les promoteurs d’une approche. Ce niveau appelle trois réserves. Les essais primaires sont petits, de 6 à 15 couples par groupe, et deux d’entre eux sont signés par Johnson ou Greenberg [JACKSON-2026]. Selon les critères de Chambless, plus exigeants que le barème du corpus (au moins 25 couples par groupe, réplication indépendante), le soutien n’est que modeste [JACKSON-2026]. Enfin, le niveau porte sur l’efficacité de la thérapie, pas sur la valeur de ses conseils de formulation hors thérapie. Relecture : le niveau A a été maintenu, avec cette justification précisée.
 
 - **Méta-analyse d’essais randomisés (2019).** 33 essais, 2 730 participants, thérapie comportementale et EFT. Effet global g = 0,60 après traitement, et g = 0,73 pour l’EFT. À six mois, g = 0,66 pour l’EFT. Pas de différence significative entre les deux thérapies. Biais de publication possible [RATHGEBER-2019].
-- **Méta-analyse de neuf essais randomisés (2019).** g = 2,09 sur la satisfaction conjugale, maintenu au suivi dans quatre essais [BEASLEY-2019]. L’effet est inhabituellement élevé pour une méta-analyse de cette taille.
+- **Méta-analyse de neuf essais randomisés (2019).** g = 2,09 sur la satisfaction conjugale, maintenu au suivi dans quatre essais [BEASLEY-2019]. Cet effet mesure le changement avant-après dans les groupes traités, pas l’écart avec un groupe contrôle. Il ne se compare donc pas aux autres chiffres.
 - **Méta-analyse de 2024.** 20 études, dont essais randomisés, quasi-expérimentations et thèses, pour 332 couples. d = 0,93 avant-après, d = 0,44 contre d’autres interventions de couple, d = 0,86 au suivi jusqu’à deux ans. Environ 70 % des couples sans symptômes à la fin. La fidélité au modèle est associée à de meilleurs résultats [HOLDEN-2024].
-- **Revue systématique selon les critères de Chambless (2026).** Sur 40 études, aucune thérapie de couple n’atteint un soutien fort. L’EFT fait partie des sept modèles au soutien modeste [JACKSON-2026].
+- **Revue systématique selon les critères de Chambless (2026).** Sur 40 études, aucune thérapie de couple n’atteint un soutien fort. L’EFT fait partie des sept modèles au soutien modeste. Ses six essais randomisés la montrent supérieure à une liste d’attente, avec 6 à 15 couples par groupe. Les auteurs voient dans la petite taille des échantillons la principale limite de cette recherche [JACKSON-2026].
 - **Études sur des formulations précises.** Aucune étude retrouvée ne teste la réception d’un énoncé vulnérable comparé à un reproche, en dehors de la thérapie. La recherche sur les sentiments blessés montre que se sentir rejeté est une expérience émotionnelle réelle, liée à un signal de dévalorisation relationnelle [LEARY-1998]. Cela soutient indirectement la légitimité du vocabulaire de l’attachement.
 - **Ce qui n’a jamais été testé.** L’effet d’une reformulation de type « adoucissement » dans un message écrit.
 
@@ -98,7 +98,7 @@ Cette section est une interprétation des rédacteurs, distincte de ce que disen
 
 - BEASLEY-2019 : résumé ou notice seulement
 - HOLDEN-2024 : résumé ou notice seulement
-- JACKSON-2026 : résumé ou notice seulement
+- JACKSON-2026 : partiellement lu (résumé ; résultats sur l’EFT et la thérapie Gottman)
 - JOHNSON-2008 : partiellement lu (conversation 3, p. 121-140)
 - LEARY-1998 : résumé ou notice seulement
 - RATHGEBER-2019 : résumé ou notice seulement

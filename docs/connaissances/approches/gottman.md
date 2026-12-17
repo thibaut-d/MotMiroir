@@ -67,7 +67,7 @@ Lecture des rédacteurs, à confirmer : on obtiendrait, du plus léger au plus l
 
 ## Limites et critiques
 
-- **Prédiction du divorce surévaluée.** Heyman et Smith Slep relèvent que les études de prédiction, dont celle de 1998, n’ont pas été validées sur un échantillon indépendant. Elles reposent sur de petits groupes au taux de divorce gonflé. Sur d’autres données, une équation exacte à 90 % sur l’échantillon d’origine tombe à 69 % sur l’échantillon de validation. Sa valeur prédictive positive passe de 65 % à environ 21 % avec un taux de divorce réaliste. Pour 80 % de sensibilité et de spécificité, les auteurs estiment qu’une prédiction de divorce serait fausse plus d’une fois sur deux. Leur démonstration porte sur d’autres données et ne teste pas directement l’équation de Gottman [HEYMAN-2001].
+- **Prédiction du divorce surévaluée.** Heyman et Smith Slep relèvent que les études de prédiction, dont celle de 1998, n’ont pas été validées sur un échantillon indépendant. Elles reposent sur de petits groupes au taux de divorce gonflé. Sur d’autres données, une équation exacte à 90 % sur l’échantillon d’origine tombe à 69 % sur l’échantillon de validation. Sa valeur prédictive positive passe de 65 % sur l’échantillon d’origine à environ 21 % sur l’échantillon de validation, pondéré pour un taux de divorce réaliste. Même avec 80 % de sensibilité et de spécificité, une prédiction de divorce serait fausse plus d’une fois sur deux. Leur démonstration porte sur d’autres données, transversales, et ne teste pas directement l’équation de Gottman [HEYMAN-2001].
 - **Du laboratoire à l’intervention.** Stanley, Bradbury et Markman jugent prématurées les recommandations tirées de ces études, notamment l’abandon de l’écoute active [STANLEY-2000].
 - **Fiabilité du codage.** Plusieurs codes du SPAFF sont rares, ce qui oblige à en écarter certains dans l’analyse : colère, belligérance, menaces, plainte geignarde [ROSS-2017].
 - **Couple hétérosexuel au départ.** Les études fondatrices portent sur des couples mariés. La méthode a été appliquée à des couples gays et lesbiens dans une étude sans groupe contrôle [GARANZINI-2017].
@@ -76,13 +76,13 @@ Lecture des rédacteurs, à confirmer : on obtiendrait, du plus léger au plus l
 
 ## Preuves disponibles
 
-**Niveau retenu : C.** Les études observationnelles et longitudinales sont nombreuses et solides sur les corrélations. L’efficacité de la méthode de thérapie qui en découle repose sur peu d’essais contrôlés.
+**Niveau retenu : C.** Les études observationnelles et longitudinales sont nombreuses et solides sur les corrélations. L’efficacité de la méthode de thérapie qui en découle repose sur trois essais randomisés menés en Iran, avec 6 à 8 couples par groupe [JACKSON-2026]. Le barème permettrait B dès un essai contrôlé de qualité correcte. Des groupes aussi petits ne satisfont pas cette condition, d’où le maintien en C. Relecture : niveau maintenu, justification précisée.
 
 - **Études longitudinales.**
   - 124 couples de jeunes mariés, codage SPAFF, suivi de six ans : les trois premières minutes prédisent l’issue [CARRERE-1999].
   - 130 couples de jeunes mariés suivis six ans : les quatre cavaliers prédisent le divorce [UWASHINGTON-1998 ; GOTTMAN-1998].
   - Ces prédictions n’ont pas été validées sur des échantillons indépendants [HEYMAN-2001].
-- **Thérapie de couple selon Gottman.** Une étude sans groupe contrôle chez 106 couples gays et lesbiens rapporte une nette hausse de la satisfaction après onze séances [GARANZINI-2017]. Elle est cosignée par les fondateurs. Une revue systématique de 2026 applique les critères de Chambless à 40 études. Elle n’accorde à aucun modèle de thérapie de couple un soutien empirique fort. La méthode Gottman fait partie des sept modèles au soutien modeste, avec l’EFT [JACKSON-2026].
+- **Thérapie de couple selon Gottman.** Une étude sans groupe contrôle chez 106 couples gays et lesbiens rapporte une nette hausse de la satisfaction après onze séances [GARANZINI-2017]. Elle est cosignée par les fondateurs. Une revue systématique de 2026 applique les critères de Chambless à 40 études. Elle n’accorde à aucun modèle de thérapie de couple un soutien empirique fort. La méthode Gottman fait partie des sept modèles au soutien modeste, avec l’EFT. Ce soutien repose sur trois essais randomisés iraniens contre liste d’attente, de 6 à 8 couples par groupe. Dans l’un d’eux, elle fait moins bien que l’EFT [JACKSON-2026].
 - **Études sur des formulations précises.** Le SPAFF code la critique, le mépris et la défensive sur des interactions réelles. Ce n’est pas une expérience sur la réception de formulations écrites. Aucune étude retrouvée ne compare un démarrage en douceur et un démarrage dur dans un message écrit.
 - **Ce qui n’a jamais été testé.** La formule en trois temps (sentiment, situation, besoin) contre d’autres formules. La hiérarchie entre cavaliers appliquée à des phrases isolées.
 
@@ -122,7 +122,7 @@ La **défensive** manque dans la plupart des autres approches. Elle est utile qu
 - GOTTMAN-1999 : cité de seconde main par WIKIPEDIA-2026b
 - GOTTMAN-INSTITUTE-2013 : partiellement lu
 - HEYMAN-2001 : partiellement lu (données, méthode, résultats, conclusions)
-- JACKSON-2026 : résumé ou notice seulement
+- JACKSON-2026 : partiellement lu (résumé ; résultats sur l’EFT et la thérapie Gottman)
 - PANGANIBAN-2022 : partiellement lu
 - ROSS-2017 : partiellement lu (méthode, codes, fiabilité)
 - STANLEY-2000 : résumé ou notice seulement

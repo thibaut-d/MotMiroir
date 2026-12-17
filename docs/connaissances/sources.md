@@ -15,7 +15,7 @@ Référence complète (auteurs, année, titre, éditeur ou revue, ISBN ou DOI).
 L’identifiant reprend le nom du premier auteur ou de l’organisme et l’année, en majuscules, avec un suffixe a, b… en cas de collision. Une source sans date prend `-SD`.
 
 ### ACLYON-2021
-Circonscription de Saint-Étienne Sud, académie de Lyon (2021). *Quels seraient les 9 principes de base à enseigner à l’école pour apprendre à communiquer ?* Document pédagogique, deux pages, inspiré de Jacques Salomé.
+Circonscription de Saint-Étienne Sud, académie de Lyon (2021). *Quels seraient les 9 principes de base à enseigner à l’école pour apprendre à communiquer ?* Document pédagogique de quatre pages, inspiré de Jacques Salomé.
 - Accès : https://saint-etienne-sud.circo.ac-lyon.fr/spip/IMG/pdf/communication_9_principes_de_base.pdf · consulté le 2026-12-17
 - Statut : lu en entier
 - Cité dans : espere-salome
@@ -81,7 +81,7 @@ Bastianelli, L. et Ceridono, D. (2013). Drivers and Self Ego States in Social Co
 - Cité dans : analyse-transactionnelle, process-communication
 
 ### BATESON-1956
-Bateson, G., Jackson, D. D., Haley, J. et Weakland, J. (1956). Toward a theory of schizophrenia. *Behavioral Science*, 1(4), 251-264.
+Bateson, G., Jackson, D. D., Haley, J. et Weakland, J. (1956). Toward a theory of schizophrenia. *Behavioral Science*, 1(4), 251-264. DOI 10.1002/bs.3830010402.
 - Accès : https://consensus.app/papers/details/w:1bc44d7b-6291-4fc4-b32f-3687c571f641/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : palo-alto
@@ -105,7 +105,7 @@ Beavin Bavelas, J. (1990). Behaving and communicating: A reply to Motley. *Weste
 - Cité dans : palo-alto
 
 ### BAVELAS-1992
-Beavin Bavelas, J. (1992). Research into the pragmatics of human communication. *Journal of Strategic and Systemic Therapies*, 11(2), 15-29.
+Beavin Bavelas, J. (1992). Research into the pragmatics of human communication. *Journal of Strategic and Systemic Therapies*, 11(2), 15-29. DOI 10.1521/jsst.1992.11.2.15.
 - Accès : ouvrage · consulté le 2026-12-17
 - Statut : cité de seconde main par GRIFFIN-2015
 - Cité dans : palo-alto
@@ -141,13 +141,13 @@ Bianchi, A. (2006). Missed signals: Why e-mail messages are so often misundersto
 - Cité dans : communication-ecrite
 
 ### BIPPUS-2005
-Bippus, A. M. et Young, S. L. (2005). Owning your emotions: Reactions to expressions of self- versus other-attributed positive and negative emotions. *Journal of Applied Communication Research*, 33(1), 26-45.
+Bippus, A. M. et Young, S. L. (2005). Owning your emotions: Reactions to expressions of self- versus other-attributed positive and negative emotions. *Journal of Applied Communication Research*, 33(1), 26-45. DOI 10.1080/0090988042000318503.
 - Accès : https://en.wikipedia.org/wiki/I-message · consulté le 2026-12-17
 - Statut : cité de seconde main par WIKIPEDIA-2026b
 - Cité dans : message-je-gordon
 
 ### BLUNDEN-2020
-Blunden, H. et al. (2020). Beyond the emoticon: Are there unintentional cues of emotion in email? *Personality and Social Psychology Bulletin*.
+Blunden, H. et Brodsky, A. (2020). Beyond the emoticon: Are there unintentional cues of emotion in email? *Personality and Social Psychology Bulletin*, 47(4), 565-579 (publié en ligne en 2020, numéro de 2021). DOI 10.1177/0146167220936054.
 - Accès : https://consensus.app/papers/details/w:f92bfb8f-157e-4c9e-ad27-5f92a88cdf0a/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -195,7 +195,7 @@ Burns, D. D. (2008). *Feeling Good Together: The Secret to Making Troubled Relat
 - Cité dans : distorsions-cognitives
 
 ### BYRON-2008
-Byron, K. (2008). Carrying too heavy a load? The communication and miscommunication of emotion by email. *Academy of Management Review*, 33(2), 309-327. DOI 10.5465/AMR.2008.31193163.
+Byron, K. (2008). Carrying too heavy a load? The communication and miscommunication of emotion by email. *Academy of Management Review*, 33(2), 309-327. DOI 10.5465/amr.2008.31193163.
 - Accès : https://consensus.app/papers/details/w:7db2ac38-75b7-4757-a363-b45b8aac5c2a/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -237,13 +237,13 @@ Chen, Z., Lu, Y. et Wang, W. Y. (2023). Empowering psychotherapy with large lang
 - Cité dans : distorsions-cognitives
 
 ### CHEN-2023b
-Chen, Wu, Kang, Chiu et Hu (2023). Assertive communication training for nurses to speak up in cases of medical errors: A systematic review and meta-analysis. *Nurse Education Today*, 126, 105831. DOI 10.1016/j.nedt.2023.105831.
+Chen, H.-W., Wu, J.-C., Kang, Y.-N., Chiu, Y.-J. et Hu, S. H. (2023). Assertive communication training for nurses to speak up in cases of medical errors: A systematic review and meta-analysis. *Nurse Education Today*, 126, 105831. DOI 10.1016/j.nedt.2023.105831.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/37121073/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : desc-affirmation-de-soi
 
 ### CHEUNG-2003
-Cheung et Kwok (2003). Étude des réactions d’enfants de Hong Kong aux messages-je et messages-tu de leur mère. *Hong Kong Journal of Social Work*, 37(1), 3-14. Titre exact et prénoms non vérifiés.
+Cheung, S.-K. et Kwok, S. Y. C. (2003). How do Hong Kong children react to maternal I-messages and inductive reasoning? *The Hong Kong Journal of Social Work*, 37(1), 3-14. DOI 10.1142/S0219246203000020.
 - Accès : https://en.wikipedia.org/wiki/I-message · consulté le 2026-12-17
 - Statut : cité de seconde main par WIKIPEDIA-2026b
 - Cité dans : message-je-gordon
@@ -255,7 +255,7 @@ Chiril, P., Moriceau, V., Benamara, F., Mari, A., Origgi, G. et Coulomb-Gully, M
 - Cité dans : taxonomies-tal
 
 ### CHOY-1990
-Choy, A. (1990). The Winner’s Triangle. *Transactional Analysis Journal*, 20(1), 40-46.
+Choy, A. (1990). The Winner’s Triangle. *Transactional Analysis Journal*, 20(1), 40-46. DOI 10.1177/036215379002000105.
 - Accès : ouvrage · consulté le 2026-12-17
 - Statut : cité de seconde main par JIMMINK-2025
 - Cité dans : triangle-karpman
@@ -291,13 +291,13 @@ Cuijpers, P., Miguel, C., Harrer, M., Plessen, C. Y., Ciharova, M., Ebert, D. et
 - Cité dans : distorsions-cognitives
 
 ### CULPEPER-1996
-Culpeper, J. (1996). Towards an anatomy of impoliteness. *Journal of Pragmatics*, 25(3), 349-367.
+Culpeper, J. (1996). Towards an anatomy of impoliteness. *Journal of Pragmatics*, 25(3), 349-367. DOI 10.1016/0378-2166(95)00014-3.
 - Accès : https://consensus.app/papers/details/w:6c5535a8-30c6-4222-b9b4-a1ce5ec44089/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : politesse-face
 
 ### CULPEPER-2003
-Culpeper, J., Bousfield, D. et Wichmann, A. (2003). Impoliteness revisited: with special reference to dynamic and prosodic aspects. *Journal of Pragmatics*, 35(10-11), 1545-1579.
+Culpeper, J., Bousfield, D. et Wichmann, A. (2003). Impoliteness revisited: with special reference to dynamic and prosodic aspects. *Journal of Pragmatics*, 35(10-11), 1545-1579. DOI 10.1016/S0378-2166(02)00118-2.
 - Accès : https://consensus.app/papers/details/w:7ce56ad4-b9aa-4837-b411-37a8878aef3b/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : politesse-face
@@ -411,7 +411,7 @@ Foncelle, A., Quesque, F., Caudrelier, T., Van Der Henst, J.-B. et Rossetti, Y. 
 - Cité dans : cnv
 
 ### FRIEDMAN-2003
-Friedman, R. A. et Currall, S. C. (2003). Conflict escalation: Dispute exacerbating elements of e-mail communication. *Human Relations*, 56(11), 1325-1347.
+Friedman, R. A. et Currall, S. C. (2003). Conflict escalation: Dispute exacerbating elements of e-mail communication. *Human Relations*, 56(11), 1325-1347. DOI 10.1177/00187267035611003.
 - Accès : https://consensus.app/papers/details/w:a5f1aad6-cebd-4792-9bb2-f66dd02e3bd7/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -477,7 +477,7 @@ Gottman, J. M., Coan, J., Carrère, S. et Swanson, C. (1998). Predicting marital
 - Cité dans : approche-centree-personne, gottman, message-je-gordon
 
 ### GOTTMAN-1999
-Gottman, J. M. et Silver, N. (1999). *The Seven Principles for Making Marriage Work*. Crown.
+Gottman, J. M. et Silver, N. (1999). *The Seven Principles for Making Marriage Work*. Crown. Les pages citées suivent l’édition de poche Three Rivers Press, ISBN 978-0-609-80579-4, d’après WIKIPEDIA-2026b.
 - Accès : https://en.wikipedia.org/wiki/I-message · consulté le 2026-12-17
 - Statut : cité de seconde main par WIKIPEDIA-2026b
 - Cité dans : gottman, message-je-gordon
@@ -513,7 +513,7 @@ Gunraj, D. N., Drumm-Hewitt, A. M., Dashow, E. M., Upadhyay, S. S. N. et Klin, C
 - Cité dans : communication-ecrite
 
 ### HAND-2022
-Hand, C. J. et al. (2022). Interactions between text content and emoji types determine perceptions of both messages and senders. *Computers in Human Behavior Reports*.
+Hand, C. J., Burd, K., Oliver, A. et Robus, C. (2022). Interactions between text content and emoji types determine perceptions of both messages and senders. *Computers in Human Behavior Reports*, 8, 100242. DOI 10.1016/j.chbr.2022.100242.
 - Accès : https://consensus.app/papers/details/w:ab323163-3631-466e-b004-c4787c8b53cb/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -561,13 +561,13 @@ Holden, G. (2024). Notice de l’article « A comprehensive meta-analysis on the
 - Cité dans : eft-johnson
 
 ### HOLTGRAVES-1992
-Holtgraves, T. et Yang, J.-N. (1992). Interpersonal underpinnings of request strategies: General principles and differences due to culture and gender. *Journal of Personality and Social Psychology*, 62(2), 246-256.
+Holtgraves, T. et Yang, J.-N. (1992). Interpersonal underpinnings of request strategies: General principles and differences due to culture and gender. *Journal of Personality and Social Psychology*, 62(2), 246-256. DOI 10.1037/0022-3514.62.2.246.
 - Accès : https://consensus.app/papers/details/w:cbe50505-f4ae-41d1-8c30-a2b646840c76/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : politesse-face
 
 ### HOLTGRAVES-2020
-Holtgraves, T. et Robinson, C. (2020). Emoji can facilitate recognition of conveyed indirect meaning. *PLoS ONE*.
+Holtgraves, T. et Robinson, C. (2020). Emoji can facilitate recognition of conveyed indirect meaning. *PLoS ONE*, 15(4), e0232361. DOI 10.1371/journal.pone.0232361.
 - Accès : https://consensus.app/papers/details/w:3839a7f8-7c7c-46e8-b04c-7022ae4aa027/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -575,7 +575,7 @@ Holtgraves, T. et Robinson, C. (2020). Emoji can facilitate recognition of conve
 ### JACKSON-2026
 Jackson, J. B., Codecá, L., Miller, R. B., Simpson, J. E., O’Leary, A. M. et Renner, S. M. (2026). Empirically supported couple therapy models for couple relationship distress: A replication and update. *Journal of Marital and Family Therapy*, 52(4), e70162. DOI 10.1111/jmft.70162.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/42599011/ · consulté le 2026-12-17
-- Statut : résumé ou notice seulement
+- Statut : partiellement lu (résumé ; résultats sur l’EFT et la thérapie Gottman)
 - Cité dans : eft-johnson, gottman
 
 ### JAIN-SD
@@ -583,6 +583,12 @@ Anonyme (sans date). *Engaging Cooperation*. Résumé en carte mentale du chapit
 - Accès : https://sachinjain024.github.io/awesome-books-mindmap/how-to-talk-so-kids-will-listen/chapters/chapter-02.html · consulté le 2026-12-17
 - Statut : partiellement lu (résumé du chapitre 2 consulté)
 - Cité dans : faber-mazlish
+
+### JEONG-2022
+Jeong, J.-G. et Choi, S.-B. (2022). A multi-level analysis of the impact of authentic leadership and radical candor on team and individual performance: The mediating role of feedback behavior and team feedback climate. *Korean Management Review*, 51(4), 1097-1144. DOI 10.17287/kmr.2022.51.4.1097.
+- Accès : http://www.dbpia.co.kr/Journal/ArticleDetail/NODE11116872 · consulté le 2026-12-17
+- Statut : résumé ou notice seulement
+- Cité dans : radical-candor
 
 ### JIGSAW-2026
 Jigsaw (Google) (2026). Page d’accueil de Perspective API, annonce de l’arrêt du service après 2026.
@@ -632,20 +638,14 @@ Juncadella, C. M. (2013). *What is the impact of the application of the Nonviole
 - Statut : résumé ou notice seulement
 - Cité dans : cnv
 
-### JUNG-2022
-Jung, J.-G. et Choi, S.-B. (2022). A multi-level analysis of the impact of authentic leadership and radical candor on team and individual performance: The mediating role of feedback behavior and team feedback climate. *Korean Management Review*, 51(4), 1097-1144. DOI 10.17287/kmr.2022.51.4.1097.
-- Accès : http://www.dbpia.co.kr/Journal/ArticleDetail/NODE11116872 · consulté le 2026-12-17
-- Statut : résumé ou notice seulement
-- Cité dans : radical-candor
-
 ### KAHLER-1975
-Kahler, T. (1975). Drivers: the key to the process of scripts. *Transactional Analysis Journal*, 5(3), 280-284.
+Kahler, T. (1975). Drivers: the key to the process of scripts. *Transactional Analysis Journal*, 5(3), 280-284. DOI 10.1177/036215377500500318.
 - Accès : ouvrage · consulté le 2026-12-17
 - Statut : cité de seconde main par BASTIANELLI-2013
 - Cité dans : analyse-transactionnelle, process-communication
 
 ### KAHLER-2008
-Kahler, T. (2008). *The Process Therapy Model: The Six Personality Types with Adaptations*. Taibi Kahler Associates. Traduction française : *Le grand livre de la Process Thérapie*, Eyrolles, ISBN 978-2-212-54433-6.
+Kahler, T. (2008). *The Process Therapy Model: The Six Personality Types with Adaptations*. Taibi Kahler Associates. Traduction française : *Le grand livre de la Process Thérapie*, trad. J. Lefeuvre, Eyrolles, 2024, ISBN 978-2-212-54433-6.
 - Accès : ouvrage · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : process-communication
@@ -693,13 +693,13 @@ Kerbrat-Orecchioni, C. (1992). *Les interactions verbales*, tome II. Armand Coli
 - Cité dans : politesse-face
 
 ### KERBRAT-ORECCHIONI-2010
-Kerbrat-Orecchioni, C. (2010). L’impolitesse en interaction : aperçus théoriques et étude de cas. *Lexis*, numéro spécial 2, 35-60. Université Jean Moulin Lyon 3.
+Kerbrat-Orecchioni, C. (2010). L’impolitesse en interaction : aperçus théoriques et étude de cas. *Lexis*, numéro spécial 2. Université Jean Moulin Lyon 3. DOI 10.4000/lexis.796.
 - Accès : https://philologie-romane.eu/index.php/download_file/view/369/186 · consulté le 2026-12-17
 - Statut : partiellement lu (cadre théorique, cas des débats télévisés et conclusion ; cas scolaire parcouru ; pages citées selon la pagination du PDF)
 - Cité dans : politesse-face
 
 ### KERBRAT-ORECCHIONI-2014
-Kerbrat-Orecchioni, C. (2014). (Im)politesse et gestion des faces dans deux types de situations communicatives : petits commerces et débats électoraux. *Pragmática Sociocultural / Sociocultural Pragmatics*.
+Kerbrat-Orecchioni, C. (2014). (Im)politesse et gestion des faces dans deux types de situations communicatives : petits commerces et débats électoraux. *Pragmática Sociocultural / Sociocultural Pragmatics*, 2(2), 293-326. DOI 10.1515/soprag-2014-0021.
 - Accès : https://consensus.app/papers/details/w:5c8ab9ca-f279-4acc-a36c-86bc30dc957a/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : politesse-face
@@ -711,7 +711,7 @@ Khalil, E., Callaghan, P. et James, N. (2007). *Transactional analysis: A scopin
 - Cité dans : analyse-transactionnelle
 
 ### KIESLER-1984
-Kiesler, S., Siegel, J. et McGuire, T. W. (1984). Social psychological aspects of computer-mediated communication. *American Psychologist*, 39(10), 1123-1134.
+Kiesler, S., Siegel, J. et McGuire, T. W. (1984). Social psychological aspects of computer-mediated communication. *American Psychologist*, 39(10), 1123-1134. DOI 10.1037/0003-066X.39.10.1123.
 - Accès : https://consensus.app/papers/details/w:5d6db37a-562e-4d25-b3ae-8a4c6a62dae2/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -735,7 +735,7 @@ Kluger, A. N. et DeNisi, A. (1996). The effects of feedback interventions on per
 - Cité dans : feedback-sbi, radical-candor
 
 ### KLUGER-2023
-Kluger, A. N. et coll. (2023). A meta-analytic systematic review and theory of the effects of perceived listening on work outcomes. *Journal of Business and Psychology*. DOI 10.1007/s10869-023-09897-5.
+Kluger, A. N., Lehmann, M., Aguinis, H., Itzchakov, G., Gordoni, G., Zyberaj, J. et Bakaç, C. (2024, en ligne en 2023). A meta-analytic systematic review and theory of the effects of perceived listening on work outcomes. *Journal of Business and Psychology*, 39, 295-344. DOI 10.1007/s10869-023-09897-5.
 - Accès : https://link.springer.com/article/10.1007/s10869-023-09897-5 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : approche-centree-personne
@@ -843,7 +843,7 @@ Linehan, M. M., Korslund, K. E., Harned, M. S., Gallop, R. J., Lungu, A., Neacsi
 - Cité dans : dear-man-tcd
 
 ### LOCHER-2005
-Locher, M. A. et Watts, R. J. (2005). Politeness theory and relational work. *Journal of Politeness Research*, 1(1), 9-33.
+Locher, M. A. et Watts, R. J. (2005). Politeness theory and relational work. *Journal of Politeness Research*, 1(1), 9-33. DOI 10.1515/jplr.2005.1.1.9.
 - Accès : https://consensus.app/papers/details/w:fd122e4c-d9f7-4668-a9c5-66092d2a4300/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : politesse-face
@@ -855,7 +855,7 @@ Logacheva, V., Dementieva, D., Ustyantsev, S., Moskovskiy, D., Dale, D., Krotova
 - Cité dans : taxonomies-tal
 
 ### LOWE-1986
-Lowe, M. R. et Storm, M. A. (1986). Being assertive or being liked: A genuine dilemma? *Behavior Modification*, 10(4). DOI 10.1177/01454455860104001.
+Lowe, M. R. et Storm, M. A. (1986). Being assertive or being liked: A genuine dilemma? *Behavior Modification*, 10(4), 371-390. DOI 10.1177/01454455860104001.
 - Accès : https://behavioristbookclub.com/aba-research/practitioner-development/being-assertive-or-being-liked--a-genuine-dilemma/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : desc-affirmation-de-soi
@@ -909,7 +909,7 @@ Manske, J. et Manske, J. (2019). *The 4 Components of Nonviolent Communication*.
 - Cité dans : cnv, cps-sante-publique-france
 
 ### MATSUMOTO-1988
-Matsumoto, Y. (1988). Reexamination of the universality of face: Politeness phenomena in Japanese. *Journal of Pragmatics*, 12(4), 403-426.
+Matsumoto, Y. (1988). Reexamination of the universality of face: Politeness phenomena in Japanese. *Journal of Pragmatics*, 12(4), 403-426. DOI 10.1016/0378-2166(88)90003-3.
 - Accès : https://consensus.app/papers/details/w:576ed014-c6fb-4652-85ce-c1323a4c916a/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : politesse-face
@@ -919,6 +919,12 @@ McCarthy, W. (1991). The role of power and principle in Getting to Yes. Dans J. 
 - Accès : https://www.beyondintractability.org/artsum/mccarthy-role · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : negociation-raisonnee
+
+### MILLER-1993
+Miller, W. R., Benefield, R. G. et Tonigan, J. S. (1993). Enhancing motivation for change in problem drinking: A controlled comparison of two therapist styles. *Journal of Consulting and Clinical Psychology*, 61(3), 455-461. DOI 10.1037/0022-006X.61.3.455.
+- Accès : https://pubmed.ncbi.nlm.nih.gov/8326047 · consulté le 2026-12-17
+- Statut : résumé ou notice seulement
+- Cité dans : entretien-motivationnel
 
 ### MILLER-2009
 Miller, W. R. et Rose, G. S. (2009). Toward a theory of motivational interviewing. *American Psychologist*, 64(6), 527-537. DOI 10.1037/a0016830.
@@ -957,13 +963,13 @@ Moss, E. et Maxfield, D. (2007). Silence kills: A case manager’s guide to comm
 - Cité dans : conversations-cruciales
 
 ### MOTLEY-1990
-Motley, M. T. (1990). On whether one can(not) not communicate: An examination via traditional communication postulates. *Western Journal of Speech Communication*, 54(1), 1-20.
+Motley, M. T. (1990). On whether one can(not) not communicate: An examination via traditional communication postulates. *Western Journal of Speech Communication*, 54(1), 1-20. DOI 10.1080/10570319009374322.
 - Accès : https://consensus.app/papers/details/w:4b84974f-cf38-4ab4-9fe4-cadb078f5d52/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : palo-alto
 
 ### MOVIUS-2008
-Movius, H. (2008). The effectiveness of negotiation training. *Negotiation Journal*, 24(4), p. 509 et suivantes. DOI 10.1111/j.1571-9979.2008.00201.x.
+Movius, H. (2008). The effectiveness of negotiation training. *Negotiation Journal*, 24(4), 509-531. DOI 10.1111/j.1571-9979.2008.00201.x.
 - Accès : https://doi.org/10.1111/j.1571-9979.2008.00201.x · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : negociation-raisonnee
@@ -1035,7 +1041,7 @@ Oprea, R. C., Andersson, F., Gissot, V., Desmidt, T., Siragusa, M., Barantin, L.
 - Cité dans : process-communication
 
 ### OSULLIVAN-2003
-O’Sullivan, P. B. et Flanagin, A. J. (2003). Reconceptualizing « flaming » and other problematic messages. *New Media & Society*, 5(1), 69-94.
+O’Sullivan, P. B. et Flanagin, A. J. (2003). Reconceptualizing « flaming » and other problematic messages. *New Media & Society*, 5(1), 69-94. DOI 10.1177/1461444803005001908.
 - Accès : https://consensus.app/papers/details/w:a65b0130-f309-4d89-b91e-e98215175095/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -1071,7 +1077,7 @@ Jigsaw (sans date). *How it works*. Page de présentation de Perspective API (at
 - Cité dans : taxonomies-tal
 
 ### PIZZICONI-2003
-Pizziconi, B. (2003). Re-examining politeness, face and the Japanese language. *Journal of Pragmatics*, 35(10-11), 1471-1506.
+Pizziconi, B. (2003). Re-examining politeness, face and the Japanese language. *Journal of Pragmatics*, 35(10-11), 1471-1506. DOI 10.1016/S0378-2166(02)00200-X.
 - Accès : https://consensus.app/papers/details/w:fab0bb1d-d11e-4902-b0d9-7d652fd16b7f/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : politesse-face
@@ -1107,13 +1113,13 @@ Regier, N. (2015). Why NASA’s 20-Year-Old Astronaut Hiring Process Still Works
 - Cité dans : process-communication
 
 ### RINGUETTE-1966
-Ringuette, E. L. et Kennedy, T. (1966). An experimental study of the double bind hypothesis. *Journal of Abnormal Psychology*, 71(2), 136-141.
+Ringuette, E. L. et Kennedy, T. (1966). An experimental study of the double bind hypothesis. *Journal of Abnormal Psychology*, 71(2), 136-141. DOI 10.1037/h0023159.
 - Accès : https://consensus.app/papers/details/w:00395cc1-370d-4862-8cf4-6f7244d19148/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : palo-alto
 
 ### RIORDAN-2016
-Riordan, M. A. et Trichtinger, L. A. (2016). Overconfidence at the keyboard: Confidence and accuracy in interpreting affect in e-mail exchanges. *Human Communication Research*.
+Riordan, M. A. et Trichtinger, L. A. (2016). Overconfidence at the keyboard: Confidence and accuracy in interpreting affect in e-mail exchanges. *Human Communication Research*, 43(1), 1-24 (publié en ligne en 2016, numéro de 2017). DOI 10.1111/hcre.12093.
 - Accès : https://consensus.app/papers/details/w:ab21f282-ad17-45f9-9109-8ad430f3aeee/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -1143,7 +1149,7 @@ Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic per
 - Cité dans : approche-centree-personne
 
 ### ROGERS-1975
-Rogers, L. E. et Farace, R. V. (1975). Analysis of relational communication in dyads: New measurement procedures. *Human Communication Research*, 1(3), 222-239.
+Rogers, L. E. et Farace, R. V. (1975). Analysis of relational communication in dyads: New measurement procedures. *Human Communication Research*, 1(3), 222-239. DOI 10.1111/j.1468-2958.1975.tb00270.x.
 - Accès : https://consensus.app/papers/details/w:f10aaf3d-cbfe-40a0-bbdb-0459f2aff944/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : palo-alto
@@ -1185,7 +1191,7 @@ Ross, J. M., Girard, J. M., Wright, A. G. C., Beeney, J. E., Scott, L. N., Hallq
 - Cité dans : gottman
 
 ### RUYTENBEEK-2022
-Ruytenbeek, N. et al. (2022). Experiments into the influence of linguistic (in)directness on perceived face-threat in Twitter complaints. *Journal of Politeness Research*.
+Ruytenbeek, N., Decock, S. et Depraetere, I. (2022). Experiments into the influence of linguistic (in)directness on perceived face-threat in Twitter complaints. *Journal of Politeness Research*, 19(1), 59-86 (publié en ligne en 2022, numéro de 2023). DOI 10.1515/pr-2019-0042.
 - Accès : https://consensus.app/papers/details/w:130ebde5-0200-4e27-aa77-beb3641da345/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite, politesse-face
@@ -1221,7 +1227,7 @@ Scott, K. (2017). *Radical Candor: Be a Kick-Ass Boss Without Losing Your Humani
 - Cité dans : radical-candor
 
 ### SEKERCI-2023
-Şekerci, Ö. (2023). Culpeper’s impoliteness strategies in Neil Simon’s « Biloxi Blues ». *Baltic Journal of English Language, Literature and Culture*.
+Şekerci, Ö. (2023). Culpeper’s impoliteness strategies in Neil Simon’s « Biloxi Blues ». *Baltic Journal of English Language, Literature and Culture*, 13, 125-141. DOI 10.22364/BJELLC.13.2023.09.
 - Accès : https://consensus.app/papers/details/w:5f97691e-e4fe-4f5e-b214-b32a6ea5ae60/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : politesse-face
@@ -1245,19 +1251,19 @@ Shreevastava, S. et Foltz, P. (2021). Detecting cognitive distortions from patie
 - Cité dans : distorsions-cognitives
 
 ### SIEGEL-1986
-Siegel, J., Dubrovsky, V., Kiesler, S. et McGuire, T. W. (1986). Group processes in computer-mediated communication. *Organizational Behavior and Human Decision Processes*, 37(2), 157-187.
+Siegel, J., Dubrovsky, V., Kiesler, S. et McGuire, T. W. (1986). Group processes in computer-mediated communication. *Organizational Behavior and Human Decision Processes*, 37(2), 157-187. DOI 10.1016/0749-5978(86)90050-6.
 - Accès : https://consensus.app/papers/details/w:5ee9b7db-23ca-4b48-bec9-0600b896d79e/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
 
 ### SILLARS-2021
-Sillars, A. et Zorn, T. E. (2021). Hypernegative interpretation of negatively perceived email at work. *Management Communication Quarterly*, 35(2), 171-200. DOI 10.1177/0893318920979828.
+Sillars, A. et Zorn, T. E. (2021). Hypernegative interpretation of negatively perceived email at work. *Management Communication Quarterly*, 35(2), 171-200 (publié en ligne en 2020). DOI 10.1177/0893318920979828.
 - Accès : https://econbiz.de/Record/hypernegative-interpretation-of-negatively-perceived-email-at-work-sillars-alan/10012521230 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
 
 ### SKOVHOLT-2014
-Skovholt, K., Grønning, A. et Kankaanranta, A. (2014). The communicative functions of emoticons in workplace e-mails: :-). *Journal of Computer-Mediated Communication*, 19(4), 780-797.
+Skovholt, K., Grønning, A. et Kankaanranta, A. (2014). The communicative functions of emoticons in workplace e-mails: :-). *Journal of Computer-Mediated Communication*, 19(4), 780-797. DOI 10.1111/jcc4.12063.
 - Accès : https://consensus.app/papers/details/w:c7a4863c-8a8b-456b-aace-543905d47db0/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -1347,7 +1353,7 @@ Tonneau, M., Liu, D., Fraiberger, S., Schroeder, R., Hale, S. et Röttger, P. (2
 - Cité dans : taxonomies-tal
 
 ### TURNAGE-2007
-Turnage, A. K. (2007). Email flaming behaviors and organizational conflict. *Journal of Computer-Mediated Communication*, 13(1), 43-59.
+Turnage, A. K. (2007). Email flaming behaviors and organizational conflict. *Journal of Computer-Mediated Communication*, 13(1), 43-59. DOI 10.1111/j.1083-6101.2007.00385.x.
 - Accès : https://consensus.app/papers/details/w:c4dd9833-b127-49ad-beed-adef9f4a3061/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -1395,13 +1401,13 @@ Vigna-Taglianti, F., Vadrucci, S., Faggiano, F., Burkhart, G., Siliquini, R. et 
 - Cité dans : cps-oms, cps-sante-publique-france
 
 ### VITRY-2021
-Vitry, G. et al. (2021). Effectiveness and efficiency of strategic and systemic therapy in naturalistic settings: Preliminary results from a systemic practice research network (SYPRENE). *Journal of Family Therapy*.
+Vitry, G., Pakrosnis, R., Brosseau, O. et Duriez, N. (2021). Effectiveness and efficiency of strategic and systemic therapy in naturalistic settings: Preliminary results from a systemic practice research network (SYPRENE). *Journal of Family Therapy*, 43(4), 516-537. DOI 10.1111/1467-6427.12343.
 - Accès : https://consensus.app/papers/details/w:dc5c50fb-9d53-465a-a2de-01db4db4baae/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : palo-alto
 
 ### VOS-2022
-Vos, J. et van Rijn, B. (2022). The Effectiveness of Transactional Analysis Treatments and Their Predictors: A Systematic Literature Review and Explorative Meta-Analysis. *Journal of Humanistic Psychology*, en ligne. DOI 10.1177/00221678221117111.
+Vos, J. et van Rijn, B. (2022). The Effectiveness of Transactional Analysis Treatments and Their Predictors: A Systematic Literature Review and Explorative Meta-Analysis. *Journal of Humanistic Psychology*, en ligne en 2022, puis 66(3), 637-673. DOI 10.1177/00221678221117111. Les pages citées dans les fiches suivent la version déposée par les auteurs (37 pages).
 - Accès : https://mirep.metanoia.ac.uk/id/eprint/410/ · consulté le 2026-12-17
 - Statut : partiellement lu (résumé, introduction, résultats généraux, tableau des études, discussion et limites)
 - Cité dans : analyse-transactionnelle
@@ -1413,13 +1419,13 @@ Wacker, R. et Dziobek, I. (2018). Preventing empathic distress and social stress
 - Cité dans : cnv
 
 ### WALTHER-1992a
-Walther, J. B. (1992). Interpersonal effects in computer-mediated interaction: A relational perspective. *Communication Research*, 19(1), 52-90.
+Walther, J. B. (1992). Interpersonal effects in computer-mediated interaction: A relational perspective. *Communication Research*, 19(1), 52-90. DOI 10.1177/009365092019001003.
 - Accès : https://consensus.app/papers/details/w:403f84df-3454-421b-8e01-207ed48c20e1/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
 
 ### WALTHER-1992b
-Walther, J. B. et Burgoon, J. K. (1992). Relational communication in computer-mediated interaction. *Human Communication Research*, 19(1), 50-88.
+Walther, J. B. et Burgoon, J. K. (1992). Relational communication in computer-mediated interaction. *Human Communication Research*, 19(1), 50-88. DOI 10.1111/j.1468-2958.1992.tb00295.x.
 - Accès : https://consensus.app/papers/details/w:60f5e83d-1d25-4e4c-931d-62be9968d583/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : communication-ecrite
@@ -1443,7 +1449,7 @@ Watzlawick, P., Beavin, J. H. et Jackson, D. D. (1967). *Pragmatics of Human Com
 - Cité dans : palo-alto
 
 ### WATZLAWICK-1972
-Watzlawick, P., Helmick Beavin, J. et Jackson, D. D. (1972). *Une logique de la communication*, trad. J. Morche. Seuil. ISBN 978-2-02-002713-7. Rééditée en poche (Points).
+Watzlawick, P., Helmick Beavin, J. et Jackson, D. D. (1972). *Une logique de la communication*, trad. Janine Morche. Seuil. ISBN 2-02-005220-2.
 - Accès : https://openlibrary.org/works/OL4048339W · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : palo-alto
@@ -1485,7 +1491,7 @@ West, S. L. et O’Neal, K. K. (2004). Project D.A.R.E. outcome effectiveness re
 - Cité dans : cps-oms
 
 ### WHITE-1984
-White, J. J. (1984). The pros and cons of Getting to YES. *Journal of Legal Education*, 34, 115-124. Recension de R. Fisher et W. Ury, *Getting to Yes*, suivie d’une réponse de R. Fisher.
+White, J. J. (1984). The pros and cons of Getting to YES. *Journal of Legal Education*, 34, 115-124. Recension de R. Fisher et W. Ury, *Getting to Yes*.
 - Accès : https://repository.law.umich.edu/reviews/82 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : negociation-raisonnee
@@ -1551,7 +1557,7 @@ Wilde, E. (sans date ; mis à jour le 20 octobre 2026). The Four Horsemen: Criti
 - Cité dans : gottman
 
 ### WILDMAN-1986
-Wildman et coll. (1986). Assertive, empathic-assertive, and conversational behavior: Perception of […] (titre tronqué). *Behavior Modification*, 10(3). DOI 10.1177/01454455860103004. Titre complet et auteurs à vérifier.
+Wildman, B. G. et Clementz, B. (1986). Assertive, empathic assertive, and conversational behavior: Perception of likability, effectiveness, and sex role. *Behavior Modification*, 10(3), 315-331. DOI 10.1177/01454455860103004.
 - Accès : https://behavioristbookclub.com/aba-research/practitioner-development/assertive--empathic-assertive--and-conversational-behavior--perception/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
 - Cité dans : desc-affirmation-de-soi
@@ -1589,5 +1595,5 @@ Zhao, Y. et Sang, B. (2025). The effect of social-emotional learning programs on
 ### ZORN-2021
 Zorn, T. E. (2021, 20 août). It’s all too easy to be offended by an innocent work email — but there are ways to avoid it. *The Conversation*.
 - Accès : https://theconversation.com/its-all-too-easy-to-be-offended-by-an-innocent-work-email-but-there-are-ways-to-avoid-it-165961 · consulté le 2026-12-17
-- Statut : partiellement lu (consulté par extraits)
+- Statut : lu en entier
 - Cité dans : communication-ecrite
