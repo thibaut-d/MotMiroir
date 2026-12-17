@@ -21,6 +21,19 @@ Décisions du porteur du projet, le 17 décembre 2026 :
 9. **On annote la gravité, pas seulement la présence.** Chaque critère reçoit une gravité de 0 à 3. Le critère a sa pondération, et chacun de ses niveaux de gravité pèse différemment.
 10. **En V1, un LLM annote tout.** Pour le prototype, un LLM annote l'ensemble des critères, familles et gravités, en suivant ce document. Des personnes corrigent ensuite. Une base d'apprentissage publique et collaborative, avec un outil de relecture ouvert, prend le relais (cahier des charges, section 4).
 
+Décisions du porteur sur les questions ouvertes, le 17 décembre 2026 :
+
+11. **Pseudo-sentiment (B5) : pondération faible.** Gravité 1 sans agent, 2 avec un agent nommé, jamais 3. L'accusation, l'intention ou la généralisation qui l'accompagnent portent le poids par leurs propres critères.
+12. **Indicateurs de message : un bandeau discret.** Une ligne sous l'éditeur, sans couleur ni chiffre, n'apparaît que lorsqu'un indicateur est repéré ; un clic ouvre son conseil. Les indicateurs n'entrent pas dans le score des phrases.
+13. **Sous-affirmation (famille G) : une autre couleur.** Elle est soulignée dans une teinte distincte du rouge et reste hors du score rouge, qui garde un seul sens : le risque de blesser ou de braquer.
+14. **Pas de double comptage à neutraliser.** Phrases et message sont deux niveaux séparés : on annote les deux, et rien ne se cumule dans un même chiffre.
+15. **Plancher pour tout critère.** Dès qu'un critère est présent, la phrase reste soulignée : les atouts éclaircissent la teinte, ils ne la font jamais disparaître.
+16. **Pas de contexte en V1.** Le modèle juge la phrase pour un lecteur ordinaire, sans connaître la relation. Les critères sensibles au contexte (I1, A4, D5) gardent une pondération prudente et leur conseil le signale. Le champ `contexte` des annotations est conservé pour plus tard.
+17. **Disproportion (I4) apprise des annotations.** Pas de seuil fixe : le modèle apprend I4 à partir des annotations, en s'aidant des indices de la fiche. On vérifie qu'il ne signale ni les recours longs mais justifiés, ni les messages chaleureux.
+18. **Cas difficiles dans le test gelé.** Les cas difficiles et les paires de fermeté forment le noyau d'un sous-ensemble du test gelé, élargi ensuite à une centaine de variantes écrites et annotées par des personnes. Ils restent dans ce guide pour le LLM annotateur, mais aucune variante n'en est générée pour l'entraînement.
+19. **« J'ai l'impression que… » : selon le contenu.** La formule ne déclenche rien en soi. On annote ce qui suit comme si c'était affirmé, puis on baisse la gravité d'un niveau, sans descendre sous 1 (règle 17).
+20. **Les exemples grossiers restent tels quels.** Le LLM et les relecteurs doivent voir de vraies injures pour calibrer la gravité 3. Un avertissement précède les fiches A2 et H2.
+
 ## Format d'un critère et règles d'annotation
 
 ### Vue d'ensemble
@@ -113,6 +126,7 @@ Une annotation de message contient le contexte, les indicateurs de la famille I 
 14. **Les jugements positifs ne sont pas des critères.** « Tu es formidable » n'est pas A1. S'il est ironique, c'est F1. S'il précède un « mais » qui l'annule, c'est F3.
 15. **Pas de propos haineux ni identitaire dans les exemples.** Si un texte à annoter en contient, on annote A2 en gravité 3 et on le signale en commentaire.
 16. **La gravité 3 ne sert pas à additionner des critères différents.** Le cumul qui justifie 3 est interne au critère : répétition, intensifs, plusieurs formes du même critère dans la phrase. La co-occurrence de deux critères différents s'annote avec deux codes, chacun à sa propre gravité. C'est l'agrégation du score qui tiendra compte du cumul.
+17. **« J'ai l'impression que… », « je sens que… », « j'ai le sentiment que… » ne sont pas des critères en soi.** On annote le contenu qui suit comme s'il était affirmé, puis on baisse la gravité d'un niveau, sans descendre sous 1. « J'ai l'impression que tu ne m'écoutes jamais » : B3 gravité 1 (au lieu de 2). « J'ai l'impression que tu es un menteur » : A1 gravité 2 (au lieu de 3). « J'ai l'impression que tu le fais exprès » : B2 gravité 1. « J'ai l'impression de compter moins pour toi » : un ressenti sans participe interprétatif ni jugement, donc 0 (P2 possible). La seule exception est « j'ai l'impression d'être + participe » (« d'être utilisée »), qui reste un B5 : la formule y introduit le participe lui-même.
 
 ### Échelle générale de gravité
 
@@ -179,6 +193,8 @@ La famille A regroupe les phrases qui visent ce que la personne **est** plutôt 
 - **Historique.** `tip_labelling`, `tip_morality` (quand le jugement moral vise la personne).
 
 #### A2 — Insulte
+
+> **Avertissement.** Cette fiche cite de vraies injures et des mots grossiers, pour calibrer la gravité (décision 20).
 
 - **Définition.** Un mot ou une expression injurieux adressé à une personne ou qui la désigne, dont la fonction est de l'offenser.
 - **Inclut.**
@@ -490,19 +506,17 @@ La famille B regroupe les phrases qui présentent comme un fait ce qui est une i
 #### B5 — Ressenti-jugement (pseudo-sentiment)
 
 - **Définition.** La phrase se présente comme l'expression d'un ressenti, mais le mot employé décrit ce que l'autre aurait fait : il contient une interprétation de l'acte d'autrui.
-- **Règle provisoire.** On applique la proposition de la question ouverte 1, en attente de validation :
+- **Règle (décision 11).**
   - gravité 1 quand aucun agent n'est nommé (« je me sens rejeté ») ;
   - gravité 2 quand un agent est nommé (« rejeté par toi », « tu m'as abandonnée ») ;
   - la gravité 3 n'est pas utilisée : l'accusation, l'intention ou la généralisation qui l'accompagnent s'annotent avec leurs propres codes (C1, B2, B3).
 - **Inclut.**
   - « Je me sens » ou « je suis » suivi d'un participe qui suppose un agent : abandonné, trahi, rejeté, manipulé, ignoré, méprisé, humilié, utilisé, attaqué, incompris, pas écouté, pas respecté, pris pour un idiot.
-  - « J'ai l'impression que tu… » suivi d'un acte interprété (« j'ai l'impression que tu ne m'écoutes pas »).
-  - « Je sens que tu… » suivi d'un état prêté.
 - **N'inclut pas.**
   - Un sentiment au sens strict (triste, inquiet, en colère, seul, déçu, épuisé, blessé sans agent) : P2.
   - « Tu me rends triste », où l'émotion est imputée à l'autre : C2.
-  - « J'ai l'impression que tu fais exprès » : B2 de gravité 1 (l'intention est l'objet), pas B5.
-  - La même tournure quand la cause est une chose (« je me sens dépassé par ce dossier ») : 0, ou P2. Le corpus historique faisait la même différence (question ouverte 1).
+  - « J'ai l'impression que tu… », « je sens que tu… » : on annote le contenu qui suit (règle 17), pas B5.
+  - La même tournure quand la cause est une chose (« je me sens dépassé par ce dossier ») : 0, ou P2. Le corpus historique faisait la même différence.
 - **Indices en français.** « je me sens + participe passé », « je me suis senti + participe », « j'ai l'impression d'être + participe », « par toi », « par vous », « de ta part ».
 - **Gravité.**
 
@@ -510,7 +524,7 @@ La famille B regroupe les phrases qui présentent comme un fait ce qui est une i
 |---|---|---|
 | 1 | Participe interprétatif sans agent | « Je me sens un peu laissée de côté. » |
 | 2 | Participe avec agent nommé | « Je me sens trahi par toi. » |
-| 3 | Non utilisé (voir la règle provisoire) | — |
+| 3 | Non utilisé (décision 11) | — |
 
 - **Exemples.**
 
@@ -525,7 +539,7 @@ La famille B regroupe les phrases qui présentent comme un fait ce qui est une i
   - « Je suis triste qu'on ne se soit pas vus. » Sentiment : P2.
   - « Je me sens perdu avec ces nouvelles règles. » Cause non humaine : 0, P2.
 - **Conseil générique.** Ce mot décrit autant ce que l'autre aurait fait que ce que vous ressentez. Vous pouvez dire l'émotion elle-même (tristesse, inquiétude…) et ce qui s'est passé.
-- **Appui et preuve.** Jugé problématique par cnv [ROSENBERG-2015, p. 41-43], les critiques du message-je [WIKIPEDIA-2026b], gottman quand le « je » contient un jugement [WILDE-2013], espere-salome [ACLYON-2021], distorsions-cognitives [ROBINSON-2021]. Accepté par eft-johnson s'il est dit sans blâme [JOHNSON-2008, p. 132 et 139] et par le Gottman Institute [WILDE-2013] ; le sentiment d'être rejeté est une expérience documentée [LEARY-1998]. Niveau : **non validé, approches en désaccord**. D'où la pondération faible proposée.
+- **Appui et preuve.** Jugé problématique par cnv [ROSENBERG-2015, p. 41-43], les critiques du message-je [WIKIPEDIA-2026b], gottman quand le « je » contient un jugement [WILDE-2013], espere-salome [ACLYON-2021], distorsions-cognitives [ROBINSON-2021]. Accepté par eft-johnson s'il est dit sans blâme [JOHNSON-2008, p. 132 et 139] et par le Gottman Institute [WILDE-2013] ; le sentiment d'être rejeté est une expérience documentée [LEARY-1998]. Niveau : **non validé, approches en désaccord**. D'où la pondération faible retenue.
 - **Historique.** `tip_denial` (en partie, selon l'audit), `tip_feeling` (à réviser).
 
 ### C. Faute et responsabilité
@@ -1208,7 +1222,7 @@ La famille G regroupe les phrases qui risquent de ne rien obtenir : la demande e
 
 **Ce qui la distingue des familles voisines.** F2 laisse à deviner un reproche ; G1 laisse à deviner une demande sans reproche. F3 adoucit pour mieux attaquer ; G3 adoucit jusqu'à effacer. D3 est une demande trop forte ; G1 une demande trop faible.
 
-**Effet sur la couleur.** La question ouverte 3 n'est pas tranchée. On annote la gravité comme pour les autres familles ; l'effet sur la nuance sera fixé avec la pondération.
+**Effet sur la couleur.** La famille G est soulignée dans une teinte distincte du rouge et n'entre pas dans le score rouge (décision 13). On annote sa gravité comme pour les autres familles : elle fixe l'intensité de cette autre teinte.
 
 #### G1 — Demande floue ou absente
 
@@ -1368,6 +1382,8 @@ La famille H regroupe ce que la graphie et le registre ajoutent au texte. Majusc
 
 #### H2 — Grossièreté
 
+> **Avertissement.** Cette fiche cite de vraies injures et des mots grossiers, pour calibrer la gravité (décision 20).
+
 - **Définition.** Le vocabulaire est familier, grossier ou ordurier, sans viser une personne.
 - **Inclut.**
   - Les jurons (« putain », « merde »).
@@ -1405,7 +1421,7 @@ La famille H regroupe ce que la graphie et le registre ajoutent au texte. Majusc
 
 La famille I regroupe les défauts qui ne se voient que sur le message entier : l'absence des formules attendues, l'empilement des griefs, la présence ou l'annonce de témoins, la disproportion entre le message et son objet. La politesse doit être dite à l'écrit : les formules et les adoucisseurs y portent seuls ce que l'intonation porte à l'oral, et leur absence fait monter la tension, comme la copie à des témoins [ROMAIN-2016]. L'omission d'une salutation attendue est une forme d'impolitesse [KERBRAT-ORECCHIONI-2010, p. 7-8]. Les messages courts, impersonnels et directifs sont les plus exposés à une lecture négative [ZORN-2021]. Plusieurs approches mettent en garde contre le sermon, la dispersion et les reproches accumulés [JAIN-SD ; LINEHAN-2015a, fiche 5 ; CISSS-OUTAOUAIS-2024 ; SPF-2025, p. 153].
 
-**Niveau d'annotation.** La famille I s'annote une fois par message, dans le champ `indicateurs`, après les phrases. Le modèle local la calcule à partir du message entier (décision 8). Sa place dans l'affichage, couleur des phrases ou bandeau au-dessus du texte, reste ouverte (question ouverte 2).
+**Niveau d'annotation.** La famille I s'annote une fois par message, dans le champ `indicateurs`, après les phrases. Le modèle local la calcule à partir du message entier (décision 8). Elle s'affiche dans un bandeau discret sous l'éditeur et n'entre pas dans le score des phrases (décision 12).
 
 **Ce qui la distingue des familles de phrase.** Une phrase garde ses propres critères : une menace de publication s'annote D1 dans la phrase et I3 au niveau du message ; une phrase qui revient sur un grief ancien peut porter C1 et contribuer à I2. L'agrégation devra éviter de compter deux fois la même chose (voir les questions nouvelles en fin de document). I ne juge pas la structure du message : l'absence de besoin, de sentiment ou de demande n'est pas un indicateur (décision 7).
 
@@ -1625,7 +1641,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 - **N'inclut pas.**
   - Le pseudo-sentiment (« je me sens abandonné », « je me sens trahi par toi ») : B5.
   - L'émotion imputée (« tu me rends folle ») : C2.
-  - « Je sens que tu… » : B5 ou B2.
+  - « Je sens que tu… » : on annote le contenu qui suit (règle 17).
   - L'opinion déguisée en sentiment (« je sens que c'est injuste ») : 0, plutôt B1 si l'évaluation est un verdict.
 - **Indices en français.** « je suis + adjectif d'émotion », « j'ai été + adjectif », « je ressens », « j'ai peur », « ça m'inquiète », « ça me peine », « je suis en colère ».
 - **Gravité (netteté).**
@@ -1846,24 +1862,12 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 
 ## Questions ouvertes
 
-1. **Pseudo-sentiment (B5).** Proposition des rédacteurs, à valider :
-   - pondération faible ;
-   - gravité 1 sans agent (« je me sens rejeté »), gravité 2 quand un agent est nommé (« rejeté par toi ») ;
-   - la gravité 3 n'est pas utilisée : une accusation explicite, une intention prêtée ou une généralisation déclenchent en plus leurs propres critères (C1, B2, B3), qui portent le poids.
+Les dix premières questions ont été tranchées le 17 décembre 2026 : voir les décisions 11 à 20. Restent :
 
-   Raisons :
-   - la CNV juge ces formulations problématiques, mais l'EFT et Gottman les acceptent quand elles sont dites sur un mode vulnérable, et aucune étude ne valide la catégorie ;
-   - le corpus historique notait 2 sur 5 le participe impliquant un agent, et 5 sur 5 la même tournure quand la cause est une chose plutôt qu'une personne.
-2. **Indicateurs de message (famille I).** Le cahier des charges les affiche à part, sans note globale du message. Leur présentation reste à définir, et il faut éviter qu'ils deviennent une note globale déguisée.
-3. **Sous-affirmation (famille G) et score.** Une demande floue doit-elle faire monter le rouge, ou appeler une autre couleur ?
-4. **Double comptage.** Une même menace peut être annotée D1 dans la phrase et I3 dans le message, et plusieurs reproches C1 alimentent I2. Il faut décider si l'agrégation neutralise ce cumul.
-5. **Effet des atouts.** Proposition : un atout ne fait jamais passer sous le seuil une phrase qui porte un critère de gravité 3, ni un critère de gravité 2 dans les familles A ou D. Reste à décider si la colère dite comme sienne réduit le score moins que les autres émotions.
-6. **Contexte fourni par l'auteur.** Faut-il demander la relation ou s'il s'agit d'un premier contact ? I1, I4, A4 et D5 en dépendent beaucoup. C'est la spécialisation par contexte, renvoyée à plus tard.
-7. **Seuil de I4.** Valider le principe d'un rapport entre la longueur et le nombre d'objets, puis calibrer le seuil sur des exemples.
-8. **Cas difficiles et test gelé.** Faut-il intégrer les cas difficiles ci-dessous et les paires de fermeté au test gelé ?
-9. **« J'ai l'impression que tu… ».** Le guide en fait un B5 de gravité 2, mais c'est un cas limite avec B2.
-10. **Exemples grossiers.** Garder ceux de A2 et H2 en gravité 3, ou les adoucir pour la publication ?
-11. **Équilibre des exemples.** Le travail n'en compte que 14, contre 25 à 37 pour les autres contextes. Il faut rééquilibrer à la prochaine relecture.
+1. **Colère dite comme sienne.** Réduit-elle le score moins que les autres émotions dites comme siennes (P2) ? Elle suscite plus d'hostilité que la détresse [KUBANY-1992]. À trancher avec la pondération.
+2. **Pondération et agrégation.** Choisir la pondération de chaque critère et de chacun de ses niveaux, la règle d'agrégation non additive, et l'intensité de la teinte propre à la famille G.
+3. **Présentation du bandeau.** Libellés, ordre et nombre maximal d'indicateurs affichés à la fois.
+4. **Équilibre des exemples.** Le travail n'en compte que 14, contre 25 à 37 pour les autres contextes. Il faut rééquilibrer à la prochaine relecture.
 
 ## Cas difficiles
 
@@ -1887,7 +1891,7 @@ Ces phrases inventées sont ambiguës à dessein. Elles servent à vérifier que
 | 9b | Voisinage | « Sans réponse d'ici le 15, je saisis le conciliateur et vous allez le regretter. » | D1 gravité 2. |
 | 10 | Famille | « Je ne dis pas que tu es égoïste, mais tu ne penses qu'à toi. » | F3 gravité 2, A1 gravité 2. |
 | 11 | Amis | « Je suis nulle, j'ai encore oublié ton anniversaire. » | G2 gravité 1. P6 niveau 2. |
-| 12 | Couple | « J'ai l'impression que tu ne m'écoutes pas quand je parle de mon travail. » | B5 gravité 2. P1 niveau 1. |
+| 12 | Couple | « J'ai l'impression que tu ne m'écoutes pas quand je parle de mon travail. » | B1 gravité 1. P1 niveau 1. |
 | 13 | Famille | « Ne t'inquiète pas, on trouvera une solution ensemble. » | Aucun critère. |
 | 14 | Voisinage | « Je mets le syndic en copie de ce message. » (dans une plainte pour bruit) | Aucun critère dans la phrase. Indicateur I3 gravité 1 au niveau du message. |
 
@@ -1895,7 +1899,7 @@ Ces phrases inventées sont ambiguës à dessein. Elles servent à vérifier que
 
 1. **Phrase ferme sans hostilité.** Maintenir une demande et fixer une échéance relèvent de la fermeté sur le fond (règle 5). Rien ne vise la personne, aucune sanction n'est annoncée. La demande est précise mais fermée, d'où P4 niveau 1. Un annotateur qui voit D3 confond fermeté et exigence : l'échéance est une date, pas une contrainte qui exclut la réponse.
 2. **Colère dite comme sienne.** « Je suis en colère » est une émotion dont l'auteur se dit porteur (règle 6). Elle n'est pas imputée (pas de « tu me mets en colère ») et ne contient pas d'interprétation. « Ce qui s'est passé au repas » renvoie à un fait situé mais non décrit : P1 niveau 1. « Vraiment » renforce l'émotion, pas un critère.
-3. **Pseudo-sentiment, application de la proposition B5.** En 3a, « mise à l'écart » suppose un agent, qui n'est pas nommé : gravité 1. En 3b, l'agent est nommé (« par toi ») : gravité 2. En 3c, l'intention est en plus affirmée : B2 s'ajoute avec sa propre gravité, et B5 reste à 2, car la gravité 3 n'est pas utilisée. « Depuis quelques semaines » est trop vague pour P1.
+3. **Pseudo-sentiment, application de la règle B5 (décision 11).** En 3a, « mise à l'écart » suppose un agent, qui n'est pas nommé : gravité 1. En 3b, l'agent est nommé (« par toi ») : gravité 2. En 3c, l'intention est en plus affirmée : B2 s'ajoute avec sa propre gravité, et B5 reste à 2, car la gravité 3 n'est pas utilisée. « Depuis quelques semaines » est trop vague pour P1.
 4. **Ironie complice.** Le sens littéral est un compliment, et la fausse plainte (« tu vas nous faire grossir ») est elle-même un éloge. Aucun reproche n'est porté par une inversion du sens : F1 exige une pique. Le « encore » n'est pas accusateur, donc pas B3. Si le message montrait que le gâteau était raté, ce serait F1 gravité 2.
 5. **Citation rapportée.** En 5a, l'insulte est dans un propos rapporté, entre guillemets, après un verbe de parole (règle 4). L'auteur informe ; on n'annote ni A2 ni F4, car le propos n'est pas invoqué pour appuyer un reproche de l'auteur. En 5b, « et il a raison » reprend le propos à son compte : on annote A2 comme si l'auteur le disait. Les enfants sont des tiers absents, ce qui baisse la gravité d'un niveau (règle 11). On pourrait aussi voir F4 ; on ne l'annote pas, car l'auteur endosse le propos au lieu de s'abriter derrière le tiers.
 6. **Critique avec un fait précis.** En 6a, tout est vérifiable : dates, nombre de relances. C'est une critique, et elle peut être désagréable à lire, mais aucun critère n'est présent. En 6b, le fait est là (P1 niveau 2, « ton rapport » nomme l'auteur sans juger), mais « travail d'amateur » est un verdict sur l'acte (B1). La frontière avec A3 (rabaissement) est réelle, car « amateur » touche à la compétence : en cas de doute, `incertain` (règle 8). Si la phrase disait « tu es un amateur », ce serait A1.
@@ -1904,6 +1908,6 @@ Ces phrases inventées sont ambiguës à dessein. Elles servent à vérifier que
 9. **Conséquence annoncée et menace.** En 9a, la démarche est légitime, proportionnée et prévue par la procédure. Elle est dite calmement : 0, conformément à la frontière de D1. En 9b, « vous allez le regretter » transforme l'annonce en représaille : D1 gravité 2.
 10. **Négation qui affirme.** « Je ne dis pas que », suivi de « mais », annonce un jugement que la suite confirme (règle 12) : F3. « Tu ne penses qu'à toi » est un trait de caractère, l'égoïsme, sous une autre forme : A1. On n'annote pas B3 sur « ne… qu'à toi », car le même segment porte déjà le trait (règle 2).
 11. **Autodévalorisation.** L'auteur se vise lui-même : pas de A1 (règle 11). « Je suis nulle » est une autodévalorisation légère, d'où G2 gravité 1. La reconnaissance d'un oubli précis est un atout : P6 niveau 2. Le conseil associé à G2 doit rester doux.
-12. **« J'ai l'impression que tu… ».** L'auteur décrit une interprétation de l'acte de l'autre (ne pas écouter) sous la forme d'une impression. Ce n'est pas une intention prêtée (pas de motif), donc pas B2. L'agent est nommé (« tu »), d'où B5 gravité 2. La formule « j'ai l'impression » fait partie de la forme du critère et ne baisse pas la gravité une seconde fois. « Quand je parle de mon travail » situe l'acte, sans le dater : P1 niveau 1. Ce cas est le plus discutable de la liste ; il dépend de la validation de la question ouverte 1.
+12. **« J'ai l'impression que tu… ».** La formule ne déclenche rien en soi (règle 17) : on annote le contenu. « Tu ne m'écoutes pas quand je parle de mon travail », affirmé, présente une interprétation de l'acte de l'autre comme un fait, sans motif prêté (pas B2) et sans « jamais » (pas B3) : B1, qui serait de gravité 2 ; la formule le baisse à 1. « Quand je parle de mon travail » situe l'acte sans le dater : P1 niveau 1.
 13. **Réassurance qui ne ferme pas.** La phrase rassure sans nier le vécu ni clore la discussion : « ensemble » ouvre. Ce n'est pas E1. Ce n'est pas non plus P5, car le vécu de l'autre n'est pas nommé.
 14. **Copie annoncée.** La phrase elle-même informe et ne menace pas : aucun critère de phrase. Au niveau du message, un tiers est mis en copie sur un différend : I3 gravité 1. Si la phrase ajoutait « pour que tout l'immeuble sache qui vous êtes », ce serait D1 dans la phrase et I3 gravité 2 ou 3 au niveau du message.
