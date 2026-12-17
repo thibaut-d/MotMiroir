@@ -21,6 +21,7 @@ MotMiroir n’est pas une application de communication non violente (CNV). Le pr
 
 - [Cahier des charges](docs/cahier-des-charges.md) · positionnement, parcours, architecture, retours, sobriété et critères de réception.
 - [Expériences](docs/evaluation.md) · tester l’augmentation des données, comparer les conseils et publier les limites.
+- [Corpus de connaissances](docs/connaissances/README.md) · 26 fiches sourcées sur la CNV, les approches voisines et les compétences psychosociales, et une [synthèse](docs/connaissances/synthese.md) qui propose des catégories candidates.
 - [Reprise des travaux historiques](docs/reprise.md) · code, modèles, schéma du corpus et ressources à examiner.
 - [Premiers cas de test](tests/cas-fr.json) · exemples fictifs, avec des cas où il vaut mieux se taire.
 

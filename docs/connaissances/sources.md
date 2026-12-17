@@ -18,7 +18,7 @@ L’identifiant reprend le nom du premier auteur ou de l’organisme et l’ann�
 Circonscription de Saint-Étienne Sud, académie de Lyon (2021). *Quels seraient les 9 principes de base à enseigner à l’école pour apprendre à communiquer ?* Document pédagogique de quatre pages, inspiré de Jacques Salomé.
 - Accès : https://saint-etienne-sud.circo.ac-lyon.fr/spip/IMG/pdf/communication_9_principes_de_base.pdf · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : espere-salome
+- Cité dans : espere-salome, synthese
 
 ### ADRIANI-2024
 Adriani, P. A., Hino, P., Taminato, M., Okuno, M. F. P., Santos, O. V. et Fernandes, H. (2024). Non-violent communication as a technology in interpersonal relationships in health work: a scoping review. *BMC Health Services Research*, 24, 289. DOI 10.1186/s12913-024-10753-2.
@@ -30,7 +30,7 @@ Adriani, P. A., Hino, P., Taminato, M., Okuno, M. F. P., Santos, O. V. et Fernan
 Ames, D. L. et Fiske, S. T. (2013). Intentional harms are worse, even when they’re not. *Psychological Science*, 24(9), 1755-1762. DOI 10.1177/0956797613480507.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/23878021 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : conversations-difficiles
+- Cité dans : conversations-difficiles, synthese
 
 ### AMRHEIN-2003
 Amrhein, P. C., Miller, W. R., Yahne, C. E., Palmer, M. et Fulcher, L. (2003). Client commitment language during motivational interviewing predicts drug use outcomes. *Journal of Consulting and Clinical Psychology*, 71(5), 862-878. DOI 10.1037/0022-006X.71.5.862.
@@ -78,13 +78,13 @@ Barshay, J. (2023, 14 août ; mis à jour le 1er mai 2024). Is social-emotional 
 Bastianelli, L. et Ceridono, D. (2013). Drivers and Self Ego States in Social Cognitive TA: a research on drivers as protective strategies. *International Journal of Transactional Analysis Research*, 4(1), 30-38. Actes de la 2e conférence de recherche de l’EATA (2012). DOI 10.29044/v4i1p30.
 - Accès : https://www.ijtarp.org/article/download/20783/13757 · consulté le 2026-12-17
 - Statut : partiellement lu (résumé, introduction, cadre théorique, méthode et références, p. 30-32 et 37)
-- Cité dans : analyse-transactionnelle, process-communication
+- Cité dans : analyse-transactionnelle, process-communication, synthese
 
 ### BATESON-1956
 Bateson, G., Jackson, D. D., Haley, J. et Weakland, J. (1956). Toward a theory of schizophrenia. *Behavioral Science*, 1(4), 251-264. DOI 10.1002/bs.3830010402.
 - Accès : https://consensus.app/papers/details/w:1bc44d7b-6291-4fc4-b32f-3687c571f641/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : palo-alto
+- Cité dans : palo-alto, synthese
 
 ### BATHINA-2021
 Bathina, K. C., ten Thij, M., Lorenzo-Luaces, L., Rutter, L. A. et Bollen, J. (2021). Individuals with depression express more distorted thinking on social media. *Nature Human Behaviour*, 5(4), 458-466. DOI 10.1038/s41562-021-01050-7.
@@ -126,7 +126,7 @@ Beck, A. T. (1988). *Love Is Never Enough: How Couples Can Overcome Misunderstan
 Beck, J. S. et Cotterell, N. (2025). *A Cognitive-Behavioral Approach to Relationships*. Brochure, Beck Institute for Cognitive Behavior Therapy.
 - Accès : https://beckinstitute.org/wp-content/uploads/2025/08/A-Cognitive-Behavioral-Approach-to-Relationships-2025.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (p. 1-4)
-- Cité dans : distorsions-cognitives
+- Cité dans : distorsions-cognitives, synthese
 
 ### BERNE-1964
 Berne, E. (1964). *Games People Play: The Psychology of Human Relationships*. Grove Press. Réédition Random House/Ballantine, 2004, ISBN 978-0-345-41003-0.
@@ -138,19 +138,19 @@ Berne, E. (1964). *Games People Play: The Psychology of Human Relationships*. Gr
 Bianchi, A. (2006). Missed signals: Why e-mail messages are so often misunderstood. *Stanford Social Innovation Review*, printemps 2006, p. 14.
 - Accès : https://ssir.org/images/articles/2006SP_upfront_MissedSignals.pdf · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### BIPPUS-2005
 Bippus, A. M. et Young, S. L. (2005). Owning your emotions: Reactions to expressions of self- versus other-attributed positive and negative emotions. *Journal of Applied Communication Research*, 33(1), 26-45. DOI 10.1080/0090988042000318503.
 - Accès : https://en.wikipedia.org/wiki/I-message · consulté le 2026-12-17
 - Statut : cité de seconde main par WIKIPEDIA-2026b
-- Cité dans : message-je-gordon
+- Cité dans : message-je-gordon, synthese
 
 ### BLUNDEN-2020
 Blunden, H. et Brodsky, A. (2020). Beyond the emoticon: Are there unintentional cues of emotion in email? *Personality and Social Psychology Bulletin*, 47(4), 565-579 (publié en ligne en 2020, numéro de 2021). DOI 10.1177/0146167220936054.
 - Accès : https://consensus.app/papers/details/w:f92bfb8f-157e-4c9e-ad27-5f92a88cdf0a/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### BORKAN-2019
 Borkan, D., Dixon, L., Sorensen, J., Thain, N. et Vasserman, L. (2019). Nuanced Metrics for Measuring Unintended Bias with Real Data for Text Classification. *Companion Proceedings of The 2019 World Wide Web Conference (WWW ’19)*. arXiv:1903.04561.
@@ -168,19 +168,19 @@ Bower, S. A. et Bower, G. H. (2004). *Asserting Yourself: A Practical Guide for 
 Brajovic Car, K., Hadzi Pesic, M. et Nedeljkovic, J. (2013). The Development of a Psychodiagnostic Instrument Based on Ego state, Impasse and Drama Triangle Concepts (ZESUI). *International Journal of Transactional Analysis Research*, 4(1), 39-48. DOI 10.29044/v4i1p39.
 - Accès : https://ijtarp.org/article/download/20784/13758 · consulté le 2026-12-17
 - Statut : partiellement lu (résumé, introduction, résultats de l’analyse factorielle)
-- Cité dans : analyse-transactionnelle, triangle-karpman
+- Cité dans : analyse-transactionnelle, synthese, triangle-karpman
 
 ### BRINKERHOFF-SD
 Brinkerhoff, J. (sans date). *Nonviolent Communication – Marshall Rosenberg*. Synthèse de lecture, document de cours, College of Education, University of New Mexico.
 - Accès : https://www.unm.edu/~jbrink/595/resources/Nonviolent_Communication.doc · consulté le 2026-12-17
 - Statut : partiellement lu (synthèse consultée par extraits)
-- Cité dans : cnv, entretien-motivationnel
+- Cité dans : cnv, entretien-motivationnel, synthese
 
 ### BROWN-1987
 Brown, P. et Levinson, S. C. (1987). *Politeness: Some Universals in Language Usage*. Cambridge University Press. Version augmentée de Brown et Levinson (1978).
 - Accès : https://consensus.app/papers/details/w:5f9b7dc1-4fee-4273-baf6-7ad6fcec6d18/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : politesse-face
+- Cité dans : politesse-face, synthese
 
 ### BURNS-1980
 Burns, D. D. (1980). *Feeling Good: The New Mood Therapy*. William Morrow.
@@ -192,13 +192,13 @@ Burns, D. D. (1980). *Feeling Good: The New Mood Therapy*. William Morrow.
 Burns, D. D. (2008). *Feeling Good Together: The Secret to Making Troubled Relationships Work*. Broadway Books. Réédition en poche : Harmony, 2010, ISBN 978-0-7679-2082-7.
 - Accès : https://penguinrandomhouse.com/books/21547/feeling-good-together-by-david-d-burns-md · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : distorsions-cognitives
+- Cité dans : distorsions-cognitives, synthese
 
 ### BYRON-2008
 Byron, K. (2008). Carrying too heavy a load? The communication and miscommunication of emotion by email. *Academy of Management Review*, 33(2), 309-327. DOI 10.5465/amr.2008.31193163.
 - Accès : https://consensus.app/papers/details/w:7db2ac38-75b7-4757-a363-b45b8aac5c2a/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### CARRERE-1999
 Carrère, S. et Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. *Family Process*, 38(3), 293-301. DOI 10.1111/j.1545-5300.1999.00293.x.
@@ -216,7 +216,7 @@ Collaborative for Academic, Social, and Emotional Learning (2020). *CASEL’s SE
 Center for Creative Leadership (2025, 19 août). Article en ligne sur l’écart entre intention et impact et le modèle SBII (Situation-Behavior-Impact-Intent), d’après les travaux de B. Gentry et S. Young.
 - Accès : https://www.ccl.org/articles/leading-effectively-articles/closing-the-gap-between-intent-vs-impact-sbii/ · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : feedback-sbi
+- Cité dans : feedback-sbi, synthese
 
 ### CEDAR-1990
 Cedar, B. et Levant, R. F. (1990). A meta-analysis of the effects of Parent Effectiveness Training. *The American Journal of Family Therapy*, 18, 373-384.
@@ -240,7 +240,7 @@ Chen, Z., Lu, Y. et Wang, W. Y. (2023). Empowering psychotherapy with large lang
 Chen, H.-W., Wu, J.-C., Kang, Y.-N., Chiu, Y.-J. et Hu, S. H. (2023). Assertive communication training for nurses to speak up in cases of medical errors: A systematic review and meta-analysis. *Nurse Education Today*, 126, 105831. DOI 10.1016/j.nedt.2023.105831.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/37121073/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : desc-affirmation-de-soi
+- Cité dans : desc-affirmation-de-soi, synthese
 
 ### CHEUNG-2003
 Cheung, S.-K. et Kwok, S. Y. C. (2003). How do Hong Kong children react to maternal I-messages and inductive reasoning? *The Hong Kong Journal of Social Work*, 37(1), 3-14. DOI 10.1142/S0219246203000020.
@@ -252,7 +252,7 @@ Cheung, S.-K. et Kwok, S. Y. C. (2003). How do Hong Kong children react to mater
 Chiril, P., Moriceau, V., Benamara, F., Mari, A., Origgi, G. et Coulomb-Gully, M. (2020). He said “who’s gonna take care of your children when you are at ACL?”: Reported Sexist Acts are Not Sexist. *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics*, p. 4055-4066. DOI 10.18653/v1/2020.acl-main.373.
 - Accès : https://aclanthology.org/2020.acl-main.373.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (sections 3 et 4)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### CHOY-1990
 Choy, A. (1990). The Winner’s Triangle. *Transactional Analysis Journal*, 20(1), 40-46. DOI 10.1177/036215379002000105.
@@ -270,19 +270,19 @@ Cipriano, C., Strambler, M. J., Naples, L. H., Ha, C., Kirk, M., Wood, M., Sehga
 CISSS de l’Outaouais (mise en ligne en 2024). *Affirmation de soi, fiche H2 : Comment s’affirmer au quotidien ?* Fiche reproduite du *Guide de pratique : éducation psychologique et autosoins* (2020), équipe de santé mentale de première ligne de Drummond, CIUSSS de la Mauricie-et-du-Centre-du-Québec. Deux pages.
 - Accès : https://cisss-outaouais.gouv.qc.ca/wp-content/uploads/2024/12/Comment-saffirmer-au-quotidien-Fiche-H2.pdf · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : desc-affirmation-de-soi
+- Cité dans : desc-affirmation-de-soi, synthese
 
 ### CRC-SD
 Conflict Research Consortium (sans date). Summary of “Difficult Conversations: How to Discuss What Matters Most”. Résumé de l’ouvrage de D. Stone, B. Patton et S. Heen, *Beyond Intractability*, University of Colorado.
 - Accès : https://www.beyondintractability.org/bksum/stone-difficult · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : conversations-difficiles
+- Cité dans : conversations-difficiles, synthese
 
 ### CRUCIAL-LEARNING-SD
 Crucial Learning (anciennement VitalSmarts) (sans date). The Evidence. Page de présentation des études de l’entreprise.
 - Accès : https://cruciallearning.com/resource-center/research/ · consulté le 2026-12-17
 - Statut : partiellement lu (page de présentation consultée par extraits ; rapports eux-mêmes non lus)
-- Cité dans : conversations-cruciales
+- Cité dans : conversations-cruciales, synthese
 
 ### CUIJPERS-2023
 Cuijpers, P., Miguel, C., Harrer, M., Plessen, C. Y., Ciharova, M., Ebert, D. et Karyotaki, E. (2023). Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression: a comprehensive meta-analysis including 409 trials with 52,702 patients. *World Psychiatry*, 22(1), 105-115. DOI 10.1002/wps.21069.
@@ -306,7 +306,7 @@ Culpeper, J., Bousfield, D. et Wichmann, A. (2003). Impoliteness revisited: with
 Danescu-Niculescu-Mizil, C., Sudhof, M., Jurafsky, D., Leskovec, J. et Potts, C. (2013). A computational approach to politeness with application to social factors. *Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics*. ACL Anthology P13-1025.
 - Accès : https://aclanthology.org/P13-1025.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (sections 1 à 4 et résultats de la section 5)
-- Cité dans : politesse-face, taxonomies-tal
+- Cité dans : politesse-face, synthese, taxonomies-tal
 
 ### DANET-2020
 Danet Danet, A. (2020). La comunicación noviolenta entre teoría y práctica. Una revisión sistemática. *Revista de Paz y Conflictos*, 13(1), 35-55. DOI 10.30827/revpaz.v13i1.9547.
@@ -318,13 +318,13 @@ Danet Danet, A. (2020). La comunicación noviolenta entre teoría y práctica. U
 Davidson, T., Warmsley, D., Macy, M. et Weber, I. (2017). Automated Hate Speech Detection and the Problem of Offensive Language. *Proceedings of the Eleventh International AAAI Conference on Web and Social Media (ICWSM 2017)*. arXiv:1703.04009.
 - Accès : https://arxiv.org/pdf/1703.04009 · consulté le 2026-12-17
 - Statut : partiellement lu (introduction, données et résultats)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### DEDREU-2000
 De Dreu, C. K. W., Weingart, L. R. et Kwon, S. (2000). Influence of social motives on integrative negotiation: A meta-analytic review and test of two theories. *Journal of Personality and Social Psychology*, 78(5), 889-905. DOI 10.1037/0022-3514.78.5.889.
 - Accès : https://dare.uva.nl/id/403ebedc-c455-47a0-8a00-803afaed87b3 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : negociation-raisonnee
+- Cité dans : negociation-raisonnee, synthese
 
 ### DELISLE-2016
 Delisle, M., Grymonpre, R., Whitley, R. et Wirtzfeld, D. (2016). Crucial Conversations: An interprofessional learning opportunity for senior healthcare students. *Journal of Interprofessional Care*, 30(6), 777-786. DOI 10.1080/13561820.2016.1215971.
@@ -354,7 +354,7 @@ Durlak, J. A., Weissberg, R. P., Dymnicki, A. B., Taylor, R. D. et Schellinger, 
 Elliott, R., Bohart, A. C., Watson, J. C. et Murphy, D. (2018). Therapist empathy and client outcome: An updated meta-analysis. *Psychotherapy*, 55(4), 399-410. DOI 10.1037/pst0000175.
 - Accès : https://strathprints.strath.ac.uk/66200/1/Elliott_etal_Psychotherapy_2018_Therapist_empathy_and_client_outcome_an_updated.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (résumé, méthode, résultats, limites, recommandations)
-- Cité dans : approche-centree-personne
+- Cité dans : approche-centree-personne, synthese
 
 ### EMERALD-2005
 Emerald, D. (2005). *The Power of TED* (*The Empowerment Dynamic)*. Polaris Publishing. ISBN 978-0-9771441-0-5. Éditions révisées en 2009 (ISBN 978-0-9771441-1-2) et 2015 (ISBN 978-0-9968718-0-8).
@@ -366,7 +366,7 @@ Emerald, D. (2005). *The Power of TED* (*The Empowerment Dynamic)*. Polaris Publ
 Emerald, D. (2015). *Making the Shift from Drama to Empowerment*. Document de présentation de TED* (*The Empowerment Dynamic), tiré de *The Power of TED**, deux pages.
 - Accès : https://cdn.shopify.com/s/files/1/0278/5810/8509/files/TED-the_empowerment_dynamic.pdf · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : triangle-karpman
+- Cité dans : synthese, triangle-karpman
 
 ### EPINAT-DUCLOS-2021
 Epinat-Duclos, J., Foncelle, A., Quesque, F., Chabanat, E., Duguet, A., Van der Henst, J.-B. et Rossetti, Y. (2021). Does nonviolent communication education improve empathy in French medical students? *International Journal of Medical Education*, 12, 205-218. DOI 10.5116/ijme.615e.c507.
@@ -414,7 +414,7 @@ Foncelle, A., Quesque, F., Caudrelier, T., Van Der Henst, J.-B. et Rossetti, Y. 
 Friedman, R. A. et Currall, S. C. (2003). Conflict escalation: Dispute exacerbating elements of e-mail communication. *Human Relations*, 56(11), 1325-1347. DOI 10.1177/00187267035611003.
 - Accès : https://consensus.app/papers/details/w:a5f1aad6-cebd-4792-9bb2-f66dd02e3bd7/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### FROST-2018
 Frost, H., Campbell, P., Maxwell, M., O’Carroll, R. E., Dombrowski, S. U., Williams, B., Cheyne, H., Coles, E. et Pollock, A. (2018). Effectiveness of Motivational Interviewing on adult behaviour change in health and social care settings: A systematic review of reviews. *PLoS One*, 13(10), e0204890. DOI 10.1371/journal.pone.0204890.
@@ -444,7 +444,7 @@ Ginott, H. G. (1965). *Between Parent and Child*. Macmillan.
 Glaser, T. (sans date). Summary of “Getting to Yes: Negotiating Agreement Without Giving In”. Conflict Research Consortium, *Beyond Intractability*, University of Colorado. Résumé de la 3e édition.
 - Accès : https://www.beyondintractability.org/bksum/fisher-getting · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : negociation-raisonnee
+- Cité dans : negociation-raisonnee, synthese
 
 ### GOFFMAN-1967
 Goffman, E. (1967). *Interaction Ritual: Essays on Face-to-Face Behavior*. Anchor Books. Contient l’essai « On Face-Work ». Traduction française : *Les rites d’interaction*, Minuit, 1974.
@@ -462,13 +462,13 @@ Gordon, T. (1970). *P.E.T.: Parent Effectiveness Training*. Peter H. Wyden. Trad
 Gordon, T. (2018, 10 septembre). What are the roadblocks to helping your child? *Gordon Training International* (blog). Extrait du *P.E.T. Participant Workbook* (éd. 2017).
 - Accès : https://www.gordontraining.com/parenting/roadblocks-helping-child/ · consulté le 2026-12-17
 - Statut : partiellement lu (page consultée par extraits)
-- Cité dans : message-je-gordon
+- Cité dans : message-je-gordon, synthese
 
 ### GORDON-SD
 Gordon, T. (sans date). *Origins of the Gordon Model*. Gordon Training International.
 - Accès : https://www.gordontraining.com/?p=234 · consulté le 2026-12-17
 - Statut : partiellement lu (page consultée par extraits)
-- Cité dans : approche-centree-personne, message-je-gordon
+- Cité dans : approche-centree-personne, message-je-gordon, synthese
 
 ### GOTTMAN-1998
 Gottman, J. M., Coan, J., Carrère, S. et Swanson, C. (1998). Predicting marital happiness and stability from newlywed interactions. *Journal of Marriage and the Family*, 60(1), 5-22. DOI 10.2307/353438.
@@ -486,7 +486,7 @@ Gottman, J. M. et Silver, N. (1999). *The Seven Principles for Making Marriage W
 The Gottman Institute, équipe éditoriale (2013, 26 avril ; mis à jour en octobre 2026). The Four Horsemen: The antidotes. *The Gottman Institute* (blog).
 - Accès : https://www.gottman.com/blog/the-four-horsemen-the-antidotes/ · consulté le 2026-12-17
 - Statut : partiellement lu (page consultée par extraits)
-- Cité dans : gottman
+- Cité dans : gottman, synthese
 
 ### GRENNY-2009
 Grenny, J. (2009). Crucial conversations: The most potent force for eliminating disruptive behavior. *Critical Care Nursing Quarterly*, 32(1), 58-61. DOI 10.1097/01.CNQ.0000343136.57813.f6.
@@ -504,19 +504,19 @@ Grenny, J., Patterson, K., McMillan, R., Switzler, A. et Gregory, E. (2022). *Cr
 Griffin, E., Ledbetter, A. et Sparks, G. (2015). *A First Look at Communication Theory* (9e éd.). McGraw-Hill. Chapitre 13, « The Interactional View of Paul Watzlawick », p. 164-174, archivé par l’auteur avec ses notes.
 - Accès : https://www.afirstlook.com/docs/interactionalview.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (chapitre 13 archivé, lu en entier, avec notes)
-- Cité dans : palo-alto
+- Cité dans : palo-alto, synthese
 
 ### GUNRAJ-2016
 Gunraj, D. N., Drumm-Hewitt, A. M., Dashow, E. M., Upadhyay, S. S. N. et Klin, C. M. (2016). Texting insincerely: The role of the period in text messaging. *Computers in Human Behavior*, 55, 1067-1075. DOI 10.1016/j.chb.2015.11.003.
 - Accès : https://researchconnect.suny.edu/en/publications/texting-insincerely-the-role-of-the-period-in-text-messaging/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### HAND-2022
 Hand, C. J., Burd, K., Oliver, A. et Robus, C. (2022). Interactions between text content and emoji types determine perceptions of both messages and senders. *Computers in Human Behavior Reports*, 8, 100242. DOI 10.1016/j.chbr.2022.100242.
 - Accès : https://consensus.app/papers/details/w:ab323163-3631-466e-b004-c4787c8b53cb/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### HARRIS-1967
 Harris, T. A. (1967). *I’m OK, You’re OK*. Harper & Row. ISBN d’une réédition : 978-0-06-072427-6.
@@ -546,7 +546,7 @@ Hettema, J., Steele, J. et Miller, W. R. (2005). Motivational interviewing. *Ann
 Heyman, R. E. et Smith Slep, A. M. (2001). The hazards of predicting divorce without crossvalidation. *Journal of Marriage and Family*, 63(2), 473-479. DOI 10.1111/j.1741-3737.2001.00473.x.
 - Accès : https://pmc.ncbi.nlm.nih.gov/articles/PMC1622921 · consulté le 2026-12-17
 - Statut : partiellement lu (données, méthode, résultats et conclusions)
-- Cité dans : gottman
+- Cité dans : gottman, synthese
 
 ### HOFFMAN-2009
 Hoffman, D. M. (2009). Reflecting on social emotional learning: A critical perspective on trends in the United States. *Review of Educational Research*, 79(2), 533-556. DOI 10.3102/0034654308325184.
@@ -564,7 +564,7 @@ Holden, G. (2024). Notice de l’article « A comprehensive meta-analysis on the
 Holtgraves, T. et Yang, J.-N. (1992). Interpersonal underpinnings of request strategies: General principles and differences due to culture and gender. *Journal of Personality and Social Psychology*, 62(2), 246-256. DOI 10.1037/0022-3514.62.2.246.
 - Accès : https://consensus.app/papers/details/w:cbe50505-f4ae-41d1-8c30-a2b646840c76/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : politesse-face
+- Cité dans : politesse-face, synthese
 
 ### HOLTGRAVES-2020
 Holtgraves, T. et Robinson, C. (2020). Emoji can facilitate recognition of conveyed indirect meaning. *PLoS ONE*, 15(4), e0232361. DOI 10.1371/journal.pone.0232361.
@@ -582,7 +582,7 @@ Jackson, J. B., Codecá, L., Miller, R. B., Simpson, J. E., O’Leary, A. M. et 
 Anonyme (sans date). *Engaging Cooperation*. Résumé en carte mentale du chapitre 2 de *How to Talk So Kids Will Listen*, projet « awesome-books-mindmap » hébergé sur GitHub Pages (compte sachinjain024). Source non officielle, de faible autorité.
 - Accès : https://sachinjain024.github.io/awesome-books-mindmap/how-to-talk-so-kids-will-listen/chapters/chapter-02.html · consulté le 2026-12-17
 - Statut : partiellement lu (résumé du chapitre 2 consulté)
-- Cité dans : faber-mazlish
+- Cité dans : faber-mazlish, synthese
 
 ### JEONG-2022
 Jeong, J.-G. et Choi, S.-B. (2022). A multi-level analysis of the impact of authentic leadership and radical candor on team and individual performance: The mediating role of feedback behavior and team feedback climate. *Korean Management Review*, 51(4), 1097-1144. DOI 10.17287/kmr.2022.51.4.1097.
@@ -606,19 +606,19 @@ Jigsaw (sans date). *Perspective API Model Card: Toxicity* (anglais). Dépôt co
 Jimmink, J. (2025). *Winners Triangle and Drama Triangle: the Basics*. Toolshero, publié le 15 décembre 2025, mis à jour le 1er mars 2026.
 - Accès : https://www.toolshero.com/communication-methods/winners-triangle/ · consulté le 2026-12-17
 - Statut : partiellement lu (page consultée par extraits)
-- Cité dans : triangle-karpman
+- Cité dans : synthese, triangle-karpman
 
 ### JOHNSON-2008
 Johnson, S. (2008). *Hold Me Tight: Seven Conversations for a Lifetime of Love*. Little, Brown. Conversation 3, « Revisiting a Rocky Moment », p. 121-140, extrait publié sur le site de l’autrice.
 - Accès : https://drsuejohnson.com/wp-content/uploads/2020/04/HoldMeTight_Except_Conversation3.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (conversation 3, p. 121-140, lue en entier)
-- Cité dans : cnv, eft-johnson, triangle-karpman
+- Cité dans : cnv, eft-johnson, synthese, triangle-karpman
 
 ### JOHNSTON-SD
 Johnston, T. (sans date). *Book Review – Games People Play by Eric Berne, M.D.* Note de lecture, six pages, hébergée sur la page enseignante de T. Johnston, Palomar College. Elle cite le livre de Berne (édition de 2004) avec les numéros de page.
 - Accès : https://pages.palomar.edu/tjohnston2/wp-content/uploads/sites/121/2019/03/2-Book-Review-Games-People-Play.pdf · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : analyse-transactionnelle
+- Cité dans : analyse-transactionnelle, synthese
 
 ### JOUSSEMET-2018
 Joussemet, M., Mageau, G. A., Larose, M.-P., Briand, M. et Vitaro, F. (2018). How to talk so kids will listen & listen so kids will talk: a randomized controlled trial evaluating the efficacy of the how-to parenting program on children’s mental health compared to a wait-list control group. *BMC Pediatrics*, 18, 257. DOI 10.1186/s12887-018-1227-3.
@@ -654,13 +654,13 @@ Kahler, T. (2008). *The Process Therapy Model: The Six Personality Types with Ad
 Kamins, M. L. et Dweck, C. S. (1999). Person versus process praise and criticism: Implications for contingent self-worth and coping. *Developmental Psychology*, 35(3), 835-847. DOI 10.1037/0012-1649.35.3.835.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/10380873 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : feedback-sbi
+- Cité dans : feedback-sbi, synthese
 
 ### KARPMAN-1968
 Karpman, S. B. (1968). Fairy tales and script drama analysis. *Transactional Analysis Bulletin*, 7(26), 39-43. Republié sur le site de l’auteur.
 - Accès : https://karpmandramatriangle.com/pdf/DramaTriangle.pdf ; https://karpmandramatriangle.com/dt_article_only.html · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : analyse-transactionnelle, triangle-karpman
+- Cité dans : analyse-transactionnelle, synthese, triangle-karpman
 
 ### KASHTAN-2005
 Kashtan, I. (2005). *Parenting From Your Heart: Sharing the Gifts of Compassion, Connection, and Choice*. PuddleDancer Press. ISBN 978-1-892005-08-3.
@@ -672,7 +672,7 @@ Kashtan, I. (2005). *Parenting From Your Heart: Sharing the Gifts of Compassion,
 Kashtan, M. (2012, 14 juin). Basic Pitfalls of Using NVC. *The Fearless Heart* (blog), repris par BayNVC.
 - Accès : https://baynvc.blogspot.com/2012/06/basic-pitfalls-of-using-nvc.html · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : cnv
+- Cité dans : cnv, synthese
 
 ### KASHTAN-2020
 Kashtan, M. (2020, 27 avril). Transforming the Social Order Through Personal Practice? (3): The Case of Nonviolent Communication. *Psychology Today*, blog *Acquired Spontaneity*.
@@ -696,7 +696,7 @@ Kerbrat-Orecchioni, C. (1992). *Les interactions verbales*, tome II. Armand Coli
 Kerbrat-Orecchioni, C. (2010). L’impolitesse en interaction : aperçus théoriques et étude de cas. *Lexis*, numéro spécial 2. Université Jean Moulin Lyon 3. DOI 10.4000/lexis.796.
 - Accès : https://philologie-romane.eu/index.php/download_file/view/369/186 · consulté le 2026-12-17
 - Statut : partiellement lu (cadre théorique, cas des débats télévisés et conclusion ; cas scolaire parcouru ; pages citées selon la pagination du PDF)
-- Cité dans : politesse-face
+- Cité dans : politesse-face, synthese
 
 ### KERBRAT-ORECCHIONI-2014
 Kerbrat-Orecchioni, C. (2014). (Im)politesse et gestion des faces dans deux types de situations communicatives : petits commerces et débats électoraux. *Pragmática Sociocultural / Sociocultural Pragmatics*, 2(2), 293-326. DOI 10.1515/soprag-2014-0021.
@@ -726,13 +726,13 @@ King, C., Edlington, T. et Williams, B. (2020). Avoiding difficult conversations
 Kitazawa, E. (2023, 2 mars ; mis à jour le 13 mars). How to talk so your kids will listen: Faber & Mazlish explain. *Shortform* (blog).
 - Accès : https://www.shortform.com/blog/how-to-talk-so-your-kids-will-listen/ · consulté le 2026-12-17
 - Statut : partiellement lu (page consultée par extraits)
-- Cité dans : faber-mazlish
+- Cité dans : faber-mazlish, synthese
 
 ### KLUGER-1996
 Kluger, A. N. et DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. *Psychological Bulletin*, 119(2), 254-284. DOI 10.1037/0033-2909.119.2.254.
 - Accès : https://mrbartonmaths.com/resourcesnew/8.%20Research/Marking%20and%20Feedback/The%20effects%20of%20feedback%20interventions.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (résumé, méthode, résultats des modérateurs et tableau 2)
-- Cité dans : feedback-sbi, radical-candor
+- Cité dans : feedback-sbi, radical-candor, synthese
 
 ### KLUGER-2023
 Kluger, A. N., Lehmann, M., Aguinis, H., Itzchakov, G., Gordoni, G., Zyberaj, J. et Bakaç, C. (2024, en ligne en 2023). A meta-analytic systematic review and theory of the effects of perceived listening on work outcomes. *Journal of Business and Psychology*, 39, 295-344. DOI 10.1007/s10869-023-09897-5.
@@ -744,7 +744,7 @@ Kluger, A. N., Lehmann, M., Aguinis, H., Itzchakov, G., Gordoni, G., Zyberaj, J.
 Kolb, K. (2026, mis à jour le 10 août). STATE What Matters Most: Building Better Dialog in Crucial Conversations. SDSU Extension, South Dakota State University. D’après la 3e édition de *Crucial Conversations*.
 - Accès : https://extension.sdstate.edu/state-what-matters-most-building-better-dialog-crucial-conversations · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : conversations-cruciales
+- Cité dans : conversations-cruciales, synthese
 
 ### KOLDEN-2018
 Kolden, G. G., Wang, C.-C., Austin, S. B., Chang, Y. et Klein, M. H. (2018). Congruence/genuineness: A meta-analysis. *Psychotherapy*, 55(4), 424-433. DOI 10.1037/pst0000162.
@@ -756,13 +756,13 @@ Kolden, G. G., Wang, C.-C., Austin, S. B., Chang, Y. et Klein, M. H. (2018). Con
 Kruger, J., Epley, N., Parker, J. et Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? *Journal of Personality and Social Psychology*, 89(6), 925-936. DOI 10.1037/0022-3514.89.6.925.
 - Accès : https://web-docs.stern.nyu.edu/pa/kruger_email_ego.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (études 1 à 4, discussion générale et réserves ; étude 5 non lue en détail)
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### KUBANY-1992
 Kubany, E. S., Richard, D. C., Bauer, G. B. et Muraoka, M. Y. (1992). Verbalized anger and accusatory “you” messages as cues for anger and antagonism among adolescents. *Adolescence*, 27(107), 505-516. PMID 1414562.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/1414562/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : desc-affirmation-de-soi, message-je-gordon
+- Cité dans : desc-affirmation-de-soi, message-je-gordon, synthese
 
 ### LABRUFFE-2006
 Labruffe, A. (2006). *La communication positive : objectif santé*. Bordeaux : Les Études hospitalières. 288 p.
@@ -786,7 +786,7 @@ Lamboy, B., Shankland, R. et Williamson, M.-O. (2021). *Les compétences psychos
 Lapidot-Lefler, N. et Barak, A. (2012). Effects of anonymity, invisibility, and lack of eye-contact on toxic online disinhibition. *Computers in Human Behavior*, 28(2), 434-443. DOI 10.1016/j.chb.2011.10.014.
 - Accès : https://cris.haifa.ac.il/en/publications/effects-of-anonymity-invisibility-and-lack-of-eye-contact-on-toxi/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### LASATER-2019
 Lasater, I. et Stiles, J. (2019). *Words That Work in Business: A Practical Guide to Effective Communication in the Workplace* (2e éd.). PuddleDancer Press. ISBN 978-1-934336-15-1. Annexe C, « Feelings Versus Evaluations Masquerading as Feelings », p. 175-179, publiée par l’éditeur.
@@ -804,7 +804,7 @@ Lazzari, G., Jean, B. R., de la Sablonnière, R. et van Vugt, F. T. (2026). A sy
 Leary, M. R., Springer, C., Negel, L., Ansell, E. et Evans, K. (1998). The causes, phenomenology, and consequences of hurt feelings. *Journal of Personality and Social Psychology*, 74(5), 1225-1237. DOI 10.1037/0022-3514.74.5.1225.
 - Accès : https://scholars.duke.edu/publication/677019 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : cnv, eft-johnson
+- Cité dans : cnv, eft-johnson, synthese
 
 ### LEFEBVRE-2023
 Lefebvre, S. et Beaucousin, V. (2023). Seeing the forest or the tree depends on personality: Evidence from process communication model during global/local visual search task. *PLoS ONE*, 18(4), e0284596. DOI 10.1371/journal.pone.0284596.
@@ -834,7 +834,7 @@ Linehan, M. M., Armstrong, H. E., Suarez, A., Allmon, D. et Heard, H. L. (1991).
 Linehan, M. M. (2015). *DBT Skills Training Handouts and Worksheets* (2e éd.). Guilford Press. Fiches distribuées aux acheteurs ; photocopie réservée à un usage personnel ou avec des patients.
 - Accès : https://www.guilford.com/add/linehan6_old/lin-c-handouts.pdf?t=1 · consulté le 2026-12-17
 - Statut : partiellement lu (sommaire et fiches d’efficacité interpersonnelle 1 à 8)
-- Cité dans : dear-man-tcd
+- Cité dans : dear-man-tcd, synthese
 
 ### LINEHAN-2015b
 Linehan, M. M., Korslund, K. E., Harned, M. S., Gallop, R. J., Lungu, A., Neacsiu, A. D., McDavid, J., Comtois, K. A. et Murray-Gregory, A. M. (2015). Dialectical behavior therapy for high suicide risk in individuals with borderline personality disorder: a randomized clinical trial and component analysis. *JAMA Psychiatry*, 72(5), 475-482. DOI 10.1001/jamapsychiatry.2014.3039.
@@ -858,7 +858,7 @@ Logacheva, V., Dementieva, D., Ustyantsev, S., Moskovskiy, D., Dale, D., Krotova
 Lowe, M. R. et Storm, M. A. (1986). Being assertive or being liked: A genuine dilemma? *Behavior Modification*, 10(4), 371-390. DOI 10.1177/01454455860104001.
 - Accès : https://behavioristbookclub.com/aba-research/practitioner-development/being-assertive-or-being-liked--a-genuine-dilemma/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : desc-affirmation-de-soi
+- Cité dans : desc-affirmation-de-soi, synthese
 
 ### LUNDAHL-2006
 Lundahl, B., Risser, H. J. et Lovejoy, M. C. (2006). A meta-analysis of parent training: Moderators and follow-up effects. *Clinical Psychology Review*, 26, 86-104. DOI 10.1016/j.cpr.2005.07.004.
@@ -882,19 +882,19 @@ Maddela, M., Ung, M., Xu, J., Madotto, A., Foran, H. et Boureau, Y.-L. (2023). T
 Mageau, G. A., Joussemet, M., Robichaud, J.-M., Larose, M.-P. et Grenier, F. (2022). How-to parenting program: A randomized controlled trial evaluating its impact on parenting. *Journal of Applied Developmental Psychology*, 79, 101383. DOI 10.1016/j.appdev.2021.101383.
 - Accès : https://selfdeterminationtheory.org/wp-content/uploads/2022/01/2022_MageauEtAl_JOADP.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (résumé, introduction, résultats et limites)
-- Cité dans : faber-mazlish
+- Cité dans : faber-mazlish, synthese
 
 ### MAGILL-2014
 Magill, M., Gaume, J., Apodaca, T. R., Walthers, J., Mastroleo, N. R., Borsari, B. et Longabaugh, R. (2014). The technical hypothesis of motivational interviewing: a meta-analysis of MI’s key causal model. *Journal of Consulting and Clinical Psychology*, 82(6), 973-983. DOI 10.1037/a0036833.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/24841862 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : entretien-motivationnel
+- Cité dans : entretien-motivationnel, synthese
 
 ### MAGILL-2018
 Magill, M., Apodaca, T. R., Borsari, B., Gaume, J., Hoadley, A., Gordon, R. E. F., Tonigan, J. S. et Moyers, T. (2018). A meta-analysis of motivational interviewing process: Technical, relational, and conditional process models of change. *Journal of Consulting and Clinical Psychology*, 86(2), 140-157. DOI 10.1037/ccp0000250.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/29265832 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : entretien-motivationnel
+- Cité dans : entretien-motivationnel, synthese
 
 ### MAGILL-2019
 Magill, M., Bernstein, M. H., Hoadley, A., Borsari, B., Apodaca, T. R., Gaume, J. et Tonigan, J. S. (2019). Do what you say and say what you are going to do: A preliminary meta-analysis of client change and sustain talk subtypes in motivational interviewing. *Psychotherapy Research*, 29(7), 860-869. DOI 10.1080/10503307.2018.1490973.
@@ -906,7 +906,7 @@ Magill, M., Bernstein, M. H., Hoadley, A., Borsari, B., Apodaca, T. R., Gaume, J
 Manske, J. et Manske, J. (2019). *The 4 Components of Nonviolent Communication*. Fiche de formation (formateurs certifiés CNVC), révision du 20 juin 2019. Une page.
 - Accès : https://www.nonviolentcommunication.com/pdf_files/4_components_of_NVC.pdf · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : cnv, cps-sante-publique-france
+- Cité dans : cnv, cps-sante-publique-france, synthese
 
 ### MATSUMOTO-1988
 Matsumoto, Y. (1988). Reexamination of the universality of face: Politeness phenomena in Japanese. *Journal of Pragmatics*, 12(4), 403-426. DOI 10.1016/0378-2166(88)90003-3.
@@ -924,7 +924,7 @@ McCarthy, W. (1991). The role of power and principle in Getting to Yes. Dans J. 
 Miller, W. R., Benefield, R. G. et Tonigan, J. S. (1993). Enhancing motivation for change in problem drinking: A controlled comparison of two therapist styles. *Journal of Consulting and Clinical Psychology*, 61(3), 455-461. DOI 10.1037/0022-006X.61.3.455.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/8326047 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : entretien-motivationnel
+- Cité dans : entretien-motivationnel, synthese
 
 ### MILLER-2009
 Miller, W. R. et Rose, G. S. (2009). Toward a theory of motivational interviewing. *American Psychologist*, 64(6), 527-537. DOI 10.1037/a0016830.
@@ -936,7 +936,7 @@ Miller, W. R. et Rose, G. S. (2009). Toward a theory of motivational interviewin
 Miller, W. R. et Rollnick, S. (2013). *Motivational Interviewing: Helping People Change* (3e éd.). Guilford Press. Chapitre 1 publié par l’éditeur.
 - Accès : https://www.guilford.com/excerpts/miller2_old_ch1.pdf?t=1 · consulté le 2026-12-17
 - Statut : partiellement lu (chapitre 1, p. 3-13 ; autres chapitres non lus)
-- Cité dans : entretien-motivationnel
+- Cité dans : entretien-motivationnel, synthese
 
 ### MILLER-2023
 Miller, W. R. et Rollnick, S. (2023). *Motivational Interviewing: Helping People Change and Grow* (4e éd.). Guilford Press. ISBN 978-1-4625-5279-5.
@@ -978,13 +978,13 @@ Movius, H. (2008). The effectiveness of negotiation training. *Negotiation Journ
 Moyers, T. B., Rowell, L. N., Manuel, J. K., Ernst, D. et Houck, J. M. (2016). The Motivational Interviewing Treatment Integrity Code (MITI 4): Rationale, preliminary reliability and validity. *Journal of Substance Abuse Treatment*, 65, 36-42. DOI 10.1016/j.jsat.2016.01.001.
 - Accès : https://pmc.ncbi.nlm.nih.gov/articles/PMC5539964 · consulté le 2026-12-17
 - Statut : partiellement lu (méthodes, définitions des codes, résultats)
-- Cité dans : entretien-motivationnel
+- Cité dans : entretien-motivationnel, synthese
 
 ### NASH-1984
 Nash, B. P. (1984). *Process Theory: A Reliability and Validity Study*. Thèse de doctorat en éducation, Western Michigan University.
 - Accès : https://scholarworks.wmich.edu/dissertations/2356 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : process-communication
+- Cité dans : process-communication, synthese
 
 ### NASHEEDA-2019
 Nasheeda, A., Abdullah, H. B., Krauss, S. E. et Ahmed, N. B. (2019). A narrative systematic review of life skills education: effectiveness, research gaps and priorities. *International Journal of Adolescence and Youth*, 24(3), 362-379. DOI 10.1080/02673843.2018.1479278.
@@ -1020,13 +1020,13 @@ Okumu, E. (2025). MI components: Spirit of motivational interviewing. Billet de 
 Ollagnier, A., Cabrio, E., Villata, S. et Blaya, C. (2022). CyberAgressionAdo-v1: a Dataset of Annotated Online Aggressions in French Collected through a Role-playing Game. *Proceedings of the Thirteenth Language Resources and Evaluation Conference (LREC 2022)*, p. 867-875.
 - Accès : https://aclanthology.org/2022.lrec-1.91.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (sections 4 et 5)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### OLLAGNIER-2024a
 Ollagnier, A. (2024). CyberAgressionAdo-v2: Leveraging Pragmatic-Level Information to Decipher Online Hate in French Multiparty Chats. *Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)*. ACL Anthology 2024.lrec-main.383.
 - Accès : https://aclanthology.org/2024.lrec-main.383.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (résumé, introduction et section 3)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### OLLAGNIER-2024b
 Ollagnier, A., Cabrio, E., Villata, S. et Basile, V. (2024, paru en 2025). CyberAgressionAdo-Large: French Multiparty Chat Dataset to Address Online Hate. *Traitement Automatique des Langues*, 65(3), 21-44.
@@ -1050,7 +1050,7 @@ O’Sullivan, P. B. et Flanagin, A. J. (2003). Reconceptualizing « flaming » a
 Pahl, J. (2021, 17 décembre ; mis à jour en 2025). Master My Stories: Crucial Conversations Skill Summary. *Crucial Skills* (blog de Crucial Learning).
 - Accès : https://cruciallearning.com/blog/crucial-conversations-skill-summary-master-my-stories/ · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : conversations-cruciales
+- Cité dans : conversations-cruciales, synthese
 
 ### PAHL-2022
 Pahl, J. (2022, 10 janvier ; mis à jour en 2025). Make It Safe: Crucial Conversations Skill Summary. *Crucial Skills* (blog de Crucial Learning).
@@ -1062,19 +1062,19 @@ Pahl, J. (2022, 10 janvier ; mis à jour en 2025). Make It Safe: Crucial Convers
 Panganiban, K. (2022, 3 mars ; mis à jour le 13 mai 2026). Types of criticism: Expressing concern or complaint without harm. *The Gottman Institute* (blog).
 - Accès : https://www.gottman.com/blog/types-of-criticism-expressing-concern-or-complaint-without-harm · consulté le 2026-12-17
 - Statut : partiellement lu (page consultée par extraits)
-- Cité dans : gottman
+- Cité dans : gottman, synthese
 
 ### PEREZ-ALMENDROS-2020
 Pérez-Almendros, C., Espinosa-Anke, L. et Schockaert, S. (2020). Don’t Patronize Me! An Annotated Dataset with Patronizing and Condescending Language towards Vulnerable Communities. *Proceedings of the 28th International Conference on Computational Linguistics (COLING 2020)*. DOI 10.18653/v1/2020.coling-main.518.
 - Accès : https://aclanthology.org/2020.coling-main.518.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (sections 1 à 5)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### PERSPECTIVE-SD
 Jigsaw (sans date). *How it works*. Page de présentation de Perspective API (attributs de production et expérimentaux).
 - Accès : https://perspectiveapi.com/how-it-works · consulté le 2026-12-17
 - Statut : résumé ou notice seulement (liste des attributs connue par un extrait de moteur de recherche)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### PIZZICONI-2003
 Pizziconi, B. (2003). Re-examining politeness, face and the Japanese language. *Journal of Pragmatics*, 35(10-11), 1471-1506. DOI 10.1016/S0378-2166(02)00200-X.
@@ -1086,19 +1086,19 @@ Pizziconi, B. (2003). Re-examining politeness, face and the Japanese language. *
 Praslova, L. (2022, 31 octobre). Facts and feelings: Alternatives to non-violent communication and I-statements in diverse workplaces. Specialisterne USA.
 - Accès : https://us.specialisterne.com/facts-and-feelings-alternatives-to-non-violent-communication-and-i-statements-in-diverse-workplaces/ · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : cnv
+- Cité dans : cnv, synthese
 
 ### PRICE-2020
 Price, I., Gifford-Moore, J., Fleming, J., Musker, S., Roichman, M., Sylvain, G., Thain, N., Dixon, L. et Sorensen, J. (2020). Six Attributes of Unhealthy Conversations. *Proceedings of the Fourth Workshop on Online Abuse and Harms*, p. 114-124. ACL Anthology 2020.alw-1.15.
 - Accès : https://aclanthology.org/2020.alw-1.15.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (sections 1 à 6)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### RADICAL-CANDOR-SD
 Radical Candor (sans date). Our Approach: Kim Scott’s Feedback Framework. Page de présentation de l’entreprise Radical Candor.
 - Accès : https://www.radicalcandor.com/our-approach/ · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : radical-candor
+- Cité dans : radical-candor, synthese
 
 ### RATHGEBER-2019
 Rathgeber, M., Bürkner, P.-C., Schiller, E.-M. et Holling, H. (2019). The efficacy of emotionally focused couples therapy and behavioral couples therapy: A meta-analysis. *Journal of Marital and Family Therapy*, 45(3), 447-463. DOI 10.1111/jmft.12336.
@@ -1122,25 +1122,25 @@ Ringuette, E. L. et Kennedy, T. (1966). An experimental study of the double bind
 Riordan, M. A. et Trichtinger, L. A. (2016). Overconfidence at the keyboard: Confidence and accuracy in interpreting affect in e-mail exchanges. *Human Communication Research*, 43(1), 1-24 (publié en ligne en 2016, numéro de 2017). DOI 10.1111/hcre.12093.
 - Accès : https://consensus.app/papers/details/w:ab21f282-ad17-45f9-9109-8ad430f3aeee/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### ROBINSON-2021
 Robinson, P. (2021). *Negative Thoughts* [fiche pour patients], adaptée de healthypsych.com et de Burns (1980). University of Chicago, Behavioral Health Integration Program.
 - Accès : https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/9/2662/files/2019/04/pcgbmednegativethoughts.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (liste des distorsions et méthodes de reformulation)
-- Cité dans : distorsions-cognitives
+- Cité dans : distorsions-cognitives, synthese
 
 ### ROGERS-1946
 Rogers, C. R. (1946). Significant aspects of client-centered therapy. *American Psychologist*, 1, 415-422.
 - Accès : https://psychclassics.yorku.ca/Rogers/therapy.htm · consulté le 2026-12-17
 - Statut : partiellement lu (texte intégral consulté par extraits)
-- Cité dans : approche-centree-personne
+- Cité dans : approche-centree-personne, synthese
 
 ### ROGERS-1957a
 Rogers, C. R. et Farson, R. E. (1957). *Active Listening*. Industrial Relations Center, University of Chicago. Extrait publié par Gordon Training International.
 - Accès : https://www.gordontraining.com/free-workplace-articles/active-listening/ · consulté le 2026-12-17
 - Statut : partiellement lu (extrait publié par Gordon Training International)
-- Cité dans : approche-centree-personne
+- Cité dans : approche-centree-personne, synthese
 
 ### ROGERS-1957b
 Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic personality change. *Journal of Consulting Psychology*, 21(2), 95-103.
@@ -1152,19 +1152,19 @@ Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic per
 Rogers, L. E. et Farace, R. V. (1975). Analysis of relational communication in dyads: New measurement procedures. *Human Communication Research*, 1(3), 222-239. DOI 10.1111/j.1468-2958.1975.tb00270.x.
 - Accès : https://consensus.app/papers/details/w:f10aaf3d-cbfe-40a0-bbdb-0459f2aff944/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : palo-alto
+- Cité dans : palo-alto, synthese
 
 ### ROGERS-2018
 Rogers, S. L., Howieson, J. et Neame, C. (2018). I understand you feel that way, but I feel this way: the benefits of I-language and communicating perspective during conflict. *PeerJ*, 6, e4831. DOI 10.7717/peerj.4831.
 - Accès : https://pmc.ncbi.nlm.nih.gov/articles/PMC5961625 · consulté le 2026-12-17
 - Statut : partiellement lu (méthodes, résultats et limites)
-- Cité dans : analyse-transactionnelle, approche-centree-personne, casel, cnv, communication-ecrite, conversations-difficiles, cps-sante-publique-france, dear-man-tcd, entretien-motivationnel, espere-salome, faber-mazlish, message-je-gordon, taxonomies-tal
+- Cité dans : analyse-transactionnelle, approche-centree-personne, casel, cnv, communication-ecrite, conversations-difficiles, cps-sante-publique-france, dear-man-tcd, entretien-motivationnel, espere-salome, faber-mazlish, message-je-gordon, synthese, taxonomies-tal
 
 ### ROMAIN-2016
 Romain, C. et Fracchiolla, B. (2016). Violence verbale et communication numérique écrite : la communication désincarnée en question. *Les Cahiers de praxématique*, 66 (« Émotions en contexte numérique »). DOI 10.4000/praxematique.4263.
 - Accès : https://journals.openedition.org/praxematique/4263 · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : communication-ecrite, politesse-face
+- Cité dans : communication-ecrite, politesse-face, synthese
 
 ### ROSENBERG-2003
 Rosenberg, M. B. (2003). *Nonviolent Communication: A Language of Life* (2e éd.). PuddleDancer Press. Chapitre 1, « Giving From the Heart », publié par l’éditeur.
@@ -1176,25 +1176,25 @@ Rosenberg, M. B. (2003). *Nonviolent Communication: A Language of Life* (2e éd.
 Rosenberg, M. B. (2015). *Nonviolent Communication: A Language of Life* (3e éd.). PuddleDancer Press. ISBN 978-1-892005-28-1. Chapitres 2, 3 et 4 publiés par l’éditeur.
 - Accès : https://nonviolentcommunication.com/wp-content/uploads/2024/07/NVC3-Ch-2.pdf ; https://nonviolentcommunication.com/wp-content/uploads/2024/12/nvc3-chapter3.pdf ; https://nonviolentcommunication.com/wp-content/uploads/2026/02/NVC3Chapter4.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (chapitres 2, 3 et 4 lus en entier, p. 15-48 ; autres chapitres non lus)
-- Cité dans : analyse-transactionnelle, cnv, conversations-cruciales, conversations-difficiles, cps-sante-publique-france, dear-man-tcd, distorsions-cognitives, eft-johnson, entretien-motivationnel, feedback-sbi, negociation-raisonnee, process-communication, triangle-karpman
+- Cité dans : analyse-transactionnelle, cnv, conversations-cruciales, conversations-difficiles, cps-sante-publique-france, dear-man-tcd, distorsions-cognitives, eft-johnson, entretien-motivationnel, feedback-sbi, negociation-raisonnee, process-communication, synthese, triangle-karpman
 
 ### ROSS-2016
 Ross, B., Rist, M., Carbonell, G., Cabrera, B., Kurowsky, N. et Wojatzki, M. (2016). Measuring the Reliability of Hate Speech Annotations: The Case of the European Refugee Crisis. *Proceedings of NLP4CMC III*, Bochumer Linguistische Arbeitsberichte, 17, p. 6-9. arXiv:1701.08118.
 - Accès : https://arxiv.org/pdf/1701.08118 · consulté le 2026-12-17
 - Statut : partiellement lu (méthodes et résultats)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### ROSS-2017
 Ross, J. M., Girard, J. M., Wright, A. G. C., Beeney, J. E., Scott, L. N., Hallquist, M. N., Lazarus, S. A., Stepp, S. D. et Pilkonis, P. A. (2017). Momentary patterns of covariation between specific affects and interpersonal behavior: Linking relationship science and personality assessment. *Psychological Assessment*, 29(2), 123-134. DOI 10.1037/pas0000338.
 - Accès : https://pmc.ncbi.nlm.nih.gov/articles/PMC5097701 · consulté le 2026-12-17
 - Statut : partiellement lu (méthode, codes SPAFF et fiabilité)
-- Cité dans : gottman
+- Cité dans : gottman, synthese
 
 ### RUYTENBEEK-2022
 Ruytenbeek, N., Decock, S. et Depraetere, I. (2022). Experiments into the influence of linguistic (in)directness on perceived face-threat in Twitter complaints. *Journal of Politeness Research*, 19(1), 59-86 (publié en ligne en 2022, numéro de 2023). DOI 10.1515/pr-2019-0042.
 - Accès : https://consensus.app/papers/details/w:130ebde5-0200-4e27-aa77-beb3641da345/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite, politesse-face
+- Cité dans : communication-ecrite, politesse-face, synthese
 
 ### SALOME-2004
 Salomé, J. (2004). *Pour ne plus vivre sur la planète Taire*. Albin Michel. Première édition signalée en 1997.
@@ -1218,7 +1218,7 @@ Sap, M., Swayamdipta, S., Vianna, L., Zhou, X., Choi, Y. et Smith, N. A. (2022).
 Scott, K. (2015, 24 novembre). Radical Candor — The Surprising Secret to Being a Good Boss. *First Round Review*.
 - Accès : https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss/ · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : radical-candor
+- Cité dans : radical-candor, synthese
 
 ### SCOTT-2017
 Scott, K. (2017). *Radical Candor: Be a Kick-Ass Boss Without Losing Your Humanity*. St. Martin’s Press. Édition révisée : 2019.
@@ -1230,7 +1230,7 @@ Scott, K. (2017). *Radical Candor: Be a Kick-Ass Boss Without Losing Your Humani
 Şekerci, Ö. (2023). Culpeper’s impoliteness strategies in Neil Simon’s « Biloxi Blues ». *Baltic Journal of English Language, Literature and Culture*, 13, 125-141. DOI 10.22364/BJELLC.13.2023.09.
 - Accès : https://consensus.app/papers/details/w:5f97691e-e4fe-4f5e-b214-b32a6ea5ae60/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : politesse-face
+- Cité dans : politesse-face, synthese
 
 ### SHARMA-2023
 Sharma, A., Rushton, K., Lin, I., Wadden, D., Lucas, K., Miner, A., Nguyen, T. et Althoff, T. (2023). Cognitive reframing of negative thoughts through human-language model interaction. *Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*, 9977-10000. DOI 10.18653/v1/2023.acl-long.555.
@@ -1248,7 +1248,7 @@ Shonk, K. (2026, 22 octobre). Six Guidelines for “Getting to Yes”. *Program 
 Shreevastava, S. et Foltz, P. (2021). Detecting cognitive distortions from patient-therapist interactions. *Proceedings of the Seventh Workshop on Computational Linguistics and Clinical Psychology*, 151-158. DOI 10.18653/v1/2021.clpsych-1.17.
 - Accès : https://aclanthology.org/2021.clpsych-1.17.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (introduction, annotation, résultats, conclusion)
-- Cité dans : distorsions-cognitives
+- Cité dans : distorsions-cognitives, synthese
 
 ### SIEGEL-1986
 Siegel, J., Dubrovsky, V., Kiesler, S. et McGuire, T. W. (1986). Group processes in computer-mediated communication. *Organizational Behavior and Human Decision Processes*, 37(2), 157-187. DOI 10.1016/0749-5978(86)90050-6.
@@ -1260,13 +1260,13 @@ Siegel, J., Dubrovsky, V., Kiesler, S. et McGuire, T. W. (1986). Group processes
 Sillars, A. et Zorn, T. E. (2021). Hypernegative interpretation of negatively perceived email at work. *Management Communication Quarterly*, 35(2), 171-200 (publié en ligne en 2020). DOI 10.1177/0893318920979828.
 - Accès : https://econbiz.de/Record/hypernegative-interpretation-of-negatively-perceived-email-at-work-sillars-alan/10012521230 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### SKOVHOLT-2014
 Skovholt, K., Grønning, A. et Kankaanranta, A. (2014). The communicative functions of emoticons in workplace e-mails: :-). *Journal of Computer-Mediated Communication*, 19(4), 780-797. DOI 10.1111/jcc4.12063.
 - Accès : https://consensus.app/papers/details/w:c7a4863c-8a8b-456b-aace-543905d47db0/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### SMITH-1985
 Smith, M. J. (1985). *When I Say No, I Feel Guilty* (éd. de poche ; 1re éd. 1975). Bantam. ISBN 978-0-553-26390-9.
@@ -1290,7 +1290,7 @@ Smith, S. D., Rivera, F. A. P., DeFouw, E. R., Walbridge, F., Harris, T., Wilde,
 Snyder, K. (2014, 26 août). Article sur le vocabulaire des évaluations de performance selon le genre (analyse de 248 évaluations). *Fortune*.
 - Accès : https://fortune.com/2014/08/26/performance-review-gender-bias/ · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : radical-candor
+- Cité dans : radical-candor, synthese
 
 ### SPEED-2018
 Speed, B. C., Goldstein, B. L. et Goldfried, M. R. (2018). Assertiveness training: A forgotten evidence-based treatment. *Clinical Psychology: Science and Practice*, 25(1), e12216. DOI 10.1111/cpsp.12216.
@@ -1308,13 +1308,13 @@ Lamboy, B., Arwidson, P., du Roscoät, E., Fréry, N., Lecrique, J.-M., Shanklan
 Santé publique France (2025). *Les compétences psychosociales : un référentiel opérationnel à destination des professionnels experts et formateurs CPS. Tome I*. Saint-Maurice : Santé publique France. 231 p. ISBN-NET 979-10-289-0928-4.
 - Accès : https://www.santepubliquefrance.fr/sites/default/files/cadic_files/documents/spf00005613.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (p. 1-20 et 151-175, compétence sociale S1)
-- Cité dans : cps-sante-publique-france
+- Cité dans : cps-sante-publique-france, synthese
 
 ### STANLEY-2000
 Stanley, S. M., Bradbury, T. N. et Markman, H. J. (2000). Structural flaws in the bridge from basic research on marriage to interventions for couples. *Journal of Marriage and the Family*, 62(1), 256-264. DOI 10.1111/j.1741-3737.2000.00256.x.
 - Accès : https://doi.org/10.1111/j.1741-3737.2000.00256.x · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : approche-centree-personne, gottman, message-je-gordon
+- Cité dans : approche-centree-personne, gottman, message-je-gordon, synthese
 
 ### STONE-1999
 Stone, D., Patton, B. et Heen, S. (1999). *Difficult Conversations: How to Discuss What Matters Most*. Viking Penguin. Édition du dixième anniversaire : Penguin, 2010.
@@ -1332,7 +1332,7 @@ Storebø, O. J., Stoffers-Winterling, J. M., Völlm, B. A., Kongerslev, M. T., M
 Suler, J. (2004). The online disinhibition effect. *CyberPsychology & Behavior*, 7(3), 321-326. DOI 10.1089/1094931041291295.
 - Accès : https://pubmed.ncbi.nlm.nih.gov/15257832/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### TANANA-2016
 Tanana, M., Hallgren, K. A., Imel, Z. E., Atkins, D. C. et Srikumar, V. (2016). A comparison of natural language processing methods for automated coding of motivational interviewing. *Journal of Substance Abuse Treatment*, 65, 43-50. DOI 10.1016/j.jsat.2016.01.006.
@@ -1356,7 +1356,7 @@ Tonneau, M., Liu, D., Fraiberger, S., Schroeder, R., Hale, S. et Röttger, P. (2
 Turnage, A. K. (2007). Email flaming behaviors and organizational conflict. *Journal of Computer-Mediated Communication*, 13(1), 43-59. DOI 10.1111/j.1083-6101.2007.00385.x.
 - Accès : https://consensus.app/papers/details/w:c4dd9833-b127-49ad-beed-adef9f4a3061/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### UNICEF-2017
 UNICEF, bureau régional Moyen-Orient et Afrique du Nord (2017). *Initiative pour l’éducation aux compétences de vie et à la citoyenneté, Moyen-Orient et Afrique du Nord : les douze compétences de vie essentielles* (version française ; date reprise du cadre conceptuel de 2017, non vérifiée sur ce document). Amman : UNICEF.
@@ -1368,7 +1368,7 @@ UNICEF, bureau régional Moyen-Orient et Afrique du Nord (2017). *Initiative pou
 University of Washington, service de presse (1998, 20 février). Husband’s willingness to be influenced by wife, share power are key predictors of newlywed happiness, stability, UW study shows. *UW News*.
 - Accès : https://www.washington.edu/news/1998/02/20/husbands-willingness-to-be-influenced-by-wife-share-power-are-key-predictors-of-newlywed-happiness-stability-uw-study-shows/ · consulté le 2026-12-17
 - Statut : partiellement lu (communiqué consulté par extraits)
-- Cité dans : approche-centree-personne, gottman, message-je-gordon
+- Cité dans : approche-centree-personne, gottman, message-je-gordon, synthese
 
 ### VANDERPLOEG-2016
 van der Ploeg, P. (2016). *Nonsense-based education and self-disqualification. Illustrated by the Process Communication Model*. Texte déposé sur academia.edu le 6 octobre 2016 ; une version figure aussi sur ResearchGate, datée de 2019.
@@ -1380,7 +1380,7 @@ van der Ploeg, P. (2016). *Nonsense-based education and self-disqualification. I
 Van Kleef, G. A., De Dreu, C. K. W. et Manstead, A. S. R. (2004). The interpersonal effects of anger and happiness in negotiations. *Journal of Personality and Social Psychology*, 86(1), 57-76. DOI 10.1037/0022-3514.86.1.57.
 - Accès : https://dare.uva.nl/id/7873be73-e316-4e45-9d74-5a78c9c58616 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : negociation-raisonnee
+- Cité dans : negociation-raisonnee, synthese
 
 ### VICH-2016
 Vich, M. et Kim, M. Y. (2016). Construction and application of radical candor: Efficiency of criticism at work. *Central European Business Review*, 5(4), 11-22. DOI 10.18267/j.cebr.163.
@@ -1392,7 +1392,7 @@ Vich, M. et Kim, M. Y. (2016). Construction and application of radical candor: E
 Vidgen, B. et Derczynski, L. (2020). Directions in abusive language training data, a systematic review: Garbage in, garbage out. *PLoS ONE*, 15(12), e0243300. DOI 10.1371/journal.pone.0243300.
 - Accès : https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0243300 · consulté le 2026-12-17
 - Statut : partiellement lu (environ les deux tiers de l’article)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### VIGNA-TAGLIANTI-2009
 Vigna-Taglianti, F., Vadrucci, S., Faggiano, F., Burkhart, G., Siliquini, R. et Galanti, M. R. (2009). Is universal prevention against youths’ substance misuse really universal? Gender-specific effects in the EU-Dap school-based prevention trial. *Journal of Epidemiology and Community Health*, 63(9), 722-728. DOI 10.1136/jech.2008.081513.
@@ -1410,7 +1410,7 @@ Vitry, G., Pakrosnis, R., Brosseau, O. et Duriez, N. (2021). Effectiveness and e
 Vos, J. et van Rijn, B. (2022). The Effectiveness of Transactional Analysis Treatments and Their Predictors: A Systematic Literature Review and Explorative Meta-Analysis. *Journal of Humanistic Psychology*, en ligne en 2022, puis 66(3), 637-673. DOI 10.1177/00221678221117111. Les pages citées dans les fiches suivent la version déposée par les auteurs (37 pages).
 - Accès : https://mirep.metanoia.ac.uk/id/eprint/410/ · consulté le 2026-12-17
 - Statut : partiellement lu (résumé, introduction, résultats généraux, tableau des études, discussion et limites)
-- Cité dans : analyse-transactionnelle
+- Cité dans : analyse-transactionnelle, synthese
 
 ### WACKER-2018
 Wacker, R. et Dziobek, I. (2018). Preventing empathic distress and social stressors at work through nonviolent communication training: A field study with health professionals. *Journal of Occupational Health Psychology*, 23(1), 141-150. DOI 10.1037/ocp0000058.
@@ -1422,31 +1422,31 @@ Wacker, R. et Dziobek, I. (2018). Preventing empathic distress and social stress
 Walther, J. B. (1992). Interpersonal effects in computer-mediated interaction: A relational perspective. *Communication Research*, 19(1), 52-90. DOI 10.1177/009365092019001003.
 - Accès : https://consensus.app/papers/details/w:403f84df-3454-421b-8e01-207ed48c20e1/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### WALTHER-1992b
 Walther, J. B. et Burgoon, J. K. (1992). Relational communication in computer-mediated interaction. *Human Communication Research*, 19(1), 50-88. DOI 10.1111/j.1468-2958.1992.tb00295.x.
 - Accès : https://consensus.app/papers/details/w:60f5e83d-1d25-4e4c-931d-62be9968d583/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### WALTHER-2001
 Walther, J. B. et D’Addario, K. P. (2001). The impacts of emoticons on message interpretation in computer-mediated communication. *Social Science Computer Review*, 19(3), 324-347. DOI 10.1177/089443930101900307.
 - Accès : https://doi.org/10.1177/089443930101900307 · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
 
 ### WANG-2019
 Wang, Z. et Potts, C. (2019). TalkDown: A Corpus for Condescension Detection in Context. *Proceedings of EMNLP-IJCNLP 2019*. DOI 10.18653/v1/D19-1385.
 - Accès : https://aclanthology.org/D19-1385.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (sections 1 à 3)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### WATZLAWICK-1967
 Watzlawick, P., Beavin, J. H. et Jackson, D. D. (1967). *Pragmatics of Human Communication: A Study of Interactional Patterns, Pathologies, and Paradoxes*. W. W. Norton.
 - Accès : https://consensus.app/papers/details/w:1859d184-3f79-4ae7-93e9-cbbb19efe7dd/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : palo-alto
+- Cité dans : palo-alto, synthese
 
 ### WATZLAWICK-1972
 Watzlawick, P., Helmick Beavin, J. et Jackson, D. D. (1972). *Une logique de la communication*, trad. Janine Morche. Seuil. ISBN 2-02-005220-2.
@@ -1470,7 +1470,7 @@ Weger, H., Jr., Castle, G. R. et Emmett, M. C. (2010). Active listening in peer 
 Weger, H., Jr., Castle Bell, G., Minei, E. M. et Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. *International Journal of Listening*, 28(1), 13-31. DOI 10.1080/10904018.2013.813234.
 - Accès : https://reachfamilies.umn.edu/sites/default/files/prtw/2021-09/Weger_2014__2021091010606.pdf · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : approche-centree-personne
+- Cité dans : approche-centree-personne, synthese
 
 ### WEINERT-2015
 Weinert, M., Mayer, H. et Zojer, E. (2015). Skilled communication as “intervention”: Models for systematic communication in the healthcare system (titre anglais de PubMed, article en allemand). *Der Anaesthesist*, 64(2), 137-144. DOI 10.1007/s00101-014-2323-x.
@@ -1500,13 +1500,13 @@ White, J. J. (1984). The pros and cons of Getting to YES. *Journal of Legal Educ
 World Health Organization, Programme on Mental Health (1994 ; réimpression 1997). *Life skills education for children and adolescents in schools. Introduction and guidelines to facilitate the development and implementation of life skills programmes*. Document WHO/MNH/PSF/93.7A.Rev.2. Genève : OMS. 49 p.
 - Accès : https://iris.who.int/handle/10665/63552 · consulté le 2026-12-17
 - Statut : partiellement lu (partie 1, p. 1-6 ; p. 21-23 ; annexe, p. 37-48)
-- Cité dans : cps-oms
+- Cité dans : cps-oms, synthese
 
 ### WHO-2003
 World Health Organization (2003). *Skills for health: skills-based health education including life skills: an important component of a child-friendly/health-promoting school*. WHO Information Series on School Health, document 9. Genève : OMS. ISBN 92-4-159103-X.
 - Accès : https://iris.who.int/handle/10665/42818 · consulté le 2026-12-17
 - Statut : partiellement lu (chapitre 2, figure 3 ; chapitre 4, sections 4.1 et 4.2)
-- Cité dans : cps-oms
+- Cité dans : cps-oms, synthese
 
 ### WHO-2020
 World Health Organization (2020). *Guidelines on mental health promotive and preventive interventions for adolescents: helping adolescents thrive*. Genève : OMS. ISBN 978-92-4-001185-4.
@@ -1530,7 +1530,7 @@ Wigelsworth, M., Lendrum, A., Oldfield, J., Scott, A., ten Bokkel, I., Tate, K. 
 Wikipédia (2026). *Process Communication Model*. Article de l’encyclopédie en français, version du 10 décembre 2026.
 - Accès : https://fr.wikipedia.org/wiki/Process_communication · consulté le 2026-12-17
 - Statut : partiellement lu (historique, modèle, critiques et notes)
-- Cité dans : process-communication
+- Cité dans : process-communication, synthese
 
 ### WIKIPEDIA-2026a
 Contributeurs de Wikipédia (2026). Jacques Salomé. *Wikipédia, l’encyclopédie libre* (français).
@@ -1542,25 +1542,25 @@ Contributeurs de Wikipédia (2026). Jacques Salomé. *Wikipédia, l’encyclopé
 Contributeurs de Wikipédia (2026). I-message. *Wikipedia, the free encyclopedia* (anglais).
 - Accès : https://en.wikipedia.org/wiki/I-message · consulté le 2026-12-17
 - Statut : partiellement lu (définition, modèle de Gordon, réserves, études citées)
-- Cité dans : gottman, message-je-gordon
+- Cité dans : gottman, message-je-gordon, synthese
 
 ### WILDE-2013
 Wilde, E. (2013, 15 mars ; mis à jour en 2026). How to Fight Smarter: Soften Your Start-Up. *The Gottman Institute* (blog).
 - Accès : https://www.gottman.com/blog/softening-startup/ · consulté le 2026-12-17
 - Statut : partiellement lu (consulté par extraits)
-- Cité dans : cnv, gottman
+- Cité dans : cnv, gottman, synthese
 
 ### WILDE-2026
 Wilde, E. (sans date ; mis à jour le 20 octobre 2026). The Four Horsemen: Criticism, contempt, defensiveness, and stonewalling. *The Gottman Institute* (blog).
 - Accès : https://www.gottman.com/blog/the-four-horsemen-recognizing-criticism-contempt-defensiveness-and-stonewalling/ · consulté le 2026-12-17
 - Statut : partiellement lu (page consultée par extraits)
-- Cité dans : gottman
+- Cité dans : gottman, synthese
 
 ### WILDMAN-1986
 Wildman, B. G. et Clementz, B. (1986). Assertive, empathic assertive, and conversational behavior: Perception of likability, effectiveness, and sex role. *Behavior Modification*, 10(3), 315-331. DOI 10.1177/01454455860103004.
 - Accès : https://behavioristbookclub.com/aba-research/practitioner-development/assertive--empathic-assertive--and-conversational-behavior--perception/ · consulté le 2026-12-17
 - Statut : résumé ou notice seulement
-- Cité dans : desc-affirmation-de-soi
+- Cité dans : desc-affirmation-de-soi, synthese
 
 ### WISNIEWSKI-2020
 Wisniewski, B., Zierer, K. et Hattie, J. (2020). The power of feedback revisited: A meta-analysis of educational feedback research. *Frontiers in Psychology*, 10, 3087. DOI 10.3389/fpsyg.2019.03087.
@@ -1572,19 +1572,19 @@ Wisniewski, B., Zierer, K. et Hattie, J. (2020). The power of feedback revisited
 Wulczyn, E., Thain, N. et Dixon, L. (2017). Ex Machina: Personal Attacks Seen at Scale. *Proceedings of the 26th International Conference on World Wide Web (WWW 2017)*. arXiv:1610.08914.
 - Accès : https://arxiv.org/pdf/1610.08914 · consulté le 2026-12-17
 - Statut : partiellement lu (sections 1 à 4)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### YALE-2016
 Yale University (2016). *Using DESC to Make Your Difficult Conversations More Effective*. Fiche « Best Practices » pour les managers, adaptée de Bower et Bower. Une page.
 - Accès : https://your.yale.edu/sites/default/files/2025-03/adviformanagers_usingdesctomakeyourdifficultconversations.pdf · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : desc-affirmation-de-soi
+- Cité dans : desc-affirmation-de-soi, synthese
 
 ### ZHANG-2018
 Zhang, J., Chang, J. P., Danescu-Niculescu-Mizil, C., Dixon, L., Hua, Y., Taraborelli, D. et Thain, N. (2018). Conversations Gone Awry: Detecting Early Signs of Conversational Failure. *Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. DOI 10.18653/v1/P18-1125.
 - Accès : https://aclanthology.org/P18-1125.pdf · consulté le 2026-12-17
 - Statut : partiellement lu (sections 1 à 7)
-- Cité dans : taxonomies-tal
+- Cité dans : synthese, taxonomies-tal
 
 ### ZHAO-2025
 Zhao, Y. et Sang, B. (2025). The effect of social-emotional learning programs on elementary and middle school students’ academic achievement: a meta-analytic review. *Behavioral Sciences*, 15(11), 1527. DOI 10.3390/bs15111527.
@@ -1596,4 +1596,4 @@ Zhao, Y. et Sang, B. (2025). The effect of social-emotional learning programs on
 Zorn, T. E. (2021, 20 août). It’s all too easy to be offended by an innocent work email — but there are ways to avoid it. *The Conversation*.
 - Accès : https://theconversation.com/its-all-too-easy-to-be-offended-by-an-innocent-work-email-but-there-are-ways-to-avoid-it-165961 · consulté le 2026-12-17
 - Statut : lu en entier
-- Cité dans : communication-ecrite
+- Cité dans : communication-ecrite, synthese
