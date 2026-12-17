@@ -2,22 +2,24 @@
 
 **Un mot de recul avant d'envoyer**
 
-MotMiroir est un démonstrateur de relecture en français. **Jusqu’où peut-on aider à relire un message difficile avec très peu d’énergie, directement dans le navigateur ?** L’auteur garde ses mots, choisit les remarques utiles et décide lui-même de ses modifications.
+MotMiroir aide à écrire en français dans des situations potentiellement difficiles : désaccord, reproche, limite à poser, message délicat à un proche ou à un collègue. **Jusqu’où peut-on aider avec très peu d’énergie, directement dans le navigateur, et que peut ajouter un grand modèle de langage ?** L’auteur garde ses mots, choisit les remarques utiles et décide lui-même de ses modifications.
 
 > « Tu ignores toujours mes messages. »
 >
-> En soulignant cette phrase, MotMiroir pourrait demander « Quel message précis est resté sans réponse ? »
+> MotMiroir colore cette phrase en rouge. Au clic, il indique par exemple « Généralisation » et « Reproche », avec un conseil pour chacun : décrire une situation précise plutôt que « toujours », dire ce que l’on ressent et ce dont on a besoin.
 
-### Deux niveaux d’aide
+### Deux IA, deux niveaux d’aide
 
-1. **Relire en local, sans compte ni clé.** Un petit régresseur estime un score par phrase. Un classifieur repère le type de difficulté possible. Ensemble, ils permettent de proposer une question préparée à l’avance ou de s’abstenir. Le brouillon reste sur l’appareil.
-2. **Demander un second avis.** Pour approfondir une remarque, l’auteur peut choisir un extrait et confirmer son envoi à OpenAI, Gemini, Mistral ou Anthropic. Le projet peut financer quelques appels dans la limite d’un budget mensuel global et d’un quota par adresse IP. L’auteur peut aussi utiliser sa propre clé API, y compris après épuisement du quota. Lui seul décide de la conserver dans son navigateur. Elle va directement au fournisseur choisi, sans passer par le serveur de MotMiroir.
+1. **Relire en local, sans compte ni clé.** Une petite IA embarquée dans le navigateur attribue un score à chaque phrase. Les phrases potentiellement problématiques sont colorées en nuances de rouge selon ce score. En cliquant sur une phrase, l’auteur voit la ou les catégories de problème repérées par un classifieur et un conseil générique pour chacune. Le brouillon reste sur l’appareil.
+2. **Aller plus loin avec un LLM.** L’auteur peut activer le grand modèle de langage de son choix, chez OpenAI, Gemini, Mistral ou Anthropic, et voir ce qu’il apporte de plus que l’IA locale. Il utilise sa propre clé API, qui va directement au fournisseur sans passer par le serveur de MotMiroir. Pour la démonstration, le projet finance aussi quelques appels, limités par utilisateur et par mois ainsi que par un budget mensuel global. Chaque envoi est confirmé par l’auteur.
 
-**État du projet** — Reprise des archives et conception. Ces parcours décrivent la cible. L’application Web et le service de conseils restent à développer. L’utilité des remarques, la consommation d’énergie et l’apport du second avis restent à mesurer.
+MotMiroir n’est pas une application de communication non violente (CNV). Le projet historique en partait. La refonte s’appuie sur plusieurs approches de la communication interpersonnelle et des compétences psychosociales, et remet en question le cadre initial là où les connaissances le justifient.
+
+**État du projet** — Refonte du projet historique, reprise des archives et conception. Ces parcours décrivent la cible. L’application Web, les catégories de problèmes et leurs conseils restent à définir et à développer. L’utilité des remarques, la consommation d’énergie et l’apport du LLM restent à mesurer.
 
 ## À explorer
 
-- [Cahier des charges](docs/cahier-des-charges.md) · parcours, architecture, retours, sobriété et critères de réception.
+- [Cahier des charges](docs/cahier-des-charges.md) · positionnement, parcours, architecture, retours, sobriété et critères de réception.
 - [Expériences](docs/evaluation.md) · tester l’augmentation des données, comparer les conseils et publier les limites.
 - [Reprise des travaux historiques](docs/reprise.md) · code, modèles, schéma du corpus et ressources à examiner.
 - [Premiers cas de test](tests/cas-fr.json) · exemples fictifs, avec des cas où il vaut mieux se taire.

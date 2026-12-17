@@ -80,5 +80,5 @@ Le nom Sereniiti et ses visuels ne sont pas réutilisés. Le code et les noteboo
 
 1. Comparer les classeurs aux exports, écrire la règle des pseudo-sentiments, fusionner les groupes, figer le schéma et séparer les ensembles sans fuite.
 2. Reproduire une référence légère et documenter les écarts entre Python et le navigateur.
-3. Réécrire les questions associées aux catégories retenues et les faire relire.
-4. Mettre en ligne une démo sur exemples fictifs après vérification du trafic réseau. Ouvrir ensuite les retours et le second avis selon le [cahier des charges](cahier-des-charges.md).
+3. Définir les catégories de problèmes à partir du corpus de connaissances, rédiger un conseil générique par catégorie et le faire relire.
+4. Mettre en ligne une démo sur exemples fictifs après vérification du trafic réseau. Ouvrir ensuite les retours et le LLM selon le [cahier des charges](cahier-des-charges.md).
