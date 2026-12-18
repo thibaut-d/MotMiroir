@@ -1,0 +1,62 @@
+Messages : 36, phrases : 85
+Phrase colorée en rouge (au moins un critère A-F ou H) : opus 31, sonnet 31, accord 83/85, kappa 0.95
+Même ensemble de critères : 77/85
+Même gravité sur les critères communs : 44/49 ; écart d'au plus 1 : 49/49
+
+Kappa par famille (présence dans la phrase) :
+  A : opus 4, sonnet 2, kappa 0.66
+  B : opus 7, sonnet 9, kappa 0.86
+  C : opus 3, sonnet 4, kappa 0.85
+  D : opus 9, sonnet 9, kappa 1.00
+  F : opus 11, sonnet 10, kappa 0.95
+  G : opus 9, sonnet 10, kappa 0.94
+  H : opus 10, sonnet 9, kappa 0.94
+
+Par critère (les deux / au moins un ; kappa) :
+  A1 : 2/3, kappa 0.79
+  A4 : 0/1, kappa 0.00
+  B1 : 2/3, kappa 0.79
+  B2 : 2/2, kappa 1.00
+  B3 : 3/4, kappa 0.85
+  C1 : 3/4, kappa 0.85
+  D1 : 6/6, kappa 1.00
+  D2 : 1/3, kappa 0.49
+  D3 : 1/1, kappa 1.00
+  D4 : 1/1, kappa 1.00
+  F1 : 3/3, kappa 1.00
+  F2 : 3/4, kappa 0.85
+  F3 : 2/3, kappa 0.79
+  F4 : 2/2, kappa 1.00
+  G1 : 0/1, kappa 0.00
+  G2 : 9/9, kappa 1.00
+  H1 : 9/9, kappa 1.00
+  H2 : 0/1, kappa 0.00
+
+Messages sans aucun critère rouge :
+  opus : [1, 3, 7, 10, 12, 13, 17, 18, 19, 21, 23, 25, 27, 29, 31, 32, 34, 35]
+    commun avec le rédacteur (15) : 15 ; jugés sans problème par le rédacteur mais colorés : []
+    jugés problématiques par le rédacteur mais sans aucun critère (ni rouge ni G) : []
+  sonnet : [1, 3, 7, 10, 12, 13, 17, 19, 21, 23, 25, 27, 29, 31, 32, 34, 35]
+    commun avec le rédacteur (15) : 14 ; jugés sans problème par le rédacteur mais colorés : [18]
+    jugés problématiques par le rédacteur mais sans aucun critère (ni rouge ni G) : []
+
+Indicateurs (id : opus | sonnet) :
+  14 : I11 | -   <-
+  15 : I11 | -   <-
+  16 : I31 | I31
+  20 : I12, I21 | -   <-
+  22 : I32 | I32
+  28 : I11, I33 | I11   <-
+  33 : I21 | -   <-
+  36 : I32 | -   <-
+
+| Phrase | Texte | opus | sonnet |
+|---|---|---|---|
+| 5.1 | Sans vouloir te vexer, tu cuisines vraiment comme un pied. | A12, F32 | B13, F32 |
+| 9.1 | Petit rappel à TOUT LE MONDE (je ne vise personne 👀) : la vaisselle du chalet ne se fait pas toute seule. | F22, H12 | F22, F31, H12 |
+| 11.1 | Le dossier de la crèche est sur la table depuis lundi. | F21 | - |
+| 15.2 | Je reformule donc pour la quatrième fois : le devis doit partir avant midi. | A43 | C11 |
+| 18.1 | Bonjour, la livraison prévue mardi n'est pas arrivée et personne ne nous a prévenus. | - | B31 |
+| 26.2 | Si elle n'est pas partie dans une heure, j'appelle la fourrière et je ne vous ferai aucun cadeau !!! | D12, H12 | D12, D22, H12 |
+| 28.2 | Si je n'ai pas mon remboursement demain, je vous pourris sur tous les sites d'avis et j'alerte une association | D12, H22 | D12, D22 |
+| 29.2 | Merci de faire le nécessaire. | - | G11 |

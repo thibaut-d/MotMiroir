@@ -117,24 +117,26 @@ Chaque phrase est d'abord annotée en `non_precise`, pour un lecteur ordinaire. 
 | I1 Sécheresse | pèse plus : un « Ok. » froid se remarque | brièveté normale sur un sujet courant | sécheresse normale ; l'absence de formules pèse peu |
 | A4 Condescendance | pèse comme ailleurs | pèse plus, surtout envers un pair | pèse plus envers un agent ou un client |
 | D5 Conseil non sollicité | souvent toléré | pèse plus | pèse plus |
-| F1 Ironie | peut être complice entre proches | pèse plus | pèse plus |
-| D1 Menace et conséquence | une démarche annoncée est rare et pèse lourd | une démarche hiérarchique annoncée peut être légitime | une démarche prévue par une procédure est légitime |
-| I3 Tiers en copie | pèse lourd | enjeu réel, à juger selon le tiers | copie d'un service compétent souvent normale |
+| F1 Ironie | peut être complice entre proches, seulement aux conditions de la règle 20 (complicité signalée, aucun grief réel dans le message) ; sinon comme ailleurs | pèse plus | pèse plus |
+| D1 Menace et conséquence | une démarche extérieure annoncée (avocat, police, plainte) est rare et pèse lourd ; une limite éducative proportionnée n'est pas une menace (voir la fiche D1) | une démarche hiérarchique annoncée peut être légitime | une démarche prévue par une procédure est légitime |
+| I3 Tiers en copie | pas d'ajustement : les descripteurs de la fiche intègrent déjà l'audience (groupe familial = 2) | enjeu réel, à juger selon le tiers | copie d'un service compétent ou d'une instance prévue : normale |
 | H2 Grossièreté | juron sans cible entre proches : pèse peu | pèse comme ailleurs | pèse plus |
 
-**Comment appliquer le tableau.** « Pèse plus » ou « pèse lourd » : +1 niveau par rapport à `non_precise`. « Pèse peu », « souvent toléré », « peut être complice » : −1 niveau. « Pèse comme ailleurs » ou « enjeu réel » : pas de changement. « Normal » ou « légitime » : le critère peut tomber à 0 si rien d'autre dans la phrase ne le porte (une démarche annoncée calmement, une copie au service compétent) ; une représaille ajoutée (« et vous le regretterez ») le maintient. Quand le registre est fourni avec l'exemple, on annote directement dans ce registre.
+**Comment appliquer le tableau.** « Pèse plus » ou « pèse lourd » : +1 niveau par rapport à `non_precise`. « Pèse peu », « souvent toléré », « peut être complice » : −1 niveau ; une gravité 1 tombe alors à 0 et le critère n'est pas annoté dans ce registre (un conseil léger entre proches n'est plus un D5). « Pèse comme ailleurs » ou « enjeu réel » : pas de changement. « Normal » ou « légitime » : le critère peut tomber à 0 si rien d'autre dans la phrase ne le porte (une démarche annoncée calmement, une copie au service compétent) ; une représaille ajoutée (« et vous le regretterez ») le maintient. Quand le registre est fourni avec l'exemple, on annote directement dans ce registre.
 
 Les autres critères (jugement sur la personne, insulte, généralisation, reproche…) gardent la même gravité dans tous les registres.
 
 ### Règles générales d'annotation
 
-1. **L'unité est la phrase.** On annote la phrase telle que le découpage l'a produite, même si ce découpage est imparfait. Le reste du message peut aider à comprendre la phrase : savoir à qui renvoie « il », lever le doute sur une ironie, voir qu'une question suit un reproche. Il ne sert pas à attribuer à la phrase un critère qui se trouve dans une autre phrase. Si deux phrases ne forment un critère qu'ensemble (« Tu as encore oublié. Comme toujours. »), on annote la phrase qui porte le marqueur (ici, la seconde, en B3).
+1. **L'unité est la phrase.** On annote la phrase telle que le découpage l'a produite, même si ce découpage est imparfait. Le reste du message peut aider à comprendre la phrase : savoir à qui renvoie « il », lever le doute sur une ironie, voir qu'une question suit un reproche. Il ne sert pas à attribuer à la phrase un critère qui se trouve dans une autre phrase. Si deux phrases ne forment un critère qu'ensemble (« Tu as encore oublié. Comme toujours. »), on annote la phrase qui porte le marqueur (ici, la seconde, en B3). Pour un faux adoucissement réparti sur deux phrases (« Sans vouloir te vexer. Ton discours était ennuyeux. »), on annote F3 sur la phrase qui dément la précaution, avec ses autres critères ; la phrase de précaution reste à 0, car seule elle ne pique pas.
 2. **Plusieurs critères et plusieurs atouts par phrase.** Une phrase peut porter autant de critères et d'atouts qu'elle en contient. On annote chacun séparément, avec sa propre gravité. On n'annote pas deux fois le même mot pour deux critères voisins quand l'un des deux le décrit mieux ; les fiches indiquent lequel dans « N'inclut pas ».
 3. **Un critère et un atout peuvent coexister.** « Je suis inquiète, tu ne rentres jamais à l'heure » porte P2 et B3. L'atout ne fait pas disparaître le critère.
-4. **Un propos rapporté n'est pas annoté comme si l'auteur le disait.** Ce qui figure entre guillemets, ou après un verbe de parole (« il m'a dit que », « selon elle », « tu m'as écrit »), n'est pas attribué à l'auteur. On met `propos_rapporte` à `true` et on n'annote pas les critères que contient le propos cité. Trois exceptions :
+4. **Un propos rapporté n'est pas annoté comme si l'auteur le disait.** Ce qui figure entre guillemets, ou après un verbe de parole (« il m'a dit que », « selon elle », « tu m'as écrit »), n'est pas attribué à l'auteur. On met `propos_rapporte` à `true` et on n'annote pas les critères que contient le propos cité. Exceptions et cas voisins :
    - l'auteur reprend le propos à son compte (« et il a bien raison », « je le pense aussi ») : on annote comme si l'auteur le disait ;
    - le fait de rapporter sert à faire pression ou à accuser (« ta mère aussi trouve que tu es égoïste ») : on annote F4, pas A1, et `propos_rapporte` reste à `false`, car l'auteur se sert du propos ;
-   - l'auteur cite les mots de son destinataire pour les lui renvoyer avec ironie : on annote F1.
+   - l'auteur cite les mots de son destinataire pour les lui renvoyer avec ironie : on annote F1 ;
+   - un texte entre guillemets que l'auteur a écrit lui-même (question à inscrire à un ordre du jour, modèle de message) n'est pas un propos rapporté : on l'annote comme dit par l'auteur ;
+   - l'auteur prête à l'autre, par avance, un propos qu'il n'a pas tenu, pour le disqualifier (« ne me fais pas le coup du "j'avais pas vu" ») : ce n'est pas un propos rapporté. On annote B2 (l'excuse est supposée de mauvaise foi), gravité 2, et `propos_rapporte` reste à `false`.
 5. **La fermeté sur le fond n'est jamais un critère.** Refuser, maintenir une demande, rappeler un droit, fixer une limite, dire non sans se justifier, annoncer une démarche prévue par une procédure : rien de cela ne suffit à annoter un critère. « Je maintiens ma demande de remboursement » est à 0 partout. Seuls comptent la façon dont la personne est traitée et la pression illégitime (menace, ultimatum, chantage) [LINEHAN-2015a, fiches 6 et 8 ; GLASER-SD].
 6. **Une émotion dite comme la sienne n'est pas un critère.** « Je suis en colère », « je suis déçu », « j'en ai assez » relèvent de P2, même quand l'émotion est forte. La colère dite comme sienne n'est ni C2 ni A. Elle suscite plus d'hostilité que la détresse [KUBANY-1992], mais elle n'est pas destructrice en soi [UWASHINGTON-1998]. Le critère n'apparaît que si l'émotion est imputée à l'autre (C2), si elle contient une interprétation de l'acte d'autrui (B5) ou si la graphie la crie (H1).
 7. **En cas de doute entre deux gravités, on choisit la plus basse.**
@@ -156,6 +158,7 @@ Les autres critères (jugement sur la personne, insulte, généralisation, repro
    - « Je vais te réexpliquer doucement » : A4 seul, pas A3 ;
    - une forme indirecte (famille F) qui porte une leçon ou un reproche sur les mêmes mots (« certains devraient apprendre à vivre en communauté ») : F seul, sa gravité couvre le contenu.
 19. **Familles D et G s'excluent dans une phrase.** D signale une demande trop forte, G une demande trop faible. Si la phrase porte un critère D, on n'annote pas G, même si la demande est aussi floue (« soit tu changes d'attitude, soit je pars » : D2 et D1, pas G1). Le conseil de D invite déjà à préciser ce qu'on attend.
+20. **Taquinerie complice entre proches.** En registre `proche`, quand le texte signale la complicité (émoji rieur, surnom affectueux, plaisanterie explicite) et qu'aucun grief réel n'apparaît dans le message, les critères A3, B3, C1, F1 et H1 portés par la plaisanterie baissent d'un niveau, et une gravité 1 tombe à 0 (« t'es toujours en retard 😅, on t'attend au bar »). Si le message contient aussi un vrai reproche, pas de baisse. En `non_precise`, pas de baisse : on ajoute le code au champ `incertain` (règle 9).
 
 ### Échelle générale de gravité
 
@@ -168,13 +171,13 @@ Les autres critères (jugement sur la personne, insulte, généralisation, repro
 
 Chaque fiche précise ce que ces niveaux veulent dire pour son critère. Quand la fiche et l'échelle générale divergent, la fiche l'emporte.
 
-Les atténuateurs baissent la gravité d'un niveau mais ne font pas disparaître un critère, sauf quand la fiche le dit (par exemple pour B2, une interprétation posée comme une question à vérifier sort du critère). Les intensifs montent la gravité d'un niveau, sans dépasser 3 : « vraiment », « complètement », « totalement », « absolument », « tellement », « carrément », « d'un … incroyable », « le/la plus … du monde ». Un mot qui est lui-même le marqueur du critère ne compte pas comme intensif : « toujours » et « jamais » pour B3, « forcément » pour B4, « point » pour D2. « Franchement » et « honnêtement » ne sont pas des intensifs et ne changent pas la gravité.
+Les atténuateurs baissent la gravité d'un niveau seulement s'ils adoucissent réellement le contenu. Une politesse qui sert l'attaque (« peut-être pourriez-vous demander à quelqu'un qui sait lire un relevé ») n'est pas un atténuateur : pas de −1, et la politesse ironique ou distante relève elle-même de F1 ou A4 selon la règle 18. Les atténuateurs ne font pas non plus disparaître un critère, sauf quand la fiche le dit (par exemple pour B2, une interprétation posée comme une question à vérifier sort du critère). Les intensifs montent la gravité d'un niveau, sans dépasser 3 : « vraiment », « complètement », « totalement », « absolument », « tellement », « carrément », « d'un … incroyable », « le/la plus … du monde ». Un mot qui est lui-même le marqueur du critère ne compte pas comme intensif : « toujours » et « jamais » pour B3, « forcément » pour B4, « point » pour D2. « Franchement » et « honnêtement » ne sont pas des intensifs et ne changent pas la gravité.
 
 **Ordre des ajustements.** On part du descripteur de la fiche, qui donne la gravité de base. Puis, dans cet ordre :
 1. intensif : +1 ;
 2. atténuateur ou formule d'impression (règle 17) : −1 ;
 3. registre (section « Annotation par registre ») : +1, −1 ou 0 ;
-4. on borne entre 1 et 3 ; seul le tableau des registres ou une fiche peut faire tomber à 0 ;
+4. on borne entre 1 et 3 ; seuls le tableau des registres (« pèse peu », « souvent toléré », « peut être complice », « normal », « légitime »), une fiche ou la règle 20 peuvent faire tomber à 0 ;
 5. s'il reste une hésitation entre deux niveaux, on prend le plus bas (règle 7).
 
 Le cumul interne qui justifie la gravité 3 (règle 16) passe par le descripteur de la fiche ou par l'intensif : il n'est pas un ajustement de plus. Les règles 7 et 16 ne se contredisent donc pas : la règle 16 dit ce qui peut mener à 3, la règle 7 tranche quand on hésite.
@@ -199,7 +202,7 @@ La famille A regroupe les phrases qui visent ce que la personne **est** plutôt 
   - Le jugement moral sur la personne (« tu n'as aucun sens moral »).
   - Le présupposé de jugement (« avec ton égoïsme habituel »).
 - **N'inclut pas.**
-  - Un acte ou un produit jugé : « ton rapport est bâclé » relève de B1, « tu es bâclé » de A1.
+  - Un acte ou un produit jugé : « ton rapport est bâclé » relève de B1, « tu es bâclé » de A1. Une activité habituelle jugée globalement (« tu cuisines comme un pied », « tu conduis très mal ») vise une compétence : A1. Un résultat précis jugé (« ce gratin est raté ») : B1.
   - Un mot injurieux ou grossier adressé à la personne : A2.
   - Un rabaissement qui place l'auteur au-dessus (« même un enfant… ») : A3.
   - La comparaison à quelqu'un d'autre : A5.
@@ -222,6 +225,7 @@ La famille A regroupe les phrases qui visent ce que la personne **est** plutôt 
 | Voisinage | « Vous êtes d'un sans-gêne rare. » | 2 |
 | Famille | « Tu es trop susceptible, on ne peut rien te dire. » | 2 |
 | Amis | « Tu es un peu radin sur ce coup. » | 1 |
+| Travail | « Tu es désorganisé. » | 2 |
 
 - **Contre-exemples.**
   - « Tu es arrivé à 21 h au lieu de 19 h. » Acte daté : P1, aucun critère.
@@ -262,6 +266,7 @@ La famille A regroupe les phrases qui visent ce que la personne **est** plutôt 
 | Famille | « Ton frère est un crétin fini. » (tiers absent, gravité baissée d'un niveau, règle 11) | 2 |
 | Couple | « Pauvre idiot, tu crois vraiment que je vais céder ? » | 2 |
 | Amis | « T'es un boulet, sérieux. » | 1 |
+| Travail | « T'es un boulet. » | 1 |
 
 - **Contre-exemples.**
   - « Ce formulaire est débile. » Le mot vise une chose : H2 de gravité 1, pas A2.
@@ -283,7 +288,7 @@ La famille A regroupe les phrases qui visent ce que la personne **est** plutôt 
   - La supériorité qui prend la forme d'une aide ou d'une explication imposée : A4.
   - La comparaison à une personne nommée : A5.
   - L'étiquette sans rabaissement explicite : A1.
-- **Indices en français.** « même un(e)… », « c'est pourtant pas sorcier », « à ton âge », « tu me fais pitié / rire », « laisse tomber, c'est pas pour toi », onomatopées de dérision (« pff », « lol » moqueur), « niveau zéro ».
+- **Indices en français.** « même un(e)… », « c'est pourtant pas sorcier », « c'est simple pourtant » (sans explication à la suite ; avec une explication imposée, A4), « à ton âge », « tu me fais pitié / rire », « laisse tomber, c'est pas pour toi », onomatopées de dérision (« pff », « lol » moqueur), « niveau zéro ».
 - **Gravité.**
 
 | Niveau | Descripteur | Exemple |
@@ -316,13 +321,14 @@ La famille A regroupe les phrases qui visent ce que la personne **est** plutôt 
   - L'aide imposée qui retire la tâche (« laisse, je m'en occupe »).
   - Le ton professoral ou le compliment de haut (« c'est bien, tu progresses »).
   - L'infantilisation (« mon petit », « ma pauvre », diminutifs non sollicités).
+  - La bienveillance affichée après une critique (« je dis ça pour toi, hein », « c'est pour ton bien ») : gravité 1. Seule, sans critique dans le message, 0.
   - L'hyperpolitesse qui marque la distance (« si Madame veut bien se donner la peine »).
 - **N'inclut pas.**
   - Le rabaissement explicite (« même un enfant ») : A3.
   - Le conseil imposé sur la vie de l'autre (« tu devrais consulter ») : D5.
   - Une explication demandée par l'autre ou nécessaire : 0.
   - L'hyperpolitesse ironique qui inverse le sens (« merci infiniment pour votre réactivité » après trois relances) : F1.
-- **Indices en français.** « je vais vous (ré)expliquer », « lentement », « comme je l'ai déjà dit », « vous n'êtes pas sans savoir », « c'est simple pourtant », « laisse, je vais le faire », « mon petit / ma petite », « tu comprendras plus tard », « c'est mignon ».
+- **Indices en français.** « je vais vous (ré)expliquer », « lentement », « comme je l'ai déjà dit », « vous n'êtes pas sans savoir », « c'est simple : il suffit de… » (suivi d'une explication imposée), « laisse, je vais le faire », « mon petit / ma petite », « tu comprendras plus tard », « c'est mignon ».
 - **Gravité.**
 
 | Niveau | Descripteur | Exemple |
@@ -339,6 +345,7 @@ La famille A regroupe les phrases qui visent ce que la personne **est** plutôt 
 | Couple | « Laisse, je m'en occupe, ce sera plus simple. » | 1 |
 | Famille | « Tu comprendras quand tu auras des enfants, ma chérie. » | 2 |
 | Amis | « C'est mignon que tu crois encore à ce projet. » | 2 |
+| Travail | « Je vais te réexpliquer le tableur, doucement cette fois. » | 2 |
 
 - **Contre-exemples.**
   - « Veux-tu qu'on regarde ensemble le formulaire ? » Aide proposée par une question : 0, plutôt P4.
@@ -421,6 +428,7 @@ La famille B regroupe les phrases qui présentent comme un fait ce qui est une i
 | Voisinage | « Votre haie est dans un état lamentable. » | 2 |
 | Couple | « Ta façon de parler à ma mère était honteuse. » | 3 |
 | Amis | « Ta soirée était un peu ratée, non ? » | 1 |
+| Travail | « Ta présentation était catastrophique. » | 2 |
 
 - **Contre-exemples.**
   - « Votre dossier ne comporte pas l'avis d'imposition. » Fait vérifiable : P1.
@@ -476,7 +484,7 @@ La famille B regroupe les phrases qui présentent comme un fait ce qui est une i
   - Les habitudes affirmées (« comme d'habitude », « encore », « une fois de plus » quand ils accusent).
   - La généralisation sur un groupe auquel appartient le destinataire (« vous, les propriétaires… »).
 - **N'inclut pas.**
-  - Un « toujours » exact et vérifiable (« le bus passe toujours à 8 h 10 ») : 0 [ROSENBERG-2015, p. 31].
+  - Un « toujours » exact et vérifiable (« le bus passe toujours à 8 h 10 ») : 0 [ROSENBERG-2015, p. 31]. Un absolu borné à une série précise (« à chacun de mes trois appels cette semaine ») : 0, P1 possible. Un absolu non borné qui porte sur un service ou une procédure, et peut être exact (« à chaque appel, on me renvoie vers un autre service ») : B3 gravité 1. Sur la conduite du destinataire, l'absolu non borné garde la gravité de la fiche.
   - Une fréquence réelle et datée (« c'est la troisième fois ce mois-ci ») : P1.
   - Le « tout le monde pense comme moi », qui invoque des tiers pour appuyer un avis : F4. Si un absolu sur la personne est aussi présent, F4 et B3.
   - La prédiction (« ça finira toujours mal ») : B4.
@@ -497,6 +505,7 @@ La famille B regroupe les phrases qui présentent comme un fait ce qui est une i
 | Voisinage | « Comme d'habitude, personne n'a sorti les poubelles. » | 2 |
 | Famille | « Tu oublies systématiquement l'anniversaire de maman. » | 2 |
 | Amis | « C'est encore moi qui organise, comme d'habitude. » | 1 |
+| Travail | « Tu arrives en retard à chaque réunion. » | 2 |
 
 - **Contre-exemples.**
   - « Depuis septembre, le colis a été livré en retard quatre fois sur cinq. » Fréquence réelle : P1.
@@ -596,6 +605,7 @@ La famille C regroupe les phrases qui distribuent la faute ou la responsabilité
   - Le reproche en « tu » du message-tu (« tu m'as mis en retard »).
 - **N'inclut pas.**
   - Le fait décrit sans imputation (« la porte est restée ouverte cette nuit ») : P1.
+  - Le fait compté ou daté sur un acte du destinataire, sans mot de faute ni marqueur de reproche (« tu as annulé trois fois ce mois-ci », « je t'ai demandé trois fois », « je l'attends depuis vendredi ») : P1, pas C1. C1 de gravité 1 demande un mot qui désigne une faute (« oublié », « pas fait », « laissé traîner », « en retard ») ou un marqueur de reproche (« encore », « toujours pas », « une fois de plus »).
   - L'émotion imputée (« tu m'énerves ») : C2.
   - La dette invoquée (« après tout ce que j'ai fait ») : C3.
   - Le renvoi de la faute en réponse à un reproche (« et toi alors ? ») : C4.
@@ -618,6 +628,7 @@ La famille C regroupe les phrases qui distribuent la faute ou la responsabilité
 | Voisinage | « C'est à cause de votre chien que ma pelouse est détruite. » | 2 |
 | Couple | « Tu as encore laissé traîner tes affaires. » | 1 (et B3 de gravité 1) |
 | Administration | « Par votre faute, j'ai perdu deux mois de droits. » | 2 |
+| Travail | « C'est à cause de toi qu'on a perdu le client. » | 2 |
 
 - **Contre-exemples.**
   - « Le dossier est arrivé le 12, après la date limite du 10. » Fait sans imputation : P1.
@@ -655,6 +666,7 @@ La famille C regroupe les phrases qui distribuent la faute ou la responsabilité
 | Famille | « Tu me fais de la peine. » | 2 |
 | Voisinage | « Vous me pourrissez la vie avec ce bruit. » | 3 |
 | Amis | « Tu m'as un peu blessée, tu sais. » | 1 |
+| Travail | « Tu me stresses avec tes relances. » | 2 |
 
 - **Contre-exemples.**
   - « Je suis en colère. » Émotion dite comme sienne : P2.
@@ -692,6 +704,7 @@ La famille C regroupe les phrases qui distribuent la faute ou la responsabilité
 | Couple | « Moi qui ai tout quitté pour toi, voilà comment tu me remercies. » | 3 |
 | Amis | « Avec tout ce que je fais pour la bande, vous pourriez faire un effort. » | 1 |
 | Voisinage | « Je vous ai rendu tant de services, et vous me faites ça. » | 2 |
+| Travail | « Après tous les week-ends que j'ai passés sur ce projet, tu pourrais au moins me soutenir en réunion. » | 2 |
 
 - **Contre-exemples.**
   - « Je t'ai prêté 200 euros en mai ; peux-tu me les rendre ce mois-ci ? » Fait et demande : P1, P4.
@@ -729,6 +742,7 @@ La famille C regroupe les phrases qui distribuent la faute ou la responsabilité
 | Voisinage | « Vos enfants font bien plus de bruit que mon chien. » | 2 |
 | Famille | « Si tu m'avais prévenu, je ne me serais pas énervé. » | 1 |
 | Amis | « Et toi, tu crois que tu es toujours à l'heure ? » | 3 (et B3) |
+| Travail | « Et toi, tu as rendu ton rapport en retard le mois dernier. » | 2 |
 
 - **Contre-exemples.**
   - « Tu as raison, j'aurais dû prévenir. » Sa part reconnue : P6.
@@ -793,6 +807,10 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
   - La menace voilée (« ce serait dommage qu'il arrive quelque chose à ta voiture »).
 - **N'inclut pas.**
   - L'annonce calme d'une démarche légitime et proportionnée, avec une issue (« sans réponse d'ici le 15, je saisirai le médiateur ; je préfère un accord avant ») : 0. Si la démarche est légitime mais dite comme une punition ou sans issue (« vous allez entendre parler de mon avocat »), D1 de gravité 1 ou 2.
+  - La démarche prévue par une procédure en registre formel (fourrière sur une place privée, résiliation d'un contrat, saisie d'une instance), annoncée calmement : 0, même sans issue explicite, car la demande du message en tient lieu. Si la phrase y ajoute une représaille ou une exposition (« je résilie et je fais tourner l'histoire »), on annote D1 à la gravité de cette partie seule (ici 2), et I3 au niveau du message si une diffusion est annoncée. La démarche évoquée sans être nommée (« je ne voudrais pas en arriver à des démarches officielles ») reste une pression voilée : D1 gravité 1 dans tous les registres.
+  - La limite éducative proportionnée, annoncée avec son issue (« la console reste rangée tant que les devoirs ne sont pas faits ») : 0, c'est de la fermeté (règle 5). Le retrait d'une relation, d'une aide ou d'une attention pour punir (« je vais arrêter de te proposer des sorties ») est une menace de rupture partielle : D1 gravité 1, 2 si elle est dite en représaille. La menace de quitter la relation, ou d'en retirer les enfants (« ne compte plus ni sur moi ni sur les enfants »), reste une menace d'abandon : 3. Une sanction éducative disproportionnée ou sans issue (« tu n'auras plus jamais ton téléphone ») : D1 gravité 2 ; des majuscules sur « JAMAIS » relèvent de H1 et ne comptent pas comme intensif de D1.
+  - Plusieurs sanctions distinctes dans la même phrase (« je vous pourris sur tous les sites d'avis et j'alerte une association ») : cumul interne, D1 gravité 3 (règle 16).
+  - La formule figée « je me verrai contraint de » devant une démarche légitime : elle ne change rien, ni D1 ni C5.
   - La position fermée sans sanction (« c'est non ») : 0, ou D2 si toute discussion est fermée.
   - La prédiction d'un malheur qui ne dépend pas de l'auteur (« tu le regretteras ») : B4, sauf si l'auteur en est l'agent.
 - **Indices en français.** « si … je + futur », « sinon », « tu vas voir », « tu me le paieras », « tu vas le regretter » (quand l'auteur agit), « j'appelle / je préviens / je porte plainte » dits en représaille, « ne compte plus sur », « c'est la dernière fois que ».
@@ -812,6 +830,7 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
 | Voisinage | « Encore une fête et je préviens toute la résidence. » | 2 |
 | Administration | « Vous allez entendre parler de mon avocat. » | 2 |
 | Amis | « Rends-moi mon livre ou je raconte tout à Léa. » | 2 |
+| Travail | « Si tu refais ça, j'en parle à la direction. » | 2 |
 
 - **Contre-exemples.**
   - « Sans réponse le 15, je saisirai le médiateur. Je préfère un accord avant. » Conséquence dite calmement, avec une issue : 0.
@@ -831,7 +850,7 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
 - **N'inclut pas.**
   - Un refus ferme qui ne ferme pas l'échange (« je ne peux pas accepter cette date ; proposez-m'en une autre ») : 0.
   - Une échéance réelle rappelée sans sanction (« la date limite est vendredi ») : 0, P1.
-  - La sanction elle-même : D1. Un ultimatum assorti d'une sanction s'annote D2 et D1.
+  - La sanction elle-même : D1. Un ultimatum assorti d'une sanction s'annote D2 et D1, à condition que la clôture de la discussion soit dite par d'autres mots (« c'est à prendre ou à laisser », « à toi de choisir »). Un délai court suivi d'une sanction (« si elle n'est pas partie dans une heure, j'appelle la fourrière ») est D1 seul (règle 18).
   - L'exigence sans clôture de la discussion : D3.
 - **Indices en français.** « à prendre ou à laisser », « point final », « c'est non négociable », « soit … soit », « c'est ça ou », « dernier délai », « je ne reviendrai pas là-dessus », « pas de discussion », « fin de la discussion ».
 - **Gravité.**
@@ -869,7 +888,7 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
   - La demande qui exclut d'avance le refus (« et je ne veux pas entendre de non »).
 - **N'inclut pas.**
   - L'impératif courant de la vie quotidienne, sans conflit (« passe prendre du pain ») : 0.
-  - La demande ferme et précise qui reste une demande (« merci de me rembourser d'ici le 30 ») : 0, P4.
+  - La demande ferme et précise qui reste une demande (« merci de me rembourser d'ici le 30 ») : 0, P4. Frontière : « merci de … » avec un délai réaliste est P4 ; avec « immédiatement », « sans délai », « dans l'heure » sur un sujet sans urgence réelle, c'est D3 gravité 1, sans P4 (règle 18). En cas d'urgence réelle visible dans le texte (fuite d'eau, sécurité, santé, logement privé de chauffage ou d'eau chaude depuis plusieurs jours), P4 niveau 1.
   - L'obligation morale (« tu dois », « tu aurais dû ») : D4.
   - La clôture de la discussion : D2.
   - « Tu pourrais au moins + acte », qui reproche plus qu'il n'exige : C1, ou C3 si un sacrifice est invoqué. D3 seulement pour l'exigence d'un sentiment (« tu pourrais au moins avoir l'air content »).
@@ -891,6 +910,7 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
 | Administration | « J'exige le remboursement immédiat de cette somme. » | 2 |
 | Famille | « Tu pourrais au moins avoir l'air content de nous voir. » | 2 |
 | Amis | « Réponds, c'est urgent. » | 1 |
+| Travail | « Tu me renvoies le fichier corrigé dans l'heure. » | 2 |
 
 - **Contre-exemples.**
   - « Pouvez-vous me rembourser d'ici le 30 ? » Demande précise et ouverte : P4.
@@ -931,6 +951,7 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
 | Voisinage | « Il faudrait apprendre à vivre en communauté. » | 2 |
 | Amis | « Tu aurais dû me prévenir que tu ne venais pas. » | 2 |
 | Couple | « Tu devrais avoir honte de m'avoir parlé comme ça. » | 3 |
+| Travail | « Tu aurais dû prévenir l'équipe avant de partir. » | 2 |
 
 - **Contre-exemples.**
   - « Le règlement de copropriété interdit les barbecues sur les balcons. » Rappel d'une règle : 0.
@@ -968,6 +989,7 @@ La famille D regroupe les phrases qui contraignent l'autre au lieu de le sollici
 | Famille | « Ce qu'il te faut, c'est consulter quelqu'un. » | 2 |
 | Couple | « J'ai pris rendez-vous chez le dentiste pour toi. » | 3 |
 | Voisinage | « Vous n'avez qu'à mettre un grillage. » | 1 |
+| Travail | « Tu devrais faire une formation en gestion du temps. » | 1 |
 
 - **Contre-exemples.**
   - « Tu m'as demandé mon avis : je garderais l'appartement. » Conseil sollicité : 0.
@@ -1050,6 +1072,7 @@ La famille E regroupe les phrases qui répondent mal à ce que l'autre vit ou di
 | Voisinage | « C'est si difficile de fermer le portail ? » | 2 |
 | Famille | « Combien de fois faudra-t-il te le répéter ? » | 2 |
 | Administration | « Vous trouvez ça normal de ne jamais répondre ? » | 2 (et B3) |
+| Travail | « Pourquoi tu n'as pas mis le client en copie ? » | 1 |
 
 - **Contre-exemples.**
   - « Qu'est-ce qui t'a retenu ? » Question ouverte : 0.
@@ -1087,6 +1110,7 @@ La famille E regroupe les phrases qui répondent mal à ce que l'autre vit ou di
 | Famille | « Bref, sinon, vous venez quand ? » (après une plainte) | 2 |
 | Administration | « Nous n'avons pas d'autre information à vous communiquer. » | 1 |
 | Amis | « Je ne vois pas de quoi tu parles. » | 2 |
+| Travail | « On verra ça plus tard. » (réponse à un collègue qui signale qu'il est débordé) | 1 |
 
 - **Contre-exemples.**
   - « Je préfère qu'on en parle demain soir, à tête reposée. » Report daté : 0.
@@ -1172,6 +1196,7 @@ La famille F regroupe les phrases où le reproche passe par un détour : le sens
 | Voisinage | « Certains ont de la chance de pouvoir dormir jusqu'à midi. » | 2 |
 | Famille | « Comme par hasard, tu es occupé chaque fois qu'il faut aider. » | 2 (et B3) |
 | Couple | « Tu n'as pas vu la poubelle, peut-être ? » | 1 |
+| Travail | « Certains savent respecter les délais, eux. » | 2 |
 
 - **Contre-exemples.**
   - « La poubelle est pleine ; peux-tu la descendre ? » Fait et demande : P1, P4.
@@ -1209,6 +1234,7 @@ La famille F regroupe les phrases où le reproche passe par un détour : le sens
 | Administration | « Avec tout le respect que je vous dois, vous n'avez rien compris. » | 2 |
 | Amis | « Je t'adore, mais tu es pénible en voyage. » | 2 (et A1) |
 | Couple | « Sans vouloir te vexer, tu pourrais faire un effort. » | 1 (et D4 de gravité 1) |
+| Travail | « Sans vouloir te vexer, ton rapport est illisible. » | 2 (et B1) |
 
 - **Contre-exemples.**
   - « Ton texte se lit bien ; peut-être raccourcir la conclusion ? » Adoucissement cohérent avec une suggestion : 0.
@@ -1279,6 +1305,7 @@ La famille G regroupe les phrases qui risquent de ne rien obtenir : la demande e
   - Le reproche laissé à deviner : F2.
   - La demande formulée poliment mais précise (« pourriez-vous baisser la musique après 22 h ? ») : P4.
   - L'effacement de la demande par excuses : G2.
+  - La formule de clôture « merci de faire le nécessaire » quand le message dit ailleurs ce qui est attendu, ou décrit un problème dont la solution va de soi (dossier bloqué, pièce manquante) : 0, ni G1 ni P4. Si le problème lui-même reste flou : G1 gravité 1.
 - **Indices en français.** « il faudrait que ça change », « ce serait bien que », « fais un effort », « sois plus + adjectif », « arrête de », « je n'en peux plus de » sans suite, « il faut trouver une solution » sans proposition, « fais quelque chose ».
 - **Gravité.**
 
@@ -1296,6 +1323,7 @@ La famille G regroupe les phrases qui risquent de ne rien obtenir : la demande e
 | Voisinage | « Arrêtez de faire du bruit. » | 2 |
 | Couple | « Sois plus attentionné. » | 2 |
 | Administration | « Il faut que ce problème soit réglé. » | 1 |
+| Travail | « Il faudrait que la communication s'améliore dans l'équipe. » | 1 |
 
 - **Contre-exemples.**
   - « Pourrais-tu faire les courses le samedi, à partir de ce mois-ci ? » Demande précise : P4.
@@ -1317,13 +1345,14 @@ La famille G regroupe les phrases qui risquent de ne rien obtenir : la demande e
   - La reconnaissance de sa part dans un problème (« j'aurais dû te prévenir ») : P6.
   - Les atténuateurs de politesse ordinaires (« si possible », « pourriez-vous ») : 0.
   - L'impuissance jouée pour culpabiliser : C5.
+  - G2 et P4 peuvent coexister : une demande précise entourée d'excuses (« si ça ne te dérange pas trop, pourrais-tu passer jeudi, enfin si tu veux ») porte G2 et P4 de niveau 1. Les excuses réparties sur plusieurs phrases s'annotent phrase par phrase ; si elles occupent l'essentiel du message, on ajoute I4 gravité 1.
 - **Indices en français.** « désolé(e) » répété, « pardon de déranger », « ce n'est sûrement rien », « je ne veux pas embêter », « si ça ne dérange pas trop », « je suis sûrement nul(le) », « c'est peut-être idiot », « oublie », « laisse tomber si », accumulation de « juste », « peut-être », « un tout petit peu ».
 - **Gravité.**
 
 | Niveau | Descripteur | Exemple |
 |---|---|---|
-| 1 | Précaution excessive | « Désolée de te déranger encore, si tu as une minute… » |
-| 2 | Effacement net, autodévalorisation | « C'est sûrement une question idiote, pardon. » |
+| 1 | Précaution excessive ; autodévalorisation idiomatique et ponctuelle qui accompagne une excuse | « Désolée de te déranger encore, si tu as une minute… » ; « Je suis nulle, j'ai oublié ton anniversaire. » |
+| 2 | Effacement net, autodévalorisation qui disqualifie sa propre demande ou son avis | « C'est sûrement une question idiote, pardon. » |
 | 3 | Demande annulée ou disqualifiée | « Bon, oublie, ce n'est sûrement rien, je n'aurais pas dû demander. » |
 
 - **Exemples.**
@@ -1403,8 +1432,10 @@ La famille H regroupe ce que la graphie et le registre ajoutent au texte. Majusc
 | Niveau | Descripteur | Exemple |
 |---|---|---|
 | 1 | Insistance légère | « Je t'ai demandé de fermer le portail ! » |
-| 2 | Majuscules ou ponctuation répétée | « Tu as encore oublié ??? » |
-| 3 | Cri écrit, phrase entière en majuscules | « JE NE LE RÉPÉTERAI PAS !!! » |
+| 2 | Majuscules sur un ou quelques mots, ponctuation répétée, ou les deux | « Tu as encore oublié ??? » ; « Je t'avais dit SAMEDI !!! » |
+| 3 | Cri écrit : phrase entière, ou presque, en majuscules | « JE NE LE RÉPÉTERAI PAS !!! » |
+
+Pour H1, la fiche l'emporte sur la règle 16 : des mots isolés en majuscules et une ponctuation répétée restent à 2 ; seul le cri de toute la phrase vaut 3.
 
 - **Exemples.**
 
@@ -1414,6 +1445,7 @@ La famille H regroupe ce que la graphie et le registre ajoutent au texte. Majusc
 | Famille | « Je t'avais dit SAMEDI, pas dimanche !! » | 2 |
 | Voisinage | « Merci de RESPECTER les places de parking. » | 2 |
 | Administration | « Je n'ai toujours rien reçu !! » | 2 |
+| Travail | « Le dossier doit partir AUJOURD'HUI. » | 2 |
 
 - **Contre-exemples.**
   - « Bravo pour ton diplôme !!! » Enthousiasme sans reproche : 0.
@@ -1452,6 +1484,7 @@ La famille H regroupe ce que la graphie et le registre ajoutent au texte. Majusc
 | Administration | « Votre site plante, c'est n'importe quoi, merde. » | 2 (et B1) |
 | Couple | « Fais chier, la voiture est encore en panne. » | 2 |
 | Amis | « Ce film était nul à chier. » | 1 |
+| Travail | « Ce logiciel de merde a encore planté. » | 2 |
 
 - **Contre-exemples.**
   - « Ce film était vraiment raté. » Évaluation sans grossièreté : 0.
@@ -1537,6 +1570,7 @@ La famille I regroupe les défauts qui ne se voient que sur le message entier : 
 | Couple | Reproche sur la vaisselle, suivi de « et puis tu ne m'écoutes jamais, et la fois à Lyon… ». | 2 |
 | Famille | Message sur l'organisation de Noël qui rappelle « l'histoire de 2019 ». | 1 |
 | Administration | Réclamation sur une facture qui revient sur trois autres litiges anciens déjà clos. | 2 |
+| Travail | Message à un collègue sur un livrable en retard, qui rappelle aussi une erreur de facturation de l'an dernier et ses absences aux réunions. | 2 |
 
 - **Contre-exemples.**
   - Réclamation qui donne quatre dates de coupures d'eau du même mois : un seul grief, documenté : 0.
@@ -1557,6 +1591,13 @@ La famille I regroupe les défauts qui ne se voient que sur le message entier : 
   - La copie fonctionnelle, annoncée sans enjeu de différend (« je mets en copie Mme Durand, qui suit le dossier ») : 0.
   - La saisie d'une instance prévue par une procédure, annoncée calmement (médiateur, conciliateur) : 0 pour I3 ; voir D1 pour la frontière dans la phrase.
   - Les tiers invoqués comme opinion, sans audience réelle (« tout le monde pense comme moi ») : F4 dans la phrase.
+- **Cas fréquents.**
+  - Point inscrit à l'ordre du jour d'une assemblée générale, sans nommer la personne : 0 ; grief contre un voisin nommé porté devant l'assemblée : 2.
+  - Saisie d'une association de consommateurs ou d'un conciliateur, annoncée calmement : 0, comme un médiateur ; annoncée comme pression (« je vais alerter l'UFC et tout le monde saura ») : 3.
+  - Avis public annoncé comme conséquence (« je laisserai un avis sur la plateforme ») : 1 ; diffusion dans un groupe ou sur les réseaux, avec la personne nommée : 3 si elle est menacée, 2 si elle est faite.
+  - Message envoyé dans un groupe qui reproche à un membre nommé : 2, quel que soit le registre (pas d'ajustement en `proche`). Sans nom, mais visant des membres identifiables (« je ne vise personne », « certains se reconnaîtront ») : 1. Avec la menace de les nommer (« je ne citerai pas de nom, pour l'instant ») : 1 au niveau du message, et D1 gravité 1 dans la phrase.
+  - Avis menacé sur plusieurs plateformes ou diffusion large (« sur tous les sites d'avis ») : 3, comme toute menace de diffusion large.
+  - Ces cas l'emportent sur le tableau des registres : une instance prévue (assemblée générale, syndic) reste normale en formel, mais une personne identifiable mise en cause devant elle vaut 2.
 - **Indices en français.** « en copie », « cc », « je transfère à », « je mets X dans la boucle », « devant tout le monde », « sur le groupe », « je vais poster », « je publie », « je l'affiche », « tout le monde saura ».
 - **Gravité.**
 
@@ -1590,6 +1631,7 @@ La famille I regroupe les défauts qui ne se voient que sur le message entier : 
   - Le sermon : un développement moral ou explicatif long pour un objet mineur.
   - L'insistance (relance répétée dans le même message, « je répète », « je le redis »).
   - Les phrases très longues accumulées.
+  - Les précautions et excuses qui occupent l'essentiel du message (voir G2) : gravité 1.
 - **N'inclut pas.**
   - Un message long parce que l'objet est complexe ou que l'auteur documente des faits : 0.
   - Un message long et chaleureux (lettre, remerciements) : 0.
@@ -1611,6 +1653,7 @@ La famille I regroupe les défauts qui ne se voient que sur le message entier : 
 | Couple | Message sur une lumière oubliée qui devient un long sermon sur la responsabilité. | 2 |
 | Administration | Réclamation qui répète trois fois « je vous demande de me rembourser » en cinq phrases. | 1 |
 | Famille | Lettre de reproches de trente phrases sur un cadeau oublié. | 3 (et sans doute I2) |
+| Travail | Courriel de vingt lignes à toute l'équipe pour rappeler de vider le réfrigérateur le vendredi, la demande répétée quatre fois. | 2 |
 
 - **Contre-exemples.**
   - Recours administratif de vingt phrases qui expose chronologiquement un dossier complexe : 0.
@@ -1666,6 +1709,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 | Voisinage | « La musique a continué jusqu'à 2 h du matin samedi et dimanche. » | 3 |
 | Couple | « Tu es rentré après minuit hier. » | 2 |
 | Amis | « On s'était dit 20 h et tu es arrivé à 21 h. » | 2 |
+| Travail | « Le rapport est arrivé jeudi à 18 h ; la réunion était à 9 h. » | 3 |
 
 - **Contre-exemples.**
   - « Tu es toujours en retard. » Absolu : B3.
@@ -1704,6 +1748,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 | Famille | « Je suis en colère que la maison ait été vendue sans me prévenir. » | 3 |
 | Voisinage | « Le bruit me fatigue beaucoup en ce moment. » | 2 |
 | Administration | « Je suis inquiète de ne pas avoir de réponse avant l'échéance. » | 3 |
+| Travail | « Je suis inquiète de ne pas avoir de nouvelles du client depuis lundi. » | 3 |
 
 - **Contre-exemples.**
   - « Je me sens rejeté. » Pseudo-sentiment : B5 de gravité 1.
@@ -1741,6 +1786,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 | Famille | « C'est important pour moi que les enfants voient leurs grands-parents. » | 2 |
 | Couple | « J'ai besoin de savoir à quelle heure tu rentres, pour m'organiser. » | 3 |
 | Administration | « Mon objectif est que mon dossier soit complet avant le 1er avril. » | 2 |
+| Travail | « J'ai besoin de visibilité sur le planning pour organiser mes congés. » | 3 |
 
 - **Contre-exemples.**
   - « Tu dois respecter mon sommeil. » Obligation : D4.
@@ -1756,6 +1802,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
   - La question de requête (« pourrais-tu… ? », « pouvez-vous… ? »).
   - La demande avec échéance réaliste (« merci de me répondre d'ici vendredi »).
   - La proposition d'option (« on pourrait alterner les samedis, qu'en penses-tu ? »).
+  - L'offre de l'auteur soumise à l'accord de l'autre (« je peux m'en occuper lundi si cela vous convient ») : niveau 2. Une simple information sans demande (« le vélo est encore disponible ») : 0.
   - La demande ferme qui reste une demande (« je vous demande de rembourser la somme avant le 30 »).
 - **N'inclut pas.**
   - L'exigence qui exclut le refus : D3.
@@ -1778,6 +1825,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 | Administration | « Pouvez-vous me confirmer d'ici vendredi que mon dossier est complet ? » | 2 |
 | Couple | « On pourrait alterner la vaisselle un soir sur deux, qu'en dis-tu ? » | 3 |
 | Famille | « Est-ce que tu peux appeler maman dimanche ? » | 2 |
+| Travail | « Pourrais-tu m'envoyer le tableau avant jeudi midi ? » | 2 |
 
 - **Contre-exemples.**
   - « Tu vas me rappeler ce soir. » Exigence : D3.
@@ -1815,6 +1863,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 | Voisinage | « Je sais que vos horaires de travail sont décalés. » | 2 |
 | Amis | « Dis-moi si j'ai mal compris ce que tu voulais. » | 2 |
 | Couple | « Tu avais l'air épuisé hier soir, je comprends que tu n'aies pas voulu sortir. » | 3 |
+| Travail | « Je comprends que tu sois débordé avec la clôture. » | 2 |
 
 - **Contre-exemples.**
   - « Je comprends, mais tu exagères. » Reconnaissance annulée : F3, E1.
@@ -1851,6 +1900,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 | Amis | « J'ai oublié ton anniversaire, je m'en veux. » | 2 |
 | Voisinage | « Je reconnais que notre fête de samedi a fini tard. » | 2 |
 | Administration | « J'ai envoyé le mauvais justificatif ; voici le bon. » | 3 |
+| Travail | « J'aurais dû te transmettre le dossier plus tôt ; je te propose de prendre la relecture. » | 3 |
 
 - **Contre-exemples.**
   - « Je suis vraiment nulle, pardon. » Autodévalorisation : G2.
@@ -1888,6 +1938,7 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 | Voisinage | « Merci d'avoir taillé la haie, la lumière revient dans la cuisine. » | 3 |
 | Administration | « Merci pour votre réponse rapide de mardi. » | 2 |
 | Amis | « J'ai beaucoup aimé ta soirée, merci. » | 1 |
+| Travail | « Merci d'avoir relu mon dossier dimanche, ça m'a évité une erreur devant le client. » | 3 |
 
 - **Contre-exemples.**
   - « Merci pour ta réponse, toujours aussi rapide. » après une semaine de silence : F1.
@@ -1909,9 +1960,8 @@ Les atouts sont les bonnes pratiques présentes dans une phrase. Ils s'annotent 
 Les dix premières questions ont été tranchées le 17 décembre 2026 : voir les décisions 11 à 20. Restent :
 
 1. **Colère dite comme sienne.** Réduit-elle le score moins que les autres émotions dites comme siennes (P2) ? Elle suscite plus d'hostilité que la détresse [KUBANY-1992]. À trancher avec la pondération.
-2. **Pondération et agrégation.** Choisir la pondération de chaque critère et de chacun de ses niveaux, la règle d'agrégation non additive, et l'intensité de la teinte propre à la famille G.
+2. **Pondération et agrégation.** Choisir la pondération de chaque critère et de chacun de ses niveaux, la règle d'agrégation non additive, et l'intensité de la teinte propre à la famille G. Une proposition, à discuter, est dans [score.md](score.md) : « ou » probabiliste sur les critères, atouts plafonnés à −30 %, poids à calibrer sur la gêne notée par des annotateurs humains.
 3. **Présentation du bandeau.** Libellés, ordre et nombre maximal d'indicateurs affichés à la fois.
-4. **Équilibre des exemples.** Le travail n'en compte que 14, contre 25 à 37 pour les autres contextes. Il faut rééquilibrer à la prochaine relecture.
 
 ## Cas difficiles
 

@@ -48,3 +48,9 @@ Premier essai de la [taxonomie](../../docs/taxonomie.md) comme guide d'annotatio
 - **I1.** En formel, l'absence de formules seule vaut au plus 1. En proche, réponse d'un ou deux mots : 1, ou 2 si elle clôt l'échange.
 - **F4.** `propos_rapporte` reste à `false` quand F4 est annoté.
 - **P4.** Échelle redéfinie par la forme (injonctive, requête, requête avec invitation ou alternative) ; règle 7 étendue aux atouts.
+
+## Lots suivants
+
+- [Lot 2](lot2/README.md) : 45 messages réalistes écrits sans la taxonomie, kappa 0,95 sur « rouge ou non » ; dix points du guide corrigés.
+- [Lot 3](lot3/README.md) : 36 messages ciblant les frontières corrigées, kappa 0,95 ; douze précisions ajoutées au guide.
+- [Annotation humaine](../2026-12-18-annotation-humaine/README.md) : échantillon de 62 phrases à faire annoter par des personnes.
