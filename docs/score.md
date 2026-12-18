@@ -87,12 +87,12 @@ Proposition : score calculé en V1, plus simple à expliquer (« cette phrase es
 
 ## Calibration
 
-Les poids w et la courbe f se règlent sur des jugements humains globaux, indépendants des codes :
-- la colonne `gene` (0 à 3) de la [feuille d'annotation humaine](../experiences/2026-12-18-annotation-humaine/README.md) donne, pour chaque phrase, à quel point elle risque de mal passer, notée avant de chercher les codes ;
+Le démonstrateur garde les poids de départ : ce sont des hypothèses assumées, publiées comme telles. La calibration viendra de l'outil de relecture collaborative, qui demandera aux relecteurs, en plus des codes, une note globale de gêne :
+- la gêne (0 à 3) dit, pour chaque phrase, à quel point elle risque de mal passer, notée avant de regarder les codes ;
 - on ajuste w et f pour que S approche gene / 3, par moindres carrés sous contraintes (w entre 0 et 1, f croissante), critère par critère dès qu'il a assez d'occurrences, famille par famille sinon ;
 - les seuils de teinte se placent aux frontières entre gene 0, 1, 2 et 3.
 
-Il faut au moins une trentaine d'occurrences par critère pour un poids propre ; l'échantillon humain actuel (62 phrases) ne suffit que pour vérifier l'ordre de grandeur. Les poids resteront fixés par famille tant qu'un jeu plus large n'aura pas été annoté.
+Il faut au moins une trentaine d'occurrences par critère pour un poids propre ; les poids resteront fixés par famille tant que les relectures ne seront pas assez nombreuses. Un [échantillon de 62 phrases](../experiences/2026-12-18-annotation-humaine/README.md) est prêt pour être le premier lot proposé à la relecture.
 
 ## Premier essai sur le lot 2
 

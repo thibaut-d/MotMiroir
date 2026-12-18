@@ -83,7 +83,7 @@ La base d’apprentissage est publique et construite à plusieurs, par des IA et
 
 Les extraits de conversations privées et toute donnée personnelle en sont exclus. Aucun propos haineux n’est affiché comme exemple. Chaque élément indique sa provenance : inventé par une personne, généré par un modèle (lequel et dans quelle version) ou réécrit.
 
-**Annotation.** En V1, un LLM annote tout le prototype en suivant la taxonomie : critères, familles, gravités, atouts et indicateurs de message. Chaque annotation garde son auteur : le modèle et la version du guide, ou le relecteur. Des personnes corrigent ensuite. Une partie de la base est annotée indépendamment par plusieurs personnes, pour mesurer l’accord entre humains et entre humains et LLM, critère par critère.
+**Annotation.** En V1, un LLM annote tout le prototype en suivant la taxonomie : critères, familles, gravités, atouts et indicateurs de message. Chaque annotation garde son auteur : le modèle et la version du guide, ou le relecteur. Le démonstrateur se contente de cette annotation LLM, contrôlée par une double annotation indépendante (deux modèles) et par des lots de vérification ciblés. Il n’y a pas d’annotation humaine préalable : la relecture humaine vient ensuite par l’outil de relecture, et la base s’améliore avec les contributions. L’accord entre humains et LLM sera mesuré critère par critère quand assez de relectures auront été acceptées.
 
 **Outil de relecture.** Toute personne peut :
 - parcourir la base ;
@@ -111,7 +111,7 @@ Les mainteneurs acceptent ou refusent chaque proposition, et la décision est tr
 | Étape | Critère de réception |
 |---|---|
 | Connaissances | Documenter et sourcer la CNV, les approches apparentées et les autres approches de communication interpersonnelle et de compétences psychosociales. En déduire la taxonomie (familles, critères, gravités, atouts, indicateurs de message), le guide d’annotation, les conseils et la règle du score composite, avec leurs justifications. |
-| Données | Constituer la base publiable : phrases inventées, générées ou réécrites, avec leur provenance. Annoter toute la taxonomie par LLM, faire corriger par des personnes et mesurer l’accord. Ouvrir l’outil de relecture et de propositions. Constituer un test humain gelé. |
+| Données | Constituer la base publiable : phrases inventées, générées ou réécrites, avec leur provenance. Annoter toute la taxonomie par LLM, avec double annotation et mesure de l’accord entre modèles. Ouvrir l’outil de relecture et de propositions. Geler un jeu de test, annoté par LLM et relu en priorité par les contributeurs. |
 | Démo locale | Saisie, annotation, désactivation des conseils, navigation clavier et copie sur ordinateur et téléphone. Après chargement, l’analyse reste utilisable hors connexion. Aucun brouillon dans le réseau ou le stockage. |
 | Recherche | Comparer les modèles, les conseils locaux et les réponses des LLM sur les mêmes cas. Publier le protocole, les coûts, les échecs et les limites dans « Comment ça marche ». |
 | Pilote | Tester le quota d’une IP pendant qu’une autre reste éligible, puis le plafond global sous appels concurrents de plusieurs IP et fournisseurs. Vérifier le renouvellement et l’absence de bascule automatique. Avec une clé fictive, contrôler les destinations réseau, les journaux, la mémorisation facultative et l’effacement après rechargement. Tester les votes sans texte, l’annulation et les pannes. |

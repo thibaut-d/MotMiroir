@@ -42,4 +42,4 @@ Restent sans règle, faute d'occurrences suffisantes : la condescendance répét
 
 ## Suite
 
-L'accord entre deux modèles Claude est désormais stable autour de 0,95 sur la décision principale. La prochaine mesure utile n'est plus un lot LLM, mais l'[annotation humaine](../../2026-12-18-annotation-humaine/README.md) d'un échantillon.
+L'accord entre deux modèles Claude est désormais stable autour de 0,95 sur la décision principale. Le guide est assez stable pour annoter la base du démonstrateur. La mesure de l'accord avec des personnes viendra de l'outil de relecture collaborative ; un [échantillon](../../2026-12-18-annotation-humaine/README.md) est prêt pour en être le premier lot.

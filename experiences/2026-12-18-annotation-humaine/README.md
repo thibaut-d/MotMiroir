@@ -1,5 +1,7 @@
 # Annotation humaine d'un échantillon
 
+> **En attente.** Le démonstrateur n'a pas d'annotateurs humains disponibles : cet échantillon sera le premier lot proposé dans l'outil de relecture collaborative, quand il sera en ligne. La feuille CSV et le script restent utilisables entre-temps par toute personne volontaire.
+
 Les deux pilotes ont montré que deux LLM s'accordent très bien avec le guide ([lot 2](../2026-12-17-pilote-annotation/lot2/README.md) : kappa 0,95 sur « rouge ou non »). Ce sont deux modèles Claude : leur accord ne dit rien de l'accord avec des personnes. Cet échantillon sert à le mesurer, et à préparer la pondération du score.
 
 ## Ce qu'on mesure
