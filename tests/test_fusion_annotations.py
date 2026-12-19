@@ -1,6 +1,6 @@
 import unittest
 
-from outils.fusion_annotations import fusionner, repartir, statistiques
+from outils.fusion_annotations import charger_splits, fusionner, repartir, statistiques
 
 MESSAGES = [
     {"id": 1, "registre": "proche", "relation": "couple", "theme": "t", "cible": "net",
@@ -70,6 +70,46 @@ class Repartition(unittest.TestCase):
         compte = {k: sum(v == k for v in r.values()) for k in ("entrainement", "validation", "test")}
         self.assertEqual(compte, {"entrainement": 240, "validation": 30, "test": 30})
         self.assertEqual(repartir(ids, graine=7), r)
+
+
+
+def vide(id_):
+    return {"id": id_, "registre": "proche", "relation": "couple", "theme": "t",
+            "cible": "net", "situation": "S", "phrases": ["Bonjour."]}
+
+
+class FusionV1(unittest.TestCase):
+    def test_champs_ciblage_recopies(self):
+        cible = dict(vide(1), cible="ciblé", phenomene="décrit", phenomene_code="B5")
+        a = [ann(1, [({}, {})]), ann(2, [({}, {})])]
+        base = fusionner([cible, vide(2)], {"opus": a, "sonnet": a})
+        self.assertEqual(base[0]["phenomene_code"], "B5")
+        self.assertEqual(base[0]["phenomene"], "décrit")
+        self.assertNotIn("phenomene_code", base[1])
+
+    def test_splits_imposes(self):
+        a = [ann(1, [({}, {})])]
+        for graine in (1, 2, 3):
+            base = fusionner([vide(1)], {"opus": a}, graine=graine, splits_imposes={1: "test"})
+            self.assertEqual(base[0]["split"], "test")
+
+    def test_nouveaux_repartis_entre_eux(self):
+        ids = list(range(1, 31))
+        a = [ann(i, [({}, {})]) for i in ids]
+        imposes = {i: "entrainement" for i in range(1, 11)}
+        base = fusionner([vide(i) for i in ids], {"opus": a}, graine=5, splits_imposes=imposes)
+        attendu = repartir(list(range(11, 31)), 5)
+        self.assertEqual({m["id"]: m["split"] for m in base if m["id"] > 10}, attendu)
+        self.assertTrue(all(m["split"] == "entrainement" for m in base if m["id"] <= 10))
+
+    def test_charger_splits(self):
+        import json, tempfile, os
+        with tempfile.TemporaryDirectory() as d:
+            f = os.path.join(d, "base.jsonl")
+            with open(f, "w", encoding="utf-8") as h:
+                h.write(json.dumps({"id": 4, "split": "test"}) + "\n")
+                h.write(json.dumps({"id": 9, "split": "validation"}) + "\n")
+            self.assertEqual(charger_splits(f), {4: "test", 9: "validation"})
 
 
 if __name__ == "__main__":

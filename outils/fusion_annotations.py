@@ -1,10 +1,12 @@
 """Fusionne les annotations de plusieurs LLM en une base unique.
 
 Usage :
-  python -m outils.fusion_annotations DOSSIER
+  python -m outils.fusion_annotations DOSSIER [--splits BASE.jsonl]
 DOSSIER contient messages-*.json et annotations-<annotateur>-*.json (mêmes
 tranches d'id). Écrit DOSSIER/base.jsonl (un message par ligne) et affiche
-les statistiques d'accord.
+les statistiques d'accord. Avec --splits, les messages déjà présents dans
+BASE.jsonl gardent leur jeu (le test gelé ne bouge pas) ; les autres sont
+répartis entre eux.
 
 Consensus : codes présents chez tous les annotateurs, à la gravité la plus
 basse (règle 7 du guide). Une phrase est « à relire » quand les ensembles de
@@ -17,6 +19,7 @@ from pathlib import Path
 
 COLORES = set("ABCDEFH")
 CHAMPS = ("id", "registre", "relation", "theme", "cible", "situation")
+CHAMPS_CIBLAGE = ("phenomene", "phenomene_code")
 
 
 def _codes(liste):
@@ -37,10 +40,12 @@ def repartir(ids, graine, parts=(0.8, 0.1, 0.1)):
             for k, i in enumerate(ordre)}
 
 
-def fusionner(messages, annotations, graine=2026):
+def fusionner(messages, annotations, graine=2026, splits_imposes=None):
     """annotations : {nom_annotateur: [annotation par message]}."""
     index = {nom: {a["id"]: a for a in liste} for nom, liste in annotations.items()}
-    split = repartir([m["id"] for m in messages], graine)
+    imposes = splits_imposes or {}
+    split = repartir([m["id"] for m in messages if m["id"] not in imposes], graine)
+    split.update({i: s for i, s in imposes.items()})
     base = []
     for m in messages:
         par_annot = {nom: idx[m["id"]] for nom, idx in index.items()}
@@ -69,6 +74,7 @@ def fusionner(messages, annotations, graine=2026):
         indic = {nom: _codes(a.get("indicateurs", [])) for nom, a in par_annot.items()}
         indic["consensus"] = _consensus(list(indic.values()))
         enreg = {k: m[k] for k in CHAMPS}
+        enreg.update({k: m[k] for k in CHAMPS_CIBLAGE if k in m})
         enreg.update(provenance="généré par LLM", split=split[m["id"]],
                      phrases=phrases, indicateurs=indic)
         base.append(enreg)
@@ -91,6 +97,12 @@ def statistiques(base):
     }
 
 
+def charger_splits(chemin):
+    """{id: jeu} d'une base existante, pour garder le test gelé en place."""
+    with open(chemin, encoding="utf-8") as f:
+        return {m["id"]: m["split"] for m in (json.loads(l) for l in f if l.strip())}
+
+
 def _charger(fichiers):
     out = []
     for f in sorted(fichiers):
@@ -98,12 +110,13 @@ def _charger(fichiers):
     return out
 
 
-def main(dossier):
+def main(dossier, splits=None):
     d = Path(dossier)
     messages = _charger(d.glob("messages-*.json"))
     noms = sorted({f.name.split("-")[1] for f in d.glob("annotations-*.json")})
     annotations = {n: _charger(d.glob(f"annotations-{n}-*.json")) for n in noms}
-    base = fusionner(messages, annotations)
+    base = fusionner(messages, annotations,
+                     splits_imposes=charger_splits(splits) if splits else None)
     with open(d / "base.jsonl", "w", encoding="utf-8", newline="\n") as f:
         for m in base:
             f.write(json.dumps(m, ensure_ascii=False) + "\n")
@@ -117,4 +130,10 @@ def main(dossier):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    args = sys.argv[1:]
+    splits = None
+    if "--splits" in args:
+        k = args.index("--splits")
+        splits = args[k + 1]
+        del args[k:k + 2]
+    main(args[0], splits)
