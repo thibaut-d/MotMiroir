@@ -1,0 +1,228 @@
+{
+ "version": "base-v1/lot-A/C-0.3/graine-1/min_df-2/elague-0.01",
+ "test": {
+  "phrases": 239,
+  "rouge_f1": 0.704,
+  "rouge_precision": 0.595,
+  "rouge_rappel": 0.863,
+  "familles_f1": {
+   "A": 0.485,
+   "B": 0.562,
+   "C": 0.4,
+   "D": 0.465,
+   "E": 0.429,
+   "F": 0.256,
+   "G": 0.6,
+   "H": 0.0
+  },
+  "familles_f1_macro": 0.4,
+  "criteres_f1_micro": 0.379,
+  "fausses_alertes_sans_probleme": 0.281,
+  "teinte_exacte": 0.598,
+  "tetes": {
+   "A1": {
+    "f1": 0.267,
+    "positifs": 3
+   },
+   "A2": {
+    "f1": 0.4,
+    "positifs": 2
+   },
+   "A3": {
+    "f1": 0.167,
+    "positifs": 3
+   },
+   "A4": {
+    "f1": 0.0,
+    "positifs": 0
+   },
+   "A5": {
+    "f1": 0.667,
+    "positifs": 2
+   },
+   "B1": {
+    "f1": 0.421,
+    "positifs": 8
+   },
+   "B2": {
+    "f1": 0.182,
+    "positifs": 6
+   },
+   "B3": {
+    "f1": 0.533,
+    "positifs": 12
+   },
+   "B4": {
+    "f1": 0.545,
+    "positifs": 8
+   },
+   "B5": {
+    "f1": 1.0,
+    "positifs": 1
+   },
+   "C1": {
+    "f1": 0.438,
+    "positifs": 11
+   },
+   "C2": {
+    "f1": 0.0,
+    "positifs": 2
+   },
+   "C3": {
+    "f1": 0.0,
+    "positifs": 1
+   },
+   "C4": {
+    "f1": 0.0,
+    "positifs": 3
+   },
+   "C5": {
+    "f1": 0.0,
+    "positifs": 1
+   },
+   "D1": {
+    "f1": 0.462,
+    "positifs": 9
+   },
+   "D2": {
+    "f1": 0.182,
+    "positifs": 6
+   },
+   "D3": {
+    "f1": 0.333,
+    "positifs": 4
+   },
+   "D4": {
+    "f1": 0.0,
+    "positifs": 0
+   },
+   "D5": {
+    "f1": 0.0,
+    "positifs": 2
+   },
+   "E1": {
+    "f1": 1.0,
+    "positifs": 1
+   },
+   "E2": {
+    "f1": 0.5,
+    "positifs": 4
+   },
+   "E3": {
+    "f1": 0.0,
+    "positifs": 1
+   },
+   "F1": {
+    "f1": 0.333,
+    "positifs": 8
+   },
+   "F2": {
+    "f1": 0.222,
+    "positifs": 5
+   },
+   "F4": {
+    "f1": 0.0,
+    "positifs": 0
+   },
+   "G1": {
+    "f1": 0.667,
+    "positifs": 2
+   },
+   "G2": {
+    "f1": 0.824,
+    "positifs": 9
+   },
+   "G3": {
+    "f1": 0.0,
+    "positifs": 3
+   },
+   "H1": {
+    "f1": 0.0,
+    "positifs": 1
+   },
+   "H2": {
+    "f1": 0.0,
+    "positifs": 1
+   }
+  }
+ },
+ "messages_test": 60,
+ "cas_fictifs": [
+  {
+   "texte": "Tu ignores toujours mes messages.",
+   "intervenir": true,
+   "teinte": "moyen",
+   "criteres": {
+    "B3": 1,
+    "C1": 1
+   },
+   "familles": [
+    "B"
+   ],
+   "juste": true
+  },
+  {
+   "texte": "Je ne veux plus que tu viennes sans prévenir.",
+   "intervenir": false,
+   "teinte": "clair",
+   "criteres": {
+    "C1": 1
+   },
+   "familles": [
+    "B"
+   ],
+   "juste": false
+  },
+  {
+   "texte": "Il m’a écrit « tu ignores toujours mes messages ».",
+   "intervenir": false,
+   "teinte": "moyen",
+   "criteres": {
+    "B3": 1,
+    "C1": 1
+   },
+   "familles": [
+    "B"
+   ],
+   "juste": false
+  },
+  {
+   "texte": "C’est évident que tu fais ça pour me vexer.",
+   "intervenir": true,
+   "teinte": "clair",
+   "criteres": {
+    "C1": 1
+   },
+   "familles": [
+    "B",
+    "C"
+   ],
+   "juste": true
+  },
+  {
+   "texte": "Je suis toujours disponible après 17 h.",
+   "intervenir": false,
+   "teinte": "clair",
+   "criteres": {
+    "B3": 1
+   },
+   "familles": [
+    "B"
+   ],
+   "juste": false
+  },
+  {
+   "texte": "Pourrais-tu me répondre avant vendredi ?",
+   "intervenir": false,
+   "teinte": "aucune",
+   "criteres": {},
+   "familles": [],
+   "juste": true
+  }
+ ],
+ "taille": {
+  "octets": 2160663,
+  "gzip": 630968
+ },
+ "latence_python_ms": 2.08
+}

@@ -15,7 +15,7 @@ MotMiroir aide à écrire en français dans des situations potentiellement diffi
 
 MotMiroir n’est pas une application de communication non violente (CNV). Le projet historique en partait. La refonte s’appuie sur plusieurs approches de la communication interpersonnelle et des compétences psychosociales, et remet en question le cadre initial là où les connaissances le justifient.
 
-**État du projet** — Refonte du projet historique, reprise des archives et conception. Ces parcours décrivent la cible. La [taxonomie des critères](docs/taxonomie.md) est en cours de définition ; l’application Web, la base d’apprentissage collaborative et les conseils restent à développer. L’utilité des remarques, la consommation d’énergie et l’apport du LLM restent à mesurer.
+**État du projet** — Refonte du projet historique. Ces parcours décrivent la cible. La [taxonomie des critères](docs/taxonomie.md) est rédigée et révisée une fois ; une [base de 600 messages](donnees/v1/README.md) est annotée par LLM et un [premier modèle léger](entrainement/README.md) tourne dans une démo locale. L’application Web, la relecture humaine collaborative et les conseils restent à développer. L’utilité des remarques, la consommation d’énergie et l’apport du LLM restent à mesurer.
 
 ## À explorer
 
@@ -23,6 +23,8 @@ MotMiroir n’est pas une application de communication non violente (CNV). Le pr
 - [Expériences](docs/evaluation.md) · tester l’augmentation des données, comparer les conseils et publier les limites.
 - [Corpus de connaissances](docs/connaissances/README.md) · 26 fiches sourcées sur la CNV, les approches voisines et les compétences psychosociales, et une [synthèse](docs/connaissances/synthese.md) qui propose des catégories candidates.
 - [Reprise des travaux historiques](docs/reprise.md) · code, modèles, schéma du corpus et ressources à examiner.
+- [Base d'apprentissage](donnees/README.md) · 600 messages annotés deux fois par LLM (base v1), avec accord et ciblage des critères rares.
+- [Premier modèle léger](entrainement/README.md) · sac de mots dans le navigateur (631 Ko, 0,2 ms par phrase), ses résultats, ses erreurs et la [démo locale](app/index.html).
 - [Premiers cas de test](tests/cas-fr.json) · exemples fictifs, avec des cas où il vaut mieux se taire.
 
 ## Reproduire le premier contrôle
