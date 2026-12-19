@@ -2,6 +2,7 @@ import unittest
 from collections import Counter
 
 import re
+from pathlib import Path
 
 from outils.plan_generation import CIBLES, PHENOMENES, plan, plan_cible
 
@@ -67,6 +68,23 @@ class PlanCible(unittest.TestCase):
             self.assertGreaterEqual(len(descriptions), 3, code)
             for d in descriptions:
                 self.assertIsNone(interdit.search(d), (code, d))
+
+    def test_pas_de_formule_du_guide(self):
+        """Ni mot des titres de fiches, ni citation du guide : sinon phrases de manuel."""
+        guide = Path(__file__).resolve().parent.parent / "docs" / "taxonomie.md"
+        texte = guide.read_text(encoding="utf-8").lower()
+        citations = {c.strip(" .,!?…") for c in re.findall(r"« ([^»]{8,}?) »", texte)
+                     if c.count(" ") >= 2}
+        titres = ("insult", "mépris", "condescend", "sous-entendu", "sarcas", "ironi",
+                  "témoin", "culpabilis", "ultimatum", "généralis", "menace", "reproche",
+                  "impuissan", "grossi", "minimis")
+        for code, descriptions in PHENOMENES.items():
+            for d in descriptions:
+                d = d.lower()
+                for mot in titres:
+                    self.assertNotIn(mot, d, (code, d))
+                for c in citations:
+                    self.assertNotIn(c, d, (code, d))
 
     def test_phenomene_present(self):
         for s in self.cibles:
