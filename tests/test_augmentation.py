@@ -3,6 +3,7 @@ import unittest
 
 from entrainement.augmentation import augmenter
 from entrainement.donnees import cibles
+from entrainement.pretraitement import traits
 
 
 def _ex(texte, criteres, split="entrainement"):
@@ -20,6 +21,13 @@ class Augmentation(unittest.TestCase):
             self.assertTrue(v["augmente"])
             self.assertEqual(v["registre"], "proche")
         self.assertTrue(any(v["texte"] != ex["texte"] for v in variantes))
+
+    def test_traits_modifies(self):
+        """Chaque variante change au moins un trait : sinon elle n'apprend rien."""
+        ex = _ex("Tu es encore arrivé en retard à la réunion de lundi.", {"B3": 2})
+        origine = traits(ex["texte"], "proche")
+        for v in augmenter(ex, random.Random(5), 20):
+            self.assertNotEqual(traits(v["texte"], "proche"), origine, v["texte"])
 
     def test_deterministe(self):
         ex = _ex("Élodie, tu es encore arrivée en retard à la réunion.", {"B3": 2})

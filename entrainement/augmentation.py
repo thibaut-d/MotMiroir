@@ -1,12 +1,14 @@
 """Augmentation qui conserve les étiquettes, pour les phrases d'entraînement.
 
-Opérations : accents retirés (saisie sur téléphone), mots supprimés au hasard,
-prénoms remplacés, ponctuation finale retirée et minuscule initiale. Une
-phrase qui porte H1 garde sa casse et sa ponctuation, et ses mots en
-capitales ne sont jamais supprimés.
+Opérations : mots supprimés au hasard, prénoms remplacés, faute de frappe
+(deux lettres inversées ou une lettre omise). Le prétraitement retire déjà
+accents et majuscules : les modifier n'apprendrait rien. Si une variante a
+les mêmes traits que l'original, une faute de frappe est ajoutée. Une phrase
+qui porte H1 garde ses mots en capitales et sa ponctuation.
 """
 import re
-import unicodedata
+
+from entrainement.pretraitement import traits
 
 PRENOMS = (
     "Karim Élodie Sophie Thomas Nadia Julien Camille Yasmine Lucas Inès Hugo "
@@ -17,11 +19,6 @@ PRENOMS = (
 ).split()
 _PRENOMS = set(PRENOMS)
 _MAJ = re.compile(r"^[A-ZÀ-ÖØ-Þ'’]{2,}\W*$")
-
-
-def _sans_accents(texte):
-    return "".join(c for c in unicodedata.normalize("NFD", texte)
-                   if unicodedata.category(c) != "Mn")
 
 
 def _prenoms(texte, rng):
@@ -40,28 +37,37 @@ def _suppression(texte, rng, proteger_maj):
     return " ".join(garde) if len(garde) >= 3 else texte
 
 
-def _ponctuation(texte):
-    t = texte.rstrip(".")
-    return t[:1].lower() + t[1:] if t else t
+def _faute(texte, rng):
+    bouts = texte.split(" ")
+    candidats = [i for i, b in enumerate(bouts)
+                 if len(b) >= 4 and b.isalpha() and not _MAJ.match(b)]
+    if not candidats:
+        return texte
+    i = rng.choice(candidats)
+    mot = bouts[i]
+    k = rng.randrange(1, len(mot) - 1)
+    if rng.random() < 0.5:
+        mot = mot[:k] + mot[k + 1] + mot[k] + mot[k + 2:]
+    else:
+        mot = mot[:k] + mot[k + 1:]
+    bouts[i] = mot
+    return " ".join(bouts)
 
 
 def augmenter(ex, rng, n):
     if ex["split"] != "entrainement":
         raise ValueError("seules les phrases d'entraînement sont augmentées")
     h1 = "H1" in ex["criteres"]
-    operations = ["suppression", "prenoms"] if h1 else \
-        ["accents", "suppression", "prenoms", "ponctuation"]
+    origine = traits(ex["texte"], ex["registre"])
+    operations = {"suppression": lambda x: _suppression(x, rng, proteger_maj=h1),
+                  "prenoms": lambda x: _prenoms(x, rng),
+                  "faute": lambda x: _faute(x, rng)}
     variantes = []
     for _ in range(n):
         texte = ex["texte"]
-        for op in rng.sample(operations, k=rng.choice((1, 2))):
-            if op == "accents":
-                texte = _sans_accents(texte)
-            elif op == "suppression":
-                texte = _suppression(texte, rng, proteger_maj=h1)
-            elif op == "prenoms":
-                texte = _prenoms(texte, rng)
-            else:
-                texte = _ponctuation(texte)
+        for op in rng.sample(sorted(operations), k=rng.choice((1, 2))):
+            texte = operations[op](texte)
+        if traits(texte, ex["registre"]) == origine:
+            texte = _faute(texte, rng)
         variantes.append({**ex, "texte": texte, "augmente": True})
     return variantes
