@@ -9,6 +9,7 @@ Aucune phrase ne provient d'une conversation réelle : tous les messages sont g�
 | Version | Messages | Phrases | Guide | Contenu |
 |---|---|---|---|---|
 | [v0](v0/README.md) | 300 | 1 218 | taxonomie du 18 décembre 2026 | premier lot, pour vérifier le coût et la qualité avant de passer à l'échelle |
+| [v1](v1/README.md) | 600 | 2 486 | taxonomie révisée du 19 décembre 2026 | v0 réannotée et 300 nouveaux messages, dont 200 ciblés sur les critères rares ; ciblage retrouvé à 90 % |
 
 ## Format de `base.jsonl`
 
