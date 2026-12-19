@@ -37,6 +37,7 @@ class Traits(unittest.TestCase):
         self.assertIn("t:etire", traits("Nooooon, pas ça", "proche"))
         self.assertNotIn("t:etire", traits("Il est 22 h, c'est fini", "proche"))
         self.assertNotIn("t:etire", traits("www.exemple.fr", "proche"))
+        self.assertNotIn("t:etire", traits("Le chapitre III, Louis XIII", "formel"))
         self.assertIn("t:?!", traits("Tu plaisantes ?!", "proche"))
         self.assertIn("t:?!", traits("Quoi !?", "proche"))
 

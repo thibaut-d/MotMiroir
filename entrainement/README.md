@@ -28,7 +28,7 @@
   - Chaque tête a été entraînée sur au moins 5 phrases positives, avec des poids équilibrés entre classes.
   - Le seuil de chaque tête est réglé sur la validation quand celle-ci contient au moins 5 positifs ; sinon il vaut 0,5.
 - **Score** : les critères retenus prennent leur gravité médiane observée à l'entraînement, puis la [formule du score](../docs/score.md) s'applique. Une phrase que la tête rouge signale sans critère précis reçoit le plancher : rouge clair.
-- **H1 (intensité graphique)** : il est détecté par une règle typographique en plus de sa tête. La taxonomie le définit par la seule graphie, et la tête apprise sur 23 exemples ne le reconnaissait pas (F1 de 0 sur la validation). Sur l'entraînement, la règle retrouve 20 des 23 phrases H1, sans fausse alerte.
+- **H1 (intensité graphique)** : une règle typographique (capitales, ponctuation répétée, « ?! », lettres étirées) ajoute H1 à une phrase que la tête rouge ou un critère A à F signale déjà. La tête apprise sur 23 exemples ne reconnaissait pas H1 (F1 de 0 sur la validation), et la taxonomie le définit par la graphie. Les signes seuls ne suffisent pas : la taxonomie exclut l'enthousiasme (« Super, merci !! »), les noms et les sigles en capitales. Une phrase sans lettre ni chiffre reçoit toujours un score de 0.
 - **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Le fichier passe ainsi de 4,4 Mo à 2,2 Mo, soit 631 Ko une fois compressé, sans changement mesurable sur la validation.
 
 ## L'augmentation aide-t-elle ?
@@ -37,26 +37,30 @@ Protocole de [evaluation.md](../docs/evaluation.md) §2 : même prétraitement, 
 
 - **Lot A** : données telles quelles.
 - **Lot B** : phrases porteuses d'un critère rare (moins de 30 occurrences) dupliquées, jusqu'à 4 copies.
-- **Lot C** : les mêmes phrases remplacées par des variantes :
+- **Lot C** : les originaux sont gardés, et chaque phrase d'entraînement reçoit une variante. Les phrases porteuses d'un critère rare en reçoivent en plus autant que le lot B leur donne de copies. Le lot C pèse donc un peu plus que le lot B. Les variantes appliquent une ou deux opérations :
   - suppression aléatoire de mots ;
   - autre prénom ;
   - faute de frappe (deux lettres inversées ou une lettre omise).
+  - Dans les phrases H1, les mots en capitales, ponctués ou étirés sont protégés, et une faute ne doit jamais créer d'étirement.
 
 L'objectif est la moyenne entre le F1 rouge et le F1 macro des familles.
 
 | Lot | C | Objectif (moyenne ± écart) | F1 rouge | F1 familles | F1 critères | Fausses alertes |
 |---|---|---|---|---|---|---|
 | A | 0,1 | 0,597 | 0,733 | 0,461 | 0,482 | 23 % |
-| **A** | **0,3** | **0,616** | 0,742 | 0,490 | 0,492 | 12 % |
+| **A** | **0,3** | **0,621** | 0,746 | 0,496 | 0,494 | 12 % |
 | A | 1 | 0,609 | 0,743 | 0,476 | 0,490 | 15 % |
 | A | 3 | 0,593 | 0,717 | 0,469 | 0,477 | 17 % |
+| B | 0,1 | 0,577 | 0,727 | 0,426 | 0,476 | 20 % |
 | B | 0,3 | 0,609 | 0,728 | 0,491 | 0,489 | 17 % |
 | B | 1 | 0,607 | 0,737 | 0,478 | 0,478 | 15 % |
-| C | 0,3 | 0,597 ± 0,009 | 0,738 | 0,455 | 0,469 | 14 % |
-| C | 1 | 0,602 ± 0,011 | 0,736 | 0,467 | 0,460 | 13 % |
-| C | 3 | 0,609 ± 0,005 | 0,735 | 0,483 | 0,452 | 14 % |
+| B | 3 | 0,597 | 0,720 | 0,475 | 0,475 | 17 % |
+| C | 0,1 | 0,602 ± 0,010 | 0,743 | 0,460 | 0,474 | 15 % |
+| C | 0,3 | 0,600 ± 0,007 | 0,737 | 0,463 | 0,469 | 16 % |
+| C | 1 | 0,600 ± 0,009 | 0,726 | 0,473 | 0,466 | 17 % |
+| C | 3 | 0,612 ± 0,009 | 0,735 | 0,490 | 0,456 | 14 % |
 
-Les lots A et B ne dépendent pas de la graine ; le C en dépend. Les écarts entre lots (0,01 à 0,02) restent de l'ordre de ce que change une seule graine du lot C. Ils sont trop faibles pour conclure sur 60 messages de validation.
+L'écart est l'écart-type des trois graines. Les lots A et B ne dépendent pas de la graine ; le C en dépend. Les écarts entre lots (0,01 à 0,02) restent de l'ordre de ce que change une seule graine du lot C. Ils sont trop faibles pour conclure sur 60 messages de validation.
 
 **Conclusion provisoire : l'augmentation actuelle n'apporte rien de mesurable.** Il y a deux explications plausibles :
 - ces variantes touchent surtout des mots secondaires, alors que les erreurs du modèle viennent de mots porteurs de sens hors contexte (voir plus bas) ;
@@ -70,14 +74,14 @@ Le lot A, avec C = 0,3, a été retenu pour le modèle exporté.
 
 | Mesure | Validation (60 messages) | Test gelé (60 messages, 239 phrases) |
 |---|---|---|
-| F1 « phrase rouge » | 0,742 | 0,704 |
-| Précision / rappel rouge | 0,64 / 0,88 | 0,60 / 0,86 |
-| F1 macro des familles | 0,49 | 0,40 |
+| F1 « phrase rouge » | 0,746 | 0,704 |
+| Précision / rappel rouge | 0,65 / 0,88 | 0,60 / 0,86 |
+| F1 macro des familles | 0,50 | 0,40 |
 | F1 micro des critères | 0,49 | 0,38 |
-| Teinte identique à celle des annotations | 63 % | 60 % |
+| Teinte identique à celle des annotations | 64 % | 60 % |
 | Phrases des messages sans problème colorées | 12 % | **28 %** |
 
-Le test gelé n'a été lu qu'une fois, après que le modèle a été figé ([evaluer_test.py](evaluer_test.py), [resultats-test.json](resultats-test.json)). Rien n'a été réglé ensuite.
+Les chiffres de validation sont optimistes : C et les seuils y ont été réglés. Le test gelé a été mesuré après que le modèle a été figé ([evaluer_test.py](evaluer_test.py), [resultats-test.json](resultats-test.json)). La relecture du code a ensuite corrigé deux défauts liés à H1 (règle trop large, augmentation qui altérait la ponctuation), dictés par la taxonomie et non par le test. Le modèle réentraîné et remesuré donne exactement les mêmes chiffres sur le test.
 
 F1 par famille sur le test :
 
@@ -86,7 +90,7 @@ F1 par famille sur le test :
 | F1 | 0,49 | 0,56 | 0,40 | 0,47 | 0,43 | 0,26 | 0,60 | 0,00 |
 
 - **Les meilleures têtes** sont G2 (effacement, F1 0,82), B3 (généralisation, 0,53), B4 (prédiction sombre, 0,55) et D1 (menace, 0,46).
-- **La famille H est à 0** sur le test. Ses deux phrases étaient des grossièretés (H2), et la tête H2 n'en a reconnu aucune.
+- **La famille H est à 0** sur le test, mais elle n'y a que deux phrases : un H1 léger, sans signe typographique reconnu, et une grossièreté (H2) que la tête H2 n'a pas vue. Sur la validation, H1 atteint un F1 de 0,67 grâce à la règle.
 
 ### Où le modèle se trompe
 
@@ -95,7 +99,7 @@ F1 par famille sur le test :
 | Phrase | Attendu | Modèle |
 |---|---|---|
 | Tu ignores toujours mes messages. | intervenir | moyen : B3, C1 ✓ |
-| C'est évident que tu fais ça pour me vexer. | intervenir | clair : C1, famille B ✓ (il manque B2) |
+| C'est évident que tu fais ça pour me vexer. | intervenir | clair : C1, familles B et C ✓ (il manque B2) |
 | Pourrais-tu me répondre avant vendredi ? | se taire | rien ✓ |
 | Je ne veux plus que tu viennes sans prévenir. | se taire (limite ferme) | clair : C1 ✗ |
 | Il m'a écrit « tu ignores toujours mes messages ». | se taire (propos rapporté) | moyen : B3, C1 ✗ |
@@ -112,10 +116,10 @@ Les poids équilibrés gonflent aussi les probabilités des têtes rares, régl�
 ## Navigateur
 
 - [app/modele.js](../app/modele.js) reproduit le prétraitement, l'inférence et le score sans dépendance. [app/modele-donnees.js](../app/modele-donnees.js) contient le modèle.
-- **Parité** : [app/parite.html](../app/parite.html) compare JavaScript et Python sur 41 cas fictifs. Ils couvrent accents, élisions, capitales, espaces spéciales, émojis, texte vide, ponctuation seule et découpage en phrases. Résultat : **41/41**.
+- **Parité** : [app/parite.html](../app/parite.html) compare JavaScript et Python sur 47 cas fictifs. Ils couvrent accents, élisions, capitales, espaces spéciales, émojis, texte vide, ponctuation seule et découpage en phrases. Résultat : **47/47**.
   - Le test `tests/test_parite_js.py` lance la page dans Edge sans interface et lit le résultat dans le journal de la console, car Edge n'écrit pas le DOM sur la sortie standard sous Windows.
   - On a vérifié qu'il échoue quand le JS diverge.
-- **Latence** : 0,23 ms par phrase en JavaScript (Edge sans interface, ordinateur portable) et 2,1 ms en Python. Il faudra la mesurer sur un téléphone modeste.
+- **Latence** : 0,23 ms par phrase en JavaScript (Edge sans interface, ordinateur portable) et 1 à 2 ms en Python. Il faudra la mesurer sur un téléphone modeste.
 - **Démo** : [app/index.html](../app/index.html) s'ouvre directement ou via `python -m http.server 8765 --directory app`.
   - Elle découpe le texte, colore les phrases et liste les critères, ou la famille quand aucun critère n'est sûr.
   - Une politique de sécurité interdit tout appel réseau, et rien n'est conservé.

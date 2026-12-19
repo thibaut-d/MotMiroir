@@ -43,6 +43,19 @@ class Augmentation(unittest.TestCase):
             self.assertTrue(v["texte"].endswith("!!!"))
             self.assertIn("ÉCOUTES", v["texte"])
 
+    def test_h1_ponctuation_et_etirement_conserves(self):
+        for texte, trait in (("Tu as encore oublié le pain ce soir!!!", "t:!!"),
+                             ("Nooon mais tu te moques de moi là franchement", "t:etire")):
+            ex = _ex(texte, {"H1": 1})
+            for v in augmenter(ex, random.Random(11), 40):
+                self.assertIn(trait, traits(v["texte"], "proche"), v["texte"])
+
+    def test_faute_ne_cree_pas_d_etirement(self):
+        ex = _ex("Vous aviez annoncé une livraison lundi et rien n'est arrivé", {"B1": 1})
+        for g in range(30):
+            for v in augmenter(ex, random.Random(g), 5):
+                self.assertNotIn("t:etire", traits(v["texte"], "proche"), v["texte"])
+
     def test_hors_entrainement_refuse(self):
         with self.assertRaises(ValueError):
             augmenter(_ex("Bonjour.", {}, split="validation"), random.Random(1), 1)

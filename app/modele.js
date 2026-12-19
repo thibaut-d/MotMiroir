@@ -17,7 +17,8 @@
   const RE_MOT = /[a-z0-9]+'?/g;
   const RE_MAJ = /^[A-ZÀ-ÖØ-Þ]{2,}$/;
   const RE_LETTRES = /[A-Za-zÀ-ÖØ-öø-ÿ]+/g;
-  const RE_ETIRE = /([A-VX-Za-vx-zÀ-ÖØ-öø-ÿ])\1\1/;
+  const RE_ETIRE = /([a-vx-zß-öø-ÿ])\1\1/;
+  const RE_LETTRE_OU_CHIFFRE = /[0-9A-Za-zÀ-ÖØ-öø-ÿ]/;
   const MOTS_COURTS = new Set((
     "a ai as ca ce et il je la le les lui ma mais mal me mes moi mon ne ni non nous on ou oui pas " +
     "plus que qui rien sa se ses si son ta te tes toi ton tous tout tu un une va vais vas vous fin " +
@@ -173,13 +174,17 @@
   }
 
   function analyser(modele, texte, registre) {
-    if (!strip(texte)) {
+    if (!RE_LETTRE_OU_CHIFFRE.test(texte)) {
       return { criteres: {}, atouts: {}, familles: [], score: 0.0, teinte: "aucune", rouge: 0.0 };
     }
     const p = probabilites(modele, texte, registre);
     const ensemble = new Set(Object.keys(p).filter((n) => p[n] >= modele.tetes[n].seuil));
-    if (traits(texte, registre).some((x) => TRAITS_H1.includes(x))) {
-      for (const n of ["H1", "fam:H", "rouge"]) ensemble.add(n);
+    // H1 précise une phrase déjà jugée problématique (voir inference.py).
+    const signale = ensemble.has("rouge") ||
+      Array.from(ensemble).some((c) => RE_CRITERE.test(c) && "ABCDEF".includes(c[0]));
+    if (signale && traits(texte, registre).some((x) => TRAITS_H1.includes(x))) {
+      ensemble.add("H1");
+      ensemble.add("fam:H");
     }
     const retenu = Array.from(ensemble).sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
     const gravites = Object.assign({ H1: 2 }, modele.gravites);

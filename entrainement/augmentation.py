@@ -8,7 +8,7 @@ qui porte H1 garde ses mots en capitales et sa ponctuation.
 """
 import re
 
-from entrainement.pretraitement import traits
+from entrainement.pretraitement import ETIRE, traits
 
 PRENOMS = (
     "Karim Élodie Sophie Thomas Nadia Julien Camille Yasmine Lucas Inès Hugo "
@@ -33,14 +33,14 @@ def _suppression(texte, rng, proteger_maj):
         return texte
     garde = [b for b in bouts
              if rng.random() >= 0.12 or not any(c.isalpha() for c in b)
-             or (proteger_maj and _MAJ.match(b))]
+             or (proteger_maj and (_MAJ.match(b) or not b.isalpha() or ETIRE.search(b)))]
     return " ".join(garde) if len(garde) >= 3 else texte
 
 
 def _faute(texte, rng):
     bouts = texte.split(" ")
     candidats = [i for i, b in enumerate(bouts)
-                 if len(b) >= 4 and b.isalpha() and not _MAJ.match(b)]
+                 if len(b) >= 4 and b.isalpha() and not _MAJ.match(b) and not ETIRE.search(b)]
     if not candidats:
         return texte
     i = rng.choice(candidats)
@@ -50,6 +50,8 @@ def _faute(texte, rng):
         mot = mot[:k] + mot[k + 1] + mot[k] + mot[k + 2:]
     else:
         mot = mot[:k] + mot[k + 1:]
+    if ETIRE.search(mot):
+        return texte
     bouts[i] = mot
     return " ".join(bouts)
 

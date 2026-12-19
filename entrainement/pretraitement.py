@@ -23,7 +23,9 @@ _ESPACES = re.compile(f"[{ESPACES}]+")
 _MOT = re.compile(r"[a-z0-9]+'?")
 _MAJ = re.compile(r"[A-ZÀ-ÖØ-Þ]{2,}")
 _LETTRES = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ]+")
-_ETIRE = re.compile(r"([A-VX-Za-vx-zÀ-ÖØ-öø-ÿ])\1\1")
+# Lettres étirées (« nooon ») : minuscules seulement, pour écarter les chiffres
+# romains (XIII) ; le w est exclu pour les adresses (www).
+ETIRE = re.compile(r"([a-vx-zß-öø-ÿ])\1\1")
 # Mots courts en capitales qui marquent l'insistance ; les sigles (RH, CAF) n'y sont pas.
 MOTS_COURTS = frozenset("""
 a ai as ca ce et il je la le les lui ma mais mal me mes moi mon ne ni non nous on ou oui pas
@@ -82,7 +84,7 @@ def traits(texte, registre):
         t.add("t:...")
     if "?!" in propre or "!?" in propre:
         t.add("t:?!")
-    if _ETIRE.search(propre):
+    if ETIRE.search(propre):
         t.add("t:etire")
     if '"' in propre:
         t.add("t:guil")

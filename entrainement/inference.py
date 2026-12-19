@@ -14,8 +14,11 @@ _FIN = re.compile(f"(?<=[.!?…])[{ESPACES}]+(?=[A-ZÀ-ÖØ-Þ\"«])")
 _ABREV = re.compile(f"(?:^|[{ESPACES}])(?:M|Mme|Mlle|Dr|Pr|St|[A-Z])\\.$")
 _CRITERE = re.compile(r"^[A-H][0-9]$")
 _ATOUT = re.compile(r"^P[0-9]$")
-# H1 est défini par la seule graphie (taxonomie) : une règle sur les traits
-# typographiques le détecte, en plus de sa tête apprise.
+_LETTRE_OU_CHIFFRE = re.compile(r"[0-9A-Za-zÀ-ÖØ-öø-ÿ]")
+# H1 est défini par la graphie (taxonomie) : les traits typographiques l'ajoutent
+# à une phrase déjà jugée problématique (tête rouge ou critère A à F). Seuls, ils
+# ne suffisent pas : l'enthousiasme, les noms et les sigles en capitales ne sont
+# pas H1.
 TRAITS_H1 = ("t:!!", "t:?!", "t:??", "t:etire", "t:maj")
 
 
@@ -76,13 +79,14 @@ def probabilites(modele, texte, registre):
 
 def analyser(modele, texte, registre):
     """Critères, familles, score et teinte d'une phrase."""
-    if not texte.strip(BLANCS):
+    if not _LETTRE_OU_CHIFFRE.search(texte):
         return {"criteres": {}, "atouts": {}, "familles": [], "score": 0.0,
                 "teinte": "aucune", "rouge": 0.0}
     p = probabilites(modele, texte, registre)
     retenu = {n for n, v in p.items() if v >= modele["tetes"][n]["seuil"]}
-    if any(x in TRAITS_H1 for x in traits(texte, registre)):
-        retenu.update(("H1", "fam:H", "rouge"))
+    signale = "rouge" in retenu or any(_CRITERE.match(c) and c[0] in "ABCDEF" for c in retenu)
+    if signale and any(x in TRAITS_H1 for x in traits(texte, registre)):
+        retenu.update(("H1", "fam:H"))
     gravites = {"H1": 2, **modele["gravites"]}
     criteres = {c: gravites[c] for c in sorted(retenu) if _CRITERE.match(c)}
     atouts = {c: gravites[c] for c in sorted(retenu) if _ATOUT.match(c)}

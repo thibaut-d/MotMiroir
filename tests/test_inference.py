@@ -44,13 +44,25 @@ class Inference(unittest.TestCase):
         self.assertEqual(r["teinte"], "clair")
 
     def test_h1_par_regle(self):
-        """H1 est défini par la graphie : la règle s'applique même sans tête H1."""
+        """La graphie précise une phrase déjà problématique : H1 s'ajoute alors."""
         modele = {**MODELE, "gravites": {**MODELE["gravites"], "H1": 2}}
-        r = analyser(modele, "Tu m'écoutes ?!", "proche")
-        self.assertEqual(r["criteres"], {"H1": 2})
+        r = analyser(modele, "T'es nul ?!", "proche")
+        self.assertIn("H1", r["criteres"])
         self.assertIn("H", r["familles"])
-        self.assertNotEqual(r["teinte"], "aucune")
-        self.assertEqual(analyser(modele, "Tu m'écoutes ?", "proche")["criteres"], {})
+
+    def test_h1_sans_reproche_ignore(self):
+        """L'enthousiasme et les noms en capitales ne sont pas H1 (taxonomie)."""
+        modele = {**MODELE, "gravites": {**MODELE["gravites"], "H1": 2}}
+        for phrase in ("Super, merci !!", "Madame DUPONT, voici le document.", "Vraiment ?!"):
+            r = analyser(modele, phrase, "formel")
+            self.assertEqual(r["criteres"], {}, phrase)
+            self.assertEqual(r["teinte"], "aucune", phrase)
+
+    def test_ponctuation_seule(self):
+        for phrase in ("!!", "?!", "???", "..."):
+            r = analyser(MODELE, phrase, "proche")
+            self.assertEqual(r["score"], 0.0, phrase)
+            self.assertEqual(r["criteres"], {}, phrase)
 
     def test_chargement_js(self):
         with tempfile.TemporaryDirectory() as d:

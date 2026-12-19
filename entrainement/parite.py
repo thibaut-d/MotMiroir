@@ -46,6 +46,12 @@ PHRASES = [
     ("Nooooon, tu plaisantes ?!", "proche"),
     ("Va sur www.exemple.fr, c'est expliqué.", "professionnel"),
     ("Quoi !? Encore ÇA ?", "proche"),
+    ("!!", "proche"),
+    ("Super, merci !!", "professionnel"),
+    ("Madame DUPONT, veuillez trouver ci-joint le document.", "formel"),
+    ("Le chapitre III de Louis XIII est en retard.", "formel"),
+    ("Tu es vraiment NUL, tu m'entends ?!", "proche"),
+    ("Venez tousssss !", "proche"),
 ]
 
 DECOUPES = [
