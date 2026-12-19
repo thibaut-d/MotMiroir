@@ -2,6 +2,8 @@
 
 Points où le guide a fait hésiter ou s'est montré muet, à traiter à la prochaine révision de la taxonomie. Le guide n'est pas modifié pendant l'annotation d'une version de la base.
 
+**Traitées le 19 décembre 2026** : voir les décisions 21 à 35 de la [taxonomie](../../docs/taxonomie.md) et les cas difficiles 15 à 24.
+
 ## Sonnet, messages 101 à 200
 
 - 196 : stéréotype d'âge (« quelqu'un d'aussi jeune pour ce poste ») ; la règle 15 ne vise que les propos haineux. Annoté B1 en `incertain`.
