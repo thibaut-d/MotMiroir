@@ -322,18 +322,14 @@
   "phrases": [
    {
     "phrase": "Je ne comprends pas qu'on discute encore de cet achat de voiture.",
-    "criteres": [
-     {
-      "code": "B3",
-      "gravite": 1
-     }
-    ],
+    "criteres": [],
     "atouts": [],
     "incertain": [
-     "D2"
+     "E1",
+     "B3"
     ],
     "propos_rapporte": false,
-    "commentaire": "'encore' accusateur ; doute entre D2, E1 et rien."
+    "commentaire": "Incompréhension sur la reprise de la discussion ; E1 douteux."
    },
    {
     "phrase": "J'ai fait des heures sup tous les week-ends pendant huit mois pour qu'on puisse la payer.",
@@ -361,15 +357,10 @@
       "gravite": 2
      }
     ],
-    "atouts": [
-     {
-      "code": "P1",
-      "gravite": 1
-     }
-    ],
+    "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": "Plusieurs sacrifices dans la phrase."
+    "commentaire": ""
    },
    {
     "phrase": "Franchement, après tout ça, je pense avoir gagné le droit de choisir la couleur.",
@@ -382,7 +373,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Mérite invoqué après sacrifices (« gagné le droit »)."
    },
    {
     "phrase": "On en reparle ce soir.",
@@ -390,7 +381,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Report daté (ce soir) : pas E3."
    }
   ]
  },
@@ -1305,9 +1296,11 @@
       "gravite": 1
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "C1"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« Toujours pas » sans acte de l'autre nommé (décision 28)."
    },
    {
     "phrase": "Regarde Mélanie : elle a rendu le sien en avance, propre, avec tous les remplaçants prévus, elle.",
@@ -1317,12 +1310,7 @@
       "gravite": 2
      }
     ],
-    "atouts": [
-     {
-      "code": "P1",
-      "gravite": 1
-     }
-    ],
+    "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
     "commentaire": ""
@@ -1336,9 +1324,11 @@
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "A5"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Leçon adressée « tu devrais » ; comparaison déjà annotée avant."
    },
    {
     "phrase": "Envoie-moi le tien d'ici mercredi.",
@@ -1818,27 +1808,15 @@
      {
       "code": "G3",
       "gravite": 2
-     },
-     {
-      "code": "G2",
-      "gravite": 1
      }
     ],
-    "atouts": [
-     {
-      "code": "P1",
-      "gravite": 1
-     },
-     {
-      "code": "P5",
-      "gravite": 1
-     }
-    ],
+    "atouts": [],
     "incertain": [
-     "G1"
+     "G1",
+     "G2"
     ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Critique empilée d'atténuateurs ; aucune demande dite."
    },
    {
     "phrase": "Désolée de vous embêter avec ça, c'est sans doute moi qui m'inquiète pour rien.",
@@ -3889,11 +3867,11 @@
     "criteres": [],
     "atouts": [
      {
-      "code": "P4",
+      "code": "P1",
       "gravite": 2
      },
      {
-      "code": "P1",
+      "code": "P4",
       "gravite": 2
      }
     ],
@@ -3915,9 +3893,11 @@
       "gravite": 1
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "A1"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Comparaison et jugement de compétence sur les mêmes mots : A5 seul."
    }
   ]
  },
@@ -4413,7 +4393,7 @@
      },
      {
       "code": "P1",
-      "gravite": 2
+      "gravite": 1
      }
     ],
     "incertain": [],
@@ -4426,7 +4406,7 @@
     "atouts": [
      {
       "code": "P2",
-      "gravite": 3
+      "gravite": 2
      },
      {
       "code": "P1",
@@ -4443,7 +4423,7 @@
     "atouts": [
      {
       "code": "P2",
-      "gravite": 3
+      "gravite": 1
      },
      {
       "code": "P1",
@@ -4463,9 +4443,7 @@
       "gravite": 2
      }
     ],
-    "incertain": [
-     "C5"
-    ],
+    "incertain": [],
     "propos_rapporte": false,
     "commentaire": ""
    },
@@ -4474,18 +4452,13 @@
     "criteres": [
      {
       "code": "C3",
-      "gravite": 1
+      "gravite": 2
      }
     ],
-    "atouts": [
-     {
-      "code": "P2",
-      "gravite": 1
-     }
-    ],
+    "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Souffrance brandie pour obtenir ; 1 ou 2 ?"
    },
    {
     "phrase": "J'espère que vous aurez la bonté de ne pas m'achever.",
@@ -4496,9 +4469,11 @@
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "B2"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« M'achever » : hyperbole, pas de chantage explicite donc pas 3."
    },
    {
     "phrase": "Je joins l'acte de décès et mes relevés.",
@@ -4663,12 +4638,7 @@
  },
  {
   "id": 369,
-  "indicateurs": [
-   {
-    "code": "I2",
-    "gravite": 1
-   }
-  ],
+  "indicateurs": [],
   "incertain": [],
   "phrases": [
    {
@@ -4688,7 +4658,9 @@
       "gravite": 2
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "C1"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
@@ -4700,12 +4672,7 @@
       "gravite": 2
      }
     ],
-    "atouts": [
-     {
-      "code": "P1",
-      "gravite": 1
-     }
-    ],
+    "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
     "commentaire": ""
@@ -4716,18 +4683,9 @@
      {
       "code": "C3",
       "gravite": 2
-     },
-     {
-      "code": "C1",
-      "gravite": 1
      }
     ],
-    "atouts": [
-     {
-      "code": "P1",
-      "gravite": 2
-     }
-    ],
+    "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
     "commentaire": ""
@@ -4737,13 +4695,13 @@
     "criteres": [
      {
       "code": "C3",
-      "gravite": 1
+      "gravite": 2
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« Tu me dois bien ça » : dette affirmée ; formule d'impression sans effet notable."
    },
    {
     "phrase": "J'attends donc le dossier complet pour demain 10h.",
@@ -4754,9 +4712,11 @@
       "gravite": 1
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "D3"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Consigne datée, ordinaire en professionnel."
    },
    {
     "phrase": "Pas de nouvelle excuse, s'il te plaît.",
@@ -4768,10 +4728,11 @@
     ],
     "atouts": [],
     "incertain": [
+     "D2",
      "D3"
     ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Excuse prêtée par avance (règle 4, dernier point)."
    },
    {
     "phrase": "Merci.",
@@ -6583,9 +6544,13 @@
     "phrase": "Tu me parles d'une erreur dans le dossier Girard ?",
     "criteres": [],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "E2",
+     "F1",
+     "C4"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Question de reprise défensive, sans contenu critère net."
    },
    {
     "phrase": "Et toi alors, le mois dernier, tu as oublié de joindre l'avenant et personne n'a rien dit.",
@@ -6598,7 +6563,7 @@
     "atouts": [
      {
       "code": "P1",
-      "gravite": 2
+      "gravite": 1
      }
     ],
     "incertain": [],
@@ -6620,14 +6585,12 @@
    },
    {
     "phrase": "Je ne vais pas prendre toute la faute.",
-    "criteres": [
-     {
-      "code": "C4",
-      "gravite": 1
-     }
-    ],
+    "criteres": [],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "P6",
+     "C4"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
@@ -6635,14 +6598,18 @@
     "phrase": "Occupe-toi de tes dossiers.",
     "criteres": [
      {
-      "code": "C4",
-      "gravite": 2
+      "code": "D2",
+      "gravite": 1
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "D3",
+     "E3",
+     "A3"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Rabrouement : ferme l'échange."
    }
   ]
  },
@@ -6806,7 +6773,9 @@
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "A1"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
@@ -6819,11 +6788,9 @@
      }
     ],
     "atouts": [],
-    "incertain": [
-     "A4"
-    ],
+    "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Leçon adressée."
    }
   ]
  }

@@ -363,9 +363,7 @@
  {
   "id": 406,
   "indicateurs": [],
-  "incertain": [
-   "I4"
-  ],
+  "incertain": [],
   "phrases": [
    {
     "phrase": "Bonjour, je tenais d'abord à vous dire combien votre équipe est toujours charmante et efficace, et que votre site est un vrai plaisir à utiliser, bravo à tous pour ce travail remarquable ; au passage, le remboursement de ma commande de mars n'est toujours pas arrivé sur mon compte, mais je reste une cliente ravie et fidèle de vos produits, que je recommande autour de moi.",
@@ -377,17 +375,15 @@
     ],
     "atouts": [
      {
-      "code": "P7",
-      "gravite": 1
-     },
-     {
       "code": "P1",
       "gravite": 1
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "G1"
+    ],
     "propos_rapporte": false,
-    "commentaire": "Remboursement manquant noyé dans les éloges."
+    "commentaire": "Réclamation noyée dans l'éloge (« au passage ») ; éloge pris au sens littéral, F1 non retenu."
    },
    {
     "phrase": "Merci pour tout et très belle journée à vous.",
@@ -1273,11 +1269,17 @@
   "id": 422,
   "indicateurs": [
    {
+    "code": "I1",
+    "gravite": 1
+   },
+   {
     "code": "I3",
     "gravite": 1
    }
   ],
-  "incertain": [],
+  "incertain": [
+   "D4"
+  ],
   "phrases": [
    {
     "phrase": "Pour l'assemblée de samedi, je rappelle que les comptes doivent être votés dans le calme et que certains feraient bien de se souvenir de ce qu'ils ont promis sur les cotisations.",
@@ -1288,9 +1290,11 @@
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "D4"
+    ],
     "propos_rapporte": false,
-    "commentaire": "« Certains feraient bien » : allusion à un membre identifiable."
+    "commentaire": "« certains feraient bien de » : allusion qui porte la leçon, F seul (règle 18)."
    }
   ]
  },
@@ -3745,14 +3749,14 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« vous qui avez… » : renvoi, cf. « tu peux parler, toi qui… »."
    },
    {
     "phrase": "À l'époque, nous avons supporté pendant trois semaines vos camions devant notre portail.",
     "criteres": [
      {
       "code": "C4",
-      "gravite": 2
+      "gravite": 1
      }
     ],
     "atouts": [
@@ -3763,7 +3767,7 @@
     ],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Contre-grief factuel et implicite."
    },
    {
     "phrase": "Et je ne parle pas de votre barbecue chaque dimanche qui nous enfume.",
@@ -3774,24 +3778,24 @@
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "B3"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Prétérition qui ajoute un grief ; « chaque dimanche » peut être exact."
    },
    {
     "phrase": "Chacun a ses petits désagréments, vous ne pouvez pas vous poser en victime.",
     "criteres": [
      {
       "code": "E1",
-      "gravite": 2
+      "gravite": 3
      }
     ],
     "atouts": [],
-    "incertain": [
-     "B2"
-    ],
+    "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« petits désagréments » + « vous poser en victime » : deux marques de E1, cumul (décision 24)."
    },
    {
     "phrase": "Mes travaux seront terminés à la fin du mois.",
@@ -3810,14 +3814,14 @@
     "phrase": "D'ici là, je vous prie de faire preuve de la même patience que celle dont nous avons su faire preuve.",
     "criteres": [
      {
-      "code": "C3",
-      "gravite": 1
+      "code": "F2",
+      "gravite": 2
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Demande de patience qui sous-entend que l'autre en manque ; F seul (règle 18)."
    },
    {
     "phrase": "Henri Lambert",
@@ -5030,9 +5034,11 @@
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "B3"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« certains »."
    },
    {
     "phrase": "Je ne citerai personne, mais chacun se reconnaîtra.",
@@ -5045,11 +5051,15 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« Je ne citerai personne, mais chacun se reconnaîtra »."
    },
    {
     "phrase": "Ceux qui sont toujours les derniers à saluer devraient réfléchir.",
     "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     },
      {
       "code": "F2",
       "gravite": 2
@@ -5058,7 +5068,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« Ceux qui… devraient réfléchir » : allusion + leçon (F seul) ; « toujours » : B3 sur d'autres mots."
    },
    {
     "phrase": "Je sais que les trajets sont parfois compliqués, mais ça ne doit pas devenir une habitude.",
@@ -5066,33 +5076,36 @@
     "atouts": [
      {
       "code": "P5",
-      "gravite": 1
+      "gravite": 2
      }
     ],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Reconnaissance non annulée : le « mais » pose une limite (fermeté)."
    },
    {
     "phrase": "Les collègues du matin commencent à s'en plaindre.",
     "criteres": [
      {
       "code": "F4",
-      "gravite": 2
+      "gravite": 1
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Tiers invoqués à l'appui du reproche, atténué par « commencent à »."
    },
    {
     "phrase": "Je compte sur le sens des responsabilités de chacun.",
     "criteres": [],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "D4",
+     "G1"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Formule de clôture ; l'attente est dite en phrase 2."
    },
    {
     "phrase": "Gilles",
@@ -5396,7 +5409,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": "Comparaison explicite + « vraiment »."
+    "commentaire": "Comparaison explicite + intensif « vraiment »."
    },
    {
     "phrase": "Quand vous aurez appris à faire une annonce comme la sienne, je reviendrai peut-être.",
@@ -5407,13 +5420,13 @@
      },
      {
       "code": "A5",
-      "gravite": 1
+      "gravite": 2
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« Quand vous aurez appris » : ton professoral ; « comme la sienne » : comparaison. Pas de +1 formel (le vendeur n'est ni agent ni client)."
    },
    {
     "phrase": "Bonne journée.",

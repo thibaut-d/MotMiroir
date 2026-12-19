@@ -106,33 +106,35 @@
     "phrase": "Monsieur, j'ai vu que vous aviez « taillé » la haie mitoyenne ce week-end ; on dirait le travail d'un enfant de dix ans avec une tondeuse.",
     "criteres": [
      {
-      "code": "F1",
+      "code": "A3",
       "gravite": 2
      },
      {
-      "code": "A3",
+      "code": "F1",
       "gravite": 2
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": "guillemets ironiques (base 1, +1 formel) ; « travail d'un enfant de dix ans » rabaisse"
+    "commentaire": "Guillemets ironiques (F1, borné à 2) ; « travail d'un enfant de dix ans » : rabaissement net (A3)."
    },
    {
     "phrase": "Je suppose qu'on ne peut pas exiger davantage d'un amateur.",
     "criteres": [
      {
       "code": "A3",
+      "gravite": 2
+     },
+     {
+      "code": "F1",
       "gravite": 1
      }
     ],
     "atouts": [],
-    "incertain": [
-     "F1"
-    ],
+    "incertain": [],
     "propos_rapporte": false,
-    "commentaire": "« je suppose que » baisse d'un niveau ; pas d'inversion nette du sens"
+    "commentaire": "« Je suppose que » ironique : F1 1 (décision 26), pas de −1 ; « on ne peut exiger davantage d'un amateur » : A3."
    },
    {
     "phrase": "Cordialement, J. Pérez",

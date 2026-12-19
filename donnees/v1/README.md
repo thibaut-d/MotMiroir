@@ -11,7 +11,7 @@ Constituée le 19 décembre 2026 avec la taxonomie révisée le même jour (déc
 1. **Plan** ([plan.json](plan.json), `python -m outils.plan_generation --cible 2027 301 donnees/v1/plan.json`) :
    - 22 critères visés, 9 ou 10 messages chacun : A2, A3, A4, A5, B4, B5, C2, C3, C4, C5, D2, D5, E1, E3, F1, F2, F3, F4, G1, G3, H1, H2 ;
    - registres répartis en tourniquet par critère ;
-   - chaque emplacement ciblé reçoit une description du phénomène en langage courant (`phenomene`), sans code ni terme du guide ; un test le vérifie ;
+   - chaque emplacement ciblé reçoit une description du phénomène en langage courant (`phenomene`), sans code. **Défaut relevé en relecture** : plusieurs descriptions reprenaient des citations du guide (« sans vouloir te vexer », « je n'y peux rien »…), et 16 messages ciblés les reproduisent presque mot pour mot. Le test refuse désormais toute citation du guide et les descriptions ont été réécrites (commit 18221d5) ; `plan.json` garde les descriptions utilisées pour cette version ;
    - 100 emplacements libres avec les proportions de la v0.
 2. **Rédaction** : trois rédacteurs Claude Sonnet, 100 messages chacun, sans accès au guide, avec la consigne de la v0. Pour les emplacements ciblés, ils ont reçu en plus : « le message contient ce phénomène une fois, naturellement, au milieu d'un message réaliste ». Les rédacteurs n'ont jamais vu `phenomene_code`, réinjecté ensuite depuis le plan.
 3. **Annotation** : les 600 messages sont annotés indépendamment par Claude Opus et Claude Sonnet, en six tranches. Les annotateurs avaient le guide complet et une copie sans `cible`, `theme`, `phenomene` ni `phenomene_code` (`outils/copie_annotateurs.py`). Ils n'avaient pas accès aux annotations de la v0.
@@ -30,13 +30,9 @@ Le consensus des deux annotateurs retrouve le critère visé dans **180 des 200 
 | E3 | 6/9 |
 | F2, G1 | 5/9 |
 
-Les 20 échecs ne viennent pas d'une consigne ignorée. Le critère visé a été codé comme un voisin :
-- demande floue chargée de reproche, notée F2 au lieu de G1 ;
-- fin de non-recevoir notée D2 au lieu de E3 ;
-- fausse question notée F1 ou E2 au lieu de F2 ;
-- « ça finira mal si vous continuez » noté D1 au lieu de B4.
+Sur les 20 échecs, 14 ont été codés comme un critère voisin (demande floue chargée de reproche notée F2 au lieu de G1, fin de non-recevoir notée D2 au lieu de E3, fausse question notée F1 ou E2 au lieu de F2, « ça finira mal si vous continuez » noté D1 au lieu de B4) ; 6 n'ont reçu aucun critère commun. Le critère visé a été codé par un seul annotateur dans 4 cas, et mis seulement en `incertain` dans 7 autres. Ces frontières sont à préciser dans le guide.
 
-Dans 11 cas, un seul des deux annotateurs avait vu le critère visé. Ces frontières sont à préciser dans le guide.
+**Situations neutralisées.** Dans 14 messages ciblés, la `situation` visible des annotateurs annonçait le comportement visé (« en le comparant à une autre bénévole »). Ces situations ont été neutralisées et les 14 messages réannotés par deux nouveaux agents : tous restent retrouvés.
 
 Les messages libres restent cohérents avec leur cible :
 - les 35 « sans problème » ne portent aucun critère ;
@@ -50,16 +46,17 @@ Les messages libres restent cohérents avec leur cible :
 
 | Mesure | v1 entière | Nouveaux (301-600) | v0 réannotée | v0 d'origine |
 |---|---|---|---|---|
-| Kappa « phrase rouge ou non » | 0,92 | 0,92 | 0,93 | 0,93 |
+| Kappa « phrase rouge ou non » | 0,927 | 0,926 | 0,928 | 0,93 |
 
 Kappa par famille :
 
 | Famille | A | B | C | D | E | F | G | H |
 |---|---|---|---|---|---|---|---|---|
-| v1 entière | 0,89 | 0,87 | 0,82 | 0,87 | 0,85 | 0,83 | 0,93 | 0,94 |
+| Nouveaux (301-600) | 0,93 | 0,91 | 0,84 | 0,89 | 0,87 | 0,88 | 0,90 | 0,97 |
+| v0 réannotée | 0,84 | 0,86 | 0,79 | 0,87 | 0,82 | 0,76 | 0,95 | 0,82 |
 | v0 d'origine | 0,81 | 0,88 | 0,73 | 0,89 | 0,79 | 0,69 | 0,95 | 0,86 |
 
-Le kappa « rouge ou non » est de 0,92, à un centième du seuil de 0,93. **Le critère n'est donc pas atteint à la lettre**, mais l'écart est dans le bruit d'une mesure sur 2 486 phrases. Les familles les moins stables en v0 progressent nettement : C (reproche, culpabilisation) de 0,73 à 0,82, F (indirect) de 0,69 à 0,83.
+Le kappa « rouge ou non » est de 0,927 : **juste sous le seuil de 0,93, qui n'est donc pas atteint à la lettre** (aucun intervalle de confiance n'a été calculé). À messages égaux, la révision du guide fait progresser les familles les moins stables : C de 0,73 à 0,79, F de 0,69 à 0,76. Les nouveaux messages, plus nets, s'annotent encore mieux.
 
 ## Effet de la révision du guide sur la v0
 
@@ -81,9 +78,9 @@ Mêmes 300 messages, annotés avec l'ancien puis avec le nouveau guide :
 
 ## Effectifs
 
-Critères du consensus, par nombre de phrases : B3 137, C1 125, G2 114, B1 92, D1 90, A1 68, F1 54, D3 42, B2 42, A3 40, F2 37, D2 37, G3 35, A4 30, E2 29, F4 29, C4 29, H1 28, G1 27, D4 25, A2 24, B4 23, H2 21, C3 21, D5 20, C2 17, E1 17, A5 13, E3 12, F3 12, B5 11, C5 10.
+Critères du consensus, par nombre de phrases : B3 137, C1 124, G2 113, B1 92, D1 90, A1 68, F1 55, B2 43, D3 42, A3 40, F2 37, D2 37, G3 35, A4 30, E2 29, F4 29, H1 28, G1 27, C4 27, D4 25, A2 24, B4 23, H2 21, C3 21, D5 20, C2 17, E1 17, A5 13, E3 12, F3 12, B5 11, C5 10.
 
-Plus aucun critère n'est absent : A5, B5, C5 et E1 passent de 0 à 10 à 17 phrases. **Quatorze critères restent toutefois sous la trentaine d'occurrences** que demande [score.md](../../docs/score.md) pour un poids propre. Il manque environ 190 phrases au total pour les porter tous à 30. Avec un rendement observé d'environ une phrase par message ciblé, cela représente quelque 200 messages ciblés de plus, en donnant plus de poids à C5, B5, F3, E3 et A5.
+Plus aucun critère n'est absent : A5, B5, C5 et E1 passent de 0 à 10 à 17 phrases. **Dix-huit critères restent toutefois sous la trentaine d'occurrences** que demande [score.md](../../docs/score.md) pour un poids propre. Il manque 174 phrases au total pour les porter tous à 30. Avec un rendement observé d'environ une phrase par message ciblé, cela représente quelque 200 messages ciblés de plus, en donnant plus de poids à C5, B5, F3, E3 et A5.
 
 ## Hésitations
 

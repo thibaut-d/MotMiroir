@@ -116,12 +116,17 @@
       "gravite": 1
      }
     ],
-    "atouts": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
     "incertain": [
      "B1"
     ],
     "propos_rapporte": false,
-    "commentaire": "Rabaissement 'travail d'un enfant' ; guillemets ironiques sur taillé"
+    "commentaire": "Guillemets ironiques sur « taillé » ; « travail d'un enfant » : A3 plutôt que B1."
    },
    {
     "phrase": "Je suppose qu'on ne peut pas exiger davantage d'un amateur.",
@@ -132,13 +137,13 @@
      },
      {
       "code": "F1",
-      "gravite": 2
+      "gravite": 1
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": "Je suppose ironique (F1 1) +1 formel ; 'amateur' porte le rabaissement"
+    "commentaire": "« Je suppose que » ironique : F1 1 (décision 26)."
    },
    {
     "phrase": "Cordialement, J. Pérez",

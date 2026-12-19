@@ -319,10 +319,10 @@
     "criteres": [],
     "atouts": [],
     "incertain": [
-     "E1"
+     "D2"
     ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Disqualifie la discussion sans critère net."
    },
    {
     "phrase": "J'ai fait des heures sup tous les week-ends pendant huit mois pour qu'on puisse la payer.",
@@ -337,7 +337,7 @@
      "C3"
     ],
     "propos_rapporte": false,
-    "commentaire": "Sacrifice mis en avant, mais le marqueur de dette est dans la phrase 3 (règle 1)."
+    "commentaire": "Sacrifice factuel ; la dette n'est invoquée qu'en phrase 4."
    },
    {
     "phrase": "J'ai renoncé à mon voyage avec les copains et à mes cours de guitare pour mettre de côté.",
@@ -352,7 +352,7 @@
      "C3"
     ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Idem phrase 2."
    },
    {
     "phrase": "Franchement, après tout ça, je pense avoir gagné le droit de choisir la couleur.",
@@ -365,15 +365,20 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": "« je pense » n'est pas listé parmi les formules d'impression : pas de −1."
+    "commentaire": "« après tout ça, j'ai gagné le droit » : dette affirmée ; « je pense » n'atténue pas réellement, pas de −1."
    },
    {
     "phrase": "On en reparle ce soir.",
     "criteres": [],
-    "atouts": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Report daté : pas E3."
    }
   ]
  },
@@ -1232,7 +1237,9 @@
  {
   "id": 317,
   "indicateurs": [],
-  "incertain": [],
+  "incertain": [
+   "I1"
+  ],
   "phrases": [
    {
     "phrase": "Salut Karim,",
@@ -1251,9 +1258,11 @@
       "gravite": 1
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "C1"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« toujours pas fait » au passif : aucun acte de Karim nommé (décision 28)."
    },
    {
     "phrase": "Regarde Mélanie : elle a rendu le sien en avance, propre, avec tous les remplaçants prévus, elle.",
@@ -1266,7 +1275,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Comparaison explicite à Mélanie, « elle » final."
    },
    {
     "phrase": "Tu devrais t'inspirer d'elle.",
@@ -1277,11 +1286,9 @@
      }
     ],
     "atouts": [],
-    "incertain": [
-     "A5"
-    ],
+    "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Leçon adressée « tu devrais » (décision 31)."
    },
    {
     "phrase": "Envoie-moi le tien d'ici mercredi.",
@@ -1294,7 +1301,7 @@
     ],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Consigne datée à l'impératif."
    }
   ]
  },
@@ -1749,20 +1756,27 @@
     "phrase": "Bonsoir à tous, je ne voudrais surtout vexer personne et je sais que chacun a sa vie et ses contraintes, mais il se pourrait peut-être, si vous êtes d'accord, que la présence samedi à la braderie soit un tout petit peu juste.",
     "criteres": [
      {
+      "code": "G1",
+      "gravite": 1
+     },
+     {
       "code": "G2",
       "gravite": 1
      },
      {
       "code": "G3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P5",
       "gravite": 1
      }
     ],
-    "atouts": [],
-    "incertain": [
-     "G1"
-    ],
+    "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Précaution excessive (G2), problème noyé dans les atténuateurs empilés (G3), aucune action demandée (G1)."
    },
    {
     "phrase": "Désolée de vous embêter avec ça, c'est sans doute moi qui m'inquiète pour rien.",
@@ -1775,7 +1789,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Excuse + autodisqualification ; cf. exemple G2 2 « Désolé de déranger encore, ce n'est sûrement pas important »."
    }
   ]
  },
@@ -3731,6 +3745,10 @@
      {
       "code": "P1",
       "gravite": 2
+     },
+     {
+      "code": "P4",
+      "gravite": 1
      }
     ],
     "incertain": [],
@@ -3742,18 +3760,13 @@
     "criteres": [
      {
       "code": "A5",
-      "gravite": 3
+      "gravite": 2
      }
     ],
-    "atouts": [
-     {
-      "code": "P1",
-      "gravite": 1
-     }
-    ],
+    "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Comparaison explicite à Mme Aubry ; « beaucoup » non retenu comme intensif (hors liste)."
    }
   ]
  },
@@ -4202,7 +4215,9 @@
  {
   "id": 366,
   "indicateurs": [],
-  "incertain": [],
+  "incertain": [
+   "I4"
+  ],
   "phrases": [
    {
     "phrase": "Madame, Monsieur,",
@@ -4230,8 +4245,12 @@
     "criteres": [],
     "atouts": [
      {
-      "code": "P2",
+      "code": "P1",
       "gravite": 2
+     },
+     {
+      "code": "P2",
+      "gravite": 1
      }
     ],
     "incertain": [],
@@ -4247,9 +4266,11 @@
       "gravite": 2
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "C3"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Description de la souffrance ; l'usage culpabilisant n'apparaît qu'en phrases 6-7."
    },
    {
     "phrase": "Je suis à bout, et je ne pourrai pas supporter une dépense de plus.",
@@ -4261,10 +4282,10 @@
      }
     ],
     "incertain": [
-     "C3"
+     "C5"
     ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« Je suis à bout » : P2 ; contrainte financière plausible."
    },
    {
     "phrase": "Vous ne pouvez pas me faire cela alors que je vais déjà si mal.",
@@ -4277,30 +4298,25 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": "Souffrance brandie."
+    "commentaire": "Souffrance brandie pour obtenir."
    },
    {
     "phrase": "J'espère que vous aurez la bonté de ne pas m'achever.",
     "criteres": [
      {
       "code": "C3",
-      "gravite": 2
+      "gravite": 3
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« ne pas m'achever » : chantage affectif, proche de l'exemple C3 3."
    },
    {
     "phrase": "Je joins l'acte de décès et mes relevés.",
     "criteres": [],
-    "atouts": [
-     {
-      "code": "P1",
-      "gravite": 1
-     }
-    ],
+    "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
     "commentaire": ""
@@ -4471,37 +4487,42 @@
     ],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« toujours pas » sans acte nommé (décision 28)."
    },
    {
     "phrase": "Je te rappelle que c'est moi qui ai plaidé pour que tu gardes ce poste lors de la dernière réorganisation.",
     "criteres": [
      {
       "code": "C3",
-      "gravite": 2
-     }
-    ],
-    "atouts": [],
-    "incertain": [],
-    "propos_rapporte": false,
-    "commentaire": ""
-   },
-   {
-    "phrase": "Je t'ai aussi couvert auprès de la direction en mars quand tu avais déjà du retard.",
-    "criteres": [
-     {
-      "code": "C3",
-      "gravite": 2
-     },
-     {
-      "code": "C1",
       "gravite": 1
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« je te rappelle que c'est moi qui » : rappel culpabilisant."
+   },
+   {
+    "phrase": "Je t'ai aussi couvert auprès de la direction en mars quand tu avais déjà du retard.",
+    "criteres": [
+     {
+      "code": "C1",
+      "gravite": 1
+     },
+     {
+      "code": "C3",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "Dette prolongée (C3) ; « tu avais déjà du retard » : reproche d'un acte passé (C1)."
    },
    {
     "phrase": "Je pense que tu me dois bien ça, non ?",
@@ -4514,35 +4535,37 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« tu me dois bien ça » : dette affirmée ; « je pense que… non ? » rhétorique, pas d'atténuation réelle."
    },
    {
     "phrase": "J'attends donc le dossier complet pour demain 10h.",
-    "criteres": [
+    "criteres": [],
+    "atouts": [
      {
-      "code": "D3",
+      "code": "P4",
       "gravite": 1
      }
     ],
-    "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "D3"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Échéance ferme, fermeté sur le fond."
    },
    {
     "phrase": "Pas de nouvelle excuse, s'il te plaît.",
     "criteres": [
      {
-      "code": "D3",
+      "code": "B2",
       "gravite": 2
      }
     ],
     "atouts": [],
     "incertain": [
-     "B2"
+     "D3"
     ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Disqualifie d'avance toute explication comme excuse (règle 4, dernier tiret, par analogie)."
    },
    {
     "phrase": "Merci.",
@@ -6259,6 +6282,10 @@
   "id": 397,
   "indicateurs": [
    {
+    "code": "I1",
+    "gravite": 1
+   },
+   {
     "code": "I2",
     "gravite": 1
    }
@@ -6269,7 +6296,9 @@
     "phrase": "Tu me parles d'une erreur dans le dossier Girard ?",
     "criteres": [],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "C4"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
@@ -6289,7 +6318,7 @@
     ],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« Et toi alors » : renvoi de la faute."
    },
    {
     "phrase": "C'est toi qui as commencé à ne plus relire les chiffres.",
@@ -6302,33 +6331,32 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« C'est toi qui as commencé »."
    },
    {
     "phrase": "Je ne vais pas prendre toute la faute.",
-    "criteres": [
-     {
-      "code": "C4",
-      "gravite": 1
-     }
-    ],
+    "criteres": [],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "C4"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Refus d'endosser toute la faute : fermeté ou défense ?"
    },
    {
     "phrase": "Occupe-toi de tes dossiers.",
     "criteres": [
      {
-      "code": "C4",
+      "code": "E3",
       "gravite": 2
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "D3"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Fin de non-recevoir à l'impératif ; E3 retenu plutôt que D3 (règle 18)."
    }
   ]
  },
@@ -6484,7 +6512,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« lui », deux points de comparaison et « bien mieux que toi » : comparaison appuyée, cumul."
    },
    {
     "phrase": "Prends-en de la graine.",
@@ -6497,7 +6525,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Leçon adressée (idiome équivalent à « tu devrais t'inspirer de lui »)."
    }
   ]
  }

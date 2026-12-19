@@ -393,21 +393,18 @@
      }
     ],
     "incertain": [
-     "G1"
+     "F1"
     ],
     "propos_rapporte": false,
-    "commentaire": "Réclamation noyée dans les éloges ; G1 douteux (aucune demande)"
+    "commentaire": "Plainte noyée sous l'éloge (« au passage ») ; éloge possiblement ironique."
    },
    {
     "phrase": "Merci pour tout et très belle journée à vous.",
     "criteres": [],
-    "atouts": [
-     {
-      "code": "P7",
-      "gravite": 1
-     }
+    "atouts": [],
+    "incertain": [
+     "P7"
     ],
-    "incertain": [],
     "propos_rapporte": false,
     "commentaire": ""
    }
@@ -1300,11 +1297,11 @@
   "id": 422,
   "indicateurs": [
    {
-    "code": "I3",
+    "code": "I1",
     "gravite": 1
    },
    {
-    "code": "I1",
+    "code": "I3",
     "gravite": 1
    }
   ],
@@ -1320,10 +1317,10 @@
     ],
     "atouts": [],
     "incertain": [
-     "D1"
+     "D4"
     ],
     "propos_rapporte": false,
-    "commentaire": "Allusion 'certains' ; la leçon est portée par F2 (règle 18)"
+    "commentaire": "« Certains » : membres du groupe destinataire, pas d'absent (décision 32)."
    }
   ]
  },
@@ -3861,7 +3858,12 @@
    {
     "phrase": "J'ai bien reçu votre courrier concernant mes travaux.",
     "criteres": [],
-    "atouts": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
     "incertain": [],
     "propos_rapporte": false,
     "commentaire": ""
@@ -3882,7 +3884,7 @@
     ],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "« Vous qui… » : renvoi ; « Je trouve » ne change rien à C4."
    },
    {
     "phrase": "À l'époque, nous avons supporté pendant trois semaines vos camions devant notre portail.",
@@ -3898,7 +3900,9 @@
       "gravite": 2
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "C3"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
@@ -3910,35 +3914,31 @@
       "gravite": 2
      },
      {
-      "code": "B3",
-      "gravite": 2
-     },
-     {
       "code": "F3",
       "gravite": 1
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "B3"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Paralipse « je ne parle pas de » : F3 par analogie avec la règle 12."
    },
    {
     "phrase": "Chacun a ses petits désagréments, vous ne pouvez pas vous poser en victime.",
     "criteres": [
      {
       "code": "E1",
-      "gravite": 2
-     },
-     {
-      "code": "A1",
-      "gravite": 2
+      "gravite": 3
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "B2"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Minimisation + disqualification de la plainte : cumul interne."
    },
    {
     "phrase": "Mes travaux seront terminés à la fin du mois.",
@@ -3957,18 +3957,17 @@
     "phrase": "D'ici là, je vous prie de faire preuve de la même patience que celle dont nous avons su faire preuve.",
     "criteres": [
      {
-      "code": "C4",
-      "gravite": 1
-     },
-     {
-      "code": "D4",
-      "gravite": 1
+      "code": "G1",
+      "gravite": 2
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "C3",
+     "A5"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Demande portant sur une attitude."
    },
    {
     "phrase": "Henri Lambert",
@@ -5230,11 +5229,11 @@
   "id": 489,
   "indicateurs": [
    {
-    "code": "I2",
+    "code": "I3",
     "gravite": 1
    },
    {
-    "code": "I3",
+    "code": "I4",
     "gravite": 1
    }
   ],
@@ -5254,7 +5253,7 @@
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Rappel de règle : fermeté."
    },
    {
     "phrase": "Il est de plus en plus fréquent de voir certains arriver quand la journée est déjà bien entamée.",
@@ -5262,10 +5261,6 @@
      {
       "code": "F2",
       "gravite": 2
-     },
-     {
-      "code": "B3",
-      "gravite": 1
      }
     ],
     "atouts": [],
@@ -5279,16 +5274,12 @@
      {
       "code": "F2",
       "gravite": 2
-     },
-     {
-      "code": "D1",
-      "gravite": 1
      }
     ],
     "atouts": [],
     "incertain": [],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Insinuation sur des membres identifiables."
    },
    {
     "phrase": "Ceux qui sont toujours les derniers à saluer devraient réfléchir.",
@@ -5296,32 +5287,28 @@
      {
       "code": "F2",
       "gravite": 2
-     },
-     {
-      "code": "B3",
-      "gravite": 2
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "B3",
+     "D4"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
    {
     "phrase": "Je sais que les trajets sont parfois compliqués, mais ça ne doit pas devenir une habitude.",
-    "criteres": [
-     {
-      "code": "D4",
-      "gravite": 1
-     }
-    ],
+    "criteres": [],
     "atouts": [
      {
       "code": "P5",
-      "gravite": 1
+      "gravite": 2
      }
     ],
-    "incertain": [],
+    "incertain": [
+     "D4"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
@@ -5340,14 +5327,12 @@
    },
    {
     "phrase": "Je compte sur le sens des responsabilités de chacun.",
-    "criteres": [
-     {
-      "code": "D4",
-      "gravite": 1
-     }
-    ],
+    "criteres": [],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "D4",
+     "F2"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
@@ -5668,9 +5653,11 @@
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "A1"
+    ],
     "propos_rapporte": false,
-    "commentaire": ""
+    "commentaire": "Comparaison nette, +1 pour « vraiment »."
    },
    {
     "phrase": "Quand vous aurez appris à faire une annonce comme la sienne, je reviendrai peut-être.",
@@ -5681,7 +5668,9 @@
      }
     ],
     "atouts": [],
-    "incertain": [],
+    "incertain": [
+     "A5"
+    ],
     "propos_rapporte": false,
     "commentaire": ""
    },
