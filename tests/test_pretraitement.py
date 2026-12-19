@@ -28,6 +28,18 @@ class Traits(unittest.TestCase):
         self.assertNotIn("t:maj", traits("Je suis à la SNCF", "proche"))
         self.assertNotIn("t:maj", traits("Voyez avec les RH", "proche"))
 
+    def test_mot_court_en_capitales(self):
+        self.assertIn("t:maj", traits("C'est TU qui décides", "proche"))
+        self.assertIn("t:maj", traits("Le dossier ne part PAS.", "proche"))
+        self.assertNotIn("t:maj", traits("Voyez la CAF ou EDF.", "proche"))
+
+    def test_lettres_etirees_et_melange(self):
+        self.assertIn("t:etire", traits("Nooooon, pas ça", "proche"))
+        self.assertNotIn("t:etire", traits("Il est 22 h, c'est fini", "proche"))
+        self.assertNotIn("t:etire", traits("www.exemple.fr", "proche"))
+        self.assertIn("t:?!", traits("Tu plaisantes ?!", "proche"))
+        self.assertIn("t:?!", traits("Quoi !?", "proche"))
+
     def test_ponctuation(self):
         t = traits("Vraiment ?? Non !!", "formel")
         self.assertIn("t:??", t)

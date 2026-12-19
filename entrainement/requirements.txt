@@ -1,0 +1,4 @@
+# Entraînement seulement : l'inférence et le prétraitement n'utilisent que la bibliothèque standard.
+numpy>=2.3
+scipy>=1.16
+scikit-learn>=1.7

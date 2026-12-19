@@ -14,16 +14,29 @@ _REMPLACEMENTS = {
     "\u00a0": " ", "\u202f": " ", "\u2009": " ",
     "\u2026": "...",
 }
+# Espaces reconnues, listées explicitement : \s n'a pas la même définition en
+# Python et en JS. app/modele.js reprend exactement cette liste.
+BLANCS = ("\t\n\v\f\r \u00a0\u1680" + "".join(chr(c) for c in range(0x2000, 0x200B))
+          + "\u2028\u2029\u202f\u205f\u3000\ufeff")
+ESPACES = re.escape(BLANCS)
+_ESPACES = re.compile(f"[{ESPACES}]+")
 _MOT = re.compile(r"[a-z0-9]+'?")
 _MAJ = re.compile(r"[A-ZÀ-ÖØ-Þ]{2,}")
 _LETTRES = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ]+")
+_ETIRE = re.compile(r"([A-VX-Za-vx-zÀ-ÖØ-öø-ÿ])\1\1")
+# Mots courts en capitales qui marquent l'insistance ; les sigles (RH, CAF) n'y sont pas.
+MOTS_COURTS = frozenset("""
+a ai as ca ce et il je la le les lui ma mais mal me mes moi mon ne ni non nous on ou oui pas
+plus que qui rien sa se ses si son ta te tes toi ton tous tout tu un une va vais vas vous fin
+faux vrai stop ici bien trop deux elle eux dit fait meme jamais
+""".split())
 
 
 def nettoyer(texte):
     texte = unicodedata.normalize("NFC", texte)
     for a, b in _REMPLACEMENTS.items():
         texte = texte.replace(a, b)
-    return " ".join(texte.split())
+    return _ESPACES.sub(" ", texte).strip(" ")
 
 
 def _plier(texte):
@@ -37,10 +50,11 @@ def mots(texte):
 
 
 def _crie(texte):
-    """Cri : un mot de 5 capitales ou plus, ou deux mots en capitales de suite."""
+    """Cri : un mot de 5 capitales ou plus, un mot courant en capitales
+    (« TU », « PAS »), ou deux mots en capitales de suite."""
     bouts = _LETTRES.findall(texte)
     en_maj = [bool(_MAJ.fullmatch(b)) for b in bouts]
-    if any(m and len(b) >= 5 for b, m in zip(bouts, en_maj)):
+    if any(m and (len(b) >= 5 or _plier(b) in MOTS_COURTS) for b, m in zip(bouts, en_maj)):
         return True
     return any(a and b for a, b in zip(en_maj, en_maj[1:]))
 
@@ -66,6 +80,10 @@ def traits(texte, registre):
         t.add("t:?")
     if "..." in propre:
         t.add("t:...")
+    if "?!" in propre or "!?" in propre:
+        t.add("t:?!")
+    if _ETIRE.search(propre):
+        t.add("t:etire")
     if '"' in propre:
         t.add("t:guil")
     return sorted(t)

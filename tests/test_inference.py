@@ -43,6 +43,15 @@ class Inference(unittest.TestCase):
         self.assertEqual(r["familles"], ["B"])
         self.assertEqual(r["teinte"], "clair")
 
+    def test_h1_par_regle(self):
+        """H1 est défini par la graphie : la règle s'applique même sans tête H1."""
+        modele = {**MODELE, "gravites": {**MODELE["gravites"], "H1": 2}}
+        r = analyser(modele, "Tu m'écoutes ?!", "proche")
+        self.assertEqual(r["criteres"], {"H1": 2})
+        self.assertIn("H", r["familles"])
+        self.assertNotEqual(r["teinte"], "aucune")
+        self.assertEqual(analyser(modele, "Tu m'écoutes ?", "proche")["criteres"], {})
+
     def test_chargement_js(self):
         with tempfile.TemporaryDirectory() as d:
             f = Path(d) / "m.js"

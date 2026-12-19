@@ -7,13 +7,16 @@ import math
 import re
 from pathlib import Path
 
-from entrainement.pretraitement import traits
+from entrainement.pretraitement import BLANCS, ESPACES, traits
 from outils.score import SEUIL, score, teinte
 
-_FIN = re.compile(r"(?<=[.!?…])\s+(?=[A-ZÀ-ÖØ-Þ\"«])")
-_ABREV = re.compile(r"(?:^|\s)(?:M|Mme|Mlle|Dr|Pr|St|[A-Z])\.$")
+_FIN = re.compile(f"(?<=[.!?…])[{ESPACES}]+(?=[A-ZÀ-ÖØ-Þ\"«])")
+_ABREV = re.compile(f"(?:^|[{ESPACES}])(?:M|Mme|Mlle|Dr|Pr|St|[A-Z])\\.$")
 _CRITERE = re.compile(r"^[A-H][0-9]$")
 _ATOUT = re.compile(r"^P[0-9]$")
+# H1 est défini par la seule graphie (taxonomie) : une règle sur les traits
+# typographiques le détecte, en plus de sa tête apprise.
+TRAITS_H1 = ("t:!!", "t:?!", "t:??", "t:etire", "t:maj")
 
 
 def charger_modele(chemin):
@@ -28,12 +31,12 @@ def decouper(texte):
     phrases = []
     for ligne in texte.split("\n"):
         morceaux = []
-        for m in _FIN.split(ligne.strip()):
+        for m in _FIN.split(ligne.strip(BLANCS)):
             if morceaux and _ABREV.search(morceaux[-1]):
                 morceaux[-1] += " " + m
             else:
                 morceaux.append(m)
-        phrases.extend(m for m in morceaux if m.strip())
+        phrases.extend(m for m in morceaux if m.strip(BLANCS))
     return phrases
 
 
@@ -41,28 +44,48 @@ def _sigmoide(z):
     return 1 / (1 + math.exp(-z)) if z >= 0 else math.exp(z) / (1 + math.exp(z))
 
 
+_CACHE = {}
+
+
+def _inverse(modele):
+    """Poids rangés par trait : {indice: [(tête, poids), ...]}, mis en cache."""
+    tetes = modele["tetes"]
+    entree = _CACHE.get(id(tetes))
+    if entree is None or entree[0] is not tetes:
+        inverse = {}
+        for nom, tete in tetes.items():
+            for i, w in tete["poids"]:
+                inverse.setdefault(i, []).append((nom, w))
+        if len(_CACHE) > 64:
+            _CACHE.clear()
+        entree = _CACHE[id(tetes)] = (tetes, inverse)
+    return entree[1]
+
+
 def probabilites(modele, texte, registre):
+    """z = biais + somme des poids des traits actifs, pris par indice croissant."""
     index = modele["traits"]
-    actifs = {index[t] for t in traits(texte, registre) if t in index}
-    sortie = {}
-    for nom, tete in modele["tetes"].items():
-        z = tete["biais"]
-        for i, w in tete["poids"]:
-            if i in actifs:
-                z += w
-        sortie[nom] = _sigmoide(z)
-    return sortie
+    actifs = sorted({index[t] for t in traits(texte, registre) if t in index})
+    z = {nom: tete["biais"] for nom, tete in modele["tetes"].items()}
+    inverse = _inverse(modele)
+    for i in actifs:
+        for nom, w in inverse.get(i, ()):
+            z[nom] += w
+    return {nom: _sigmoide(v) for nom, v in z.items()}
 
 
 def analyser(modele, texte, registre):
     """Critères, familles, score et teinte d'une phrase."""
-    if not texte.strip():
+    if not texte.strip(BLANCS):
         return {"criteres": {}, "atouts": {}, "familles": [], "score": 0.0,
                 "teinte": "aucune", "rouge": 0.0}
     p = probabilites(modele, texte, registre)
     retenu = {n for n, v in p.items() if v >= modele["tetes"][n]["seuil"]}
-    criteres = {c: modele["gravites"][c] for c in sorted(retenu) if _CRITERE.match(c)}
-    atouts = {c: modele["gravites"][c] for c in sorted(retenu) if _ATOUT.match(c)}
+    if any(x in TRAITS_H1 for x in traits(texte, registre)):
+        retenu.update(("H1", "fam:H", "rouge"))
+    gravites = {"H1": 2, **modele["gravites"]}
+    criteres = {c: gravites[c] for c in sorted(retenu) if _CRITERE.match(c)}
+    atouts = {c: gravites[c] for c in sorted(retenu) if _ATOUT.match(c)}
     familles = sorted(n[4:] for n in retenu if n.startswith("fam:"))
     s = score(criteres, atouts)
     if s < SEUIL and "rouge" in retenu:
