@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>MotMiroir — parité Python / JavaScript</title>
+<script src="modele-donnees.js"></script>
+<script src="modele.js"></script>
+<script src="parite-attendu.js"></script>
+</head>
+<body>
+<pre id="resultat">en cours</pre>
+<script>
+(function () {
+  "use strict";
+  const M = window.MOTMIROIR_MODELE, P = window.MOTMIROIR_PARITE, MM = window.MotMiroir;
+  const ecarts = [];
+  const egal = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const proche = (a, b) => Math.abs(a - b) <= 1e-9;
+  let n = 0;
+  for (const c of P.phrases) {
+    n++;
+    const t = MM.traits(c.texte, c.registre);
+    if (!egal(t, c.traits)) ecarts.push({ texte: c.texte, traits_js: t, traits_py: c.traits });
+    const a = MM.analyser(M, c.texte, c.registre), b = c.analyse;
+    if (!egal(a.criteres, b.criteres) || !egal(a.atouts, b.atouts) || !egal(a.familles, b.familles)
+        || a.teinte !== b.teinte || !proche(a.score, b.score) || !proche(a.rouge, b.rouge)) {
+      ecarts.push({ texte: c.texte, js: a, py: b });
+    }
+  }
+  for (const c of P.decoupes) {
+    n++;
+    const d = MM.decouper(c.texte);
+    if (!egal(d, c.phrases)) ecarts.push({ texte: c.texte, js: d, py: c.phrases });
+  }
+  const tours = 200, debut = performance.now();
+  for (let i = 0; i < tours; i++) for (const c of P.phrases) MM.analyser(M, c.texte, c.registre);
+  const ms = (performance.now() - debut) / (tours * P.phrases.length);
+  const tete = ecarts.length ? "PARITE ECHEC " + ecarts.length + "/" + n : "PARITE OK " + n + "/" + n;
+  const texte = tete + "\nLATENCE_MS " + ms.toFixed(4) + "\n" + JSON.stringify(ecarts, null, 1);
+  document.getElementById("resultat").textContent = texte;
+  console.log(texte);
+})();
+</script>
+</body>
+</html>

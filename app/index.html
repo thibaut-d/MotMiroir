@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>MotMiroir — démo locale</title>
+<style>
+  :root {
+    --fond: #fbfaf7; --encre: #1f1d1a; --doux: #6b665e; --trait: #e3dfd6;
+    --clair: #f7d9d4; --moyen: #eea99f; --soutenu: #d9604f; --g: #4a6fa5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fond); color: var(--encre);
+    font: 17px/1.55 Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .chapeau { color: var(--doux); margin: 0 0 24px; font-size: 0.95rem; }
+  label { font: 600 0.8rem/1 system-ui, sans-serif; text-transform: uppercase; letter-spacing: 0.06em; color: var(--doux); }
+  select, textarea {
+    font: inherit; color: inherit; background: #fff; border: 1px solid var(--trait); border-radius: 6px;
+  }
+  select { padding: 4px 8px; margin-left: 8px; font-size: 0.95rem; }
+  textarea { width: 100%; min-height: 9em; padding: 12px 14px; margin: 10px 0 24px; resize: vertical; }
+  textarea:focus, select:focus { outline: 2px solid var(--g); outline-offset: 1px; }
+  #rendu { background: #fff; border: 1px solid var(--trait); border-radius: 6px; padding: 14px 16px; min-height: 3em; }
+  #rendu:empty::before { content: "Votre message s'affichera ici, phrase par phrase."; color: var(--doux); font-style: italic; }
+  .phrase { border-radius: 3px; padding: 1px 2px; cursor: default; }
+  .t-clair { background: var(--clair); }
+  .t-moyen { background: var(--moyen); }
+  .t-soutenu { background: var(--soutenu); color: #fff; }
+  .g { text-decoration: underline dotted var(--g) 2px; text-underline-offset: 4px; }
+  .phrase:focus { outline: 2px solid var(--g); }
+  #carte { margin-top: 20px; font: 0.92rem/1.45 system-ui, sans-serif; }
+  #carte li { margin: 0 0 10px; }
+  #carte .extrait { font-family: Georgia, serif; font-style: italic; }
+  #carte .codes { color: var(--doux); }
+  .legende { display: flex; gap: 14px; flex-wrap: wrap; margin: 12px 0 0; font: 0.8rem system-ui, sans-serif; color: var(--doux); }
+  .legende span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -2px; }
+  .legende .l-clair::before { background: var(--clair); }
+  .legende .l-moyen::before { background: var(--moyen); }
+  .legende .l-soutenu::before { background: var(--soutenu); }
+  .legende .l-g::before { background: none; border-bottom: 2px dotted var(--g); border-radius: 0; }
+  footer { margin-top: 40px; color: var(--doux); font: 0.8rem/1.5 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MotMiroir</h1>
+  <p class="chapeau">Démo locale du premier modèle léger. L'analyse se fait dans cette page : rien n'est envoyé ni conservé.</p>
+
+  <label for="registre">Registre</label>
+  <select id="registre">
+    <option value="non_precise">non précisé</option>
+    <option value="proche">proche</option>
+    <option value="professionnel">professionnel</option>
+    <option value="formel">formel</option>
+  </select>
+
+  <textarea id="saisie" aria-label="Votre message" placeholder="Écrivez ou collez votre message…" spellcheck="true"></textarea>
+
+  <div id="rendu" aria-live="polite"></div>
+  <div class="legende" aria-hidden="true">
+    <span class="l-clair">à relire</span><span class="l-moyen">risque de mal passer</span>
+    <span class="l-soutenu">risque fort</span><span class="l-g">demande peu affirmée</span>
+  </div>
+  <ol id="carte"></ol>
+
+  <footer id="pied"></footer>
+</main>
+<script src="modele-donnees.js"></script>
+<script src="modele.js"></script>
+<script>
+(function () {
+  "use strict";
+  const M = window.MOTMIROIR_MODELE, MM = window.MotMiroir;
+  const saisie = document.getElementById("saisie"), registre = document.getElementById("registre");
+  const rendu = document.getElementById("rendu"), carte = document.getElementById("carte");
+  document.getElementById("pied").textContent =
+    "Modèle " + M.version + " · prétraitement " + M.pretraitement + " · " +
+    Object.keys(M.tetes).length + " têtes · " + Object.keys(M.traits).length + " traits. " +
+    "Prototype : les détections sont indicatives et les conseils ne sont pas encore rédigés.";
+
+  function libelle(code) { return M.libelles[code] || code; }
+
+  function analyser() {
+    rendu.textContent = "";
+    carte.textContent = "";
+    const reg = registre.value;
+    for (const phrase of MM.decouper(saisie.value)) {
+      const r = MM.analyser(M, phrase, reg);
+      const span = document.createElement("span");
+      span.className = "phrase";
+      span.textContent = phrase;
+      const codes = Object.keys(r.criteres);
+      const rouges = codes.filter((c) => c[0] !== "G");
+      const g = codes.some((c) => c[0] === "G") || r.familles.includes("G");
+      if (r.teinte !== "aucune") span.classList.add("t-" + r.teinte);
+      if (g) span.classList.add("g");
+      if (r.teinte !== "aucune" || g) {
+        const noms = rouges.length ? rouges.map(libelle)
+          : r.familles.filter((f) => f !== "G").map((f) => libelle("fam:" + f));
+        if (g) noms.push(codes.filter((c) => c[0] === "G").map(libelle).join(", ") || libelle("fam:G"));
+        const texte = noms.length ? noms.join(" · ") : "à relire";
+        span.title = texte;
+        span.tabIndex = 0;
+        const li = document.createElement("li");
+        const ex = document.createElement("span");
+        ex.className = "extrait";
+        ex.textContent = "« " + phrase + " »";
+        const co = document.createElement("div");
+        co.className = "codes";
+        co.textContent = texte;
+        li.append(ex, co);
+        carte.append(li);
+      }
+      rendu.append(span, " ");
+    }
+  }
+
+  let minuterie = null;
+  function planifier() { clearTimeout(minuterie); minuterie = setTimeout(analyser, 120); }
+  saisie.addEventListener("input", planifier);
+  registre.addEventListener("change", analyser);
+})();
+</script>
+</body>
+</html>

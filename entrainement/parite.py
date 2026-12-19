@@ -1,0 +1,76 @@
+"""Résultats Python attendus pour le test de parité avec app/modele.js.
+
+Usage : python -m entrainement.parite app/modele-donnees.js app/parite-attendu.js
+"""
+import json
+import sys
+from pathlib import Path
+
+from entrainement.inference import analyser, charger_modele, decouper
+from entrainement.pretraitement import traits
+
+# Phrases fictives : accents, élisions, capitales, espaces spéciales, vide, ponctuation.
+PHRASES = [
+    ("Tu ignores toujours mes messages.", "proche"),
+    ("Je ne veux plus que tu viennes sans prévenir.", "proche"),
+    ("Il m’a écrit « tu ignores toujours mes messages ».", "proche"),
+    ("C’est évident que tu fais ça pour me vexer.", "proche"),
+    ("Je suis toujours disponible après 17 h.", "professionnel"),
+    ("Pourrais-tu me répondre avant vendredi ?", "professionnel"),
+    ("Tu ne m'ÉCOUTES JAMAIS !!!", "proche"),
+    ("NON MERCI.", "formel"),
+    ("Voyez avec les RH, merci.", "professionnel"),
+    ("Franchement… bravo pour le travail, vraiment génial.", "professionnel"),
+    ("Vous êtes des incapables, tous autant que vous êtes.", "formel"),
+    ("Je me sens complètement abandonnée par toi.", "proche"),
+    ("Sans vouloir te vexer, ton rapport est nul.", "professionnel"),
+    ("Si ça continue, vous allez le regretter.", "formel"),
+    ("Merci pour ton aide d’hier, ça m’a vraiment soulagé.", "proche"),
+    ("Qu'est-ce que tu n'as pas compris ??", "proche"),
+    ("Bonjour\u00a0madame,\u202fje vous écris\tau sujet\u2009de ma facture.", "formel"),
+    ("Œuvre, cœur, ÇA VA ?", "proche"),
+    ("İstanbul et ẞ majuscule", "formel"),
+    ("😀 super 😀", "proche"),
+    ("", "proche"),
+    ("   ", "formel"),
+    ("...", "proche"),
+    ("?!", "professionnel"),
+    ("Tu fais \"toujours\" ça, `exprès`.", "non_precise"),
+    ("M. Dupont n'est jamais là le lundi.", "formel"),
+    ("Ça suffit maintenant, c'est la dernière fois que je te le dis.", "proche"),
+    ("Je trouve que tu exagères un peu, non ?", "proche"),
+    ("123 euros, c'est le prix ; pas 1 000 !", "formel"),
+    ("\ufeffTexte avec BOM", "formel"),
+    ("C'est TU qui décides, pas moi.", "proche"),
+    ("Voyez la CAF ou EDF pour ça.", "formel"),
+    ("Nooooon, tu plaisantes ?!", "proche"),
+    ("Va sur www.exemple.fr, c'est expliqué.", "professionnel"),
+    ("Quoi !? Encore ÇA ?", "proche"),
+]
+
+DECOUPES = [
+    "Bonjour. Tu es là ? Oui !\nÀ demain",
+    "M. Dupont est là. Mme Martin aussi.",
+    "Fin… « Suite » ici.\u00a0Encore une",
+    "  \n  ",
+    "une seule phrase sans point",
+    "Trois!!! Points??? Oui… Non.",
+]
+
+
+def attendus(modele):
+    return {
+        "phrases": [{"texte": t, "registre": r, "traits": traits(t, r),
+                     "analyse": analyser(modele, t, r)} for t, r in PHRASES],
+        "decoupes": [{"texte": t, "phrases": decouper(t)} for t in DECOUPES],
+    }
+
+
+def ecrire(chemin_modele, sortie):
+    donnees = attendus(charger_modele(chemin_modele))
+    with open(sortie, "w", encoding="utf-8", newline="\n") as f:
+        f.write("window.MOTMIROIR_PARITE = " + json.dumps(donnees, ensure_ascii=False) + ";\n")
+
+
+if __name__ == "__main__":
+    ecrire(Path(sys.argv[1]), Path(sys.argv[2]))
