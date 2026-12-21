@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <title>MotMiroir — parité Python / JavaScript</title>
 <script src="modele-donnees.js"></script>
+<script src="lexiques.js"></script>
 <script src="modele.js"></script>
 <script src="parite-attendu.js"></script>
 </head>
@@ -16,7 +17,10 @@
   const ecarts = [];
   const egal = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   const proche = (a, b) => Math.abs(a - b) <= 1e-9;
-  let n = 0;
+  let n = 1;
+  if (MM.PRETRAITEMENT_VERSION !== P.version || M.pretraitement > P.version) {
+    ecarts.push({ version_js: MM.PRETRAITEMENT_VERSION, version_py: P.version, modele: M.pretraitement });
+  }
   for (const c of P.phrases) {
     n++;
     const t = MM.traits(c.texte, c.registre);

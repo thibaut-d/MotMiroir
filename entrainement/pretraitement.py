@@ -6,7 +6,9 @@ monter PRETRAITEMENT_VERSION : le test de parité JS le vérifie.
 import re
 import unicodedata
 
-PRETRAITEMENT_VERSION = 1
+from entrainement.lexiques import LEXIQUES
+
+PRETRAITEMENT_VERSION = 2
 
 _REMPLACEMENTS = {
     "\u2019": "'", "\u2018": "'", "\u02bc": "'", "`": "'",
@@ -20,12 +22,39 @@ BLANCS = ("\t\n\v\f\r \u00a0\u1680" + "".join(chr(c) for c in range(0x2000, 0x20
           + "\u2028\u2029\u202f\u205f\u3000\ufeff")
 ESPACES = re.escape(BLANCS)
 _ESPACES = re.compile(f"[{ESPACES}]+")
-_MOT = re.compile(r"[a-z0-9]+'?")
 _MAJ = re.compile(r"[A-ZÀ-ÖØ-Þ]{2,}")
 _LETTRES = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ]+")
 # Lettres étirées (« nooon ») : minuscules seulement, pour écarter les chiffres
 # romains (XIII) ; le w est exclu pour les adresses (www).
 ETIRE = re.compile(r"([a-vx-zß-öø-ÿ])\1\1")
+# Réduction des étirements : en capitales, les lettres des chiffres romains et le W
+# sont exclus (XIII, WWW).
+_ETIREMENTS = re.compile(ETIRE.pattern + r"+")
+_ETIREMENTS_MAJ = re.compile(r"([ABD-HJ-LN-UYZ])\1\1+")
+_MOIS = "janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre"
+_NOMBRE = "(?:[0-9]{1,3}(?: [0-9]{3})+|[0-9]+)(?:[.,][0-9]+)?"
+
+
+def _emoticone(forme):
+    """Une forme qui commence ou finit par une lettre, ou finit par « ( », est isolée."""
+    avant = "(?<![a-z0-9])" if forme[0].isalpha() else ""
+    apres = "(?![a-z0-9])" if forme[-1].isalpha() or forme[-1] == "(" else "(?!/)" if forme[-1] == "/" else ""
+    return avant + re.escape(forme) + apres
+
+
+# Balayage de gauche à droite du texte plié ; l'ordre des branches compte.
+_JETON = re.compile(
+    r"(?P<date>(?<![a-z0-9])(?:(?:0?[1-9]|[12][0-9]|3[01])/(?:0?[1-9]|1[0-2])(?:/(?:[0-9]{4}|[0-9]{2}))?"
+    rf"|[0-9]{{1,2}}(?:er)? (?:{_MOIS})(?: [0-9]{{4}})?)(?![a-z0-9]))"
+    r"|(?P<heure>(?<![a-z0-9])[0-9]{1,2}(?: ?h(?: ?[0-9]{2})?| heures?|:[0-9]{2})(?![a-z0-9]))"
+    rf"|(?P<somme>(?<![a-z0-9]){_NOMBRE} ?(?:€|euros?|eur)(?![a-z0-9]))"
+    "|(?P<emoticone>" + "|".join(map(_emoticone, sorted(LEXIQUES["emoticones"], key=lambda f: (-len(f), f)))) + ")"
+    "|(?P<emoji>[\u2600-\u27bf\U0001f300-\U0001f3fa\U0001f400-\U0001faff])"
+    rf"|(?P<nombre>(?<![a-z0-9]){_NOMBRE}(?![a-z0-9]))"
+    r"|(?P<mot>[a-z0-9]+'?)")
+_PRENOMS = frozenset(LEXIQUES["prenoms"])
+_RIRES = frozenset(LEXIQUES["rires"])
+
 # Mots courts en capitales qui marquent l'insistance ; les sigles (RH, CAF) n'y sont pas.
 MOTS_COURTS = frozenset("""
 a ai as ca ce et il je la le les lui ma mais mal me mes moi mon ne ni non nous on ou oui pas
@@ -46,9 +75,37 @@ def _plier(texte):
     return "".join(c for c in decompose if unicodedata.category(c) != "Mn")
 
 
+def _jetons(texte):
+    """(mots, classes d'émojis) dans l'ordre du texte."""
+    propre = _ETIREMENTS_MAJ.sub(r"\1", _ETIREMENTS.sub(r"\1", nettoyer(texte)))
+    suite, classes = [], []
+    for m in _JETON.finditer(_plier(propre)):
+        genre, valeur = m.lastgroup, m.group()
+        if genre == "emoticone":
+            classes.append("e:" + LEXIQUES["emoticones"][valeur])
+        elif genre == "emoji":
+            classes.append("e:" + LEXIQUES["emojis"].get(valeur, "autre"))
+        elif genre != "mot":
+            suite.append(f"<{genre}>")
+        elif valeur in _RIRES:
+            classes.append("e:rire")
+        elif valeur in LEXIQUES["argot"]:
+            suite.extend(LEXIQUES["argot"][valeur])
+        elif valeur in _PRENOMS:
+            suite.append("<prenom>")
+        else:
+            suite.append(valeur)
+    return suite, classes
+
+
 def mots(texte):
-    """Mots en minuscules, sans accents ; l'élision reste collée au mot élidé."""
-    return _MOT.findall(_plier(nettoyer(texte)).replace("'", "' "))
+    """Mots en minuscules, sans accents ; l'élision reste collée au mot élidé.
+    Prénoms, nombres, heures, dates et sommes deviennent des jetons « <…> »."""
+    return _jetons(texte)[0]
+
+
+def emojis(texte):
+    return _jetons(texte)[1]
 
 
 def _crie(texte):
@@ -64,11 +121,13 @@ def _crie(texte):
 def traits(texte, registre):
     """Traits binaires d'une phrase, triés et sans doublon."""
     propre = nettoyer(texte)
-    m = mots(propre)
-    t = {"r:" + registre}
+    m, classes = _jetons(propre)
+    t = {"r:" + registre, *classes}
     t.update("m:" + x for x in m)
     t.update(f"b:{a}_{b}" for a, b in zip(m, m[1:]))
     for x in m:
+        if x.startswith("<"):
+            continue
         x = x.rstrip("'")
         bord = f"<{x}>"
         t.update("c:" + bord[i:i + 3] for i in range(len(bord) - 2))

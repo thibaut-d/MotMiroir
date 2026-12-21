@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from entrainement.inference import analyser, charger_modele, decouper
-from entrainement.pretraitement import traits
+from entrainement.pretraitement import PRETRAITEMENT_VERSION, traits
 
 # Phrases fictives : accents, élisions, capitales, espaces spéciales, vide, ponctuation.
 PHRASES = [
@@ -52,7 +52,15 @@ PHRASES = [
     ("Le chapitre III de Louis XIII est en retard.", "formel"),
     ("Tu es vraiment NUL, tu m'entends ?!", "proche"),
     ("Venez tousssss !", "proche"),
-]
+] + [(t, "proche") for t in (
+    # Cas de tests/test_pretraitement.py (CAS et EMOJIS), puis pièges propres au JS.
+    "Nooon, trèèès bien", "NOOOON", "Louis XIII, chapitre III", "Tu es tjrs en retard, jms à l'heure",
+    "stp", "Karim arrive à 17h30", "à 17 h, 8 heures ou 10:30", "3 heureux", "le 3 mars ou le 12/03",
+    "20 € et 1 000 euros", "une rose sur la pierre", "c bien", "https://site.fr", "un partage 50/50",
+    "L’autre m'a dit : ÉCOUTE", "Super 😡", "ok :-)", ":'(", "mdr", "xD", "🙄", "❤️", "👍🏽", "bof :/",
+    "taxd", "👨‍👩‍👧 dimanche", "Rose arrive à 3 h", "ALLEEEZ !!!",
+    "Rdv le 1er mars 2026 à 9 h, 15,50 €", "constructor et __proto__, toString",
+)]
 
 DECOUPES = [
     "Bonjour. Tu es là ? Oui !\nÀ demain",
@@ -66,6 +74,7 @@ DECOUPES = [
 
 def attendus(modele):
     return {
+        "version": PRETRAITEMENT_VERSION,
         "phrases": [{"texte": t, "registre": r, "traits": traits(t, r),
                      "analyse": analyser(modele, t, r)} for t, r in PHRASES],
         "decoupes": [{"texte": t, "phrases": decouper(t)} for t in DECOUPES],

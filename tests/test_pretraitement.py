@@ -1,6 +1,6 @@
 import unittest
 
-from entrainement.pretraitement import mots, nettoyer, traits
+from entrainement.pretraitement import emojis, mots, nettoyer, traits
 
 
 class Mots(unittest.TestCase):
@@ -13,6 +13,49 @@ class Mots(unittest.TestCase):
 
     def test_qu_elide(self):
         self.assertEqual(mots("Qu'il vienne"), ["qu'", "il", "vienne"])
+
+
+# Cas repris par le test de parité avec app/modele.js.
+CAS = {
+    "Nooon, trèèès bien": ["non", "tres", "bien"],
+    "NOOOON": ["non"],
+    "Louis XIII, chapitre III": ["<prenom>", "xiii", "chapitre", "iii"],
+    "Tu es tjrs en retard, jms à l'heure": ["tu", "es", "toujours", "en", "retard", "jamais", "a", "l'", "heure"],
+    "stp": ["s'", "il", "te", "plait"],
+    "Karim arrive à 17h30": ["<prenom>", "arrive", "a", "<heure>"],
+    "à 17 h, 8 heures ou 10:30": ["a", "<heure>", "<heure>", "ou", "<heure>"],
+    "3 heureux": ["<nombre>", "heureux"],
+    "le 3 mars ou le 12/03": ["le", "<date>", "ou", "le", "<date>"],
+    "20 € et 1 000 euros": ["<somme>", "et", "<somme>"],
+    "une rose sur la pierre": ["une", "rose", "sur", "la", "pierre"],
+    "c bien": ["c", "bien"],
+    "https://site.fr": ["https", "site", "fr"],
+    "un partage 50/50": ["un", "partage", "<nombre>", "<nombre>"],
+    "L’autre m'a dit : ÉCOUTE": ["l'", "autre", "m'", "a", "dit", "ecoute"],
+}
+EMOJIS = {
+    "Super 😡": ["e:colere"], "ok :-)": ["e:sourire"], ":'(": ["e:tristesse"], "mdr": ["e:rire"],
+    "xD": ["e:rire"], "🙄": ["e:agacement"], "❤️": ["e:affection"], "👍🏽": ["e:autre"],
+    "bof :/": ["e:agacement"], "taxd": [], "https://site.fr": [],
+}
+
+
+class Version2(unittest.TestCase):
+    def test_mots(self):
+        for texte, attendu in CAS.items():
+            with self.subTest(texte):
+                self.assertEqual(mots(texte), attendu)
+
+    def test_emojis(self):
+        for texte, attendu in EMOJIS.items():
+            with self.subTest(texte):
+                self.assertEqual(emojis(texte), attendu)
+
+    def test_jeton_sans_trigramme(self):
+        t = traits("Karim, nooon 😡", "proche")
+        for x in ("m:<prenom>", "b:<prenom>_non", "t:etire", "e:colere"):
+            self.assertIn(x, t)
+        self.assertFalse([x for x in t if x.startswith("c:<pr")])
 
 
 class Traits(unittest.TestCase):

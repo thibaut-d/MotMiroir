@@ -17,7 +17,7 @@ EDGE = next((p for p in (
 ) if p.exists()), None) or (shutil.which("msedge") and Path(shutil.which("msedge")))
 
 
-def lancer_parite():
+def lancer_parite(version_js=None):
     """Lance parite.html dans Edge sans interface et lit la ligne PARITE du journal.
 
     Sous Windows, Edge sans interface n'écrit pas le DOM sur la sortie standard :
@@ -26,9 +26,14 @@ def lancer_parite():
     """
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
         d = Path(d)
-        for nom in ("modele.js", "modele-donnees.js", "parite.html"):
+        for nom in ("lexiques.js", "modele.js", "modele-donnees.js", "parite.html"):
             shutil.copy(APP / nom, d / nom)
         ecrire(APP / "modele-donnees.js", d / "parite-attendu.js")
+        if version_js is not None:
+            js = d / "modele.js"
+            texte = js.read_text(encoding="utf-8")
+            js.write_text(re.sub(r"PRETRAITEMENT_VERSION = \d+", f"PRETRAITEMENT_VERSION = {version_js}", texte),
+                          encoding="utf-8")
         profil = d / "profil"
         subprocess.run(
             [str(EDGE), "--headless", "--disable-gpu", "--no-first-run",
@@ -56,6 +61,14 @@ class PariteJS(unittest.TestCase):
         detail = journal[m.start():m.start() + 6000]
         self.assertEqual(m.group(1), "OK", detail)
         self.assertEqual(m.group(2), m.group(3))
+
+    def test_version_differente_signalee(self):
+        self.assertIn("PARITE ECHEC", lancer_parite(version_js=99))
+
+    def test_cas_du_pretraitement_couverts(self):
+        from entrainement.parite import PHRASES
+        from tests.test_pretraitement import CAS, EMOJIS
+        self.assertLessEqual(set(CAS) | set(EMOJIS), {t for t, _ in PHRASES})
 
 
 if __name__ == "__main__":

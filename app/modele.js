@@ -1,10 +1,10 @@
 // MotMiroir : inférence locale du modèle léger, sans dépendance ni réseau.
 // Reproduit exactement entrainement/pretraitement.py et entrainement/inference.py ;
-// app/parite.html le vérifie sur des phrases fictives.
+// app/parite.html le vérifie sur des phrases fictives. Charger lexiques.js avant.
 (function (global) {
   "use strict";
 
-  const PRETRAITEMENT_VERSION = 1;
+  const PRETRAITEMENT_VERSION = 2;
   const BLANCS = "\t\n\v\f\r \u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006" +
     "\u2007\u2008\u2009\u200a\u2028\u2029\u202f\u205f\u3000\ufeff";
   const CLASSE = "[\\t\\n\\v\\f\\r \\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000\\ufeff]";
@@ -14,11 +14,42 @@
     ["\u00ab", '"'], ["\u00bb", '"'], ["\u201c", '"'], ["\u201d", '"'],
     ["\u00a0", " "], ["\u202f", " "], ["\u2009", " "], ["\u2026", "..."],
   ];
-  const RE_MOT = /[a-z0-9]+'?/g;
   const RE_MAJ = /^[A-ZÀ-ÖØ-Þ]{2,}$/;
   const RE_LETTRES = /[A-Za-zÀ-ÖØ-öø-ÿ]+/g;
   const RE_ETIRE = /([a-vx-zß-öø-ÿ])\1\1/;
   const RE_LETTRE_OU_CHIFFRE = /[0-9A-Za-zÀ-ÖØ-öø-ÿ]/;
+  const RE_ETIREMENTS = /([a-vx-zß-öø-ÿ])\1\1+/g;
+  const RE_ETIREMENTS_MAJ = /([ABD-HJ-LN-UYZ])\1\1+/g;
+
+  // Lexiques en Map : « constructor » ou « toString » ne doivent rien trouver.
+  const LEX = global.MOTMIROIR_LEXIQUES;
+  const EMOJIS = new Map(Object.entries(LEX.emojis));
+  const EMOTICONES = new Map(Object.entries(LEX.emoticones));
+  const ARGOT = new Map(Object.entries(LEX.argot));
+  const PRENOMS = new Set(LEX.prenoms);
+  const RIRES = new Set(LEX.rires);
+  const MOIS = "janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre";
+  const NOMBRE = "(?:[0-9]{1,3}(?: [0-9]{3})+|[0-9]+)(?:[.,][0-9]+)?";
+
+  function emoticone(forme) {
+    const lettre = /[a-z]/, fin = forme[forme.length - 1];
+    const avant = lettre.test(forme[0]) ? "(?<![a-z0-9])" : "";
+    const apres = lettre.test(fin) || fin === "(" ? "(?![a-z0-9])" : fin === "/" ? "(?!/)" : "";
+    return avant + forme.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&") + apres;
+  }
+
+  const RE_JETON = new RegExp(
+    "(?<date>(?<![a-z0-9])(?:(?:0?[1-9]|[12][0-9]|3[01])/(?:0?[1-9]|1[0-2])(?:/(?:[0-9]{4}|[0-9]{2}))?" +
+    "|[0-9]{1,2}(?:er)? (?:" + MOIS + ")(?: [0-9]{4})?)(?![a-z0-9]))" +
+    "|(?<heure>(?<![a-z0-9])[0-9]{1,2}(?: ?h(?: ?[0-9]{2})?| heures?|:[0-9]{2})(?![a-z0-9]))" +
+    "|(?<somme>(?<![a-z0-9])" + NOMBRE + " ?(?:€|euros?|eur)(?![a-z0-9]))" +
+    "|(?<emoticone>" + Array.from(EMOTICONES.keys())
+      .sort((a, b) => b.length - a.length || (a < b ? -1 : 1)).map(emoticone).join("|") + ")" +
+    "|(?<emoji>[\\u2600-\\u27bf\\u{1f300}-\\u{1f3fa}\\u{1f400}-\\u{1faff}])" +
+    "|(?<nombre>(?<![a-z0-9])" + NOMBRE + "(?![a-z0-9]))" +
+    "|(?<mot>[a-z0-9]+'?)", "gu");
+  const JETONS = ["date", "heure", "somme", "nombre"];
+
   const MOTS_COURTS = new Set((
     "a ai as ca ce et il je la le les lui ma mais mal me mes moi mon ne ni non nous on ou oui pas " +
     "plus que qui rien sa se ses si son ta te tes toi ton tous tout tu un une va vais vas vous fin " +
@@ -64,8 +95,30 @@
     return texte.toLowerCase().normalize("NFD").replace(/\p{Mn}/gu, "");
   }
 
+  // Mots et classes d'émojis, dans l'ordre du texte.
+  function jetons(texte) {
+    const propre = nettoyer(texte).replace(RE_ETIREMENTS, "$1").replace(RE_ETIREMENTS_MAJ, "$1");
+    const suite = [], classes = [];
+    for (const m of plier(propre).matchAll(RE_JETON)) {
+      const g = m.groups, valeur = m[0];
+      const jeton = JETONS.find((n) => g[n] !== undefined);
+      if (g.emoticone !== undefined) classes.push("e:" + EMOTICONES.get(valeur));
+      else if (g.emoji !== undefined) classes.push("e:" + (EMOJIS.get(valeur) || "autre"));
+      else if (jeton) suite.push("<" + jeton + ">");
+      else if (RIRES.has(valeur)) classes.push("e:rire");
+      else if (ARGOT.has(valeur)) suite.push(...ARGOT.get(valeur));
+      else if (PRENOMS.has(valeur)) suite.push("<prenom>");
+      else suite.push(valeur);
+    }
+    return { suite, classes };
+  }
+
   function mots(texte) {
-    return plier(nettoyer(texte)).split("'").join("' ").match(RE_MOT) || [];
+    return jetons(texte).suite;
+  }
+
+  function emojis(texte) {
+    return jetons(texte).classes;
   }
 
   function crie(texte) {
@@ -82,11 +135,12 @@
 
   function traits(texte, registre) {
     const propre = nettoyer(texte);
-    const m = mots(propre);
-    const t = new Set(["r:" + registre]);
+    const { suite: m, classes } = jetons(propre);
+    const t = new Set(["r:" + registre, ...classes]);
     for (const x of m) t.add("m:" + x);
     for (let i = 0; i + 1 < m.length; i++) t.add("b:" + m[i] + "_" + m[i + 1]);
     for (let x of m) {
+      if (x.startsWith("<")) continue;
       x = x.replace(/'+$/, "");
       const bord = "<" + x + ">";
       for (let i = 0; i + 3 <= bord.length; i++) t.add("c:" + bord.slice(i, i + 3));
@@ -200,6 +254,6 @@
   }
 
   global.MotMiroir = {
-    PRETRAITEMENT_VERSION, nettoyer, mots, traits, decouper, probabilites, score, teinte, analyser,
+    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, traits, decouper, probabilites, score, teinte, analyser,
   };
 })(typeof window !== "undefined" ? window : globalThis);
