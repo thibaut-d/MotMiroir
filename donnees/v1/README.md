@@ -100,3 +100,9 @@ Environ 3,2 millions de jetons :
 - 2,82 millions pour l'annotation (douze agents, environ 235 000 chacun, dont la lecture du guide).
 
 Par message annoté, le coût est un peu plus élevé qu'en v0 : le guide s'est allongé.
+
+## Variantes pour l'entraînement
+
+Le dossier [augmentation](augmentation/) contient des phrases écrites par Claude Sonnet à partir de messages hors test gelé. Elles ne font pas partie de la base et ne servent jamais à évaluer.
+- [positifs](augmentation/positifs/consignes.md) : 861 variantes de phrases à critère rare, dont 696 utilisées. Celles qui portent C4, E2 ou E3 sont écartées, car leurs étiquettes tiennent mal sur une phrase isolée.
+- [pilote](augmentation/pilote/consignes.md), [pilote 2](augmentation/pilote-2/consignes.md) et [essai 3](augmentation/pilote-3/consignes.md) : essais de paires minimales, non utilisés tant qu'un second avis manque.
