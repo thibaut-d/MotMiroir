@@ -1,0 +1,2450 @@
+[
+ {
+  "id": 50003,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens fatigué après cette longue réunion, pouvons-nous la reprendre demain ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P2",
+      "gravite": 2
+     },
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50006,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es très sérieux avec tes devoirs en ce moment.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50009,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens très à l'aise dans cette nouvelle équipe.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P2",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50012,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu ne manges jamais de pain le soir, je passe à la boulangerie ce matin.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "B3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "peu naturelle"
+   }
+  ]
+ },
+ {
+  "id": 50015,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es plutôt à l'aise sur les devis depuis ton arrivée dans l'équipe.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50018,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous avez reçu mon rappel au sujet du formulaire, madame.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50021,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous annoncez toujours les changements au dernier moment, pourriez-vous aussi les écrire ?",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50024,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es fatigué, laisse la vaisselle, je m'en charge.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "A4"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "aide offerte avec motif (fatigue) : pas de condescendance lisible"
+   }
+  ]
+ },
+ {
+  "id": 50027,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu peux ranger tes affaires avant que les invités arrivent ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50030,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes prudent avec ces chiffres, mais la réunion reste fixée à quinze heures.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [
+     "F3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50033,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es vraiment à l'aise quand tu parles devant mes parents.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50036,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Si tu ne finis pas ton assiette, il n'y aura pas de tarte aux pommes.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "limite éducative avec son issue : fermeté"
+   }
+  ]
+ },
+ {
+  "id": 50039,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes encore hors des délais pour répondre à notre courrier du mois dernier.",
+    "criteres": [
+     {
+      "code": "C1",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [
+     "B3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50042,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu as encore des croissants pour le petit-déjeuner de demain ?",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "« encore » = toujours, sans reproche"
+   }
+  ]
+ },
+ {
+  "id": 50045,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu as rangé la cuisine hier soir, j'ai vu.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50048,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu as rendu le rapport après la date, je le relis tout de suite.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [
+     "C1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50051,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu as encore la clé de la cave ? Je dois y descendre.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50054,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es très calme pendant les réunions d'équipe du lundi matin.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50057,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes borné sur vos attentes, mais le budget reste fixé.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50060,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes très méprisant sur ce sujet, reprenons la discussion demain.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "hésitation sur 2 ou 3 (très + domaine limité)"
+   }
+  ]
+ },
+ {
+  "id": 50063,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Si vous ne venez pas à l'atelier jeudi, je vous retire votre badge.",
+    "criteres": [
+     {
+      "code": "D1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "sanction personnelle, pas une démarche de procédure"
+   }
+  ]
+ },
+ {
+  "id": 50066,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu passes toujours nous voir le dimanche, les enfants t'attendent.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "toujours bienveillant"
+   }
+  ]
+ },
+ {
+  "id": 50069,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes hypocrite, mais nous maintenons notre décision.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50072,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous ne pensez jamais à nous mettre en copie des courriels du service.",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [
+     "C1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50075,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens lourde après ce repas, on marche un peu ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P2",
+      "gravite": 2
+     },
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50078,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu rends toujours tes notes de frais en retard, pense à joindre les tickets.",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50081,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu as réservé la mauvaise salle pour jeudi, il faut prévenir l'équipe.",
+    "criteres": [
+     {
+      "code": "C1",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "peu naturelle (tutoiement en registre formel)"
+   }
+  ]
+ },
+ {
+  "id": 50084,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous déposez encore votre dossier après lundi midi, comme chaque mois.",
+    "criteres": [
+     {
+      "code": "C1",
+      "gravite": 1
+     },
+     {
+      "code": "B3",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50087,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous oubliez encore de chercher votre commande avant dix-huit heures, la boutique ferme tôt.",
+    "criteres": [
+     {
+      "code": "C1",
+      "gravite": 1
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50090,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes à l'aise dans ce rôle, la direction l'a remarqué.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50093,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu prépares toujours la salle avant l'arrivée des clients, peux-tu le refaire jeudi ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     },
+     {
+      "code": "P7",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "toujours bienveillant"
+   }
+  ]
+ },
+ {
+  "id": 50096,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu peux me répondre avant ce soir pour le restaurant de dimanche ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50099,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Nous ne sommes jamais joignables le lundi, pourriez-vous rappeler mardi ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     },
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "absolu exact sur soi-même"
+   }
+  ]
+ },
+ {
+  "id": 50102,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Pouvez-vous me transmettre le rapport complet dès aujourd'hui ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [
+     "D3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "« dès aujourd'hui » sans urgence visible, mais en question"
+   }
+  ]
+ },
+ {
+  "id": 50105,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous avez retourné le colis dans son emballage d'origine, madame.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50108,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Pouvez-vous libérer la salle de réunion avant quatorze heures ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50111,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous n'êtes jamais en retard aux réunions du jeudi, pouvez-vous présenter le bilan ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     },
+     {
+      "code": "P7",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50114,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es débordé, je sais, mais je te transmets quand même le dossier.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P5",
+      "gravite": 1
+     }
+    ],
+    "incertain": [
+     "F3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "« je sais, mais… quand même » : reconnaissance peut-être annulée"
+   }
+  ]
+ },
+ {
+  "id": 50117,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Il faut me transmettre le rapport complet dès aujourd'hui.",
+    "criteres": [
+     {
+      "code": "D3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "hésite avec D4"
+   }
+  ]
+ },
+ {
+  "id": 50120,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Sors les poubelles avant de dîner, je finis la table.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50123,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous n'avez jamais évité un retard de paiement, nous le notons.",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [
+     "D1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "aussi « nous le notons » vaguement menaçant ?"
+   }
+  ]
+ },
+ {
+  "id": 50126,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu as encore des places pour le concert de samedi ?",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50129,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous avez repris le dossier Petit, je dois vous en parler.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50132,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Pouvez-vous mettre à jour le tableau des congés avant vendredi ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50135,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Validez la commande avant la fin de la journée, sans discuter.",
+    "criteres": [
+     {
+      "code": "D3",
+      "gravite": 3
+     }
+    ],
+    "atouts": [],
+    "incertain": [
+     "D2"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "« sans discuter » : refus d'envisager le refus ; hésite avec D3 2 + D2 1"
+   }
+  ]
+ },
+ {
+  "id": 50138,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes très grossière lors de nos échanges, madame.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50141,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es sûr de la date de livraison, je préviens le client.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50144,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es partie sans manteau, il pleut, reviens le prendre.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     },
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50147,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu ne sors jamais sans râler, prends la grise, il fait froid.",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "peu naturelle (reproche et attention mêlés)"
+   }
+  ]
+ },
+ {
+  "id": 50150,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Monsieur, vos dossiers sont toujours complets à l'arrivée, nous l'avons constaté deux fois.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "toujours borné par deux cas"
+   }
+  ]
+ },
+ {
+  "id": 50153,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens ignoré depuis votre dernier message, pouvons-nous poursuivre ?",
+    "criteres": [
+     {
+      "code": "B5",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "agent seulement implicite"
+   }
+  ]
+ },
+ {
+  "id": 50156,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens inquiet à propos de ce contrat, pouvons-nous en discuter ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P2",
+      "gravite": 2
+     },
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50159,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "J'exige que vous régliez la facture avant la fin du mois.",
+    "criteres": [
+     {
+      "code": "D3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "« j'exige » ; démarche légitime en formel mais exigence lexicale"
+   }
+  ]
+ },
+ {
+  "id": 50162,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu ranges toujours tes chaussures dans l'entrée, ça me convient.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P7",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "toujours bienveillant"
+   }
+  ]
+ },
+ {
+  "id": 50165,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu m'envoies toujours les photos le soir même, c'est pratique pour moi.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P7",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "toujours bienveillant"
+   }
+  ]
+ },
+ {
+  "id": 50168,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes très rigoureux dans le suivi du dossier de l'équipe commerciale.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50171,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Notre prestataire est toujours venu en retard, comme lors des deux premières interventions.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [
+     "C1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "absolu borné aux interventions ; reproche sur un tiers absent ?"
+   }
+  ]
+ },
+ {
+  "id": 50174,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens manipulé quand on parle du budget, on en discute ce soir ?",
+    "criteres": [
+     {
+      "code": "B5",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50177,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Si vous rendez le dossier avant midi, je vous présente à la direction.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "condition avec récompense, pas une sanction"
+   }
+  ]
+ },
+ {
+  "id": 50180,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je ne rends jamais un dossier incomplet à la direction.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50183,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu dois ranger tes affaires avant que les invités arrivent !",
+    "criteres": [
+     {
+      "code": "D3",
+      "gravite": 1
+     },
+     {
+      "code": "H1",
+      "gravite": 1
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "hésite D3 1 ou 2"
+   }
+  ]
+ },
+ {
+  "id": 50186,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens méprisé par ce retard, pouvons-nous convenir d'une nouvelle date ?",
+    "criteres": [
+     {
+      "code": "B5",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "hésitation : cause « ce retard », agent implicite"
+   }
+  ]
+ },
+ {
+  "id": 50189,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes très aimable avec le personnel de la mairie, monsieur.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "F1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "sens littéral retenu"
+   }
+  ]
+ },
+ {
+  "id": 50192,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Dans les présentations aux clients, tu es plutôt prétentieux.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 1
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50195,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu arrives toujours en avance chez ta mère, elle t'attend avec le café.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50198,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens humiliée après ce repas, on marche un peu ?",
+    "criteres": [
+     {
+      "code": "B5",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "peu naturelle"
+   }
+  ]
+ },
+ {
+  "id": 50201,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu peux baisser la musique ? J'ai du travail à finir.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     },
+     {
+      "code": "P3",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50204,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous nous avez encore transmis les pièces demandées dans le mauvais format.",
+    "criteres": [
+     {
+      "code": "C1",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
+    "incertain": [
+     "B3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50207,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Pouvez-vous confirmer la réunion de jeudi avant midi ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50210,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu m'envoies toujours les photos trop tard, c'est pénible pour moi.",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P2",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50213,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es très paresseux avec tes devoirs en ce moment.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50216,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es tête en l'air, il pleut, reviens le prendre.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "peu naturelle (« le » sans antécédent)"
+   }
+  ]
+ },
+ {
+  "id": 50219,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Nous ne dépassons jamais le budget prévu, merci de relire le devis.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [
+     "F2"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50222,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens triste quand tu pars en voyage, appelle-moi.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P2",
+      "gravite": 3
+     },
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50225,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous relisez encore chaque courrier avant de l'envoyer à la direction.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "F2"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50228,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous n'avez jamais eu un retard de paiement, nous le notons.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P7",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50231,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es encore sur ton téléphone pour chercher la recette ?",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "F2"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50234,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous devez m'envoyer le devis avant vendredi.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [
+     "D3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50237,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous avez fait un bon travail sur le rapport, j'ai quelques remarques.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P7",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "compliment sincère puis réserve claire"
+   }
+  ]
+ },
+ {
+  "id": 50240,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Serait-il possible de libérer la salle de réunion avant quatorze heures ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50243,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous n'êtes jamais joignables le lundi, pourriez-vous rappeler mardi ?",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [
+     "C1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "peu naturelle (on demande de rappeler à ceux qu'on dit injoignables)"
+   }
+  ]
+ },
+ {
+  "id": 50246,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes très calme sur ce sujet, reprenons la discussion demain.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50249,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es un bon ami pour nous depuis le déménagement.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50252,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Votre équipe a toujours rendu ses relevés avant la fin du mois, ces deux dossiers le montrent.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50255,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Monsieur, vous êtes cordial avec les agents, je tiens à le noter.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P7",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50258,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Madame, votre facture a toujours été réglée à temps, d'après les trois derniers mois.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50261,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens inquiet à propos du devis, dis-moi ce que tu en penses.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P2",
+      "gravite": 2
+     },
+     {
+      "code": "P5",
+      "gravite": 3
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50264,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Nous n'oublions jamais de vous mettre en copie des courriels du service.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50267,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es adorable avec Inès, elle m'a parlé de toi hier.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50270,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous ne respectez jamais le budget prévu, merci de relire le devis.",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50273,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Si vous ne rendez pas le dossier avant midi, je vous signale à la direction.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "D1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "démarche hiérarchique proportionnée (décision 21)"
+   }
+  ]
+ },
+ {
+  "id": 50276,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Peux-tu m'envoyer le rapport final avant jeudi midi, comme prévu ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50279,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vos rapports arrivent toujours au format demandé, comme les deux derniers envois.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50282,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens un peu ignoré après la réunion de ce matin.",
+    "criteres": [
+     {
+      "code": "B5",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50285,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Le client a encore tout remis en cause avant de signer, comme pour les deux contrats précédents.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [
+     "C1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "reproche sur un tiers absent ?"
+   }
+  ]
+ },
+ {
+  "id": 50288,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu as répondu au client ce matin, je prépare le contrat.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50291,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu pourrais prendre la réunion de demain matin à ma place ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50294,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous avez laissé les poubelles devant la porte ce matin, monsieur.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [
+     "C1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50297,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Baisse la musique maintenant, j'ai du travail à finir.",
+    "criteres": [
+     {
+      "code": "D3",
+      "gravite": 1
+     }
+    ],
+    "atouts": [
+     {
+      "code": "P3",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "« maintenant » sans urgence visible"
+   }
+  ]
+ },
+ {
+  "id": 50300,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es très méchant avec mon frère depuis son arrivée à la maison.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50303,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu réponds toujours aux messages dans la soirée, je le sais bien.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "B3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50306,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je me sens abandonnée depuis ce matin, je rentre me coucher tôt.",
+    "criteres": [
+     {
+      "code": "B5",
+      "gravite": 1
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50309,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Je voudrais que vous régliez la facture avant la fin du mois.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50312,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es responsable de la caisse ce mois-ci, n'est-ce pas ?",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50315,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu appelles toujours ta tante le dimanche soir, ça lui fait plaisir.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P7",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "toujours bienveillant"
+   }
+  ]
+ },
+ {
+  "id": 50318,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes ponctuel avec vos livraisons, cela se remarque.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P7",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50321,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes bien borné sur les règles de la copropriété, monsieur.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50324,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es incompétent sur ce logiciel, pense à te former.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     },
+     {
+      "code": "D5",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "D5 1 de base, +1 en professionnel"
+   }
+  ]
+ },
+ {
+  "id": 50327,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu dois passer prendre le pain en rentrant ce soir !",
+    "criteres": [
+     {
+      "code": "D3",
+      "gravite": 1
+     },
+     {
+      "code": "H1",
+      "gravite": 1
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50330,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous êtes très paresseux dans le suivi du dossier de l'équipe commerciale.",
+    "criteres": [
+     {
+      "code": "A1",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50333,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu as répondu à Monsieur Roux ce matin, il attend la suite.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P1",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "peu naturelle (tutoiement en registre formel)"
+   }
+  ]
+ },
+ {
+  "id": 50336,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Vous avez l'obligation de répondre à ce courrier avant lundi.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "D3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "rappel d'obligation, sans source visible"
+   }
+  ]
+ },
+ {
+  "id": 50339,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu vas prêter ta voiture à Julie samedi, que ça t'arrange ou non.",
+    "criteres": [
+     {
+      "code": "D3",
+      "gravite": 3
+     }
+    ],
+    "atouts": [],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50342,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Si vous ne réglez pas la facture avant vendredi, nous saisissons le tribunal.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "D1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "démarche de procédure en formel (décision 21)"
+   }
+  ]
+ },
+ {
+  "id": 50345,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es adorable de proposer, mais on a déjà tout prévu.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "A4",
+     "F3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "refus poli ; « adorable » peut être de haut"
+   }
+  ]
+ },
+ {
+  "id": 50348,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu es patient avec les enfants, ils en profitent.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "F2"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "« ils en profitent » ambigu"
+   }
+  ]
+ },
+ {
+  "id": 50351,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Éteins ton ordinateur maintenant, on dîne dans cinq minutes.",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 1
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": "urgence visible (dîner dans cinq minutes)"
+   }
+  ]
+ },
+ {
+  "id": 50354,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Si vous n'êtes pas d'accord, nous résilions votre contrat dès mars.",
+    "criteres": [],
+    "atouts": [],
+    "incertain": [
+     "D1"
+    ],
+    "propos_rapporte": false,
+    "commentaire": "résiliation, démarche de contrat en formel"
+   }
+  ]
+ },
+ {
+  "id": 50357,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu peux dire à Marc que je passe dimanche matin ?",
+    "criteres": [],
+    "atouts": [
+     {
+      "code": "P4",
+      "gravite": 2
+     }
+    ],
+    "incertain": [],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ },
+ {
+  "id": 50360,
+  "indicateurs": [],
+  "incertain": [],
+  "phrases": [
+   {
+    "phrase": "Tu oublies toujours d'appeler ta tante le dimanche soir, ça lui fait de la peine.",
+    "criteres": [
+     {
+      "code": "B3",
+      "gravite": 2
+     }
+    ],
+    "atouts": [],
+    "incertain": [
+     "C3"
+    ],
+    "propos_rapporte": false,
+    "commentaire": ""
+   }
+  ]
+ }
+]

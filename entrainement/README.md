@@ -64,6 +64,30 @@ L'objectif est la moyenne du F1 rouge et du F1 macro des familles. Les critères
 
 **Limites des variantes LLM.** Leurs étiquettes sont héritées de la phrase d'origine et bruitées : sur 84 variantes annotées à l'aveugle, le critère visé est retrouvé 65 fois et l'ensemble exact des critères 43 fois. Un seul annotateur, Claude Sonnet, a fait ce contrôle. Base et variantes sont des textes fictifs écrits par LLM.
 
+## Les paires minimales réduisent-elles les fausses alertes ?
+
+22 décembre 2026. 205 paires écrites par LLM à partir d'une phrase anodine (« Tu m'envoies toujours les plans avant le chantier… » / « … après le chantier… »), annotées à l'aveugle par Claude Sonnet, dont [139 retenues](../donnees/v1/augmentation/paires/consignes.md). Même protocole, règle écrite avant la production des paires.
+
+| Écart avec le modèle en place (N + LLM) | Moyenne et intervalle à 90 % |
+|---|---|
+| Fausses alertes (règle : intervalle entièrement négatif) | −0,7 point [−3,2 ; +1,8] |
+| Objectif | +0,003 [−0,006 ; +0,013] |
+| F1 des critères rares | +0,022 [−0,003 ; +0,048] |
+
+**Les paires ne sont pas retenues.** Tout va dans le bon sens, mais rien n'est démontré. Le modèle livré ne change pas et le test gelé n'a pas été remesuré.
+
+**D'où viennent les fausses alertes ?** Analyse exploratoire sur une répétition de la validation croisée (524 phrases de messages sans problème, 68 colorées à tort) :
+- les mots piégeux n'en expliquent qu'une petite partie : D1 apparaît 8 fois, souvent sur un simple « si », B3 5 fois ;
+- **31 des 68 fausses alertes viennent d'un critère ou d'une famille qui se déclenche seul, alors que la tête « rouge » dit non**.
+
+| Règle d'affichage | Précision | Rappel | F1 rouge | Fausses alertes |
+|---|---|---|---|---|
+| Actuelle : tête rouge ou un critère | 0,67 | 0,81 | 0,730 | 13,0 % |
+| Tête rouge seule, seuil 0,5 | 0,71 | 0,73 | 0,724 | 7,1 % |
+| Tête rouge seule, seuil 0,6 | 0,74 | 0,66 | 0,698 | 4,8 % |
+
+Exiger la confirmation de la tête rouge diviserait presque par deux les fausses alertes, au prix d'environ 7 points de rappel.
+
 ## Résultats sur le test gelé
 
 Mesuré une seule fois, après avoir figé le modèle : 60 messages, 239 phrases.
@@ -128,12 +152,12 @@ La validation croisée reprend les plis déjà mesurés : supprimer son fichier 
 
 ## Ce qui manque
 
-- **Des phrases neutres avec les mots piégeux** (« toujours », « encore », « tu es »), des demandes simples, des propos rapportés. Un essai de [25 paires minimales](../donnees/v1/augmentation/pilote-3/consignes.md) est concluant selon un seul annotateur. Un second avis est nécessaire avant de les utiliser.
+- **Des phrases neutres ordinaires et variées** : beaucoup de fausses alertes portent sur des phrases banales, sans mot piégeux. Il manque aussi des propos rapportés.
 - **Des émojis.** La base n'en contient que 14 hors test. Les classes colère, tristesse, rire et affection n'ont donc aucun poids : 😡 ne change rien à l'analyse.
 - **De vrais messages**, ou des relectures humaines.
 
 ## Prochaines étapes
 
-1. **Réduire les fausses alertes** : paires minimales après un second avis, trait ou règle pour les propos rapportés, critère affiché seulement si la tête rouge le confirme.
+1. **Réduire les fausses alertes** : critère affiché seulement si la tête rouge le confirme, puis trait ou règle pour les propos rapportés.
 2. **Régler l'apprentissage** par la même validation croisée : seuils, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
 3. **Préparer la démo locale** : Web Worker, conseils, navigation au clavier, mesures sur téléphone.

@@ -516,11 +516,12 @@ def main(action, base, dossier, positifs=None):
         cle, notes = charger("cle.json"), []
         for k in range(1, LOTS_PAIRES + 1):
             notes += charger(f"annotations-sonnet-{k}.json")
-        # L'essai 3, produit et annoté de la même façon.
+        # L'essai 3, produit et annoté de la même façon. Trié à part : ses phrases
+        # portent les mêmes numéros.
         essai = d.parent / "pilote-3"
-        cle += json.loads((essai / "cle.json").read_text(encoding="utf-8"))
-        notes += json.loads((essai / "annotations-sonnet.json").read_text(encoding="utf-8"))
-        lignes = retenir(base, cle, notes)
+        lignes = (retenir(base, *(json.loads((essai / n).read_text(encoding="utf-8"))
+                                  for n in ("cle.json", "annotations-sonnet.json")))
+                  + retenir(base, cle, notes))
         _jsonl(d / "paires.jsonl", lignes)
         print(len(lignes) // 2, "paires ;", sum(not l["rejets"] for l in lignes) // 2, "retenues ;",
               Counter(m for l in lignes[::2] for m in l["rejets"]))
