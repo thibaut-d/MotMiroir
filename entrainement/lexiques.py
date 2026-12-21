@@ -3,7 +3,8 @@
 Usage : python -m entrainement.lexiques   (réécrit app/lexiques.js)
 
 Les prénoms viennent du fichier des prénoms de l'INSEE (Licence Ouverte) : les 1 000
-plus donnés depuis 1940, moins ceux qui sont aussi des mots courants. Le reste est
+plus donnés depuis 1940, moins ceux qui sont aussi des mots courants une fois
+les accents retirés (« marié » et « Marie » se confondent). Le reste est
 écrit pour le projet. Toutes les formes sont en minuscules et sans accents.
 """
 import json

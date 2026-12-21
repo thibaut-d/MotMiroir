@@ -18,8 +18,9 @@
   const RE_LETTRES = /[A-Za-zÀ-ÖØ-öø-ÿ]+/g;
   const RE_ETIRE = /([a-vx-zß-öø-ÿ])\1\1/;
   const RE_LETTRE_OU_CHIFFRE = /[0-9A-Za-zÀ-ÖØ-öø-ÿ]/;
-  const RE_ETIREMENTS = /([a-vx-zß-öø-ÿ])\1\1+/g;
-  const RE_ETIREMENTS_MAJ = /([ABD-HJ-LN-UYZ])\1\1+/g;
+  const RE_REPETEES = /([^wW])\1\1+/g;
+  const RE_ROMAIN = /^m{0,3}(?:cm|cd|d?c{0,3})(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})$/i;
+  const RE_GENRE = /\u200d[\u2640\u2642]/g;
 
   // Lexiques en Map : « constructor » ou « toString » ne doivent rien trouver.
   const LEX = global.MOTMIROIR_LEXIQUES;
@@ -32,14 +33,15 @@
   const NOMBRE = "(?:[0-9]{1,3}(?: [0-9]{3})+|[0-9]+)(?:[.,][0-9]+)?";
 
   function emoticone(forme) {
-    const lettre = /[a-z]/, fin = forme[forme.length - 1];
+    const lettre = /[a-z]/, isole = /[a-z0-9(]/, fin = forme[forme.length - 1];
     const avant = lettre.test(forme[0]) ? "(?<![a-z0-9])" : "";
-    const apres = lettre.test(fin) || fin === "(" ? "(?![a-z0-9])" : fin === "/" ? "(?!/)" : "";
+    const apres = isole.test(fin) ? "(?![a-z0-9])" : fin === "/" ? "(?!/)" : "";
     return avant + forme.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&") + apres;
   }
 
   const RE_JETON = new RegExp(
-    "(?<date>(?<![a-z0-9])(?:(?:0?[1-9]|[12][0-9]|3[01])/(?:0?[1-9]|1[0-2])(?:/(?:[0-9]{4}|[0-9]{2}))?" +
+    "(?<date>(?<![a-z0-9])(?:(?:0?[1-9]|[12][0-9]|3[01])/(?:0?[1-9]|1[0-2])/(?:[0-9]{4}|[0-9]{2})" +
+    "|(?!10/10)(?:0?[1-9]|[12][0-9]|3[01])/(?:0[1-9]|1[0-2])" +
     "|[0-9]{1,2}(?:er)? (?:" + MOIS + ")(?: [0-9]{4})?)(?![a-z0-9]))" +
     "|(?<heure>(?<![a-z0-9])[0-9]{1,2}(?: ?h(?: ?[0-9]{2})?| heures?|:[0-9]{2})(?![a-z0-9]))" +
     "|(?<somme>(?<![a-z0-9])" + NOMBRE + " ?(?:€|euros?|eur)(?![a-z0-9]))" +
@@ -95,11 +97,16 @@
     return texte.toLowerCase().normalize("NFD").replace(/\p{Mn}/gu, "");
   }
 
+  function etire(texte) {
+    return (texte.match(RE_LETTRES) || []).some((m) => RE_ETIRE.test(m) && !RE_ROMAIN.test(m));
+  }
+
   // Mots et classes d'émojis, dans l'ordre du texte.
   function jetons(texte) {
-    const propre = nettoyer(texte).replace(RE_ETIREMENTS, "$1").replace(RE_ETIREMENTS_MAJ, "$1");
+    const propre = nettoyer(texte)
+      .replace(RE_LETTRES, (m) => (RE_ROMAIN.test(m) ? m : m.replace(RE_REPETEES, "$1")));
     const suite = [], classes = [];
-    for (const m of plier(propre).matchAll(RE_JETON)) {
+    for (const m of plier(propre).replace(RE_GENRE, "").matchAll(RE_JETON)) {
       const g = m.groups, valeur = m[0];
       const jeton = JETONS.find((n) => g[n] !== undefined);
       if (g.emoticone !== undefined) classes.push("e:" + EMOTICONES.get(valeur));
@@ -151,7 +158,7 @@
     if (propre.includes("?")) t.add("t:?");
     if (propre.includes("...")) t.add("t:...");
     if (propre.includes("?!") || propre.includes("!?")) t.add("t:?!");
-    if (RE_ETIRE.test(propre)) t.add("t:etire");
+    if (etire(propre)) t.add("t:etire");
     if (propre.includes('"')) t.add("t:guil");
     return Array.from(t).sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
   }

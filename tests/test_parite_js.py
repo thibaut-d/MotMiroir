@@ -17,7 +17,7 @@ EDGE = next((p for p in (
 ) if p.exists()), None) or (shutil.which("msedge") and Path(shutil.which("msedge")))
 
 
-def lancer_parite(version_js=None):
+def lancer_parite(version_js=None, version_modele=None):
     """Lance parite.html dans Edge sans interface et lit la ligne PARITE du journal.
 
     Sous Windows, Edge sans interface n'écrit pas le DOM sur la sortie standard :
@@ -34,6 +34,10 @@ def lancer_parite(version_js=None):
             texte = js.read_text(encoding="utf-8")
             js.write_text(re.sub(r"PRETRAITEMENT_VERSION = \d+", f"PRETRAITEMENT_VERSION = {version_js}", texte),
                           encoding="utf-8")
+        if version_modele is not None:
+            js = d / "modele-donnees.js"
+            texte = js.read_text(encoding="utf-8")
+            js.write_text(re.sub(r'"pretraitement":\d+', f'"pretraitement":{version_modele}', texte), encoding="utf-8")
         profil = d / "profil"
         subprocess.run(
             [str(EDGE), "--headless", "--disable-gpu", "--no-first-run",
@@ -64,6 +68,9 @@ class PariteJS(unittest.TestCase):
 
     def test_version_differente_signalee(self):
         self.assertIn("PARITE ECHEC", lancer_parite(version_js=99))
+
+    def test_modele_d_une_autre_version_signale(self):
+        self.assertIn("PARITE ECHEC", lancer_parite(version_modele=1))
 
     def test_cas_du_pretraitement_couverts(self):
         from entrainement.parite import PHRASES

@@ -77,6 +77,11 @@
 (function () {
   "use strict";
   const M = window.MOTMIROIR_MODELE, MM = window.MotMiroir;
+  if (M.pretraitement !== MM.PRETRAITEMENT_VERSION) {
+    document.getElementById("pied").textContent =
+      "Le modèle et le code ne sont pas de la même version : l'analyse est désactivée. Rechargez la page.";
+    return;
+  }
   const saisie = document.getElementById("saisie"), registre = document.getElementById("registre");
   const rendu = document.getElementById("rendu"), carte = document.getElementById("carte");
   document.getElementById("pied").textContent =

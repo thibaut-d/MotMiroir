@@ -30,12 +30,21 @@ CAS = {
     "une rose sur la pierre": ["une", "rose", "sur", "la", "pierre"],
     "c bien": ["c", "bien"],
     "https://site.fr": ["https", "site", "fr"],
+    "Il s'est marié hier": ["il", "s'", "est", "marie", "hier"],
+    "Tu te maries, ma clémentine": ["tu", "te", "maries", "ma", "clementine"],
+    "louis xiii, chapitre iii": ["<prenom>", "xiii", "chapitre", "iii"],
+    "OUIIII MERCIII": ["oui", "merci"],
+    "JAMAIIIS, TRÈÈÈS": ["jamais", "tres"],
+    "24/7 et 1/2 heure": ["<nombre>", "<nombre>", "et", "<nombre>", "<heure>"],
+    "10/10 !": ["<nombre>", "<nombre>"],
+    "le 5/3/2026": ["le", "<date>"],
     "un partage 50/50": ["un", "partage", "<nombre>", "<nombre>"],
     "L’autre m'a dit : ÉCOUTE": ["l'", "autre", "m'", "a", "dit", "ecoute"],
 }
 EMOJIS = {
     "Super 😡": ["e:colere"], "ok :-)": ["e:sourire"], ":'(": ["e:tristesse"], "mdr": ["e:rire"],
     "xD": ["e:rire"], "🙄": ["e:agacement"], "❤️": ["e:affection"], "👍🏽": ["e:autre"],
+    "🤷‍♀️ 🤦🏽‍♂️": ["e:agacement", "e:agacement"], "je t'aime <3": ["e:affection"], "<30 degrés": [],
     "bof :/": ["e:agacement"], "taxd": [], "https://site.fr": [],
 }
 
@@ -50,6 +59,10 @@ class Version2(unittest.TestCase):
         for texte, attendu in EMOJIS.items():
             with self.subTest(texte):
                 self.assertEqual(emojis(texte), attendu)
+
+    def test_chiffre_romain_n_est_pas_un_etirement(self):
+        self.assertNotIn("t:etire", traits("Tu n'as pas lu le chapitre iii", "proche"))
+        self.assertIn("t:etire", traits("ouiiii", "proche"))
 
     def test_jeton_sans_trigramme(self):
         t = traits("Karim, nooon 😡", "proche")

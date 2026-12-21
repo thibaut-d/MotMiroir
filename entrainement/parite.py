@@ -58,6 +58,9 @@ PHRASES = [
     "stp", "Karim arrive à 17h30", "à 17 h, 8 heures ou 10:30", "3 heureux", "le 3 mars ou le 12/03",
     "20 € et 1 000 euros", "une rose sur la pierre", "c bien", "https://site.fr", "un partage 50/50",
     "L’autre m'a dit : ÉCOUTE", "Super 😡", "ok :-)", ":'(", "mdr", "xD", "🙄", "❤️", "👍🏽", "bof :/",
+    "Il s'est marié hier", "Tu te maries, ma clémentine", "louis xiii, chapitre iii", "OUIIII MERCIII",
+    "JAMAIIIS, TRÈÈÈS", "24/7 et 1/2 heure", "10/10 !", "le 5/3/2026", "🤷‍♀️ 🤦🏽‍♂️", "je t'aime <3",
+    "<30 degrés", "Tu n'as pas lu le chapitre iii", "ouiiii", "wwww mmm XXX",
     "taxd", "👨‍👩‍👧 dimanche", "Rose arrive à 3 h", "ALLEEEZ !!!",
     "Rdv le 1er mars 2026 à 9 h, 15,50 €", "constructor et __proto__, toString",
 )]

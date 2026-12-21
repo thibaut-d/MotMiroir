@@ -16,7 +16,8 @@ class Lexiques(unittest.TestCase):
         prenoms = set(LEXIQUES["prenoms"])
         self.assertGreater(len(prenoms), 800)
         self.assertFalse(prenoms & (set(LEXIQUES["argot"]) | set(LEXIQUES["rires"])))
-        self.assertFalse(prenoms & {"rose", "pierre", "claire", "marine", "victoire", "noel", "manuel", "aime"})
+        self.assertFalse(prenoms & {"rose", "pierre", "claire", "marine", "victoire", "noel", "manuel", "aime",
+                                    "marie", "clementine", "clement", "jean", "madeleine", "charlotte", "pascale"})
         self.assertLessEqual({"tjrs", "tjs", "jms", "pk", "pq", "bcp", "stp", "svp", "tkt", "jsp", "slt",
                               "dsl", "cad", "qqn", "qqch", "rdv"}, set(LEXIQUES["argot"]))
 

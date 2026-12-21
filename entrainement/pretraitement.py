@@ -27,24 +27,28 @@ _LETTRES = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ]+")
 # Lettres étirées (« nooon ») : minuscules seulement, pour écarter les chiffres
 # romains (XIII) ; le w est exclu pour les adresses (www).
 ETIRE = re.compile(r"([a-vx-zß-öø-ÿ])\1\1")
-# Réduction des étirements : en capitales, les lettres des chiffres romains et le W
-# sont exclus (XIII, WWW).
-_ETIREMENTS = re.compile(ETIRE.pattern + r"+")
-_ETIREMENTS_MAJ = re.compile(r"([ABD-HJ-LN-UYZ])\1\1+")
+# Dans un mot, trois lettres identiques ou plus sont réduites à une seule, sauf le w
+# (www) et les nombres romains (XIII, iii).
+_REPETEES = re.compile(r"([^wW])\1\1+")
+_ROMAIN = re.compile(r"m{0,3}(?:cm|cd|d?c{0,3})(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})", re.I | re.A)
+_GENRE = re.compile("\u200d[\u2640\u2642]")
 _MOIS = "janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre"
 _NOMBRE = "(?:[0-9]{1,3}(?: [0-9]{3})+|[0-9]+)(?:[.,][0-9]+)?"
 
 
 def _emoticone(forme):
-    """Une forme qui commence ou finit par une lettre, ou finit par « ( », est isolée."""
+    """Une forme qui commence par une lettre, ou finit par une lettre, un chiffre ou
+    « ( », est isolée."""
     avant = "(?<![a-z0-9])" if forme[0].isalpha() else ""
-    apres = "(?![a-z0-9])" if forme[-1].isalpha() or forme[-1] == "(" else "(?!/)" if forme[-1] == "/" else ""
+    apres = "(?![a-z0-9])" if forme[-1].isalnum() or forme[-1] == "(" else "(?!/)" if forme[-1] == "/" else ""
     return avant + re.escape(forme) + apres
 
 
 # Balayage de gauche à droite du texte plié ; l'ordre des branches compte.
 _JETON = re.compile(
-    r"(?P<date>(?<![a-z0-9])(?:(?:0?[1-9]|[12][0-9]|3[01])/(?:0?[1-9]|1[0-2])(?:/(?:[0-9]{4}|[0-9]{2}))?"
+    r"(?P<date>(?<![a-z0-9])(?:(?:0?[1-9]|[12][0-9]|3[01])/(?:0?[1-9]|1[0-2])/(?:[0-9]{4}|[0-9]{2})"
+    # Sans année, le mois a deux chiffres : « 24/7 », « 1/2 » et « 10/10 » ne sont pas des dates.
+    r"|(?!10/10)(?:0?[1-9]|[12][0-9]|3[01])/(?:0[1-9]|1[0-2])"
     rf"|[0-9]{{1,2}}(?:er)? (?:{_MOIS})(?: [0-9]{{4}})?)(?![a-z0-9]))"
     r"|(?P<heure>(?<![a-z0-9])[0-9]{1,2}(?: ?h(?: ?[0-9]{2})?| heures?|:[0-9]{2})(?![a-z0-9]))"
     rf"|(?P<somme>(?<![a-z0-9]){_NOMBRE} ?(?:€|euros?|eur)(?![a-z0-9]))"
@@ -75,11 +79,20 @@ def _plier(texte):
     return "".join(c for c in decompose if unicodedata.category(c) != "Mn")
 
 
+def _reduire(m):
+    mot = m.group()
+    return mot if _ROMAIN.fullmatch(mot) else _REPETEES.sub(r"\1", mot)
+
+
+def _etire(texte):
+    return any(ETIRE.search(m) and not _ROMAIN.fullmatch(m) for m in _LETTRES.findall(texte))
+
+
 def _jetons(texte):
     """(mots, classes d'émojis) dans l'ordre du texte."""
-    propre = _ETIREMENTS_MAJ.sub(r"\1", _ETIREMENTS.sub(r"\1", nettoyer(texte)))
+    propre = _LETTRES.sub(_reduire, nettoyer(texte))
     suite, classes = [], []
-    for m in _JETON.finditer(_plier(propre)):
+    for m in _JETON.finditer(_GENRE.sub("", _plier(propre))):
         genre, valeur = m.lastgroup, m.group()
         if genre == "emoticone":
             classes.append("e:" + LEXIQUES["emoticones"][valeur])
@@ -143,7 +156,7 @@ def traits(texte, registre):
         t.add("t:...")
     if "?!" in propre or "!?" in propre:
         t.add("t:?!")
-    if ETIRE.search(propre):
+    if _etire(propre):
         t.add("t:etire")
     if '"' in propre:
         t.add("t:guil")

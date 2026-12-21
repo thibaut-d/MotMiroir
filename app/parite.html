@@ -18,7 +18,7 @@
   const egal = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   const proche = (a, b) => Math.abs(a - b) <= 1e-9;
   let n = 1;
-  if (MM.PRETRAITEMENT_VERSION !== P.version || M.pretraitement > P.version) {
+  if (MM.PRETRAITEMENT_VERSION !== P.version || M.pretraitement !== P.version) {
     ecarts.push({ version_js: MM.PRETRAITEMENT_VERSION, version_py: P.version, modele: M.pretraitement });
   }
   for (const c of P.phrases) {
