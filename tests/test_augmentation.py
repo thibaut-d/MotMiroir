@@ -1,13 +1,14 @@
 import random
+import re
 import unittest
 
-from entrainement.augmentation import augmenter
+from entrainement.augmentation import PROTEGES, SYNONYMES, augmenter, variantes_regles
 from entrainement.donnees import cibles
-from entrainement.pretraitement import traits
+from entrainement.pretraitement import mots, traits
 
 
 def _ex(texte, criteres, split="entrainement"):
-    return {"texte": texte, "registre": "proche", "split": split, "message": 1,
+    return {"texte": texte, "registre": "proche", "split": split, "message": 1, "index": 0,
             "cible": "net", "criteres": criteres, "atouts": {}}
 
 
@@ -55,6 +56,41 @@ class Augmentation(unittest.TestCase):
         for g in range(30):
             for v in augmenter(ex, random.Random(g), 5):
                 self.assertNotIn("t:etire", traits(v["texte"], "proche"), v["texte"])
+
+    def test_mots_proteges_intacts(self):
+        ex = _ex("Tu es toujours en retard, je me sens ignoré et tu le fais exprès.", {"B3": 2, "B5": 1})
+        for g in range(50):
+            for v in augmenter(ex, random.Random(g), 3):
+                for x in ("Tu es", "toujours", "je me sens", "exprès"):
+                    self.assertIn(x, v["texte"])
+
+    def test_synonyme_ajoute_un_mot(self):
+        ex = _ex("La réunion de lundi est reportée à la semaine prochaine.", {"B3": 1})
+        textes = [v["texte"] for g in range(50) for v in augmenter(ex, random.Random(g), 1)]
+        self.assertTrue(any(s in t for t in textes for s in SYNONYMES["réunion"]))
+
+    def test_synonyme_garde_la_capitale(self):
+        ex = _ex("Bonjour, tu es là ?", {})
+        textes = " ".join(v["texte"] for g in range(40) for v in augmenter(ex, random.Random(g), 1))
+        self.assertIn("Bonsoir,", textes)
+
+    def test_synonymes_coherents(self):
+        """Ni mot protégé, ni élision cassée : même type d'initiale que le mot remplacé."""
+        voyelle = lambda m: mots(m)[0][0] in "aeiouy"
+        proteges = {m for suite in PROTEGES for m in suite.split()}
+        self.assertGreater(len(SYNONYMES), 150)
+        for mot, autres in SYNONYMES.items():
+            self.assertNotIn(mot, autres)
+            for x in [mot, *autres]:
+                self.assertFalse(set(re.findall(r"\w+", x)) & proteges, x)
+                self.assertEqual(voyelle(x), voyelle(mot), (mot, x))
+
+    def test_volume(self):
+        exs = [{**_ex(f"La réunion numéro {i} commence bientôt, prévenez le groupe.", {}), "message": i}
+               for i in range(10)]
+        v = variantes_regles(exs, {(2, 0), (5, 0), (99, 0)}, random.Random(1))
+        self.assertEqual(len(v), 16)
+        self.assertEqual(sum(x["message"] == 2 for x in v), 4)
 
     def test_hors_entrainement_refuse(self):
         with self.assertRaises(ValueError):
