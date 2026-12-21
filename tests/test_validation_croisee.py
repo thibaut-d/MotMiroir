@@ -1,7 +1,7 @@
 import unittest
 
 try:
-    from entrainement.validation_croisee import VARIANTES, donnees_du_pli, plis, rares_f1
+    from entrainement.validation_croisee import donnees_du_pli, plis, rares_f1
     SKLEARN = True
 except ModuleNotFoundError as e:
     if e.name not in ("sklearn", "scipy", "numpy"):
@@ -36,7 +36,7 @@ class ValidationCroisee(unittest.TestCase):
         self.assertEqual(p, plis(list(range(540))))
 
     def test_aucune_variante_d_un_message_evalue(self):
-        for v in VARIANTES:
+        for v in ("R0", "N", "N+regles", "N+llm", "N+tout"):
             originaux, donnees, evaluation = donnees_du_pli(self.exs, {1, 2}, v, self.llm, 1)
             self.assertLessEqual({d["message"] for d in donnees}, {1, 2})
             self.assertEqual({e["message"] for e in evaluation}, {3})
@@ -47,6 +47,18 @@ class ValidationCroisee(unittest.TestCase):
     def test_volumes(self):
         n = {v: len(donnees_du_pli(self.exs, {1, 2}, v, self.llm, 1)[1]) for v in ("R0", "N", "N+llm")}
         self.assertEqual(n, {"R0": 2, "N": 2, "N+llm": 8})
+
+    def test_paires_dans_l_apprentissage_seulement(self):
+        paires = [{**_ex("paire-1"), "augmente": True}, {**_ex("paire-1"), "augmente": True}]
+        for p in paires:
+            del p["split"]
+        o, d, e = donnees_du_pli(self.exs, {1, 2}, "N+llm+paires", self.llm, 1, paires)
+        self.assertEqual((len(o), len(d)), (2, 10))
+        self.assertEqual({x["split"] for x in d}, {"entrainement"})
+        self.assertNotIn("paire-1", {x["message"] for x in e})
+        self.assertEqual(len(donnees_du_pli(self.exs, {1, 2}, "N+llm", self.llm, 1, paires)[1]), 8)
+        with self.assertRaises(ValueError):
+            donnees_du_pli(self.exs, {1, 2}, "N+llm+paires", self.llm, 1)
 
     def test_test_gele_refuse(self):
         with self.assertRaises(ValueError):

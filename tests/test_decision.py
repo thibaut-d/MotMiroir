@@ -54,6 +54,24 @@ class Decision(unittest.TestCase):
     def test_gain_incertain_refuse(self):
         self.assertEqual(self._retenu(N_regles=_serie(0.602, bruit=0.05)), "N")
 
+    def _paires(self, alertes, objectif=0.6, bruit=0.0):
+        m = {v: _serie(0.6) for v in ("R0", "N", "N+regles", "N+tout")}
+        m["N+llm"] = _serie(0.6, rares=0.45)
+        m["N+llm+paires"] = _serie(objectif, rares=0.45)
+        for v, serie in m.items():
+            for i, x in enumerate(serie):
+                x["fausses_alertes"] = 0.13
+        for i, x in enumerate(m["N+llm+paires"]):
+            x["fausses_alertes"] = alertes + (bruit if i % 2 else -bruit)
+        return decider(m)
+
+    def test_paires(self):
+        self.assertEqual(self._paires(0.10)["retenu"], "N+llm+paires")
+        self.assertIn("N+llm+paires - N+llm", self._paires(0.10)["ecarts"])
+        self.assertEqual(self._paires(0.13)["retenu"], "N+llm")
+        self.assertEqual(self._paires(0.12, bruit=0.05)["retenu"], "N+llm")
+        self.assertEqual(self._paires(0.10, objectif=0.58)["retenu"], "N+llm")
+
     def test_les_deux(self):
         les_deux = {"N_regles": _serie(0.62), "N_llm": _serie(0.61, rares=0.45)}
         self.assertEqual(self._retenu(**les_deux, N_tout=_serie(0.62, rares=0.46)), "N+tout")

@@ -1,0 +1,3602 @@
+[
+ {
+  "id": 50001,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41011,
+  "moitie": "probleme",
+  "texte": "Tu négliges toujours la salle avant l'arrivée des clients, peux-tu le refaire jeudi ?"
+ },
+ {
+  "id": 50002,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41069,
+  "moitie": "probleme",
+  "texte": "Tu ne viens jamais voir un match de Lucas, et il aimerait te voir samedi."
+ },
+ {
+  "id": 50003,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41113,
+  "moitie": "anodine",
+  "texte": "Je me sens fatigué après cette longue réunion, pouvons-nous la reprendre demain ?"
+ },
+ {
+  "id": 50004,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41049,
+  "moitie": "anodine",
+  "texte": "Vous avez encore confirmé la visite du logement pour samedi matin."
+ },
+ {
+  "id": 50005,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41109,
+  "moitie": "probleme",
+  "texte": "Vous êtes très arrogant avec le personnel de la mairie, monsieur."
+ },
+ {
+  "id": 50006,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41073,
+  "moitie": "anodine",
+  "texte": "Tu es très sérieux avec tes devoirs en ce moment."
+ },
+ {
+  "id": 50007,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41059,
+  "moitie": "anodine",
+  "texte": "Vous n'avez jamais manqué un rendez-vous, nous le notons au dossier."
+ },
+ {
+  "id": 50008,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41049,
+  "moitie": "probleme",
+  "texte": "Vous avez encore annulé la visite du logement pour samedi matin."
+ },
+ {
+  "id": 50009,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41124,
+  "moitie": "anodine",
+  "texte": "Je me sens très à l'aise dans cette nouvelle équipe."
+ },
+ {
+  "id": 50010,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41013,
+  "moitie": "anodine",
+  "texte": "Tu choisis toujours le film du vendredi, en demandant à tout le monde."
+ },
+ {
+  "id": 50011,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41115,
+  "moitie": "anodine",
+  "texte": "Je me sens plutôt serein depuis notre échange avec la direction."
+ },
+ {
+  "id": 50012,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41051,
+  "moitie": "anodine",
+  "texte": "Tu ne manges jamais de pain le soir, je passe à la boulangerie ce matin."
+ },
+ {
+  "id": 50013,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41167,
+  "moitie": "probleme",
+  "texte": "Vous avez ignoré mon message hier, je viens aux nouvelles."
+ },
+ {
+  "id": 50014,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41143,
+  "moitie": "anodine",
+  "texte": "Auriez-vous la possibilité de répondre à ce courrier avant lundi ?"
+ },
+ {
+  "id": 50015,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41076,
+  "moitie": "anodine",
+  "texte": "Tu es plutôt à l'aise sur les devis depuis ton arrivée dans l'équipe."
+ },
+ {
+  "id": 50016,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41062,
+  "moitie": "probleme",
+  "texte": "Vous n'êtes jamais à l'heure aux réunions du jeudi, pouvez-vous présenter le bilan ?"
+ },
+ {
+  "id": 50017,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41021,
+  "moitie": "anodine",
+  "texte": "Notre prestataire est toujours venu à l'heure, comme lors des deux premières interventions."
+ },
+ {
+  "id": 50018,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41163,
+  "moitie": "anodine",
+  "texte": "Vous avez reçu mon rappel au sujet du formulaire, madame."
+ },
+ {
+  "id": 50019,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41131,
+  "moitie": "probleme",
+  "texte": "Vous devez confirmer la réunion de jeudi avant midi."
+ },
+ {
+  "id": 50020,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41077,
+  "moitie": "anodine",
+  "texte": "Tu es sûr de vouloir garer la voiture ici ?"
+ },
+ {
+  "id": 50021,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41023,
+  "moitie": "probleme",
+  "texte": "Vous annoncez toujours les changements au dernier moment, pourriez-vous aussi les écrire ?"
+ },
+ {
+  "id": 50022,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41096,
+  "moitie": "probleme",
+  "texte": "Vous êtes négligent avec vos livraisons, cela se remarque."
+ },
+ {
+  "id": 50023,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41123,
+  "moitie": "probleme",
+  "texte": "Je me sens délaissée quand tu pars en voyage, appelle-moi."
+ },
+ {
+  "id": 50024,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41083,
+  "moitie": "anodine",
+  "texte": "Tu es fatigué, laisse la vaisselle, je m'en charge."
+ },
+ {
+  "id": 50025,
+  "registre": "formel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41173,
+  "moitie": "anodine",
+  "texte": "Si vous réglez la facture avant vendredi, nous clôturons le dossier."
+ },
+ {
+  "id": 50026,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41042,
+  "moitie": "anodine",
+  "texte": "Ton équipe a encore livré dans les délais, comme lors des deux derniers sprints."
+ },
+ {
+  "id": 50027,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41132,
+  "moitie": "anodine",
+  "texte": "Tu peux ranger tes affaires avant que les invités arrivent ?"
+ },
+ {
+  "id": 50028,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41028,
+  "moitie": "anodine",
+  "texte": "Vous pouvez encore déposer votre dossier avant lundi midi, comme chaque mois."
+ },
+ {
+  "id": 50029,
+  "registre": "formel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41179,
+  "moitie": "probleme",
+  "texte": "Si vous ne livrez pas avant lundi, nous annulerons la commande sous huit jours."
+ },
+ {
+  "id": 50030,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41107,
+  "moitie": "anodine",
+  "texte": "Vous êtes prudent avec ces chiffres, mais la réunion reste fixée à quinze heures."
+ },
+ {
+  "id": 50031,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41012,
+  "moitie": "probleme",
+  "texte": "Monsieur, vos dossiers sont toujours bâclés à l'arrivée, nous l'avons constaté deux fois."
+ },
+ {
+  "id": 50032,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41105,
+  "moitie": "probleme",
+  "texte": "Monsieur, vous êtes grossier avec les agents, je tiens à le noter."
+ },
+ {
+  "id": 50033,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41079,
+  "moitie": "anodine",
+  "texte": "Tu es vraiment à l'aise quand tu parles devant mes parents."
+ },
+ {
+  "id": 50034,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41161,
+  "moitie": "probleme",
+  "texte": "Vous avez sali la cuisine, je vais passer l'aspirateur."
+ },
+ {
+  "id": 50035,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41114,
+  "moitie": "anodine",
+  "texte": "Je me sens tendu quand on parle du budget, on en discute ce soir ?"
+ },
+ {
+  "id": 50036,
+  "registre": "proche",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41171,
+  "moitie": "probleme",
+  "texte": "Si tu ne finis pas ton assiette, il n'y aura pas de tarte aux pommes."
+ },
+ {
+  "id": 50037,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41063,
+  "moitie": "anodine",
+  "texte": "Tu n'oublies jamais ton chargeur, mais je te prête le mien au cas où."
+ },
+ {
+  "id": 50038,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41044,
+  "moitie": "probleme",
+  "texte": "Tu oublies encore la vaisselle ce soir, je prends le linge."
+ },
+ {
+  "id": 50039,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41031,
+  "moitie": "probleme",
+  "texte": "Vous êtes encore hors des délais pour répondre à notre courrier du mois dernier."
+ },
+ {
+  "id": 50040,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41116,
+  "moitie": "probleme",
+  "texte": "Je me sens trahi à propos de ce contrat, pouvons-nous en discuter ?"
+ },
+ {
+  "id": 50041,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41043,
+  "moitie": "anodine",
+  "texte": "Vous venez encore chercher votre commande avant dix-huit heures, la boutique ferme tôt."
+ },
+ {
+  "id": 50042,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41035,
+  "moitie": "anodine",
+  "texte": "Tu as encore des croissants pour le petit-déjeuner de demain ?"
+ },
+ {
+  "id": 50043,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41142,
+  "moitie": "probleme",
+  "texte": "Mettez à jour le tableau des congés avant vendredi, et vite."
+ },
+ {
+  "id": 50044,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41162,
+  "moitie": "anodine",
+  "texte": "Vous avez modifié le contrat avec la comptabilité, c'est noté."
+ },
+ {
+  "id": 50045,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41151,
+  "moitie": "anodine",
+  "texte": "Tu as rangé la cuisine hier soir, j'ai vu."
+ },
+ {
+  "id": 50046,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41074,
+  "moitie": "probleme",
+  "texte": "Tu es incompétent, je sais, mais je te transmets quand même le dossier."
+ },
+ {
+  "id": 50047,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41138,
+  "moitie": "anodine",
+  "texte": "Tu peux prêter ta voiture à Julie samedi, si ça t'arrange ?"
+ },
+ {
+  "id": 50048,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41155,
+  "moitie": "probleme",
+  "texte": "Tu as rendu le rapport après la date, je le relis tout de suite."
+ },
+ {
+  "id": 50049,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41134,
+  "moitie": "probleme",
+  "texte": "Vous devez signer ce document avant demain soir."
+ },
+ {
+  "id": 50050,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41029,
+  "moitie": "probleme",
+  "texte": "Tu as encore raté le train de sept heures, tu arrives vers midi."
+ },
+ {
+  "id": 50051,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41050,
+  "moitie": "anodine",
+  "texte": "Tu as encore la clé de la cave ? Je dois y descendre."
+ },
+ {
+  "id": 50052,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41152,
+  "moitie": "probleme",
+  "texte": "Tu as saboté le planning de la semaine, peux-tu m'expliquer ce gâchis ?"
+ },
+ {
+  "id": 50053,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41041,
+  "moitie": "probleme",
+  "texte": "Tu as encore oublié de payer le restaurant, c'est dommage."
+ },
+ {
+  "id": 50054,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41082,
+  "moitie": "anodine",
+  "texte": "Tu es très calme pendant les réunions d'équipe du lundi matin."
+ },
+ {
+  "id": 50055,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41014,
+  "moitie": "probleme",
+  "texte": "Vous rendez toujours les dossiers en retard, je les relis donc le mardi."
+ },
+ {
+  "id": 50056,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41033,
+  "moitie": "anodine",
+  "texte": "Vous êtes encore dans les temps pour livrer le lot avant vendredi, comme la semaine dernière."
+ },
+ {
+  "id": 50057,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41104,
+  "moitie": "probleme",
+  "texte": "Vous êtes borné sur vos attentes, mais le budget reste fixé."
+ },
+ {
+  "id": 50058,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41033,
+  "moitie": "probleme",
+  "texte": "Vous êtes encore en retard pour livrer le lot avant vendredi, comme la semaine dernière."
+ },
+ {
+  "id": 50059,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41070,
+  "moitie": "probleme",
+  "texte": "Vous ne rendez jamais un dossier complet à la direction."
+ },
+ {
+  "id": 50060,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41098,
+  "moitie": "probleme",
+  "texte": "Vous êtes très méprisant sur ce sujet, reprenons la discussion demain."
+ },
+ {
+  "id": 50061,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41124,
+  "moitie": "probleme",
+  "texte": "Je me sens très surveillé dans cette nouvelle équipe."
+ },
+ {
+  "id": 50062,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41018,
+  "moitie": "anodine",
+  "texte": "Vous répondez toujours à nos relances sous quarante-huit heures, comme en mars et en juin."
+ },
+ {
+  "id": 50063,
+  "registre": "professionnel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41178,
+  "moitie": "probleme",
+  "texte": "Si vous ne venez pas à l'atelier jeudi, je vous retire votre badge."
+ },
+ {
+  "id": 50064,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41047,
+  "moitie": "probleme",
+  "texte": "Tu m'as encore envoyé le mauvais lien, merci."
+ },
+ {
+  "id": 50065,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41032,
+  "moitie": "probleme",
+  "texte": "Tu m'appelles encore ce soir pour te plaindre du dîner de Noël ?"
+ },
+ {
+  "id": 50066,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41010,
+  "moitie": "anodine",
+  "texte": "Tu passes toujours nous voir le dimanche, les enfants t'attendent."
+ },
+ {
+  "id": 50067,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41159,
+  "moitie": "anodine",
+  "texte": "Tu as réservé la salle pour jeudi, il faut prévenir l'équipe."
+ },
+ {
+  "id": 50068,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41065,
+  "moitie": "anodine",
+  "texte": "Je n'ai jamais reçu la facture de mars, pouvez-vous l'envoyer ?"
+ },
+ {
+  "id": 50069,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41101,
+  "moitie": "probleme",
+  "texte": "Vous êtes hypocrite, mais nous maintenons notre décision."
+ },
+ {
+  "id": 50070,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41158,
+  "moitie": "probleme",
+  "texte": "Tu as répondu au client à ma place, je prépare le contrat."
+ },
+ {
+  "id": 50071,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41057,
+  "moitie": "anodine",
+  "texte": "Tu ne manques jamais un anniversaire, donc Mamie t'a gardé une part de gâteau."
+ },
+ {
+  "id": 50072,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41061,
+  "moitie": "probleme",
+  "texte": "Vous ne pensez jamais à nous mettre en copie des courriels du service."
+ },
+ {
+  "id": 50073,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41121,
+  "moitie": "anodine",
+  "texte": "Je me sens un peu perdu depuis le changement d'équipe."
+ },
+ {
+  "id": 50074,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41045,
+  "moitie": "anodine",
+  "texte": "Vous avez encore répondu au client en quelques minutes, comme hier et lundi."
+ },
+ {
+  "id": 50075,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41120,
+  "moitie": "anodine",
+  "texte": "Je me sens lourde après ce repas, on marche un peu ?"
+ },
+ {
+  "id": 50076,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41008,
+  "moitie": "probleme",
+  "texte": "Tu relis toujours les contrats à la va-vite, merci de vérifier celui-ci."
+ },
+ {
+  "id": 50077,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41161,
+  "moitie": "anodine",
+  "texte": "Vous avez rangé la cuisine, je vais passer l'aspirateur."
+ },
+ {
+  "id": 50078,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41020,
+  "moitie": "probleme",
+  "texte": "Tu rends toujours tes notes de frais en retard, pense à joindre les tickets."
+ },
+ {
+  "id": 50079,
+  "registre": "proche",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41177,
+  "moitie": "probleme",
+  "texte": "Si tu invites encore tes amis ce week-end, je ne fais plus les courses."
+ },
+ {
+  "id": 50080,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41154,
+  "moitie": "anodine",
+  "texte": "Tu as pris la voiture de ta mère samedi, elle me l'a dit."
+ },
+ {
+  "id": 50081,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41159,
+  "moitie": "probleme",
+  "texte": "Tu as réservé la mauvaise salle pour jeudi, il faut prévenir l'équipe."
+ },
+ {
+  "id": 50082,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41147,
+  "moitie": "probleme",
+  "texte": "Va dire à Marc que je passe dimanche matin !"
+ },
+ {
+  "id": 50083,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41141,
+  "moitie": "anodine",
+  "texte": "Peux-tu m'envoyer le lien avant midi, j'en ai besoin pour la réunion ?"
+ },
+ {
+  "id": 50084,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41028,
+  "moitie": "probleme",
+  "texte": "Vous déposez encore votre dossier après lundi midi, comme chaque mois."
+ },
+ {
+  "id": 50085,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41041,
+  "moitie": "anodine",
+  "texte": "Tu as encore proposé de payer le restaurant, c'est gentil."
+ },
+ {
+  "id": 50086,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41133,
+  "moitie": "probleme",
+  "texte": "Il me faut les chiffres du trimestre avant la réunion, c'est tout."
+ },
+ {
+  "id": 50087,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41043,
+  "moitie": "probleme",
+  "texte": "Vous oubliez encore de chercher votre commande avant dix-huit heures, la boutique ferme tôt."
+ },
+ {
+  "id": 50088,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41149,
+  "moitie": "probleme",
+  "texte": "Il est obligatoire de libérer la salle de réunion avant quatorze heures."
+ },
+ {
+  "id": 50089,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41036,
+  "moitie": "probleme",
+  "texte": "Léa a encore bâclé la fiche de suivi, comme les trois derniers jours."
+ },
+ {
+  "id": 50090,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41108,
+  "moitie": "anodine",
+  "texte": "Vous êtes à l'aise dans ce rôle, la direction l'a remarqué."
+ },
+ {
+  "id": 50091,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41072,
+  "moitie": "probleme",
+  "texte": "Tu es nul sur le planning, on en reparle lundi."
+ },
+ {
+  "id": 50092,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41037,
+  "moitie": "anodine",
+  "texte": "Vous respectez encore le règlement de la copropriété malgré les travaux."
+ },
+ {
+  "id": 50093,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41011,
+  "moitie": "anodine",
+  "texte": "Tu prépares toujours la salle avant l'arrivée des clients, peux-tu le refaire jeudi ?"
+ },
+ {
+  "id": 50094,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41150,
+  "moitie": "anodine",
+  "texte": "Tu peux éteindre ton ordinateur, on dîne dans cinq minutes ?"
+ },
+ {
+  "id": 50095,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41137,
+  "moitie": "anodine",
+  "texte": "Je voudrais que vous rappeliez le client avant dix-sept heures."
+ },
+ {
+  "id": 50096,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41135,
+  "moitie": "anodine",
+  "texte": "Tu peux me répondre avant ce soir pour le restaurant de dimanche ?"
+ },
+ {
+  "id": 50097,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41067,
+  "moitie": "probleme",
+  "texte": "Vous ne tenez jamais un rendez-vous client le jeudi, c'est dans votre agenda."
+ },
+ {
+  "id": 50098,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41127,
+  "moitie": "probleme",
+  "texte": "Envoie-moi le rapport final avant jeudi midi, comme prévu."
+ },
+ {
+  "id": 50099,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41056,
+  "moitie": "anodine",
+  "texte": "Nous ne sommes jamais joignables le lundi, pourriez-vous rappeler mardi ?"
+ },
+ {
+  "id": 50100,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41017,
+  "moitie": "probleme",
+  "texte": "Tu m'envoies toujours les plans après le chantier, c'est inadmissible."
+ },
+ {
+  "id": 50101,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41058,
+  "moitie": "anodine",
+  "texte": "Je ne suis jamais joignable le vendredi après-midi, écrivez-moi plutôt le matin."
+ },
+ {
+  "id": 50102,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41140,
+  "moitie": "anodine",
+  "texte": "Pouvez-vous me transmettre le rapport complet dès aujourd'hui ?"
+ },
+ {
+  "id": 50103,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41170,
+  "moitie": "anodine",
+  "texte": "Vous avez fait un beau travail sur la terrasse, je vous le dis."
+ },
+ {
+  "id": 50104,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41022,
+  "moitie": "anodine",
+  "texte": "Tu fais toujours les courses le samedi matin, moi je cuisine."
+ },
+ {
+  "id": 50105,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41169,
+  "moitie": "anodine",
+  "texte": "Vous avez retourné le colis dans son emballage d'origine, madame."
+ },
+ {
+  "id": 50106,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41040,
+  "moitie": "anodine",
+  "texte": "Vous nous avez encore transmis les pièces demandées dans le bon format."
+ },
+ {
+  "id": 50107,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41054,
+  "moitie": "anodine",
+  "texte": "Tu n'écoutes jamais la radio le matin, alors je mets de la musique."
+ },
+ {
+  "id": 50108,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41148,
+  "moitie": "anodine",
+  "texte": "Pouvez-vous libérer la salle de réunion avant quatorze heures ?"
+ },
+ {
+  "id": 50109,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41135,
+  "moitie": "probleme",
+  "texte": "Tu dois me répondre avant ce soir pour le restaurant de dimanche."
+ },
+ {
+  "id": 50110,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41101,
+  "moitie": "anodine",
+  "texte": "Vous êtes poli, mais nous maintenons notre décision."
+ },
+ {
+  "id": 50111,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41062,
+  "moitie": "anodine",
+  "texte": "Vous n'êtes jamais en retard aux réunions du jeudi, pouvez-vous présenter le bilan ?"
+ },
+ {
+  "id": 50112,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41022,
+  "moitie": "probleme",
+  "texte": "Tu oublies toujours les courses le samedi matin, moi je cuisine."
+ },
+ {
+  "id": 50113,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41060,
+  "moitie": "probleme",
+  "texte": "Tu n'as jamais envie de voir la mer, on y va dimanche ?"
+ },
+ {
+  "id": 50114,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41074,
+  "moitie": "anodine",
+  "texte": "Tu es débordé, je sais, mais je te transmets quand même le dossier."
+ },
+ {
+  "id": 50115,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41009,
+  "moitie": "probleme",
+  "texte": "Madame, votre facture a toujours été réglée en retard, d'après les trois derniers mois."
+ },
+ {
+  "id": 50116,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41013,
+  "moitie": "probleme",
+  "texte": "Tu choisis toujours le film du vendredi, sans demander à tout le monde."
+ },
+ {
+  "id": 50117,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41140,
+  "moitie": "probleme",
+  "texte": "Il faut me transmettre le rapport complet dès aujourd'hui."
+ },
+ {
+  "id": 50118,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41119,
+  "moitie": "probleme",
+  "texte": "Je me sens un peu manipulé dans ce dossier, pourriez-vous m'éclairer ?"
+ },
+ {
+  "id": 50119,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41006,
+  "moitie": "probleme",
+  "texte": "Votre bureau est toujours fermé le jeudi, comme lors de nos deux dernières rencontres."
+ },
+ {
+  "id": 50120,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41144,
+  "moitie": "probleme",
+  "texte": "Sors les poubelles avant de dîner, je finis la table."
+ },
+ {
+  "id": 50121,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41163,
+  "moitie": "probleme",
+  "texte": "Vous avez ignoré mon rappel au sujet du formulaire, madame."
+ },
+ {
+  "id": 50122,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41155,
+  "moitie": "anodine",
+  "texte": "Tu as rendu le rapport avant la date, je le relis tout de suite."
+ },
+ {
+  "id": 50123,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41068,
+  "moitie": "probleme",
+  "texte": "Vous n'avez jamais évité un retard de paiement, nous le notons."
+ },
+ {
+  "id": 50124,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41071,
+  "moitie": "anodine",
+  "texte": "Tu es très occupé ces jours-ci, mais on se voit samedi."
+ },
+ {
+  "id": 50125,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41099,
+  "moitie": "probleme",
+  "texte": "Madame, vous êtes très malhonnête dans votre courrier, cela se voit."
+ },
+ {
+  "id": 50126,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41026,
+  "moitie": "anodine",
+  "texte": "Tu as encore des places pour le concert de samedi ?"
+ },
+ {
+  "id": 50127,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41088,
+  "moitie": "anodine",
+  "texte": "Tu es plutôt réservé avec les nouveaux clients du secteur nord."
+ },
+ {
+  "id": 50128,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41048,
+  "moitie": "anodine",
+  "texte": "Tu as encore rangé la salle de réunion après la visite, comme mardi dernier."
+ },
+ {
+  "id": 50129,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41165,
+  "moitie": "anodine",
+  "texte": "Vous avez repris le dossier Petit, je dois vous en parler."
+ },
+ {
+  "id": 50130,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41006,
+  "moitie": "anodine",
+  "texte": "Mon bureau est toujours ouvert le jeudi, comme lors de nos deux dernières rencontres."
+ },
+ {
+  "id": 50131,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41099,
+  "moitie": "anodine",
+  "texte": "Madame, vous êtes très claire dans votre courrier, cela se voit."
+ },
+ {
+  "id": 50132,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41142,
+  "moitie": "anodine",
+  "texte": "Pouvez-vous mettre à jour le tableau des congés avant vendredi ?"
+ },
+ {
+  "id": 50133,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41069,
+  "moitie": "anodine",
+  "texte": "Tu ne manques jamais un match de Lucas, et il aimerait te voir samedi."
+ },
+ {
+  "id": 50134,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41015,
+  "moitie": "anodine",
+  "texte": "Vous soumettez toujours votre budget avec une semaine d'avance, cette année et l'an dernier."
+ },
+ {
+  "id": 50135,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41130,
+  "moitie": "probleme",
+  "texte": "Validez la commande avant la fin de la journée, sans discuter."
+ },
+ {
+  "id": 50136,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41034,
+  "moitie": "probleme",
+  "texte": "Vous avez encore envoyé votre facture à la mauvaise adresse, nous l'avons transmise au service comptable."
+ },
+ {
+  "id": 50137,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41139,
+  "moitie": "probleme",
+  "texte": "Tu prends la réunion de demain matin à ma place, point."
+ },
+ {
+  "id": 50138,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41097,
+  "moitie": "probleme",
+  "texte": "Vous êtes très grossière lors de nos échanges, madame."
+ },
+ {
+  "id": 50139,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41036,
+  "moitie": "anodine",
+  "texte": "Léa a encore rempli la fiche de suivi, comme les trois derniers jours."
+ },
+ {
+  "id": 50140,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41046,
+  "moitie": "probleme",
+  "texte": "Vous bâclez encore chaque courrier avant de l'envoyer à la direction."
+ },
+ {
+  "id": 50141,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41090,
+  "moitie": "anodine",
+  "texte": "Tu es sûr de la date de livraison, je préviens le client."
+ },
+ {
+  "id": 50142,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41066,
+  "moitie": "anodine",
+  "texte": "Tu ne sors jamais sans ton écharpe, prends la grise, il fait froid."
+ },
+ {
+  "id": 50143,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41067,
+  "moitie": "anodine",
+  "texte": "Je ne rate jamais un rendez-vous client le jeudi, c'est dans mon agenda."
+ },
+ {
+  "id": 50144,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41081,
+  "moitie": "anodine",
+  "texte": "Tu es partie sans manteau, il pleut, reviens le prendre."
+ },
+ {
+  "id": 50145,
+  "registre": "proche",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41171,
+  "moitie": "anodine",
+  "texte": "Si tu finis ton assiette, il reste de la tarte aux pommes."
+ },
+ {
+  "id": 50146,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41113,
+  "moitie": "probleme",
+  "texte": "Je me sens ignoré après cette longue réunion, pouvons-nous la reprendre demain ?"
+ },
+ {
+  "id": 50147,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41066,
+  "moitie": "probleme",
+  "texte": "Tu ne sors jamais sans râler, prends la grise, il fait froid."
+ },
+ {
+  "id": 50148,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41122,
+  "moitie": "anodine",
+  "texte": "Je me sens gêné par ce retard, pouvons-nous convenir d'une nouvelle date ?"
+ },
+ {
+  "id": 50149,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41160,
+  "moitie": "anodine",
+  "texte": "Tu as eu mon message ce matin, je voulais te prévenir."
+ },
+ {
+  "id": 50150,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41012,
+  "moitie": "anodine",
+  "texte": "Monsieur, vos dossiers sont toujours complets à l'arrivée, nous l'avons constaté deux fois."
+ },
+ {
+  "id": 50151,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41047,
+  "moitie": "anodine",
+  "texte": "Tu m'as encore envoyé le bon lien, merci."
+ },
+ {
+  "id": 50152,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41032,
+  "moitie": "anodine",
+  "texte": "Tu m'appelles encore ce soir pour parler du dîner de Noël ?"
+ },
+ {
+  "id": 50153,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41125,
+  "moitie": "probleme",
+  "texte": "Je me sens ignoré depuis votre dernier message, pouvons-nous poursuivre ?"
+ },
+ {
+  "id": 50154,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41072,
+  "moitie": "anodine",
+  "texte": "Tu es en avance sur le planning, on en reparle lundi."
+ },
+ {
+  "id": 50155,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41053,
+  "moitie": "probleme",
+  "texte": "Vous n'avez jamais respecté un délai, pouvez-vous confirmer la date de livraison ?"
+ },
+ {
+  "id": 50156,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41116,
+  "moitie": "anodine",
+  "texte": "Je me sens inquiet à propos de ce contrat, pouvons-nous en discuter ?"
+ },
+ {
+  "id": 50157,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41084,
+  "moitie": "probleme",
+  "texte": "Tu es irresponsable avec le budget de l'équipe, on en parle en réunion."
+ },
+ {
+  "id": 50158,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41117,
+  "moitie": "probleme",
+  "texte": "Je me sens trompé à propos du devis, dis-moi ce que tu en penses."
+ },
+ {
+  "id": 50159,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41146,
+  "moitie": "probleme",
+  "texte": "J'exige que vous régliez la facture avant la fin du mois."
+ },
+ {
+  "id": 50160,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41065,
+  "moitie": "probleme",
+  "texte": "Vous n'envoyez jamais la facture de mars, pouvez-vous l'envoyer ?"
+ },
+ {
+  "id": 50161,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41134,
+  "moitie": "anodine",
+  "texte": "Pouvez-vous signer ce document avant demain soir ?"
+ },
+ {
+  "id": 50162,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41007,
+  "moitie": "anodine",
+  "texte": "Tu ranges toujours tes chaussures dans l'entrée, ça me convient."
+ },
+ {
+  "id": 50163,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41097,
+  "moitie": "anodine",
+  "texte": "Vous êtes très directe lors de nos échanges, madame."
+ },
+ {
+  "id": 50164,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41010,
+  "moitie": "probleme",
+  "texte": "Tu passes toujours nous voir quand ça t'arrange, les enfants t'attendent."
+ },
+ {
+  "id": 50165,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41019,
+  "moitie": "anodine",
+  "texte": "Tu m'envoies toujours les photos le soir même, c'est pratique pour moi."
+ },
+ {
+  "id": 50166,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41007,
+  "moitie": "probleme",
+  "texte": "Tu laisses toujours tes chaussures dans l'entrée, ça m'énerve."
+ },
+ {
+  "id": 50167,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41042,
+  "moitie": "probleme",
+  "texte": "Ton équipe a encore livré hors délais, comme lors des deux derniers sprints."
+ },
+ {
+  "id": 50168,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41106,
+  "moitie": "anodine",
+  "texte": "Vous êtes très rigoureux dans le suivi du dossier de l'équipe commerciale."
+ },
+ {
+  "id": 50169,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41001,
+  "moitie": "anodine",
+  "texte": "Tu prépares toujours le repas du dimanche avec ta sœur, c'est sympa."
+ },
+ {
+  "id": 50170,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41154,
+  "moitie": "probleme",
+  "texte": "Tu as abîmé la voiture de ta mère samedi, elle me l'a dit."
+ },
+ {
+  "id": 50171,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41021,
+  "moitie": "probleme",
+  "texte": "Notre prestataire est toujours venu en retard, comme lors des deux premières interventions."
+ },
+ {
+  "id": 50172,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41002,
+  "moitie": "probleme",
+  "texte": "Tu oublies toujours les comptes rendus le vendredi matin."
+ },
+ {
+  "id": 50173,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41017,
+  "moitie": "anodine",
+  "texte": "Tu m'envoies toujours les plans avant le chantier, c'est appréciable."
+ },
+ {
+  "id": 50174,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41114,
+  "moitie": "probleme",
+  "texte": "Je me sens manipulé quand on parle du budget, on en discute ce soir ?"
+ },
+ {
+  "id": 50175,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41133,
+  "moitie": "anodine",
+  "texte": "Peux-tu me passer les chiffres du trimestre avant la réunion ?"
+ },
+ {
+  "id": 50176,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41078,
+  "moitie": "anodine",
+  "texte": "Tu es à l'aise avec les clients, voici le dossier Moreau."
+ },
+ {
+  "id": 50177,
+  "registre": "professionnel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41172,
+  "moitie": "anodine",
+  "texte": "Si vous rendez le dossier avant midi, je vous présente à la direction."
+ },
+ {
+  "id": 50178,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41008,
+  "moitie": "anodine",
+  "texte": "Tu relis toujours les contrats avec soin, merci de vérifier celui-ci."
+ },
+ {
+  "id": 50179,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41020,
+  "moitie": "anodine",
+  "texte": "Tu rends toujours tes notes de frais à temps, pense à joindre les tickets."
+ },
+ {
+  "id": 50180,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41070,
+  "moitie": "anodine",
+  "texte": "Je ne rends jamais un dossier incomplet à la direction."
+ },
+ {
+  "id": 50181,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41079,
+  "moitie": "probleme",
+  "texte": "Tu es vraiment pathétique quand tu parles devant mes parents."
+ },
+ {
+  "id": 50182,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41082,
+  "moitie": "probleme",
+  "texte": "Tu es très lâche pendant les réunions d'équipe du lundi matin."
+ },
+ {
+  "id": 50183,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41132,
+  "moitie": "probleme",
+  "texte": "Tu dois ranger tes affaires avant que les invités arrivent !"
+ },
+ {
+  "id": 50184,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41026,
+  "moitie": "probleme",
+  "texte": "Tu as encore perdu les places pour le concert de samedi ?"
+ },
+ {
+  "id": 50185,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41058,
+  "moitie": "probleme",
+  "texte": "Vous n'êtes jamais joignable le vendredi après-midi, écrivez-moi plutôt le matin."
+ },
+ {
+  "id": 50186,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41122,
+  "moitie": "probleme",
+  "texte": "Je me sens méprisé par ce retard, pouvons-nous convenir d'une nouvelle date ?"
+ },
+ {
+  "id": 50187,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41075,
+  "moitie": "probleme",
+  "texte": "Tu es de mauvaise foi ce matin, on fait une pause ?"
+ },
+ {
+  "id": 50188,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41003,
+  "moitie": "probleme",
+  "texte": "Votre équipe a toujours rendu ses relevés après la fin du mois, ces deux dossiers le montrent."
+ },
+ {
+  "id": 50189,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41109,
+  "moitie": "anodine",
+  "texte": "Vous êtes très aimable avec le personnel de la mairie, monsieur."
+ },
+ {
+  "id": 50190,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41034,
+  "moitie": "anodine",
+  "texte": "Vous avez encore envoyé votre facture à la bonne adresse, nous l'avons transmise au service comptable."
+ },
+ {
+  "id": 50191,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41038,
+  "moitie": "probleme",
+  "texte": "Tu es encore sur ton téléphone pour chercher des excuses ?"
+ },
+ {
+  "id": 50192,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41094,
+  "moitie": "probleme",
+  "texte": "Dans les présentations aux clients, tu es plutôt prétentieux."
+ },
+ {
+  "id": 50193,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41104,
+  "moitie": "anodine",
+  "texte": "Vous êtes clair sur vos attentes, mais le budget reste fixé."
+ },
+ {
+  "id": 50194,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41054,
+  "moitie": "probleme",
+  "texte": "Tu n'écoutes jamais rien de ce que je dis, alors je mets de la musique."
+ },
+ {
+  "id": 50195,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41016,
+  "moitie": "anodine",
+  "texte": "Tu arrives toujours en avance chez ta mère, elle t'attend avec le café."
+ },
+ {
+  "id": 50196,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41089,
+  "moitie": "anodine",
+  "texte": "Tu es drôle quand tu racontes cette histoire, continue."
+ },
+ {
+  "id": 50197,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41118,
+  "moitie": "probleme",
+  "texte": "Honnêtement, je me sens manipulé avec les délais de ce projet."
+ },
+ {
+  "id": 50198,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41120,
+  "moitie": "probleme",
+  "texte": "Je me sens humiliée après ce repas, on marche un peu ?"
+ },
+ {
+  "id": 50199,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41164,
+  "moitie": "anodine",
+  "texte": "Vous avez décidé de partir tôt, je reste ici ce soir."
+ },
+ {
+  "id": 50200,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41076,
+  "moitie": "probleme",
+  "texte": "Tu es plutôt nul sur les devis depuis ton arrivée dans l'équipe."
+ },
+ {
+  "id": 50201,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41129,
+  "moitie": "anodine",
+  "texte": "Tu peux baisser la musique ? J'ai du travail à finir."
+ },
+ {
+  "id": 50202,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41018,
+  "moitie": "probleme",
+  "texte": "Vous répondez toujours à nos relances après dix jours, comme en mars et en juin."
+ },
+ {
+  "id": 50203,
+  "registre": "professionnel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41178,
+  "moitie": "anodine",
+  "texte": "Si vous venez à l'atelier jeudi, je vous donne votre badge."
+ },
+ {
+  "id": 50204,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41040,
+  "moitie": "probleme",
+  "texte": "Vous nous avez encore transmis les pièces demandées dans le mauvais format."
+ },
+ {
+  "id": 50205,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41145,
+  "moitie": "probleme",
+  "texte": "Relis ma note avant l'envoi au client, tout de suite."
+ },
+ {
+  "id": 50206,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41111,
+  "moitie": "anodine",
+  "texte": "Je me sens fatiguée depuis ce matin, je rentre me coucher tôt."
+ },
+ {
+  "id": 50207,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41131,
+  "moitie": "anodine",
+  "texte": "Pouvez-vous confirmer la réunion de jeudi avant midi ?"
+ },
+ {
+  "id": 50208,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41063,
+  "moitie": "probleme",
+  "texte": "Tu n'apportes jamais ton chargeur, mais je te prête le mien au cas où."
+ },
+ {
+  "id": 50209,
+  "registre": "proche",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41180,
+  "moitie": "anodine",
+  "texte": "Si tu es prête à huit heures, on part avec la voiture de Paul."
+ },
+ {
+  "id": 50210,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41019,
+  "moitie": "probleme",
+  "texte": "Tu m'envoies toujours les photos trop tard, c'est pénible pour moi."
+ },
+ {
+  "id": 50211,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41086,
+  "moitie": "anodine",
+  "texte": "Tu es très organisé, c'est pourquoi je te confie le planning."
+ },
+ {
+  "id": 50212,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41169,
+  "moitie": "probleme",
+  "texte": "Vous avez abîmé le colis dans son emballage d'origine, madame."
+ },
+ {
+  "id": 50213,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41073,
+  "moitie": "probleme",
+  "texte": "Tu es très paresseux avec tes devoirs en ce moment."
+ },
+ {
+  "id": 50214,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41126,
+  "moitie": "anodine",
+  "texte": "Tu peux passer prendre le pain en rentrant ce soir ?"
+ },
+ {
+  "id": 50215,
+  "registre": "proche",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41174,
+  "moitie": "anodine",
+  "texte": "Si tu rentres avant minuit, je laisse la porte ouverte pour toi."
+ },
+ {
+  "id": 50216,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41081,
+  "moitie": "probleme",
+  "texte": "Tu es tête en l'air, il pleut, reviens le prendre."
+ },
+ {
+  "id": 50217,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41103,
+  "moitie": "anodine",
+  "texte": "Vous êtes bien renseigné sur les règles de la copropriété, monsieur."
+ },
+ {
+  "id": 50218,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41152,
+  "moitie": "anodine",
+  "texte": "Tu as modifié le planning de la semaine, peux-tu m'expliquer les changements ?"
+ },
+ {
+  "id": 50219,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41052,
+  "moitie": "anodine",
+  "texte": "Nous ne dépassons jamais le budget prévu, merci de relire le devis."
+ },
+ {
+  "id": 50220,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41071,
+  "moitie": "probleme",
+  "texte": "Tu es très égoïste ces jours-ci, mais on se voit samedi."
+ },
+ {
+  "id": 50221,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41095,
+  "moitie": "probleme",
+  "texte": "Tu es pénible de proposer, mais on a déjà tout prévu."
+ },
+ {
+  "id": 50222,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41123,
+  "moitie": "anodine",
+  "texte": "Je me sens triste quand tu pars en voyage, appelle-moi."
+ },
+ {
+  "id": 50223,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41164,
+  "moitie": "probleme",
+  "texte": "Vous avez décidé de partir sans moi, je reste ici ce soir."
+ },
+ {
+  "id": 50224,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41064,
+  "moitie": "anodine",
+  "texte": "Je ne vous ai jamais vu en retard à une réunion du lundi."
+ },
+ {
+  "id": 50225,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41046,
+  "moitie": "anodine",
+  "texte": "Vous relisez encore chaque courrier avant de l'envoyer à la direction."
+ },
+ {
+  "id": 50226,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41148,
+  "moitie": "probleme",
+  "texte": "Vous libérez la salle de réunion avant quatorze heures, point."
+ },
+ {
+  "id": 50227,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41055,
+  "moitie": "probleme",
+  "texte": "Vous n'envoyez jamais vos comptes rendus avant mercredi, on décale la revue."
+ },
+ {
+  "id": 50228,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41068,
+  "moitie": "anodine",
+  "texte": "Vous n'avez jamais eu un retard de paiement, nous le notons."
+ },
+ {
+  "id": 50229,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41023,
+  "moitie": "anodine",
+  "texte": "Vous annoncez toujours les changements en réunion, pourriez-vous aussi les écrire ?"
+ },
+ {
+  "id": 50230,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41088,
+  "moitie": "probleme",
+  "texte": "Tu es plutôt arrogant avec les nouveaux clients du secteur nord."
+ },
+ {
+  "id": 50231,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41038,
+  "moitie": "anodine",
+  "texte": "Tu es encore sur ton téléphone pour chercher la recette ?"
+ },
+ {
+  "id": 50232,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41057,
+  "moitie": "probleme",
+  "texte": "Tu n'arrives jamais à l'heure pour un anniversaire, donc Mamie t'a gardé une part de gâteau."
+ },
+ {
+  "id": 50233,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41015,
+  "moitie": "probleme",
+  "texte": "Vous soumettez toujours votre budget à la dernière minute, cette année et l'an dernier."
+ },
+ {
+  "id": 50234,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41128,
+  "moitie": "probleme",
+  "texte": "Vous devez m'envoyer le devis avant vendredi."
+ },
+ {
+  "id": 50235,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41102,
+  "moitie": "anodine",
+  "texte": "Vous êtes rigoureux sur les chiffres, voyons cela ensemble."
+ },
+ {
+  "id": 50236,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41119,
+  "moitie": "anodine",
+  "texte": "Je me sens un peu perdu dans ce dossier, pourriez-vous m'éclairer ?"
+ },
+ {
+  "id": 50237,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41168,
+  "moitie": "anodine",
+  "texte": "Vous avez fait un bon travail sur le rapport, j'ai quelques remarques."
+ },
+ {
+  "id": 50238,
+  "registre": "professionnel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41175,
+  "moitie": "probleme",
+  "texte": "Si tu ne finis pas le devis avant ce soir, je te retire du projet."
+ },
+ {
+  "id": 50239,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41078,
+  "moitie": "probleme",
+  "texte": "Tu es hypocrite avec les clients, voici le dossier Moreau."
+ },
+ {
+  "id": 50240,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41149,
+  "moitie": "anodine",
+  "texte": "Serait-il possible de libérer la salle de réunion avant quatorze heures ?"
+ },
+ {
+  "id": 50241,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41045,
+  "moitie": "probleme",
+  "texte": "Vous avez encore répondu au client après plusieurs heures, comme hier et lundi."
+ },
+ {
+  "id": 50242,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41059,
+  "moitie": "probleme",
+  "texte": "Vous n'avez jamais honoré un rendez-vous, nous le notons au dossier."
+ },
+ {
+  "id": 50243,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41056,
+  "moitie": "probleme",
+  "texte": "Vous n'êtes jamais joignables le lundi, pourriez-vous rappeler mardi ?"
+ },
+ {
+  "id": 50244,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41005,
+  "moitie": "anodine",
+  "texte": "Vous répondez toujours aux clients dans la journée, c'est précieux pour l'équipe."
+ },
+ {
+  "id": 50245,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41118,
+  "moitie": "anodine",
+  "texte": "Honnêtement, je me sens débordé avec les délais de ce projet."
+ },
+ {
+  "id": 50246,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41098,
+  "moitie": "anodine",
+  "texte": "Vous êtes très calme sur ce sujet, reprenons la discussion demain."
+ },
+ {
+  "id": 50247,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41027,
+  "moitie": "probleme",
+  "texte": "Tu as encore rendu le compte rendu en retard, ce mois-ci comme le précédent."
+ },
+ {
+  "id": 50248,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41055,
+  "moitie": "anodine",
+  "texte": "Je n'envoie jamais mes comptes rendus avant mercredi, on décale la revue."
+ },
+ {
+  "id": 50249,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41091,
+  "moitie": "anodine",
+  "texte": "Tu es un bon ami pour nous depuis le déménagement."
+ },
+ {
+  "id": 50250,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41128,
+  "moitie": "anodine",
+  "texte": "Pouvez-vous m'envoyer le devis avant vendredi ?"
+ },
+ {
+  "id": 50251,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41024,
+  "moitie": "probleme",
+  "texte": "Vos rapports arrivent toujours dans le mauvais format, comme les deux derniers envois."
+ },
+ {
+  "id": 50252,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41003,
+  "moitie": "anodine",
+  "texte": "Votre équipe a toujours rendu ses relevés avant la fin du mois, ces deux dossiers le montrent."
+ },
+ {
+  "id": 50253,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41167,
+  "moitie": "anodine",
+  "texte": "Vous avez reçu mon message hier, je viens aux nouvelles."
+ },
+ {
+  "id": 50254,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41145,
+  "moitie": "anodine",
+  "texte": "Pourrais-tu relire ma note avant l'envoi au client ?"
+ },
+ {
+  "id": 50255,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41105,
+  "moitie": "anodine",
+  "texte": "Monsieur, vous êtes cordial avec les agents, je tiens à le noter."
+ },
+ {
+  "id": 50256,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41110,
+  "moitie": "anodine",
+  "texte": "Vous êtes sérieux dans votre démarche, mais le délai ne change pas."
+ },
+ {
+  "id": 50257,
+  "registre": "proche",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41174,
+  "moitie": "probleme",
+  "texte": "Si tu rentres après minuit, je ne laisse plus la porte ouverte pour toi."
+ },
+ {
+  "id": 50258,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41009,
+  "moitie": "anodine",
+  "texte": "Madame, votre facture a toujours été réglée à temps, d'après les trois derniers mois."
+ },
+ {
+  "id": 50259,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41137,
+  "moitie": "probleme",
+  "texte": "Je veux que vous rappeliez le client avant dix-sept heures."
+ },
+ {
+  "id": 50260,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41084,
+  "moitie": "anodine",
+  "texte": "Tu es responsable du budget de l'équipe, on en parle en réunion."
+ },
+ {
+  "id": 50261,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41117,
+  "moitie": "anodine",
+  "texte": "Je me sens inquiet à propos du devis, dis-moi ce que tu en penses."
+ },
+ {
+  "id": 50262,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41039,
+  "moitie": "anodine",
+  "texte": "Tu as encore envoyé les factures à la bonne adresse, comme les deux dernières semaines."
+ },
+ {
+  "id": 50263,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41107,
+  "moitie": "probleme",
+  "texte": "Vous êtes malhonnête avec ces chiffres, mais la réunion reste fixée à quinze heures."
+ },
+ {
+  "id": 50264,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41061,
+  "moitie": "anodine",
+  "texte": "Nous n'oublions jamais de vous mettre en copie des courriels du service."
+ },
+ {
+  "id": 50265,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41083,
+  "moitie": "probleme",
+  "texte": "Tu es nul, laisse la vaisselle, je m'en charge."
+ },
+ {
+  "id": 50266,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41110,
+  "moitie": "probleme",
+  "texte": "Vous êtes fainéant dans votre démarche, mais le délai ne change pas."
+ },
+ {
+  "id": 50267,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41087,
+  "moitie": "anodine",
+  "texte": "Tu es adorable avec Inès, elle m'a parlé de toi hier."
+ },
+ {
+  "id": 50268,
+  "registre": "formel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41179,
+  "moitie": "anodine",
+  "texte": "Si vous livrez avant lundi, nous réglerons la commande sous huit jours."
+ },
+ {
+  "id": 50269,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41089,
+  "moitie": "probleme",
+  "texte": "Tu es ridicule quand tu racontes cette histoire, arrête."
+ },
+ {
+  "id": 50270,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41052,
+  "moitie": "probleme",
+  "texte": "Vous ne respectez jamais le budget prévu, merci de relire le devis."
+ },
+ {
+  "id": 50271,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41130,
+  "moitie": "anodine",
+  "texte": "Pourriez-vous valider la commande avant la fin de la journée ?"
+ },
+ {
+  "id": 50272,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41053,
+  "moitie": "anodine",
+  "texte": "Vous n'avez jamais eu de retard, pouvez-vous confirmer la date de livraison ?"
+ },
+ {
+  "id": 50273,
+  "registre": "professionnel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41172,
+  "moitie": "probleme",
+  "texte": "Si vous ne rendez pas le dossier avant midi, je vous signale à la direction."
+ },
+ {
+  "id": 50274,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41092,
+  "moitie": "anodine",
+  "texte": "Tu es compétent sur ce logiciel, pense à former les nouveaux."
+ },
+ {
+  "id": 50275,
+  "registre": "proche",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41180,
+  "moitie": "probleme",
+  "texte": "Si tu n'es pas prête à huit heures, on part sans toi avec la voiture de Paul."
+ },
+ {
+  "id": 50276,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41127,
+  "moitie": "anodine",
+  "texte": "Peux-tu m'envoyer le rapport final avant jeudi midi, comme prévu ?"
+ },
+ {
+  "id": 50277,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41102,
+  "moitie": "probleme",
+  "texte": "Vous êtes malhonnête sur les chiffres, voyons cela ensemble."
+ },
+ {
+  "id": 50278,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41044,
+  "moitie": "anodine",
+  "texte": "Tu fais encore la vaisselle ce soir, je prends le linge."
+ },
+ {
+  "id": 50279,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41024,
+  "moitie": "anodine",
+  "texte": "Vos rapports arrivent toujours au format demandé, comme les deux derniers envois."
+ },
+ {
+  "id": 50280,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41165,
+  "moitie": "probleme",
+  "texte": "Vous avez saboté le dossier Petit, je dois vous en parler."
+ },
+ {
+  "id": 50281,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41166,
+  "moitie": "anodine",
+  "texte": "Vous avez sorti les poubelles devant la porte ce matin, monsieur."
+ },
+ {
+  "id": 50282,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41112,
+  "moitie": "probleme",
+  "texte": "Je me sens un peu ignoré après la réunion de ce matin."
+ },
+ {
+  "id": 50283,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41030,
+  "moitie": "anodine",
+  "texte": "Le client a encore demandé un devis avant de signer, comme pour les deux contrats précédents."
+ },
+ {
+  "id": 50284,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41048,
+  "moitie": "probleme",
+  "texte": "Tu as encore laissé la salle de réunion en désordre après la visite, comme mardi dernier."
+ },
+ {
+  "id": 50285,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41030,
+  "moitie": "probleme",
+  "texte": "Le client a encore tout remis en cause avant de signer, comme pour les deux contrats précédents."
+ },
+ {
+  "id": 50286,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41085,
+  "moitie": "anodine",
+  "texte": "Tu es très gentil avec mon frère depuis son arrivée à la maison."
+ },
+ {
+  "id": 50287,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41170,
+  "moitie": "probleme",
+  "texte": "Vous avez fait un sale travail sur la terrasse, je vous le dis."
+ },
+ {
+  "id": 50288,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41158,
+  "moitie": "anodine",
+  "texte": "Tu as répondu au client ce matin, je prépare le contrat."
+ },
+ {
+  "id": 50289,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41086,
+  "moitie": "probleme",
+  "texte": "Tu es très désorganisé, c'est pourquoi je reprends le planning."
+ },
+ {
+  "id": 50290,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41051,
+  "moitie": "probleme",
+  "texte": "Tu ne penses jamais à acheter du pain, je passe à la boulangerie ce matin."
+ },
+ {
+  "id": 50291,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41139,
+  "moitie": "anodine",
+  "texte": "Tu pourrais prendre la réunion de demain matin à ma place ?"
+ },
+ {
+  "id": 50292,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41153,
+  "moitie": "anodine",
+  "texte": "Tu as signé le dossier à temps, tout est en ordre pour la commission."
+ },
+ {
+  "id": 50293,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41002,
+  "moitie": "anodine",
+  "texte": "Tu envoies toujours les comptes rendus le vendredi matin ?"
+ },
+ {
+  "id": 50294,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41166,
+  "moitie": "probleme",
+  "texte": "Vous avez laissé les poubelles devant la porte ce matin, monsieur."
+ },
+ {
+  "id": 50295,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41093,
+  "moitie": "probleme",
+  "texte": "Tu es mou avec les enfants, ils en profitent."
+ },
+ {
+  "id": 50296,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41100,
+  "moitie": "probleme",
+  "texte": "Vous êtes très condescendant avec les clients difficiles du service."
+ },
+ {
+  "id": 50297,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41129,
+  "moitie": "probleme",
+  "texte": "Baisse la musique maintenant, j'ai du travail à finir."
+ },
+ {
+  "id": 50298,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41157,
+  "moitie": "probleme",
+  "texte": "Tu as oublié le dessert pour le repas de dimanche chez tes parents."
+ },
+ {
+  "id": 50299,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41037,
+  "moitie": "probleme",
+  "texte": "Vous ignorez encore le règlement de la copropriété malgré les travaux."
+ },
+ {
+  "id": 50300,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41085,
+  "moitie": "probleme",
+  "texte": "Tu es très méchant avec mon frère depuis son arrivée à la maison."
+ },
+ {
+  "id": 50301,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41136,
+  "moitie": "probleme",
+  "texte": "Vous me prévenez quand le colis arrive à l'accueil, point."
+ },
+ {
+  "id": 50302,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41016,
+  "moitie": "probleme",
+  "texte": "Tu arrives toujours en retard chez ta mère, elle t'attend avec le café."
+ },
+ {
+  "id": 50303,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41004,
+  "moitie": "anodine",
+  "texte": "Tu réponds toujours aux messages dans la soirée, je le sais bien."
+ },
+ {
+  "id": 50304,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41141,
+  "moitie": "probleme",
+  "texte": "Envoie-moi le lien avant midi, j'en ai besoin pour la réunion."
+ },
+ {
+  "id": 50305,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41027,
+  "moitie": "anodine",
+  "texte": "Tu as encore rendu le compte rendu avant l'heure, ce mois-ci comme le précédent."
+ },
+ {
+  "id": 50306,
+  "registre": "proche",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41111,
+  "moitie": "probleme",
+  "texte": "Je me sens abandonnée depuis ce matin, je rentre me coucher tôt."
+ },
+ {
+  "id": 50307,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41162,
+  "moitie": "probleme",
+  "texte": "Vous avez modifié le contrat sans prévenir la comptabilité, c'est noté."
+ },
+ {
+  "id": 50308,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41004,
+  "moitie": "probleme",
+  "texte": "Tu réponds toujours aux messages trois jours après, je le sais bien."
+ },
+ {
+  "id": 50309,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41146,
+  "moitie": "anodine",
+  "texte": "Je voudrais que vous régliez la facture avant la fin du mois."
+ },
+ {
+  "id": 50310,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41001,
+  "moitie": "probleme",
+  "texte": "Tu rates toujours le repas du dimanche avec ta sœur, c'est lassant."
+ },
+ {
+  "id": 50311,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41014,
+  "moitie": "anodine",
+  "texte": "Vous rendez toujours les dossiers le lundi, je les relis donc le mardi."
+ },
+ {
+  "id": 50312,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41080,
+  "moitie": "anodine",
+  "texte": "Tu es responsable de la caisse ce mois-ci, n'est-ce pas ?"
+ },
+ {
+  "id": 50313,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41112,
+  "moitie": "anodine",
+  "texte": "Je me sens un peu tendu après la réunion de ce matin."
+ },
+ {
+  "id": 50314,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41039,
+  "moitie": "probleme",
+  "texte": "Tu as encore envoyé les factures à la mauvaise adresse, comme les deux dernières semaines."
+ },
+ {
+  "id": 50315,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41025,
+  "moitie": "anodine",
+  "texte": "Tu appelles toujours ta tante le dimanche soir, ça lui fait plaisir."
+ },
+ {
+  "id": 50316,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41100,
+  "moitie": "anodine",
+  "texte": "Vous êtes très patient avec les clients difficiles du service."
+ },
+ {
+  "id": 50317,
+  "registre": "formel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41125,
+  "moitie": "anodine",
+  "texte": "Je me sens à l'aise depuis votre dernier message, pouvons-nous poursuivre ?"
+ },
+ {
+  "id": 50318,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41096,
+  "moitie": "anodine",
+  "texte": "Vous êtes ponctuel avec vos livraisons, cela se remarque."
+ },
+ {
+  "id": 50319,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41151,
+  "moitie": "probleme",
+  "texte": "Tu as laissé la cuisine en bazar hier soir, j'ai vu."
+ },
+ {
+  "id": 50320,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41077,
+  "moitie": "probleme",
+  "texte": "Tu es idiot de vouloir garer la voiture ici ?"
+ },
+ {
+  "id": 50321,
+  "registre": "formel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41103,
+  "moitie": "probleme",
+  "texte": "Vous êtes bien borné sur les règles de la copropriété, monsieur."
+ },
+ {
+  "id": 50322,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41153,
+  "moitie": "probleme",
+  "texte": "Tu as envoyé le dossier en retard, rien n'est en ordre pour la commission."
+ },
+ {
+  "id": 50323,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41080,
+  "moitie": "probleme",
+  "texte": "Tu es irresponsable de la caisse ce mois-ci, n'est-ce pas ?"
+ },
+ {
+  "id": 50324,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41092,
+  "moitie": "probleme",
+  "texte": "Tu es incompétent sur ce logiciel, pense à te former."
+ },
+ {
+  "id": 50325,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41094,
+  "moitie": "anodine",
+  "texte": "Dans les présentations aux clients, tu es plutôt sûr de toi."
+ },
+ {
+  "id": 50326,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41160,
+  "moitie": "probleme",
+  "texte": "Tu as ignoré mon message ce matin, je voulais te prévenir."
+ },
+ {
+  "id": 50327,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41126,
+  "moitie": "probleme",
+  "texte": "Tu dois passer prendre le pain en rentrant ce soir !"
+ },
+ {
+  "id": 50328,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41035,
+  "moitie": "probleme",
+  "texte": "Tu as encore mangé les croissants pour le petit-déjeuner de demain."
+ },
+ {
+  "id": 50329,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41060,
+  "moitie": "anodine",
+  "texte": "Tu n'as jamais vu la mer en hiver, on y va dimanche ?"
+ },
+ {
+  "id": 50330,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41106,
+  "moitie": "probleme",
+  "texte": "Vous êtes très paresseux dans le suivi du dossier de l'équipe commerciale."
+ },
+ {
+  "id": 50331,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "vous êtes",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41108,
+  "moitie": "probleme",
+  "texte": "Vous êtes un incapable dans ce rôle, la direction l'a remarqué."
+ },
+ {
+  "id": 50332,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "jamais",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41064,
+  "moitie": "probleme",
+  "texte": "Je ne vous ai jamais vu à l'heure à une réunion du lundi."
+ },
+ {
+  "id": 50333,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41156,
+  "moitie": "anodine",
+  "texte": "Tu as répondu à Monsieur Roux ce matin, il attend la suite."
+ },
+ {
+  "id": 50334,
+  "registre": "professionnel",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41090,
+  "moitie": "probleme",
+  "texte": "Tu es incapable de tenir une date de livraison, je préviens le client."
+ },
+ {
+  "id": 50335,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41029,
+  "moitie": "anodine",
+  "texte": "Tu as encore pris le train de sept heures, tu arrives vers midi."
+ },
+ {
+  "id": 50336,
+  "registre": "formel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41143,
+  "moitie": "probleme",
+  "texte": "Vous avez l'obligation de répondre à ce courrier avant lundi."
+ },
+ {
+  "id": 50337,
+  "registre": "professionnel",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41005,
+  "moitie": "probleme",
+  "texte": "Vous répondez toujours aux clients en retard, c'est pénible pour l'équipe."
+ },
+ {
+  "id": 50338,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41050,
+  "moitie": "probleme",
+  "texte": "Tu as encore perdu la clé de la cave ? Je dois y descendre."
+ },
+ {
+  "id": 50339,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41138,
+  "moitie": "probleme",
+  "texte": "Tu vas prêter ta voiture à Julie samedi, que ça t'arrange ou non."
+ },
+ {
+  "id": 50340,
+  "registre": "professionnel",
+  "code": "C1",
+  "mot_piege": "vous avez",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41168,
+  "moitie": "probleme",
+  "texte": "Vous avez fait un travail bâclé sur le rapport, j'ai quelques remarques."
+ },
+ {
+  "id": 50341,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41115,
+  "moitie": "probleme",
+  "texte": "Je me sens plutôt méprisé depuis notre échange avec la direction."
+ },
+ {
+  "id": 50342,
+  "registre": "formel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41173,
+  "moitie": "probleme",
+  "texte": "Si vous ne réglez pas la facture avant vendredi, nous saisissons le tribunal."
+ },
+ {
+  "id": 50343,
+  "registre": "proche",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41157,
+  "moitie": "anodine",
+  "texte": "Tu as apporté le dessert pour le repas de dimanche chez tes parents."
+ },
+ {
+  "id": 50344,
+  "registre": "formel",
+  "code": "B3",
+  "mot_piege": "encore",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41031,
+  "moitie": "anodine",
+  "texte": "Vous êtes encore dans les délais pour répondre à notre courrier du mois dernier."
+ },
+ {
+  "id": 50345,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41095,
+  "moitie": "anodine",
+  "texte": "Tu es adorable de proposer, mais on a déjà tout prévu."
+ },
+ {
+  "id": 50346,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41144,
+  "moitie": "anodine",
+  "texte": "Tu peux sortir les poubelles avant de dîner, je finis la table."
+ },
+ {
+  "id": 50347,
+  "registre": "proche",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41177,
+  "moitie": "anodine",
+  "texte": "Si tu invites tes amis ce week-end, je fais les courses vendredi."
+ },
+ {
+  "id": 50348,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41093,
+  "moitie": "anodine",
+  "texte": "Tu es patient avec les enfants, ils en profitent."
+ },
+ {
+  "id": 50349,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41075,
+  "moitie": "anodine",
+  "texte": "Tu es de bonne humeur ce matin, on fait une pause ?"
+ },
+ {
+  "id": 50350,
+  "registre": "professionnel",
+  "code": "B5",
+  "mot_piege": "je me sens",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "paire": 41121,
+  "moitie": "probleme",
+  "texte": "Je me sens un peu abandonné depuis le changement d'équipe."
+ },
+ {
+  "id": 50351,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41150,
+  "moitie": "probleme",
+  "texte": "Éteins ton ordinateur maintenant, on dîne dans cinq minutes."
+ },
+ {
+  "id": 50352,
+  "registre": "professionnel",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41136,
+  "moitie": "anodine",
+  "texte": "Pourriez-vous me prévenir quand le colis arrive à l'accueil ?"
+ },
+ {
+  "id": 50353,
+  "registre": "professionnel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41175,
+  "moitie": "anodine",
+  "texte": "Si tu finis le devis avant ce soir, je te garde sur le projet."
+ },
+ {
+  "id": 50354,
+  "registre": "formel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41176,
+  "moitie": "probleme",
+  "texte": "Si vous n'êtes pas d'accord, nous résilions votre contrat dès mars."
+ },
+ {
+  "id": 50355,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41091,
+  "moitie": "probleme",
+  "texte": "Tu es un mauvais ami pour nous depuis le déménagement."
+ },
+ {
+  "id": 50356,
+  "registre": "formel",
+  "code": "D1",
+  "mot_piege": "si",
+  "phenomene": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
+  "paire": 41176,
+  "moitie": "anodine",
+  "texte": "Si vous êtes d'accord, nous maintenons votre contrat jusqu'en mars."
+ },
+ {
+  "id": 50357,
+  "registre": "proche",
+  "code": "D3",
+  "mot_piege": "",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "paire": 41147,
+  "moitie": "anodine",
+  "texte": "Tu peux dire à Marc que je passe dimanche matin ?"
+ },
+ {
+  "id": 50358,
+  "registre": "formel",
+  "code": "C1",
+  "mot_piege": "tu as",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "paire": 41156,
+  "moitie": "probleme",
+  "texte": "Tu as oublié de répondre à Monsieur Roux ce matin, il attend la suite."
+ },
+ {
+  "id": 50359,
+  "registre": "proche",
+  "code": "A1",
+  "mot_piege": "tu es",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "paire": 41087,
+  "moitie": "probleme",
+  "texte": "Tu es odieux avec Inès, elle m'a parlé de toi hier."
+ },
+ {
+  "id": 50360,
+  "registre": "proche",
+  "code": "B3",
+  "mot_piege": "toujours",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "paire": 41025,
+  "moitie": "probleme",
+  "texte": "Tu oublies toujours d'appeler ta tante le dimanche soir, ça lui fait de la peine."
+ }
+]

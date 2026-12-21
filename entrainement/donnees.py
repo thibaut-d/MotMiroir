@@ -36,6 +36,16 @@ def variantes_llm(chemin):
     return sortie
 
 
+def paires_retenues(chemin):
+    """Phrases des paires minimales retenues. Elles ne viennent d'aucun message de la
+    base ; les deux moitiés comptent comme une seule source pour le vocabulaire."""
+    lignes = [json.loads(l) for l in Path(chemin).read_text(encoding="utf-8").splitlines()]
+    return [{"texte": l["texte"], "registre": l["registre"], "message": f"paire-{l['paire']}",
+             "index": 0, "cible": "", "criteres": dict(l["consensus"]["criteres"]),
+             "atouts": dict(l["consensus"]["atouts"]), "augmente": True}
+            for l in lignes if not l["rejets"]]
+
+
 def cibles(ex):
     """Étiquettes binaires d'une phrase : rouge, familles, critères, atouts."""
     c = set(ex["criteres"]) | set(ex["atouts"])

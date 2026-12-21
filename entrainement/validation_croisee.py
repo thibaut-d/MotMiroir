@@ -1,7 +1,7 @@
 """Compare nettoyage et augmentations par validation croisée répétée, par message.
 
 Usage : python -m entrainement.validation_croisee BASE.jsonl POSITIFS.jsonl SORTIE.json \
-            [--variantes R0,N] [--processus 4]
+            [--paires PAIRES.jsonl] [--variantes R0,N] [--processus 4]
 
 Le test gelé n'est jamais lu. Une relance reprend les plis déjà mesurés.
 """
@@ -20,11 +20,11 @@ from pathlib import Path
 from entrainement import pretraitement, pretraitement_v1
 from entrainement.augmentation import variantes_regles
 from entrainement.decision import decider
-from entrainement.donnees import exemples, variantes_llm
+from entrainement.donnees import exemples, paires_retenues, variantes_llm
 from entrainement.entrainer import ajuster, evaluer
 from outils.augmentation_llm import ECARTES, RARES
 
-VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout")
+VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+paires")
 CRITERES_RARES = frozenset(set(RARES) - ECARTES)
 REGLAGES = {"C": 0.3, "min_df": 2, "seuil_fixe": 0.5}
 
@@ -41,7 +41,7 @@ def plis(messages, k=5, repetitions=5, graine=2029):
     return sortie
 
 
-def donnees_du_pli(exs, apprentissage, variante, llm, graine):
+def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=()):
     """(originaux, données augmentées, évaluation). Seules les variantes des
     messages d'apprentissage sont utilisées."""
     if any(e["split"] == "test" for e in exs):
@@ -51,7 +51,11 @@ def donnees_du_pli(exs, apprentissage, variante, llm, graine):
     donnees = list(originaux)
     if variante in ("N+regles", "N+tout"):
         donnees += variantes_regles(originaux, set(llm), random.Random(graine))
-    if variante in ("N+llm", "N+tout"):
+    if variante == "N+llm+paires":
+        if not paires:
+            raise ValueError("cette variante demande des paires")
+        donnees += [{**p, "split": "entrainement"} for p in paires]
+    if variante in ("N+llm", "N+tout", "N+llm+paires"):
         donnees += [{**v, "split": "entrainement"} for e in originaux
                     for v in llm.get((e["message"], e["index"]), ())]
     return originaux, donnees, evaluation
@@ -64,11 +68,12 @@ def rares_f1(tetes, avec_tete):
     return statistics.mean(f1) if f1 else None
 
 
-def mesurer(base, positifs, variante, numero):
+def mesurer(base, positifs, paires, variante, numero):
     exs = [e for e in exemples(base) if e["split"] != "test"]
     apprentissage, _ = plis({e["message"] for e in exs})[numero]
     originaux, donnees, evaluation = donnees_du_pli(exs, apprentissage, variante,
-                                                   variantes_llm(positifs), numero)
+                                                   variantes_llm(positifs), numero,
+                                                   paires_retenues(paires) if paires else ())
     traits_de = (pretraitement_v1 if variante == "R0" else pretraitement).traits
     debut = time.perf_counter()
     modele, _ = ajuster(originaux, donnees, evaluation, graine=1, traits_de=traits_de, **REGLAGES)
@@ -93,12 +98,14 @@ def main(argv=None):
     a.add_argument("base")
     a.add_argument("positifs")
     a.add_argument("sortie", type=Path)
-    a.add_argument("--variantes", default=",".join(VARIANTES))
+    a.add_argument("--paires")
+    a.add_argument("--variantes")
     a.add_argument("--processus", type=int, default=4)
     args = a.parse_args(argv)
-    variantes = args.variantes.split(",")
-    if set(variantes) - set(VARIANTES):
-        a.error(f"variantes connues : {', '.join(VARIANTES)}")
+    connues = VARIANTES if args.paires else VARIANTES[:-1]
+    variantes = args.variantes.split(",") if args.variantes else connues
+    if set(variantes) - set(connues):
+        a.error(f"variantes connues : {', '.join(connues)}")
     rapport = {"reglages": REGLAGES, "mesures": {}}
     if args.sortie.exists():
         rapport = json.loads(args.sortie.read_text(encoding="utf-8"))
@@ -110,14 +117,14 @@ def main(argv=None):
             faits = rapport["mesures"].setdefault(v, {})
             for n in range(25):
                 if str(n) not in faits:
-                    taches[executeur.submit(mesurer, args.base, args.positifs, v, n)] = (v, n)
+                    taches[executeur.submit(mesurer, args.base, args.positifs, args.paires, v, n)] = (v, n)
         for tache in as_completed(taches):
             v, n = taches[tache]
             rapport["mesures"][v][str(n)] = tache.result()
             _ecrire(args.sortie, rapport)
-    if all(len(rapport["mesures"].get(v, {})) == 25 for v in VARIANTES):
+    if all(len(rapport["mesures"].get(v, {})) == 25 for v in connues):
         rapport["decision"] = decider({v: [rapport["mesures"][v][str(n)] for n in range(25)]
-                                       for v in VARIANTES})
+                                       for v in connues})
         _ecrire(args.sortie, rapport)
         print(json.dumps(rapport["decision"], ensure_ascii=False, indent=1))
     for v in variantes:

@@ -8,7 +8,8 @@ import statistics
 from scipy.stats import t
 
 GARDE_FOU = -0.01
-COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"))
+COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
+                ("N+llm+paires", "N+llm"))
 CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "familles_f1_macro")
 
 
@@ -41,7 +42,12 @@ def decider(mesures):
         retenu = "N+tout" if tout else "N+llm"
     else:
         retenu = next((v for v in ("N+llm", "N+regles") if gardes[v]), "N")
+    if "N+llm+paires" in mesures:
+        gardes["N+llm+paires"] = (ecart(mesures, "N+llm+paires", "N+llm", "fausses_alertes")[2] < 0
+                                  and ecart(mesures, "N+llm+paires", "N+llm", "objectif")[0] >= GARDE_FOU)
+        if retenu == "N+llm" and gardes["N+llm+paires"]:
+            retenu = "N+llm+paires"
     ecarts = {f"{v} - {ref}": {cle: [round(x, 4) for x in ecart(mesures, v, ref, cle)]
                                for cle in CLES if cle in mesures[v][0]}
-              for v, ref in COMPARAISONS}
+              for v, ref in COMPARAISONS if v in mesures}
     return {"gardes": gardes, "retenu": retenu, "ecarts": ecarts}

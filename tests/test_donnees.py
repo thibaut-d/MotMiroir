@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from entrainement.donnees import cibles, exemples, variantes_llm
+from entrainement.donnees import cibles, exemples, paires_retenues, variantes_llm
 
 RACINE = Path(__file__).resolve().parent.parent
 
@@ -40,6 +40,18 @@ class Donnees(unittest.TestCase):
         self.assertTrue(all(x["augmente"] and "split" not in x for x in toutes))
         self.assertEqual({k for k in toutes[0]},
                          {"texte", "registre", "message", "index", "cible", "criteres", "atouts", "augmente"})
+
+    def test_paires_retenues(self):
+        lignes = [{"paire": 7, "moitie": h, "registre": "proche", "texte": h, "rejets": r,
+                   "consensus": {"criteres": c, "atouts": {}}}
+                  for h, c, r in (("anodine", {}, []), ("probleme", {"B3": 1}, []), ("refusee", {}, ["x"]))]
+        with tempfile.TemporaryDirectory() as d:
+            chemin = Path(d) / "p.jsonl"
+            chemin.write_text("\n".join(json.dumps(x) for x in lignes), encoding="utf-8")
+            p = paires_retenues(chemin)
+        self.assertEqual([x["texte"] for x in p], ["anodine", "probleme"])
+        self.assertEqual({(x["message"], x["index"]) for x in p}, {("paire-7", 0)})
+        self.assertEqual(cibles(p[1]), {"rouge", "fam:B", "B3"})
 
 
 if __name__ == "__main__":

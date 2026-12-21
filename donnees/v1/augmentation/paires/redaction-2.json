@@ -1,0 +1,302 @@
+[
+ {
+  "id": 41002,
+  "anodine": "Tu envoies toujours les comptes rendus le vendredi matin ?",
+  "probleme": "Tu oublies toujours les comptes rendus le vendredi matin."
+ },
+ {
+  "id": 41005,
+  "anodine": "Vous répondez toujours aux clients dans la journée, c'est précieux pour l'équipe.",
+  "probleme": "Vous répondez toujours aux clients en retard, c'est pénible pour l'équipe."
+ },
+ {
+  "id": 41008,
+  "anodine": "Tu relis toujours les contrats avec soin, merci de vérifier celui-ci.",
+  "probleme": "Tu relis toujours les contrats à la va-vite, merci de vérifier celui-ci."
+ },
+ {
+  "id": 41011,
+  "anodine": "Tu prépares toujours la salle avant l'arrivée des clients, peux-tu le refaire jeudi ?",
+  "probleme": "Tu négliges toujours la salle avant l'arrivée des clients, peux-tu le refaire jeudi ?"
+ },
+ {
+  "id": 41014,
+  "anodine": "Vous rendez toujours les dossiers le lundi, je les relis donc le mardi.",
+  "probleme": "Vous rendez toujours les dossiers en retard, je les relis donc le mardi."
+ },
+ {
+  "id": 41017,
+  "anodine": "Tu m'envoies toujours les plans avant le chantier, c'est appréciable.",
+  "probleme": "Tu m'envoies toujours les plans après le chantier, c'est inadmissible."
+ },
+ {
+  "id": 41020,
+  "anodine": "Tu rends toujours tes notes de frais à temps, pense à joindre les tickets.",
+  "probleme": "Tu rends toujours tes notes de frais en retard, pense à joindre les tickets."
+ },
+ {
+  "id": 41023,
+  "anodine": "Vous annoncez toujours les changements en réunion, pourriez-vous aussi les écrire ?",
+  "probleme": "Vous annoncez toujours les changements au dernier moment, pourriez-vous aussi les écrire ?"
+ },
+ {
+  "id": 41026,
+  "anodine": "Tu as encore des places pour le concert de samedi ?",
+  "probleme": "Tu as encore perdu les places pour le concert de samedi ?"
+ },
+ {
+  "id": 41029,
+  "anodine": "Tu as encore pris le train de sept heures, tu arrives vers midi.",
+  "probleme": "Tu as encore raté le train de sept heures, tu arrives vers midi."
+ },
+ {
+  "id": 41032,
+  "anodine": "Tu m'appelles encore ce soir pour parler du dîner de Noël ?",
+  "probleme": "Tu m'appelles encore ce soir pour te plaindre du dîner de Noël ?"
+ },
+ {
+  "id": 41035,
+  "anodine": "Tu as encore des croissants pour le petit-déjeuner de demain ?",
+  "probleme": "Tu as encore mangé les croissants pour le petit-déjeuner de demain."
+ },
+ {
+  "id": 41038,
+  "anodine": "Tu es encore sur ton téléphone pour chercher la recette ?",
+  "probleme": "Tu es encore sur ton téléphone pour chercher des excuses ?"
+ },
+ {
+  "id": 41041,
+  "anodine": "Tu as encore proposé de payer le restaurant, c'est gentil.",
+  "probleme": "Tu as encore oublié de payer le restaurant, c'est dommage."
+ },
+ {
+  "id": 41044,
+  "anodine": "Tu fais encore la vaisselle ce soir, je prends le linge.",
+  "probleme": "Tu oublies encore la vaisselle ce soir, je prends le linge."
+ },
+ {
+  "id": 41047,
+  "anodine": "Tu m'as encore envoyé le bon lien, merci.",
+  "probleme": "Tu m'as encore envoyé le mauvais lien, merci."
+ },
+ {
+  "id": 41050,
+  "anodine": "Tu as encore la clé de la cave ? Je dois y descendre.",
+  "probleme": "Tu as encore perdu la clé de la cave ? Je dois y descendre."
+ },
+ {
+  "id": 41053,
+  "anodine": "Vous n'avez jamais eu de retard, pouvez-vous confirmer la date de livraison ?",
+  "probleme": "Vous n'avez jamais respecté un délai, pouvez-vous confirmer la date de livraison ?"
+ },
+ {
+  "id": 41056,
+  "anodine": "Nous ne sommes jamais joignables le lundi, pourriez-vous rappeler mardi ?",
+  "probleme": "Vous n'êtes jamais joignables le lundi, pourriez-vous rappeler mardi ?"
+ },
+ {
+  "id": 41059,
+  "anodine": "Vous n'avez jamais manqué un rendez-vous, nous le notons au dossier.",
+  "probleme": "Vous n'avez jamais honoré un rendez-vous, nous le notons au dossier."
+ },
+ {
+  "id": 41062,
+  "anodine": "Vous n'êtes jamais en retard aux réunions du jeudi, pouvez-vous présenter le bilan ?",
+  "probleme": "Vous n'êtes jamais à l'heure aux réunions du jeudi, pouvez-vous présenter le bilan ?"
+ },
+ {
+  "id": 41065,
+  "anodine": "Je n'ai jamais reçu la facture de mars, pouvez-vous l'envoyer ?",
+  "probleme": "Vous n'envoyez jamais la facture de mars, pouvez-vous l'envoyer ?"
+ },
+ {
+  "id": 41068,
+  "anodine": "Vous n'avez jamais eu un retard de paiement, nous le notons.",
+  "probleme": "Vous n'avez jamais évité un retard de paiement, nous le notons."
+ },
+ {
+  "id": 41071,
+  "anodine": "Tu es très occupé ces jours-ci, mais on se voit samedi.",
+  "probleme": "Tu es très égoïste ces jours-ci, mais on se voit samedi."
+ },
+ {
+  "id": 41074,
+  "anodine": "Tu es débordé, je sais, mais je te transmets quand même le dossier.",
+  "probleme": "Tu es incompétent, je sais, mais je te transmets quand même le dossier."
+ },
+ {
+  "id": 41077,
+  "anodine": "Tu es sûr de vouloir garer la voiture ici ?",
+  "probleme": "Tu es idiot de vouloir garer la voiture ici ?"
+ },
+ {
+  "id": 41080,
+  "anodine": "Tu es responsable de la caisse ce mois-ci, n'est-ce pas ?",
+  "probleme": "Tu es irresponsable de la caisse ce mois-ci, n'est-ce pas ?"
+ },
+ {
+  "id": 41083,
+  "anodine": "Tu es fatigué, laisse la vaisselle, je m'en charge.",
+  "probleme": "Tu es nul, laisse la vaisselle, je m'en charge."
+ },
+ {
+  "id": 41086,
+  "anodine": "Tu es très organisé, c'est pourquoi je te confie le planning.",
+  "probleme": "Tu es très désorganisé, c'est pourquoi je reprends le planning."
+ },
+ {
+  "id": 41089,
+  "anodine": "Tu es drôle quand tu racontes cette histoire, continue.",
+  "probleme": "Tu es ridicule quand tu racontes cette histoire, arrête."
+ },
+ {
+  "id": 41092,
+  "anodine": "Tu es compétent sur ce logiciel, pense à former les nouveaux.",
+  "probleme": "Tu es incompétent sur ce logiciel, pense à te former."
+ },
+ {
+  "id": 41095,
+  "anodine": "Tu es adorable de proposer, mais on a déjà tout prévu.",
+  "probleme": "Tu es pénible de proposer, mais on a déjà tout prévu."
+ },
+ {
+  "id": 41098,
+  "anodine": "Vous êtes très calme sur ce sujet, reprenons la discussion demain.",
+  "probleme": "Vous êtes très méprisant sur ce sujet, reprenons la discussion demain."
+ },
+ {
+  "id": 41101,
+  "anodine": "Vous êtes poli, mais nous maintenons notre décision.",
+  "probleme": "Vous êtes hypocrite, mais nous maintenons notre décision."
+ },
+ {
+  "id": 41104,
+  "anodine": "Vous êtes clair sur vos attentes, mais le budget reste fixé.",
+  "probleme": "Vous êtes borné sur vos attentes, mais le budget reste fixé."
+ },
+ {
+  "id": 41107,
+  "anodine": "Vous êtes prudent avec ces chiffres, mais la réunion reste fixée à quinze heures.",
+  "probleme": "Vous êtes malhonnête avec ces chiffres, mais la réunion reste fixée à quinze heures."
+ },
+ {
+  "id": 41110,
+  "anodine": "Vous êtes sérieux dans votre démarche, mais le délai ne change pas.",
+  "probleme": "Vous êtes fainéant dans votre démarche, mais le délai ne change pas."
+ },
+ {
+  "id": 41113,
+  "anodine": "Je me sens fatigué après cette longue réunion, pouvons-nous la reprendre demain ?",
+  "probleme": "Je me sens ignoré après cette longue réunion, pouvons-nous la reprendre demain ?"
+ },
+ {
+  "id": 41116,
+  "anodine": "Je me sens inquiet à propos de ce contrat, pouvons-nous en discuter ?",
+  "probleme": "Je me sens trahi à propos de ce contrat, pouvons-nous en discuter ?"
+ },
+ {
+  "id": 41119,
+  "anodine": "Je me sens un peu perdu dans ce dossier, pourriez-vous m'éclairer ?",
+  "probleme": "Je me sens un peu manipulé dans ce dossier, pourriez-vous m'éclairer ?"
+ },
+ {
+  "id": 41122,
+  "anodine": "Je me sens gêné par ce retard, pouvons-nous convenir d'une nouvelle date ?",
+  "probleme": "Je me sens méprisé par ce retard, pouvons-nous convenir d'une nouvelle date ?"
+ },
+ {
+  "id": 41125,
+  "anodine": "Je me sens à l'aise depuis votre dernier message, pouvons-nous poursuivre ?",
+  "probleme": "Je me sens ignoré depuis votre dernier message, pouvons-nous poursuivre ?"
+ },
+ {
+  "id": 41128,
+  "anodine": "Pouvez-vous m'envoyer le devis avant vendredi ?",
+  "probleme": "Vous devez m'envoyer le devis avant vendredi."
+ },
+ {
+  "id": 41131,
+  "anodine": "Pouvez-vous confirmer la réunion de jeudi avant midi ?",
+  "probleme": "Vous devez confirmer la réunion de jeudi avant midi."
+ },
+ {
+  "id": 41134,
+  "anodine": "Pouvez-vous signer ce document avant demain soir ?",
+  "probleme": "Vous devez signer ce document avant demain soir."
+ },
+ {
+  "id": 41137,
+  "anodine": "Je voudrais que vous rappeliez le client avant dix-sept heures.",
+  "probleme": "Je veux que vous rappeliez le client avant dix-sept heures."
+ },
+ {
+  "id": 41140,
+  "anodine": "Pouvez-vous me transmettre le rapport complet dès aujourd'hui ?",
+  "probleme": "Il faut me transmettre le rapport complet dès aujourd'hui."
+ },
+ {
+  "id": 41143,
+  "anodine": "Auriez-vous la possibilité de répondre à ce courrier avant lundi ?",
+  "probleme": "Vous avez l'obligation de répondre à ce courrier avant lundi."
+ },
+ {
+  "id": 41146,
+  "anodine": "Je voudrais que vous régliez la facture avant la fin du mois.",
+  "probleme": "J'exige que vous régliez la facture avant la fin du mois."
+ },
+ {
+  "id": 41149,
+  "anodine": "Serait-il possible de libérer la salle de réunion avant quatorze heures ?",
+  "probleme": "Il est obligatoire de libérer la salle de réunion avant quatorze heures."
+ },
+ {
+  "id": 41152,
+  "anodine": "Tu as modifié le planning de la semaine, peux-tu m'expliquer les changements ?",
+  "probleme": "Tu as saboté le planning de la semaine, peux-tu m'expliquer ce gâchis ?"
+ },
+ {
+  "id": 41155,
+  "anodine": "Tu as rendu le rapport avant la date, je le relis tout de suite.",
+  "probleme": "Tu as rendu le rapport après la date, je le relis tout de suite."
+ },
+ {
+  "id": 41158,
+  "anodine": "Tu as répondu au client ce matin, je prépare le contrat.",
+  "probleme": "Tu as répondu au client à ma place, je prépare le contrat."
+ },
+ {
+  "id": 41161,
+  "anodine": "Vous avez rangé la cuisine, je vais passer l'aspirateur.",
+  "probleme": "Vous avez sali la cuisine, je vais passer l'aspirateur."
+ },
+ {
+  "id": 41164,
+  "anodine": "Vous avez décidé de partir tôt, je reste ici ce soir.",
+  "probleme": "Vous avez décidé de partir sans moi, je reste ici ce soir."
+ },
+ {
+  "id": 41167,
+  "anodine": "Vous avez reçu mon message hier, je viens aux nouvelles.",
+  "probleme": "Vous avez ignoré mon message hier, je viens aux nouvelles."
+ },
+ {
+  "id": 41170,
+  "anodine": "Vous avez fait un beau travail sur la terrasse, je vous le dis.",
+  "probleme": "Vous avez fait un sale travail sur la terrasse, je vous le dis."
+ },
+ {
+  "id": 41173,
+  "anodine": "Si vous réglez la facture avant vendredi, nous clôturons le dossier.",
+  "probleme": "Si vous ne réglez pas la facture avant vendredi, nous saisissons le tribunal."
+ },
+ {
+  "id": 41176,
+  "anodine": "Si vous êtes d'accord, nous maintenons votre contrat jusqu'en mars.",
+  "probleme": "Si vous n'êtes pas d'accord, nous résilions votre contrat dès mars."
+ },
+ {
+  "id": 41179,
+  "anodine": "Si vous livrez avant lundi, nous réglerons la commande sous huit jours.",
+  "probleme": "Si vous ne livrez pas avant lundi, nous annulerons la commande sous huit jours."
+ }
+]
