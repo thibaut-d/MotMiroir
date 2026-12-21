@@ -1,3 +1,4 @@
+import json
 import unittest
 
 try:
@@ -27,6 +28,12 @@ class Decision(unittest.TestCase):
                 "N+llm": _serie(0.6), "N+tout": _serie(0.6)}
         base.update({k.replace("_", "+"): v for k, v in m.items()})
         return decider(base)["retenu"]
+
+    def test_decision_enregistrable(self):
+        mesures = {v: _serie(0.6, bruit=0.01) for v in ("R0", "N", "N+regles", "N+llm", "N+tout")}
+        d = json.loads(json.dumps(decider(mesures)))
+        self.assertEqual(d["retenu"], "N")
+        self.assertEqual(len(d["ecarts"]["N+llm - N"]["rares_f1"]), 3)
 
     def test_nettoyage_rejete(self):
         self.assertIsNone(self._retenu(N=_serie(0.58)))

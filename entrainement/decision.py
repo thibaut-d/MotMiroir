@@ -8,6 +8,8 @@ import statistics
 from scipy.stats import t
 
 GARDE_FOU = -0.01
+COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"))
+CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "familles_f1_macro")
 
 
 def intervalle(ecarts, ratio=0.25, niveau=0.90):
@@ -17,7 +19,7 @@ def intervalle(ecarts, ratio=0.25, niveau=0.90):
     n = len(ecarts)
     m = statistics.mean(ecarts)
     demi = t.ppf((1 + niveau) / 2, n - 1) * math.sqrt((1 / n + ratio) * statistics.variance(ecarts))
-    return m, m - demi, m + demi
+    return m, float(m - demi), float(m + demi)
 
 
 def ecart(mesures, variante, reference, cle):
@@ -39,4 +41,7 @@ def decider(mesures):
         retenu = "N+tout" if tout else "N+llm"
     else:
         retenu = next((v for v in ("N+llm", "N+regles") if gardes[v]), "N")
-    return {"gardes": gardes, "retenu": retenu}
+    ecarts = {f"{v} - {ref}": {cle: [round(x, 4) for x in ecart(mesures, v, ref, cle)]
+                               for cle in CLES if cle in mesures[v][0]}
+              for v, ref in COMPARAISONS}
+    return {"gardes": gardes, "retenu": retenu, "ecarts": ecarts}

@@ -19,6 +19,7 @@ from pathlib import Path
 
 from entrainement import pretraitement, pretraitement_v1
 from entrainement.augmentation import variantes_regles
+from entrainement.decision import decider
 from entrainement.donnees import exemples, variantes_llm
 from entrainement.entrainer import ajuster, evaluer
 from outils.augmentation_llm import ECARTES, RARES
@@ -81,6 +82,12 @@ def mesurer(base, positifs, variante, numero):
             "secondes": round(time.perf_counter() - debut, 1)}
 
 
+def _ecrire(sortie, rapport):
+    with open(sortie, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(rapport, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+
+
 def main(argv=None):
     a = argparse.ArgumentParser()
     a.add_argument("base")
@@ -107,9 +114,12 @@ def main(argv=None):
         for tache in as_completed(taches):
             v, n = taches[tache]
             rapport["mesures"][v][str(n)] = tache.result()
-            with open(args.sortie, "w", encoding="utf-8", newline="\n") as f:
-                json.dump(rapport, f, ensure_ascii=False, indent=1, sort_keys=True)
-                f.write("\n")
+            _ecrire(args.sortie, rapport)
+    if all(len(rapport["mesures"].get(v, {})) == 25 for v in VARIANTES):
+        rapport["decision"] = decider({v: [rapport["mesures"][v][str(n)] for n in range(25)]
+                                       for v in VARIANTES})
+        _ecrire(args.sortie, rapport)
+        print(json.dumps(rapport["decision"], ensure_ascii=False, indent=1))
     for v in variantes:
         series = list(rapport["mesures"][v].values())
         print(v, len(series), {c: round(statistics.mean(s[c] for s in series if s[c] is not None), 3)
