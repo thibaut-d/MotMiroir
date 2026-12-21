@@ -608,6 +608,7 @@ La famille B regroupe les phrases qui présentent comme un fait ce qui est une i
 - **Conseil générique.** Ce mot décrit autant ce que l'autre aurait fait que ce que vous ressentez. Vous pouvez dire l'émotion elle-même (tristesse, inquiétude…) et ce qui s'est passé.
 - **Appui et preuve.** Jugé problématique par cnv [ROSENBERG-2015, p. 41-43], les critiques du message-je [WIKIPEDIA-2026b], gottman quand le « je » contient un jugement [WILDE-2013], espere-salome [ACLYON-2021], distorsions-cognitives [ROBINSON-2021]. Accepté par eft-johnson s'il est dit sans blâme [JOHNSON-2008, p. 132 et 139] et par le Gottman Institute [WILDE-2013] ; le sentiment d'être rejeté est une expérience documentée [LEARY-1998]. Niveau : **non validé, approches en désaccord**. D'où la pondération faible retenue.
 - **Historique.** `tip_denial` (en partie, selon l'audit), `tip_feeling` (à réviser).
+- **Étude détaillée.** [Juger le prédicat, pas le « je me sens »](connaissances/pseudo-sentiments.md) : tests de l'agent et de la proposition, zone grise (blessé, déçu, sous pression), sources.
 
 ### C. Faute et responsabilité
 

@@ -57,3 +57,9 @@ python outils/verifier_connaissances.py
 | | `cps-sante-publique-france` | rédigée |
 | | `casel` | rédigée |
 | Classification automatique | `taxonomies-tal` | rédigée |
+
+## Études ciblées
+
+Une étude ciblée approfondit une question d'annotation précise à partir des fiches et d'autres sources. Elle ne suit pas le plan des fiches et n'est pas contrôlée par `verifier_connaissances.py`.
+
+- [Juger le prédicat, pas le « je me sens »](pseudo-sentiments.md) · les pseudo-sentiments (« je me sens rejeté », « je sens que tu… ») chez Rosenberg, les cadres voisins, la linguistique et le corpus historique, avec une table de décision. Elle a nourri le critère B5 de la [taxonomie](../taxonomie.md).
