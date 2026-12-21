@@ -1,0 +1,121 @@
+"""Compare nettoyage et augmentations par validation croisée répétée, par message.
+
+Usage : python -m entrainement.validation_croisee BASE.jsonl POSITIFS.jsonl SORTIE.json \
+            [--variantes R0,N] [--processus 4]
+
+Le test gelé n'est jamais lu. Une relance reprend les plis déjà mesurés.
+"""
+import os
+
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+
+import argparse
+import json
+import random
+import statistics
+import time
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from pathlib import Path
+
+from entrainement import pretraitement, pretraitement_v1
+from entrainement.augmentation import variantes_regles
+from entrainement.donnees import exemples, variantes_llm
+from entrainement.entrainer import ajuster, evaluer
+from outils.augmentation_llm import ECARTES, RARES
+
+VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout")
+CRITERES_RARES = frozenset(set(RARES) - ECARTES)
+REGLAGES = {"C": 0.3, "min_df": 2, "seuil_fixe": 0.5}
+
+
+def plis(messages, k=5, repetitions=5, graine=2029):
+    """k × repetitions couples (messages d'apprentissage, messages évalués)."""
+    sortie = []
+    for r in range(repetitions):
+        ordre = sorted(messages)
+        random.Random(graine + r).shuffle(ordre)
+        for i in range(k):
+            evalues = set(ordre[i::k])
+            sortie.append((set(ordre) - evalues, evalues))
+    return sortie
+
+
+def donnees_du_pli(exs, apprentissage, variante, llm, graine):
+    """(originaux, données augmentées, évaluation). Seules les variantes des
+    messages d'apprentissage sont utilisées."""
+    if any(e["split"] == "test" for e in exs):
+        raise ValueError("le test gelé ne participe pas à la validation croisée")
+    originaux = [{**e, "split": "entrainement"} for e in exs if e["message"] in apprentissage]
+    evaluation = [{**e, "split": "validation"} for e in exs if e["message"] not in apprentissage]
+    donnees = list(originaux)
+    if variante in ("N+regles", "N+tout"):
+        donnees += variantes_regles(originaux, set(llm), random.Random(graine))
+    if variante in ("N+llm", "N+tout"):
+        donnees += [{**v, "split": "entrainement"} for e in originaux
+                    for v in llm.get((e["message"], e["index"]), ())]
+    return originaux, donnees, evaluation
+
+
+def rares_f1(tetes, avec_tete):
+    """F1 moyen des critères rares qui ont une tête et un positif à retrouver."""
+    f1 = [m["f1"] for c, m in tetes.items()
+          if c in CRITERES_RARES and c in avec_tete and m["positifs"]]
+    return statistics.mean(f1) if f1 else None
+
+
+def mesurer(base, positifs, variante, numero):
+    exs = [e for e in exemples(base) if e["split"] != "test"]
+    apprentissage, _ = plis({e["message"] for e in exs})[numero]
+    originaux, donnees, evaluation = donnees_du_pli(exs, apprentissage, variante,
+                                                   variantes_llm(positifs), numero)
+    traits_de = (pretraitement_v1 if variante == "R0" else pretraitement).traits
+    debut = time.perf_counter()
+    modele, _ = ajuster(originaux, donnees, evaluation, graine=1, traits_de=traits_de, **REGLAGES)
+    m = evaluer(modele, evaluation, traits_de)
+    return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2,
+            "rares_f1": rares_f1(m["tetes"], set(modele["tetes"])),
+            "fausses_alertes": m["fausses_alertes_sans_probleme"],
+            "rouge_f1": m["rouge_f1"], "familles_f1_macro": m["familles_f1_macro"],
+            "tetes": m["tetes"], "tetes_entrainees": sorted(modele["tetes"]),
+            "phrases": len(donnees), "traits": len(modele["traits"]),
+            "secondes": round(time.perf_counter() - debut, 1)}
+
+
+def main(argv=None):
+    a = argparse.ArgumentParser()
+    a.add_argument("base")
+    a.add_argument("positifs")
+    a.add_argument("sortie", type=Path)
+    a.add_argument("--variantes", default=",".join(VARIANTES))
+    a.add_argument("--processus", type=int, default=4)
+    args = a.parse_args(argv)
+    variantes = args.variantes.split(",")
+    if set(variantes) - set(VARIANTES):
+        a.error(f"variantes connues : {', '.join(VARIANTES)}")
+    rapport = {"reglages": REGLAGES, "mesures": {}}
+    if args.sortie.exists():
+        rapport = json.loads(args.sortie.read_text(encoding="utf-8"))
+        if rapport["reglages"] != REGLAGES:
+            a.error("le fichier existant a d'autres réglages")
+    with ProcessPoolExecutor(args.processus) as executeur:
+        taches = {}
+        for v in variantes:
+            faits = rapport["mesures"].setdefault(v, {})
+            for n in range(25):
+                if str(n) not in faits:
+                    taches[executeur.submit(mesurer, args.base, args.positifs, v, n)] = (v, n)
+        for tache in as_completed(taches):
+            v, n = taches[tache]
+            rapport["mesures"][v][str(n)] = tache.result()
+            with open(args.sortie, "w", encoding="utf-8", newline="\n") as f:
+                json.dump(rapport, f, ensure_ascii=False, indent=1, sort_keys=True)
+                f.write("\n")
+    for v in variantes:
+        series = list(rapport["mesures"][v].values())
+        print(v, len(series), {c: round(statistics.mean(s[c] for s in series if s[c] is not None), 3)
+                               for c in ("objectif", "rares_f1", "fausses_alertes", "rouge_f1",
+                                         "familles_f1_macro", "secondes")})
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,42 @@
+"""Intervalle corrigé pour plis répétés et règles de décision, fixées avant les mesures.
+
+Voir docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md, « Mesure ».
+"""
+import math
+import statistics
+
+from scipy.stats import t
+
+GARDE_FOU = -0.01
+
+
+def intervalle(ecarts, ratio=0.25, niveau=0.90):
+    """(moyenne, borne basse, borne haute) des écarts appariés. La variance est
+    corrigée (Nadeau et Bengio) car les plis partagent leurs données ; ratio est
+    la taille de l'évaluation rapportée à celle de l'entraînement."""
+    n = len(ecarts)
+    m = statistics.mean(ecarts)
+    demi = t.ppf((1 + niveau) / 2, n - 1) * math.sqrt((1 / n + ratio) * statistics.variance(ecarts))
+    return m, m - demi, m + demi
+
+
+def ecart(mesures, variante, reference, cle):
+    """Intervalle de variante - reference, sur les plis où la mesure existe."""
+    return intervalle([a[cle] - b[cle] for a, b in zip(mesures[variante], mesures[reference], strict=True)
+                       if a[cle] is not None and b[cle] is not None])
+
+
+def decider(mesures):
+    nettoyage = ecart(mesures, "N", "R0", "objectif")
+    gardes = {"N": nettoyage[1] > GARDE_FOU}
+    for variante, cle in (("N+regles", "objectif"), ("N+llm", "rares_f1")):
+        gardes[variante] = (ecart(mesures, variante, "N", cle)[1] > 0
+                            and ecart(mesures, variante, "N", "objectif")[0] >= GARDE_FOU)
+    if not gardes["N"]:
+        retenu = None
+    elif gardes["N+regles"] and gardes["N+llm"]:
+        tout = ecart(mesures, "N+tout", "N", "objectif")[0] >= GARDE_FOU
+        retenu = "N+tout" if tout else "N+llm"
+    else:
+        retenu = next((v for v in ("N+llm", "N+regles") if gardes[v]), "N")
+    return {"gardes": gardes, "retenu": retenu}

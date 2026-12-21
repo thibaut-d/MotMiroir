@@ -73,3 +73,9 @@ def augmenter(ex, rng, n):
             texte = _faute(texte, rng)
         variantes.append({**ex, "texte": texte, "augmente": True})
     return variantes
+
+
+def variantes_regles(originaux, sources_rares, rng):
+    """Une variante par phrase, trois de plus pour les phrases sources_rares."""
+    return [v for e in originaux
+            for v in augmenter(e, rng, 4 if (e["message"], e["index"]) in sources_rares else 1)]

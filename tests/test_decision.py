@@ -1,0 +1,57 @@
+import unittest
+
+try:
+    from entrainement.decision import decider, intervalle
+    SCIPY = True
+except ModuleNotFoundError as e:
+    if e.name not in ("scipy", "numpy"):
+        raise
+    SCIPY = False
+
+
+def _serie(objectif, rares=0.4, bruit=0.0):
+    return [{"objectif": objectif + (bruit if i % 2 else -bruit), "rares_f1": rares + (bruit if i % 2 else -bruit)}
+            for i in range(24)]
+
+
+@unittest.skipUnless(SCIPY, "scipy absent")
+class Decision(unittest.TestCase):
+    def test_intervalle_corrige(self):
+        m, bas, haut = intervalle([0.01, 0.03] * 12 + [0.02])
+        self.assertAlmostEqual(m, 0.02)
+        self.assertAlmostEqual(haut - m, 1.7109 * (0.29 * 0.0001) ** 0.5, places=5)
+        self.assertAlmostEqual(m - bas, haut - m)
+
+    def _retenu(self, **m):
+        base = {"R0": _serie(0.6), "N": _serie(0.6), "N+regles": _serie(0.6),
+                "N+llm": _serie(0.6), "N+tout": _serie(0.6)}
+        base.update({k.replace("_", "+"): v for k, v in m.items()})
+        return decider(base)["retenu"]
+
+    def test_nettoyage_rejete(self):
+        self.assertIsNone(self._retenu(N=_serie(0.58)))
+
+    def test_nettoyage_garde_s_il_n_est_pas_moins_bon(self):
+        pareil = _serie(0.595)
+        self.assertEqual(self._retenu(N=pareil, N_regles=pareil, N_llm=pareil, N_tout=pareil), "N")
+
+    def test_llm_garde_sur_les_criteres_rares(self):
+        self.assertEqual(self._retenu(N_llm=_serie(0.595, rares=0.45)), "N+llm")
+
+    def test_llm_refuse_par_le_garde_fou(self):
+        self.assertEqual(self._retenu(N_llm=_serie(0.58, rares=0.45)), "N")
+
+    def test_regles_gardees_sur_l_objectif(self):
+        self.assertEqual(self._retenu(N_regles=_serie(0.62)), "N+regles")
+
+    def test_gain_incertain_refuse(self):
+        self.assertEqual(self._retenu(N_regles=_serie(0.602, bruit=0.05)), "N")
+
+    def test_les_deux(self):
+        les_deux = {"N_regles": _serie(0.62), "N_llm": _serie(0.61, rares=0.45)}
+        self.assertEqual(self._retenu(**les_deux, N_tout=_serie(0.62, rares=0.46)), "N+tout")
+        self.assertEqual(self._retenu(**les_deux, N_tout=_serie(0.55)), "N+llm")
+
+
+if __name__ == "__main__":
+    unittest.main()
