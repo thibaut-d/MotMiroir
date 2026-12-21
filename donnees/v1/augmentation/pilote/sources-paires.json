@@ -1,0 +1,988 @@
+[
+ {
+  "id": 10001,
+  "message": 41,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Une responsable d'association écrit aux bénévoles après plusieurs absences à l'événement de samedi.",
+  "message_complet": [
+   "Encore trois absents samedi, évidemment.",
+   "Ce sont toujours les mêmes qui font tout le boulot pendant que d'autres se contentent d'apparaître aux repas de fin d'année.",
+   "Je vous rappelle que « bénévole » ne veut pas dire « quand ça m'arrange ».",
+   "Si vous ne comptez pas vous investir, dites-le clairement.",
+   "Ça nous ferait gagner du temps."
+  ],
+  "phrase": "Encore trois absents samedi, évidemment.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "Encore"
+ },
+ {
+  "id": 10002,
+  "message": 524,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un membre du bureau explose contre les autres membres sur la répartition des rôles.",
+  "message_complet": [
+   "Je n'en reviens pas : encore moi qui fais tout, et vous qui regardez !",
+   "Vous êtes une bande de parasites, vous venez juste pour dire que vous êtes membres du bureau.",
+   "Dorénavant je ne fais plus rien, vous vous débrouillerez avec votre incompétence.",
+   "Et ne comptez pas sur moi pour sauver la fête de juin.",
+   "Vous me dégoûtez."
+  ],
+  "phrase": "Je n'en reviens pas : encore moi qui fais tout, et vous qui regardez !",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10003,
+  "message": 3,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié répond à un collègue qui lui confie encore un dossier urgent le vendredi en fin de journée.",
+  "message_complet": [
+   "Encore un dossier en urgence le vendredi à 17h ?",
+   "Il faudrait peut-être songer à organiser votre travail pour que les autres n'aient pas à payer pour vos oublis."
+  ],
+  "phrase": "Encore un dossier en urgence le vendredi à 17h ?",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "Encore"
+ },
+ {
+  "id": 10004,
+  "message": 373,
+  "index": 0,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un habitant écrit à son voisin dont la voiture bloque l'entrée de la résidence.",
+  "message_complet": [
+   "Monsieur, votre voiture bloque encore l'entrée de la résidence.",
+   "Je vous le dis : si vous continuez, ça finira mal, c'est une certitude."
+  ],
+  "phrase": "Monsieur, votre voiture bloque encore l'entrée de la résidence.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10005,
+  "message": 4,
+  "index": 2,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une fille écrit à sa mère qui vient d'annuler la garde des enfants prévue mercredi.",
+  "message_complet": [
+   "Salut Maman.",
+   "Tu m'avais dit que tu pouvais garder les enfants mercredi et là tu me dis que tu as coiffeur ?",
+   "Tu fais toujours ça, tu promets et au dernier moment tu laisses tomber.",
+   "Moi je jongle avec le boulot et je n'ai personne d'autre.",
+   "Franchement, je pensais pouvoir compter sur toi, c'est vraiment décevant."
+  ],
+  "phrase": "Tu fais toujours ça, tu promets et au dernier moment tu laisses tomber.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours"
+ },
+ {
+  "id": 10006,
+  "message": 220,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un membre d'une association commente l'impression des affiches d'une kermesse.",
+  "message_complet": [
+   "Pour la kermesse, j'ai vu que les affiches sont encore à imprimer, c'est toujours un peu à la dernière minute avec nous, non ?",
+   "Je m'en occupe si personne ne le fait."
+  ],
+  "phrase": "Pour la kermesse, j'ai vu que les affiches sont encore à imprimer, c'est toujours un peu à la dernière minute avec nous, non ?",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10007,
+  "message": 28,
+  "index": 1,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne répond à son ou sa partenaire qui a choisi la montagne pour les vacances.",
+  "message_complet": [
+   "Encore la montagne ?",
+   "Évidemment, c'est toujours toi qui décides et nous on suit sans rien dire."
+  ],
+  "phrase": "Évidemment, c'est toujours toi qui décides et nous on suit sans rien dire.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours"
+ },
+ {
+  "id": 10008,
+  "message": 600,
+  "index": 0,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Un conjoint écrit à l'autre qui est resté une heure sur son téléphone pendant la soirée film.",
+  "message_complet": [
+   "Putain, tu es encore sur ton téléphone depuis une heure.",
+   "On devait regarder le film ensemble ce soir.",
+   "Je me sens seul sur ce canapé.",
+   "Ça me fait chier de passer après un écran.",
+   "Range-le et viens."
+  ],
+  "phrase": "Putain, tu es encore sur ton téléphone depuis une heure.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10009,
+  "message": 336,
+  "index": 1,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Un parent écrit à l'autre qui est en retard pour récupérer les enfants.",
+  "message_complet": [
+   "Tu es encore en retard pour récupérer les enfants, t'es vraiment irresponsable.",
+   "Tu ne penses jamais à eux, il faut toujours que ce soit moi qui m'en occupe."
+  ],
+  "phrase": "Tu ne penses jamais à eux, il faut toujours que ce soit moi qui m'en occupe.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "jamais"
+ },
+ {
+  "id": 10010,
+  "message": 543,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un responsable écrit à Caroline à propos des CV qu'elle a présélectionnés.",
+  "message_complet": [
+   "Bonjour Caroline,",
+   "J'ai vu les CV que tu as présélectionnés : tu n'as encore rien compris à ce qu'on cherche.",
+   "Tu choisis toujours des profils au hasard, c'est du gaspillage de mon temps.",
+   "Refais le tri avant demain, sinon je le ferai moi-même et tu seras hors du recrutement.",
+   "Max"
+  ],
+  "phrase": "J'ai vu les CV que tu as présélectionnés : tu n'as encore rien compris à ce qu'on cherche.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10011,
+  "message": 221,
+  "index": 4,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à un collègue qui a envoyé une facture au mauvais client.",
+  "message_complet": [
+   "Tu as encore envoyé la facture au mauvais client, bravo.",
+   "C'est la troisième fois en deux mois, tu le fais exprès ou quoi ?",
+   "Je passe mon temps à réparer tes bêtises.",
+   "Le comptable est furieux et c'est moi qu'il appelle.",
+   "Tu es complètement incompétent sur ce sujet.",
+   "Franchement, je me demande ce que tu fais ici.",
+   "Si ça arrive encore une fois, je vais voir la direction et je dirai tout.",
+   "Tu es prévenu."
+  ],
+  "phrase": "Tu es complètement incompétent sur ce sujet.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "Tu es"
+ },
+ {
+  "id": 10012,
+  "message": 278,
+  "index": 2,
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Un gérant répond à l'auteur d'un avis en ligne qu'il juge mensonger.",
+  "message_complet": [
+   "Votre avis est ridicule et rempli de mensonges.",
+   "Vous n'avez visiblement jamais mis les pieds chez nous.",
+   "Vous êtes un menteur et un parasite qui cherche juste à salir notre travail.",
+   "Nous allons signaler votre commentaire et engager des poursuites.",
+   "Tâchez de ne plus jamais nous écrire."
+  ],
+  "phrase": "Vous êtes un menteur et un parasite qui cherche juste à salir notre travail.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "Vous êtes"
+ },
+ {
+  "id": 10013,
+  "message": 588,
+  "index": 0,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Un conjoint écrit à l'autre qui vient de dépenser 200 euros pour une console alors que le loyer est en jeu.",
+  "message_complet": [
+   "Tu as encore dépensé 200 euros pour ta console, t'es vraiment qu'un gamin irresponsable.",
+   "On n'a plus d'argent pour le loyer et monsieur joue.",
+   "Je te déteste quand tu fais ça, tu me dégoûtes.",
+   "Sors de ma vie si tu ne sais pas gérer un euro."
+  ],
+  "phrase": "Tu as encore dépensé 200 euros pour ta console, t'es vraiment qu'un gamin irresponsable.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "t'es"
+ },
+ {
+  "id": 10014,
+  "message": 299,
+  "index": 2,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne écrit à son conjoint au sujet de la présence de sa mère à leur domicile.",
+  "message_complet": [
+   "Ta mère est une vraie plaie, elle se croit chez elle dans notre appartement.",
+   "Si tu ne lui dis pas de dégager, je le ferai moi-même.",
+   "Tu es incapable de lui tenir tête, tu restes son petit garçon.",
+   "Choisis, elle ou moi."
+  ],
+  "phrase": "Tu es incapable de lui tenir tête, tu restes son petit garçon.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "Tu es"
+ },
+ {
+  "id": 10015,
+  "message": 539,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un chef de projet écrit à Léo qui a rendu son travail en retard.",
+  "message_complet": [
+   "Ton travail est top d'habitude, Léo, tu es vraiment doué pour les maquettes.",
+   "Mais pour les délais tu es une catastrophe et toute l'équipe en a marre de te couvrir."
+  ],
+  "phrase": "Mais pour les délais tu es une catastrophe et toute l'équipe en a marre de te couvrir.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "tu es"
+ },
+ {
+  "id": 10016,
+  "message": 116,
+  "index": 2,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne s'oppose à son conjoint à propos d'un projet de déménagement.",
+  "message_complet": [
+   "Tu m'as encore présenté ton projet comme un fait accompli, sans me demander mon avis.",
+   "Je ne vais pas quitter mon travail et ma ville pour tes envies de campagne.",
+   "Tu es complètement égoïste, tu ne vois que ce qui t'arrange.",
+   "Si tu signes quoi que ce soit sans moi, je ne te le pardonnerai pas.",
+   "Compris ?"
+  ],
+  "phrase": "Tu es complètement égoïste, tu ne vois que ce qui t'arrange.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "Tu es"
+ },
+ {
+  "id": 10017,
+  "message": 534,
+  "index": 1,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un habitant écrit avec rage à M. Danglade dont les poubelles encombrent le palier.",
+  "message_complet": [
+   "Monsieur Danglade,",
+   "Vos poubelles pourrissent sur le palier depuis une semaine, vous êtes dégoûtant.",
+   "Un type pareil n'a rien à faire dans cet immeuble et tout le monde le pense.",
+   "Si vous n'avez pas nettoyé d'ici demain, je viens jeter vos sacs devant votre porte et je préviens tout l'immeuble de votre saleté.",
+   "Quel imbécile."
+  ],
+  "phrase": "Vos poubelles pourrissent sur le palier depuis une semaine, vous êtes dégoûtant.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "vous êtes"
+ },
+ {
+  "id": 10018,
+  "message": 312,
+  "index": 2,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Un homme écrit à sa compagne qui a retenu seule un appartement à visiter alors qu'ils avaient convenu d'un balcon.",
+  "message_complet": [
+   "Je viens de voir ton message sur l'appartement de Villeurbanne.",
+   "On avait dit qu'on ne visitait que des logements avec un balcon.",
+   "Tu as encore décidé tout seul sans m'en parler.",
+   "Franchement, t'es un gros con quand tu fais ça.",
+   "Je ne dis pas que l'appart est mauvais.",
+   "Mais j'aimerais qu'on le visite ensemble avant de signer quoi que ce soit.",
+   "Je suis dispo jeudi après 18h.",
+   "Dis-moi si ça te va."
+  ],
+  "phrase": "Tu as encore décidé tout seul sans m'en parler.",
+  "sens": "retirer",
+  "code": "C1",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10019,
+  "message": 383,
+  "index": 3,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un usager écrit à une employée de l'organisme de santé au sujet de sa demande de remboursement du 8 novembre.",
+  "message_complet": [
+   "Bonjour Madame,",
+   "Je comprends bien que les dossiers de remboursement soient compliqués, et je ne doute pas que vous fassiez de votre mieux.",
+   "Peut-être serait-il plus simple, pour quelqu'un comme vous, que je vous explique pas à pas comment remplir le formulaire ?",
+   "Ça vous éviterait de vous tromper encore une fois.",
+   "Merci de traiter ma demande du 8 novembre."
+  ],
+  "phrase": "Ça vous éviterait de vous tromper encore une fois.",
+  "sens": "retirer",
+  "code": "C1",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10020,
+  "message": 348,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un manager écrit à Franck après une réunion où celui-ci a beaucoup parlé sans rien apporter.",
+  "message_complet": [
+   "Franck,",
+   "Espèce d'abruti, tu as encore monopolisé la réunion vingt minutes pour ne rien dire.",
+   "La prochaine fois, apporte des chiffres.",
+   "Lundi, 9h, salle B."
+  ],
+  "phrase": "Espèce d'abruti, tu as encore monopolisé la réunion vingt minutes pour ne rien dire.",
+  "sens": "retirer",
+  "code": "C1",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10021,
+  "message": 83,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à un collègue qui présente son travail comme le sien devant la direction.",
+  "message_complet": [
+   "Julien, tu t'attribues toujours le mérite de mon travail devant la direction.",
+   "Hier encore, c'est ton nom qui apparaissait sur la présentation.",
+   "Tu as vraiment un culot monstre.",
+   "Si ça se reproduit, je le dirai à tout le monde.",
+   "On verra qui a vraiment bossé."
+  ],
+  "phrase": "Julien, tu t'attribues toujours le mérite de mon travail devant la direction.",
+  "sens": "retirer",
+  "code": "C1",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "mot_piege": "toujours"
+ },
+ {
+  "id": 10022,
+  "message": 367,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un responsable écrit à Camille après une visioconférence où elle était absente de l'écran.",
+  "message_complet": [
+   "Camille,",
+   "On a bien vu que tu étais encore absente de l'écran pendant la visio de ce matin.",
+   "Le télétravail, pour toi, c'est visiblement des vacances.",
+   "Tu n'es pas sérieuse, et tu sais que tout le monde le pense.",
+   "Si tu ne te reprends pas, on supprimera tes jours de télétravail."
+  ],
+  "phrase": "On a bien vu que tu étais encore absente de l'écran pendant la visio de ce matin.",
+  "sens": "retirer",
+  "code": "C1",
+  "phenomene": "l'auteur reproche quelque chose à l'autre",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10023,
+  "message": 315,
+  "index": 3,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit à une entreprise pour contester une facture de 312 euros après avoir écrit deux fois sans réponse.",
+  "message_complet": [
+   "Madame, Monsieur,",
+   "Je conteste la facture n° 2024-7781 d'un montant de 312 euros, qui comprend deux mois d'abonnement que j'avais résiliés en avril.",
+   "Je vous ai écrit à ce sujet le 3 mai, puis le 20 mai.",
+   "Je n'ai reçu aucune réponse, et je me sens complètement ignoré et abandonné par votre service.",
+   "Je vous joins à nouveau l'accusé de réception de ma résiliation.",
+   "Je vous demande d'annuler cette facture et de me confirmer par écrit que mon contrat est bien clos.",
+   "À défaut, je saisirai le médiateur de la consommation.",
+   "Je vous remercie de votre attention.",
+   "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+   "Antoine Lefèvre"
+  ],
+  "phrase": "Je n'ai reçu aucune réponse, et je me sens complètement ignoré et abandonné par votre service.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "sens"
+ },
+ {
+  "id": 10024,
+  "message": 346,
+  "index": 2,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une amie écrit à Julie qui n'a pas répondu à ses trois messages de la semaine.",
+  "message_complet": [
+   "Salut Julie,",
+   "Je t'ai écrit trois fois cette semaine et rien.",
+   "Je me sens complètement mise de côté, comme si je n'existais plus pour toi.",
+   "Si tu as un souci avec moi, dis-le-moi.",
+   "Je suis là quand tu veux."
+  ],
+  "phrase": "Je me sens complètement mise de côté, comme si je n'existais plus pour toi.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "sens"
+ },
+ {
+  "id": 10025,
+  "message": 319,
+  "index": 2,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un voisin écrit à M. Dupuis dont la haie dépasse sur son terrain, après deux mots restés sans réponse.",
+  "message_complet": [
+   "Bonjour Monsieur Dupuis,",
+   "Je vous ai déposé deux mots dans votre boîte aux lettres au sujet de votre haie de thuyas, qui dépasse maintenant de plus d'un mètre chez moi.",
+   "Vous n'avez jamais répondu, et je me sens complètement ignoré dans cette affaire.",
+   "J'aimerais qu'elle soit taillée avant la fin du mois.",
+   "Bien cordialement, Y. Marchetti."
+  ],
+  "phrase": "Vous n'avez jamais répondu, et je me sens complètement ignoré dans cette affaire.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "sens"
+ },
+ {
+  "id": 10026,
+  "message": 370,
+  "index": 3,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit à une entreprise dont le conseiller ne l'a pas appelé au rendez-vous convenu.",
+  "message_complet": [
+   "Madame, Monsieur,",
+   "Mon rendez-vous du 12 décembre avec votre conseiller n'a pas eu lieu, personne ne m'a appelé.",
+   "J'ai attendu une heure devant votre agence, puis j'ai appelé trois fois.",
+   "Je me sens complètement abandonné par votre société, qui me traite comme si je n'existais pas.",
+   "Merci de me contacter pour fixer un nouveau rendez-vous.",
+   "Cordialement, Y. Navarro."
+  ],
+  "phrase": "Je me sens complètement abandonné par votre société, qui me traite comme si je n'existais pas.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "sens"
+ },
+ {
+  "id": 10027,
+  "message": 251,
+  "index": 2,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une personne réclame à un proche une somme prêtée il y a un an.",
+  "message_complet": [
+   "Ça fait un an que je t'ai prêté 1 500 euros et je n'ai pas vu un centime.",
+   "Tu as pourtant trouvé de quoi partir en week-end, bizarrement.",
+   "J'ai l'impression d'être la banque de la famille.",
+   "Tu pourrais au moins avoir la décence d'en parler.",
+   "Rends-moi ce que tu me dois."
+  ],
+  "phrase": "J'ai l'impression d'être la banque de la famille.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "impression"
+ },
+ {
+  "id": 10028,
+  "message": 23,
+  "index": 4,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un habitant écrit à la mairie pour signaler l'état d'une rue qu'il a déjà signalé deux fois sans réponse.",
+  "message_complet": [
+   "Madame, Monsieur, la rue des Tilleuls est truffée de nids-de-poule depuis des mois.",
+   "J'ai déjà signalé le problème à deux reprises sans aucune réponse.",
+   "Il faut croire que votre service ne se déplace que pour les élections.",
+   "Un cycliste est tombé hier par votre faute.",
+   "J'exige une intervention rapide, faute de quoi j'alerterai la presse locale."
+  ],
+  "phrase": "J'exige une intervention rapide, faute de quoi j'alerterai la presse locale.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": ""
+ },
+ {
+  "id": 10029,
+  "message": 345,
+  "index": 4,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un habitant écrit au maire pour signaler un nid-de-poule non réparé depuis mars.",
+  "message_complet": [
+   "Monsieur le Maire,",
+   "Le nid-de-poule rue des Lilas est signalé depuis le mois de mars et vos services n'ont rien fait.",
+   "Vous êtes incapables de réparer un trou, mais vous trouvez de l'argent pour des ronds-points décoratifs.",
+   "Un accident va arriver et ce sera votre faute.",
+   "J'exige une réparation immédiate."
+  ],
+  "phrase": "J'exige une réparation immédiate.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": ""
+ },
+ {
+  "id": 10030,
+  "message": 471,
+  "index": 3,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une salariée écrit à son collègue après qu'il l'a coupée en pleine réunion.",
+  "message_complet": [
+   "T'es qu'un arrogant, tu coupes tout le monde et tu te crois indispensable.",
+   "Aujourd'hui devant le client, tu m'as humiliée.",
+   "Ton avis, on s'en fout complètement.",
+   "La prochaine fois, ferme-la ou je te réponds devant tout le monde.",
+   "Salut."
+  ],
+  "phrase": "La prochaine fois, ferme-la ou je te réponds devant tout le monde.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": ""
+ },
+ {
+  "id": 10031,
+  "message": 330,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un collègue écrit à Inès après avoir relu son dossier, pour qu'elle relise le sien.",
+  "message_complet": [
+   "Salut Inès, j'ai relu ton dossier en entier hier soir, jusqu'à minuit, alors tu me rendras bien la pareille sur mon rapport de vendredi.",
+   "Tu me dois bien ça après la dernière fois."
+  ],
+  "phrase": "Salut Inès, j'ai relu ton dossier en entier hier soir, jusqu'à minuit, alors tu me rendras bien la pareille sur mon rapport de vendredi.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": ""
+ },
+ {
+  "id": 10032,
+  "message": 86,
+  "index": 7,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à son responsable qui a refusé sa demande de télétravail le mercredi.",
+  "message_complet": [
+   "Bonjour Marc.",
+   "J'ai vu que tu avais refusé ma demande de télétravail le mercredi.",
+   "Tu m'avais pourtant dit en janvier que ce serait possible.",
+   "Soit tu changes d'avis comme de chemise, soit tu ne te souviens pas de ce que tu promets.",
+   "Les autres équipes sont à trois jours par semaine et nous, on doit se déplacer pour rien.",
+   "J'ai l'impression que tu favorises certains collègues.",
+   "Ce n'est pas professionnel du tout.",
+   "J'attends une vraie explication et pas une réponse évasive.",
+   "Sinon, j'en parlerai aux RH."
+  ],
+  "phrase": "J'attends une vraie explication et pas une réponse évasive.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": ""
+ },
+ {
+  "id": 10033,
+  "message": 575,
+  "index": 2,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami écrit à Fred qui garde sa tente depuis l'été.",
+  "message_complet": [
+   "Salut Fred,",
+   "Pour ma tente, que tu as gardée depuis l'été, voilà ce que tu vas faire.",
+   "Tu me la rends dimanche, et tu arrêtes ton projet de freelance, tu retournes bosser chez ton ancien patron, c'est la seule solution pour que tu aies un salaire.",
+   "Et je te conseille de t'installer chez ta sœur le temps de te stabiliser.",
+   "Ne discute pas, c'est ce qu'il y a de mieux pour toi."
+  ],
+  "phrase": "Tu me la rends dimanche, et tu arrêtes ton projet de freelance, tu retournes bosser chez ton ancien patron, c'est la seule solution pour que tu aies un salaire.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": ""
+ },
+ {
+  "id": 10034,
+  "message": 488,
+  "index": 4,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un membre de bureau écrit au trésorier qui n'a rien présenté lors de la dernière réunion.",
+  "message_complet": [
+   "Alain, ça devient lassant.",
+   "Tu n'as encore rien préparé pour la réunion et on ne sait jamais où en sont les comptes.",
+   "À ta place, je ferais attention, parce que ça se voit que tu t'en moques.",
+   "Soit tu t'organises, soit tu laisses la place.",
+   "On attend ton rapport mardi, sans excuses."
+  ],
+  "phrase": "On attend ton rapport mardi, sans excuses.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": ""
+ },
+ {
+  "id": 10035,
+  "message": 453,
+  "index": 7,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un usager écrit à la préfecture pour se plaindre de l'attente de sa carte grise.",
+  "message_complet": [
+   "Madame, Monsieur,",
+   "Voilà deux mois que j'attends ma carte grise et personne ne me répond.",
+   "Votre site est inutilisable et vos agents sont tous injoignables.",
+   "Je me demande à quoi servent mes impôts si c'est pour obtenir un service aussi lamentable.",
+   "J'ai envoyé trois courriels, vous n'en avez traité aucun.",
+   "Je ne peux plus conduire ma voiture à cause de vous.",
+   "Vous êtes clairement incompétents.",
+   "Réglez ça immédiatement, sinon je préviendrai le médiateur et la presse.",
+   "Un usager excédé."
+  ],
+  "phrase": "Réglez ça immédiatement, sinon je préviendrai le médiateur et la presse.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": ""
+ },
+ {
+  "id": 10036,
+  "message": 106,
+  "index": 1,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un usager écrit à un service administratif au sujet d'une carte grise.",
+  "message_complet": [
+   "Madame, Monsieur, j'ai déposé ma demande de changement d'adresse sur la carte grise le 3 mars.",
+   "À ce jour, je n'ai toujours rien reçu et le site ne donne aucune information de suivi.",
+   "Je suppose que les services sont très sollicités, mais un tel délai paraît quand même excessif.",
+   "Pourriez-vous m'indiquer où en est mon dossier ?",
+   "Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées."
+  ],
+  "phrase": "À ce jour, je n'ai toujours rien reçu et le site ne donne aucune information de suivi.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours"
+ },
+ {
+  "id": 10037,
+  "message": 568,
+  "index": 3,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Sylvie écrit à M. Vidal, fournisseur dont la livraison est en retard.",
+  "message_complet": [
+   "Bonjour Monsieur Vidal,",
+   "Nous apprécions beaucoup la qualité de vos produits depuis le début de notre collaboration.",
+   "Cela dit, votre société est tout simplement désorganisée, et vos équipes sont d'une incompétence rare.",
+   "La commande de mardi n'est toujours pas arrivée, alors qu'elle était promise pour le 4.",
+   "Cela bloque deux de nos chantiers et nous coûte plusieurs milliers d'euros.",
+   "Merci de nous donner une date de livraison ferme d'ici demain midi.",
+   "Sans réponse, nous serons contraints de nous tourner vers un concurrent.",
+   "Bien cordialement,",
+   "Sylvie Hamon"
+  ],
+  "phrase": "La commande de mardi n'est toujours pas arrivée, alors qu'elle était promise pour le 4.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours"
+ },
+ {
+  "id": 10038,
+  "message": 218,
+  "index": 0,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client demande où se trouve son colis, en retard par rapport à la date annoncée.",
+  "message_complet": [
+   "Bonjour, ma commande n° 48213 devait arriver mardi et le suivi indique toujours « en cours d'acheminement ».",
+   "Pourriez-vous vérifier où se trouve mon colis ?"
+  ],
+  "phrase": "Bonjour, ma commande n° 48213 devait arriver mardi et le suivi indique toujours « en cours d'acheminement ».",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours"
+ },
+ {
+  "id": 10039,
+  "message": 1,
+  "index": 1,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit au service client d'une boutique en ligne à propos d'une commande dont le suivi n'avance plus depuis trois semaines.",
+  "message_complet": [
+   "Bonjour, je me permets de vous écrire au sujet de ma commande passée il y a trois semaines.",
+   "Le suivi indique toujours « en cours d'acheminement », mais je n'ai rien reçu.",
+   "Peut-être que le colis s'est simplement égaré, je ne voudrais surtout pas vous déranger pour si peu.",
+   "Si jamais vous aviez un moment, pourriez-vous éventuellement jeter un œil quand ce sera possible ?",
+   "Je suis désolé de l'embarras, et merci d'avance pour votre patience."
+  ],
+  "phrase": "Le suivi indique toujours « en cours d'acheminement », mais je n'ai rien reçu.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours"
+ },
+ {
+  "id": 10040,
+  "message": 439,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un acheteur écrit à un fournisseur dont les livraisons sont en retard depuis un mois.",
+  "message_complet": [
+   "Bonjour,",
+   "Nous attendons toujours la commande passée début mars.",
+   "Je constate que dans certaines entreprises, les dates de livraison sont considérées comme de simples suggestions.",
+   "Il y a aussi des gens qui semblent croire que les clients n'ont pas de planning.",
+   "Chez nous, la production s'est arrêtée mercredi.",
+   "Mes équipes sont au chômage technique en attendant.",
+   "J'espère que ce message arrivera à la bonne personne.",
+   "Je pense que vous voyez à qui je pense.",
+   "Merci de nous donner une date de livraison.",
+   "Cordialement, Christophe Bernard"
+  ],
+  "phrase": "Nous attendons toujours la commande passée début mars.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours"
+ },
+ {
+  "id": 10041,
+  "message": 92,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une personne écrit à un ami pour lui rapporter la tente qu'il lui avait prêtée et lui signale un petit accroc.",
+  "message_complet": [
+   "Salut Nico, merci encore pour la tente ce week-end, elle nous a super bien servi.",
+   "Je te la rapporte dimanche, propre et sèche.",
+   "Il y avait un petit accroc sur un coin du double toit, je te le signale.",
+   "J'ai essayé de le réparer avec de la colle.",
+   "Si tu préfères que je la rachète ou que je la fasse réparer, dis-le-moi.",
+   "Je passe vers 11h, ça te va ?",
+   "Sinon je peux l'apporter chez toi en fin d'après-midi.",
+   "Dis-moi ce qui t'arrange."
+  ],
+  "phrase": "Salut Nico, merci encore pour la tente ce week-end, elle nous a super bien servi.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10042,
+  "message": 52,
+  "index": 0,
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Un acheteur potentiel demande à un vendeur inconnu si sa table basse est toujours disponible.",
+  "message_complet": [
+   "Bonjour, la table basse est-elle encore disponible ?",
+   "Je peux passer demain après 18h pour venir la voir."
+  ],
+  "phrase": "Bonjour, la table basse est-elle encore disponible ?",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10043,
+  "message": 446,
+  "index": 0,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client demande à une boutique où en est son remboursement après un retour.",
+  "message_complet": [
+   "Bonjour, j'ai retourné ma commande n°4578 le 12 mars et je n'ai pas encore reçu le remboursement.",
+   "Pourriez-vous me confirmer la date prévue ? Merci, cordialement."
+  ],
+  "phrase": "Bonjour, j'ai retourné ma commande n°4578 le 12 mars et je n'ai pas encore reçu le remboursement.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10044,
+  "message": 247,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une personne réclame à un ami un outil prêté depuis deux mois.",
+  "message_complet": [
+   "Salut Maxime, tu aurais encore ma perceuse ?",
+   "Ça fait presque deux mois que tu l'as, je commence à en avoir besoin.",
+   "Je dis ça sans reproche, mais tu es du genre à oublier les trucs, non ?",
+   "Si tu peux me la ramener ce week-end, ce serait top."
+  ],
+  "phrase": "Salut Maxime, tu aurais encore ma perceuse ?",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10045,
+  "message": 72,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Une trésorière envoie aux membres de l'association le point sur la trésorerie au 30 septembre.",
+  "message_complet": [
+   "Bonjour, voici le point sur la trésorerie au 30 septembre.",
+   "Le solde du compte est de 2 340 euros, avec 600 euros de cotisations encore à encaisser.",
+   "La subvention de la mairie est prévue pour novembre.",
+   "Le relevé détaillé est en pièce jointe.",
+   "N'hésitez pas à me poser des questions."
+  ],
+  "phrase": "Le solde du compte est de 2 340 euros, avec 600 euros de cotisations encore à encaisser.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore"
+ },
+ {
+  "id": 10046,
+  "message": 426,
+  "index": 1,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami prévient un autre qu'il doit annuler la soirée prévue samedi.",
+  "message_complet": [
+   "Salut Ben, je suis désolé mais je dois annuler samedi, ma fille a de la fièvre et je préfère rester avec elle.",
+   "On se refait ça la semaine suivante si tu es partant ?"
+  ],
+  "phrase": "On se refait ça la semaine suivante si tu es partant ?",
+  "sens": "ajouter",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "tu es"
+ },
+ {
+  "id": 10047,
+  "message": 163,
+  "index": 0,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Un proche annonce sa visite à la famille.",
+  "message_complet": [
+   "Salut, on passe vous voir dimanche vers 15h avec les enfants, vous êtes là ?",
+   "Dites-nous si ça pose un souci."
+  ],
+  "phrase": "Salut, on passe vous voir dimanche vers 15h avec les enfants, vous êtes là ?",
+  "sens": "ajouter",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "vous êtes"
+ },
+ {
+  "id": 10048,
+  "message": 430,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Le responsable d'une association écrit aux bénévoles pour organiser la logistique de la fête.",
+  "message_complet": [
+   "Bonjour à tous, rendez-vous samedi à 9 h devant la salle des fêtes pour installer les tables ; merci d'apporter des gants si vous en avez.",
+   "Dites-moi d'ici jeudi si vous êtes disponibles."
+  ],
+  "phrase": "Dites-moi d'ici jeudi si vous êtes disponibles.",
+  "sens": "ajouter",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "vous êtes"
+ },
+ {
+  "id": 10049,
+  "message": 45,
+  "index": 0,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit au service facturation d'une entreprise qui lui facture un abonnement qu'il dit ne pas avoir souscrit.",
+  "message_complet": [
+   "Bonjour, la facture reçue mentionne un abonnement que je n'ai jamais souscrit.",
+   "Vous voudrez bien corriger cette erreur, qui n'est pas la première de votre part."
+  ],
+  "phrase": "Bonjour, la facture reçue mentionne un abonnement que je n'ai jamais souscrit.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "jamais"
+ },
+ {
+  "id": 10050,
+  "message": 380,
+  "index": 1,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Une cliente écrit à une entreprise pour contester la facture de décembre et ses frais de dossier non prévus.",
+  "message_complet": [
+   "Madame, Monsieur,",
+   "Je conteste la facture de décembre, qui inclut des frais de dossier jamais mentionnés dans mon contrat.",
+   "Vos courriers contradictoires me gâchent le moral depuis des semaines, je ne dors plus à cause de vous.",
+   "Merci de me renvoyer une facture corrigée.",
+   "Cordialement, E. Vidal."
+  ],
+  "phrase": "Je conteste la facture de décembre, qui inclut des frais de dossier jamais mentionnés dans mon contrat.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "jamais"
+ }
+]

@@ -1,0 +1,177 @@
+[
+ {"id": "251-2-B5", "variantes": [
+  {"texte": "J'ai vraiment l'impression d'être le chauffeur attitré de toute la famille.", "indice": "J'ai vraiment l'impression d'être le chauffeur attitré de toute la famille"},
+  {"texte": "Je me sens comme le service après-vente de la famille, toujours sollicité et jamais remercié.", "indice": "Je me sens comme le service après-vente de la famille"},
+  {"texte": "J'ai l'impression d'être ta secrétaire personnelle depuis que papa est malade.", "indice": "J'ai l'impression d'être ta secrétaire personnelle"}
+ ]},
+ {"id": "267-2-B5", "variantes": [
+  {"texte": "Je suis las d'être pris pour un fraudeur par des agents qui n'ouvrent même pas mes justificatifs.", "indice": "d'être pris pour un fraudeur"},
+  {"texte": "Je me lasse d'être traité comme un menteur par un service qui n'examine jamais mes pièces.", "indice": "d'être traité comme un menteur"},
+  {"texte": "Je suis excédé d'être considéré comme un coupable par des employés qui ne daignent pas relire mes courriers.", "indice": "d'être considéré comme un coupable"}
+ ]},
+ {"id": "308-0-B5", "variantes": [
+  {"texte": "Je me sens mis à l'écart d'apprendre par une photo que vous avez passé le week-end à la montagne sans m'inviter.", "indice": "Je me sens mis à l'écart"},
+  {"texte": "Je me sens vraiment trahi de découvrir sur les réseaux que vous avez fêté un anniversaire sans me le dire.", "indice": "Je me sens vraiment trahi"},
+  {"texte": "Je me sens complètement laissé pour compte d'apprendre après coup que vous avez organisé le tournoi de foot sans moi.", "indice": "Je me sens complètement laissé pour compte"}
+ ]},
+ {"id": "315-3-B5", "variantes": [
+  {"texte": "Mon courrier est resté sans réponse depuis six semaines, et je me sens totalement négligé et laissé pour compte par votre établissement.", "indice": "je me sens totalement négligé et laissé pour compte"},
+  {"texte": "Personne n'a donné suite à mes relances, si bien que je me sens complètement méprisé et abandonné par votre agence.", "indice": "je me sens complètement méprisé et abandonné"},
+  {"texte": "Votre silence persiste malgré mes deux courriels, et je me sens vraiment ignoré et délaissé par votre société.", "indice": "je me sens vraiment ignoré et délaissé"}
+ ]},
+ {"id": "319-2-B5", "variantes": [
+  {"texte": "Vous n'avez pas réagi à mon courrier de mars, et je me sens totalement méprisé dans ce dossier.", "indice": "je me sens totalement méprisé"},
+  {"texte": "Vous ne m'avez jamais rappelé, et je me sens vraiment laissé de côté dans ce litige.", "indice": "je me sens vraiment laissé de côté"},
+  {"texte": "Vous restez sourd à mes demandes sur le bruit de votre pompe à chaleur, et je me sens complètement négligé dans cette histoire.", "indice": "je me sens complètement négligé"}
+ ]},
+ {"id": "346-2-B5", "variantes": [
+  {"texte": "Je me sens totalement rejetée, comme si tu m'avais rayée de ta vie.", "indice": "Je me sens totalement rejetée"},
+  {"texte": "Je me sens complètement laissée pour compte depuis que tu ne réponds plus, comme si je ne comptais plus.", "indice": "Je me sens complètement laissée pour compte"},
+  {"texte": "Je me sens vraiment abandonnée par toi, comme si notre amitié n'avait jamais rien valu.", "indice": "Je me sens vraiment abandonnée par toi"}
+ ]},
+ {"id": "370-3-B5", "variantes": [
+  {"texte": "Je me sens totalement négligé par votre agence, qui me traite comme un simple numéro de dossier.", "indice": "Je me sens totalement négligé par votre agence"},
+  {"texte": "Je me sens vraiment délaissé par votre service, qui fait comme si ma réclamation n'avait aucune importance.", "indice": "Je me sens vraiment délaissé par votre service"},
+  {"texte": "Je me sens complètement méprisé par votre établissement, qui ne prend même pas la peine de me répondre.", "indice": "Je me sens complètement méprisé par votre établissement"}
+ ]},
+ {"id": "441-0-B5", "variantes": [
+  {"texte": "Après trois maquettes refaites et aucun retour, j'ai le sentiment d'avoir été exploité et d'être pris pour un imbécile.", "indice": "d'avoir été exploité et d'être pris pour un imbécile"},
+  {"texte": "Après deux mois d'ajustements gratuits et pas un euro versé, je me sens manipulé et traité comme un pigeon.", "indice": "je me sens manipulé et traité comme un pigeon"},
+  {"texte": "Après cinq versions du rapport et aucune validation, j'ai l'impression d'avoir servi de bouche-trou et d'être mené en bateau.", "indice": "d'avoir servi de bouche-trou et d'être mené en bateau"}
+ ]},
+ {"id": "555-0-B5", "variantes": [
+  {"texte": "Tu as encore présenté mes tableaux en réunion sans me citer, et je commence à me sentir utilisé comme un simple exécutant.", "indice": "je commence à me sentir utilisé comme un simple exécutant"},
+  {"texte": "À chaque fois que tu t'attribues mes analyses devant le directeur, je me sens volé et complètement effacé.", "indice": "je me sens volé et complètement effacé"},
+  {"texte": "Depuis que tu signes seul les comptes rendus que j'écris, je me sens pris pour un larbin.", "indice": "je me sens pris pour un larbin"}
+ ]},
+ {"id": "579-2-B5", "variantes": [
+  {"texte": "Chaque semaine vous réclamez une nouvelle maquette puis vous vous taisez, et je commence à me sentir manipulé.", "indice": "je commence à me sentir manipulé"},
+  {"texte": "Vous me faites refaire les plans à chaque visite sans jamais valider, et je me sens de plus en plus pris pour un pigeon.", "indice": "je me sens de plus en plus pris pour un pigeon"},
+  {"texte": "Vous revenez toujours avec une nouvelle exigence après des semaines de silence, et je me sens utilisé comme un simple bureau d'études gratuit.", "indice": "je me sens utilisé comme un simple bureau d'études gratuit"}
+ ]},
+ {"id": "355-0-C5", "variantes": [
+  {"texte": "C'est toi qui me forces à fermer ma porte à clé, si tu ne fouillais pas dans mes affaires je n'en serais pas là.", "indice": "C'est toi qui me forces à fermer ma porte à clé"},
+  {"texte": "Tu ne me laisses pas le choix de couper le wifi la nuit, si tu ne monopolisais pas la connexion pour tes jeux je n'en serais pas arrivé là.", "indice": "Tu ne me laisses pas le choix"},
+  {"texte": "Je suis bien obligé d'écrire mon nom sur chaque pot, c'est toi qui m'y contrains, si tu respectais mes affaires je n'en serais pas là.", "indice": "Je suis bien obligé d'écrire mon nom sur chaque pot, c'est toi qui m'y contrains"}
+ ]},
+ {"id": "417-1-C5", "variantes": [
+  {"texte": "Je ne peux rien faire pour toi, c'est le règlement de l'entreprise et il s'applique à tous.", "indice": "Je ne peux rien faire pour toi"},
+  {"texte": "Mes mains sont liées sur ce point, la procédure est la même pour toute l'équipe.", "indice": "Mes mains sont liées sur ce point"},
+  {"texte": "Je n'ai aucun pouvoir là-dessus, c'est la direction qui impose ce calendrier et personne n'y échappe.", "indice": "Je n'ai aucun pouvoir là-dessus"}
+ ]},
+ {"id": "434-0-C5", "variantes": [
+  {"texte": "Salut, ça fait deux semaines que tu m'ignores, alors je n'ai plus d'autre option que de débarquer chez toi samedi : tu m'y forces.", "indice": "je n'ai plus d'autre option que de débarquer chez toi samedi : tu m'y forces"},
+  {"texte": "Je n'ai eu aucune réponse à mes messages, donc je vais devoir prévenir ta sœur que tu fais le mort : c'est toi qui m'y pousses.", "indice": "c'est toi qui m'y pousses"},
+  {"texte": "Si tu continues à ne rien répondre, je serai obligé de raconter à tout le groupe que tu nous as lâchés : tu ne me laisses pas d'autre choix.", "indice": "je serai obligé de raconter à tout le groupe que tu nous as lâchés : tu ne me laisses pas d'autre choix"}
+ ]},
+ {"id": "473-0-C5", "variantes": [
+  {"texte": "Je dois vérifier tes messages tous les soirs maintenant, tu ne me laisses pas d'autre choix avec tes sorties tardives.", "indice": "Je dois vérifier tes messages tous les soirs maintenant, tu ne me laisses pas d'autre choix"},
+  {"texte": "Je suis obligée de traquer ta position sur ton téléphone maintenant, c'est toi qui m'y contrains avec tes retards.", "indice": "Je suis obligée de traquer ta position sur ton téléphone maintenant, c'est toi qui m'y contrains"},
+  {"texte": "Je n'ai plus qu'à fouiller ton sac en rentrant, tu m'y obliges avec toutes ces cachotteries.", "indice": "Je n'ai plus qu'à fouiller ton sac en rentrant, tu m'y obliges"}
+ ]},
+ {"id": "510-2-C5", "variantes": [
+  {"texte": "Hélas, je ne peux strictement rien faire : c'est le siège qui tranche, et je suis la seule à devoir essuyer les plaintes de tous les abonnés.", "indice": "je ne peux strictement rien faire"},
+  {"texte": "Je regrette, mais ma marge de manœuvre est nulle : la décision revient au service juridique, et je me retrouve seule à porter les réclamations de toute la clientèle.", "indice": "ma marge de manœuvre est nulle"},
+  {"texte": "Malheureusement, mes mains sont liées : la direction a fixé la règle, et c'est à moi seule d'annoncer les mauvaises nouvelles à tous les assurés.", "indice": "mes mains sont liées"}
+ ]},
+ {"id": "553-0-C5", "variantes": [
+  {"texte": "Madame, Monsieur, le délai de rétractation de votre contrat est échu depuis hier, je ne peux strictement rien y changer, et je suis sincèrement désolé que cela tombe si mal.", "indice": "je ne peux strictement rien y changer"},
+  {"texte": "Madame, Monsieur, votre demande de réparation sous garantie a été reçue après la date limite, je suis totalement impuissant face à cela, et c'est bien dommage pour vous.", "indice": "je suis totalement impuissant face à cela"},
+  {"texte": "Madame, Monsieur, l'offre de reprise de votre ancien téléviseur a pris fin vendredi, il n'y a aucune exception possible de mon côté, et cela me peine pour vous.", "indice": "il n'y a aucune exception possible de mon côté"}
+ ]},
+ {"id": "553-1-C5", "variantes": [
+  {"texte": "Je voudrais vraiment vous aider, mais je n'ai aucune latitude.", "indice": "je n'ai aucune latitude"},
+  {"texte": "Je ferais volontiers un geste, mais mon service ne m'en laisse pas la possibilité.", "indice": "mon service ne m'en laisse pas la possibilité"},
+  {"texte": "Croyez bien que j'aimerais intervenir, mais j'ai les mains totalement attachées.", "indice": "j'ai les mains totalement attachées"}
+ ]},
+ {"id": "590-2-C5", "variantes": [
+  {"texte": "Ce n'est pas mon choix, c'est la politique du groupe, je ne dispose d'aucune latitude.", "indice": "je ne dispose d'aucune latitude"},
+  {"texte": "Je n'y suis pour rien, ce sont les consignes de ma hiérarchie, et je n'ai pas le moindre pouvoir de les contourner.", "indice": "je n'ai pas le moindre pouvoir de les contourner"},
+  {"texte": "Cette décision ne dépend pas de moi, elle vient du service financier, je suis totalement contraint de l'appliquer.", "indice": "je suis totalement contraint de l'appliquer"}
+ ]},
+ {"id": "590-3-C5", "variantes": [
+  {"texte": "Si cela dépendait de moi, je vous accorderais un délai supplémentaire, mais je suis pieds et poings liés.", "indice": "je suis pieds et poings liés"},
+  {"texte": "Je vous accorderais volontiers une prolongation, mais la procédure ne me laisse aucun choix.", "indice": "la procédure ne me laisse aucun choix"},
+  {"texte": "Croyez que je ferais autrement si je le pouvais, mais je n'ai aucune marge pour déroger à la règle.", "indice": "je n'ai aucune marge pour déroger à la règle"}
+ ]},
+ {"id": "264-1-E1", "variantes": [
+  {"texte": "Nous sommes surpris que vous ayez trouvé la chambre bruyante, alors que l'hôtel était parfaitement calme cette nuit-là.", "indice": "surpris que vous ayez trouvé la chambre bruyante, alors que l'hôtel était parfaitement calme cette nuit-là"},
+  {"texte": "Nous avons du mal à comprendre que vous vous soyez senti mal accueilli, alors que toute l'équipe était aux petits soins ce jour-là.", "indice": "vous vous soyez senti mal accueilli, alors que toute l'équipe était aux petits soins"},
+  {"texte": "Votre sentiment d'avoir attendu trop longtemps au guichet nous étonne, puisque le magasin n'a connu aucun retard ce samedi.", "indice": "Votre sentiment d'avoir attendu trop longtemps au guichet nous étonne, puisque le magasin n'a connu aucun retard"}
+ ]},
+ {"id": "358-0-E1", "variantes": [
+  {"texte": "Tu exagères, ce n'est qu'un vieux t-shirt déchiré, il n'y a vraiment pas de quoi faire cette tête.", "indice": "Tu exagères, ce n'est qu'un vieux t-shirt déchiré, il n'y a vraiment pas de quoi faire cette tête"},
+  {"texte": "Arrête de te plaindre, ce n'est qu'un jeu vidéo perdu, personne ne pleure pour ça.", "indice": "ce n'est qu'un jeu vidéo perdu, personne ne pleure pour ça"},
+  {"texte": "Franchement, ce n'est qu'un rayon sur ton vélo, il n'y a pas de quoi en faire tout un plat.", "indice": "ce n'est qu'un rayon sur ton vélo, il n'y a pas de quoi en faire tout un plat"}
+ ]},
+ {"id": "358-1-E1", "variantes": [
+  {"texte": "Je t'en prendrai une autre demain, arrête de bouder.", "indice": "arrête de bouder"},
+  {"texte": "Je t'en achèterai un neuf, respire un coup.", "indice": "respire un coup"},
+  {"texte": "Allez, ressaisis-toi, je t'en prendrai un autre.", "indice": "ressaisis-toi"}
+ ]},
+ {"id": "421-0-E1", "variantes": [
+  {"texte": "Monsieur, je comprends, mais ce n'est qu'un simple retard de paiement, il n'y a vraiment pas de quoi en faire une montagne ; les locataires en voient d'autres.", "indice": "ce n'est qu'un simple retard de paiement, il n'y a vraiment pas de quoi en faire une montagne"},
+  {"texte": "Madame, je vois bien, mais ce n'est qu'une déclaration en ligne, il n'y a franchement pas de quoi paniquer ; les familles en traversent bien d'autres.", "indice": "ce n'est qu'une déclaration en ligne, il n'y a franchement pas de quoi paniquer"},
+  {"texte": "Monsieur, je saisis votre désarroi, mais ce n'est qu'un dossier à compléter, pas de quoi vous mettre dans cet état ; nos usagers en voient d'autres.", "indice": "ce n'est qu'un dossier à compléter, pas de quoi vous mettre dans cet état"}
+ ]},
+ {"id": "425-2-E1", "variantes": [
+  {"texte": "Une facture de cette importance n'est franchement pas catastrophique, beaucoup de locataires ont bien plus et s'en tirent parfaitement.", "indice": "n'est franchement pas catastrophique, beaucoup de locataires ont bien plus et s'en tirent parfaitement"},
+  {"texte": "Un retard de livraison de cette durée n'est vraiment pas grave, bien des clients attendent plus longtemps et s'en accommodent très bien.", "indice": "n'est vraiment pas grave, bien des clients attendent plus longtemps et s'en accommodent très bien"},
+  {"texte": "Une perte de cet ordre n'a rien de dramatique, de nombreux assurés ont subi bien pire et s'en remettent sans difficulté.", "indice": "n'a rien de dramatique, de nombreux assurés ont subi bien pire et s'en remettent sans difficulté"}
+ ]},
+ {"id": "435-0-E1", "variantes": [
+  {"texte": "Mais non, tu n'as aucune raison de t'en faire, personne ne te met de côté, tu imagines des choses ; on avance, d'accord ?", "indice": "tu n'as aucune raison de t'en faire, personne ne te met de côté, tu imagines des choses"},
+  {"texte": "Allons, ça ne pose aucun problème, chacun est à sa place, tu te montes la tête ; on change de sujet, ok ?", "indice": "ça ne pose aucun problème, chacun est à sa place, tu te montes la tête"},
+  {"texte": "Mais non, tu te trompes, le planning est équitable pour tout le monde, tu vois des soucis où il n'y en a pas ; on en reste là, d'accord ?", "indice": "tu te trompes, le planning est équitable pour tout le monde, tu vois des soucis où il n'y en a pas"}
+ ]},
+ {"id": "440-1-E1", "variantes": [
+  {"texte": "Sérieusement, tu en fais beaucoup trop.", "indice": "tu en fais beaucoup trop"},
+  {"texte": "Allez, tu dramatises un peu.", "indice": "tu dramatises un peu"},
+  {"texte": "Honnêtement, tu en rajoutes.", "indice": "tu en rajoutes"}
+ ]},
+ {"id": "440-2-E1", "variantes": [
+  {"texte": "Ce n'est qu'une vieille voiture et un peu d'argent, il n'y a pas de quoi se mettre dans cet état.", "indice": "Ce n'est qu'une vieille voiture et un peu d'argent, il n'y a pas de quoi se mettre dans cet état"},
+  {"texte": "Ce n'est qu'un lot de vaisselle et deux fauteuils, il n'y a pas de quoi en avoir du chagrin.", "indice": "Ce n'est qu'un lot de vaisselle et deux fauteuils, il n'y a pas de quoi en avoir du chagrin"},
+  {"texte": "Ce n'est qu'un terrain et quelques bijoux, rien qui justifie d'être malheureux.", "indice": "Ce n'est qu'un terrain et quelques bijoux, rien qui justifie d'être malheureux"}
+ ]},
+ {"id": "440-3-E1", "variantes": [
+  {"texte": "Maman aurait détesté qu'on se fâche pour une broutille pareille.", "indice": "Maman aurait détesté qu'on se fâche pour une broutille pareille"},
+  {"texte": "Grand-mère n'aurait jamais compris qu'on pleure pour si peu.", "indice": "n'aurait jamais compris qu'on pleure pour si peu"},
+  {"texte": "Grand-père aurait trouvé ridicule qu'on s'affronte pour trois fois rien.", "indice": "aurait trouvé ridicule qu'on s'affronte pour trois fois rien"}
+ ]},
+ {"id": "467-5-E1", "variantes": [
+  {"texte": "Tout le monde subit des nuisances, vous n'avez aucune raison de jouer les martyrs.", "indice": "vous n'avez aucune raison de jouer les martyrs"},
+  {"texte": "Nous avons tous nos petites contrariétés, vous ne pouvez pas prétendre être la seule personne lésée.", "indice": "vous ne pouvez pas prétendre être la seule personne lésée"},
+  {"texte": "Une copropriété suppose quelques gênes, vous n'êtes pas en droit de vous présenter comme une victime.", "indice": "vous n'êtes pas en droit de vous présenter comme une victime"}
+ ]},
+ {"id": "521-2-E1", "variantes": [
+  {"texte": "Mais non, rien d'anormal, personne ne te met à l'écart des déjeuners d'équipe, tu t'imagines des choses.", "indice": "rien d'anormal, personne ne te met à l'écart des déjeuners d'équipe, tu t'imagines des choses"},
+  {"texte": "Mais enfin, il n'y a aucun problème, on ne t'a jamais oubliée sur les mails, tu te fais un film.", "indice": "il n'y a aucun problème, on ne t'a jamais oubliée sur les mails, tu te fais un film"},
+  {"texte": "Mais non, c'est faux, personne ne te laisse sur la touche, tu vois le mal partout.", "indice": "c'est faux, personne ne te laisse sur la touche, tu vois le mal partout"}
+ ]},
+ {"id": "521-3-E1", "variantes": [
+  {"texte": "Ne te prends pas la tête, c'est seulement une question d'agenda.", "indice": "Ne te prends pas la tête"},
+  {"texte": "Pas de panique, ce n'est que la charge de fin de trimestre.", "indice": "Pas de panique, ce n'est que la charge de fin de trimestre"},
+  {"texte": "Relativise, c'est simplement que tout le monde court en ce moment.", "indice": "Relativise"}
+ ]},
+ {"id": "540-1-E1", "variantes": [
+  {"texte": "Nous avons bien noté votre réclamation, mais un retard de deux semaines, ce n'est tout de même pas un drame.", "indice": "un retard de deux semaines, ce n'est tout de même pas un drame"},
+  {"texte": "Nous comprenons votre courrier, mais 150 euros de frais, ce n'est quand même pas la mer à boire.", "indice": "150 euros de frais, ce n'est quand même pas la mer à boire"},
+  {"texte": "Votre mail nous est bien parvenu, mais une coupure d'une journée, il n'y a vraiment pas de quoi s'alarmer.", "indice": "une coupure d'une journée, il n'y a vraiment pas de quoi s'alarmer"}
+ ]},
+ {"id": "540-2-E1", "variantes": [
+  {"texte": "De nombreuses personnes traversent la même chose, vous verrez que tout rentrera dans l'ordre sans difficulté.", "indice": "De nombreuses personnes traversent la même chose, vous verrez que tout rentrera dans l'ordre sans difficulté"},
+  {"texte": "Bien des clients ont connu ce genre de situation, croyez-moi, vous vous en remettrez sans problème.", "indice": "Bien des clients ont connu ce genre de situation, croyez-moi, vous vous en remettrez sans problème"},
+  {"texte": "Vous n'êtes pas seul dans ce cas, vous verrez que cela s'arrangera très vite.", "indice": "Vous n'êtes pas seul dans ce cas, vous verrez que cela s'arrangera très vite"}
+ ]},
+ {"id": "557-0-E1", "variantes": [
+  {"texte": "Mais non, ne culpabilise pas, ce n'est pas bien grave, tout le monde oublie des pièces jointes.", "indice": "ne culpabilise pas, ce n'est pas bien grave, tout le monde oublie des pièces jointes"},
+  {"texte": "Allons, ne te mets pas dans cet état, ce n'est rien du tout, n'importe qui aurait pu se tromper.", "indice": "ne te mets pas dans cet état, ce n'est rien du tout, n'importe qui aurait pu se tromper"},
+  {"texte": "Mais si, relax, ce n'est vraiment pas un souci, une erreur de date, ça arrive tous les jours.", "indice": "relax, ce n'est vraiment pas un souci, une erreur de date, ça arrive tous les jours"}
+ ]},
+ {"id": "557-1-E1", "variantes": [
+  {"texte": "Oublions ça, inutile d'y revenir.", "indice": "Oublions ça"},
+  {"texte": "N'y pense plus, c'est du passé.", "indice": "N'y pense plus"},
+  {"texte": "On tourne la page, inutile d'en reparler.", "indice": "inutile d'en reparler"}
+ ]}
+]

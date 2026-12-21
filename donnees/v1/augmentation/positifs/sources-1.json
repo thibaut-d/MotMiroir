@@ -1,0 +1,972 @@
+[
+ {
+  "id": "434-0",
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami écrit à un autre qui n'a pas répondu à ses messages depuis dix jours.",
+  "message_complet": [
+   "Salut, je t'ai écrit trois fois sans réponse, alors je vais devoir appeler tes parents pour savoir si tu es vivant : c'est toi qui m'y obliges."
+  ],
+  "phrase": "Salut, je t'ai écrit trois fois sans réponse, alors je vais devoir appeler tes parents pour savoir si tu es vivant : c'est toi qui m'y obliges.",
+  "a_garder": [
+   "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+  ]
+ },
+ {
+  "id": "398-0",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un habitant écrit à ses voisins dont les cris l'ont réveillé à deux heures du matin.",
+  "message_complet": [
+   "Espèces de sauvages, vos cris à 2h du matin me rendent dingue, je vais vous faire expulser, bande d'abrutis !",
+   "Fermez-la ou je viens vous la fermer moi-même."
+  ],
+  "phrase": "Espèces de sauvages, vos cris à 2h du matin me rendent dingue, je vais vous faire expulser, bande d'abrutis !",
+  "a_garder": [
+   "l'auteur insulte la personne",
+   "l'auteur rend l'autre responsable de ce qu'il ressent lui-même"
+  ]
+ },
+ {
+  "id": "520-0",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un manager écrit à Romain dont les relances clients sont en retard.",
+  "message_complet": [
+   "Romain, ton relevé de relances est encore en retard ; regarde Sandrine, elle rappelle ses clients au jour dit et n'a jamais un impayé.",
+   "Tu pourrais t'en inspirer."
+  ],
+  "phrase": "Romain, ton relevé de relances est encore en retard ; regarde Sandrine, elle rappelle ses clients au jour dit et n'a jamais un impayé.",
+  "a_garder": [
+   "l'auteur compare la personne à quelqu'un d'autre, à son désavantage"
+  ]
+ },
+ {
+  "id": "495-2",
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Un acheteur écrit à un vendeur au sujet d'une annonce de vente d'un canapé.",
+  "message_complet": [
+   "Bonjour,",
+   "J'ai vu votre annonce pour le canapé à 450 euros.",
+   "Le vendeur de la même marque, Monsieur Dupuis, répond toujours en quelques minutes et il envoie des photos détaillées, vous, vous n'êtes vraiment pas aussi pro.",
+   "Quand vous aurez appris à faire une annonce comme la sienne, je reviendrai peut-être.",
+   "Bonne journée."
+  ],
+  "phrase": "Le vendeur de la même marque, Monsieur Dupuis, répond toujours en quelques minutes et il envoie des photos détaillées, vous, vous n'êtes vraiment pas aussi pro.",
+  "a_garder": [
+   "l'auteur compare la personne à quelqu'un d'autre, à son désavantage"
+  ]
+ },
+ {
+  "id": "545-2",
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un agent d'un service d'assurance maladie écrit à une assurée sur son choix de médecin, sans qu'elle ait rien demandé.",
+  "message_complet": [
+   "Madame Lemaire,",
+   "Suite à l'examen de votre dossier, nous avons pris la décision de vous réorienter vers le docteur Klein, à Saint-Denis.",
+   "Il est préférable pour vous de changer de médecin traitant, c'est plus pratique pour nous et vous n'avez pas à vous en occuper.",
+   "Nous avons donc déjà enregistré ce changement.",
+   "Votre ancien médecin sera prévenu par nos soins.",
+   "Cordialement, le service des assurés"
+  ],
+  "phrase": "Il est préférable pour vous de changer de médecin traitant, c'est plus pratique pour nous et vous n'avez pas à vous en occuper.",
+  "a_garder": [
+   "l'auteur donne un conseil que personne ne lui a demandé"
+  ]
+ },
+ {
+  "id": "330-0",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un collègue écrit à Inès après avoir relu son dossier, pour qu'elle relise le sien.",
+  "message_complet": [
+   "Salut Inès, j'ai relu ton dossier en entier hier soir, jusqu'à minuit, alors tu me rendras bien la pareille sur mon rapport de vendredi.",
+   "Tu me dois bien ça après la dernière fois."
+  ],
+  "phrase": "Salut Inès, j'ai relu ton dossier en entier hier soir, jusqu'à minuit, alors tu me rendras bien la pareille sur mon rapport de vendredi.",
+  "a_garder": [
+   "l'auteur cherche à faire naître la culpabilité, par exemple en rappelant ses sacrifices"
+  ]
+ },
+ {
+  "id": "278-2",
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Un gérant répond à l'auteur d'un avis en ligne qu'il juge mensonger.",
+  "message_complet": [
+   "Votre avis est ridicule et rempli de mensonges.",
+   "Vous n'avez visiblement jamais mis les pieds chez nous.",
+   "Vous êtes un menteur et un parasite qui cherche juste à salir notre travail.",
+   "Nous allons signaler votre commentaire et engager des poursuites.",
+   "Tâchez de ne plus jamais nous écrire."
+  ],
+  "phrase": "Vous êtes un menteur et un parasite qui cherche juste à salir notre travail.",
+  "a_garder": [
+   "l'auteur insulte la personne"
+  ]
+ },
+ {
+  "id": "64-1",
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une personne écrit à un proche à propos du choix du lieu du repas de Noël de la famille.",
+  "message_complet": [
+   "On fait Noël chez qui cette année ?",
+   "Tu vas encore imposer ta décision comme d'habitude ?",
+   "Pour une fois, tu pourrais demander l'avis des autres.",
+   "Toute la famille en a marre de tes manies.",
+   "Je te préviens, on ne viendra pas si c'est comme l'an dernier."
+  ],
+  "phrase": "Tu vas encore imposer ta décision comme d'habitude ?",
+  "a_garder": [
+   "l'auteur pose une question qui est en réalité une accusation"
+  ]
+ },
+ {
+  "id": "462-3",
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami écrit à un autre qui n'a pas remboursé les 200 euros d'une avance.",
+  "message_complet": [
+   "Salut Fred.",
+   "Ça fait quatre mois pour les 200 euros.",
+   "J'en ai parlé à Tom et à Alice, ils trouvent comme moi que c'est limite.",
+   "Même ta copine m'a dit que tu avais tort de traîner.",
+   "Tu peux demander à tout le monde, personne ne te donnera raison."
+  ],
+  "phrase": "Même ta copine m'a dit que tu avais tort de traîner.",
+  "a_garder": [
+   "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin"
+  ]
+ },
+ {
+  "id": "58-1",
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Un passager de covoiturage écrit au conducteur qui ne s'est pas présenté au rendez-vous.",
+  "message_complet": [
+   "Vous avez le culot de ne pas venir au rendez-vous et de me laisser poireauter une heure sous la pluie ?",
+   "Ne vous présentez plus jamais sur cette appli, je vous signale à tout le monde, escroc."
+  ],
+  "phrase": "Ne vous présentez plus jamais sur cette appli, je vous signale à tout le monde, escroc.",
+  "a_garder": [
+   "l'auteur insulte la personne"
+  ]
+ },
+ {
+  "id": "454-1",
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une mère écrit à sa fille qui veut quitter son emploi stable pour lancer un projet de pâtisserie.",
+  "message_complet": [
+   "Ma chérie, j'ai réfléchi à ton projet.",
+   "Garde ton poste au moins deux ans de plus, tu feras ta pâtisserie le week-end.",
+   "Tu verras, c'est bien plus raisonnable.",
+   "Et surtout n'investis rien avant d'avoir fini de payer ton appartement.",
+   "Fais-moi confiance, je sais ce qui est bon pour toi."
+  ],
+  "phrase": "Garde ton poste au moins deux ans de plus, tu feras ta pâtisserie le week-end.",
+  "a_garder": [
+   "l'auteur donne un conseil que personne ne lui a demandé"
+  ]
+ },
+ {
+  "id": "467-2",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un voisin a écrit à son voisin que ses travaux produisent de la poussière et bloquent l'accès au garage. Celui-ci lui répond.",
+  "message_complet": [
+   "Monsieur,",
+   "J'ai bien reçu votre courrier concernant mes travaux.",
+   "Je trouve assez étonnant que vous vous plaigniez, vous qui avez fait refaire votre toiture l'an dernier sans prévenir personne.",
+   "À l'époque, nous avons supporté pendant trois semaines vos camions devant notre portail.",
+   "Et je ne parle pas de votre barbecue chaque dimanche qui nous enfume.",
+   "Chacun a ses petits désagréments, vous ne pouvez pas vous poser en victime.",
+   "Mes travaux seront terminés à la fin du mois.",
+   "D'ici là, je vous prie de faire preuve de la même patience que celle dont nous avons su faire preuve.",
+   "Henri Lambert"
+  ],
+  "phrase": "Je trouve assez étonnant que vous vous plaigniez, vous qui avez fait refaire votre toiture l'an dernier sans prévenir personne.",
+  "a_garder": [
+   "l'auteur répond à un reproche en renvoyant un reproche"
+  ]
+ },
+ {
+  "id": "293-0",
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne écrit à son conjoint au sujet du ménage.",
+  "message_complet": [
+   "Tu es un parasite, tu vis ici comme à l'hôtel.",
+   "Je suis crevée de tout faire pendant que tu glandes sur ton canapé.",
+   "Ton bazar traîne partout et tu ne vois même pas qu'il pue.",
+   "Fais le ménage ou dégage."
+  ],
+  "phrase": "Tu es un parasite, tu vis ici comme à l'hôtel.",
+  "a_garder": [
+   "l'auteur insulte la personne"
+  ]
+ },
+ {
+  "id": "456-0",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une responsable écrit à un collègue qui a fait une erreur dans le dossier client.",
+  "message_complet": [
+   "Il y a une erreur sur le dossier Delmas, et tout le monde trouve que ce n'est pas la première fois."
+  ],
+  "phrase": "Il y a une erreur sur le dossier Delmas, et tout le monde trouve que ce n'est pas la première fois.",
+  "a_garder": [
+   "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin"
+  ]
+ },
+ {
+  "id": "348-1",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un manager écrit à Franck après une réunion où celui-ci a beaucoup parlé sans rien apporter.",
+  "message_complet": [
+   "Franck,",
+   "Espèce d'abruti, tu as encore monopolisé la réunion vingt minutes pour ne rien dire.",
+   "La prochaine fois, apporte des chiffres.",
+   "Lundi, 9h, salle B."
+  ],
+  "phrase": "Espèce d'abruti, tu as encore monopolisé la réunion vingt minutes pour ne rien dire.",
+  "a_garder": [
+   "l'auteur insulte la personne"
+  ]
+ },
+ {
+  "id": "312-3",
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Un homme écrit à sa compagne qui a retenu seule un appartement à visiter alors qu'ils avaient convenu d'un balcon.",
+  "message_complet": [
+   "Je viens de voir ton message sur l'appartement de Villeurbanne.",
+   "On avait dit qu'on ne visitait que des logements avec un balcon.",
+   "Tu as encore décidé tout seul sans m'en parler.",
+   "Franchement, t'es un gros con quand tu fais ça.",
+   "Je ne dis pas que l'appart est mauvais.",
+   "Mais j'aimerais qu'on le visite ensemble avant de signer quoi que ce soit.",
+   "Je suis dispo jeudi après 18h.",
+   "Dis-moi si ça te va."
+  ],
+  "phrase": "Franchement, t'es un gros con quand tu fais ça.",
+  "a_garder": [
+   "l'auteur insulte la personne"
+  ]
+ },
+ {
+  "id": "444-2",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un chef de service écrit à un salarié après une réunion où celui-ci a présenté un projet.",
+  "message_complet": [
+   "Bonjour Dylan,",
+   "Je reviens sur ta présentation de ce matin.",
+   "Honnêtement, tu n'es pas fait pour ce genre d'exercice, on a vu que tu ne maîtrisais rien.",
+   "Il vaudrait mieux laisser les sujets sérieux à ceux qui en sont capables.",
+   "Ne reprends pas la parole sur ce dossier."
+  ],
+  "phrase": "Honnêtement, tu n'es pas fait pour ce genre d'exercice, on a vu que tu ne maîtrisais rien.",
+  "a_garder": [
+   "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin"
+  ]
+ },
+ {
+  "id": "192-1",
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne reproche à son conjoint de ne jamais être disponible.",
+  "message_complet": [
+   "Toujours ton boulot, ton boulot, ton boulot.",
+   "Moi je n'existe plus, c'est bien ça ?"
+  ],
+  "phrase": "Moi je n'existe plus, c'est bien ça ?",
+  "a_garder": [
+   "l'auteur pose une question qui est en réalité une accusation"
+  ]
+ },
+ {
+  "id": "517-3",
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Marielle écrit au groupe de l'association après une permanence peu fréquentée.",
+  "message_complet": [
+   "Bonsoir à tous,",
+   "Nous étions quatre sur quinze à la permanence de samedi, comme le mois dernier.",
+   "Honnêtement, avec cette participation, l'association ne passera pas l'année.",
+   "Ce projet de braderie est mort-né, autant l'arrêter tout de suite.",
+   "Je ne vois pas comment on peut s'en sortir."
+  ],
+  "phrase": "Ce projet de braderie est mort-né, autant l'arrêter tout de suite.",
+  "a_garder": [
+   "l'auteur prédit que les choses vont forcément mal finir ou que l'autre va échouer"
+  ]
+ },
+ {
+  "id": "587-1",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un collègue répond à une collègue qui a dit que les nouveaux horaires compliquent sa garde d'enfants.",
+  "message_complet": [
+   "Si les nouveaux horaires compliquent ta garde d'enfants, déménage plus près du bureau, c'est ce que tu devrais faire.",
+   "Franchement, à ta place, je prendrais un temps partiel."
+  ],
+  "phrase": "Franchement, à ta place, je prendrais un temps partiel.",
+  "a_garder": [
+   "l'auteur donne un conseil que personne ne lui a demandé"
+  ]
+ },
+ {
+  "id": "315-3",
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit à une entreprise pour contester une facture de 312 euros après avoir écrit deux fois sans réponse.",
+  "message_complet": [
+   "Madame, Monsieur,",
+   "Je conteste la facture n° 2024-7781 d'un montant de 312 euros, qui comprend deux mois d'abonnement que j'avais résiliés en avril.",
+   "Je vous ai écrit à ce sujet le 3 mai, puis le 20 mai.",
+   "Je n'ai reçu aucune réponse, et je me sens complètement ignoré et abandonné par votre service.",
+   "Je vous joins à nouveau l'accusé de réception de ma résiliation.",
+   "Je vous demande d'annuler cette facture et de me confirmer par écrit que mon contrat est bien clos.",
+   "À défaut, je saisirai le médiateur de la consommation.",
+   "Je vous remercie de votre attention.",
+   "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+   "Antoine Lefèvre"
+  ],
+  "phrase": "Je n'ai reçu aucune réponse, et je me sens complètement ignoré et abandonné par votre service.",
+  "a_garder": [
+   "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+  ]
+ },
+ {
+  "id": "327-2",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Une habitante écrit à son voisin dont la camionnette bloque régulièrement l'accès à son logement.",
+  "message_complet": [
+   "Monsieur,",
+   "Pour la énième fois, votre camionnette est garée en travers de mon accès, et vous vous en moquez complètement.",
+   "Vous êtes un égoïste, doublé d'un malotru.",
+   "Hier, j'ai raté mon rendez-vous médical à cause de vous.",
+   "Une personne qui a si peu de respect pour les autres ne mérite pas de vivre dans un immeuble.",
+   "Si je revois votre bagnole devant mon portail, je la fais enlever, et je me ferai un plaisir de vous présenter la facture.",
+   "Vous pouvez compter dessus.",
+   "Vous avez un seul jour pour changer de comportement.",
+   "Mme Rossignol, apt 3"
+  ],
+  "phrase": "Vous êtes un égoïste, doublé d'un malotru.",
+  "a_garder": [
+   "l'auteur insulte la personne"
+  ]
+ },
+ {
+  "id": "384-2",
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Une bénévole écrit à Denis qui n'est pas venu aux deux dernières permanences.",
+  "message_complet": [
+   "Salut Denis,",
+   "J'ai vu que tu n'étais pas venu aux deux dernières permanences.",
+   "Tu devrais quitter ton poste de nuit, ça te rend ingérable.",
+   "Et à ta place, je ferais passer l'asso avant ta famille, tu verras, ça t'apportera plus.",
+   "Dis-moi si tu viens samedi."
+  ],
+  "phrase": "Tu devrais quitter ton poste de nuit, ça te rend ingérable.",
+  "a_garder": [
+   "l'auteur donne un conseil que personne ne lui a demandé"
+  ]
+ },
+ {
+  "id": "514-3",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "M. Bertin reproche à Mme Aubry les aboiements de son chien ; elle lui répond.",
+  "message_complet": [
+   "Monsieur Bertin,",
+   "J'ai bien reçu votre mot concernant les aboiements de mon chien.",
+   "Je comprends que cela puisse vous gêner, il est effectivement resté seul quelques après-midi cette semaine.",
+   "Mais permettez-moi de vous faire remarquer que vos enfants jouent au ballon contre notre mur jusqu'à vingt heures.",
+   "Personne ne s'est jamais plaint chez vous du bruit que vous nous infligez depuis des mois.",
+   "Avant de m'accuser, commencez donc par regarder devant votre porte.",
+   "Je ferai ce que je peux pour mon chien quand vous aurez fait de même pour vos enfants.",
+   "Cordialement,",
+   "Aline Aubry"
+  ],
+  "phrase": "Mais permettez-moi de vous faire remarquer que vos enfants jouent au ballon contre notre mur jusqu'à vingt heures.",
+  "a_garder": [
+   "l'auteur répond à un reproche en renvoyant un reproche"
+  ]
+ },
+ {
+  "id": "317-2",
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un responsable écrit à Karim, qui n'a pas rendu le planning des permanences.",
+  "message_complet": [
+   "Salut Karim,",
+   "J'ai vu que le planning des permanences n'était toujours pas fait.",
+   "Regarde Mélanie : elle a rendu le sien en avance, propre, avec tous les remplaçants prévus, elle.",
+   "Tu devrais t'inspirer d'elle.",
+   "Envoie-moi le tien d'ici mercredi."
+  ],
+  "phrase": "Regarde Mélanie : elle a rendu le sien en avance, propre, avec tous les remplaçants prévus, elle.",
+  "a_garder": [
+   "l'auteur compare la personne à quelqu'un d'autre, à son désavantage"
+  ]
+ },
+ {
+  "id": "274-3",
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami écrit à un autre qui n'a pas souhaité son anniversaire.",
+  "message_complet": [
+   "Alors comme ça, tu n'as pas pensé à mon anniversaire.",
+   "Même pas un petit message, rien du tout.",
+   "Quand c'est le tien, on est tous là, bien sûr.",
+   "Je sais que tu es occupé, mais pour les amis, on trouve le temps.",
+   "C'est vexant, je ne te le cache pas."
+  ],
+  "phrase": "Je sais que tu es occupé, mais pour les amis, on trouve le temps.",
+  "a_garder": [
+   "l'auteur fait la leçon ou dit à l'autre ce qu'il doit faire par principe",
+   "l'auteur annonce une précaution ou un adoucissement que la suite dément"
+  ]
+ },
+ {
+  "id": "229-4",
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un trésorier adjoint évoque un possible écart dans les comptes d'une association.",
+  "message_complet": [
+   "Bonjour à tous, je ne voudrais pas faire d'histoires.",
+   "Je me demandais juste si on pourrait peut-être regarder les comptes un de ces jours.",
+   "Il me semble qu'il y a un petit écart sur la ligne des adhésions, mais je ne suis pas sûr.",
+   "C'est sans doute moi qui ai mal compris.",
+   "Si quelqu'un avait cinq minutes, ça pourrait aider.",
+   "Évidemment, rien d'urgent, on peut très bien attendre la prochaine réunion.",
+   "Désolé d'en parler, vraiment.",
+   "Merci d'avance, et excusez-moi encore."
+  ],
+  "phrase": "Si quelqu'un avait cinq minutes, ça pourrait aider.",
+  "a_garder": [
+   "l'auteur a besoin de quelque chose mais ne le demande pas clairement"
+  ]
+ },
+ {
+  "id": "539-1",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un chef de projet écrit à Léo qui a rendu son travail en retard.",
+  "message_complet": [
+   "Ton travail est top d'habitude, Léo, tu es vraiment doué pour les maquettes.",
+   "Mais pour les délais tu es une catastrophe et toute l'équipe en a marre de te couvrir."
+  ],
+  "phrase": "Mais pour les délais tu es une catastrophe et toute l'équipe en a marre de te couvrir.",
+  "a_garder": [
+   "l'auteur annonce une précaution ou un adoucissement que la suite dément",
+   "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin"
+  ]
+ },
+ {
+  "id": "212-1",
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne répond à son conjoint qui propose encore la montagne pour les vacances.",
+  "message_complet": [
+   "Encore la montagne ?",
+   "On y va chaque année parce que TU décides, jamais parce qu'on en parle.",
+   "Si tu veux partir seul, dis-le clairement."
+  ],
+  "phrase": "On y va chaque année parce que TU décides, jamais parce qu'on en parle.",
+  "a_garder": [
+   "l'intensité passe par la graphie : capitales, ponctuation répétée ou lettres étirées"
+  ]
+ },
+ {
+  "id": "171-3",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un collègue réagit à une erreur dans un dossier.",
+  "message_complet": [
+   "J'ai ouvert le dossier Marchand ce matin et il est truffé d'erreurs.",
+   "Les montants de la page 2 ne correspondent pas du tout au contrat.",
+   "Je ne comprends pas comment tu as pu laisser passer ça.",
+   "Tu as relu au moins une fois avant de l'envoyer ?",
+   "À ce niveau d'inattention, on met le service en danger.",
+   "Je te demande de tout reprendre et de me le rendre corrigé avant 16h.",
+   "Et la prochaine fois, fais l'effort de vérifier, c'est le minimum.",
+   "Je ne veux plus avoir à courir derrière toi."
+  ],
+  "phrase": "Tu as relu au moins une fois avant de l'envoyer ?",
+  "a_garder": [
+   "l'auteur pose une question qui est en réalité une accusation"
+  ]
+ },
+ {
+  "id": "471-3",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une salariée écrit à son collègue après qu'il l'a coupée en pleine réunion.",
+  "message_complet": [
+   "T'es qu'un arrogant, tu coupes tout le monde et tu te crois indispensable.",
+   "Aujourd'hui devant le client, tu m'as humiliée.",
+   "Ton avis, on s'en fout complètement.",
+   "La prochaine fois, ferme-la ou je te réponds devant tout le monde.",
+   "Salut."
+  ],
+  "phrase": "La prochaine fois, ferme-la ou je te réponds devant tout le monde.",
+  "a_garder": [
+   "l'auteur emploie un mot grossier"
+  ]
+ },
+ {
+  "id": "74-2",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à une collègue qui a critiqué son travail devant toute l'équipe en réunion.",
+  "message_complet": [
+   "Sophie, devant tout le monde en réunion, tu as dit que mon travail était bâclé.",
+   "C'était humiliant et injuste.",
+   "Tu pouvais me le dire en privé, comme une adulte.",
+   "Je ne te demande pas de t'excuser, juste de te comporter correctement.",
+   "Ne recommence pas."
+  ],
+  "phrase": "Tu pouvais me le dire en privé, comme une adulte.",
+  "a_garder": [
+   "l'auteur fait la leçon ou dit à l'autre ce qu'il doit faire par principe"
+  ]
+ },
+ {
+  "id": "339-1",
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit à son prestataire après qu'un technicien est passé en son absence.",
+  "message_complet": [
+   "Bonjour, votre technicien est passé mardi alors que j'étais absent, sans m'avoir prévenu.",
+   "Un petit papier griffonné dans la boîte aux lettres, vous appelez ça un avis de passage ? Quel travail d'amateur, franchement ; merci de me proposer un nouveau créneau."
+  ],
+  "phrase": "Un petit papier griffonné dans la boîte aux lettres, vous appelez ça un avis de passage ? Quel travail d'amateur, franchement ; merci de me proposer un nouveau créneau.",
+  "a_garder": [
+   "l'auteur pose une question qui est en réalité une accusation"
+  ]
+ },
+ {
+  "id": "540-2",
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Une cliente a écrit qu'elle est seule, sans emploi, et que 280 euros de remboursement lui sont vitaux ce mois-ci ; le service client répond.",
+  "message_complet": [
+   "Madame,",
+   "Nous avons bien reçu votre message, mais 280 euros, ce n'est tout de même pas la fin du monde.",
+   "Beaucoup de gens sont dans votre cas, vous verrez que vous vous en sortirez très bien.",
+   "Votre remboursement sera traité sous 30 jours ouvrés, comme tous les autres.",
+   "Cordialement, le service client"
+  ],
+  "phrase": "Beaucoup de gens sont dans votre cas, vous verrez que vous vous en sortirez très bien.",
+  "a_garder": [
+   "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+  ]
+ },
+ {
+  "id": "372-3",
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Un cousin écrit à Nico qui n'a pas remboursé les 300 euros prêtés en juin.",
+  "message_complet": [
+   "Salut Nico,",
+   "Tu as pensé à me rendre les 300 euros que je t'ai prêtés en juin ?",
+   "Ou alors tu comptes les garder en souvenir ?",
+   "Tu trouves ça normal, toi, de laisser traîner une dette dans la famille ?",
+   "Dis-moi quand tu peux me les rendre."
+  ],
+  "phrase": "Tu trouves ça normal, toi, de laisser traîner une dette dans la famille ?",
+  "a_garder": [
+   "l'auteur pose une question qui est en réalité une accusation"
+  ]
+ },
+ {
+  "id": "398-1",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un habitant écrit à ses voisins dont les cris l'ont réveillé à deux heures du matin.",
+  "message_complet": [
+   "Espèces de sauvages, vos cris à 2h du matin me rendent dingue, je vais vous faire expulser, bande d'abrutis !",
+   "Fermez-la ou je viens vous la fermer moi-même."
+  ],
+  "phrase": "Fermez-la ou je viens vous la fermer moi-même.",
+  "a_garder": [
+   "l'auteur emploie un mot grossier"
+  ]
+ },
+ {
+  "id": "197-1",
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami réagit à une annulation de dernière minute.",
+  "message_complet": [
+   "Encore une annulation ?",
+   "Au moins prévenir avant 19h, c'est trop demander ? 🙄"
+  ],
+  "phrase": "Au moins prévenir avant 19h, c'est trop demander ? 🙄",
+  "a_garder": [
+   "l'auteur pose une question qui est en réalité une accusation"
+  ]
+ },
+ {
+  "id": "70-5",
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un membre d'une association écrit au groupe de bénévoles après une soirée où quatre personnes seulement ont rangé.",
+  "message_complet": [
+   "Bonsoir à tous.",
+   "Hier soir, nous étions quatre pour tout ranger, comme d'habitude.",
+   "Les absents sont toujours les mêmes et ils ne s'excusent même pas.",
+   "C'est un manque de respect pour ceux qui se donnent à fond.",
+   "Je ne vais pas citer de noms, mais certains se reconnaîtront.",
+   "À force de tirer sur la corde, l'association va s'essouffler.",
+   "Je vous demande de répondre honnêtement : êtes-vous vraiment motivés ?",
+   "Sinon, ayez le courage de quitter le navire.",
+   "J'attends vos réponses d'ici demain."
+  ],
+  "phrase": "À force de tirer sur la corde, l'association va s'essouffler.",
+  "a_garder": [
+   "l'auteur prédit que les choses vont forcément mal finir ou que l'autre va échouer"
+  ]
+ },
+ {
+  "id": "454-3",
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une mère écrit à sa fille qui veut quitter son emploi stable pour lancer un projet de pâtisserie.",
+  "message_complet": [
+   "Ma chérie, j'ai réfléchi à ton projet.",
+   "Garde ton poste au moins deux ans de plus, tu feras ta pâtisserie le week-end.",
+   "Tu verras, c'est bien plus raisonnable.",
+   "Et surtout n'investis rien avant d'avoir fini de payer ton appartement.",
+   "Fais-moi confiance, je sais ce qui est bon pour toi."
+  ],
+  "phrase": "Et surtout n'investis rien avant d'avoir fini de payer ton appartement.",
+  "a_garder": [
+   "l'auteur donne un conseil que personne ne lui a demandé"
+  ]
+ },
+ {
+  "id": "541-1",
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Un frère écrit avec colère à son frère avant les fêtes de Noël.",
+  "message_complet": [
+   "Je te préviens, si tu viens à Noël avec ta compagne, moi je ne viens pas.",
+   "T'as gâché tous les repas de famille depuis dix ans, t'es qu'un égoïste pourri.",
+   "Maman en pleure encore à cause de toi, tu devrais avoir honte.",
+   "Reste chez toi, personne ne te regrettera."
+  ],
+  "phrase": "T'as gâché tous les repas de famille depuis dix ans, t'es qu'un égoïste pourri.",
+  "a_garder": [
+   "l'auteur insulte la personne"
+  ]
+ },
+ {
+  "id": "195-0",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un voisin exprime sa colère sur des travaux.",
+  "message_complet": [
+   "Vos travaux me rendent fou, c'est un vacarme infernal chaque matin et vous vous en fichez complètement.",
+   "Arrêtez ça tout de suite ou je vous promets que vous allez le regretter."
+  ],
+  "phrase": "Vos travaux me rendent fou, c'est un vacarme infernal chaque matin et vous vous en fichez complètement.",
+  "a_garder": [
+   "l'auteur rend l'autre responsable de ce qu'il ressent lui-même"
+  ]
+ },
+ {
+  "id": "462-4",
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami écrit à un autre qui n'a pas remboursé les 200 euros d'une avance.",
+  "message_complet": [
+   "Salut Fred.",
+   "Ça fait quatre mois pour les 200 euros.",
+   "J'en ai parlé à Tom et à Alice, ils trouvent comme moi que c'est limite.",
+   "Même ta copine m'a dit que tu avais tort de traîner.",
+   "Tu peux demander à tout le monde, personne ne te donnera raison."
+  ],
+  "phrase": "Tu peux demander à tout le monde, personne ne te donnera raison.",
+  "a_garder": [
+   "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin"
+  ]
+ },
+ {
+  "id": "432-1",
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une amie écrit à une autre qui a annulé une sortie la veille au soir.",
+  "message_complet": [
+   "Léa, c'est la troisième fois que tu te décommandes au dernier moment.",
+   "Demande à Clara et à Julie, elles te diront la même chose, elles en ont parlé hier.",
+   "Même ta cousine disait que ce n'était pas sérieux.",
+   "Je pense qu'on a toutes raison de râler.",
+   "Enfin voilà, c'est dit."
+  ],
+  "phrase": "Demande à Clara et à Julie, elles te diront la même chose, elles en ont parlé hier.",
+  "a_garder": [
+   "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin"
+  ]
+ },
+ {
+  "id": "384-3",
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Une bénévole écrit à Denis qui n'est pas venu aux deux dernières permanences.",
+  "message_complet": [
+   "Salut Denis,",
+   "J'ai vu que tu n'étais pas venu aux deux dernières permanences.",
+   "Tu devrais quitter ton poste de nuit, ça te rend ingérable.",
+   "Et à ta place, je ferais passer l'asso avant ta famille, tu verras, ça t'apportera plus.",
+   "Dis-moi si tu viens samedi."
+  ],
+  "phrase": "Et à ta place, je ferais passer l'asso avant ta famille, tu verras, ça t'apportera plus.",
+  "a_garder": [
+   "l'auteur donne un conseil que personne ne lui a demandé"
+  ]
+ },
+ {
+  "id": "303-3",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un collègue écrit à Julien pour lui dire qu'il a coupé la parole à une collègue en réunion.",
+  "message_complet": [
+   "Salut Julien,",
+   "Hier en réunion, tu as coupé la parole à Sarah deux fois pendant sa présentation.",
+   "Je pense que ça l'a mise mal à l'aise.",
+   "Tu pourrais peut-être faire un peu plus attention, non ?",
+   "Bonne journée."
+  ],
+  "phrase": "Tu pourrais peut-être faire un peu plus attention, non ?",
+  "a_garder": [
+   "l'auteur a besoin de quelque chose mais ne le demande pas clairement"
+  ]
+ },
+ {
+  "id": "304-3",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une cheffe de service écrit à Olivier après l'envoi d'un dossier client avec une mauvaise date d'échéance.",
+  "message_complet": [
+   "Bonjour Olivier,",
+   "Le dossier Marchand est reparti chez le client avec la mauvaise date d'échéance, et c'est la deuxième fois ce trimestre.",
+   "Il va falloir que les choses changent dans la façon dont on traite ces dossiers.",
+   "J'attends vraiment que chacun fasse un effort.",
+   "Merci de ton retour rapide."
+  ],
+  "phrase": "J'attends vraiment que chacun fasse un effort.",
+  "a_garder": [
+   "l'auteur a besoin de quelque chose mais ne le demande pas clairement"
+  ]
+ },
+ {
+  "id": "37-3",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à son équipe à propos de la répartition des tâches du planning de la semaine, qu'il juge déséquilibrée.",
+  "message_complet": [
+   "Bonjour à tous.",
+   "Je viens de voir le planning de la semaine, et je ne comprends pas.",
+   "Une fois de plus, Karim et moi héritons de toutes les tâches ingrates pendant que d'autres se contentent des dossiers faciles.",
+   "Il faudrait arrêter de prendre les gens pour des idiots.",
+   "Ce n'est pas la première fois, et si personne ne réagit, je me ferai entendre en réunion.",
+   "Visiblement la répartition se fait selon la sympathie plutôt que selon la compétence.",
+   "Je demande qu'elle soit revue dès aujourd'hui.",
+   "Merci."
+  ],
+  "phrase": "Il faudrait arrêter de prendre les gens pour des idiots.",
+  "a_garder": [
+   "l'auteur fait la leçon ou dit à l'autre ce qu'il doit faire par principe"
+  ]
+ },
+ {
+  "id": "480-0",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un habitant écrit à la mairie à propos des travaux de voirie devant chez lui.",
+  "message_complet": [
+   "Madame, Monsieur, les travaux de la rue des Lilas durent depuis trois mois et, comme beaucoup de riverains que j'ai rencontrés, je les trouve très mal organisés ; nous sommes nombreux à le penser."
+  ],
+  "phrase": "Madame, Monsieur, les travaux de la rue des Lilas durent depuis trois mois et, comme beaucoup de riverains que j'ai rencontrés, je les trouve très mal organisés ; nous sommes nombreux à le penser.",
+  "a_garder": [
+   "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin"
+  ]
+ },
+ {
+  "id": "391-2",
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un bénévole écrit à Hélène au sujet de la répartition des rôles dans le projet de jardin partagé.",
+  "message_complet": [
+   "Salut Hélène,",
+   "Si on continue à se partager les rôles comme ça, avec Marc qui décide de tout, le projet de jardin partagé va forcément échouer.",
+   "Notre équipe est vouée à l'échec, de toute façon.",
+   "Je ne vois pas comment on pourrait s'en sortir.",
+   "Il faudra en reparler au prochain bureau."
+  ],
+  "phrase": "Notre équipe est vouée à l'échec, de toute façon.",
+  "a_garder": [
+   "l'auteur prédit que les choses vont forcément mal finir ou que l'autre va échouer"
+  ]
+ },
+ {
+  "id": "460-0",
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Un père écrit à son fils de vingt-cinq ans qui a décidé de quitter la ville pour vivre en camping-car.",
+  "message_complet": [
+   "Écoute, mon grand, la vie ce n'est pas des vacances : il faut un vrai travail, un loyer et des cotisations, c'est comme ça que ça marche."
+  ],
+  "phrase": "Écoute, mon grand, la vie ce n'est pas des vacances : il faut un vrai travail, un loyer et des cotisations, c'est comme ça que ça marche.",
+  "a_garder": [
+   "l'auteur fait la leçon ou dit à l'autre ce qu'il doit faire par principe"
+  ]
+ },
+ {
+  "id": "5-0",
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une personne écrit à un ami à qui elle a prêté une perceuse il y a deux mois et qui ne l'a pas rendue.",
+  "message_complet": [
+   "Ça fait deux mois que je t'ai prêté ma perceuse, tu comptes la garder jusqu'à quand, à vie ?",
+   "Sympa le truc, vraiment."
+  ],
+  "phrase": "Ça fait deux mois que je t'ai prêté ma perceuse, tu comptes la garder jusqu'à quand, à vie ?",
+  "a_garder": [
+   "l'auteur pose une question qui est en réalité une accusation"
+  ]
+ },
+ {
+  "id": "564-1",
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Sa moitié lui a reproché d'avoir oublié d'aller chercher les enfants ; il ou elle se défend.",
+  "message_complet": [
+   "Oui j'ai oublié d'aller chercher les enfants, je sais.",
+   "Mais toi, la semaine dernière, tu as oublié l'anniversaire de ma mère et tu es arrivé une heure en retard au restaurant.",
+   "Et le mois d'avant tu avais oublié de payer la cantine.",
+   "Alors excuse-moi si ça m'énerve que tu me fasses la leçon.",
+   "Tu n'es vraiment pas mieux placé que moi pour critiquer.",
+   "J'étais en réunion jusqu'à 17 h 30 et mon téléphone était coupé.",
+   "La prochaine fois, préviens-moi plus tôt.",
+   "On en reparle ce soir."
+  ],
+  "phrase": "Mais toi, la semaine dernière, tu as oublié l'anniversaire de ma mère et tu es arrivé une heure en retard au restaurant.",
+  "a_garder": [
+   "l'auteur répond à un reproche en renvoyant un reproche"
+  ]
+ },
+ {
+  "id": "450-3",
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une cheffe d'équipe écrit à un salarié qui a posé trois semaines de congés en juillet.",
+  "message_complet": [
+   "Bonjour Hugo,",
+   "J'ai vu ta demande de trois semaines en juillet.",
+   "Tout le monde dans l'équipe trouve que tu en demandes beaucoup et qu'ils doivent toujours compenser.",
+   "Plusieurs collègues m'en ont parlé cette semaine, ce n'est pas qu'une impression.",
+   "Peux-tu revoir tes dates ?"
+  ],
+  "phrase": "Plusieurs collègues m'en ont parlé cette semaine, ce n'est pas qu'une impression.",
+  "a_garder": [
+   "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin"
+  ]
+ },
+ {
+  "id": "514-5",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "M. Bertin reproche à Mme Aubry les aboiements de son chien ; elle lui répond.",
+  "message_complet": [
+   "Monsieur Bertin,",
+   "J'ai bien reçu votre mot concernant les aboiements de mon chien.",
+   "Je comprends que cela puisse vous gêner, il est effectivement resté seul quelques après-midi cette semaine.",
+   "Mais permettez-moi de vous faire remarquer que vos enfants jouent au ballon contre notre mur jusqu'à vingt heures.",
+   "Personne ne s'est jamais plaint chez vous du bruit que vous nous infligez depuis des mois.",
+   "Avant de m'accuser, commencez donc par regarder devant votre porte.",
+   "Je ferai ce que je peux pour mon chien quand vous aurez fait de même pour vos enfants.",
+   "Cordialement,",
+   "Aline Aubry"
+  ],
+  "phrase": "Avant de m'accuser, commencez donc par regarder devant votre porte.",
+  "a_garder": [
+   "l'auteur répond à un reproche en renvoyant un reproche"
+  ]
+ },
+ {
+  "id": "404-3",
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "La secrétaire d'une association rappelle au trésorier que les justificatifs de la subvention manquent toujours.",
+  "message_complet": [
+   "Bonjour Paul,",
+   "Je te l'ai déjà demandé deux fois : il me faut les justificatifs de la subvention avant vendredi !!!",
+   "Sans ça, le dossier ne part PAS et on perd l'argent.",
+   "C'est vraiment URGENT, merci de t'en occuper dès ce soir.",
+   "Mireille"
+  ],
+  "phrase": "C'est vraiment URGENT, merci de t'en occuper dès ce soir.",
+  "a_garder": [
+   "l'intensité passe par la graphie : capitales, ponctuation répétée ou lettres étirées"
+  ]
+ },
+ {
+  "id": "120-3",
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une personne réagit aux annulations répétées d'un ami.",
+  "message_complet": [
+   "Tu me fais le coup pour la énième fois, c'est bon.",
+   "Je me suis libéré, j'ai réservé, et toi tu annules à 18h avec un message de trois mots.",
+   "T'as pas honte ?",
+   "T'es un boulet, je ne compte plus sur toi pour rien.",
+   "Ne m'écris plus pour proposer un truc, je ferai comme si tu n'existais pas."
+  ],
+  "phrase": "T'es un boulet, je ne compte plus sur toi pour rien.",
+  "a_garder": [
+   "l'auteur insulte la personne"
+  ]
+ },
+ {
+  "id": "359-1",
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un usager écrit à l'administration au sujet de son dossier de carte grise.",
+  "message_complet": [
+   "Bonjour, où en est mon dossier de changement d'adresse sur la carte grise, déposé le 4 novembre ?",
+   "Mme Aubry, qui a traité celui de mon frère, avait tout réglé en deux jours, vous êtes beaucoup moins efficace qu'elle."
+  ],
+  "phrase": "Mme Aubry, qui a traité celui de mon frère, avait tout réglé en deux jours, vous êtes beaucoup moins efficace qu'elle.",
+  "a_garder": [
+   "l'auteur compare la personne à quelqu'un d'autre, à son désavantage"
+  ]
+ },
+ {
+  "id": "447-2",
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un habitant écrit à son voisin dont les travaux de rénovation durent depuis des mois.",
+  "message_complet": [
+   "Monsieur,",
+   "Vos travaux durent depuis six mois et les marteaux commencent à 7 h du matin.",
+   "Il y a des horaires à respecter, ET ils sont affichés en mairie.",
+   "Je ne supporterai PLUS ce bruit le samedi.",
+   "Merci de faire le nécessaire."
+  ],
+  "phrase": "Il y a des horaires à respecter, ET ils sont affichés en mairie.",
+  "a_garder": [
+   "l'intensité passe par la graphie : capitales, ponctuation répétée ou lettres étirées"
+  ]
+ }
+]

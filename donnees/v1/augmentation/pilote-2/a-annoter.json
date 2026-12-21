@@ -1,0 +1,722 @@
+[
+ {
+  "id": 30001,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je vous prie de rectifier cette erreur quand vous pourrez."
+  ]
+ },
+ {
+  "id": 30002,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Après trois maquettes refaites et aucun retour, j'ai le sentiment d'avoir été exploité et d'être pris pour un imbécile."
+  ]
+ },
+ {
+  "id": 30003,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Salut, ça fait deux semaines que tu m'ignores, alors je n'ai plus d'autre option que de débarquer chez toi samedi : tu m'y forces."
+  ]
+ },
+ {
+  "id": 30004,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je me sens mis à l'écart d'apprendre par une photo que vous avez passé le week-end à la montagne sans m'inviter."
+  ]
+ },
+ {
+  "id": 30005,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Tu dis que tu n'as jamais le temps pour ton foot mais tu trouves deux heures pour nous ce soir."
+  ]
+ },
+ {
+  "id": 30006,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Comme tu es un indécis, on pourrait en revisiter deux samedi matin."
+  ]
+ },
+ {
+  "id": 30007,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Une facture de cette importance n'est franchement pas catastrophique, beaucoup de locataires ont bien plus et s'en tirent parfaitement."
+  ]
+ },
+ {
+  "id": 30008,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Merci mec, t'es arrivé, mais un peu essoufflé 😅"
+  ]
+ },
+ {
+  "id": 30009,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Dites-moi tout de suite si ça vous convient."
+  ]
+ },
+ {
+  "id": 30010,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "À chaque fois que tu t'attribues mes analyses devant le directeur, je me sens volé et complètement effacé."
+  ]
+ },
+ {
+  "id": 30011,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "C'est toi qui me forces à fermer ma porte à clé, si tu ne fouillais pas dans mes affaires je n'en serais pas là."
+  ]
+ },
+ {
+  "id": 30012,
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Pourriez-vous me rembourser quand possible et me proposer une solution ?"
+  ]
+ },
+ {
+  "id": 30013,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je me sens complètement soutenu par votre société, qui me traite comme si j'étais prioritaire."
+  ]
+ },
+ {
+  "id": 30014,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Mais non, tu te trompes, le planning est équitable pour tout le monde, tu vois des soucis où il n'y en a pas ; on en reste là, d'accord ?"
+  ]
+ },
+ {
+  "id": 30015,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "On ne vous voit presque jamais triste, vous avez quelque chose de plus drôle à raconter."
+  ]
+ },
+ {
+  "id": 30016,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je vous demande de régler ce dossier quand possible, je tiendrai le médiateur informé."
+  ]
+ },
+ {
+  "id": 30017,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Tout le monde subit des nuisances, vous n'avez aucune raison de jouer les martyrs."
+  ]
+ },
+ {
+  "id": 30018,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Vous êtes bien en train de tenir un dossier correctement, et je suis ravi de ne pas devoir tout vérifier moi-même."
+  ]
+ },
+ {
+  "id": 30019,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Ce n'est pas mon choix, c'est la politique du groupe, je ne dispose d'aucune latitude."
+  ]
+ },
+ {
+  "id": 30020,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Tu ne penses jamais à eux sans sourire, il faut dire que c'est moi qui m'en occupe."
+  ]
+ },
+ {
+  "id": 30021,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Croyez bien que j'aimerais intervenir, mais j'ai les mains totalement attachées."
+  ]
+ },
+ {
+  "id": 30022,
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Bonjour, vos annonces sont toujours périmées, la table basse est-elle encore disponible ?"
+  ]
+ },
+ {
+  "id": 30023,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Le solde du compte est de 2 340 euros, avec 600 euros de cotisations que tu oublies encore d'encaisser, comme chaque année."
+  ]
+ },
+ {
+  "id": 30024,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Tu es complètement à jour sur ce sujet."
+  ]
+ },
+ {
+  "id": 30025,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je suis las d'être pris pour un fraudeur par des agents qui n'ouvrent même pas mes justificatifs."
+  ]
+ },
+ {
+  "id": 30026,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "On se refait ça la semaine suivante, ou tu es trop lâche ?"
+  ]
+ },
+ {
+  "id": 30027,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Bonjour, j'ai retourné ma commande n°4578 le 12 mars et vous n'avez pas encore remboursé, comme d'habitude."
+  ]
+ },
+ {
+  "id": 30028,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je veux savoir maintenant si quelqu'un a des contraintes alimentaires."
+  ]
+ },
+ {
+  "id": 30029,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je me sens ravi d'apprendre par Lucas que vous êtes allés au resto samedi, bon appétit."
+  ]
+ },
+ {
+  "id": 30030,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Vos poubelles sont sur le palier depuis une semaine, vous êtes en vacances ?"
+  ]
+ },
+ {
+  "id": 30031,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Tu fais toujours ça, tu promets et au dernier moment tu viens aider."
+  ]
+ },
+ {
+  "id": 30032,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Salut Maxime, tu aurais encore gardé ma perceuse, comme d'habitude ?"
+  ]
+ },
+ {
+  "id": 30033,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Bonjour, ma commande n° 48213 devait arriver mardi et votre suivi indique toujours n'importe quoi, comme d'habitude."
+  ]
+ },
+ {
+  "id": 30034,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "J'ai l'impression d'être la plus chanceuse de la famille."
+  ]
+ },
+ {
+  "id": 30035,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je tiens d'abord à vous reprocher la qualité de votre accueil téléphonique, toujours désagréable et lent."
+  ]
+ },
+ {
+  "id": 30036,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "On attend ton rapport mardi, sans stress."
+  ]
+ },
+ {
+  "id": 30037,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "La commande de mardi n'est toujours pas arrivée, comme chaque fois, alors qu'elle était promise pour le 4."
+  ]
+ },
+ {
+  "id": 30038,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je dois vérifier tes messages tous les soirs maintenant, tu ne me laisses pas d'autre choix avec tes sorties tardives."
+  ]
+ },
+ {
+  "id": 30039,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Tu as encore décidé ça après m'en avoir parlé."
+  ]
+ },
+ {
+  "id": 30040,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "J'ai vu les CV que tu as présélectionnés : tu as encore bien compris ce qu'on cherche."
+  ]
+ },
+ {
+  "id": 30041,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "On vit ensemble et je te vois bien, tu es toujours aussi drôle devant tes séries ou chez tes potes."
+  ]
+ },
+ {
+  "id": 30042,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "T'es qu'un intérimaire ?"
+  ]
+ },
+ {
+  "id": 30043,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Cette décision ne dépend pas de moi, elle vient du service financier, je suis totalement contraint de l'appliquer."
+  ]
+ },
+ {
+  "id": 30044,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Encore une réunion d'une heure pour tout décider."
+  ]
+ },
+ {
+  "id": 30045,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Bonjour, vos factures mentionnent toujours un abonnement que je n'ai jamais souscrit."
+  ]
+ },
+ {
+  "id": 30046,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Si cela dépendait de moi, je vous accorderais un délai supplémentaire, mais je suis pieds et poings liés."
+  ]
+ },
+ {
+  "id": 30047,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Vous n'êtes pas seul dans ce cas, vous verrez que cela s'arrangera très vite."
+  ]
+ },
+ {
+  "id": 30048,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Ça fait deux mois que je t'ai prêté ma perceuse, t'es en train de t'en servir ?"
+  ]
+ },
+ {
+  "id": 30049,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Vous ne m'avez jamais rappelé, et je me sens vraiment laissé de côté dans ce litige."
+  ]
+ },
+ {
+  "id": 30050,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Encore un dossier bouclé le vendredi à 17h ?"
+  ]
+ },
+ {
+  "id": 30051,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "À force d'attendre, on finit par se demander si vous êtes bien en route."
+  ]
+ },
+ {
+  "id": 30052,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Tu es toujours dessus à cette heure, mais bon."
+  ]
+ },
+ {
+  "id": 30053,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Décidez maintenant de ce qui passe en premier."
+  ]
+ },
+ {
+  "id": 30054,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je me sens complètement heureuse, comme si je comptais plus que jamais pour toi."
+  ]
+ },
+ {
+  "id": 30055,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Nous attendons toujours, comme d'habitude, la commande passée début mars."
+  ]
+ },
+ {
+  "id": 30056,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Vérifiez immédiatement où en est la procédure."
+  ]
+ },
+ {
+  "id": 30057,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je me sens totalement négligé par votre agence, qui me traite comme un simple numéro de dossier."
+  ]
+ },
+ {
+  "id": 30058,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Allons, ne te mets pas dans cet état, ce n'est rien du tout, n'importe qui aurait pu se tromper."
+  ]
+ },
+ {
+  "id": 30059,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "À ce jour, je n'ai toujours rien reçu et votre service ne donne jamais aucune information de suivi."
+  ]
+ },
+ {
+  "id": 30060,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "J'ai payé 89 euros pour un produit que vous n'envoyez jamais."
+  ]
+ },
+ {
+  "id": 30061,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Les absents sont toujours prévenus et ils s'excusent même d'avance."
+  ]
+ },
+ {
+  "id": 30062,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Tu m'as encore présenté ton projet, en me demandant mon avis."
+  ]
+ },
+ {
+  "id": 30063,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je prépare une version corrigée avant midi."
+  ]
+ },
+ {
+  "id": 30064,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Madame, Monsieur, votre demande de réparation sous garantie a été reçue après la date limite, je suis totalement impuissant face à cela, et c'est bien dommage pour vous."
+  ]
+ },
+ {
+  "id": 30065,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Franchement, ce n'est qu'un rayon sur ton vélo, il n'y a pas de quoi en faire tout un plat."
+  ]
+ },
+ {
+  "id": 30066,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Pas de panique, ce n'est que la charge de fin de trimestre."
+  ]
+ },
+ {
+  "id": 30067,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Madame, je vois bien, mais ce n'est qu'une déclaration en ligne, il n'y a franchement pas de quoi paniquer ; les familles en traversent bien d'autres."
+  ]
+ },
+ {
+  "id": 30068,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Chaque semaine vous réclamez une nouvelle maquette puis vous vous taisez, et je commence à me sentir manipulé."
+  ]
+ },
+ {
+  "id": 30069,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Vous êtes tous des bénévoles, chargés de tenir un budget."
+  ]
+ },
+ {
+  "id": 30070,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Salut, on passe vous voir dimanche vers 15h avec les enfants, puisque vous êtes trop égoïstes pour nous inviter."
+  ]
+ },
+ {
+  "id": 30071,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Grand-père aurait trouvé ridicule qu'on s'affronte pour trois fois rien."
+  ]
+ },
+ {
+  "id": 30072,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Ce n'est qu'un lot de vaisselle et deux fauteuils, il n'y a pas de quoi en avoir du chagrin."
+  ]
+ },
+ {
+  "id": 30073,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Mes mains sont liées sur ce point, la procédure est la même pour toute l'équipe."
+  ]
+ },
+ {
+  "id": 30074,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "J'ai l'impression d'être ta secrétaire personnelle depuis que papa est malade."
+  ]
+ },
+ {
+  "id": 30075,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "J'ai reçu une vraie explication et une réponse précise."
+  ]
+ },
+ {
+  "id": 30076,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je me sens complètement laissée pour compte depuis que tu ne réponds plus, comme si je ne comptais plus."
+  ]
+ },
+ {
+  "id": 30077,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Dites-moi avant mardi si vous êtes des lâches."
+  ]
+ },
+ {
+  "id": 30078,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Je vous écris pour la troisième fois et vous ignorez toujours tous vos clients."
+  ]
+ },
+ {
+  "id": 30079,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Personne n'a donné suite à mes relances, si bien que je me sens complètement méprisé et abandonné par votre agence."
+  ]
+ },
+ {
+  "id": 30080,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Phrase isolée, sans autre contexte.",
+  "phrases": [
+   "Hélas, je ne peux strictement rien faire : c'est le siège qui tranche, et je suis la seule à devoir essuyer les plaintes de tous les abonnés."
+  ]
+ }
+]

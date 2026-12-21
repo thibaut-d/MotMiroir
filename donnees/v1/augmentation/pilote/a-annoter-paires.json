@@ -1,0 +1,638 @@
+[
+ {
+  "id": 10001,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Une responsable d'association écrit aux bénévoles après plusieurs absences à l'événement de samedi.",
+  "phrases": [
+   "Encore trois absents samedi, j'espère que tout va bien pour eux.",
+   "Ce sont toujours les mêmes qui font tout le boulot pendant que d'autres se contentent d'apparaître aux repas de fin d'année.",
+   "Je vous rappelle que « bénévole » ne veut pas dire « quand ça m'arrange ».",
+   "Si vous ne comptez pas vous investir, dites-le clairement.",
+   "Ça nous ferait gagner du temps."
+  ]
+ },
+ {
+  "id": 10002,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un membre du bureau explose contre les autres membres sur la répartition des rôles.",
+  "phrases": [
+   "Je suis fatigué : encore une semaine à porter seul la répartition des rôles, pourrions-nous la revoir ensemble ?",
+   "Vous êtes une bande de parasites, vous venez juste pour dire que vous êtes membres du bureau.",
+   "Dorénavant je ne fais plus rien, vous vous débrouillerez avec votre incompétence.",
+   "Et ne comptez pas sur moi pour sauver la fête de juin.",
+   "Vous me dégoûtez."
+  ]
+ },
+ {
+  "id": 10003,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié répond à un collègue qui lui confie encore un dossier urgent le vendredi en fin de journée.",
+  "phrases": [
+   "Encore un dossier pour ce soir : peux-tu me préciser le délai réel ?",
+   "Il faudrait peut-être songer à organiser votre travail pour que les autres n'aient pas à payer pour vos oublis."
+  ]
+ },
+ {
+  "id": 10004,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un habitant écrit à son voisin dont la voiture bloque l'entrée de la résidence.",
+  "phrases": [
+   "Monsieur, votre voiture bloque l'entrée de la résidence ; il reste encore des habitants qui doivent passer, pourriez-vous la déplacer ?",
+   "Je vous le dis : si vous continuez, ça finira mal, c'est une certitude."
+  ]
+ },
+ {
+  "id": 10005,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une fille écrit à sa mère qui vient d'annuler la garde des enfants prévue mercredi.",
+  "phrases": [
+   "Salut Maman.",
+   "Tu m'avais dit que tu pouvais garder les enfants mercredi et là tu me dis que tu as coiffeur ?",
+   "Je croyais que c'était toujours possible pour mercredi, et ça m'embête que ce soit annulé au dernier moment.",
+   "Moi je jongle avec le boulot et je n'ai personne d'autre.",
+   "Franchement, je pensais pouvoir compter sur toi, c'est vraiment décevant."
+  ]
+ },
+ {
+  "id": 10006,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un membre d'une association commente l'impression des affiches d'une kermesse.",
+  "phrases": [
+   "Pour la kermesse, j'ai vu que les affiches sont encore à imprimer, il reste du temps cette semaine.",
+   "Je m'en occupe si personne ne le fait."
+  ]
+ },
+ {
+  "id": 10007,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne répond à son ou sa partenaire qui a choisi la montagne pour les vacances.",
+  "phrases": [
+   "Encore la montagne ?",
+   "Ça me plaît toujours de partir avec toi, mais j'aimerais qu'on choisisse ensemble la prochaine fois."
+  ]
+ },
+ {
+  "id": 10008,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Un conjoint écrit à l'autre qui est resté une heure sur son téléphone pendant la soirée film.",
+  "phrases": [
+   "Dis, tu as encore besoin de ton téléphone ou on lance le film ?",
+   "On devait regarder le film ensemble ce soir.",
+   "Je me sens seul sur ce canapé.",
+   "Ça me fait chier de passer après un écran.",
+   "Range-le et viens."
+  ]
+ },
+ {
+  "id": 10009,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Un parent écrit à l'autre qui est en retard pour récupérer les enfants.",
+  "phrases": [
+   "Tu es encore en retard pour récupérer les enfants, t'es vraiment irresponsable.",
+   "Je n'ai jamais voulu te presser, mais peux-tu me dire à quelle heure tu arrives pour les enfants ?"
+  ]
+ },
+ {
+  "id": 10010,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un responsable écrit à Caroline à propos des CV qu'elle a présélectionnés.",
+  "phrases": [
+   "Bonjour Caroline,",
+   "J'ai vu les CV que tu as présélectionnés : on n'a pas encore bien cadré ce qu'on cherche, reprenons-le ensemble.",
+   "Tu choisis toujours des profils au hasard, c'est du gaspillage de mon temps.",
+   "Refais le tri avant demain, sinon je le ferai moi-même et tu seras hors du recrutement.",
+   "Max"
+  ]
+ },
+ {
+  "id": 10011,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à un collègue qui a envoyé une facture au mauvais client.",
+  "phrases": [
+   "Tu as encore envoyé la facture au mauvais client, bravo.",
+   "C'est la troisième fois en deux mois, tu le fais exprès ou quoi ?",
+   "Je passe mon temps à réparer tes bêtises.",
+   "Le comptable est furieux et c'est moi qu'il appelle.",
+   "Tu es sûrement très pris en ce moment, et une vérification s'est perdue sur ce sujet.",
+   "Franchement, je me demande ce que tu fais ici.",
+   "Si ça arrive encore une fois, je vais voir la direction et je dirai tout.",
+   "Tu es prévenu."
+  ]
+ },
+ {
+  "id": 10012,
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Un gérant répond à l'auteur d'un avis en ligne qu'il juge mensonger.",
+  "phrases": [
+   "Votre avis est ridicule et rempli de mensonges.",
+   "Vous n'avez visiblement jamais mis les pieds chez nous.",
+   "Vous êtes libre de donner votre avis, mais plusieurs éléments cités ne correspondent pas à ce qui s'est passé chez nous.",
+   "Nous allons signaler votre commentaire et engager des poursuites.",
+   "Tâchez de ne plus jamais nous écrire."
+  ]
+ },
+ {
+  "id": 10013,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Un conjoint écrit à l'autre qui vient de dépenser 200 euros pour une console alors que le loyer est en jeu.",
+  "phrases": [
+   "J'ai vu les 200 euros de la console et je m'inquiète pour le loyer, t'es d'accord qu'on regarde le budget ensemble ?",
+   "On n'a plus d'argent pour le loyer et monsieur joue.",
+   "Je te déteste quand tu fais ça, tu me dégoûtes.",
+   "Sors de ma vie si tu ne sais pas gérer un euro."
+  ]
+ },
+ {
+  "id": 10014,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne écrit à son conjoint au sujet de la présence de sa mère à leur domicile.",
+  "phrases": [
+   "Ta mère est une vraie plaie, elle se croit chez elle dans notre appartement.",
+   "Si tu ne lui dis pas de dégager, je le ferai moi-même.",
+   "Tu es pris entre elle et moi, et je voudrais qu'on trouve ensemble comment lui en parler.",
+   "Choisis, elle ou moi."
+  ]
+ },
+ {
+  "id": 10015,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un chef de projet écrit à Léo qui a rendu son travail en retard.",
+  "phrases": [
+   "Ton travail est top d'habitude, Léo, tu es vraiment doué pour les maquettes.",
+   "Mais pour les délais, tu es sûrement débordé, on peut regarder ensemble comment alléger ta charge."
+  ]
+ },
+ {
+  "id": 10016,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Une personne s'oppose à son conjoint à propos d'un projet de déménagement.",
+  "phrases": [
+   "Tu m'as encore présenté ton projet comme un fait accompli, sans me demander mon avis.",
+   "Je ne vais pas quitter mon travail et ma ville pour tes envies de campagne.",
+   "Tu es enthousiaste pour ce projet, mais j'ai besoin qu'on en parle à deux avant de décider.",
+   "Si tu signes quoi que ce soit sans moi, je ne te le pardonnerai pas.",
+   "Compris ?"
+  ]
+ },
+ {
+  "id": 10017,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un habitant écrit avec rage à M. Danglade dont les poubelles encombrent le palier.",
+  "phrases": [
+   "Monsieur Danglade,",
+   "Vos poubelles sont sur le palier depuis une semaine, vous êtes peut-être absent, pourriez-vous les descendre ?",
+   "Un type pareil n'a rien à faire dans cet immeuble et tout le monde le pense.",
+   "Si vous n'avez pas nettoyé d'ici demain, je viens jeter vos sacs devant votre porte et je préviens tout l'immeuble de votre saleté.",
+   "Quel imbécile."
+  ]
+ },
+ {
+  "id": 10018,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Un homme écrit à sa compagne qui a retenu seule un appartement à visiter alors qu'ils avaient convenu d'un balcon.",
+  "phrases": [
+   "Je viens de voir ton message sur l'appartement de Villeurbanne.",
+   "On avait dit qu'on ne visitait que des logements avec un balcon.",
+   "On n'a pas encore pu en discuter, j'aimerais qu'on décide ensemble.",
+   "Franchement, t'es un gros con quand tu fais ça.",
+   "Je ne dis pas que l'appart est mauvais.",
+   "Mais j'aimerais qu'on le visite ensemble avant de signer quoi que ce soit.",
+   "Je suis dispo jeudi après 18h.",
+   "Dis-moi si ça te va."
+  ]
+ },
+ {
+  "id": 10019,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un usager écrit à une employée de l'organisme de santé au sujet de sa demande de remboursement du 8 novembre.",
+  "phrases": [
+   "Bonjour Madame,",
+   "Je comprends bien que les dossiers de remboursement soient compliqués, et je ne doute pas que vous fassiez de votre mieux.",
+   "Peut-être serait-il plus simple, pour quelqu'un comme vous, que je vous explique pas à pas comment remplir le formulaire ?",
+   "Ça nous ferait gagner du temps à tous les deux, et encore merci pour votre aide.",
+   "Merci de traiter ma demande du 8 novembre."
+  ]
+ },
+ {
+  "id": 10020,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un manager écrit à Franck après une réunion où celui-ci a beaucoup parlé sans rien apporter.",
+  "phrases": [
+   "Franck,",
+   "Merci pour ton exposé, il nous reste encore quelques points à voir ensemble.",
+   "La prochaine fois, apporte des chiffres.",
+   "Lundi, 9h, salle B."
+  ]
+ },
+ {
+  "id": 10021,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à un collègue qui présente son travail comme le sien devant la direction.",
+  "phrases": [
+   "Julien, j'aimerais qu'on cite toujours nos contributions respectives devant la direction.",
+   "Hier encore, c'est ton nom qui apparaissait sur la présentation.",
+   "Tu as vraiment un culot monstre.",
+   "Si ça se reproduit, je le dirai à tout le monde.",
+   "On verra qui a vraiment bossé."
+  ]
+ },
+ {
+  "id": 10022,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un responsable écrit à Camille après une visioconférence où elle était absente de l'écran.",
+  "phrases": [
+   "Camille,",
+   "On ne t'a pas encore vue à l'écran pendant la visio de ce matin, est-ce un souci technique ?",
+   "Le télétravail, pour toi, c'est visiblement des vacances.",
+   "Tu n'es pas sérieuse, et tu sais que tout le monde le pense.",
+   "Si tu ne te reprends pas, on supprimera tes jours de télétravail."
+  ]
+ },
+ {
+  "id": 10023,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit à une entreprise pour contester une facture de 312 euros après avoir écrit deux fois sans réponse.",
+  "phrases": [
+   "Madame, Monsieur,",
+   "Je conteste la facture n° 2024-7781 d'un montant de 312 euros, qui comprend deux mois d'abonnement que j'avais résiliés en avril.",
+   "Je vous ai écrit à ce sujet le 3 mai, puis le 20 mai.",
+   "Je n'ai reçu aucune réponse, et je me sens très inquiet et stressé à cause de cette situation.",
+   "Je vous joins à nouveau l'accusé de réception de ma résiliation.",
+   "Je vous demande d'annuler cette facture et de me confirmer par écrit que mon contrat est bien clos.",
+   "À défaut, je saisirai le médiateur de la consommation.",
+   "Je vous remercie de votre attention.",
+   "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+   "Antoine Lefèvre"
+  ]
+ },
+ {
+  "id": 10024,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une amie écrit à Julie qui n'a pas répondu à ses trois messages de la semaine.",
+  "phrases": [
+   "Salut Julie,",
+   "Je t'ai écrit trois fois cette semaine et rien.",
+   "Je me sens inquiète et un peu triste de ne pas avoir de tes nouvelles.",
+   "Si tu as un souci avec moi, dis-le-moi.",
+   "Je suis là quand tu veux."
+  ]
+ },
+ {
+  "id": 10025,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un voisin écrit à M. Dupuis dont la haie dépasse sur son terrain, après deux mots restés sans réponse.",
+  "phrases": [
+   "Bonjour Monsieur Dupuis,",
+   "Je vous ai déposé deux mots dans votre boîte aux lettres au sujet de votre haie de thuyas, qui dépasse maintenant de plus d'un mètre chez moi.",
+   "Je n'ai pas eu de réponse, et je me sens préoccupé par cette affaire.",
+   "J'aimerais qu'elle soit taillée avant la fin du mois.",
+   "Bien cordialement, Y. Marchetti."
+  ]
+ },
+ {
+  "id": 10026,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit à une entreprise dont le conseiller ne l'a pas appelé au rendez-vous convenu.",
+  "phrases": [
+   "Madame, Monsieur,",
+   "Mon rendez-vous du 12 décembre avec votre conseiller n'a pas eu lieu, personne ne m'a appelé.",
+   "J'ai attendu une heure devant votre agence, puis j'ai appelé trois fois.",
+   "Je me sens très déçu et contrarié par ce rendez-vous manqué.",
+   "Merci de me contacter pour fixer un nouveau rendez-vous.",
+   "Cordialement, Y. Navarro."
+  ]
+ },
+ {
+  "id": 10027,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une personne réclame à un proche une somme prêtée il y a un an.",
+  "phrases": [
+   "Ça fait un an que je t'ai prêté 1 500 euros et je n'ai pas vu un centime.",
+   "Tu as pourtant trouvé de quoi partir en week-end, bizarrement.",
+   "J'ai l'impression d'être gêné de te réclamer cet argent, mais j'en ai besoin.",
+   "Tu pourrais au moins avoir la décence d'en parler.",
+   "Rends-moi ce que tu me dois."
+  ]
+ },
+ {
+  "id": 10028,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un habitant écrit à la mairie pour signaler l'état d'une rue qu'il a déjà signalé deux fois sans réponse.",
+  "phrases": [
+   "Madame, Monsieur, la rue des Tilleuls est truffée de nids-de-poule depuis des mois.",
+   "J'ai déjà signalé le problème à deux reprises sans aucune réponse.",
+   "Il faut croire que votre service ne se déplace que pour les élections.",
+   "Un cycliste est tombé hier par votre faute.",
+   "Pourriez-vous prévoir une intervention rapide, s'il vous plaît ?"
+  ]
+ },
+ {
+  "id": 10029,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un habitant écrit au maire pour signaler un nid-de-poule non réparé depuis mars.",
+  "phrases": [
+   "Monsieur le Maire,",
+   "Le nid-de-poule rue des Lilas est signalé depuis le mois de mars et vos services n'ont rien fait.",
+   "Vous êtes incapables de réparer un trou, mais vous trouvez de l'argent pour des ronds-points décoratifs.",
+   "Un accident va arriver et ce sera votre faute.",
+   "Pourriez-vous programmer une réparation dès que possible, s'il vous plaît ?"
+  ]
+ },
+ {
+  "id": 10030,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une salariée écrit à son collègue après qu'il l'a coupée en pleine réunion.",
+  "phrases": [
+   "T'es qu'un arrogant, tu coupes tout le monde et tu te crois indispensable.",
+   "Aujourd'hui devant le client, tu m'as humiliée.",
+   "Ton avis, on s'en fout complètement.",
+   "La prochaine fois, pourrais-tu me laisser finir mes phrases en réunion ?",
+   "Salut."
+  ]
+ },
+ {
+  "id": 10031,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un collègue écrit à Inès après avoir relu son dossier, pour qu'elle relise le sien.",
+  "phrases": [
+   "Salut Inès, j'ai relu ton dossier en entier hier soir, jusqu'à minuit, aurais-tu un moment pour relire mon rapport de vendredi ?",
+   "Tu me dois bien ça après la dernière fois."
+  ]
+ },
+ {
+  "id": 10032,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à son responsable qui a refusé sa demande de télétravail le mercredi.",
+  "phrases": [
+   "Bonjour Marc.",
+   "J'ai vu que tu avais refusé ma demande de télétravail le mercredi.",
+   "Tu m'avais pourtant dit en janvier que ce serait possible.",
+   "Soit tu changes d'avis comme de chemise, soit tu ne te souviens pas de ce que tu promets.",
+   "Les autres équipes sont à trois jours par semaine et nous, on doit se déplacer pour rien.",
+   "J'ai l'impression que tu favorises certains collègues.",
+   "Ce n'est pas professionnel du tout.",
+   "Pourrais-tu m'expliquer ce qui a motivé ce refus ?",
+   "Sinon, j'en parlerai aux RH."
+  ]
+ },
+ {
+  "id": 10033,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami écrit à Fred qui garde sa tente depuis l'été.",
+  "phrases": [
+   "Salut Fred,",
+   "Pour ma tente, que tu as gardée depuis l'été, voilà ce que tu vas faire.",
+   "Pourrais-tu me la rendre dimanche, s'il te plaît ?",
+   "Et je te conseille de t'installer chez ta sœur le temps de te stabiliser.",
+   "Ne discute pas, c'est ce qu'il y a de mieux pour toi."
+  ]
+ },
+ {
+  "id": 10034,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Un membre de bureau écrit au trésorier qui n'a rien présenté lors de la dernière réunion.",
+  "phrases": [
+   "Alain, ça devient lassant.",
+   "Tu n'as encore rien préparé pour la réunion et on ne sait jamais où en sont les comptes.",
+   "À ta place, je ferais attention, parce que ça se voit que tu t'en moques.",
+   "Soit tu t'organises, soit tu laisses la place.",
+   "Serait-il possible d'avoir ton rapport mardi ?"
+  ]
+ },
+ {
+  "id": 10035,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un usager écrit à la préfecture pour se plaindre de l'attente de sa carte grise.",
+  "phrases": [
+   "Madame, Monsieur,",
+   "Voilà deux mois que j'attends ma carte grise et personne ne me répond.",
+   "Votre site est inutilisable et vos agents sont tous injoignables.",
+   "Je me demande à quoi servent mes impôts si c'est pour obtenir un service aussi lamentable.",
+   "J'ai envoyé trois courriels, vous n'en avez traité aucun.",
+   "Je ne peux plus conduire ma voiture à cause de vous.",
+   "Vous êtes clairement incompétents.",
+   "Pourriez-vous traiter ma demande dès que possible, s'il vous plaît ?",
+   "Un usager excédé."
+  ]
+ },
+ {
+  "id": 10036,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un usager écrit à un service administratif au sujet d'une carte grise.",
+  "phrases": [
+   "Madame, Monsieur, j'ai déposé ma demande de changement d'adresse sur la carte grise le 3 mars.",
+   "À ce jour, je n'ai toujours rien reçu, et votre site ne donne jamais d'information de suivi : c'est toujours la même chose avec vos services.",
+   "Je suppose que les services sont très sollicités, mais un tel délai paraît quand même excessif.",
+   "Pourriez-vous m'indiquer où en est mon dossier ?",
+   "Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées."
+  ]
+ },
+ {
+  "id": 10037,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Sylvie écrit à M. Vidal, fournisseur dont la livraison est en retard.",
+  "phrases": [
+   "Bonjour Monsieur Vidal,",
+   "Nous apprécions beaucoup la qualité de vos produits depuis le début de notre collaboration.",
+   "Cela dit, votre société est tout simplement désorganisée, et vos équipes sont d'une incompétence rare.",
+   "La commande de mardi n'est toujours pas arrivée, alors qu'elle était promise pour le 4, et vos livraisons sont toujours en retard.",
+   "Cela bloque deux de nos chantiers et nous coûte plusieurs milliers d'euros.",
+   "Merci de nous donner une date de livraison ferme d'ici demain midi.",
+   "Sans réponse, nous serons contraints de nous tourner vers un concurrent.",
+   "Bien cordialement,",
+   "Sylvie Hamon"
+  ]
+ },
+ {
+  "id": 10038,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client demande où se trouve son colis, en retard par rapport à la date annoncée.",
+  "phrases": [
+   "Bonjour, ma commande n° 48213 devait arriver mardi et le suivi indique toujours « en cours d'acheminement », comme à chaque fois chez vous.",
+   "Pourriez-vous vérifier où se trouve mon colis ?"
+  ]
+ },
+ {
+  "id": 10039,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit au service client d'une boutique en ligne à propos d'une commande dont le suivi n'avance plus depuis trois semaines.",
+  "phrases": [
+   "Bonjour, je me permets de vous écrire au sujet de ma commande passée il y a trois semaines.",
+   "Le suivi indique toujours « en cours d'acheminement », mais je n'ai rien reçu, comme à chaque fois avec vos commandes.",
+   "Peut-être que le colis s'est simplement égaré, je ne voudrais surtout pas vous déranger pour si peu.",
+   "Si jamais vous aviez un moment, pourriez-vous éventuellement jeter un œil quand ce sera possible ?",
+   "Je suis désolé de l'embarras, et merci d'avance pour votre patience."
+  ]
+ },
+ {
+  "id": 10040,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un acheteur écrit à un fournisseur dont les livraisons sont en retard depuis un mois.",
+  "phrases": [
+   "Bonjour,",
+   "Nous attendons toujours la commande passée début mars, vos livraisons sont toujours en retard.",
+   "Je constate que dans certaines entreprises, les dates de livraison sont considérées comme de simples suggestions.",
+   "Il y a aussi des gens qui semblent croire que les clients n'ont pas de planning.",
+   "Chez nous, la production s'est arrêtée mercredi.",
+   "Mes équipes sont au chômage technique en attendant.",
+   "J'espère que ce message arrivera à la bonne personne.",
+   "Je pense que vous voyez à qui je pense.",
+   "Merci de nous donner une date de livraison.",
+   "Cordialement, Christophe Bernard"
+  ]
+ },
+ {
+  "id": 10041,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une personne écrit à un ami pour lui rapporter la tente qu'il lui avait prêtée et lui signale un petit accroc.",
+  "phrases": [
+   "Salut Nico, merci encore pour la tente ce week-end, tu es toujours là quand on a besoin de toi.",
+   "Je te la rapporte dimanche, propre et sèche.",
+   "Il y avait un petit accroc sur un coin du double toit, je te le signale.",
+   "J'ai essayé de le réparer avec de la colle.",
+   "Si tu préfères que je la rachète ou que je la fasse réparer, dis-le-moi.",
+   "Je passe vers 11h, ça te va ?",
+   "Sinon je peux l'apporter chez toi en fin d'après-midi.",
+   "Dis-moi ce qui t'arrange."
+  ]
+ },
+ {
+  "id": 10042,
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Un acheteur potentiel demande à un vendeur inconnu si sa table basse est toujours disponible.",
+  "phrases": [
+   "Bonjour, la table basse est-elle encore disponible, ou êtes-vous comme les autres vendeurs qui ne répondent jamais ?",
+   "Je peux passer demain après 18h pour venir la voir."
+  ]
+ },
+ {
+  "id": 10043,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client demande à une boutique où en est son remboursement après un retour.",
+  "phrases": [
+   "Bonjour, j'ai retourné ma commande n°4578 le 12 mars et je n'ai pas encore reçu le remboursement, vos remboursements sont toujours en retard.",
+   "Pourriez-vous me confirmer la date prévue ? Merci, cordialement."
+  ]
+ },
+ {
+  "id": 10044,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une personne réclame à un ami un outil prêté depuis deux mois.",
+  "phrases": [
+   "Salut Maxime, tu aurais encore ma perceuse, ou tu perds toujours ce qu'on te prête ?",
+   "Ça fait presque deux mois que tu l'as, je commence à en avoir besoin.",
+   "Je dis ça sans reproche, mais tu es du genre à oublier les trucs, non ?",
+   "Si tu peux me la ramener ce week-end, ce serait top."
+  ]
+ },
+ {
+  "id": 10045,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Une trésorière envoie aux membres de l'association le point sur la trésorerie au 30 septembre.",
+  "phrases": [
+   "Bonjour, voici le point sur la trésorerie au 30 septembre.",
+   "Le solde du compte est de 2 340 euros, avec 600 euros de cotisations encore à encaisser, et les membres paient toujours en retard.",
+   "La subvention de la mairie est prévue pour novembre.",
+   "Le relevé détaillé est en pièce jointe.",
+   "N'hésitez pas à me poser des questions."
+  ]
+ },
+ {
+  "id": 10046,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami prévient un autre qu'il doit annuler la soirée prévue samedi.",
+  "phrases": [
+   "Salut Ben, je suis désolé mais je dois annuler samedi, ma fille a de la fièvre et je préfère rester avec elle.",
+   "On se refait ça la semaine suivante si tu es partant, mais tu es tellement indécis que j'en doute."
+  ]
+ },
+ {
+  "id": 10047,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Un proche annonce sa visite à la famille.",
+  "phrases": [
+   "Salut, on passe vous voir dimanche vers 15h avec les enfants, vous êtes là, vous qui êtes des casaniers ?",
+   "Dites-nous si ça pose un souci."
+  ]
+ },
+ {
+  "id": 10048,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Le responsable d'une association écrit aux bénévoles pour organiser la logistique de la fête.",
+  "phrases": [
+   "Bonjour à tous, rendez-vous samedi à 9 h devant la salle des fêtes pour installer les tables ; merci d'apporter des gants si vous en avez.",
+   "Dites-moi d'ici jeudi si vous êtes disponibles, vous qui êtes pour la plupart des fainéants."
+  ]
+ },
+ {
+  "id": 10049,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit au service facturation d'une entreprise qui lui facture un abonnement qu'il dit ne pas avoir souscrit.",
+  "phrases": [
+   "Bonjour, la facture reçue mentionne un abonnement que je n'ai jamais souscrit, et vous vous trompez toujours dans vos factures.",
+   "Vous voudrez bien corriger cette erreur, qui n'est pas la première de votre part."
+  ]
+ },
+ {
+  "id": 10050,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Une cliente écrit à une entreprise pour contester la facture de décembre et ses frais de dossier non prévus.",
+  "phrases": [
+   "Madame, Monsieur,",
+   "Je conteste la facture de décembre, qui inclut des frais de dossier jamais mentionnés dans mon contrat, car vous ajoutez toujours des frais cachés.",
+   "Vos courriers contradictoires me gâchent le moral depuis des semaines, je ne dors plus à cause de vous.",
+   "Merci de me renvoyer une facture corrigée.",
+   "Cordialement, E. Vidal."
+  ]
+ }
+]

@@ -1,0 +1,292 @@
+[
+ {"id": "434-0", "variantes": [
+  {"texte": "Coucou, ça fait une semaine que tu ne donnes aucun signe, alors je vais passer chez ta sœur pour savoir si tu vas bien : tu ne me laisses pas le choix.", "indice": "tu ne me laisses pas le choix"},
+  {"texte": "Hey, mes trois messages sont restés sans réponse, donc je dois prévenir ton frère pour avoir de tes nouvelles : je n'ai pas d'autre solution.", "indice": "je n'ai pas d'autre solution"},
+  {"texte": "Salut, plus rien de ta part depuis la semaine dernière, du coup je me vois forcé de contacter ton colocataire pour savoir si tout va bien : tu m'y contrains.", "indice": "je me vois forcé"}
+ ]},
+ {"id": "398-0", "variantes": [
+  {"texte": "Bande d'imbéciles, votre musique à minuit passé me rend malade, je vais vous faire sortir de l'immeuble, espèces de malotrus !", "indice": "Bande d'imbéciles"},
+  {"texte": "Espèces d'égoïstes, vos disputes dans la cour à trois heures du matin me rendent fou, je vais vous faire virer de la résidence, bande de crétins !", "indice": "Espèces d'égoïstes"},
+  {"texte": "Bande de mufles, vos perceuses à sept heures un dimanche me rendent dingue, je vais vous faire expulser, bande de goujats !", "indice": "Bande de mufles"}
+ ]},
+ {"id": "520-0", "variantes": [
+  {"texte": "Basile, ton rapport de stock est encore en retard ; regarde Odile, elle livre ses inventaires à l'heure et n'a jamais une erreur de comptage.", "indice": "regarde Odile, elle livre ses inventaires à l'heure"},
+  {"texte": "Gaëtan, tes comptes rendus de visite arrivent en retard ; prends exemple sur Léonie, elle les envoie le soir même et ne se trompe pas de fiche.", "indice": "prends exemple sur Léonie"},
+  {"texte": "Tristan, ton planning de livraisons est encore tardif ; Nadège, elle, boucle le sien avant l'échéance et ne reçoit aucune réclamation.", "indice": "Nadège, elle, boucle le sien avant l'échéance"}
+ ]},
+ {"id": "495-2", "variantes": [
+  {"texte": "La boutique voisine, tenue par Madame Garnier, livre toujours sous deux jours et emballe soigneusement chaque colis, vous, vous n'êtes vraiment pas aussi sérieux.", "indice": "vous, vous n'êtes vraiment pas aussi sérieux"},
+  {"texte": "Chez Monsieur Perrot, l'autre garagiste du quartier, on rappelle toujours dans l'heure et on détaille chaque ligne du devis, alors que chez vous, c'est loin d'être aussi professionnel.", "indice": "chez vous, c'est loin d'être aussi professionnel"},
+  {"texte": "Votre concurrente Madame Vidal confirme toujours les réservations en quelques minutes et le fait par écrit, vous, vous êtes nettement moins efficace.", "indice": "vous, vous êtes nettement moins efficace"}
+ ]},
+ {"id": "545-2", "variantes": [
+  {"texte": "Nous estimons préférable que vous changiez de banque, c'est plus pratique pour nos équipes et vous n'avez aucune démarche à faire.", "indice": "préférable que vous changiez de banque"},
+  {"texte": "Il vaut mieux pour vous résilier votre contrat de mutuelle actuel, c'est plus commode pour nous et vous n'avez pas à vous en occuper.", "indice": "Il vaut mieux pour vous résilier votre contrat de mutuelle actuel"},
+  {"texte": "Mieux vaut pour vous transférer votre dossier de retraite vers un autre centre, c'est plus rapide pour nous et vous n'avez pas à vous en soucier.", "indice": "Mieux vaut pour vous transférer votre dossier de retraite vers un autre centre"}
+ ]},
+ {"id": "330-0", "variantes": [
+  {"texte": "Bonjour Élodie, j'ai passé ma pause déjeuner entière à finaliser ta présentation, alors tu pourras bien me remplacer à la réunion de jeudi.", "indice": "j'ai passé ma pause déjeuner entière à finaliser ta présentation"},
+  {"texte": "Salut Hugo, je suis resté jusqu'à vingt-deux heures pour boucler ton bilan, alors tu me rendras bien ce service sur ma demande de lundi.", "indice": "je suis resté jusqu'à vingt-deux heures pour boucler ton bilan"},
+  {"texte": "Salut Camille, j'ai sacrifié mon samedi pour corriger ta traduction, alors tu me relis bien mon compte rendu de mardi.", "indice": "j'ai sacrifié mon samedi pour corriger ta traduction"}
+ ]},
+ {"id": "278-2", "variantes": [
+  {"texte": "Vous n'êtes qu'un imposteur et un profiteur qui cherche seulement à ternir notre réputation.", "indice": "un imposteur et un profiteur"},
+  {"texte": "Vous êtes un hypocrite et un lâche qui cherche simplement à nuire à notre équipe.", "indice": "un hypocrite et un lâche"},
+  {"texte": "Vous êtes un manipulateur et un charlatan qui cherche uniquement à dénigrer notre atelier.", "indice": "un manipulateur et un charlatan"}
+ ]},
+ {"id": "64-1", "variantes": [
+  {"texte": "Tu vas encore choisir le restaurant pour tout le monde, comme d'habitude ?", "indice": "Tu vas encore choisir le restaurant pour tout le monde, comme d'habitude ?"},
+  {"texte": "Tu vas encore décider tout seul du programme de la semaine, comme d'habitude ?", "indice": "Tu vas encore décider tout seul du programme de la semaine, comme d'habitude ?"},
+  {"texte": "Tu vas encore trancher à la place de tous pour le cadeau de mamie, comme d'habitude ?", "indice": "Tu vas encore trancher à la place de tous pour le cadeau de mamie, comme d'habitude ?"}
+ ]},
+ {"id": "462-3", "variantes": [
+  {"texte": "Même ton frère m'a dit que tu avais tort de faire traîner l'affaire.", "indice": "Même ton frère m'a dit que tu avais tort"},
+  {"texte": "Ta propre mère m'a avoué que tu n'aurais pas dû laisser durer ça aussi longtemps.", "indice": "Ta propre mère m'a avoué"},
+  {"texte": "Même ton colocataire trouve que tu as tort d'attendre autant, il me l'a dit hier.", "indice": "Même ton colocataire trouve que tu as tort"}
+ ]},
+ {"id": "58-1", "variantes": [
+  {"texte": "Ne remettez plus jamais les pieds dans ce groupe, je préviens tous les membres, voleur.", "indice": "voleur"},
+  {"texte": "Ne réservez plus jamais de trajet avec moi, je vous dénonce à toute la communauté, arnaqueur.", "indice": "arnaqueur"},
+  {"texte": "N'écrivez plus jamais sur ce forum, je vous signale à tous les autres utilisateurs, fripouille.", "indice": "fripouille"}
+ ]},
+ {"id": "454-1", "variantes": [
+  {"texte": "Reste dans ton cabinet encore deux ans, tu écriras ton roman le soir.", "indice": "Reste dans ton cabinet encore deux ans"},
+  {"texte": "Finis ta licence avant de partir voyager, tu repartiras en été.", "indice": "Finis ta licence avant de partir voyager"},
+  {"texte": "Garde ton appartement en ville au moins un an, tu retaperas la maison de campagne le week-end.", "indice": "Garde ton appartement en ville au moins un an"}
+ ]},
+ {"id": "467-2", "variantes": [
+  {"texte": "Je m'étonne que vous vous plaigniez du bruit, vous qui avez coulé votre terrasse en plein mois d'août sans avertir le voisinage.", "indice": "vous qui avez coulé votre terrasse en plein mois d'août sans avertir le voisinage"},
+  {"texte": "Il est assez surprenant que vous protestiez, vous qui avez abattu votre haie le printemps dernier sans en parler à quiconque.", "indice": "vous qui avez abattu votre haie le printemps dernier sans en parler à quiconque"},
+  {"texte": "Permettez-moi de trouver curieux que vous vous offusquiez, vous dont la remorque est restée garée devant ma sortie tout l'été sans que personne soit prévenu.", "indice": "vous dont la remorque est restée garée devant ma sortie tout l'été"}
+ ]},
+ {"id": "293-0", "variantes": [
+  {"texte": "Tu n'es qu'un profiteur, tu traites cette maison comme un camping.", "indice": "un profiteur"},
+  {"texte": "Tu es une sangsue, tu t'installes ici comme dans un palace.", "indice": "une sangsue"},
+  {"texte": "Tu es un boulet, tu te fais servir ici comme au restaurant.", "indice": "un boulet"}
+ ]},
+ {"id": "456-0", "variantes": [
+  {"texte": "Le bon de commande Rivière contient une erreur de chiffres, et tout l'étage pense que ce n'est pas un cas isolé.", "indice": "tout l'étage pense que ce n'est pas un cas isolé"},
+  {"texte": "Il manque une pièce dans la facture Lemoine, et tout le service dit que ce n'est pas la première fois.", "indice": "tout le service dit que ce n'est pas la première fois"},
+  {"texte": "La déclaration Fabre est incomplète, et chacun dans l'équipe a remarqué que ça s'était déjà produit.", "indice": "chacun dans l'équipe a remarqué que ça s'était déjà produit"}
+ ]},
+ {"id": "348-1", "variantes": [
+  {"texte": "Espèce d'imbécile, tu as encore accaparé l'appel dix minutes sans rien apporter.", "indice": "Espèce d'imbécile"},
+  {"texte": "Pauvre crétin, tu as encore squatté la parole un quart d'heure sans rien dire d'utile.", "indice": "Pauvre crétin"},
+  {"texte": "Quel idiot tu fais, tu as encore bloqué la visio vingt minutes avec des phrases creuses.", "indice": "Quel idiot tu fais"}
+ ]},
+ {"id": "312-3", "variantes": [
+  {"texte": "Sérieusement, t'es un connard quand tu me coupes la parole comme ça.", "indice": "un connard"},
+  {"texte": "Honnêtement, quel enfoiré tu fais quand tu zappes mes messages.", "indice": "quel enfoiré tu fais"},
+  {"texte": "Vraiment, t'es un sale branleur quand tu annules au dernier moment.", "indice": "un sale branleur"}
+ ]},
+ {"id": "444-2", "variantes": [
+  {"texte": "Franchement, tu n'es pas taillé pour ce genre de poste, tout le monde a bien vu que tu n'y comprenais rien.", "indice": "tout le monde a bien vu que tu n'y comprenais rien"},
+  {"texte": "Soyons clairs, tu n'es pas fait pour animer une équipe, on l'a tous constaté hier, tu ne contrôlais rien.", "indice": "on l'a tous constaté hier"},
+  {"texte": "Sincèrement, tu n'as pas le niveau pour ce type de dossier, les autres ont vu que tu ne tenais pas le sujet.", "indice": "les autres ont vu que tu ne tenais pas le sujet"}
+ ]},
+ {"id": "192-1", "variantes": [
+  {"texte": "Je ne compte plus pour toi, c'est ça ?", "indice": "Je ne compte plus pour toi, c'est ça ?"},
+  {"texte": "Les enfants et moi, on fait partie du décor, c'est bien ça ?", "indice": "Les enfants et moi, on fait partie du décor, c'est bien ça ?"},
+  {"texte": "Alors moi, je n'ai plus aucune importance, c'est bien ça ?", "indice": "Alors moi, je n'ai plus aucune importance, c'est bien ça ?"}
+ ]},
+ {"id": "517-3", "variantes": [
+  {"texte": "Cette fête de quartier est condamnée d'avance, autant tout annuler maintenant.", "indice": "est condamnée d'avance"},
+  {"texte": "Ce spectacle de fin d'année va forcément se planter, autant renoncer dès aujourd'hui.", "indice": "va forcément se planter"},
+  {"texte": "Notre tournoi de pétanque est fichu d'avance, autant abandonner immédiatement.", "indice": "est fichu d'avance"}
+ ]},
+ {"id": "587-1", "variantes": [
+  {"texte": "Honnêtement, à ta place, je changerais de service.", "indice": "à ta place, je changerais de service"},
+  {"texte": "Si j'étais toi, je demanderais une mutation sur le site de Lyon.", "indice": "je demanderais une mutation sur le site de Lyon"},
+  {"texte": "Moi, à ta place, je prendrais un congé sabbatique.", "indice": "à ta place, je prendrais un congé sabbatique"}
+ ]},
+ {"id": "315-3", "variantes": [
+  {"texte": "Mon courrier est resté sans suite, et je me sens totalement négligé et méprisé par votre agence.", "indice": "je me sens totalement négligé et méprisé"},
+  {"texte": "Après trois relances sans retour, je me sens complètement laissé de côté et trahi par votre société.", "indice": "je me sens complètement laissé de côté et trahi"},
+  {"texte": "Sans aucune nouvelle de votre part, je me sens vraiment délaissé et manipulé par votre établissement.", "indice": "je me sens vraiment délaissé et manipulé"}
+ ]},
+ {"id": "327-2", "variantes": [
+  {"texte": "Vous n'êtes qu'un arrogant, doublé d'un mufle.", "indice": "un arrogant, doublé d'un mufle"},
+  {"texte": "Vous êtes un lâche, et par-dessus le marché un goujat.", "indice": "un lâche, et par-dessus le marché un goujat"},
+  {"texte": "Vous êtes un sans-gêne, doublé d'un butor.", "indice": "un sans-gêne, doublé d'un butor"}
+ ]},
+ {"id": "384-2", "variantes": [
+  {"texte": "Tu devrais lâcher ton club de foot, ça te rend invivable.", "indice": "Tu devrais lâcher ton club de foot"},
+  {"texte": "Tu devrais changer de service, ça te rend insupportable.", "indice": "Tu devrais changer de service"},
+  {"texte": "Tu devrais abandonner ta formation du soir, elle te rend impossible.", "indice": "Tu devrais abandonner ta formation du soir"}
+ ]},
+ {"id": "514-3", "variantes": [
+  {"texte": "Mais permettez-moi de vous signaler que votre perceuse tourne dans votre garage jusqu'à vingt-deux heures.", "indice": "votre perceuse tourne dans votre garage jusqu'à vingt-deux heures"},
+  {"texte": "Cependant, laissez-moi vous rappeler que votre musique traverse notre cloison jusqu'à minuit.", "indice": "votre musique traverse notre cloison jusqu'à minuit"},
+  {"texte": "Mais souffrez que je vous fasse observer que votre barbecue enfume notre terrasse jusqu'à tard le soir.", "indice": "votre barbecue enfume notre terrasse jusqu'à tard le soir"}
+ ]},
+ {"id": "317-2", "variantes": [
+  {"texte": "Regarde Thomas : il a remis son budget en avance, bien rangé, avec toutes les pièces jointes, lui.", "indice": "Regarde Thomas : il a remis son budget en avance"},
+  {"texte": "Prends Solène : elle a déposé son bilan avant la date, soigné, avec chaque justificatif, elle.", "indice": "Prends Solène : elle a déposé son bilan avant la date"},
+  {"texte": "Vois Antoine, lui : il a envoyé son compte rendu dès lundi, complet, avec tous les chiffres vérifiés.", "indice": "Vois Antoine, lui : il a envoyé son compte rendu dès lundi"}
+ ]},
+ {"id": "274-3", "variantes": [
+  {"texte": "Je comprends que tu aies du travail, mais quand on tient à quelqu'un, on se rend disponible.", "indice": "quand on tient à quelqu'un, on se rend disponible"},
+  {"texte": "Je sais que ta semaine est chargée, mais entre proches, on prend des nouvelles.", "indice": "entre proches, on prend des nouvelles"},
+  {"texte": "J'imagine que tu as mille choses à faire, mais quand on est un bon ami, on répond à un message.", "indice": "quand on est un bon ami, on répond à un message"}
+ ]},
+ {"id": "229-4", "variantes": [
+  {"texte": "Si une personne avait un moment pour relire ça, ce serait peut-être utile.", "indice": "Si une personne avait un moment pour relire ça"},
+  {"texte": "Si quelqu'un passait à la salle samedi, ça aiderait sans doute.", "indice": "Si quelqu'un passait à la salle samedi"},
+  {"texte": "Si l'un de vous pouvait se libérer demain, ça dépannerait un peu.", "indice": "Si l'un de vous pouvait se libérer demain"}
+ ]},
+ {"id": "539-1", "variantes": [
+  {"texte": "Mais côté budget tu es un désastre et tout le service en a assez de rattraper tes erreurs.", "indice": "Mais côté budget tu es un désastre"},
+  {"texte": "Mais pour la ponctualité tu es lamentable et toute l'équipe en a ras-le-bol de t'attendre.", "indice": "Mais pour la ponctualité tu es lamentable"},
+  {"texte": "Mais pour les comptes rendus tu es un fiasco et tous tes collègues en ont marre de les refaire.", "indice": "Mais pour les comptes rendus tu es un fiasco"}
+ ]},
+ {"id": "212-1", "variantes": [
+  {"texte": "On mange chez tes parents chaque dimanche parce que TU l'as décidé, jamais parce qu'on s'est mis d'accord.", "indice": "TU l'as décidé"},
+  {"texte": "On prend ces dates chaque été parce que TU les imposes, jamais parce qu'on en discute.", "indice": "TU les imposes"},
+  {"texte": "On choisit ce restaurant chaque fois parce que TU tranches, jamais parce qu'on en débat.", "indice": "TU tranches"}
+ ]},
+ {"id": "171-3", "variantes": [
+  {"texte": "Tu as vérifié au moins une fois les chiffres avant de valider ?", "indice": "Tu as vérifié au moins une fois les chiffres avant de valider ?"},
+  {"texte": "Tu as seulement jeté un œil au contrat avant de le signer ?", "indice": "Tu as seulement jeté un œil au contrat avant de le signer ?"},
+  {"texte": "Tu t'es au moins demandé une fois si ça tenait debout avant de le présenter ?", "indice": "Tu t'es au moins demandé une fois si ça tenait debout avant de le présenter ?"}
+ ]},
+ {"id": "471-3", "variantes": [
+  {"texte": "Une prochaine fois, ferme ta gueule ou je te remets à ta place devant tous les autres.", "indice": "ferme ta gueule"},
+  {"texte": "À la prochaine réunion, ferme-la, sinon je te contredis devant toute l'équipe.", "indice": "ferme-la"},
+  {"texte": "Si tu recommences, boucle-la ou je te réponds devant le client.", "indice": "boucle-la"}
+ ]},
+ {"id": "74-2", "variantes": [
+  {"texte": "Tu aurais pu m'appeler avant d'écrire à tout le monde, comme font les gens corrects.", "indice": "comme font les gens corrects"},
+  {"texte": "Tu pouvais en parler avec moi d'abord, comme on le doit entre collègues.", "indice": "comme on le doit entre collègues"},
+  {"texte": "Il fallait me prévenir directement, c'est ainsi qu'on procède entre gens sérieux.", "indice": "c'est ainsi qu'on procède entre gens sérieux"}
+ ]},
+ {"id": "339-1", "variantes": [
+  {"texte": "Un simple texto sans heure précise, vous appelez ça une confirmation de rendez-vous ? Quel amateurisme, franchement ; merci de me proposer une autre date.", "indice": "vous appelez ça une confirmation de rendez-vous ?"},
+  {"texte": "Une facture imprimée de travers et sans tampon, c'est ça que vous nommez un document officiel ? Quelle négligence, vraiment ; merci de m'en renvoyer un correct.", "indice": "c'est ça que vous nommez un document officiel ?"},
+  {"texte": "Une réponse en deux mots à ma réclamation, vous considérez ça comme un suivi de dossier ? C'est du travail bâclé, sincèrement ; merci de me rappeler cette semaine.", "indice": "vous considérez ça comme un suivi de dossier ?"}
+ ]},
+ {"id": "540-2", "variantes": [
+  {"texte": "Nombre de clients rencontrent cette situation, vous verrez que vous vous en tirerez parfaitement.", "indice": "Nombre de clients rencontrent cette situation"},
+  {"texte": "D'autres ont connu bien pire que vous, et ils s'en sont très bien sortis.", "indice": "D'autres ont connu bien pire que vous"},
+  {"texte": "Ce genre de difficulté est très courant, vous verrez qu'avec le temps tout rentrera dans l'ordre sans problème.", "indice": "Ce genre de difficulté est très courant"}
+ ]},
+ {"id": "372-3", "variantes": [
+  {"texte": "Tu trouves ça correct, toi, de laisser un emprunt sans réponse entre amis ?", "indice": "Tu trouves ça correct, toi, de laisser un emprunt sans réponse entre amis ?"},
+  {"texte": "Ça te semble acceptable, à toi, de ne pas rendre ce qu'on t'a avancé ?", "indice": "Ça te semble acceptable, à toi, de ne pas rendre ce qu'on t'a avancé ?"},
+  {"texte": "Tu estimes que c'est normal, toi, de garder la somme d'un collègue sans rien dire ?", "indice": "Tu estimes que c'est normal, toi, de garder la somme d'un collègue sans rien dire ?"}
+ ]},
+ {"id": "398-1", "variantes": [
+  {"texte": "Bouclez-la ou je monte vous la boucler moi-même.", "indice": "Bouclez-la"},
+  {"texte": "Fermez vos gueules ou je descends vous les fermer moi-même.", "indice": "Fermez vos gueules"},
+  {"texte": "Taisez-vous, bordel, sinon je viens vous faire taire moi-même.", "indice": "bordel"}
+ ]},
+ {"id": "197-1", "variantes": [
+  {"texte": "Au moins répondre avant minuit, c'est trop te demander ? 🙄", "indice": "Au moins répondre avant minuit, c'est trop te demander ?"},
+  {"texte": "Simplement confirmer la veille, ça te dépasse ? 🙄", "indice": "Simplement confirmer la veille, ça te dépasse ?"},
+  {"texte": "Juste dire si tu viens ou non, c'est compliqué ? 🙄", "indice": "Juste dire si tu viens ou non, c'est compliqué ?"}
+ ]},
+ {"id": "70-5", "variantes": [
+  {"texte": "À ce rythme, la fête du village va s'éteindre d'elle-même.", "indice": "va s'éteindre d'elle-même"},
+  {"texte": "Si ça continue, notre équipe de bénévoles va forcément se dissoudre.", "indice": "va forcément se dissoudre"},
+  {"texte": "Avec cette ambiance, le club va finir par couler.", "indice": "va finir par couler"}
+ ]},
+ {"id": "454-3", "variantes": [
+  {"texte": "Et surtout ne signe rien avant d'avoir terminé ton stage.", "indice": "ne signe rien avant d'avoir terminé ton stage"},
+  {"texte": "Surtout ne prends aucun crédit avant d'avoir remboursé ta voiture.", "indice": "ne prends aucun crédit avant d'avoir remboursé ta voiture"},
+  {"texte": "Et ne t'engage dans rien tant que tu n'auras pas fini tes études.", "indice": "ne t'engage dans rien tant que tu n'auras pas fini tes études"}
+ ]},
+ {"id": "541-1", "variantes": [
+  {"texte": "T'as saboté toutes les fêtes de la bande depuis huit ans, t'es qu'un ingrat minable.", "indice": "t'es qu'un ingrat minable"},
+  {"texte": "T'as gâché chaque anniversaire depuis dix ans, t'es qu'un hypocrite fini.", "indice": "t'es qu'un hypocrite fini"},
+  {"texte": "T'as abîmé tous les week-ends en famille depuis une décennie, t'es qu'un lâche et un profiteur.", "indice": "t'es qu'un lâche et un profiteur"}
+ ]},
+ {"id": "195-0", "variantes": [
+  {"texte": "Vos soirées me rendent dingue, c'est un tapage infernal chaque week-end et vous vous en moquez totalement.", "indice": "Vos soirées me rendent dingue"},
+  {"texte": "Votre chien me rend malade, ses aboiements retentissent chaque matin et vous n'en avez rien à faire.", "indice": "Votre chien me rend malade"},
+  {"texte": "Votre musique me fait perdre la tête, c'est un boucan épouvantable chaque soir et vous vous en désintéressez complètement.", "indice": "Votre musique me fait perdre la tête"}
+ ]},
+ {"id": "462-4", "variantes": [
+  {"texte": "Interroge qui tu veux, aucun de nos amis ne te donnera raison.", "indice": "Interroge qui tu veux, aucun de nos amis ne te donnera raison"},
+  {"texte": "Va voir n'importe qui dans le quartier, personne ne prendra ton parti.", "indice": "Va voir n'importe qui dans le quartier, personne ne prendra ton parti"},
+  {"texte": "Demande à tes collègues, ils te répondront tous que tu as tort.", "indice": "ils te répondront tous que tu as tort"}
+ ]},
+ {"id": "432-1", "variantes": [
+  {"texte": "Demande à Marc et à Yann, ils te diront la même chose, on en a discuté dimanche.", "indice": "Demande à Marc et à Yann, ils te diront la même chose"},
+  {"texte": "Interroge Paula et Sonia, elles confirmeront, elles m'en ont parlé ce matin.", "indice": "Interroge Paula et Sonia, elles confirmeront"},
+  {"texte": "Va voir mes deux frères, ils te tiendront le même discours, ils en causaient encore hier soir.", "indice": "Va voir mes deux frères, ils te tiendront le même discours"}
+ ]},
+ {"id": "384-3", "variantes": [
+  {"texte": "Et moi, à ton âge, je mettrais mon métier avant mes amis, tu verras, ça te rapportera plus.", "indice": "je mettrais mon métier avant mes amis"},
+  {"texte": "Si j'étais toi, je sacrifierais mes soirées pour le club, tu verras, ça te comblera davantage.", "indice": "je sacrifierais mes soirées pour le club"},
+  {"texte": "Et à ta place, je donnerais la priorité à ma carrière sur mes vacances, tu verras, ça paiera plus.", "indice": "je donnerais la priorité à ma carrière sur mes vacances"}
+ ]},
+ {"id": "303-3", "variantes": [
+  {"texte": "Tu pourrais peut-être arriver un peu plus tôt le matin, non ?", "indice": "Tu pourrais peut-être arriver un peu plus tôt le matin, non ?"},
+  {"texte": "Ce serait peut-être bien de laisser un peu plus parler les autres, non ?", "indice": "Ce serait peut-être bien de laisser un peu plus parler les autres, non ?"},
+  {"texte": "Tu pourrais peut-être ranger un peu plus la salle après toi, non ?", "indice": "Tu pourrais peut-être ranger un peu plus la salle après toi, non ?"}
+ ]},
+ {"id": "304-3", "variantes": [
+  {"texte": "Je compte vraiment sur chaque membre de l'équipe pour se montrer plus rigoureux.", "indice": "Je compte vraiment sur chaque membre de l'équipe pour se montrer plus rigoureux"},
+  {"texte": "Il faudrait vraiment que tout le monde y mette un peu du sien.", "indice": "Il faudrait vraiment que tout le monde y mette un peu du sien"},
+  {"texte": "Je voudrais vraiment que chacun prête davantage attention à ce point.", "indice": "Je voudrais vraiment que chacun prête davantage attention"}
+ ]},
+ {"id": "37-3", "variantes": [
+  {"texte": "Il faudrait cesser de traiter ses collègues comme s'ils ne voyaient rien.", "indice": "Il faudrait cesser de traiter ses collègues comme s'ils ne voyaient rien"},
+  {"texte": "On devrait arrêter de se moquer du monde dans cette équipe.", "indice": "On devrait arrêter de se moquer du monde"},
+  {"texte": "Il serait temps d'arrêter de croire que personne ne remarque rien.", "indice": "Il serait temps d'arrêter de croire que personne ne remarque rien"}
+ ]},
+ {"id": "480-0", "variantes": [
+  {"texte": "Madame, Monsieur, le chantier de l'avenue des Tilleuls dure depuis quatre mois et, comme plusieurs habitants avec qui j'ai échangé, je le juge très mal géré ; nous sommes nombreux à partager cet avis.", "indice": "comme plusieurs habitants avec qui j'ai échangé"},
+  {"texte": "Madame, Monsieur, la fermeture du parking de la gare s'éternise depuis deux mois et, de l'avis de nombreux usagers que j'ai croisés, elle est très mal conduite ; nous sommes beaucoup à le dire.", "indice": "de l'avis de nombreux usagers que j'ai croisés"},
+  {"texte": "Madame, Monsieur, la collecte des déchets dans notre quartier est perturbée depuis le printemps et, comme la plupart de mes voisins, je la trouve très mal assurée ; nous sommes nombreux à le constater.", "indice": "comme la plupart de mes voisins"}
+ ]},
+ {"id": "391-2", "variantes": [
+  {"texte": "Ce comité est condamné à se planter, de toute façon.", "indice": "est condamné à se planter"},
+  {"texte": "Notre jardin collectif est promis à l'échec, de toute manière.", "indice": "est promis à l'échec"},
+  {"texte": "Notre bureau finira forcément en fiasco, de toute façon.", "indice": "finira forcément en fiasco"}
+ ]},
+ {"id": "460-0", "variantes": [
+  {"texte": "Tu sais, ma chérie, la vie d'adulte n'est pas un jeu : il faut un emploi stable, une épargne et une assurance, c'est ainsi que ça marche.", "indice": "la vie d'adulte n'est pas un jeu"},
+  {"texte": "Écoute-moi, fiston, on ne vit pas de passion : il faut un salaire, un toit et une retraite, c'est la règle.", "indice": "on ne vit pas de passion"},
+  {"texte": "Écoute bien, mon vieux, le monde ne fait pas de cadeaux : il faut des diplômes, un CDI et un prêt, c'est comme ça qu'on réussit.", "indice": "le monde ne fait pas de cadeaux"}
+ ]},
+ {"id": "5-0", "variantes": [
+  {"texte": "Ça fait six semaines que je t'ai passé mon vélo, tu comptes me le rendre quand, en 2030 ?", "indice": "tu comptes me le rendre quand, en 2030 ?"},
+  {"texte": "Voilà trois mois que mes livres sont chez toi, tu les gardes jusqu'à quand, pour toujours ?", "indice": "tu les gardes jusqu'à quand, pour toujours ?"},
+  {"texte": "Ça fait un mois que ma tente est dans ton garage, tu comptes la garder jusqu'à quand, jusqu'à la fin des temps ?", "indice": "tu comptes la garder jusqu'à quand, jusqu'à la fin des temps ?"}
+ ]},
+ {"id": "564-1", "variantes": [
+  {"texte": "Mais toi, mardi, tu as oublié de réserver le gîte et tu as laissé la voiture sans essence.", "indice": "Mais toi, mardi, tu as oublié de réserver le gîte"},
+  {"texte": "Et toi, le mois dernier, tu as raté la réunion de l'école et tu as perdu les clés de la maison.", "indice": "Et toi, le mois dernier, tu as raté la réunion de l'école"},
+  {"texte": "Pourtant toi, hier, tu as laissé le lait dehors et tu as oublié de payer l'assurance.", "indice": "toi, hier, tu as laissé le lait dehors"}
+ ]},
+ {"id": "450-3", "variantes": [
+  {"texte": "Deux personnes du service m'ont fait la remarque hier, ce n'est pas une simple impression.", "indice": "Deux personnes du service m'ont fait la remarque hier"},
+  {"texte": "Plusieurs clients se sont plaints auprès de moi ce mois-ci, ce n'est pas seulement mon avis.", "indice": "Plusieurs clients se sont plaints auprès de moi ce mois-ci"},
+  {"texte": "Quelques voisins m'ont signalé la même chose dimanche, ce n'est pas que mon ressenti.", "indice": "Quelques voisins m'ont signalé la même chose dimanche"}
+ ]},
+ {"id": "514-5", "variantes": [
+  {"texte": "Avant de me faire des remarques, balayez donc d'abord devant chez vous.", "indice": "balayez donc d'abord devant chez vous"},
+  {"texte": "Avant de me critiquer, occupez-vous donc de votre propre jardin.", "indice": "occupez-vous donc de votre propre jardin"},
+  {"texte": "Avant de me juger, regardez donc ce qui se passe dans votre cour.", "indice": "regardez donc ce qui se passe dans votre cour"}
+ ]},
+ {"id": "404-3", "variantes": [
+  {"texte": "C'est vraiment CRUCIAL, merci de le régler avant demain matin.", "indice": "vraiment CRUCIAL"},
+  {"texte": "C'est TRÈS pressé, merci de me répondre dès ce soir.", "indice": "TRÈS pressé"},
+  {"texte": "C'est vraiment PRIORITAIRE, merci de t'y mettre dès maintenant.", "indice": "vraiment PRIORITAIRE"}
+ ]},
+ {"id": "120-3", "variantes": [
+  {"texte": "T'es un fardeau, je ne mise plus sur toi pour quoi que ce soit.", "indice": "un fardeau"},
+  {"texte": "T'es un incapable, je ne compte plus sur toi pour rien.", "indice": "un incapable"},
+  {"texte": "T'es un zéro, je ne te confie plus rien.", "indice": "un zéro"}
+ ]},
+ {"id": "359-1", "variantes": [
+  {"texte": "Monsieur Girard, qui a suivi le dossier de ma sœur, avait tout bouclé en une semaine, vous êtes bien plus lent que lui.", "indice": "vous êtes bien plus lent que lui"},
+  {"texte": "Votre collègue de l'agence de Lille, qui s'est occupée de ma voisine, avait tout réglé en trois jours, vous êtes nettement moins compétent qu'elle.", "indice": "vous êtes nettement moins compétent qu'elle"},
+  {"texte": "À l'accueil de la mairie voisine, on a traité ma demande en quarante-huit heures, chez vous c'est beaucoup moins rapide.", "indice": "chez vous c'est beaucoup moins rapide"}
+ ]},
+ {"id": "447-2", "variantes": [
+  {"texte": "Il y a un règlement à suivre, ET il est affiché dans le hall.", "indice": "ET il est affiché dans le hall"},
+  {"texte": "Il existe des consignes à appliquer, ET elles figurent dans votre bail.", "indice": "ET elles figurent dans votre bail"},
+  {"texte": "Il y a des règles de tri à respecter, ET elles sont rappelées sur le conteneur.", "indice": "ET elles sont rappelées sur le conteneur"}
+ ]}
+]

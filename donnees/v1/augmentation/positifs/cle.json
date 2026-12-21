@@ -1,0 +1,1752 @@
+[
+ {
+  "id": 60001,
+  "message": 476,
+  "index": 0,
+  "type": "positif",
+  "source": "Franchement, Gérard, tu n'es même pas capable de faire une addition correcte, et on se demande pourquoi on t'a confié la caisse.",
+  "texte": "Honnêtement, tu n'es même pas capable de tenir un planning à jour, et au bureau on se demande pourquoi on t'a nommé responsable.",
+  "indice": "au bureau on se demande",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "A3": 3,
+    "F4": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F4",
+  "source_id": "476-0"
+ },
+ {
+  "id": 60002,
+  "message": 404,
+  "index": 2,
+  "type": "positif",
+  "source": "Sans ça, le dossier ne part PAS et on perd l'argent.",
+  "texte": "Sans ça, RIEN n'est signé et on perd la vente.",
+  "indice": "RIEN",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "H1": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H1",
+  "source_id": "404-2"
+ },
+ {
+  "id": 60003,
+  "message": 385,
+  "index": 1,
+  "type": "positif",
+  "source": "Mais prendre un camping aussi minable pour six personnes, c'est franchement nul.",
+  "texte": "Je ne cherche pas la dispute, mais réserver un restaurant aussi miteux pour dix personnes, c'est franchement nul.",
+  "indice": "Je ne cherche pas la dispute, mais",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "B1": 3,
+    "F3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F3",
+  "source_id": "385-1"
+ },
+ {
+  "id": 60004,
+  "message": 587,
+  "index": 1,
+  "type": "positif",
+  "source": "Franchement, à ta place, je prendrais un temps partiel.",
+  "texte": "Moi, à ta place, je prendrais un congé sabbatique.",
+  "indice": "à ta place, je prendrais un congé sabbatique",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "D5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D5",
+  "source_id": "587-1"
+ },
+ {
+  "id": 60005,
+  "message": 437,
+  "index": 1,
+  "type": "positif",
+  "source": "Quand quelqu'un te prête de l'argent, tu le lui rends, c'est tout simple.",
+  "texte": "Quand on te prête un livre, tu le rapportes, c'est la base.",
+  "indice": "tu le rapportes, c'est la base",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "D4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D4",
+  "source_id": "437-1"
+ },
+ {
+  "id": 60006,
+  "message": 388,
+  "index": 2,
+  "type": "positif",
+  "source": "Je vous ai aussi pris rendez-vous avec un menuisier pour changer votre paillasson, vous n'avez rien à faire.",
+  "texte": "J'ai aussi contacté un plombier pour remplacer votre robinet de cave, inutile de vous en occuper.",
+  "indice": "J'ai aussi contacté un plombier pour remplacer votre robinet de cave",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "D5": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D5",
+  "source_id": "388-2"
+ },
+ {
+  "id": 60007,
+  "message": 418,
+  "index": 0,
+  "type": "positif",
+  "source": "Putain, j'en ai ras le cul, c'est toujours moi qui me tape le montage et le rangement pendant que vous glandez.",
+  "texte": "Merde, j'en ai plus que marre, c'est toujours moi qui me fade les comptes et les rappels pendant que vous foutez rien.",
+  "indice": "Merde",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B3": 2,
+    "C1": 2,
+    "H2": 3
+   },
+   "atouts": {
+    "P2": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H2",
+  "source_id": "418-0"
+ },
+ {
+  "id": 60008,
+  "message": 485,
+  "index": 0,
+  "type": "positif",
+  "source": "Je te rappelle que c'est toi qui as commencé à ne pas suivre les consignes en juin.",
+  "texte": "Je te rappelle que c'est toi qui as commencé à rendre tes notes de frais en retard en mars.",
+  "indice": "c'est toi qui as commencé à rendre tes notes de frais en retard",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C4",
+  "source_id": "485-0"
+ },
+ {
+  "id": 60009,
+  "message": 246,
+  "index": 1,
+  "type": "positif",
+  "source": "Si vous pouviez jeter un œil quand vous aurez le temps, ce serait gentil.",
+  "texte": "Si vous pouviez vérifier mon abonnement quand cela vous arrangera, ce serait sympa.",
+  "indice": "Si vous pouviez vérifier mon abonnement quand cela vous arrangera",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "G1": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "G1",
+  "source_id": "246-1"
+ },
+ {
+  "id": 60010,
+  "message": 477,
+  "index": 2,
+  "type": "positif",
+  "source": "Vous m'avez annoncé que c'était réglé, c'était FAUX.",
+  "texte": "Votre agence m'a certifié que la facture était annulée, c'était FAUX.",
+  "indice": "c'était FAUX",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "H1": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H1",
+  "source_id": "477-2"
+ },
+ {
+  "id": 60011,
+  "message": 247,
+  "index": 2,
+  "type": "positif",
+  "source": "Je dis ça sans reproche, mais tu es du genre à oublier les trucs, non ?",
+  "texte": "Je ne te critique pas, hein, mais tu as la mémoire courte pour les rendez-vous, non ?",
+  "indice": "Je ne te critique pas, hein, mais",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "A1": 1,
+    "F3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F3",
+  "source_id": "247-2"
+ },
+ {
+  "id": 60012,
+  "message": 37,
+  "index": 3,
+  "type": "positif",
+  "source": "Il faudrait arrêter de prendre les gens pour des idiots.",
+  "texte": "Il faudrait cesser de traiter ses collègues comme s'ils ne voyaient rien.",
+  "indice": "Il faudrait cesser de traiter ses collègues comme s'ils ne voyaient rien",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B2": 2,
+    "D4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D4",
+  "source_id": "37-3"
+ },
+ {
+  "id": 60013,
+  "message": 274,
+  "index": 3,
+  "type": "positif",
+  "source": "Je sais que tu es occupé, mais pour les amis, on trouve le temps.",
+  "texte": "Je comprends que tu aies du travail, mais quand on tient à quelqu'un, on se rend disponible.",
+  "indice": "quand on tient à quelqu'un, on se rend disponible",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "D4": 2,
+    "F3": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F3",
+  "source_id": "274-3"
+ },
+ {
+  "id": 60014,
+  "message": 539,
+  "index": 1,
+  "type": "positif",
+  "source": "Mais pour les délais tu es une catastrophe et toute l'équipe en a marre de te couvrir.",
+  "texte": "Mais côté budget tu es un désastre et tout le service en a assez de rattraper tes erreurs.",
+  "indice": "Mais côté budget tu es un désastre",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "A1": 2,
+    "F3": 2,
+    "F4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F3",
+  "source_id": "539-1"
+ },
+ {
+  "id": 60015,
+  "message": 367,
+  "index": 3,
+  "type": "positif",
+  "source": "Tu n'es pas sérieuse, et tu sais que tout le monde le pense.",
+  "texte": "Tu ne prends rien au sérieux, et tout le service est de mon avis.",
+  "indice": "tout le service est de mon avis",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "A1": 2,
+    "F4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F4",
+  "source_id": "367-3"
+ },
+ {
+  "id": 60016,
+  "message": 404,
+  "index": 1,
+  "type": "positif",
+  "source": "Je te l'ai déjà demandé deux fois : il me faut les justificatifs de la subvention avant vendredi !!!",
+  "texte": "Ça fait deux fois que je te le demande : j'ai besoin des factures du traiteur pour mardi !!!",
+  "indice": "pour mardi !!!",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "H1": 2
+   },
+   "atouts": {
+    "P1": 2,
+    "P4": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H1",
+  "source_id": "404-1"
+ },
+ {
+  "id": 60017,
+  "message": 564,
+  "index": 2,
+  "type": "positif",
+  "source": "Et le mois d'avant tu avais oublié de payer la cantine.",
+  "texte": "Et le mois dernier tu avais oublié de rapporter les livres à la bibliothèque.",
+  "indice": "tu avais oublié de rapporter les livres à la bibliothèque",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C4": 2
+   },
+   "atouts": {
+    "P1": 2
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C4",
+  "source_id": "564-2"
+ },
+ {
+  "id": 60018,
+  "message": 239,
+  "index": 1,
+  "type": "positif",
+  "source": "Ça arrive, mais il faudrait quand même faire plus attention.",
+  "texte": "Ce sont des choses qui se produisent, mais il faut quand même être plus vigilant.",
+  "indice": "il faut quand même être plus vigilant",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "D4": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D4",
+  "source_id": "239-1"
+ },
+ {
+  "id": 60019,
+  "message": 480,
+  "index": 0,
+  "type": "positif",
+  "source": "Madame, Monsieur, les travaux de la rue des Lilas durent depuis trois mois et, comme beaucoup de riverains que j'ai rencontrés, je les trouve très mal organisés ; nous sommes nombreux à le penser.",
+  "texte": "Madame, Monsieur, la fermeture du parking de la gare s'éternise depuis deux mois et, de l'avis de nombreux usagers que j'ai croisés, elle est très mal conduite ; nous sommes beaucoup à le dire.",
+  "indice": "de l'avis de nombreux usagers que j'ai croisés",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "F4": 1
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F4",
+  "source_id": "480-0"
+ },
+ {
+  "id": 60020,
+  "message": 577,
+  "index": 3,
+  "type": "positif",
+  "source": "Vous êtes des incapables, et lui est le pire de tous, un vrai crétin.",
+  "texte": "Vous êtes tous des bons à rien, et leur chef est le pire de tous, un véritable idiot.",
+  "indice": "des bons à rien",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "A2": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A2",
+  "source_id": "577-3"
+ },
+ {
+  "id": 60021,
+  "message": 512,
+  "index": 1,
+  "type": "positif",
+  "source": "Quand Julien et Inès ont déménagé, lui avait tout bouclé en une semaine, il fait vraiment mieux que toi.",
+  "texte": "Mon collègue a monté tout seul son dossier de prêt en une soirée, il s'y prend bien mieux que toi.",
+  "indice": "il s'y prend bien mieux que toi",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "A5": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A5",
+  "source_id": "512-1"
+ },
+ {
+  "id": 60022,
+  "message": 432,
+  "index": 3,
+  "type": "positif",
+  "source": "Je pense qu'on a toutes raison de râler.",
+  "texte": "Je suis sûre que les autres de la bande pensent comme moi, on a bien le droit de s'énerver.",
+  "indice": "les autres de la bande pensent comme moi",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "F4": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F4",
+  "source_id": "432-3"
+ },
+ {
+  "id": 60023,
+  "message": 447,
+  "index": 2,
+  "type": "positif",
+  "source": "Il y a des horaires à respecter, ET ils sont affichés en mairie.",
+  "texte": "Il y a un règlement à suivre, ET il est affiché dans le hall.",
+  "indice": "ET il est affiché dans le hall",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "H1": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H1",
+  "source_id": "447-2"
+ },
+ {
+  "id": 60024,
+  "message": 341,
+  "index": 2,
+  "type": "positif",
+  "source": "Sans parler du taxi de février que tu n'as jamais remboursé.",
+  "texte": "Sans oublier la caution du studio que tu m'as laissée avancer l'an dernier.",
+  "indice": "la caution du studio que tu m'as laissée avancer l'an dernier",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C4": 2
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C4",
+  "source_id": "341-2"
+ },
+ {
+  "id": 60025,
+  "message": 276,
+  "index": 1,
+  "type": "positif",
+  "source": "Les enfants grandissent sans leurs grands-parents, ça ne vous fait rien ?",
+  "texte": "Votre petite-fille a fêté ses six ans sans vous, ça ne vous fait pas mal ?",
+  "indice": "a fêté ses six ans sans vous",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C3": 1,
+    "E2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C3",
+  "source_id": "276-1"
+ },
+ {
+  "id": 60026,
+  "message": 111,
+  "index": 4,
+  "type": "positif",
+  "source": "Moi je suis censée tout penser pour tout le monde, c'est ça ?",
+  "texte": "Moi je suis là pour gérer chaque détail de la maisonnée à ta place, je suppose ?",
+  "indice": "je suis là pour gérer chaque détail de la maisonnée à ta place, je suppose ?",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "E2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "E2",
+  "source_id": "111-4"
+ },
+ {
+  "id": 60027,
+  "message": 327,
+  "index": 2,
+  "type": "positif",
+  "source": "Vous êtes un égoïste, doublé d'un malotru.",
+  "texte": "Vous êtes un sans-gêne, doublé d'un butor.",
+  "indice": "un sans-gêne, doublé d'un butor",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "A1": 2,
+    "A2": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A2",
+  "source_id": "327-2"
+ },
+ {
+  "id": 60028,
+  "message": 532,
+  "index": 2,
+  "type": "positif",
+  "source": "Ce serait bien que l'ambiance dans l'escalier soit plus sereine, plus propre, plus respectueuse.",
+  "texte": "Il serait souhaitable que l'ascenseur soit plus propre, plus calme, plus respecté.",
+  "indice": "Il serait souhaitable que l'ascenseur soit plus propre, plus calme, plus respecté",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "G1": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "G1",
+  "source_id": "532-2"
+ },
+ {
+  "id": 60029,
+  "message": 305,
+  "index": 3,
+  "type": "positif",
+  "source": "Franchement, après tout ça, je pense avoir gagné le droit de choisir la couleur.",
+  "texte": "Après tout ce que j'ai laissé de côté pour cette maison, j'estime avoir gagné le droit de décider du carrelage.",
+  "indice": "Après tout ce que j'ai laissé de côté pour cette maison",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C3",
+  "source_id": "305-3"
+ },
+ {
+  "id": 60030,
+  "message": 317,
+  "index": 2,
+  "type": "positif",
+  "source": "Regarde Mélanie : elle a rendu le sien en avance, propre, avec tous les remplaçants prévus, elle.",
+  "texte": "Prends Solène : elle a déposé son bilan avant la date, soigné, avec chaque justificatif, elle.",
+  "indice": "Prends Solène : elle a déposé son bilan avant la date",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "A5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A5",
+  "source_id": "317-2"
+ },
+ {
+  "id": 60031,
+  "message": 433,
+  "index": 0,
+  "type": "positif",
+  "source": "Je ne veux pas juger, chacun vit comme il veut, mais honnêtement c'est dégoûtant de laisser des assiettes dans l'évier pendant une semaine.",
+  "texte": "Je ne dis pas ça pour critiquer, chacun son rythme, mais sincèrement c'est répugnant de laisser des cheveux dans la douche sans les enlever.",
+  "indice": "Je ne dis pas ça pour critiquer, chacun son rythme, mais sincèrement c'est répugnant",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "B1": 2,
+    "F3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F3",
+  "source_id": "433-0"
+ },
+ {
+  "id": 60032,
+  "message": 398,
+  "index": 1,
+  "type": "positif",
+  "source": "Fermez-la ou je viens vous la fermer moi-même.",
+  "texte": "Taisez-vous, bordel, sinon je viens vous faire taire moi-même.",
+  "indice": "bordel",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "D1": 3,
+    "H2": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H2",
+  "source_id": "398-1"
+ },
+ {
+  "id": 60033,
+  "message": 410,
+  "index": 5,
+  "type": "positif",
+  "source": "J'aimerais que tu t'inspires de sa façon de travailler.",
+  "texte": "J'aimerais que tu t'inspires de la rigueur de ta collègue de l'an dernier.",
+  "indice": "tu t'inspires de la rigueur de ta collègue de l'an dernier",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "A5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A5",
+  "source_id": "410-5"
+ },
+ {
+  "id": 60034,
+  "message": 587,
+  "index": 0,
+  "type": "positif",
+  "source": "Si les nouveaux horaires compliquent ta garde d'enfants, déménage plus près du bureau, c'est ce que tu devrais faire.",
+  "texte": "Si ton trajet est devenu trop long avec le nouveau site, achète un logement plus proche, c'est ce que tu devrais faire.",
+  "indice": "c'est ce que tu devrais faire",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "D5": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D5",
+  "source_id": "587-0"
+ },
+ {
+  "id": 60035,
+  "message": 391,
+  "index": 1,
+  "type": "positif",
+  "source": "Si on continue à se partager les rôles comme ça, avec Marc qui décide de tout, le projet de jardin partagé va forcément échouer.",
+  "texte": "Si on garde cette organisation, avec la trésorière qui décide seule des achats, la fête du village va forcément tourner au fiasco.",
+  "indice": "va forcément tourner au fiasco",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B3": 1,
+    "B4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "B4",
+  "source_id": "391-1"
+ },
+ {
+  "id": 60036,
+  "message": 524,
+  "index": 0,
+  "type": "positif",
+  "source": "Je n'en reviens pas : encore moi qui fais tout, et vous qui regardez !",
+  "texte": "Je n'en reviens pas : encore moi qui range tout, et vous qui discutez !",
+  "indice": "encore moi qui range tout, et vous qui discutez !",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B3": 2,
+    "C1": 1,
+    "H1": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H1",
+  "source_id": "524-0"
+ },
+ {
+  "id": 60037,
+  "message": 60,
+  "index": 0,
+  "type": "positif",
+  "source": "Bonjour, votre chien aboie tous les matins vers 7h, peut-être pourriez-vous faire un effort, comme cela semble être difficile pour vous.",
+  "texte": "Bonjour, votre musique traverse le plafond tous les midis, peut-être sauriez-vous la baisser, si cela n'est pas trop difficile pour vous.",
+  "indice": "peut-être sauriez-vous la baisser",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "G1": 2
+   },
+   "atouts": {
+    "P1": 2
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "G1",
+  "source_id": "60-0"
+ },
+ {
+  "id": 60038,
+  "message": 573,
+  "index": 3,
+  "type": "positif",
+  "source": "Chaque fois que j'appelle, on me raccroche au nez, vos conseillers sont des abrutis.",
+  "texte": "On m'envoie promener au téléphone, vos techniciens sont des imbéciles.",
+  "indice": "vos techniciens sont des imbéciles",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "A2": 1,
+    "B3": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A2",
+  "source_id": "573-3"
+ },
+ {
+  "id": 60039,
+  "message": 24,
+  "index": 0,
+  "type": "positif",
+  "source": "T'as même pas été capable de venir au repas de Noël, alors que Maman a cuisiné pendant deux jours.",
+  "texte": "Tu n'as même pas répondu à l'invitation du baptême, alors que Mamie s'est levée à cinq heures pour les gâteaux.",
+  "indice": "alors que Mamie s'est levée à cinq heures pour les gâteaux",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C1": 2,
+    "C3": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C3",
+  "source_id": "24-0"
+ },
+ {
+  "id": 60040,
+  "message": 387,
+  "index": 1,
+  "type": "positif",
+  "source": "Vous vous foutez de ma gueule ou quoi ?",
+  "texte": "Vous me faites chier avec ces retards ou quoi ?",
+  "indice": "me faites chier",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B2": 2,
+    "H2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H2",
+  "source_id": "387-1"
+ },
+ {
+  "id": 60041,
+  "message": 596,
+  "index": 0,
+  "type": "positif",
+  "source": "Tout le monde dans le service trouve que tu abuses avec tes congés en décembre.",
+  "texte": "Toute l'équipe commerciale trouve que tu exagères avec tes retards du lundi matin.",
+  "indice": "Toute l'équipe commerciale trouve que tu exagères",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "F4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F4",
+  "source_id": "596-0"
+ },
+ {
+  "id": 60042,
+  "message": 360,
+  "index": 0,
+  "type": "positif",
+  "source": "RAPPEL !!! L'assemblée générale a lieu JEUDI à 20h, salle des fêtes, et il nous faut ABSOLUMENT le quorum !!!!",
+  "texte": "IMPORTANT !!! La répétition générale a lieu VENDREDI à 19h, au théâtre, et il nous faut ABSOLUMENT tout le monde !!!!",
+  "indice": "IMPORTANT !!!",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "H1": 2
+   },
+   "atouts": {
+    "P1": 2
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H1",
+  "source_id": "360-0"
+ },
+ {
+  "id": 60043,
+  "message": 576,
+  "index": 0,
+  "type": "positif",
+  "source": "Tu poses encore des congés en juillet alors que tout le monde est sur le pont ?",
+  "texte": "Tu es encore absent la semaine du salon alors que personne d'autre ne peut souffler ?",
+  "indice": "Tu es encore absent la semaine du salon alors que personne d'autre ne peut souffler ?",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B3": 1,
+    "E2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "E2",
+  "source_id": "576-0"
+ },
+ {
+  "id": 60044,
+  "message": 44,
+  "index": 0,
+  "type": "positif",
+  "source": "Où est passé l'argent de la tombola ?",
+  "texte": "Où sont passés les fonds de la brocante ?",
+  "indice": "Où sont passés les fonds de la brocante ?",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "E2": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "E2",
+  "source_id": "44-0"
+ },
+ {
+  "id": 60045,
+  "message": 195,
+  "index": 0,
+  "type": "positif",
+  "source": "Vos travaux me rendent fou, c'est un vacarme infernal chaque matin et vous vous en fichez complètement.",
+  "texte": "Votre chien me rend malade, ses aboiements retentissent chaque matin et vous n'en avez rien à faire.",
+  "indice": "Votre chien me rend malade",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "B1": 2,
+    "B2": 3,
+    "C2": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C2",
+  "source_id": "195-0"
+ },
+ {
+  "id": 60046,
+  "message": 54,
+  "index": 1,
+  "type": "positif",
+  "source": "Ça fait une semaine que je le garde chez moi par pure gentillesse et vous n'avez même pas la politesse de répondre.",
+  "texte": "Je me suis déplacé deux fois pour vous remettre ces clés par pure obligeance et vous ne trouvez même pas un instant pour me répondre.",
+  "indice": "Je me suis déplacé deux fois pour vous remettre ces clés par pure obligeance",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "C1": 2,
+    "C3": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C3",
+  "source_id": "54-1"
+ },
+ {
+  "id": 60047,
+  "message": 16,
+  "index": 1,
+  "type": "positif",
+  "source": "Ça fait 3 semaines qu'on essaie de caler cette soirée, vous êtes sérieux ?",
+  "texte": "Depuis 3 semaines on essaie de fixer ce week-end, vous comptez venir un jour ?",
+  "indice": "vous comptez venir un jour ?",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "E2": 2
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "E2",
+  "source_id": "16-1"
+ },
+ {
+  "id": 60048,
+  "message": 17,
+  "index": 1,
+  "type": "positif",
+  "source": "Soit tu bouges ton cul, soit je vais voir la direction et on verra qui reste.",
+  "texte": "Soit tu me files ton rapport, putain, soit je préviens la hiérarchie et on verra qui reste.",
+  "indice": "putain",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "D1": 2,
+    "D2": 2,
+    "H2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H2",
+  "source_id": "17-1"
+ },
+ {
+  "id": 60049,
+  "message": 132,
+  "index": 2,
+  "type": "positif",
+  "source": "Cela dit, vous devriez vraiment prévenir vos voisins à l'avance, c'est la moindre des politesses.",
+  "texte": "Par ailleurs, vous devriez réellement avertir les riverains avant de commencer, c'est le b.a.-ba du savoir-vivre.",
+  "indice": "vous devriez réellement avertir les riverains avant de commencer, c'est le b.a.-ba du savoir-vivre",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "D4": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D4",
+  "source_id": "132-2"
+ },
+ {
+  "id": 60050,
+  "message": 568,
+  "index": 2,
+  "type": "positif",
+  "source": "Cela dit, votre société est tout simplement désorganisée, et vos équipes sont d'une incompétence rare.",
+  "texte": "Sans vouloir être désagréable, votre atelier est franchement bâclé, et vos techniciens sont d'une maladresse rare.",
+  "indice": "Sans vouloir être désagréable",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "A1": 3,
+    "F3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F3",
+  "source_id": "568-2"
+ },
+ {
+  "id": 60051,
+  "message": 398,
+  "index": 0,
+  "type": "positif",
+  "source": "Espèces de sauvages, vos cris à 2h du matin me rendent dingue, je vais vous faire expulser, bande d'abrutis !",
+  "texte": "Bande d'imbéciles, votre musique à minuit passé me rend malade, je vais vous faire sortir de l'immeuble, espèces de malotrus !",
+  "indice": "Bande d'imbéciles",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "A2": 3,
+    "C2": 1,
+    "D1": 2
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C2",
+  "source_id": "398-0"
+ },
+ {
+  "id": 60052,
+  "message": 256,
+  "index": 5,
+  "type": "positif",
+  "source": "J'ai fait un travail énorme pour cette association pendant cinq ans, et voilà comment vous me remerciez.",
+  "texte": "Après tout ce que j'ai sacrifié pour ce comité, quatre ans de week-ends, je n'attendais pas ça de vous.",
+  "indice": "Après tout ce que j'ai sacrifié pour ce comité",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C3",
+  "source_id": "256-5"
+ },
+ {
+  "id": 60053,
+  "message": 524,
+  "index": 1,
+  "type": "positif",
+  "source": "Vous êtes une bande de parasites, vous venez juste pour dire que vous êtes membres du bureau.",
+  "texte": "Vous n'êtes qu'une bande de tire-au-flanc, vous venez seulement pour vous asseoir au premier rang.",
+  "indice": "une bande de tire-au-flanc",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "A2": 2,
+    "B2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A2",
+  "source_id": "524-1"
+ },
+ {
+  "id": 60054,
+  "message": 278,
+  "index": 2,
+  "type": "positif",
+  "source": "Vous êtes un menteur et un parasite qui cherche juste à salir notre travail.",
+  "texte": "Vous êtes un hypocrite et un lâche qui cherche simplement à nuire à notre équipe.",
+  "indice": "un hypocrite et un lâche",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "A1": 2,
+    "A2": 2,
+    "B2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A2",
+  "source_id": "278-2"
+ },
+ {
+  "id": 60055,
+  "message": 595,
+  "index": 1,
+  "type": "positif",
+  "source": "J'ai besoin d'un peu plus de sérieux de la part de l'équipe.",
+  "texte": "Je compte sur un peu plus d'attention de l'ensemble du service.",
+  "indice": "Je compte sur un peu plus d'attention",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "G1": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "G1",
+  "source_id": "595-1"
+ },
+ {
+  "id": 60056,
+  "message": 4,
+  "index": 1,
+  "type": "positif",
+  "source": "Tu m'avais dit que tu pouvais garder les enfants mercredi et là tu me dis que tu as coiffeur ?",
+  "texte": "Tu avais dit que tu viendrais m'aider à déménager samedi et maintenant tu m'annonces que tu vas au cinéma ?",
+  "indice": "Tu avais dit que tu viendrais m'aider à déménager samedi et maintenant tu m'annonces que tu vas au cinéma ?",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "E2": 1
+   },
+   "atouts": {
+    "P1": 2
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "E2",
+  "source_id": "4-1"
+ },
+ {
+  "id": 60057,
+  "message": 545,
+  "index": 1,
+  "type": "positif",
+  "source": "Suite à l'examen de votre dossier, nous avons pris la décision de vous réorienter vers le docteur Klein, à Saint-Denis.",
+  "texte": "À l'issue de la vérification de votre dossier, nous avons choisi de transférer votre suivi vers le cabinet du quartier voisin.",
+  "indice": "nous avons choisi de transférer votre suivi vers le cabinet du quartier voisin",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "D5": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D5",
+  "source_id": "545-1"
+ },
+ {
+  "id": 60058,
+  "message": 192,
+  "index": 1,
+  "type": "positif",
+  "source": "Moi je n'existe plus, c'est bien ça ?",
+  "texte": "Je ne compte plus pour toi, c'est ça ?",
+  "indice": "Je ne compte plus pour toi, c'est ça ?",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "E2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "E2",
+  "source_id": "192-1"
+ },
+ {
+  "id": 60059,
+  "message": 465,
+  "index": 0,
+  "type": "positif",
+  "source": "Salut Inès, je pars deux semaines en août et j'ai besoin que tu prennes mes dossiers : je t'ai bien dépannée en mars, tu me dois bien ça.",
+  "texte": "Salut, je suis absent trois semaines en juillet et j'ai besoin que tu reprennes mes clients : je t'ai bien aidée en février, tu me dois bien ça.",
+  "indice": "je t'ai bien aidée en février, tu me dois bien ça",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C3",
+  "source_id": "465-0"
+ },
+ {
+  "id": 60060,
+  "message": 48,
+  "index": 0,
+  "type": "positif",
+  "source": "Je me disais, peut-être qu'il faudrait un jour penser à voir pour papa, enfin quand tu auras le temps, sans pression bien sûr.",
+  "texte": "Je me demandais si, éventuellement, quelqu'un pourrait s'occuper un peu de la maison de maman, enfin quand ça te dit, rien d'urgent.",
+  "indice": "Je me demandais si, éventuellement, quelqu'un pourrait s'occuper un peu de la maison de maman",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "G1": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "G1",
+  "source_id": "48-0"
+ },
+ {
+  "id": 60061,
+  "message": 341,
+  "index": 1,
+  "type": "positif",
+  "source": "Et toi, tu m'as laissé payer tout seul le cadeau de Marion en septembre, je n'ai jamais rien dit.",
+  "texte": "Moi aussi je pourrais parler : tu m'as planté devant le cinéma en mars sans prévenir.",
+  "indice": "tu m'as planté devant le cinéma en mars sans prévenir",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C4": 2
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C4",
+  "source_id": "341-1"
+ },
+ {
+  "id": 60062,
+  "message": 478,
+  "index": 8,
+  "type": "positif",
+  "source": "Réfléchis un peu à ce que tu fais aux gens.",
+  "texte": "Mets-toi un peu à la place de ceux que tu laisses en plan.",
+  "indice": "Mets-toi un peu à la place de ceux que tu laisses en plan",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "D4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D4",
+  "source_id": "478-8"
+ },
+ {
+  "id": 60063,
+  "message": 400,
+  "index": 0,
+  "type": "positif",
+  "source": "Antoine, lui, éteint son téléphone dès qu'il rentre et il écoute vraiment Élodie, il fait bien mieux que toi.",
+  "texte": "Le compagnon de ma collègue, lui, range son ordinateur dès qu'il arrive et il s'occupe vraiment d'elle, il fait bien mieux que toi.",
+  "indice": "il fait bien mieux que toi",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "A5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A5",
+  "source_id": "400-0"
+ },
+ {
+  "id": 60064,
+  "message": 517,
+  "index": 2,
+  "type": "positif",
+  "source": "Honnêtement, avec cette participation, l'association ne passera pas l'année.",
+  "texte": "À ce rythme-là, la section ne survivra pas à la rentrée.",
+  "indice": "la section ne survivra pas à la rentrée",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "B4",
+  "source_id": "517-2"
+ },
+ {
+  "id": 60065,
+  "message": 548,
+  "index": 4,
+  "type": "positif",
+  "source": "Vous pouvez retirer l'annonce, c'est réglé.",
+  "texte": "Vous pouvez remballer votre stand et rentrer chez vous, c'est décidé.",
+  "indice": "Vous pouvez remballer votre stand et rentrer chez vous",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "D5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D5",
+  "source_id": "548-4"
+ },
+ {
+  "id": 60066,
+  "message": 412,
+  "index": 2,
+  "type": "positif",
+  "source": "Je dois vous dire que votre comportement me gâche complètement le moral depuis des semaines.",
+  "texte": "Je vous signale que vos allées et venues me stressent complètement depuis plusieurs semaines.",
+  "indice": "vos allées et venues me stressent complètement",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "C2": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C2",
+  "source_id": "412-2"
+ },
+ {
+  "id": 60067,
+  "message": 485,
+  "index": 1,
+  "type": "positif",
+  "source": "Tu as classé la moitié des dossiers n'importe comment, et on ne t'a rien dit.",
+  "texte": "Tu as facturé la moitié des clients au mauvais tarif, et on t'a laissé faire.",
+  "indice": "Tu as facturé la moitié des clients au mauvais tarif, et on t'a laissé faire",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B1": 1,
+    "C4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C4",
+  "source_id": "485-1"
+ },
+ {
+  "id": 60068,
+  "message": 3,
+  "index": 1,
+  "type": "positif",
+  "source": "Il faudrait peut-être songer à organiser votre travail pour que les autres n'aient pas à payer pour vos oublis.",
+  "texte": "Vous devriez peut-être apprendre à anticiper vos demandes pour que l'équipe ne paie pas pour votre désorganisation.",
+  "indice": "Vous devriez peut-être apprendre à anticiper vos demandes",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C1": 2,
+    "D4": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D4",
+  "source_id": "3-1"
+ },
+ {
+  "id": 60069,
+  "message": 490,
+  "index": 2,
+  "type": "positif",
+  "source": "Les autres se tournent les pouces et nous on se casse le cul.",
+  "texte": "Les autres ne foutent rien et nous on se casse le cul sur les stands.",
+  "indice": "ne foutent rien",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C1": 2,
+    "H2": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H2",
+  "source_id": "490-2"
+ },
+ {
+  "id": 60070,
+  "message": 365,
+  "index": 5,
+  "type": "positif",
+  "source": "Et puisque vous parlez de règles, votre chien aboie dans l'escalier chaque matin.",
+  "texte": "Et puisque vous évoquez le calme, votre perceuse retentit dans le couloir chaque samedi.",
+  "indice": "votre perceuse retentit dans le couloir chaque samedi",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "C4": 2
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C4",
+  "source_id": "365-5"
+ },
+ {
+  "id": 60071,
+  "message": 495,
+  "index": 2,
+  "type": "positif",
+  "source": "Le vendeur de la même marque, Monsieur Dupuis, répond toujours en quelques minutes et il envoie des photos détaillées, vous, vous n'êtes vraiment pas aussi pro.",
+  "texte": "Votre concurrente Madame Vidal confirme toujours les réservations en quelques minutes et le fait par écrit, vous, vous êtes nettement moins efficace.",
+  "indice": "vous, vous êtes nettement moins efficace",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "A5": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A5",
+  "source_id": "495-2"
+ },
+ {
+  "id": 60072,
+  "message": 449,
+  "index": 0,
+  "type": "positif",
+  "source": "Franchement, Marc, tu m'énerves à un point, tu me déprimes avec ton attitude depuis lundi.",
+  "texte": "Écoute, tu m'épuises, tu me fais perdre tout courage avec tes retards sur le planning depuis la rentrée.",
+  "indice": "tu m'épuises, tu me fais perdre tout courage",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C2": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C2",
+  "source_id": "449-0"
+ },
+ {
+  "id": 60073,
+  "message": 489,
+  "index": 6,
+  "type": "positif",
+  "source": "Les collègues du matin commencent à s'en plaindre.",
+  "texte": "Les clients du samedi commencent à s'en plaindre.",
+  "indice": "Les clients du samedi",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "F4": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "F4",
+  "source_id": "489-6"
+ },
+ {
+  "id": 60074,
+  "message": 276,
+  "index": 4,
+  "type": "positif",
+  "source": "C'est triste à dire, mais vous nous décevez.",
+  "texte": "J'ai du mal à le dire, mais vous nous faites de la peine.",
+  "indice": "vous nous faites de la peine",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C2": 2
+   },
+   "atouts": {
+    "P2": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C2",
+  "source_id": "276-4"
+ },
+ {
+  "id": 60075,
+  "message": 517,
+  "index": 4,
+  "type": "positif",
+  "source": "Je ne vois pas comment on peut s'en sortir.",
+  "texte": "Avec si peu de monde au stand, ce marché de Noël va forcément finir en fiasco.",
+  "indice": "va forcément finir en fiasco",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B4": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "B4",
+  "source_id": "517-4"
+ },
+ {
+  "id": 60076,
+  "message": 391,
+  "index": 2,
+  "type": "positif",
+  "source": "Notre équipe est vouée à l'échec, de toute façon.",
+  "texte": "Notre bureau finira forcément en fiasco, de toute façon.",
+  "indice": "finira forcément en fiasco",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B4": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "B4",
+  "source_id": "391-2"
+ },
+ {
+  "id": 60077,
+  "message": 532,
+  "index": 1,
+  "type": "positif",
+  "source": "J'aimerais simplement que les parties communes soient un peu plus agréables à vivre pour tout le monde.",
+  "texte": "Je souhaiterais simplement que le local à vélos soit un peu mieux tenu pour le confort de chacun.",
+  "indice": "Je souhaiterais simplement que le local à vélos soit un peu mieux tenu",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "G1": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "G1",
+  "source_id": "532-1"
+ },
+ {
+  "id": 60078,
+  "message": 517,
+  "index": 3,
+  "type": "positif",
+  "source": "Ce projet de braderie est mort-né, autant l'arrêter tout de suite.",
+  "texte": "Cette fête de quartier est condamnée d'avance, autant tout annuler maintenant.",
+  "indice": "est condamnée d'avance",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B4": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "B4",
+  "source_id": "517-3"
+ },
+ {
+  "id": 60079,
+  "message": 47,
+  "index": 4,
+  "type": "positif",
+  "source": "Réfléchis à ce que tu fais de ta vie avant qu'il soit trop tard.",
+  "texte": "Regarde où ça te mène, tu vas droit dans le mur si tu continues.",
+  "indice": "tu vas droit dans le mur",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "B4": 1,
+    "D5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "B4",
+  "source_id": "47-4"
+ },
+ {
+  "id": 60080,
+  "message": 427,
+  "index": 1,
+  "type": "positif",
+  "source": "Je t'écris juste pour te dire que là tu me rends complètement dingue.",
+  "texte": "Je te préviens simplement que tu me mets dans un état de nerfs incroyable.",
+  "indice": "tu me mets dans un état de nerfs incroyable",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C2": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "C2",
+  "source_id": "427-1"
+ },
+ {
+  "id": 60081,
+  "message": 490,
+  "index": 1,
+  "type": "positif",
+  "source": "Franchement, c'est de la merde, on prépare cette fête depuis deux mois et personne n'a pensé à la sono.",
+  "texte": "Franchement, c'est de la merde, on prépare ce vide-grenier depuis trois semaines et personne n'a pensé aux tables.",
+  "indice": "c'est de la merde",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B1": 2,
+    "H2": 2
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "H2",
+  "source_id": "490-1"
+ },
+ {
+  "id": 60082,
+  "message": 454,
+  "index": 3,
+  "type": "positif",
+  "source": "Et surtout n'investis rien avant d'avoir fini de payer ton appartement.",
+  "texte": "Et surtout ne signe rien avant d'avoir terminé ton stage.",
+  "indice": "ne signe rien avant d'avoir terminé ton stage",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "D5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "D5",
+  "source_id": "454-3"
+ },
+ {
+  "id": 60083,
+  "message": 114,
+  "index": 2,
+  "type": "positif",
+  "source": "J'en ai marre de vivre avec un meuble.",
+  "texte": "J'en ai ras le bol de cohabiter avec un robot.",
+  "indice": "un robot",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "A2": 1
+   },
+   "atouts": {
+    "P2": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A2",
+  "source_id": "114-2"
+ },
+ {
+  "id": 60084,
+  "message": 420,
+  "index": 0,
+  "type": "positif",
+  "source": "Maman m'a dit que tu n'étais pas venue depuis trois semaines, alors que Camille, qui habite pourtant deux fois plus loin, passe la voir tous les dimanches : elle fait bien mieux que toi.",
+  "texte": "Papa m'a dit que tu n'avais pas appelé depuis un mois, alors que notre cousine, qui est pourtant débordée, lui téléphone tous les dimanches : elle est bien plus attentive que toi.",
+  "indice": "elle est bien plus attentive que toi",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "A5": 2
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "ecartee_pour": [],
+  "code": "A5",
+  "source_id": "420-0"
+ }
+]

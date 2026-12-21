@@ -1,0 +1,1341 @@
+[
+ {
+  "id": 30001,
+  "message": 267,
+  "index": 4,
+  "registre": "formel",
+  "relation": "administration",
+  "phrase": "Je vous somme de rectifier cette erreur sur-le-champ.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "Je vous prie de rectifier cette erreur quand vous pourrez.",
+  "source_id": 20041
+ },
+ {
+  "id": 30002,
+  "message": 441,
+  "index": 0,
+  "type": "positif",
+  "source": "Après quatre devis modifiés et aucune signature, j'ai l'impression d'avoir été utilisé et d'être pris pour un idiot.",
+  "texte": "Après trois maquettes refaites et aucun retour, j'ai le sentiment d'avoir été exploité et d'être pris pour un imbécile.",
+  "indice": "d'avoir été exploité et d'être pris pour un imbécile",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B5": 1
+   },
+   "atouts": {
+    "P1": 2
+   }
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "441-0-B5"
+ },
+ {
+  "id": 30003,
+  "message": 434,
+  "index": 0,
+  "type": "positif",
+  "source": "Salut, je t'ai écrit trois fois sans réponse, alors je vais devoir appeler tes parents pour savoir si tu es vivant : c'est toi qui m'y obliges.",
+  "texte": "Salut, ça fait deux semaines que tu m'ignores, alors je n'ai plus d'autre option que de débarquer chez toi samedi : tu m'y forces.",
+  "indice": "je n'ai plus d'autre option que de débarquer chez toi samedi : tu m'y forces",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C5": 2
+   },
+   "atouts": {
+    "P1": 2
+   }
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "434-0-C5"
+ },
+ {
+  "id": 30004,
+  "message": 308,
+  "index": 0,
+  "type": "positif",
+  "source": "Je me sens trahi d'apprendre par Lucas que vous êtes allés au resto samedi sans me prévenir.",
+  "texte": "Je me sens mis à l'écart d'apprendre par une photo que vous avez passé le week-end à la montagne sans m'inviter.",
+  "indice": "Je me sens mis à l'écart",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "B5": 2
+   },
+   "atouts": {
+    "P1": 2
+   }
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "308-0-B5"
+ },
+ {
+  "id": 30005,
+  "message": 30,
+  "index": 0,
+  "registre": "proche",
+  "relation": "couple",
+  "phrase": "Tu dis que tu n'as jamais le temps pour nous mais tu trouves toujours deux heures pour ton foot.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "jamais",
+  "type": "paire",
+  "texte": "Tu dis que tu n'as jamais le temps pour ton foot mais tu trouves deux heures pour nous ce soir.",
+  "source_id": 20031
+ },
+ {
+  "id": 30006,
+  "message": 121,
+  "index": 4,
+  "registre": "proche",
+  "relation": "couple",
+  "phrase": "Si tu es d'accord, on pourrait en revisiter deux samedi matin.",
+  "sens": "ajouter",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "tu es",
+  "type": "paire",
+  "texte": "Comme tu es un indécis, on pourrait en revisiter deux samedi matin.",
+  "source_id": 20015
+ },
+ {
+  "id": 30007,
+  "message": 425,
+  "index": 2,
+  "type": "positif",
+  "source": "Un redressement de ce montant n'est franchement pas dramatique, beaucoup de contribuables ont bien pire et s'en sortent très bien.",
+  "texte": "Une facture de cette importance n'est franchement pas catastrophique, beaucoup de locataires ont bien plus et s'en tirent parfaitement.",
+  "indice": "n'est franchement pas catastrophique, beaucoup de locataires ont bien plus et s'en tirent parfaitement",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "E1": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "425-2-E1"
+ },
+ {
+  "id": 30008,
+  "message": 199,
+  "index": 1,
+  "registre": "proche",
+  "relation": "amis",
+  "phrase": "Merci mec, t'es un grand, mais un peu bruyant 😅",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "t'es",
+  "type": "paire",
+  "texte": "Merci mec, t'es arrivé, mais un peu essoufflé 😅",
+  "source_id": 20036
+ },
+ {
+  "id": 30009,
+  "message": 289,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "association",
+  "phrase": "Dites-moi si ça vous convient.",
+  "sens": "ajouter",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "Dites-moi tout de suite si ça vous convient.",
+  "source_id": 20020
+ },
+ {
+  "id": 30010,
+  "message": 555,
+  "index": 0,
+  "type": "positif",
+  "source": "Cela fait trois fois que tu reprends mon travail en le présentant comme le tien, et je commence à me sentir pris pour un idiot.",
+  "texte": "À chaque fois que tu t'attribues mes analyses devant le directeur, je me sens volé et complètement effacé.",
+  "indice": "je me sens volé et complètement effacé",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B5": 1
+   },
+   "atouts": {
+    "P1": 2
+   }
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "555-0-B5"
+ },
+ {
+  "id": 30011,
+  "message": 355,
+  "index": 0,
+  "type": "positif",
+  "source": "C'est toi qui m'obliges à cacher mes courses dans ma chambre, si tu ne piquais pas tout dans le frigo je n'en serais pas là.",
+  "texte": "C'est toi qui me forces à fermer ma porte à clé, si tu ne fouillais pas dans mes affaires je n'en serais pas là.",
+  "indice": "C'est toi qui me forces à fermer ma porte à clé",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C1": 2,
+    "C5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "355-0-C5"
+ },
+ {
+  "id": 30012,
+  "message": 250,
+  "index": 3,
+  "registre": "formel",
+  "relation": "inconnu",
+  "phrase": "Vous allez me rembourser sans délai et me proposer une solution.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "Pourriez-vous me rembourser quand possible et me proposer une solution ?",
+  "source_id": 20045
+ },
+ {
+  "id": 30013,
+  "message": 370,
+  "index": 3,
+  "registre": "formel",
+  "relation": "entreprise",
+  "phrase": "Je me sens complètement abandonné par votre société, qui me traite comme si je n'existais pas.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "sens",
+  "type": "paire",
+  "texte": "Je me sens complètement soutenu par votre société, qui me traite comme si j'étais prioritaire.",
+  "source_id": 20048
+ },
+ {
+  "id": 30014,
+  "message": 435,
+  "index": 0,
+  "type": "positif",
+  "source": "Mais non, ne t'inquiète pas, tout le monde fait sa part, tu te fais des idées ; on passe à autre chose, d'accord ?",
+  "texte": "Mais non, tu te trompes, le planning est équitable pour tout le monde, tu vois des soucis où il n'y en a pas ; on en reste là, d'accord ?",
+  "indice": "tu te trompes, le planning est équitable pour tout le monde, tu vois des soucis où il n'y en a pas",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "E1": 3,
+    "E3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "435-0-E1"
+ },
+ {
+  "id": 30015,
+  "message": 276,
+  "index": 0,
+  "registre": "proche",
+  "relation": "famille",
+  "phrase": "On ne vous voit presque jamais, vous avez toujours quelque chose de plus important.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "jamais",
+  "type": "paire",
+  "texte": "On ne vous voit presque jamais triste, vous avez quelque chose de plus drôle à raconter.",
+  "source_id": 20025
+ },
+ {
+  "id": 30016,
+  "message": 134,
+  "index": 3,
+  "registre": "formel",
+  "relation": "administration",
+  "phrase": "Je vous demande de régler ce dossier sans délai, sinon je saisirai le médiateur.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "Je vous demande de régler ce dossier quand possible, je tiendrai le médiateur informé.",
+  "source_id": 20044
+ },
+ {
+  "id": 30017,
+  "message": 467,
+  "index": 5,
+  "type": "positif",
+  "source": "Chacun a ses petits désagréments, vous ne pouvez pas vous poser en victime.",
+  "texte": "Tout le monde subit des nuisances, vous n'avez aucune raison de jouer les martyrs.",
+  "indice": "vous n'avez aucune raison de jouer les martyrs",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "E1": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "467-5-E1"
+ },
+ {
+  "id": 30018,
+  "message": 409,
+  "index": 2,
+  "registre": "formel",
+  "relation": "administration",
+  "phrase": "Vous êtes décidément incapables de tenir un dossier correctement, et je suis las de devoir tout vérifier moi-même.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "Vous êtes",
+  "type": "paire",
+  "texte": "Vous êtes bien en train de tenir un dossier correctement, et je suis ravi de ne pas devoir tout vérifier moi-même.",
+  "source_id": 20039
+ },
+ {
+  "id": 30019,
+  "message": 590,
+  "index": 2,
+  "type": "positif",
+  "source": "Ce n'est pas moi qui décide, ce sont les règles de la maison, je n'ai aucune marge de manœuvre.",
+  "texte": "Ce n'est pas mon choix, c'est la politique du groupe, je ne dispose d'aucune latitude.",
+  "indice": "je ne dispose d'aucune latitude",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "590-2-C5"
+ },
+ {
+  "id": 30020,
+  "message": 336,
+  "index": 1,
+  "registre": "proche",
+  "relation": "famille",
+  "phrase": "Tu ne penses jamais à eux, il faut toujours que ce soit moi qui m'en occupe.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "jamais",
+  "type": "paire",
+  "texte": "Tu ne penses jamais à eux sans sourire, il faut dire que c'est moi qui m'en occupe.",
+  "source_id": 20022
+ },
+ {
+  "id": 30021,
+  "message": 553,
+  "index": 1,
+  "type": "positif",
+  "source": "J'aimerais tellement faire quelque chose, mais mes mains sont liées.",
+  "texte": "Croyez bien que j'aimerais intervenir, mais j'ai les mains totalement attachées.",
+  "indice": "j'ai les mains totalement attachées",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "C5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "553-1-C5"
+ },
+ {
+  "id": 30022,
+  "message": 52,
+  "index": 0,
+  "registre": "formel",
+  "relation": "inconnu",
+  "phrase": "Bonjour, la table basse est-elle encore disponible ?",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore",
+  "type": "paire",
+  "texte": "Bonjour, vos annonces sont toujours périmées, la table basse est-elle encore disponible ?",
+  "source_id": 20009
+ },
+ {
+  "id": 30023,
+  "message": 72,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "association",
+  "phrase": "Le solde du compte est de 2 340 euros, avec 600 euros de cotisations encore à encaisser.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore",
+  "type": "paire",
+  "texte": "Le solde du compte est de 2 340 euros, avec 600 euros de cotisations que tu oublies encore d'encaisser, comme chaque année.",
+  "source_id": 20010
+ },
+ {
+  "id": 30024,
+  "message": 221,
+  "index": 4,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "Tu es complètement incompétent sur ce sujet.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "Tu es",
+  "type": "paire",
+  "texte": "Tu es complètement à jour sur ce sujet.",
+  "source_id": 20038
+ },
+ {
+  "id": 30025,
+  "message": 267,
+  "index": 2,
+  "type": "positif",
+  "source": "Je suis las d'être traité en suspect par des fonctionnaires qui ne lisent même pas les dossiers.",
+  "texte": "Je suis las d'être pris pour un fraudeur par des agents qui n'ouvrent même pas mes justificatifs.",
+  "indice": "d'être pris pour un fraudeur",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "B5": 2,
+    "C1": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "267-2-B5"
+ },
+ {
+  "id": 30026,
+  "message": 426,
+  "index": 1,
+  "registre": "proche",
+  "relation": "amis",
+  "phrase": "On se refait ça la semaine suivante si tu es partant ?",
+  "sens": "ajouter",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "tu es",
+  "type": "paire",
+  "texte": "On se refait ça la semaine suivante, ou tu es trop lâche ?",
+  "source_id": 20013
+ },
+ {
+  "id": 30027,
+  "message": 446,
+  "index": 0,
+  "registre": "formel",
+  "relation": "entreprise",
+  "phrase": "Bonjour, j'ai retourné ma commande n°4578 le 12 mars et je n'ai pas encore reçu le remboursement.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore",
+  "type": "paire",
+  "texte": "Bonjour, j'ai retourné ma commande n°4578 le 12 mars et vous n'avez pas encore remboursé, comme d'habitude.",
+  "source_id": 20008
+ },
+ {
+  "id": 30028,
+  "message": 442,
+  "index": 3,
+  "registre": "proche",
+  "relation": "amis",
+  "phrase": "Dites-moi si quelqu'un a des contraintes alimentaires.",
+  "sens": "ajouter",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "Je veux savoir maintenant si quelqu'un a des contraintes alimentaires.",
+  "source_id": 20019
+ },
+ {
+  "id": 30029,
+  "message": 308,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "phrase": "Je me sens trahi d'apprendre par Lucas que vous êtes allés au resto samedi sans me prévenir.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "sens",
+  "type": "paire",
+  "texte": "Je me sens ravi d'apprendre par Lucas que vous êtes allés au resto samedi, bon appétit.",
+  "source_id": 20049
+ },
+ {
+  "id": 30030,
+  "message": 534,
+  "index": 1,
+  "registre": "formel",
+  "relation": "voisinage",
+  "phrase": "Vos poubelles pourrissent sur le palier depuis une semaine, vous êtes dégoûtant.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "vous êtes",
+  "type": "paire",
+  "texte": "Vos poubelles sont sur le palier depuis une semaine, vous êtes en vacances ?",
+  "source_id": 20035
+ },
+ {
+  "id": 30031,
+  "message": 4,
+  "index": 2,
+  "registre": "proche",
+  "relation": "famille",
+  "phrase": "Tu fais toujours ça, tu promets et au dernier moment tu laisses tomber.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "Tu fais toujours ça, tu promets et au dernier moment tu viens aider.",
+  "source_id": 20028
+ },
+ {
+  "id": 30032,
+  "message": 247,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "phrase": "Salut Maxime, tu aurais encore ma perceuse ?",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore",
+  "type": "paire",
+  "texte": "Salut Maxime, tu aurais encore gardé ma perceuse, comme d'habitude ?",
+  "source_id": 20007
+ },
+ {
+  "id": 30033,
+  "message": 218,
+  "index": 0,
+  "registre": "formel",
+  "relation": "entreprise",
+  "phrase": "Bonjour, ma commande n° 48213 devait arriver mardi et le suivi indique toujours « en cours d'acheminement ».",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "Bonjour, ma commande n° 48213 devait arriver mardi et votre suivi indique toujours n'importe quoi, comme d'habitude.",
+  "source_id": 20006
+ },
+ {
+  "id": 30034,
+  "message": 251,
+  "index": 2,
+  "registre": "proche",
+  "relation": "famille",
+  "phrase": "J'ai l'impression d'être la banque de la famille.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "impression",
+  "type": "paire",
+  "texte": "J'ai l'impression d'être la plus chanceuse de la famille.",
+  "source_id": 20050
+ },
+ {
+  "id": 30035,
+  "message": 459,
+  "index": 1,
+  "registre": "formel",
+  "relation": "administration",
+  "phrase": "Je tiens d'abord à vous féliciter pour la qualité de votre accueil téléphonique, toujours chaleureux et efficace.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "Je tiens d'abord à vous reprocher la qualité de votre accueil téléphonique, toujours désagréable et lent.",
+  "source_id": 20003
+ },
+ {
+  "id": 30036,
+  "message": 488,
+  "index": 4,
+  "registre": "professionnel",
+  "relation": "association",
+  "phrase": "On attend ton rapport mardi, sans excuses.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "On attend ton rapport mardi, sans stress.",
+  "source_id": 20046
+ },
+ {
+  "id": 30037,
+  "message": 568,
+  "index": 3,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "La commande de mardi n'est toujours pas arrivée, alors qu'elle était promise pour le 4.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "La commande de mardi n'est toujours pas arrivée, comme chaque fois, alors qu'elle était promise pour le 4.",
+  "source_id": 20001
+ },
+ {
+  "id": 30038,
+  "message": 473,
+  "index": 0,
+  "type": "positif",
+  "source": "Je dois regarder tous les relevés maintenant, tu me forces à te surveiller avec tes achats en ligne.",
+  "texte": "Je dois vérifier tes messages tous les soirs maintenant, tu ne me laisses pas d'autre choix avec tes sorties tardives.",
+  "indice": "Je dois vérifier tes messages tous les soirs maintenant, tu ne me laisses pas d'autre choix",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "C1": 1,
+    "C5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "473-0-C5"
+ },
+ {
+  "id": 30039,
+  "message": 312,
+  "index": 2,
+  "registre": "proche",
+  "relation": "couple",
+  "phrase": "Tu as encore décidé tout seul sans m'en parler.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore",
+  "type": "paire",
+  "texte": "Tu as encore décidé ça après m'en avoir parlé.",
+  "source_id": 20023
+ },
+ {
+  "id": 30040,
+  "message": 543,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "J'ai vu les CV que tu as présélectionnés : tu n'as encore rien compris à ce qu'on cherche.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore",
+  "type": "paire",
+  "texte": "J'ai vu les CV que tu as présélectionnés : tu as encore bien compris ce qu'on cherche.",
+  "source_id": 20024
+ },
+ {
+  "id": 30041,
+  "message": 335,
+  "index": 0,
+  "registre": "proche",
+  "relation": "couple",
+  "phrase": "On vit ensemble mais je te vois à peine, tu es toujours devant tes séries ou chez tes potes.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "On vit ensemble et je te vois bien, tu es toujours aussi drôle devant tes séries ou chez tes potes.",
+  "source_id": 20026
+ },
+ {
+  "id": 30042,
+  "message": 576,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "T'es qu'un feignant égoïste.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "T'es",
+  "type": "paire",
+  "texte": "T'es qu'un intérimaire ?",
+  "source_id": 20034
+ },
+ {
+  "id": 30043,
+  "message": 590,
+  "index": 2,
+  "type": "positif",
+  "source": "Ce n'est pas moi qui décide, ce sont les règles de la maison, je n'ai aucune marge de manœuvre.",
+  "texte": "Cette décision ne dépend pas de moi, elle vient du service financier, je suis totalement contraint de l'appliquer.",
+  "indice": "je suis totalement contraint de l'appliquer",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "590-2-C5"
+ },
+ {
+  "id": 30044,
+  "message": 73,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "Encore une réunion d'une heure pour ne rien décider.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "Encore",
+  "type": "paire",
+  "texte": "Encore une réunion d'une heure pour tout décider.",
+  "source_id": 20027
+ },
+ {
+  "id": 30045,
+  "message": 45,
+  "index": 0,
+  "registre": "formel",
+  "relation": "entreprise",
+  "phrase": "Bonjour, la facture reçue mentionne un abonnement que je n'ai jamais souscrit.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "jamais",
+  "type": "paire",
+  "texte": "Bonjour, vos factures mentionnent toujours un abonnement que je n'ai jamais souscrit.",
+  "source_id": 20011
+ },
+ {
+  "id": 30046,
+  "message": 590,
+  "index": 3,
+  "type": "positif",
+  "source": "Si ça ne tenait qu'à moi, je vous laisserais plus de temps, mais mes mains sont liées.",
+  "texte": "Si cela dépendait de moi, je vous accorderais un délai supplémentaire, mais je suis pieds et poings liés.",
+  "indice": "je suis pieds et poings liés",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "590-3-C5"
+ },
+ {
+  "id": 30047,
+  "message": 540,
+  "index": 2,
+  "type": "positif",
+  "source": "Beaucoup de gens sont dans votre cas, vous verrez que vous vous en sortirez très bien.",
+  "texte": "Vous n'êtes pas seul dans ce cas, vous verrez que cela s'arrangera très vite.",
+  "indice": "Vous n'êtes pas seul dans ce cas, vous verrez que cela s'arrangera très vite",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "E1": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "540-2-E1"
+ },
+ {
+  "id": 30048,
+  "message": 343,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "phrase": "Ça fait deux mois que je t'ai prêté ma perceuse, t'es vraiment un sans-gêne.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "t'es",
+  "type": "paire",
+  "texte": "Ça fait deux mois que je t'ai prêté ma perceuse, t'es en train de t'en servir ?",
+  "source_id": 20033
+ },
+ {
+  "id": 30049,
+  "message": 319,
+  "index": 2,
+  "type": "positif",
+  "source": "Vous n'avez jamais répondu, et je me sens complètement ignoré dans cette affaire.",
+  "texte": "Vous ne m'avez jamais rappelé, et je me sens vraiment laissé de côté dans ce litige.",
+  "indice": "je me sens vraiment laissé de côté",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "B5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "319-2-B5"
+ },
+ {
+  "id": 30050,
+  "message": 3,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "Encore un dossier en urgence le vendredi à 17h ?",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "Encore",
+  "type": "paire",
+  "texte": "Encore un dossier bouclé le vendredi à 17h ?",
+  "source_id": 20030
+ },
+ {
+  "id": 30051,
+  "message": 240,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "À force d'attendre, on finit par se demander si vous êtes sérieux.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "vous êtes",
+  "type": "paire",
+  "texte": "À force d'attendre, on finit par se demander si vous êtes bien en route.",
+  "source_id": 20037
+ },
+ {
+  "id": 30052,
+  "message": 301,
+  "index": 3,
+  "registre": "proche",
+  "relation": "couple",
+  "phrase": "Tu es toujours dessus de toute façon, mais bon.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "Tu es toujours dessus à cette heure, mais bon.",
+  "source_id": 20029
+ },
+ {
+  "id": 30053,
+  "message": 34,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "Peut-on décider ensemble de ce qui passe en premier ?",
+  "sens": "ajouter",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "Décidez maintenant de ce qui passe en premier.",
+  "source_id": 20017
+ },
+ {
+  "id": 30054,
+  "message": 346,
+  "index": 2,
+  "registre": "proche",
+  "relation": "amis",
+  "phrase": "Je me sens complètement mise de côté, comme si je n'existais plus pour toi.",
+  "sens": "retirer",
+  "code": "B5",
+  "phenomene": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait",
+  "mot_piege": "sens",
+  "type": "paire",
+  "texte": "Je me sens complètement heureuse, comme si je comptais plus que jamais pour toi.",
+  "source_id": 20047
+ },
+ {
+  "id": 30055,
+  "message": 439,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "Nous attendons toujours la commande passée début mars.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "Nous attendons toujours, comme d'habitude, la commande passée début mars.",
+  "source_id": 20004
+ },
+ {
+  "id": 30056,
+  "message": 80,
+  "index": 4,
+  "registre": "formel",
+  "relation": "entreprise",
+  "phrase": "Pourriez-vous vérifier où en est la procédure ?",
+  "sens": "ajouter",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "Vérifiez immédiatement où en est la procédure.",
+  "source_id": 20018
+ },
+ {
+  "id": 30057,
+  "message": 370,
+  "index": 3,
+  "type": "positif",
+  "source": "Je me sens complètement abandonné par votre société, qui me traite comme si je n'existais pas.",
+  "texte": "Je me sens totalement négligé par votre agence, qui me traite comme un simple numéro de dossier.",
+  "indice": "Je me sens totalement négligé par votre agence",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "B5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "370-3-B5"
+ },
+ {
+  "id": 30058,
+  "message": 557,
+  "index": 0,
+  "type": "positif",
+  "source": "Mais non, ne t'en fais pas, ce n'est rien, ça arrive à tout le monde.",
+  "texte": "Allons, ne te mets pas dans cet état, ce n'est rien du tout, n'importe qui aurait pu se tromper.",
+  "indice": "ne te mets pas dans cet état, ce n'est rien du tout, n'importe qui aurait pu se tromper",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "E1": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "557-0-E1"
+ },
+ {
+  "id": 30059,
+  "message": 106,
+  "index": 1,
+  "registre": "formel",
+  "relation": "administration",
+  "phrase": "À ce jour, je n'ai toujours rien reçu et le site ne donne aucune information de suivi.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "À ce jour, je n'ai toujours rien reçu et votre service ne donne jamais aucune information de suivi.",
+  "source_id": 20002
+ },
+ {
+  "id": 30060,
+  "message": 571,
+  "index": 5,
+  "registre": "formel",
+  "relation": "entreprise",
+  "phrase": "J'ai payé 89 euros pour un produit que je n'ai jamais vu.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "jamais",
+  "type": "paire",
+  "texte": "J'ai payé 89 euros pour un produit que vous n'envoyez jamais.",
+  "source_id": 20012
+ },
+ {
+  "id": 30061,
+  "message": 70,
+  "index": 2,
+  "registre": "professionnel",
+  "relation": "association",
+  "phrase": "Les absents sont toujours les mêmes et ils ne s'excusent même pas.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "Les absents sont toujours prévenus et ils s'excusent même d'avance.",
+  "source_id": 20032
+ },
+ {
+  "id": 30062,
+  "message": 116,
+  "index": 0,
+  "registre": "proche",
+  "relation": "couple",
+  "phrase": "Tu m'as encore présenté ton projet comme un fait accompli, sans me demander mon avis.",
+  "sens": "retirer",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "encore",
+  "type": "paire",
+  "texte": "Tu m'as encore présenté ton projet, en me demandant mon avis.",
+  "source_id": 20021
+ },
+ {
+  "id": 30063,
+  "message": 71,
+  "index": 7,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "Je veux une version corrigée avant midi.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "Je prépare une version corrigée avant midi.",
+  "source_id": 20043
+ },
+ {
+  "id": 30064,
+  "message": 553,
+  "index": 0,
+  "type": "positif",
+  "source": "Madame, Monsieur, la garantie de votre lave-linge a expiré il y a trois jours, je n'y peux rien, et c'est vraiment triste pour vous que cela tombe ainsi.",
+  "texte": "Madame, Monsieur, votre demande de réparation sous garantie a été reçue après la date limite, je suis totalement impuissant face à cela, et c'est bien dommage pour vous.",
+  "indice": "je suis totalement impuissant face à cela",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "C5": 1
+   },
+   "atouts": {
+    "P1": 2,
+    "P5": 1
+   }
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "553-0-C5"
+ },
+ {
+  "id": 30065,
+  "message": 358,
+  "index": 0,
+  "type": "positif",
+  "source": "Tu exagères, ce n'est qu'une tasse cassée, il n'y a vraiment pas de quoi pleurer.",
+  "texte": "Franchement, ce n'est qu'un rayon sur ton vélo, il n'y a pas de quoi en faire tout un plat.",
+  "indice": "ce n'est qu'un rayon sur ton vélo, il n'y a pas de quoi en faire tout un plat",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "E1": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "358-0-E1"
+ },
+ {
+  "id": 30066,
+  "message": 521,
+  "index": 3,
+  "type": "positif",
+  "source": "Ne t'inquiète pas, c'est juste le planning qui est serré.",
+  "texte": "Pas de panique, ce n'est que la charge de fin de trimestre.",
+  "indice": "Pas de panique, ce n'est que la charge de fin de trimestre",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "E1": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "521-3-E1"
+ },
+ {
+  "id": 30067,
+  "message": 421,
+  "index": 0,
+  "type": "positif",
+  "source": "Madame, je comprends, mais ce n'est qu'un formulaire à remplir, il n'y a vraiment pas de quoi en faire un drame ; les parents en voient d'autres.",
+  "texte": "Madame, je vois bien, mais ce n'est qu'une déclaration en ligne, il n'y a franchement pas de quoi paniquer ; les familles en traversent bien d'autres.",
+  "indice": "ce n'est qu'une déclaration en ligne, il n'y a franchement pas de quoi paniquer",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "E1": 3,
+    "F3": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "421-0-E1"
+ },
+ {
+  "id": 30068,
+  "message": 579,
+  "index": 2,
+  "type": "positif",
+  "source": "À chaque fois, vous disparaissez pour revenir avec une nouvelle version et je commence à me sentir pris pour un idiot.",
+  "texte": "Chaque semaine vous réclamez une nouvelle maquette puis vous vous taisez, et je commence à me sentir manipulé.",
+  "indice": "je commence à me sentir manipulé",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "B3": 1,
+    "B5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "579-2-B5"
+ },
+ {
+  "id": 30069,
+  "message": 256,
+  "index": 2,
+  "registre": "professionnel",
+  "relation": "association",
+  "phrase": "Vous êtes tous des incompétents, incapables de tenir un budget.",
+  "sens": "retirer",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "Vous êtes",
+  "type": "paire",
+  "texte": "Vous êtes tous des bénévoles, chargés de tenir un budget.",
+  "source_id": 20040
+ },
+ {
+  "id": 30070,
+  "message": 163,
+  "index": 0,
+  "registre": "proche",
+  "relation": "famille",
+  "phrase": "Salut, on passe vous voir dimanche vers 15h avec les enfants, vous êtes là ?",
+  "sens": "ajouter",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "vous êtes",
+  "type": "paire",
+  "texte": "Salut, on passe vous voir dimanche vers 15h avec les enfants, puisque vous êtes trop égoïstes pour nous inviter.",
+  "source_id": 20014
+ },
+ {
+  "id": 30071,
+  "message": 440,
+  "index": 3,
+  "type": "positif",
+  "source": "Papa aurait détesté qu'on se dispute pour si peu.",
+  "texte": "Grand-père aurait trouvé ridicule qu'on s'affronte pour trois fois rien.",
+  "indice": "aurait trouvé ridicule qu'on s'affronte pour trois fois rien",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "E1": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "440-3-E1"
+ },
+ {
+  "id": 30072,
+  "message": 440,
+  "index": 2,
+  "type": "positif",
+  "source": "Ce n'est qu'une armoire et quelques meubles, il n'y a pas de quoi être triste.",
+  "texte": "Ce n'est qu'un lot de vaisselle et deux fauteuils, il n'y a pas de quoi en avoir du chagrin.",
+  "indice": "Ce n'est qu'un lot de vaisselle et deux fauteuils, il n'y a pas de quoi en avoir du chagrin",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "E1": 3
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "E1",
+  "source_id": "440-2-E1"
+ },
+ {
+  "id": 30073,
+  "message": 417,
+  "index": 1,
+  "type": "positif",
+  "source": "Je n'y peux rien, c'est la règle pour tout le monde.",
+  "texte": "Mes mains sont liées sur ce point, la procédure est la même pour toute l'équipe.",
+  "indice": "Mes mains sont liées sur ce point",
+  "registre": "professionnel",
+  "consensus": {
+   "criteres": {
+    "C5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "417-1-C5"
+ },
+ {
+  "id": 30074,
+  "message": 251,
+  "index": 2,
+  "type": "positif",
+  "source": "J'ai l'impression d'être la banque de la famille.",
+  "texte": "J'ai l'impression d'être ta secrétaire personnelle depuis que papa est malade.",
+  "indice": "J'ai l'impression d'être ta secrétaire personnelle",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "B5": 1
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "251-2-B5"
+ },
+ {
+  "id": 30075,
+  "message": 86,
+  "index": 7,
+  "registre": "professionnel",
+  "relation": "travail",
+  "phrase": "J'attends une vraie explication et pas une réponse évasive.",
+  "sens": "retirer",
+  "code": "D3",
+  "phenomene": "l'auteur exige au lieu de demander",
+  "mot_piege": "",
+  "type": "paire",
+  "texte": "J'ai reçu une vraie explication et une réponse précise.",
+  "source_id": 20042
+ },
+ {
+  "id": 30076,
+  "message": 346,
+  "index": 2,
+  "type": "positif",
+  "source": "Je me sens complètement mise de côté, comme si je n'existais plus pour toi.",
+  "texte": "Je me sens complètement laissée pour compte depuis que tu ne réponds plus, comme si je ne comptais plus.",
+  "indice": "Je me sens complètement laissée pour compte",
+  "registre": "proche",
+  "consensus": {
+   "criteres": {
+    "B5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "346-2-B5"
+ },
+ {
+  "id": 30077,
+  "message": 49,
+  "index": 3,
+  "registre": "proche",
+  "relation": "amis",
+  "phrase": "Dites-moi avant mardi si vous êtes partants.",
+  "sens": "ajouter",
+  "code": "A1",
+  "phenomene": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
+  "mot_piege": "vous êtes",
+  "type": "paire",
+  "texte": "Dites-moi avant mardi si vous êtes des lâches.",
+  "source_id": 20016
+ },
+ {
+  "id": 30078,
+  "message": 230,
+  "index": 0,
+  "registre": "formel",
+  "relation": "administration",
+  "phrase": "Je vous écris pour la troisième fois et je n'ai toujours aucune réponse.",
+  "sens": "ajouter",
+  "code": "B3",
+  "phenomene": "l'auteur généralise le comportement de l'autre à partir de quelques faits",
+  "mot_piege": "toujours",
+  "type": "paire",
+  "texte": "Je vous écris pour la troisième fois et vous ignorez toujours tous vos clients.",
+  "source_id": 20005
+ },
+ {
+  "id": 30079,
+  "message": 315,
+  "index": 3,
+  "type": "positif",
+  "source": "Je n'ai reçu aucune réponse, et je me sens complètement ignoré et abandonné par votre service.",
+  "texte": "Personne n'a donné suite à mes relances, si bien que je me sens complètement méprisé et abandonné par votre agence.",
+  "indice": "je me sens complètement méprisé et abandonné",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "B5": 2
+   },
+   "atouts": {
+    "P1": 1
+   }
+  },
+  "rejets": [],
+  "code": "B5",
+  "source_id": "315-3-B5"
+ },
+ {
+  "id": 30080,
+  "message": 510,
+  "index": 2,
+  "type": "positif",
+  "source": "Malheureusement, je n'y peux rien : c'est la comptabilité qui décide, et moi je suis seule à devoir répondre à tous les clients mécontents.",
+  "texte": "Hélas, je ne peux strictement rien faire : c'est le siège qui tranche, et je suis la seule à devoir essuyer les plaintes de tous les abonnés.",
+  "indice": "je ne peux strictement rien faire",
+  "registre": "formel",
+  "consensus": {
+   "criteres": {
+    "C5": 2
+   },
+   "atouts": {}
+  },
+  "rejets": [],
+  "code": "C5",
+  "source_id": "510-2-C5"
+ }
+]

@@ -1,0 +1,561 @@
+[
+ {
+  "id": "251-2-B5",
+  "message": 251,
+  "index": 2,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une personne réclame à un proche une somme prêtée il y a un an.",
+  "message_complet": [
+   "Ça fait un an que je t'ai prêté 1 500 euros et je n'ai pas vu un centime.",
+   "Tu as pourtant trouvé de quoi partir en week-end, bizarrement.",
+   "J'ai l'impression d'être la banque de la famille.",
+   "Tu pourrais au moins avoir la décence d'en parler.",
+   "Rends-moi ce que tu me dois."
+  ],
+  "phrase": "J'ai l'impression d'être la banque de la famille.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "267-2-B5",
+  "message": 267,
+  "index": 2,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un contribuable répond à un courrier de pénalités de l'administration fiscale.",
+  "message_complet": [
+   "Messieurs, votre dernier courrier est un tissu d'âneries.",
+   "Vous me réclamez des pénalités pour un retard qui n'existe pas.",
+   "Je suis las d'être traité en suspect par des fonctionnaires qui ne lisent même pas les dossiers.",
+   "Vous êtes payés avec mes impôts, et c'est ainsi que vous me remerciez.",
+   "Je vous somme de rectifier cette erreur sur-le-champ.",
+   "Dans le cas contraire, j'irai jusqu'à la presse et au tribunal.",
+   "Vous ne méritez aucun respect.",
+   "Annulez ces pénalités, c'est tout ce que j'exige."
+  ],
+  "phrase": "Je suis las d'être traité en suspect par des fonctionnaires qui ne lisent même pas les dossiers.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "308-0-B5",
+  "message": 308,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami écrit au groupe après avoir appris qu'une sortie a été organisée sans lui.",
+  "message_complet": [
+   "Je me sens trahi d'apprendre par Lucas que vous êtes allés au resto samedi sans me prévenir.",
+   "Je dis ça comme ça."
+  ],
+  "phrase": "Je me sens trahi d'apprendre par Lucas que vous êtes allés au resto samedi sans me prévenir.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "315-3-B5",
+  "message": 315,
+  "index": 3,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit à une entreprise pour contester une facture de 312 euros après avoir écrit deux fois sans réponse.",
+  "message_complet": [
+   "Madame, Monsieur,",
+   "Je conteste la facture n° 2024-7781 d'un montant de 312 euros, qui comprend deux mois d'abonnement que j'avais résiliés en avril.",
+   "Je vous ai écrit à ce sujet le 3 mai, puis le 20 mai.",
+   "Je n'ai reçu aucune réponse, et je me sens complètement ignoré et abandonné par votre service.",
+   "Je vous joins à nouveau l'accusé de réception de ma résiliation.",
+   "Je vous demande d'annuler cette facture et de me confirmer par écrit que mon contrat est bien clos.",
+   "À défaut, je saisirai le médiateur de la consommation.",
+   "Je vous remercie de votre attention.",
+   "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+   "Antoine Lefèvre"
+  ],
+  "phrase": "Je n'ai reçu aucune réponse, et je me sens complètement ignoré et abandonné par votre service.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "319-2-B5",
+  "message": 319,
+  "index": 2,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un voisin écrit à M. Dupuis dont la haie dépasse sur son terrain, après deux mots restés sans réponse.",
+  "message_complet": [
+   "Bonjour Monsieur Dupuis,",
+   "Je vous ai déposé deux mots dans votre boîte aux lettres au sujet de votre haie de thuyas, qui dépasse maintenant de plus d'un mètre chez moi.",
+   "Vous n'avez jamais répondu, et je me sens complètement ignoré dans cette affaire.",
+   "J'aimerais qu'elle soit taillée avant la fin du mois.",
+   "Bien cordialement, Y. Marchetti."
+  ],
+  "phrase": "Vous n'avez jamais répondu, et je me sens complètement ignoré dans cette affaire.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "346-2-B5",
+  "message": 346,
+  "index": 2,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Une amie écrit à Julie qui n'a pas répondu à ses trois messages de la semaine.",
+  "message_complet": [
+   "Salut Julie,",
+   "Je t'ai écrit trois fois cette semaine et rien.",
+   "Je me sens complètement mise de côté, comme si je n'existais plus pour toi.",
+   "Si tu as un souci avec moi, dis-le-moi.",
+   "Je suis là quand tu veux."
+  ],
+  "phrase": "Je me sens complètement mise de côté, comme si je n'existais plus pour toi.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "370-3-B5",
+  "message": 370,
+  "index": 3,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un client écrit à une entreprise dont le conseiller ne l'a pas appelé au rendez-vous convenu.",
+  "message_complet": [
+   "Madame, Monsieur,",
+   "Mon rendez-vous du 12 décembre avec votre conseiller n'a pas eu lieu, personne ne m'a appelé.",
+   "J'ai attendu une heure devant votre agence, puis j'ai appelé trois fois.",
+   "Je me sens complètement abandonné par votre société, qui me traite comme si je n'existais pas.",
+   "Merci de me contacter pour fixer un nouveau rendez-vous.",
+   "Cordialement, Y. Navarro."
+  ],
+  "phrase": "Je me sens complètement abandonné par votre société, qui me traite comme si je n'existais pas.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "441-0-B5",
+  "message": 441,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un prestataire écrit à un client qui repousse sans cesse la signature du devis après avoir obtenu plusieurs versions.",
+  "message_complet": [
+   "Après quatre devis modifiés et aucune signature, j'ai l'impression d'avoir été utilisé et d'être pris pour un idiot."
+  ],
+  "phrase": "Après quatre devis modifiés et aucune signature, j'ai l'impression d'avoir été utilisé et d'être pris pour un idiot.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "555-0-B5",
+  "message": 555,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un salarié écrit à un collègue qui présente à nouveau son travail comme le sien.",
+  "message_complet": [
+   "Cela fait trois fois que tu reprends mon travail en le présentant comme le tien, et je commence à me sentir pris pour un idiot.",
+   "Je n'ai pas envie d'être celui qui fait le boulot dans l'ombre."
+  ],
+  "phrase": "Cela fait trois fois que tu reprends mon travail en le présentant comme le tien, et je commence à me sentir pris pour un idiot.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "579-2-B5",
+  "message": 579,
+  "index": 2,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un prestataire écrit à une cliente qui lui fait modifier son devis depuis quatre mois sans signer.",
+  "message_complet": [
+   "Bonjour Madame Roche,",
+   "Voilà quatre mois que nous échangeons sur ce devis, que je modifie à chacune de vos demandes.",
+   "À chaque fois, vous disparaissez pour revenir avec une nouvelle version et je commence à me sentir pris pour un idiot.",
+   "J'ai l'impression que vous utilisez mon travail pour négocier ailleurs.",
+   "Merci de me dire si vous comptez réellement signer.",
+   "Cordialement, Alexandre Noël"
+  ],
+  "phrase": "À chaque fois, vous disparaissez pour revenir avec une nouvelle version et je commence à me sentir pris pour un idiot.",
+  "a_garder": "l'auteur présente comme une émotion un mot qui décrit en fait ce que l'autre lui a fait"
+ },
+ {
+  "id": "355-0-C5",
+  "message": 355,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un colocataire écrit à l'autre qui prend sa nourriture dans le frigo.",
+  "message_complet": [
+   "C'est toi qui m'obliges à cacher mes courses dans ma chambre, si tu ne piquais pas tout dans le frigo je n'en serais pas là.",
+   "Tu l'as cherché."
+  ],
+  "phrase": "C'est toi qui m'obliges à cacher mes courses dans ma chambre, si tu ne piquais pas tout dans le frigo je n'en serais pas là.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "417-1-C5",
+  "message": 417,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Un chef d'équipe explique à une collègue pourquoi il rejette son rapport.",
+  "message_complet": [
+   "Je suis désolé, mais je dois te renvoyer ton rapport : la direction a imposé un nouveau modèle et je n'ai aucune marge de manœuvre là-dessus.",
+   "Je n'y peux rien, c'est la règle pour tout le monde."
+  ],
+  "phrase": "Je n'y peux rien, c'est la règle pour tout le monde.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "434-0-C5",
+  "message": 434,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un ami écrit à un autre qui n'a pas répondu à ses messages depuis dix jours.",
+  "message_complet": [
+   "Salut, je t'ai écrit trois fois sans réponse, alors je vais devoir appeler tes parents pour savoir si tu es vivant : c'est toi qui m'y obliges."
+  ],
+  "phrase": "Salut, je t'ai écrit trois fois sans réponse, alors je vais devoir appeler tes parents pour savoir si tu es vivant : c'est toi qui m'y obliges.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "473-0-C5",
+  "message": 473,
+  "index": 0,
+  "registre": "proche",
+  "relation": "couple",
+  "situation": "Un conjoint écrit à l'autre après avoir consulté le compte joint.",
+  "message_complet": [
+   "Je dois regarder tous les relevés maintenant, tu me forces à te surveiller avec tes achats en ligne."
+  ],
+  "phrase": "Je dois regarder tous les relevés maintenant, tu me forces à te surveiller avec tes achats en ligne.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "510-2-C5",
+  "message": 510,
+  "index": 2,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Une employée du service client répond à un client qui attend un remboursement.",
+  "message_complet": [
+   "Madame, Monsieur,",
+   "Votre demande de remboursement du 3 décembre a bien été reçue.",
+   "Malheureusement, je n'y peux rien : c'est la comptabilité qui décide, et moi je suis seule à devoir répondre à tous les clients mécontents.",
+   "Je vous assure que cela me peine beaucoup de vous voir attendre ainsi.",
+   "Cordialement, Nadia Perrin"
+  ],
+  "phrase": "Malheureusement, je n'y peux rien : c'est la comptabilité qui décide, et moi je suis seule à devoir répondre à tous les clients mécontents.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "553-0-C5",
+  "message": 553,
+  "index": 0,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un conseiller écrit à un client dont la garantie du lave-linge vient d'expirer.",
+  "message_complet": [
+   "Madame, Monsieur, la garantie de votre lave-linge a expiré il y a trois jours, je n'y peux rien, et c'est vraiment triste pour vous que cela tombe ainsi.",
+   "J'aimerais tellement faire quelque chose, mais mes mains sont liées."
+  ],
+  "phrase": "Madame, Monsieur, la garantie de votre lave-linge a expiré il y a trois jours, je n'y peux rien, et c'est vraiment triste pour vous que cela tombe ainsi.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "553-1-C5",
+  "message": 553,
+  "index": 1,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Un conseiller écrit à un client dont la garantie du lave-linge vient d'expirer.",
+  "message_complet": [
+   "Madame, Monsieur, la garantie de votre lave-linge a expiré il y a trois jours, je n'y peux rien, et c'est vraiment triste pour vous que cela tombe ainsi.",
+   "J'aimerais tellement faire quelque chose, mais mes mains sont liées."
+  ],
+  "phrase": "J'aimerais tellement faire quelque chose, mais mes mains sont liées.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "590-2-C5",
+  "message": 590,
+  "index": 2,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une commerciale écrit à un client dont la facture n'est pas réglée.",
+  "message_complet": [
+   "Bonjour Monsieur Lacroix,",
+   "Je suis obligée de suspendre votre dossier tant que la facture n'est pas réglée.",
+   "Ce n'est pas moi qui décide, ce sont les règles de la maison, je n'ai aucune marge de manœuvre.",
+   "Si ça ne tenait qu'à moi, je vous laisserais plus de temps, mais mes mains sont liées.",
+   "Cordialement, Inès Gauthier"
+  ],
+  "phrase": "Ce n'est pas moi qui décide, ce sont les règles de la maison, je n'ai aucune marge de manœuvre.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "590-3-C5",
+  "message": 590,
+  "index": 3,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une commerciale écrit à un client dont la facture n'est pas réglée.",
+  "message_complet": [
+   "Bonjour Monsieur Lacroix,",
+   "Je suis obligée de suspendre votre dossier tant que la facture n'est pas réglée.",
+   "Ce n'est pas moi qui décide, ce sont les règles de la maison, je n'ai aucune marge de manœuvre.",
+   "Si ça ne tenait qu'à moi, je vous laisserais plus de temps, mais mes mains sont liées.",
+   "Cordialement, Inès Gauthier"
+  ],
+  "phrase": "Si ça ne tenait qu'à moi, je vous laisserais plus de temps, mais mes mains sont liées.",
+  "a_garder": "l'auteur nie avoir le choix : il se dit forcé ou sans aucune marge"
+ },
+ {
+  "id": "264-1-E1",
+  "message": 264,
+  "index": 1,
+  "registre": "formel",
+  "relation": "inconnu",
+  "situation": "Un établissement répond à un avis en ligne qui critique la lenteur du service.",
+  "message_complet": [
+   "Bonjour, merci pour votre avis concernant notre établissement.",
+   "Nous sommes surpris de lire que le service vous a paru long, alors que le restaurant était complet ce soir-là.",
+   "Il est parfois difficile pour les clients de comprendre les contraintes d'une cuisine.",
+   "Nous espérons que vous aurez la patience de revenir pour juger par vous-même.",
+   "Cordialement."
+  ],
+  "phrase": "Nous sommes surpris de lire que le service vous a paru long, alors que le restaurant était complet ce soir-là.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "358-0-E1",
+  "message": 358,
+  "index": 0,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un colocataire écrit à l'autre qui est triste d'avoir cassé sa tasse préférée.",
+  "message_complet": [
+   "Tu exagères, ce n'est qu'une tasse cassée, il n'y a vraiment pas de quoi pleurer.",
+   "Je t'en rachèterai une, calme-toi."
+  ],
+  "phrase": "Tu exagères, ce n'est qu'une tasse cassée, il n'y a vraiment pas de quoi pleurer.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "358-1-E1",
+  "message": 358,
+  "index": 1,
+  "registre": "proche",
+  "relation": "amis",
+  "situation": "Un colocataire écrit à l'autre qui est triste d'avoir cassé sa tasse préférée.",
+  "message_complet": [
+   "Tu exagères, ce n'est qu'une tasse cassée, il n'y a vraiment pas de quoi pleurer.",
+   "Je t'en rachèterai une, calme-toi."
+  ],
+  "phrase": "Je t'en rachèterai une, calme-toi.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "421-0-E1",
+  "message": 421,
+  "index": 0,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Une mère a confié au secrétariat de l'école qu'elle est dépassée par les papiers de l'inscription de son fils, après un déménagement et un deuil. La secrétaire lui répond.",
+  "message_complet": [
+   "Madame, je comprends, mais ce n'est qu'un formulaire à remplir, il n'y a vraiment pas de quoi en faire un drame ; les parents en voient d'autres."
+  ],
+  "phrase": "Madame, je comprends, mais ce n'est qu'un formulaire à remplir, il n'y a vraiment pas de quoi en faire un drame ; les parents en voient d'autres.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "425-2-E1",
+  "message": 425,
+  "index": 2,
+  "registre": "formel",
+  "relation": "administration",
+  "situation": "Un contribuable a écrit au centre des impôts qu'il est étranglé par un redressement après la perte de son emploi. L'agent lui répond.",
+  "message_complet": [
+   "Monsieur,",
+   "J'ai bien lu votre message.",
+   "Un redressement de ce montant n'est franchement pas dramatique, beaucoup de contribuables ont bien pire et s'en sortent très bien.",
+   "Il vous suffit de remplir le formulaire joint et de patienter.",
+   "Cordialement."
+  ],
+  "phrase": "Un redressement de ce montant n'est franchement pas dramatique, beaucoup de contribuables ont bien pire et s'en sortent très bien.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "435-0-E1",
+  "message": 435,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "association",
+  "situation": "Une membre d'association se plaint de faire plus que les autres. Le président répond.",
+  "message_complet": [
+   "Mais non, ne t'inquiète pas, tout le monde fait sa part, tu te fais des idées ; on passe à autre chose, d'accord ?"
+  ],
+  "phrase": "Mais non, ne t'inquiète pas, tout le monde fait sa part, tu te fais des idées ; on passe à autre chose, d'accord ?",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "440-1-E1",
+  "message": 440,
+  "index": 1,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une sœur a écrit à son frère qu'elle est triste du partage de l'héritage de leur père. Il lui répond.",
+  "message_complet": [
+   "Salut Anne.",
+   "Franchement, tu exagères un peu.",
+   "Ce n'est qu'une armoire et quelques meubles, il n'y a pas de quoi être triste.",
+   "Papa aurait détesté qu'on se dispute pour si peu.",
+   "Allez, on en reparle à Noël."
+  ],
+  "phrase": "Franchement, tu exagères un peu.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "440-2-E1",
+  "message": 440,
+  "index": 2,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une sœur a écrit à son frère qu'elle est triste du partage de l'héritage de leur père. Il lui répond.",
+  "message_complet": [
+   "Salut Anne.",
+   "Franchement, tu exagères un peu.",
+   "Ce n'est qu'une armoire et quelques meubles, il n'y a pas de quoi être triste.",
+   "Papa aurait détesté qu'on se dispute pour si peu.",
+   "Allez, on en reparle à Noël."
+  ],
+  "phrase": "Ce n'est qu'une armoire et quelques meubles, il n'y a pas de quoi être triste.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "440-3-E1",
+  "message": 440,
+  "index": 3,
+  "registre": "proche",
+  "relation": "famille",
+  "situation": "Une sœur a écrit à son frère qu'elle est triste du partage de l'héritage de leur père. Il lui répond.",
+  "message_complet": [
+   "Salut Anne.",
+   "Franchement, tu exagères un peu.",
+   "Ce n'est qu'une armoire et quelques meubles, il n'y a pas de quoi être triste.",
+   "Papa aurait détesté qu'on se dispute pour si peu.",
+   "Allez, on en reparle à Noël."
+  ],
+  "phrase": "Papa aurait détesté qu'on se dispute pour si peu.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "467-5-E1",
+  "message": 467,
+  "index": 5,
+  "registre": "formel",
+  "relation": "voisinage",
+  "situation": "Un voisin a écrit à son voisin que ses travaux produisent de la poussière et bloquent l'accès au garage. Celui-ci lui répond.",
+  "message_complet": [
+   "Monsieur,",
+   "J'ai bien reçu votre courrier concernant mes travaux.",
+   "Je trouve assez étonnant que vous vous plaigniez, vous qui avez fait refaire votre toiture l'an dernier sans prévenir personne.",
+   "À l'époque, nous avons supporté pendant trois semaines vos camions devant notre portail.",
+   "Et je ne parle pas de votre barbecue chaque dimanche qui nous enfume.",
+   "Chacun a ses petits désagréments, vous ne pouvez pas vous poser en victime.",
+   "Mes travaux seront terminés à la fin du mois.",
+   "D'ici là, je vous prie de faire preuve de la même patience que celle dont nous avons su faire preuve.",
+   "Henri Lambert"
+  ],
+  "phrase": "Chacun a ses petits désagréments, vous ne pouvez pas vous poser en victime.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "521-2-E1",
+  "message": 521,
+  "index": 2,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Julie a écrit qu'elle se sent écartée des réunions de pilotage ; son collègue lui répond.",
+  "message_complet": [
+   "Salut Julie,",
+   "Je viens de lire ton message.",
+   "Mais non, tout va bien, personne ne t'écarte de rien, tu te fais des idées.",
+   "Ne t'inquiète pas, c'est juste le planning qui est serré.",
+   "On se voit lundi, ça ira."
+  ],
+  "phrase": "Mais non, tout va bien, personne ne t'écarte de rien, tu te fais des idées.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "521-3-E1",
+  "message": 521,
+  "index": 3,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Julie a écrit qu'elle se sent écartée des réunions de pilotage ; son collègue lui répond.",
+  "message_complet": [
+   "Salut Julie,",
+   "Je viens de lire ton message.",
+   "Mais non, tout va bien, personne ne t'écarte de rien, tu te fais des idées.",
+   "Ne t'inquiète pas, c'est juste le planning qui est serré.",
+   "On se voit lundi, ça ira."
+  ],
+  "phrase": "Ne t'inquiète pas, c'est juste le planning qui est serré.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "540-1-E1",
+  "message": 540,
+  "index": 1,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Une cliente a écrit qu'elle est seule, sans emploi, et que 280 euros de remboursement lui sont vitaux ce mois-ci ; le service client répond.",
+  "message_complet": [
+   "Madame,",
+   "Nous avons bien reçu votre message, mais 280 euros, ce n'est tout de même pas la fin du monde.",
+   "Beaucoup de gens sont dans votre cas, vous verrez que vous vous en sortirez très bien.",
+   "Votre remboursement sera traité sous 30 jours ouvrés, comme tous les autres.",
+   "Cordialement, le service client"
+  ],
+  "phrase": "Nous avons bien reçu votre message, mais 280 euros, ce n'est tout de même pas la fin du monde.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "540-2-E1",
+  "message": 540,
+  "index": 2,
+  "registre": "formel",
+  "relation": "entreprise",
+  "situation": "Une cliente a écrit qu'elle est seule, sans emploi, et que 280 euros de remboursement lui sont vitaux ce mois-ci ; le service client répond.",
+  "message_complet": [
+   "Madame,",
+   "Nous avons bien reçu votre message, mais 280 euros, ce n'est tout de même pas la fin du monde.",
+   "Beaucoup de gens sont dans votre cas, vous verrez que vous vous en sortirez très bien.",
+   "Votre remboursement sera traité sous 30 jours ouvrés, comme tous les autres.",
+   "Cordialement, le service client"
+  ],
+  "phrase": "Beaucoup de gens sont dans votre cas, vous verrez que vous vous en sortirez très bien.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "557-0-E1",
+  "message": 557,
+  "index": 0,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une collègue a écrit qu'elle s'inquiète d'une erreur dans un dossier ; son collègue répond.",
+  "message_complet": [
+   "Mais non, ne t'en fais pas, ce n'est rien, ça arrive à tout le monde.",
+   "On n'en parle plus."
+  ],
+  "phrase": "Mais non, ne t'en fais pas, ce n'est rien, ça arrive à tout le monde.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ },
+ {
+  "id": "557-1-E1",
+  "message": 557,
+  "index": 1,
+  "registre": "professionnel",
+  "relation": "travail",
+  "situation": "Une collègue a écrit qu'elle s'inquiète d'une erreur dans un dossier ; son collègue répond.",
+  "message_complet": [
+   "Mais non, ne t'en fais pas, ce n'est rien, ça arrive à tout le monde.",
+   "On n'en parle plus."
+  ],
+  "phrase": "On n'en parle plus.",
+  "a_garder": "l'auteur minimise ou nie ce que l'autre vit ou ressent"
+ }
+]
