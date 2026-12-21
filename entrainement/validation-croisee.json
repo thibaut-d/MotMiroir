@@ -3,19 +3,19 @@
   "ecarts": {
    "N - R0": {
     "familles_f1_macro": [
-     -0.0017,
-     -0.0074,
-     0.004
+     -0.0015,
+     -0.0072,
+     0.0041
     ],
     "fausses_alertes": [
-     0.0033,
-     -0.0072,
-     0.0138
+     0.0031,
+     -0.007,
+     0.0132
     ],
     "objectif": [
-     -0.0006,
+     -0.0005,
      -0.005,
-     0.0039
+     0.004
     ],
     "rares_f1": [
      -0.0094,
@@ -23,90 +23,90 @@
      0.0175
     ],
     "rouge_f1": [
-     0.0006,
-     -0.0049,
-     0.006
+     0.0005,
+     -0.0052,
+     0.0061
     ]
    },
    "N+llm - N": {
     "familles_f1_macro": [
-     0.0128,
-     -0.0025,
-     0.028
+     0.0124,
+     -0.0027,
+     0.0276
     ],
     "fausses_alertes": [
-     0.0126,
-     -0.0112,
-     0.0364
+     0.0128,
+     -0.0109,
+     0.0365
     ],
     "objectif": [
      0.0076,
-     -0.0026,
+     -0.0025,
      0.0177
     ],
     "rares_f1": [
-     0.0908,
-     0.0273,
-     0.1543
+     0.0903,
+     0.027,
+     0.1537
     ],
     "rouge_f1": [
-     0.0024,
-     -0.0098,
-     0.0146
+     0.0028,
+     -0.0093,
+     0.0148
     ]
    },
    "N+regles - N": {
     "familles_f1_macro": [
-     0.0034,
-     -0.0098,
-     0.0166
+     0.003,
+     -0.0107,
+     0.0167
     ],
     "fausses_alertes": [
-     -0.0044,
-     -0.026,
-     0.0173
+     -0.005,
+     -0.0272,
+     0.0171
     ],
     "objectif": [
-     0.0028,
-     -0.0074,
-     0.0129
+     0.0025,
+     -0.0076,
+     0.0125
     ],
     "rares_f1": [
-     0.0171,
-     -0.0291,
-     0.0633
+     0.0152,
+     -0.0308,
+     0.0612
     ],
     "rouge_f1": [
-     0.0021,
-     -0.0115,
-     0.0158
+     0.0019,
+     -0.0117,
+     0.0154
     ]
    },
    "N+tout - N": {
     "familles_f1_macro": [
      0.0148,
-     -0.0083,
-     0.0379
+     -0.0089,
+     0.0386
     ],
     "fausses_alertes": [
-     0.0086,
-     -0.0153,
-     0.0324
+     0.0087,
+     -0.0156,
+     0.0331
     ],
     "objectif": [
-     0.0087,
+     0.009,
      -0.0071,
-     0.0244
+     0.025
     ],
     "rares_f1": [
-     0.1076,
-     0.0412,
-     0.174
+     0.1082,
+     0.0416,
+     0.1749
     ],
     "rouge_f1": [
-     0.0025,
-     -0.0123,
-     0.0173
+     0.0031,
+     -0.0118,
+     0.018
     ]
    }
   },
@@ -120,13 +120,13 @@
  "mesures": {
   "N": {
    "0": {
-    "familles_f1_macro": 0.422,
-    "fausses_alertes": 0.133,
-    "objectif": 0.5725,
+    "familles_f1_macro": 0.423,
+    "fausses_alertes": 0.12,
+    "objectif": 0.574,
     "phrases": 1782,
     "rares_f1": 0.24792307692307694,
-    "rouge_f1": 0.723,
-    "secondes": 3.9,
+    "rouge_f1": 0.725,
+    "secondes": 4.0,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -213,7 +213,7 @@
       "positifs": 2
      },
      "F1": {
-      "f1": 0.143,
+      "f1": 0.154,
       "positifs": 6
      },
      "F2": {
@@ -308,7 +308,7 @@
     "phrases": 1818,
     "rares_f1": 0.2514,
     "rouge_f1": 0.692,
-    "secondes": 3.8,
+    "secondes": 3.9,
     "tetes": {
      "A1": {
       "f1": 0.387,
@@ -489,7 +489,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5701
+    "traits": 5703
    },
    "10": {
     "familles_f1_macro": 0.442,
@@ -498,7 +498,7 @@
     "phrases": 1799,
     "rares_f1": 0.23120000000000002,
     "rouge_f1": 0.737,
-    "secondes": 4.2,
+    "secondes": 4.3,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -541,7 +541,7 @@
       "positifs": 4
      },
      "C1": {
-      "f1": 0.5,
+      "f1": 0.488,
       "positifs": 19
      },
      "C2": {
@@ -679,15 +679,15 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5640
+    "traits": 5642
    },
    "11": {
     "familles_f1_macro": 0.443,
-    "fausses_alertes": 0.105,
-    "objectif": 0.582,
+    "fausses_alertes": 0.114,
+    "objectif": 0.581,
     "phrases": 1791,
     "rares_f1": 0.28946666666666665,
-    "rouge_f1": 0.721,
+    "rouge_f1": 0.719,
     "secondes": 4.2,
     "tetes": {
      "A1": {
@@ -731,7 +731,7 @@
       "positifs": 3
      },
      "C1": {
-      "f1": 0.441,
+      "f1": 0.414,
       "positifs": 26
      },
      "C2": {
@@ -869,7 +869,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5675
+    "traits": 5678
    },
    "12": {
     "familles_f1_macro": 0.431,
@@ -1062,13 +1062,13 @@
     "traits": 5735
    },
    "13": {
-    "familles_f1_macro": 0.45,
+    "familles_f1_macro": 0.451,
     "fausses_alertes": 0.13,
-    "objectif": 0.5565,
+    "objectif": 0.557,
     "phrases": 1789,
     "rares_f1": 0.3174,
     "rouge_f1": 0.663,
-    "secondes": 4.1,
+    "secondes": 4.2,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -1258,7 +1258,7 @@
     "phrases": 1797,
     "rares_f1": 0.21976923076923077,
     "rouge_f1": 0.7,
-    "secondes": 4.2,
+    "secondes": 4.3,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -1431,16 +1431,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5643
+    "traits": 5645
    },
    "15": {
-    "familles_f1_macro": 0.375,
+    "familles_f1_macro": 0.374,
     "fausses_alertes": 0.115,
-    "objectif": 0.5375,
+    "objectif": 0.5369999999999999,
     "phrases": 1807,
     "rares_f1": 0.2807142857142857,
     "rouge_f1": 0.7,
-    "secondes": 4.2,
+    "secondes": 4.5,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -1616,13 +1616,13 @@
     "traits": 5710
    },
    "16": {
-    "familles_f1_macro": 0.414,
+    "familles_f1_macro": 0.416,
     "fausses_alertes": 0.146,
-    "objectif": 0.5685,
+    "objectif": 0.5695,
     "phrases": 1794,
     "rares_f1": 0.20333333333333334,
     "rouge_f1": 0.723,
-    "secondes": 4.6,
+    "secondes": 4.5,
     "tetes": {
      "A1": {
       "f1": 0.438,
@@ -1812,7 +1812,7 @@
     "phrases": 1815,
     "rares_f1": 0.107,
     "rouge_f1": 0.728,
-    "secondes": 4.6,
+    "secondes": 4.5,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -1989,7 +1989,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5703
+    "traits": 5705
    },
    "18": {
     "familles_f1_macro": 0.457,
@@ -1998,7 +1998,7 @@
     "phrases": 1787,
     "rares_f1": 0.29414285714285715,
     "rouge_f1": 0.701,
-    "secondes": 4.6,
+    "secondes": 4.5,
     "tetes": {
      "A1": {
       "f1": 0.182,
@@ -2178,7 +2178,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5601
+    "traits": 5603
    },
    "19": {
     "familles_f1_macro": 0.436,
@@ -2187,7 +2187,7 @@
     "phrases": 1785,
     "rares_f1": 0.24773333333333333,
     "rouge_f1": 0.718,
-    "secondes": 4.7,
+    "secondes": 4.5,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -2368,16 +2368,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5634
+    "traits": 5636
    },
    "2": {
-    "familles_f1_macro": 0.453,
+    "familles_f1_macro": 0.452,
     "fausses_alertes": 0.15,
-    "objectif": 0.579,
+    "objectif": 0.5785,
     "phrases": 1807,
     "rares_f1": 0.28292307692307694,
     "rouge_f1": 0.705,
-    "secondes": 3.9,
+    "secondes": 4.0,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -2554,7 +2554,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5652
+    "traits": 5654
    },
    "20": {
     "familles_f1_macro": 0.447,
@@ -2563,7 +2563,7 @@
     "phrases": 1796,
     "rares_f1": 0.3556,
     "rouge_f1": 0.718,
-    "secondes": 4.7,
+    "secondes": 4.4,
     "tetes": {
      "A1": {
       "f1": 0.421,
@@ -2747,13 +2747,13 @@
     "traits": 5641
    },
    "21": {
-    "familles_f1_macro": 0.475,
+    "familles_f1_macro": 0.474,
     "fausses_alertes": 0.072,
-    "objectif": 0.605,
+    "objectif": 0.6045,
     "phrases": 1795,
     "rares_f1": 0.23153333333333334,
     "rouge_f1": 0.735,
-    "secondes": 4.6,
+    "secondes": 4.5,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -2930,7 +2930,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5654
+    "traits": 5656
    },
    "22": {
     "familles_f1_macro": 0.412,
@@ -2939,7 +2939,7 @@
     "phrases": 1758,
     "rares_f1": 0.25053846153846154,
     "rouge_f1": 0.72,
-    "secondes": 4.8,
+    "secondes": 4.5,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -3116,16 +3116,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5579
+    "traits": 5581
    },
    "23": {
-    "familles_f1_macro": 0.397,
+    "familles_f1_macro": 0.396,
     "fausses_alertes": 0.028,
-    "objectif": 0.533,
+    "objectif": 0.5325,
     "phrases": 1838,
     "rares_f1": 0.23758333333333334,
     "rouge_f1": 0.669,
-    "secondes": 4.6,
+    "secondes": 3.2,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -3307,7 +3307,7 @@
     "phrases": 1801,
     "rares_f1": 0.2946666666666667,
     "rouge_f1": 0.796,
-    "secondes": 4.2,
+    "secondes": 3.4,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -3488,19 +3488,19 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5672
+    "traits": 5675
    },
    "3": {
-    "familles_f1_macro": 0.459,
+    "familles_f1_macro": 0.46,
     "fausses_alertes": 0.117,
-    "objectif": 0.5935,
+    "objectif": 0.594,
     "phrases": 1808,
     "rares_f1": 0.3946,
     "rouge_f1": 0.728,
-    "secondes": 3.9,
+    "secondes": 4.0,
     "tetes": {
      "A1": {
-      "f1": 0.25,
+      "f1": 0.261,
       "positifs": 15
      },
      "A2": {
@@ -3687,7 +3687,7 @@
     "phrases": 1773,
     "rares_f1": 0.2404,
     "rouge_f1": 0.737,
-    "secondes": 3.9,
+    "secondes": 4.0,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -3730,7 +3730,7 @@
       "positifs": 1
      },
      "C1": {
-      "f1": 0.607,
+      "f1": 0.582,
       "positifs": 31
      },
      "C2": {
@@ -3868,7 +3868,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5594
+    "traits": 5596
    },
    "5": {
     "familles_f1_macro": 0.464,
@@ -3877,7 +3877,7 @@
     "phrases": 1773,
     "rares_f1": 0.29442857142857143,
     "rouge_f1": 0.695,
-    "secondes": 3.9,
+    "secondes": 4.0,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -4054,7 +4054,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5633
+    "traits": 5636
    },
    "6": {
     "familles_f1_macro": 0.409,
@@ -4240,7 +4240,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5658
+    "traits": 5660
    },
    "7": {
     "familles_f1_macro": 0.497,
@@ -4249,7 +4249,7 @@
     "phrases": 1801,
     "rares_f1": 0.32785714285714285,
     "rouge_f1": 0.737,
-    "secondes": 3.8,
+    "secondes": 4.3,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -4429,9 +4429,9 @@
     "traits": 5684
    },
    "8": {
-    "familles_f1_macro": 0.441,
+    "familles_f1_macro": 0.444,
     "fausses_alertes": 0.132,
-    "objectif": 0.565,
+    "objectif": 0.5665,
     "phrases": 1851,
     "rares_f1": 0.3527142857142857,
     "rouge_f1": 0.689,
@@ -4478,7 +4478,7 @@
       "positifs": 1
      },
      "C1": {
-      "f1": 0.381,
+      "f1": 0.341,
       "positifs": 23
      },
      "C2": {
@@ -4608,15 +4608,15 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 5748
+    "traits": 5750
    },
    "9": {
     "familles_f1_macro": 0.434,
     "fausses_alertes": 0.118,
-    "objectif": 0.57,
+    "objectif": 0.569,
     "phrases": 1758,
     "rares_f1": 0.2422857142857143,
-    "rouge_f1": 0.706,
+    "rouge_f1": 0.704,
     "secondes": 4.3,
     "tetes": {
      "A1": {
@@ -4809,7 +4809,7 @@
     "phrases": 2328,
     "rares_f1": 0.28092307692307694,
     "rouge_f1": 0.716,
-    "secondes": 6.4,
+    "secondes": 5.5,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -4995,7 +4995,7 @@
     "phrases": 2367,
     "rares_f1": 0.3234,
     "rouge_f1": 0.709,
-    "secondes": 6.3,
+    "secondes": 5.4,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -5176,16 +5176,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7144
+    "traits": 7146
    },
    "10": {
-    "familles_f1_macro": 0.437,
+    "familles_f1_macro": 0.434,
     "fausses_alertes": 0.175,
-    "objectif": 0.5775,
+    "objectif": 0.578,
     "phrases": 2363,
     "rares_f1": 0.301,
-    "rouge_f1": 0.718,
-    "secondes": 6.1,
+    "rouge_f1": 0.722,
+    "secondes": 6.6,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -5228,7 +5228,7 @@
       "positifs": 4
      },
      "C1": {
-      "f1": 0.488,
+      "f1": 0.45,
       "positifs": 19
      },
      "C2": {
@@ -5366,7 +5366,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7131
+    "traits": 7133
    },
    "11": {
     "familles_f1_macro": 0.437,
@@ -5375,7 +5375,7 @@
     "phrases": 2298,
     "rares_f1": 0.4222666666666667,
     "rouge_f1": 0.715,
-    "secondes": 5.9,
+    "secondes": 6.4,
     "tetes": {
      "A1": {
       "f1": 0.552,
@@ -5406,7 +5406,7 @@
       "positifs": 4
      },
      "B3": {
-      "f1": 0.566,
+      "f1": 0.588,
       "positifs": 23
      },
      "B4": {
@@ -5556,7 +5556,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6985
+    "traits": 6987
    },
    "12": {
     "familles_f1_macro": 0.467,
@@ -5565,7 +5565,7 @@
     "phrases": 2400,
     "rares_f1": 0.32126666666666664,
     "rouge_f1": 0.767,
-    "secondes": 6.0,
+    "secondes": 5.8,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -5749,12 +5749,12 @@
     "traits": 7257
    },
    "13": {
-    "familles_f1_macro": 0.465,
-    "fausses_alertes": 0.17,
-    "objectif": 0.562,
+    "familles_f1_macro": 0.467,
+    "fausses_alertes": 0.16,
+    "objectif": 0.5640000000000001,
     "phrases": 2347,
     "rares_f1": 0.3575333333333333,
-    "rouge_f1": 0.659,
+    "rouge_f1": 0.661,
     "secondes": 5.6,
     "tetes": {
      "A1": {
@@ -5798,7 +5798,7 @@
       "positifs": 2
      },
      "C1": {
-      "f1": 0.304,
+      "f1": 0.311,
       "positifs": 22
      },
      "C2": {
@@ -5939,13 +5939,13 @@
     "traits": 7133
    },
    "14": {
-    "familles_f1_macro": 0.396,
+    "familles_f1_macro": 0.394,
     "fausses_alertes": 0.16,
-    "objectif": 0.5505,
+    "objectif": 0.5495,
     "phrases": 2364,
     "rares_f1": 0.3477692307692308,
     "rouge_f1": 0.705,
-    "secondes": 5.7,
+    "secondes": 5.9,
     "tetes": {
      "A1": {
       "f1": 0.261,
@@ -6122,7 +6122,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7154
+    "traits": 7156
    },
    "15": {
     "familles_f1_macro": 0.383,
@@ -6131,7 +6131,7 @@
     "phrases": 2356,
     "rares_f1": 0.3098571428571429,
     "rouge_f1": 0.705,
-    "secondes": 5.9,
+    "secondes": 5.6,
     "tetes": {
      "A1": {
       "f1": 0.421,
@@ -6170,7 +6170,7 @@
       "positifs": 1
      },
      "C1": {
-      "f1": 0.426,
+      "f1": 0.419,
       "positifs": 32
      },
      "C2": {
@@ -6307,13 +6307,13 @@
     "traits": 7105
    },
    "16": {
-    "familles_f1_macro": 0.422,
+    "familles_f1_macro": 0.424,
     "fausses_alertes": 0.177,
-    "objectif": 0.572,
+    "objectif": 0.573,
     "phrases": 2370,
-    "rares_f1": 0.31393333333333334,
+    "rares_f1": 0.3028,
     "rouge_f1": 0.722,
-    "secondes": 5.6,
+    "secondes": 5.7,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -6332,7 +6332,7 @@
       "positifs": 2
      },
      "A5": {
-      "f1": 0.667,
+      "f1": 0.5,
       "positifs": 2
      },
      "B1": {
@@ -6356,7 +6356,7 @@
       "positifs": 2
      },
      "C1": {
-      "f1": 0.414,
+      "f1": 0.386,
       "positifs": 29
      },
      "C2": {
@@ -6497,13 +6497,13 @@
     "traits": 7205
    },
    "17": {
-    "familles_f1_macro": 0.425,
+    "familles_f1_macro": 0.424,
     "fausses_alertes": 0.09,
-    "objectif": 0.5845,
+    "objectif": 0.584,
     "phrases": 2418,
     "rares_f1": 0.4308571428571429,
     "rouge_f1": 0.744,
-    "secondes": 5.9,
+    "secondes": 5.6,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -6684,15 +6684,15 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7302
+    "traits": 7304
    },
    "18": {
-    "familles_f1_macro": 0.453,
-    "fausses_alertes": 0.136,
-    "objectif": 0.576,
+    "familles_f1_macro": 0.452,
+    "fausses_alertes": 0.146,
+    "objectif": 0.5745,
     "phrases": 2324,
     "rares_f1": 0.34750000000000003,
-    "rouge_f1": 0.699,
+    "rouge_f1": 0.697,
     "secondes": 5.5,
     "tetes": {
      "A1": {
@@ -6736,7 +6736,7 @@
       "positifs": 4
      },
      "C1": {
-      "f1": 0.486,
+      "f1": 0.474,
       "positifs": 19
      },
      "C2": {
@@ -6873,12 +6873,12 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7064
+    "traits": 7066
    },
    "19": {
-    "familles_f1_macro": 0.487,
+    "familles_f1_macro": 0.485,
     "fausses_alertes": 0.196,
-    "objectif": 0.5934999999999999,
+    "objectif": 0.5925,
     "phrases": 2304,
     "rares_f1": 0.28953333333333336,
     "rouge_f1": 0.7,
@@ -7063,16 +7063,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6982
+    "traits": 6984
    },
    "2": {
-    "familles_f1_macro": 0.473,
+    "familles_f1_macro": 0.474,
     "fausses_alertes": 0.142,
-    "objectif": 0.5985,
+    "objectif": 0.599,
     "phrases": 2383,
     "rares_f1": 0.43438461538461537,
     "rouge_f1": 0.724,
-    "secondes": 6.5,
+    "secondes": 5.5,
     "tetes": {
      "A1": {
       "f1": 0.455,
@@ -7103,7 +7103,7 @@
       "positifs": 4
      },
      "B3": {
-      "f1": 0.604,
+      "f1": 0.615,
       "positifs": 24
      },
      "B4": {
@@ -7253,12 +7253,12 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7131
+    "traits": 7133
    },
    "20": {
-    "familles_f1_macro": 0.437,
+    "familles_f1_macro": 0.44,
     "fausses_alertes": 0.148,
-    "objectif": 0.5675,
+    "objectif": 0.569,
     "phrases": 2375,
     "rares_f1": 0.3761333333333333,
     "rouge_f1": 0.698,
@@ -7448,11 +7448,11 @@
    "21": {
     "familles_f1_macro": 0.503,
     "fausses_alertes": 0.072,
-    "objectif": 0.626,
+    "objectif": 0.6275,
     "phrases": 2344,
     "rares_f1": 0.3092666666666667,
-    "rouge_f1": 0.749,
-    "secondes": 5.5,
+    "rouge_f1": 0.752,
+    "secondes": 5.9,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -7629,12 +7629,12 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7079
+    "traits": 7081
    },
    "22": {
-    "familles_f1_macro": 0.397,
+    "familles_f1_macro": 0.396,
     "fausses_alertes": 0.193,
-    "objectif": 0.5549999999999999,
+    "objectif": 0.5545,
     "phrases": 2316,
     "rares_f1": 0.3303076923076923,
     "rouge_f1": 0.713,
@@ -7815,7 +7815,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7066
+    "traits": 7068
    },
    "23": {
     "familles_f1_macro": 0.407,
@@ -7824,7 +7824,7 @@
     "phrases": 2408,
     "rares_f1": 0.28225,
     "rouge_f1": 0.667,
-    "secondes": 6.4,
+    "secondes": 6.5,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -8000,13 +8000,13 @@
     "traits": 7231
    },
    "24": {
-    "familles_f1_macro": 0.488,
+    "familles_f1_macro": 0.489,
     "fausses_alertes": 0.123,
-    "objectif": 0.635,
+    "objectif": 0.6355,
     "phrases": 2329,
     "rares_f1": 0.43706666666666666,
     "rouge_f1": 0.782,
-    "secondes": 6.4,
+    "secondes": 6.6,
     "tetes": {
      "A1": {
       "f1": 0.303,
@@ -8187,16 +8187,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7027
+    "traits": 7029
    },
    "3": {
     "familles_f1_macro": 0.463,
     "fausses_alertes": 0.15,
-    "objectif": 0.599,
+    "objectif": 0.6,
     "phrases": 2375,
     "rares_f1": 0.4528,
-    "rouge_f1": 0.735,
-    "secondes": 6.4,
+    "rouge_f1": 0.737,
+    "secondes": 5.3,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -8386,7 +8386,7 @@
     "phrases": 2319,
     "rares_f1": 0.34873333333333334,
     "rouge_f1": 0.761,
-    "secondes": 6.5,
+    "secondes": 5.4,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -8567,16 +8567,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7073
+    "traits": 7075
    },
    "5": {
-    "familles_f1_macro": 0.47,
+    "familles_f1_macro": 0.471,
     "fausses_alertes": 0.098,
-    "objectif": 0.5954999999999999,
+    "objectif": 0.594,
     "phrases": 2316,
     "rares_f1": 0.47321428571428575,
-    "rouge_f1": 0.721,
-    "secondes": 6.3,
+    "rouge_f1": 0.717,
+    "secondes": 5.7,
     "tetes": {
      "A1": {
       "f1": 0.273,
@@ -8671,7 +8671,7 @@
       "positifs": 3
      },
      "F1": {
-      "f1": 0.25,
+      "f1": 0.286,
       "positifs": 4
      },
      "F2": {
@@ -8757,16 +8757,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7076
+    "traits": 7078
    },
    "6": {
-    "familles_f1_macro": 0.441,
+    "familles_f1_macro": 0.437,
     "fausses_alertes": 0.122,
-    "objectif": 0.595,
+    "objectif": 0.593,
     "phrases": 2381,
     "rares_f1": 0.3641666666666667,
     "rouge_f1": 0.749,
-    "secondes": 6.2,
+    "secondes": 5.8,
     "tetes": {
      "A1": {
       "f1": 0.516,
@@ -8809,7 +8809,7 @@
       "positifs": 3
      },
      "C1": {
-      "f1": 0.5,
+      "f1": 0.511,
       "positifs": 26
      },
      "C2": {
@@ -8947,7 +8947,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7151
+    "traits": 7153
    },
    "7": {
     "familles_f1_macro": 0.504,
@@ -8956,7 +8956,7 @@
     "phrases": 2332,
     "rares_f1": 0.38407142857142856,
     "rouge_f1": 0.736,
-    "secondes": 5.8,
+    "secondes": 6.5,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -9138,11 +9138,11 @@
    "8": {
     "familles_f1_macro": 0.446,
     "fausses_alertes": 0.114,
-    "objectif": 0.5765,
+    "objectif": 0.5775,
     "phrases": 2433,
     "rares_f1": 0.3695,
-    "rouge_f1": 0.707,
-    "secondes": 6.0,
+    "rouge_f1": 0.709,
+    "secondes": 6.5,
     "tetes": {
      "A1": {
       "f1": 0.308,
@@ -9319,7 +9319,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7253
+    "traits": 7255
    },
    "9": {
     "familles_f1_macro": 0.443,
@@ -9328,7 +9328,7 @@
     "phrases": 2310,
     "rares_f1": 0.25342857142857145,
     "rouge_f1": 0.714,
-    "secondes": 6.1,
+    "secondes": 6.5,
     "tetes": {
      "A1": {
       "f1": 0.64,
@@ -9514,13 +9514,13 @@
   },
   "N+regles": {
    "0": {
-    "familles_f1_macro": 0.442,
+    "familles_f1_macro": 0.443,
     "fausses_alertes": 0.12,
-    "objectif": 0.585,
+    "objectif": 0.5855,
     "phrases": 4110,
     "rares_f1": 0.2133076923076923,
     "rouge_f1": 0.728,
-    "secondes": 7.0,
+    "secondes": 6.9,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -9535,7 +9535,7 @@
       "positifs": 7
      },
      "A4": {
-      "f1": 0.25,
+      "f1": 0.286,
       "positifs": 3
      },
      "A5": {
@@ -9693,7 +9693,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6544
+    "traits": 6545
    },
    "1": {
     "familles_f1_macro": 0.422,
@@ -9702,7 +9702,7 @@
     "phrases": 4185,
     "rares_f1": 0.2916,
     "rouge_f1": 0.71,
-    "secondes": 7.0,
+    "secondes": 6.6,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -9883,16 +9883,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6640
+    "traits": 6642
    },
    "10": {
-    "familles_f1_macro": 0.443,
+    "familles_f1_macro": 0.442,
     "fausses_alertes": 0.113,
-    "objectif": 0.5805,
+    "objectif": 0.58,
     "phrases": 4162,
     "rares_f1": 0.26166666666666666,
     "rouge_f1": 0.718,
-    "secondes": 8.5,
+    "secondes": 6.5,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -10073,7 +10073,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6519
+    "traits": 6521
    },
    "11": {
     "familles_f1_macro": 0.452,
@@ -10082,7 +10082,7 @@
     "phrases": 4089,
     "rares_f1": 0.44880000000000003,
     "rouge_f1": 0.723,
-    "secondes": 8.5,
+    "secondes": 6.9,
     "tetes": {
      "A1": {
       "f1": 0.467,
@@ -10263,7 +10263,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6533
+    "traits": 6535
    },
    "12": {
     "familles_f1_macro": 0.446,
@@ -10272,7 +10272,7 @@
     "phrases": 4212,
     "rares_f1": 0.19886666666666666,
     "rouge_f1": 0.761,
-    "secondes": 8.7,
+    "secondes": 7.1,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -10456,13 +10456,13 @@
     "traits": 6690
    },
    "13": {
-    "familles_f1_macro": 0.428,
-    "fausses_alertes": 0.15,
-    "objectif": 0.5435,
+    "familles_f1_macro": 0.429,
+    "fausses_alertes": 0.14,
+    "objectif": 0.545,
     "phrases": 4136,
     "rares_f1": 0.28153333333333336,
-    "rouge_f1": 0.659,
-    "secondes": 8.5,
+    "rouge_f1": 0.661,
+    "secondes": 6.5,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -10652,7 +10652,7 @@
     "phrases": 4161,
     "rares_f1": 0.21646153846153846,
     "rouge_f1": 0.697,
-    "secondes": 8.4,
+    "secondes": 6.3,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -10691,7 +10691,7 @@
       "positifs": 2
      },
      "C1": {
-      "f1": 0.4,
+      "f1": 0.364,
       "positifs": 21
      },
      "C2": {
@@ -10825,16 +10825,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6565
+    "traits": 6567
    },
    "15": {
-    "familles_f1_macro": 0.397,
+    "familles_f1_macro": 0.398,
     "fausses_alertes": 0.128,
-    "objectif": 0.5625,
+    "objectif": 0.563,
     "phrases": 4163,
     "rares_f1": 0.3612142857142857,
     "rouge_f1": 0.728,
-    "secondes": 7.2,
+    "secondes": 6.2,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -11020,7 +11020,7 @@
     "phrases": 4164,
     "rares_f1": 0.293,
     "rouge_f1": 0.711,
-    "secondes": 7.8,
+    "secondes": 7.9,
     "tetes": {
      "A1": {
       "f1": 0.424,
@@ -11063,7 +11063,7 @@
       "positifs": 2
      },
      "C1": {
-      "f1": 0.464,
+      "f1": 0.473,
       "positifs": 29
      },
      "C2": {
@@ -11204,9 +11204,9 @@
     "traits": 6630
    },
    "17": {
-    "familles_f1_macro": 0.403,
+    "familles_f1_macro": 0.401,
     "fausses_alertes": 0.084,
-    "objectif": 0.579,
+    "objectif": 0.5780000000000001,
     "phrases": 4233,
     "rares_f1": 0.09271428571428571,
     "rouge_f1": 0.755,
@@ -11387,16 +11387,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6656
+    "traits": 6658
    },
    "18": {
-    "familles_f1_macro": 0.466,
+    "familles_f1_macro": 0.467,
     "fausses_alertes": 0.097,
-    "objectif": 0.5855,
+    "objectif": 0.586,
     "phrases": 4111,
     "rares_f1": 0.33721428571428574,
     "rouge_f1": 0.705,
-    "secondes": 7.7,
+    "secondes": 7.8,
     "tetes": {
      "A1": {
       "f1": 0.1,
@@ -11576,16 +11576,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6526
+    "traits": 6528
    },
    "19": {
-    "familles_f1_macro": 0.441,
-    "fausses_alertes": 0.174,
-    "objectif": 0.5665,
+    "familles_f1_macro": 0.442,
+    "fausses_alertes": 0.163,
+    "objectif": 0.568,
     "phrases": 4089,
     "rares_f1": 0.19573333333333334,
-    "rouge_f1": 0.692,
-    "secondes": 7.6,
+    "rouge_f1": 0.694,
+    "secondes": 7.8,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -11616,7 +11616,7 @@
       "positifs": 12
      },
      "B3": {
-      "f1": 0.455,
+      "f1": 0.444,
       "positifs": 20
      },
      "B4": {
@@ -11656,7 +11656,7 @@
       "positifs": 7
      },
      "D3": {
-      "f1": 0.353,
+      "f1": 0.375,
       "positifs": 8
      },
      "D4": {
@@ -11766,16 +11766,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6565
+    "traits": 6567
    },
    "2": {
-    "familles_f1_macro": 0.447,
+    "familles_f1_macro": 0.44,
     "fausses_alertes": 0.125,
-    "objectif": 0.5915,
+    "objectif": 0.588,
     "phrases": 4190,
     "rares_f1": 0.25561538461538463,
     "rouge_f1": 0.736,
-    "secondes": 7.1,
+    "secondes": 6.6,
     "tetes": {
      "A1": {
       "f1": 0.455,
@@ -11806,7 +11806,7 @@
       "positifs": 4
      },
      "B3": {
-      "f1": 0.51,
+      "f1": 0.5,
       "positifs": 24
      },
      "B4": {
@@ -11952,7 +11952,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6586
+    "traits": 6587
    },
    "20": {
     "familles_f1_macro": 0.438,
@@ -11961,7 +11961,7 @@
     "phrases": 4171,
     "rares_f1": 0.3066,
     "rouge_f1": 0.696,
-    "secondes": 7.7,
+    "secondes": 7.9,
     "tetes": {
      "A1": {
       "f1": 0.444,
@@ -11992,7 +11992,7 @@
       "positifs": 9
      },
      "B3": {
-      "f1": 0.538,
+      "f1": 0.549,
       "positifs": 22
      },
      "B4": {
@@ -12024,7 +12024,7 @@
       "positifs": 1
      },
      "D1": {
-      "f1": 0.611,
+      "f1": 0.571,
       "positifs": 21
      },
      "D2": {
@@ -12142,16 +12142,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6555
+    "traits": 6556
    },
    "21": {
-    "familles_f1_macro": 0.469,
+    "familles_f1_macro": 0.47,
     "fausses_alertes": 0.029,
-    "objectif": 0.608,
+    "objectif": 0.6085,
     "phrases": 4139,
     "rares_f1": 0.3018,
     "rouge_f1": 0.747,
-    "secondes": 7.4,
+    "secondes": 7.8,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -12332,7 +12332,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6571
+    "traits": 6572
    },
    "22": {
     "familles_f1_macro": 0.41,
@@ -12341,7 +12341,7 @@
     "phrases": 4074,
     "rares_f1": 0.24323076923076922,
     "rouge_f1": 0.708,
-    "secondes": 7.7,
+    "secondes": 6.8,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -12514,7 +12514,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6512
+    "traits": 6514
    },
    "23": {
     "familles_f1_macro": 0.388,
@@ -12523,7 +12523,7 @@
     "phrases": 4246,
     "rares_f1": 0.23158333333333334,
     "rouge_f1": 0.675,
-    "secondes": 7.3,
+    "secondes": 6.7,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -12705,7 +12705,7 @@
     "phrases": 4130,
     "rares_f1": 0.29146666666666665,
     "rouge_f1": 0.798,
-    "secondes": 6.6,
+    "secondes": 5.9,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -12886,16 +12886,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6595
+    "traits": 6597
    },
    "3": {
     "familles_f1_macro": 0.455,
     "fausses_alertes": 0.142,
-    "objectif": 0.5955,
+    "objectif": 0.5935,
     "phrases": 4183,
     "rares_f1": 0.4148,
-    "rouge_f1": 0.736,
-    "secondes": 7.0,
+    "rouge_f1": 0.732,
+    "secondes": 6.6,
     "tetes": {
      "A1": {
       "f1": 0.333,
@@ -13081,11 +13081,11 @@
    "4": {
     "familles_f1_macro": 0.413,
     "fausses_alertes": 0.127,
-    "objectif": 0.575,
+    "objectif": 0.5735,
     "phrases": 4092,
     "rares_f1": 0.2950666666666667,
-    "rouge_f1": 0.737,
-    "secondes": 6.9,
+    "rouge_f1": 0.734,
+    "secondes": 6.6,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -13108,7 +13108,7 @@
       "positifs": 1
      },
      "B1": {
-      "f1": 0.378,
+      "f1": 0.368,
       "positifs": 17
      },
      "B2": {
@@ -13266,16 +13266,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6483
+    "traits": 6485
    },
    "5": {
-    "familles_f1_macro": 0.428,
+    "familles_f1_macro": 0.424,
     "fausses_alertes": 0.108,
-    "objectif": 0.564,
+    "objectif": 0.5619999999999999,
     "phrases": 4089,
-    "rares_f1": 0.3402857142857143,
+    "rares_f1": 0.29264285714285715,
     "rouge_f1": 0.7,
-    "secondes": 6.9,
+    "secondes": 6.6,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -13294,11 +13294,11 @@
       "positifs": 4
      },
      "A5": {
-      "f1": 0.667,
+      "f1": 0.0,
       "positifs": 2
      },
      "B1": {
-      "f1": 0.457,
+      "f1": 0.444,
       "positifs": 16
      },
      "B2": {
@@ -13452,7 +13452,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6524
+    "traits": 6526
    },
    "6": {
     "familles_f1_macro": 0.428,
@@ -13461,7 +13461,7 @@
     "phrases": 4186,
     "rares_f1": 0.26758333333333334,
     "rouge_f1": 0.74,
-    "secondes": 7.0,
+    "secondes": 6.0,
     "tetes": {
      "A1": {
       "f1": 0.467,
@@ -13642,16 +13642,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6578
+    "traits": 6580
    },
    "7": {
-    "familles_f1_macro": 0.486,
+    "familles_f1_macro": 0.489,
     "fausses_alertes": 0.106,
-    "objectif": 0.611,
+    "objectif": 0.6125,
     "phrases": 4133,
     "rares_f1": 0.2973571428571429,
     "rouge_f1": 0.736,
-    "secondes": 5.2,
+    "secondes": 5.6,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -13833,11 +13833,11 @@
    "8": {
     "familles_f1_macro": 0.456,
     "fausses_alertes": 0.105,
-    "objectif": 0.574,
+    "objectif": 0.5715,
     "phrases": 4284,
     "rares_f1": 0.3407857142857143,
-    "rouge_f1": 0.692,
-    "secondes": 8.5,
+    "rouge_f1": 0.687,
+    "secondes": 6.9,
     "tetes": {
      "A1": {
       "f1": 0.154,
@@ -13860,7 +13860,7 @@
       "positifs": 1
      },
      "B1": {
-      "f1": 0.444,
+      "f1": 0.462,
       "positifs": 13
      },
      "B2": {
@@ -14010,7 +14010,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 6709
+    "traits": 6710
    },
    "9": {
     "familles_f1_macro": 0.452,
@@ -14019,7 +14019,7 @@
     "phrases": 4068,
     "rares_f1": 0.24042857142857144,
     "rouge_f1": 0.72,
-    "secondes": 8.7,
+    "secondes": 7.0,
     "tetes": {
      "A1": {
       "f1": 0.692,
@@ -14062,7 +14062,7 @@
       "positifs": 2
      },
      "C1": {
-      "f1": 0.51,
+      "f1": 0.5,
       "positifs": 24
      },
      "C2": {
@@ -14211,7 +14211,7 @@
     "phrases": 4656,
     "rares_f1": 0.3086923076923077,
     "rouge_f1": 0.709,
-    "secondes": 9.8,
+    "secondes": 10.0,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -14388,16 +14388,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7961
+    "traits": 7962
    },
    "1": {
-    "familles_f1_macro": 0.41,
+    "familles_f1_macro": 0.409,
     "fausses_alertes": 0.099,
-    "objectif": 0.5635,
+    "objectif": 0.563,
     "phrases": 4734,
     "rares_f1": 0.3238666666666667,
     "rouge_f1": 0.717,
-    "secondes": 9.7,
+    "secondes": 9.9,
     "tetes": {
      "A1": {
       "f1": 0.387,
@@ -14578,16 +14578,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 8052
+    "traits": 8054
    },
    "10": {
-    "familles_f1_macro": 0.423,
+    "familles_f1_macro": 0.42,
     "fausses_alertes": 0.15,
-    "objectif": 0.577,
+    "objectif": 0.5755,
     "phrases": 4726,
     "rares_f1": 0.3196,
     "rouge_f1": 0.731,
-    "secondes": 9.1,
+    "secondes": 8.6,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -14630,7 +14630,7 @@
       "positifs": 4
      },
      "C1": {
-      "f1": 0.585,
+      "f1": 0.55,
       "positifs": 19
      },
      "C2": {
@@ -14768,16 +14768,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7987
+    "traits": 7989
    },
    "11": {
-    "familles_f1_macro": 0.442,
+    "familles_f1_macro": 0.443,
     "fausses_alertes": 0.095,
-    "objectif": 0.5835,
+    "objectif": 0.584,
     "phrases": 4596,
     "rares_f1": 0.4686,
     "rouge_f1": 0.725,
-    "secondes": 9.0,
+    "secondes": 8.6,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -14958,7 +14958,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7804
+    "traits": 7806
    },
    "12": {
     "familles_f1_macro": 0.489,
@@ -14967,7 +14967,7 @@
     "phrases": 4800,
     "rares_f1": 0.33953333333333335,
     "rouge_f1": 0.757,
-    "secondes": 9.1,
+    "secondes": 8.7,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -15157,7 +15157,7 @@
     "phrases": 4694,
     "rares_f1": 0.3694,
     "rouge_f1": 0.667,
-    "secondes": 9.2,
+    "secondes": 8.7,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -15276,7 +15276,7 @@
       "positifs": 34
      },
      "G3": {
-      "f1": 0.333,
+      "f1": 0.235,
       "positifs": 6
      },
      "H1": {
@@ -15341,13 +15341,13 @@
     "traits": 8019
    },
    "14": {
-    "familles_f1_macro": 0.43,
+    "familles_f1_macro": 0.431,
     "fausses_alertes": 0.184,
-    "objectif": 0.569,
+    "objectif": 0.5705,
     "phrases": 4728,
     "rares_f1": 0.40653846153846157,
-    "rouge_f1": 0.708,
-    "secondes": 8.2,
+    "rouge_f1": 0.71,
+    "secondes": 7.7,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -15438,7 +15438,7 @@
       "positifs": 0
      },
      "F1": {
-      "f1": 0.167,
+      "f1": 0.182,
       "positifs": 4
      },
      "F2": {
@@ -15524,7 +15524,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 8026
+    "traits": 8028
    },
    "15": {
     "familles_f1_macro": 0.364,
@@ -15533,7 +15533,7 @@
     "phrases": 4712,
     "rares_f1": 0.30014285714285716,
     "rouge_f1": 0.701,
-    "secondes": 7.8,
+    "secondes": 7.7,
     "tetes": {
      "A1": {
       "f1": 0.333,
@@ -15719,7 +15719,7 @@
     "phrases": 4740,
     "rares_f1": 0.30233333333333334,
     "rouge_f1": 0.731,
-    "secondes": 11.0,
+    "secondes": 10.6,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -15903,13 +15903,13 @@
     "traits": 8114
    },
    "17": {
-    "familles_f1_macro": 0.448,
+    "familles_f1_macro": 0.452,
     "fausses_alertes": 0.097,
-    "objectif": 0.6035,
+    "objectif": 0.6055,
     "phrases": 4836,
     "rares_f1": 0.45521428571428574,
     "rouge_f1": 0.759,
-    "secondes": 11.1,
+    "secondes": 10.7,
     "tetes": {
      "A1": {
       "f1": 0.522,
@@ -15924,7 +15924,7 @@
       "positifs": 4
      },
      "A4": {
-      "f1": 0.308,
+      "f1": 0.429,
       "positifs": 9
      },
      "A5": {
@@ -16004,7 +16004,7 @@
       "positifs": 2
      },
      "F1": {
-      "f1": 0.267,
+      "f1": 0.286,
       "positifs": 6
      },
      "F2": {
@@ -16090,16 +16090,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 8222
+    "traits": 8224
    },
    "18": {
-    "familles_f1_macro": 0.465,
+    "familles_f1_macro": 0.464,
     "fausses_alertes": 0.117,
-    "objectif": 0.5855,
+    "objectif": 0.586,
     "phrases": 4648,
     "rares_f1": 0.37457142857142856,
-    "rouge_f1": 0.706,
-    "secondes": 10.9,
+    "rouge_f1": 0.708,
+    "secondes": 11.3,
     "tetes": {
      "A1": {
       "f1": 0.1,
@@ -16122,7 +16122,7 @@
       "positifs": 2
      },
      "B1": {
-      "f1": 0.389,
+      "f1": 0.4,
       "positifs": 13
      },
      "B2": {
@@ -16162,7 +16162,7 @@
       "positifs": 5
      },
      "D1": {
-      "f1": 0.519,
+      "f1": 0.5,
       "positifs": 10
      },
      "D2": {
@@ -16279,16 +16279,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7954
+    "traits": 7956
    },
    "19": {
-    "familles_f1_macro": 0.485,
+    "familles_f1_macro": 0.482,
     "fausses_alertes": 0.152,
-    "objectif": 0.5954999999999999,
+    "objectif": 0.594,
     "phrases": 4608,
     "rares_f1": 0.35373333333333334,
     "rouge_f1": 0.706,
-    "secondes": 10.9,
+    "secondes": 10.5,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -16469,16 +16469,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7865
+    "traits": 7867
    },
    "2": {
-    "familles_f1_macro": 0.471,
+    "familles_f1_macro": 0.469,
     "fausses_alertes": 0.158,
-    "objectif": 0.5965,
+    "objectif": 0.5954999999999999,
     "phrases": 4766,
     "rares_f1": 0.4298461538461539,
     "rouge_f1": 0.722,
-    "secondes": 9.7,
+    "secondes": 10.0,
     "tetes": {
      "A1": {
       "f1": 0.476,
@@ -16521,7 +16521,7 @@
       "positifs": 2
      },
      "C1": {
-      "f1": 0.435,
+      "f1": 0.426,
       "positifs": 26
      },
      "C2": {
@@ -16573,7 +16573,7 @@
       "positifs": 2
      },
      "F1": {
-      "f1": 0.143,
+      "f1": 0.133,
       "positifs": 10
      },
      "F2": {
@@ -16659,16 +16659,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 8045
+    "traits": 8046
    },
    "20": {
-    "familles_f1_macro": 0.419,
+    "familles_f1_macro": 0.418,
     "fausses_alertes": 0.181,
-    "objectif": 0.546,
+    "objectif": 0.5465,
     "phrases": 4750,
     "rares_f1": 0.39666666666666667,
-    "rouge_f1": 0.673,
-    "secondes": 10.4,
+    "rouge_f1": 0.675,
+    "secondes": 11.4,
     "tetes": {
      "A1": {
       "f1": 0.421,
@@ -16849,7 +16849,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 8083
+    "traits": 8084
    },
    "21": {
     "familles_f1_macro": 0.478,
@@ -16858,7 +16858,7 @@
     "phrases": 4688,
     "rares_f1": 0.3238,
     "rouge_f1": 0.746,
-    "secondes": 10.7,
+    "secondes": 10.6,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -17035,16 +17035,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7970
+    "traits": 7971
    },
    "22": {
-    "familles_f1_macro": 0.384,
+    "familles_f1_macro": 0.385,
     "fausses_alertes": 0.16,
-    "objectif": 0.5429999999999999,
+    "objectif": 0.5435,
     "phrases": 4632,
-    "rares_f1": 0.3493846153846154,
+    "rares_f1": 0.35107692307692306,
     "rouge_f1": 0.702,
-    "secondes": 9.9,
+    "secondes": 10.1,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -17059,7 +17059,7 @@
       "positifs": 6
      },
      "A4": {
-      "f1": 0.25,
+      "f1": 0.133,
       "positifs": 12
      },
      "B1": {
@@ -17151,7 +17151,7 @@
       "positifs": 2
      },
      "G1": {
-      "f1": 0.286,
+      "f1": 0.308,
       "positifs": 5
      },
      "G2": {
@@ -17221,7 +17221,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7951
+    "traits": 7953
    },
    "23": {
     "familles_f1_macro": 0.412,
@@ -17230,7 +17230,7 @@
     "phrases": 4816,
     "rares_f1": 0.3134166666666667,
     "rouge_f1": 0.662,
-    "secondes": 9.3,
+    "secondes": 10.0,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -17406,13 +17406,13 @@
     "traits": 8091
    },
    "24": {
-    "familles_f1_macro": 0.483,
+    "familles_f1_macro": 0.487,
     "fausses_alertes": 0.11,
-    "objectif": 0.638,
+    "objectif": 0.64,
     "phrases": 4658,
     "rares_f1": 0.49853333333333333,
     "rouge_f1": 0.793,
-    "secondes": 3.8,
+    "secondes": 4.0,
     "tetes": {
      "A1": {
       "f1": 0.323,
@@ -17593,16 +17593,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7922
+    "traits": 7924
    },
    "3": {
-    "familles_f1_macro": 0.459,
+    "familles_f1_macro": 0.46,
     "fausses_alertes": 0.158,
-    "objectif": 0.601,
+    "objectif": 0.6015,
     "phrases": 4750,
     "rares_f1": 0.4640666666666667,
     "rouge_f1": 0.743,
-    "secondes": 9.7,
+    "secondes": 9.9,
     "tetes": {
      "A1": {
       "f1": 0.273,
@@ -17645,7 +17645,7 @@
       "positifs": 1
      },
      "C1": {
-      "f1": 0.421,
+      "f1": 0.432,
       "positifs": 17
      },
      "C2": {
@@ -17786,13 +17786,13 @@
     "traits": 8119
    },
    "4": {
-    "familles_f1_macro": 0.433,
+    "familles_f1_macro": 0.434,
     "fausses_alertes": 0.1,
-    "objectif": 0.5985,
+    "objectif": 0.5995,
     "phrases": 4638,
     "rares_f1": 0.366,
-    "rouge_f1": 0.764,
-    "secondes": 9.1,
+    "rouge_f1": 0.765,
+    "secondes": 9.8,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -17835,7 +17835,7 @@
       "positifs": 1
      },
      "C1": {
-      "f1": 0.561,
+      "f1": 0.571,
       "positifs": 31
      },
      "C2": {
@@ -17973,16 +17973,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7933
+    "traits": 7935
    },
    "5": {
     "familles_f1_macro": 0.471,
     "fausses_alertes": 0.118,
-    "objectif": 0.5845,
+    "objectif": 0.5865,
     "phrases": 4632,
     "rares_f1": 0.45185714285714285,
-    "rouge_f1": 0.698,
-    "secondes": 9.5,
+    "rouge_f1": 0.702,
+    "secondes": 9.1,
     "tetes": {
      "A1": {
       "f1": 0.435,
@@ -18163,16 +18163,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 7910
+    "traits": 7912
    },
    "6": {
-    "familles_f1_macro": 0.43,
+    "familles_f1_macro": 0.431,
     "fausses_alertes": 0.162,
-    "objectif": 0.588,
+    "objectif": 0.5885,
     "phrases": 4762,
-    "rares_f1": 0.33916666666666667,
+    "rares_f1": 0.354,
     "rouge_f1": 0.746,
-    "secondes": 6.5,
+    "secondes": 6.4,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -18247,7 +18247,7 @@
       "positifs": 13
      },
      "D4": {
-      "f1": 0.222,
+      "f1": 0.4,
       "positifs": 7
      },
      "D5": {
@@ -18287,7 +18287,7 @@
       "positifs": 0
      },
      "G2": {
-      "f1": 0.681,
+      "f1": 0.652,
       "positifs": 23
      },
      "G3": {
@@ -18353,7 +18353,7 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 8042
+    "traits": 8044
    },
    "7": {
     "familles_f1_macro": 0.501,
@@ -18542,13 +18542,13 @@
     "traits": 7981
    },
    "8": {
-    "familles_f1_macro": 0.43,
+    "familles_f1_macro": 0.429,
     "fausses_alertes": 0.096,
-    "objectif": 0.563,
+    "objectif": 0.5625,
     "phrases": 4866,
     "rares_f1": 0.3787142857142857,
     "rouge_f1": 0.696,
-    "secondes": 9.6,
+    "secondes": 8.8,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -18725,16 +18725,16 @@
      "fam:H",
      "rouge"
     ],
-    "traits": 8179
+    "traits": 8180
    },
    "9": {
-    "familles_f1_macro": 0.47,
+    "familles_f1_macro": 0.473,
     "fausses_alertes": 0.098,
-    "objectif": 0.596,
+    "objectif": 0.598,
     "phrases": 4620,
     "rares_f1": 0.27021428571428574,
-    "rouge_f1": 0.722,
-    "secondes": 9.2,
+    "rouge_f1": 0.723,
+    "secondes": 8.6,
     "tetes": {
      "A1": {
       "f1": 0.64,
@@ -18777,7 +18777,7 @@
       "positifs": 2
      },
      "C1": {
-      "f1": 0.48,
+      "f1": 0.449,
       "positifs": 24
      },
      "C2": {
@@ -18805,7 +18805,7 @@
       "positifs": 7
      },
      "D3": {
-      "f1": 0.444,
+      "f1": 0.6,
       "positifs": 7
      },
      "D4": {
@@ -18926,7 +18926,7 @@
     "phrases": 1782,
     "rares_f1": 0.24792307692307694,
     "rouge_f1": 0.723,
-    "secondes": 5.2,
+    "secondes": 3.9,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -19108,7 +19108,7 @@
     "phrases": 1818,
     "rares_f1": 0.2528666666666667,
     "rouge_f1": 0.692,
-    "secondes": 5.1,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.387,
@@ -19298,7 +19298,7 @@
     "phrases": 1799,
     "rares_f1": 0.23120000000000002,
     "rouge_f1": 0.731,
-    "secondes": 5.3,
+    "secondes": 3.9,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -19488,7 +19488,7 @@
     "phrases": 1791,
     "rares_f1": 0.3418,
     "rouge_f1": 0.719,
-    "secondes": 5.3,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.438,
@@ -19678,7 +19678,7 @@
     "phrases": 1812,
     "rares_f1": 0.18333333333333335,
     "rouge_f1": 0.75,
-    "secondes": 5.2,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.308,
@@ -19868,7 +19868,7 @@
     "phrases": 1789,
     "rares_f1": 0.2822,
     "rouge_f1": 0.661,
-    "secondes": 5.2,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -20058,7 +20058,7 @@
     "phrases": 1797,
     "rares_f1": 0.21861538461538463,
     "rouge_f1": 0.699,
-    "secondes": 5.2,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -20240,7 +20240,7 @@
     "phrases": 1807,
     "rares_f1": 0.2909285714285714,
     "rouge_f1": 0.708,
-    "secondes": 5.2,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -20422,7 +20422,7 @@
     "phrases": 1794,
     "rares_f1": 0.20333333333333334,
     "rouge_f1": 0.723,
-    "secondes": 5.3,
+    "secondes": 3.7,
     "tetes": {
      "A1": {
       "f1": 0.438,
@@ -20612,7 +20612,7 @@
     "phrases": 1815,
     "rares_f1": 0.11092857142857143,
     "rouge_f1": 0.719,
-    "secondes": 5.2,
+    "secondes": 3.6,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -20798,7 +20798,7 @@
     "phrases": 1787,
     "rares_f1": 0.38092857142857145,
     "rouge_f1": 0.707,
-    "secondes": 5.2,
+    "secondes": 3.7,
     "tetes": {
      "A1": {
       "f1": 0.182,
@@ -20987,7 +20987,7 @@
     "phrases": 1785,
     "rares_f1": 0.24773333333333333,
     "rouge_f1": 0.706,
-    "secondes": 5.3,
+    "secondes": 3.7,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -21177,7 +21177,7 @@
     "phrases": 1807,
     "rares_f1": 0.26646153846153847,
     "rouge_f1": 0.705,
-    "secondes": 5.2,
+    "secondes": 3.9,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -21363,7 +21363,7 @@
     "phrases": 1796,
     "rares_f1": 0.3556,
     "rouge_f1": 0.727,
-    "secondes": 5.2,
+    "secondes": 3.7,
     "tetes": {
      "A1": {
       "f1": 0.421,
@@ -21553,7 +21553,7 @@
     "phrases": 1795,
     "rares_f1": 0.23033333333333333,
     "rouge_f1": 0.739,
-    "secondes": 5.2,
+    "secondes": 3.7,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -21739,7 +21739,7 @@
     "phrases": 1758,
     "rares_f1": 0.26892307692307693,
     "rouge_f1": 0.713,
-    "secondes": 5.2,
+    "secondes": 3.7,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -21925,7 +21925,7 @@
     "phrases": 1838,
     "rares_f1": 0.20983333333333334,
     "rouge_f1": 0.672,
-    "secondes": 5.2,
+    "secondes": 3.6,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -22107,7 +22107,7 @@
     "phrases": 1801,
     "rares_f1": 0.2946666666666667,
     "rouge_f1": 0.795,
-    "secondes": 2.6,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.457,
@@ -22297,7 +22297,7 @@
     "phrases": 1808,
     "rares_f1": 0.3990666666666667,
     "rouge_f1": 0.724,
-    "secondes": 5.2,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.261,
@@ -22487,7 +22487,7 @@
     "phrases": 1773,
     "rares_f1": 0.30706666666666665,
     "rouge_f1": 0.738,
-    "secondes": 5.3,
+    "secondes": 3.9,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -22677,7 +22677,7 @@
     "phrases": 1773,
     "rares_f1": 0.29442857142857143,
     "rouge_f1": 0.691,
-    "secondes": 5.3,
+    "secondes": 3.9,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -22863,7 +22863,7 @@
     "phrases": 1805,
     "rares_f1": 0.21283333333333335,
     "rouge_f1": 0.749,
-    "secondes": 5.2,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -23049,7 +23049,7 @@
     "phrases": 1801,
     "rares_f1": 0.32785714285714285,
     "rouge_f1": 0.736,
-    "secondes": 5.2,
+    "secondes": 3.7,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -23235,7 +23235,7 @@
     "phrases": 1851,
     "rares_f1": 0.42414285714285715,
     "rouge_f1": 0.698,
-    "secondes": 5.2,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -23417,7 +23417,7 @@
     "phrases": 1758,
     "rares_f1": 0.2422857142857143,
     "rouge_f1": 0.716,
-    "secondes": 5.3,
+    "secondes": 3.8,
     "tetes": {
      "A1": {
       "f1": 0.643,
