@@ -48,7 +48,7 @@
 
 ---
 
-### Tâche 1 : figer la v1 et extraire l'ajustement
+### Task 1 : figer la v1 et extraire l'ajustement
 
 **Files :** créer `entrainement/pretraitement_v1.py` ; modifier `entrainement/donnees.py`, `entrainement/entrainer.py`, `entrainement/inference.py` ; tests dans `tests/test_donnees.py` et `tests/test_entrainer.py`.
 
@@ -92,7 +92,7 @@ def test_tetes_choisies_sur_les_originaux(self):
 - [ ] **Étape 5 : non-régression.** Réentraîner le lot A avec C = 0,3, graine 1, élaguer à 0,01 et comparer au modèle exporté : `traits`, `tetes` et `gravites` identiques à ceux de `app/modele-donnees.js`. Ne pas écraser ce fichier. Un écart signifie que l'extraction a changé le calcul : le corriger avant de continuer.
 - [ ] **Étape 6 :** commiter « Figer le prétraitement v1 et extraire l'ajustement du modèle ».
 
-### Tâche 2 : validation croisée et décision
+### Task 2 : validation croisée et décision
 
 **Files :** créer `entrainement/validation_croisee.py`, `entrainement/decision.py`, `tests/test_validation_croisee.py` et `tests/test_decision.py`.
 
@@ -151,7 +151,7 @@ def test_decisions(self):
 - [ ] **Étape 4 :** lancer `R0` seul vers `entrainement/validation-croisee.json`, en arrière-plan. Noter la durée d'un pli. Attendu : un `rouge_f1` moyen dans l'ordre de grandeur connu (0,70 à 0,75). Loin de là, chercher l'erreur avant d'aller plus loin.
 - [ ] **Étape 5 :** commiter « Mesurer par validation croisée répétée et découpée par message ».
 
-### Tâche 3 : prétraitement v2 en Python
+### Task 3 : prétraitement v2 en Python
 
 **Files :** créer `entrainement/lexiques.json` et `entrainement/lexiques.py` ; modifier `entrainement/pretraitement.py` ; tests dans `tests/test_pretraitement.py` et `tests/test_lexiques.py`.
 
@@ -213,7 +213,7 @@ def test_lexiques_coherents(self): # classes parmi les 7 de la spec ; aucun pré
 - [ ] **Étape 4 :** toute la suite passe, sauf `test_parite_js`, attendu en échec jusqu'à la tâche 4. Regarder les effets sur la base : nombre de phrases d'entraînement et de validation touchées par chaque règle, et 10 exemples de `<prenom>`. Corriger les prénoms qui remplacent un mot courant.
 - [ ] **Étape 5 :** ne pas commiter avant la tâche 4 : les deux langages changent ensemble.
 
-### Tâche 4 : prétraitement v2 en JavaScript
+### Task 4 : prétraitement v2 en JavaScript
 
 **Files :** modifier `app/modele.js`, `app/index.html`, `app/parite.html`, `entrainement/parite.py`, `tests/test_parite_js.py` ; générer `app/lexiques.js`.
 
@@ -225,7 +225,7 @@ def test_lexiques_coherents(self): # classes parmi les 7 de la spec ; aucun pré
 - [ ] **Étape 4 :** `.venv/Scripts/python -m unittest discover -s tests`. Attendu : OK, parité complète. Régénérer `app/parite-attendu.js`.
 - [ ] **Étape 5 :** commiter « Passer le nettoyage en version 2, en Python et en JavaScript ». Le modèle exporté date encore de la v1 jusqu'à la tâche 7 : le dire dans le message.
 
-### Tâche 5 : augmentation par règles
+### Task 5 : augmentation par règles
 
 **Files :** créer `entrainement/synonymes.json` ; modifier `entrainement/augmentation.py` et `tests/test_augmentation.py` ; brancher dans `validation_croisee.donnees_du_pli`.
 
@@ -253,7 +253,7 @@ def test_volume(self):                     # 10 phrases dont 2 rares -> 10 + 2 �
 - [ ] **Étape 3 :** relire 30 variantes tirées au hasard sur l'entraînement. Retirer les synonymes qui donnent une phrase fausse.
 - [ ] **Étape 4 :** commiter « Augmenter par synonymes en protégeant les indices des critères ».
 
-### Tâche 6 : comparer et décider
+### Task 6 : comparer et décider
 
 **Files :** `entrainement/validation-croisee.json` ; rapport dans `entrainement/README.md`.
 
@@ -267,7 +267,7 @@ def test_volume(self):                     # 10 phrases dont 2 rares -> 10 + 2 �
   - les limites : étiquettes héritées bruitées (critère visé 65/84, ensemble exact 43/84), un seul annotateur, messages fictifs.
 - [ ] **Étape 5 :** si `N` est rejeté, s'arrêter et présenter le résultat au porteur. Sinon, commiter « Comparer nettoyage et augmentations par validation croisée ».
 
-### Tâche 7 : modèle final et mesure unique
+### Task 7 : modèle final et mesure unique
 
 **Files :** créer `entrainement/finaliser.py` et `tests/test_finaliser.py` ; régénérer `app/modele-donnees.js`, `app/parite-attendu.js` et `entrainement/resultats-test.json` ; mettre à jour `entrainement/README.md`, `README.md` et `donnees/v1/README.md`.
 
