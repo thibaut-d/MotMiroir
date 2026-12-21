@@ -132,7 +132,7 @@ Les essais du 21 décembre ([pilote](../../../donnees/v1/augmentation/pilote/con
 - **Annotation des phrases isolées.** Remettre la phrase modifiée dans son message poussait à la réécrire entièrement. Les phrases produites sont annotées seules, comme le modèle les voit.
 - **Paires écrites à partir de l'anodin.** Rendre anodine une phrase à problème donnait un français bancal. Le rédacteur écrit d'abord une phrase anodine avec le mot piège, puis en change quelques mots. Au moins 60 % des mots sont conservés.
 - **Second annotateur.** Un classifieur de sécurité a arrêté l'annotation par Opus lors du premier pilote. Les résultats des pilotes reposent sur Sonnet seul. Aucune paire n'est retenue sans un second avis.
-- **Critères dépendants du contexte.** E3 (réponse à côté) n'existe que par rapport à la question posée. Ses variantes sont produites mais écartées de l'entraînement. L'héritage des étiquettes est vérifié sur un échantillon des autres critères.
+- **Critères dépendants du contexte.** E3 (réponse à côté) n'existe que par rapport à la question posée. Ses variantes sont produites mais écartées de l'entraînement. Un contrôle à l'aveugle de 84 variantes a conduit à écarter aussi C4 (critère retrouvé 2 fois sur 6) et E2 (3 fois sur 6). Il reste 696 variantes pour 15 critères rares. Leurs étiquettes sont bruitées : le critère visé est retrouvé dans 65 cas sur 84, l'ensemble exact des critères dans 43.
 - **Sources des positifs** : phrases d'au moins 8 mots.
 
 ## Ce qui est laissé au réalisateur

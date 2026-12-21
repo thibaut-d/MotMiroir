@@ -311,9 +311,9 @@ RARES = {
     "F4": "l'auteur s'appuie sur l'avis de tiers ou prend des tiers à témoin",
 }
 MOTS_MIN_SOURCE = 8
-# Critères qui n'existent que par rapport au message auquel on répond : isolées,
-# leurs variantes sont souvent anodines. Elles restent dans le fichier, écartées.
-ECARTES = {"E3"}
+# Critères dont l'étiquette héritée tient mal sur une phrase isolée (contrôle du 21 décembre) :
+# leurs variantes restent dans le fichier, écartées de l'entraînement.
+ECARTES = {"C4", "E2", "E3"}
 DEJA_VERIFIES = {"B5", "C5", "E1"}
 PAR_CRITERE = 6
 LOTS = 5
