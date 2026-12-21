@@ -135,6 +135,17 @@ Les essais du 21 décembre ([pilote](../../../donnees/v1/augmentation/pilote/con
 - **Critères dépendants du contexte.** E3 (réponse à côté) n'existe que par rapport à la question posée. Ses variantes sont produites mais écartées de l'entraînement. Un contrôle à l'aveugle de 84 variantes a conduit à écarter aussi C4 (critère retrouvé 2 fois sur 6) et E2 (3 fois sur 6). Il reste 696 variantes pour 15 critères rares. Leurs étiquettes sont bruitées : le critère visé est retrouvé dans 65 cas sur 84, l'ensemble exact des critères dans 43.
 - **Sources des positifs** : phrases d'au moins 8 mots.
 
+## Paires minimales : règle du 22 décembre
+
+Fixée avant la production des paires. Le porteur a abandonné le second avis humain : un avis personnel isolé ne valide pas une étiquette définie par un guide.
+
+- Environ 200 paires, écrites à partir d'une phrase anodine et annotées à l'aveugle par Claude Sonnet avec le guide.
+- Une paire est retenue si la phrase anodine ne porte aucun critère, si l'autre porte le critère visé, si aucune des deux n'est jugée peu naturelle et si elles ne sont voisines d'aucune phrase de la base. Les étiquettes sont celles de Sonnet.
+- Les paires ne viennent d'aucun message de la base : elles entrent dans l'apprentissage de tous les plis, jamais dans l'évaluation.
+- Référence : `N+llm`, le modèle en place. Variante : `N+llm+paires`, sur les mêmes 25 plis et avec les mêmes réglages.
+- Les paires sont gardées si l'intervalle à 90 % de l'écart de fausses alertes est entièrement négatif et si l'objectif ne baisse pas de plus de 0,01 en moyenne.
+- Le test gelé n'est pas remesuré dans cette étape : il a déjà servi pour la version 2.
+
 ## Ce qui est laissé au réalisateur
 
 - Le contenu exact des lexiques, du dictionnaire de synonymes et de la liste protégée, en respectant les principes ci-dessus.

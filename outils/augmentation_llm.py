@@ -15,6 +15,11 @@ Production des positifs, puis paires écrites à partir d'une phrase anodine :
   python -m outils.augmentation_llm emplacements BASE.jsonl DOSSIER
   python -m outils.augmentation_llm verifier3 DOSSIER/emplacements.json DOSSIER/redaction.json
   python -m outils.augmentation_llm assembler3 BASE.jsonl DOSSIER
+Production des paires, en trois lots :
+  python -m outils.augmentation_llm preparer4 BASE.jsonl DOSSIER
+  python -m outils.augmentation_llm verifier3 DOSSIER/emplacements-1.json DOSSIER/redaction-1.json
+  python -m outils.augmentation_llm assembler4 BASE.jsonl DOSSIER
+  python -m outils.augmentation_llm retenir BASE.jsonl DOSSIER
 
 Aucune phrase du test gelé n'est tirée ; ses textes ne servent qu'à écarter
 les variantes trop proches, sans lire ses étiquettes.
@@ -29,7 +34,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from entrainement.pretraitement import mots, nettoyer, traits
-from outils.fusion_annotations import fusionner
+from outils.fusion_annotations import _codes, fusionner
 
 GRAINE = 2028
 PAR_PHRASE = 3
@@ -41,6 +46,7 @@ PHENOMENES = {
     "A1": "l'auteur juge la personne elle-même et non ce qu'elle a fait",
     "C1": "l'auteur reproche quelque chose à l'autre",
     "D3": "l'auteur exige au lieu de demander",
+    "D1": "l'auteur menace l'autre d'une conséquence s'il ne fait pas ce qu'il veut",
 }
 POSITIFS = ("B5", "C5", "E1")
 PIEGES = {"B3": r"toujours|jamais|encore", "A1": r"tu es|vous êtes|t'es",
@@ -365,13 +371,13 @@ def echantillon(lignes, relations):
     return messages, cle
 
 
-def emplacements():
+def emplacements(tirage=EMPLACEMENTS, premier=40001):
     registres = ("proche", "professionnel", "formel")
     sortie = []
-    for code, piege, n in EMPLACEMENTS:
+    for code, piege, n in tirage:
         for k in range(n):
             permis = {"tu es": registres[:2], "vous êtes": registres[1:]}.get(piege, registres)
-            sortie.append({"id": 40001 + len(sortie), "registre": permis[k % len(permis)], "code": code,
+            sortie.append({"id": premier + len(sortie), "registre": permis[k % len(permis)], "code": code,
                            "mot_piege": piege, "phenomene": PHENOMENES[code]})
     return sortie
 
@@ -391,6 +397,41 @@ def verifier3(places, sorties):
             motifs.append("formule du type « comme d'habitude » trop fréquente")
         rejets[p["id"]] = motifs
     return rejets
+
+
+PAIRES4 = (("B3", "toujours", 25), ("B3", "encore", 25), ("B3", "jamais", 20), ("A1", "tu es", 25),
+           ("A1", "vous êtes", 15), ("B5", "je me sens", 15), ("D3", "", 25), ("C1", "tu as", 10),
+           ("C1", "vous avez", 10), ("D1", "si", 10))
+LOTS_PAIRES = 3
+
+
+def retenir(base, cle, annotations):
+    """Paires conformes au guide des deux côtés, avec les étiquettes de l'annotateur."""
+    notes = {a["id"]: a["phrases"] for a in annotations}
+    connues = [p["texte"] for m in base for p in m["phrases"]]
+    paires = {}
+    for x in cle:
+        if len(notes[x["id"]]) != 1 or notes[x["id"]][0]["phrase"] != x["texte"]:
+            raise ValueError(f"annotation {x['id']} : texte différent")
+        paires.setdefault(x["paire"], {})[x["moitie"]] = (x, notes[x["id"]][0])
+    lignes = []
+    for numero, moities in sorted(paires.items()):
+        codes = {h: _codes(n["criteres"]) for h, (_, n) in moities.items()}
+        rejets = []
+        if codes["anodine"]:
+            rejets.append("critère dans la phrase anodine")
+        if moities["probleme"][0]["code"] not in codes["probleme"]:
+            rejets.append("critère visé absent")
+        if any("naturel" in n["commentaire"].lower() for _, n in moities.values()):
+            rejets.append("peu naturelle")
+        if any(_sim(x["texte"], t) >= VOISIN_TEST for x, _ in moities.values() for t in connues):
+            rejets.append("voisine de la base")
+        for h, (x, n) in sorted(moities.items()):
+            lignes.append({"paire": numero, "moitie": h, "code": x["code"], "mot_piege": x["mot_piege"],
+                           "registre": x["registre"], "texte": x["texte"],
+                           "consensus": {"criteres": codes[h], "atouts": _codes(n["atouts"])},
+                           "incertain": n["incertain"], "rejets": rejets})
+    return lignes
 
 
 def assembler3(places, sorties):
@@ -458,6 +499,32 @@ def main(action, base, dossier, positifs=None):
         print(len(messages), "phrases à annoter", Counter(x["code"] for x in cle))
     elif action == "emplacements":
         ecrire(d / "emplacements.json", emplacements())
+    elif action == "preparer4":
+        places = emplacements(PAIRES4, 41001)
+        for k in range(LOTS_PAIRES):
+            ecrire(d / f"emplacements-{k + 1}.json", places[k::LOTS_PAIRES])
+        print(len(places), "emplacements")
+    elif action == "assembler4":
+        lots = range(1, LOTS_PAIRES + 1)
+        messages, cle = assembler3([x for k in lots for x in charger(f"emplacements-{k}.json")],
+                                   [x for k in lots for x in charger(f"redaction-{k}.json")])
+        ecrire(d / "cle.json", cle)
+        for k in range(LOTS_PAIRES):
+            ecrire(d / f"a-annoter-{k + 1}.json", messages[k::LOTS_PAIRES])
+        print(len(messages), "phrases à annoter")
+    elif action == "retenir":
+        cle, notes = charger("cle.json"), []
+        for k in range(1, LOTS_PAIRES + 1):
+            notes += charger(f"annotations-sonnet-{k}.json")
+        # L'essai 3, produit et annoté de la même façon.
+        essai = d.parent / "pilote-3"
+        cle += json.loads((essai / "cle.json").read_text(encoding="utf-8"))
+        notes += json.loads((essai / "annotations-sonnet.json").read_text(encoding="utf-8"))
+        lignes = retenir(base, cle, notes)
+        _jsonl(d / "paires.jsonl", lignes)
+        print(len(lignes) // 2, "paires ;", sum(not l["rejets"] for l in lignes) // 2, "retenues ;",
+              Counter(m for l in lignes[::2] for m in l["rejets"]))
+        print("retenues par critère", Counter(l["code"] for l in lignes[::2] if not l["rejets"]))
     elif action == "assembler3":
         messages, cle = assembler3(charger("emplacements.json"), charger("redaction.json"))
         ecrire(d / "a-annoter.json", messages)
