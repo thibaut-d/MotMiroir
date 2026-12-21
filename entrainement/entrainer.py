@@ -78,10 +78,10 @@ def _lot(train, lot, graine):
     return sortie
 
 
-def _matrice(exs, index):
+def _matrice(exs, index, traits_de):
     lignes, colonnes = [], []
     for i, e in enumerate(exs):
-        for t in traits(e["texte"], e["registre"]):
+        for t in traits_de(e["texte"], e["registre"]):
             j = index.get(t)
             if j is not None:
                 lignes.append(i)
@@ -107,13 +107,31 @@ def entrainer(train, val, lot, graine, C, min_df):
     """Renvoie (modèle exportable, probabilités scikit-learn sur val par tête)."""
     _verifier(train, "entrainement")
     _verifier(val, "validation")
-    df = Counter(t for e in train for t in set(traits(e["texte"], e["registre"])))
+    modele, controle = ajuster(train, _lot(train, lot, graine), val, C, min_df, graine)
+    modele["version"] = f"base-v1/lot-{lot}/" + modele["version"]
+    return modele, controle
+
+
+def _frequences(donnees, traits_de):
+    """Nombre de phrases sources où chaque trait apparaît, telles quelles ou dans une
+    variante : un mot nouveau compte, une phrase recopiée ne gonfle rien."""
+    par_source = {}
+    for e in donnees:
+        par_source.setdefault((e["message"], e["index"]), set()).update(
+            traits_de(e["texte"], e["registre"]))
+    return Counter(t for ensemble in par_source.values() for t in ensemble)
+
+
+def ajuster(originaux, donnees, val, C, min_df, graine, traits_de=traits, seuil_fixe=None):
+    """Ajuste les têtes sur donnees (originaux et variantes). Le choix des têtes et
+    les gravités ne dépendent que des phrases d'origine. seuil_fixe remplace le
+    réglage des seuils sur val."""
+    df = _frequences(donnees, traits_de)
     vocab = sorted(t for t, n in df.items() if n >= min_df)
     index = {t: i for i, t in enumerate(vocab)}
-    positifs = Counter(c for e in train for c in cibles(e))
+    positifs = Counter(c for e in originaux for c in cibles(e))
     tetes_noms = sorted(n for n, k in positifs.items() if k >= MIN_POSITIFS)
-    donnees = _lot(train, lot, graine)
-    X, Xv = _matrice(donnees, index), _matrice(val, index)
+    X, Xv = _matrice(donnees, index, traits_de), _matrice(val, index, traits_de)
     cibles_lot = [cibles(e) for e in donnees]
     cibles_val = [cibles(e) for e in val]
     tetes, controle, utilises = {}, {}, set()
@@ -130,7 +148,7 @@ def entrainer(train, val, lot, graine, C, min_df):
         z = Xv @ w + b
         p = 1 / (1 + np.exp(-z))
         yv = np.array([nom in c for c in cibles_val], dtype=int)
-        tetes[nom] = {"biais": b, "poids": nonnuls, "seuil": _seuil(p, yv)}
+        tetes[nom] = {"biais": b, "poids": nonnuls, "seuil": _seuil(p, yv) if seuil_fixe is None else seuil_fixe}
         controle[nom] = [float(x) for x in p]
     # Réindexer sur les seuls traits utilisés.
     garde = sorted(utilises)
@@ -140,12 +158,12 @@ def entrainer(train, val, lot, graine, C, min_df):
     gravites = {}
     for code in tetes_noms:
         if _CODE.match(code):
-            g = [e["criteres"].get(code) or e["atouts"].get(code) for e in train
+            g = [e["criteres"].get(code) or e["atouts"].get(code) for e in originaux
                  if code in e["criteres"] or code in e["atouts"]]
             gravites[code] = int(statistics.median_low(g))
     tous_libelles = libelles()
     modele = {
-        "version": f"base-v1/lot-{lot}/C-{C}/graine-{graine}/min_df-{min_df}",
+        "version": f"C-{C}/graine-{graine}/min_df-{min_df}",
         "pretraitement": PRETRAITEMENT_VERSION,
         "traits": {vocab[j]: i for i, j in enumerate(garde)},
         "tetes": tetes,
@@ -160,14 +178,14 @@ def _f1(vp, fp, fn):
     return 2 * vp / (2 * vp + fp + fn) if vp else 0.0
 
 
-def evaluer(modele, exs):
+def evaluer(modele, exs, traits_de=traits):
     """Mesures phrase par phrase sur un jeu déjà étiqueté."""
     compte = Counter()
     par_tete = Counter()
     familles = set("ABCDEFGH")
     alertes = sans_pb = teinte_ok = 0
     for e in exs:
-        r = analyser(modele, e["texte"], e["registre"])
+        r = analyser(modele, e["texte"], e["registre"], traits_de)
         or_ = cibles(e)
         pred_rouge = r["teinte"] != "aucune"
         compte["rouge", pred_rouge, "rouge" in or_] += 1

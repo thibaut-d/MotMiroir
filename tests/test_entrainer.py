@@ -24,7 +24,7 @@ def _synthetiques(split, n, graine):
         else:
             texte, crit = f"Bonjour {nom}, merci pour ton message de lundi.", {}
         sortie.append({"texte": texte, "registre": "proche", "split": split,
-                       "message": i, "cible": "net" if crit else "sans problème",
+                       "message": i, "index": 0, "cible": "net" if crit else "sans problème",
                        "criteres": crit, "atouts": {}})
     return sortie
 
@@ -79,6 +79,33 @@ class Entrainer(unittest.TestCase):
             entrainer(fuite, self.val, lot="A", graine=1, C=1.0, min_df=2)
         with self.assertRaises(ValueError):
             entrainer(self.train, _synthetiques("test", 4, 3), lot="A", graine=1, C=1.0, min_df=2)
+
+    def test_vocabulaire_compte_les_sources(self):
+        """Un mot de deux variantes d'une même source ne compte qu'une fois."""
+        from entrainement.entrainer import ajuster
+        a, b = self.train[0], self.train[1]
+        ajouts = [{**a, "texte": "zut un"}, {**a, "texte": "zut deux"},
+                  {**a, "texte": "flute un"}, {**b, "texte": "flute deux"}]
+        modele, _ = ajuster(self.train, self.train + ajouts, self.val, C=1.0, min_df=2,
+                            graine=1, seuil_fixe=0.5)
+        self.assertNotIn("m:zut", modele["traits"])
+        self.assertIn("m:flute", modele["traits"])
+        self.assertEqual({t["seuil"] for t in modele["tetes"].values()}, {0.5})
+
+    def test_tetes_choisies_sur_les_originaux(self):
+        from entrainement.entrainer import ajuster
+        train = [{**e, "criteres": {**e["criteres"], "C5": 1}} if i < 4 else e
+                 for i, e in enumerate(self.train)]
+        donnees = train + [{**train[i % 4], "augmente": True} for i in range(12)]
+        modele, _ = ajuster(train, donnees, self.val, C=1.0, min_df=2, graine=1)
+        self.assertNotIn("C5", modele["tetes"])
+
+    def test_pretraitement_au_choix(self):
+        from entrainement.entrainer import ajuster, evaluer
+        fixes = lambda texte, registre: ["m:nul"] if "nul" in texte else ["m:autre"]
+        modele, _ = ajuster(self.train, self.train, self.val, C=1.0, min_df=2, graine=1, traits_de=fixes)
+        self.assertLessEqual(set(modele["traits"]), {"m:nul", "m:autre"})
+        self.assertGreater(evaluer(modele, self.val, traits_de=fixes)["tetes"]["A2"]["f1"], 0.9)
 
     def test_evaluer(self):
         from entrainement.entrainer import entrainer, evaluer

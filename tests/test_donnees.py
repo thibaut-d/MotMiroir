@@ -3,7 +3,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from entrainement.donnees import cibles, exemples
+from entrainement.donnees import cibles, exemples, variantes_llm
+
+RACINE = Path(__file__).resolve().parent.parent
 
 
 def _message(id_, split, phrases, cible="net"):
@@ -24,9 +26,20 @@ class Donnees(unittest.TestCase):
             ex = exemples(chemin)
         self.assertEqual(len(ex), 2)
         self.assertEqual(ex[0]["message"], 1)
+        self.assertEqual([e["index"] for e in ex], [0, 1])
         self.assertEqual(ex[0]["split"], "entrainement")
         self.assertEqual(cibles(ex[0]), {"rouge", "fam:A", "fam:B", "A2", "B3"})
         self.assertEqual(cibles(ex[1]), {"fam:G", "G2", "P4"})
+
+    def test_variantes_llm_sans_ecartees(self):
+        v = variantes_llm(RACINE / "donnees/v1/augmentation/positifs/positifs.jsonl")
+        toutes = [x for liste in v.values() for x in liste]
+        self.assertEqual(len(toutes), 696)
+        self.assertFalse({"C4", "E2", "E3"} & {c for x in toutes for c in x["criteres"]})
+        self.assertTrue(all((x["message"], x["index"]) == cle for cle, l in v.items() for x in l))
+        self.assertTrue(all(x["augmente"] and "split" not in x for x in toutes))
+        self.assertEqual({k for k in toutes[0]},
+                         {"texte", "registre", "message", "index", "cible", "criteres", "atouts", "augmente"})
 
 
 if __name__ == "__main__":

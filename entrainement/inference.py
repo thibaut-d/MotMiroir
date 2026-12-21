@@ -65,10 +65,10 @@ def _inverse(modele):
     return entree[1]
 
 
-def probabilites(modele, texte, registre):
+def probabilites(modele, texte, registre, traits_de=traits):
     """z = biais + somme des poids des traits actifs, pris par indice croissant."""
     index = modele["traits"]
-    actifs = sorted({index[t] for t in traits(texte, registre) if t in index})
+    actifs = sorted({index[t] for t in traits_de(texte, registre) if t in index})
     z = {nom: tete["biais"] for nom, tete in modele["tetes"].items()}
     inverse = _inverse(modele)
     for i in actifs:
@@ -77,15 +77,15 @@ def probabilites(modele, texte, registre):
     return {nom: _sigmoide(v) for nom, v in z.items()}
 
 
-def analyser(modele, texte, registre):
+def analyser(modele, texte, registre, traits_de=traits):
     """Critères, familles, score et teinte d'une phrase."""
     if not _LETTRE_OU_CHIFFRE.search(texte):
         return {"criteres": {}, "atouts": {}, "familles": [], "score": 0.0,
                 "teinte": "aucune", "rouge": 0.0}
-    p = probabilites(modele, texte, registre)
+    p = probabilites(modele, texte, registre, traits_de)
     retenu = {n for n, v in p.items() if v >= modele["tetes"][n]["seuil"]}
     signale = "rouge" in retenu or any(_CRITERE.match(c) and c[0] in "ABCDEF" for c in retenu)
-    if signale and any(x in TRAITS_H1 for x in traits(texte, registre)):
+    if signale and any(x in TRAITS_H1 for x in traits_de(texte, registre)):
         retenu.update(("H1", "fam:H"))
     gravites = {"H1": 2, **modele["gravites"]}
     criteres = {c: gravites[c] for c in sorted(retenu) if _CRITERE.match(c)}

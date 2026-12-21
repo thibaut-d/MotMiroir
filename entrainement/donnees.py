@@ -11,13 +11,28 @@ def exemples(chemin):
         if not ligne.strip():
             continue
         m = json.loads(ligne)
-        for p in m["phrases"]:
+        for i, p in enumerate(m["phrases"]):
             sortie.append({
                 "texte": p["texte"], "registre": m["registre"], "split": m["split"],
-                "message": m["id"], "cible": m.get("cible", ""),
+                "message": m["id"], "index": i, "cible": m.get("cible", ""),
                 "criteres": dict(p["consensus"]["criteres"]),
                 "atouts": dict(p["consensus"]["atouts"]),
             })
+    return sortie
+
+
+def variantes_llm(chemin):
+    """{(message, index): variantes} ; les variantes rejetées ou écartées sont ignorées."""
+    sortie = {}
+    for ligne in Path(chemin).read_text(encoding="utf-8").splitlines():
+        v = json.loads(ligne)
+        if v["rejets"] or v["ecartee_pour"]:
+            continue
+        sortie.setdefault((v["message"], v["index"]), []).append({
+            "texte": v["texte"], "registre": v["registre"], "message": v["message"],
+            "index": v["index"], "cible": "", "criteres": dict(v["consensus"]["criteres"]),
+            "atouts": dict(v["consensus"]["atouts"]), "augmente": True,
+        })
     return sortie
 
 
