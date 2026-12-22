@@ -107,7 +107,7 @@ L'objectif est la moyenne du F1 rouge et du F1 macro des familles. Les critères
 
 Sur les 25 plis, rien ne bouge : objectif −0,0002, fausses alertes inchangées.
 
-- **La règle retire bien 18 citations sur 20.** Dans 7 des 9 cas qui restent, c'est le reste de la phrase qui est coloré, par exemple « j'ai peur sans savoir quoi faire ». C'est une fausse alerte ordinaire du modèle.
+- **La règle retire bien 18 citations sur 20.** Dans 8 des 9 cas qui restent, c'est le reste de la phrase qui est coloré, par exemple « j'ai peur sans savoir quoi faire ». C'est une fausse alerte ordinaire du modèle.
 - **Le discours indirect n'est pas traité** : « il dit que je suis nul » reste coloré dans 12 cas sur 20 (les deux lots).
 - **Une citation coupée en plusieurs phrases** n'est pas reconnue non plus.
 - Les lots sont petits et écrits par un LLM : 9 sur 20 est une indication, pas une mesure précise.
