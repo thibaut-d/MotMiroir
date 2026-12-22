@@ -18,6 +18,8 @@ docker network inspect hyphagraph-edge --format '{{.Name}}'
 docker volume ls --format '{{.Name}}' | grep socket-smtp
 ```
 
+Fait le 22 décembre 2026 : 5,3 Go de mémoire disponibles sur 7,7, 92 Go de disque libres, réseau `hyphagraph-edge` présent, volume `seedwy-contact_socket-smtp`, socket lisible par le groupe 65534 (celui du conteneur). Les visiteurs arrivent directement à Caddy, en IPv4 et en IPv6 (réseau `hyphagraph-edge_entree`).
+
 - Le conteneur est limité à 256 Mo de mémoire. S'arrêter s'il reste moins de 512 Mo disponibles.
 - Le dernier nom trouvé est la valeur de `VOLUME_SOCKET_SMTP`, à écrire dans `deploy/.env` (ignoré par Git).
 - Le relais de courrier n'accepte que l'expéditeur et le destinataire de Seedwy : reprendre exactement les mêmes.
@@ -36,7 +38,7 @@ docker compose -f deploy/compose.yml up -d --build
 docker compose -f deploy/compose.yml logs --tail 20     # aucune « Variable manquante »
 ```
 
-Copier `dist/` dans `/srv/motmiroir/site/releases/<horodatage>/`, puis faire pointer `/srv/motmiroir/site/current` dessus par un lien relatif. Le Caddy d'entrée doit voir `/srv/motmiroir` en lecture seule : si ce dossier n'est pas monté dans son conteneur, il faut l'ajouter à sa configuration et le recréer, ce qui coupe brièvement tous les sites.
+Copier `dist/` dans `/srv/seedwy/motmiroir/site/releases/<horodatage>/`, puis faire pointer `/srv/seedwy/motmiroir/site/current` dessus par un lien relatif. Le Caddy d'entrée voit déjà `/srv/seedwy` en lecture seule (`corrosion.seedwy.com` y est servi de la même façon) : il suffit de le recharger, sans recréer son conteneur ni couper les autres sites.
 
 ```sh
 cp deploy/motmiroir.caddy /srv/caddy-sites/
