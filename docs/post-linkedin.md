@@ -1,5 +1,7 @@
 # Brouillon du post LinkedIn
 
+Statut au 22 décembre 2026 : texte accepté, publication reportée à une période plus propice, choisie par le porteur.
+
 À compléter avant publication : le coût réel d'un avis, et vérifier sur les vrais appels que le LLM corrige bien ce que le petit modèle rate. Le lien ne marche qu'après la mise en ligne.
 
 ---
