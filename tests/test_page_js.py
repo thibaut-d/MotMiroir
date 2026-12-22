@@ -1,0 +1,28 @@
+import json
+import re
+import unittest
+from pathlib import Path
+
+from tests.navigateur import EDGE, verifier_index
+
+RACINE = Path(__file__).resolve().parent.parent
+
+
+def exemples():
+    js = (RACINE / "app" / "exemples.js").read_text(encoding="utf-8")
+    return json.loads(js[js.index("= [") + 2:js.rindex(";")])
+
+
+class Exemples(unittest.TestCase):
+    def test_absents_des_donnees(self):
+        base = "".join(p.read_text(encoding="utf-8") for m in ("*.json", "*.jsonl")
+                       for p in (RACINE / "donnees").rglob(m))
+        for e in exemples():
+            for phrase in re.split(r"(?<=[.?!]) ", e["texte"])[1:]:
+                self.assertNotIn(phrase, base)
+
+
+@unittest.skipUnless(EDGE, "Edge absent")
+class PageJS(unittest.TestCase):
+    def test_page(self):
+        verifier_index(self, "page-essais.js")

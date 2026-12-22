@@ -93,8 +93,13 @@
 
     return {
       choisir(i) { choisie = i; peindre(); },
-      ecrire(texte) { clearTimeout(minuterie); zone.value = texte; choisie = -1; relire(true); },
-      reinitialiser() { cache = new Map(); relire(true); }, // registre changé : tout est à relire
+      // Tout est à relire : registre changé, ou nouveau texte si `texte` est donné.
+      reinitialiser(texte) {
+        clearTimeout(minuterie);
+        if (texte !== undefined) { zone.value = texte; choisie = -1; }
+        cache = new Map();
+        relire(true);
+      },
     };
   }
 

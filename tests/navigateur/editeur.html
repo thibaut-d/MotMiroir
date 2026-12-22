@@ -73,7 +73,7 @@ const couleurs = () => Array.from(calque.querySelectorAll(".phrase")).map((x) =>
   editeur.choisir(0);
   egal(couleurs()[0], "phrase t-moyen choisie", "phrase mise en avant");
 
-  editeur.ecrire("Tu es nul. D'accord.");
+  editeur.reinitialiser("Tu es nul. D'accord.");
   egal([zone.value, etat.phrases.every((p) => p.analyse)], ["Tu es nul. D'accord.", true], "texte posé par un exemple");
 
   const long = Array.from({ length: 500 }, (_, i) => "Tu es toujours en retard au bureau " + i + ".").join(" ").slice(0, 20000);

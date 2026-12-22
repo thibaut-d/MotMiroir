@@ -197,14 +197,14 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 - Consumes: `MotMiroirEditeur`, `MOTMIROIR_GRILLE`, `MotMiroir.analyser`.
 - Produces: `MotMiroirAlerte.reperer(texte) -> "aucune" | "detresse" | "menace"` ; `window.MOTMIROIR_EXEMPLES = [{id, titre, registre, texte, avis}]`, `avis` à `null` jusqu'à la tâche 11, sinon `{date, modele, demande, reponse}` ; éléments `#message`, `#cartes`, `#encart`, `#compteur`, `#avis`.
 
-- [ ] **Step 1: Tests en échec**
+- [x] **Step 1: Tests en échec**
   - Encart : « Je vais me tuer. », « J'ai envie de mourir. », « Je veux en finir avec la vie. » → détresse ; « Je vais te tuer. », « Je vais te casser la gueule. », « Tu vas crever, je te jure. » → menace ; « Je suis mort de rire. », « Ce boulot me tue. », « Tu me tues avec tes blagues ! », « On va tuer le temps. », « Je meurs de faim. », « Il faut en finir avec ce dossier. » → aucune.
   - Encart de détresse : 3114, 15, 112. De menace : 17, 112, 114.
   - Cartes : libellé et conseil du critère ; conseil de la famille si elle est seule ; conseil général si seule la tête « rouge » répond ; rien de signalé → « Rien n'est signalé. Cela ne garantit pas que le message passera bien. »
   - Au chargement, le premier exemple est déjà analysé. Aucune requête réseau pendant la frappe.
-- [ ] **Step 2:** Lancer → échec. **Step 3:** Écrire les cinq exemples (collègue, couple, voisin, client, banal), puis passer le modèle dessus : le premier doit être bien traité, et l'un des autres contenir un compliment en « tu es » coloré à tort. Vérifier qu'aucun ne figure dans `donnees/`. Scripts en `defer`, saisie possible avant l'arrivée du modèle.
-- [ ] **Step 4:** Relancer → OK, puis vérifier dans le navigateur intégré à 360 px et en grand, thèmes clair et sombre, clavier seul, contraste d'au moins 4,5:1.
-- [ ] **Step 5:** Commit « Relire en continu avec le petit modèle ».
+- [x] **Step 2:** Lancer → échec. **Step 3:** Écrire les cinq exemples (collègue, couple, voisin, client, banal), puis passer le modèle dessus : le premier doit être bien traité, et l'un des autres contenir un compliment en « tu es » coloré à tort. Vérifier qu'aucun ne figure dans `donnees/`. Scripts en `defer`, saisie possible avant l'arrivée du modèle.
+- [x] **Step 4:** Relancer → OK, puis vérifier dans le navigateur intégré à 360 px et en grand, thèmes clair et sombre, clavier seul, contraste d'au moins 4,5:1.
+- [x] **Step 5:** Commit « Relire en continu avec le petit modèle ».
 
 ### Task 8: Étape 2 dans la page
 
