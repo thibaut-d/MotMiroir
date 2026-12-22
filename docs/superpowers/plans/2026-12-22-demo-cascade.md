@@ -259,5 +259,5 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 - [x] **Step 4:** Revérifier 3114, 15, 17, 112 et 114 sur service-public.gouv.fr. Suite complète → OK ; `python -m outils.preparer_site` → `dist/` prêt.
 - [x] **Step 5:** Commit « Enregistrer les avis des exemples ».
 - [x] **Avant la mise en ligne :** page et service adaptés à OpenAI seul, consigne à copier toujours proposée (décision du porteur).
-- [x] **Installation, le 22 décembre 2026 :** page, service et Caddy en place sur https://motmiroir.seedwy.com ; IPv4 et IPv6 comptées à part, en-tête falsifié ignoré, contact accepté par le relais. Restent : la clé OpenAI, saisie par le porteur (`deploy/saisir-cle.sh`), un avis réel en ligne, et l'essai sur téléphone, dont un iPhone.
+- [x] **Installation, le 22 décembre 2026 :** page, service et Caddy en place sur https://motmiroir.seedwy.com ; IPv4 et IPv6 comptées à part, en-tête falsifié ignoré, contact accepté par le relais. Clé OpenAI en place et premier avis réel en ligne réussi le même jour (0,83 centime, compté). Reste : l'essai sur téléphone, dont un iPhone.
 - [ ] **Step 6:** Avec l'accord explicite du porteur : inventaire du serveur, installation (DNS déjà prêt grâce au wildcard du porteur), puis essai réel depuis un téléphone (exemple, avis, contact).
