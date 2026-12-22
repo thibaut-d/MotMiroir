@@ -1,0 +1,28 @@
+{
+ "reference": {
+  "blessante": [
+   73,
+   87
+  ],
+  "anodine": [
+   33,
+   98
+  ]
+ },
+ "variante": {
+  "blessante": [
+   79,
+   87
+  ],
+  "anodine": [
+   16,
+   98
+  ]
+ },
+ "taille_gzip": 1096101,
+ "conditions": {
+  "rappel": true,
+  "anodines": false,
+  "taille": true
+ }
+}

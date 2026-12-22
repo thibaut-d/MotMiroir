@@ -52,3 +52,19 @@ Cette règle diffère de celle des phrases courtes, car le défaut visé d'abord
 ## Limites
 
 Le contrôle vient du même corpus que l'apprentissage : il mesure le style de ce corpus, traduit de l'anglais. Les conditions 3 et 4 protègent les messages ordinaires.
+
+## Résultat
+
+**Vérification.** Les statuts tiennent : 186 phrases à problème sur 210 et 29 anodines sur 30 confirmées. Aucune ancienne étiquette n'atteint 60 % (de 7 % pour `reproach` à 47 % pour `unsolicited`) : elles sont toutes masquées. Les phrases à problème n'instruisent donc que la tête rouge.
+
+| Condition | Référence | Variante | Exigé | |
+|---|---|---|---|---|
+| 1. Problèmes repérés | 73 sur 87 (84 %) | 79 sur 87 (91 %) | au moins 75 %, perte de 2 points au plus | oui |
+| 2. Anodines colorées | 33 sur 98 (34 %) | 16 sur 98 (16,3 %) | 15 % au plus, 10 points de moins | **non** |
+| 3. Objectif, 25 plis | | +0,014 (+0,001 à +0,026) | au moins −0,01 | oui |
+| 4. Fausses alertes, 25 plis | | −3,1 points (−5,3 à −0,8) | au plus +1 point | oui |
+| 5. Taille compressée | | 1,10 Mo | 1,5 Mo au plus | oui |
+
+**Selon la règle, la variante n'est pas adoptée.** Elle manque la condition 2 de deux phrases, alors que toutes les comparaisons avec la référence lui sont favorables. Une adoption serait une exception décidée par le porteur, à signaler comme telle.
+
+**Après coup, à titre descriptif.** Sur les 117 phrases courtes de contrôle, étrangères à ce corpus : 52 blessantes repérées sur 60 (43 pour la référence) et 11 anodines colorées sur 57 (13). Cette lecture n'était pas prévue par la règle et ne la remplace pas.
