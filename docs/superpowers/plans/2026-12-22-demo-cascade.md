@@ -231,9 +231,9 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 
 **Files:** Modify `app/index.html`, `app/style.css` ; Create `app/contact.html`, `app/mesures.js` (`window.MOTMIROIR_MESURES = {cout_moyen: null, date: null, appels: 0}`) ; Test `tests/test_textes.py`
 
-- [ ] **Step 1: Tests en échec** : les nombres 73 %, 8 %, 86 %, 20 %, 72 %, 23 %, 851 Ko et 0,15 ms sont sur la page et égaux à ceux des rapports ; Anthropic et OpenAI sont nommés à côté du bouton ; aucune adresse e-mail dans `app/` ni `serveur/` ; lien LinkedIn présent sur la page ; le formulaire a les champs `sujet`, `message`, `email`, `site`, et pas de script.
-- [ ] **Step 2:** Lancer → échec. **Step 3:** Écrire les sept points de « Comment ça marche », le schéma de la cascade en SVG, et la page Contact. Dire que les exemples sont choisis et que les données viennent de LLM. Pas de lien vers le code tant que le dépôt est privé.
-- [ ] **Step 4:** Relancer → OK, relire à 360 px. **Step 5:** Commit « Expliquer la démarche et ajouter le contact ».
+- [x] **Step 1: Tests en échec** : les nombres 73 %, 8 %, 86 %, 20 %, 72 %, 23 %, 851 Ko et 0,15 ms sont sur la page et égaux à ceux des rapports ; Anthropic et OpenAI sont nommés à côté du bouton ; aucune adresse e-mail dans `app/` ni `serveur/` ; lien LinkedIn présent sur la page ; le formulaire a les champs `sujet`, `message`, `email`, `site`, et pas de script.
+- [x] **Step 2:** Lancer → échec. **Step 3:** Écrire les sept points de « Comment ça marche », le schéma de la cascade en SVG, et la page Contact. Dire que les exemples sont choisis et que les données viennent de LLM. Pas de lien vers le code tant que le dépôt est privé.
+- [x] **Step 4:** Relancer → OK, relire à 360 px. **Step 5:** Commit « Expliquer la démarche et ajouter le contact ».
 
 ### Task 10: Conteneur, Caddy et contrôle avant mise en ligne
 
