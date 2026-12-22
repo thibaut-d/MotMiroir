@@ -27,7 +27,7 @@ Ce document remplace, pour la démo, les parties du [cahier des charges](../../c
 - Comparer les scores des deux modèles, ou proclamer un gagnant.
 - Réécrire le message de l'auteur.
 - Comptes, historique, votes, base collaborative, indicateurs de message (I1 à I4), version anglaise.
-- Réentraîner ou régler le modèle léger.
+- Réentraîner le modèle léger dans ce chantier. Les phrases courtes font l'objet d'un [chantier préalable](2026-12-22-phrases-courtes-design.md), accepté par le porteur.
 
 ## Anti-objectifs
 
@@ -119,6 +119,25 @@ Sur la même page, sous l'outil. En termes compréhensibles par un ingénieur qu
 6. pourquoi on ne note pas Claude avec ces données : ses modèles ont écrit les étiquettes ;
 7. confidentialité, coûts, code source.
 
+### Détresse et menace grave
+
+Décidé par le porteur : une règle locale simple, hors modèle, et la même consigne au LLM.
+
+- **Règle locale** : une courte liste de tournures explicites, sans appel réseau, dans deux cas : l'auteur dit vouloir mourir ou se faire du mal ; l'auteur menace quelqu'un de mort ou de violence physique.
+- **Affichage** : un encart sobre au-dessus des conseils, sans couleur d'alarme, sans blocage et sans jugement. Premier cas : le 3114, gratuit, jour et nuit, et le 15 ou le 112 en cas de danger immédiat. Second cas : le 17 ou le 112 si quelqu'un est en danger ; le 114 pour les personnes sourdes ou malentendantes.
+- **LLM** : un champ `alerte` dans la réponse (aucune, détresse, menace) déclenche le même encart. Les numéros sont écrits dans la page, jamais par le LLM.
+- Les tournures figurées (« je suis mort de rire », « ce boulot me tue ») ne doivent rien déclencher : elles font partie des tests.
+- La page dit que ce repérage est incomplet et ne remplace pas une aide. Rien n'est envoyé ni compté quand l'encart s'affiche.
+- Numéros à revérifier sur service-public.gouv.fr juste avant la mise en ligne.
+
+## Qui signe et comment écrire
+
+- **Aucune adresse e-mail affichée.** Une page « Contact » avec un formulaire, sur le principe de celui de Seedwy : sujet facultatif, message, adresse de réponse facultative, champ leurre, limite par adresse IP et globale, fonctionnement sans JavaScript, aucun message conservé ni journalisé.
+- Mêmes adresses d'expédition et de réception que Seedwy, avec le préfixe « MotMiroir · » dans le sujet. Elles restent dans la configuration du serveur, jamais dans ce dépôt ni dans la page.
+- Le texte analysé n'est jamais joint au formulaire.
+- Le nom et le lien LinkedIn sont ceux du CV public de Seedwy *(choix de Claude)*, avec un lien vers seedwy.com.
+- Le formulaire sert aussi aux questions sur les données personnelles.
+
 ## Exemples
 
 Cinq messages courts, un par situation : collègue, couple, voisin, client, et un message banal sans problème. Ils sont choisis pour être parlants, et la page le dit *(choix de Claude)*. Le premier est une réussite du petit modèle. Au moins un montre une erreur que le LLM corrige, et c'est dit. Ils sont écrits pour la démo : aucun ne vient du test gelé ni des phrases de contrôle. Les réponses enregistrées viennent d'appels réels, faits avec le même code que la production, sans choisir la meilleure de plusieurs réponses.
@@ -144,22 +163,33 @@ Cinq messages courts, un par situation : collègue, couple, voisin, client, et u
 
 ## Architecture
 
-Un seul projet Cloudflare Workers sert les fichiers statiques et le relais. Offre gratuite.
+**Hébergement, à approuver par le porteur.** La première version prévoyait Cloudflare Workers. Le formulaire de Seedwy montre que le porteur a déjà un serveur, avec Caddy, Docker et un relais de courrier qui fonctionne. Proposition : y installer la démo, par exemple sur `motmiroir.seedwy.com`.
+
+| | Serveur existant *(proposé)* | Cloudflare Workers |
+|---|---|---|
+| Compte à créer | aucun | un |
+| Formulaire de contact | relais de courrier déjà en place, sur le même serveur | appel au service de Seedwy, à modifier |
+| Langage du relais | Python, comme le reste du dépôt | TypeScript |
+| Afflux de visiteurs | porté par le serveur, partagé avec les autres sites | absorbé par Cloudflare |
+| Entretien | par le porteur | presque aucun |
 
 ```
 Navigateur  textarea colorée → découpage → modèle léger → cartes et conseils
                  │ (clic seulement)
-Worker      POST /api/avis → contrôle de l'entrée → compteur (Durable Object)
+Caddy       fichiers statiques, HTTPS, taille des requêtes bornée
+Service     POST /api/avis → contrôle de l'entrée → compteur (SQLite)
                  → Anthropic, sinon OpenAI → contrôle de la réponse → JSON
-            GET /api/etat  → avis restants, budget disponible ou non
+            GET  /api/etat → avis restants, budget disponible ou non
+            POST /contact/envoyer → socket du relais de courrier existant
 ```
 
 - **Page** : JavaScript sans framework ni étape de construction, comme `app/` aujourd'hui. Le modèle est chargé en différé ; la saisie marche avant qu'il soit prêt. Pas de Web Worker : une phrase prend 0,15 ms *(choix de Claude)*.
 - **Consigne partagée** : une seule source pour la consigne, la grille condensée et le schéma de réponse, utilisée par le relais, le prompt à copier et l'enregistrement des exemples. La grille est tirée de la taxonomie.
 - **Relais** : les bibliothèques officielles d'Anthropic et d'OpenAI, avec réponse structurée selon le schéma. Effort de réflexion bas, longueur de réponse plafonnée. Le message est présenté comme un texte à lire : ce qu'il contient n'est jamais une instruction.
-- **Compteur** : un Durable Object unique, pour que réservation et quota soient atomiques.
+- **Service** : un seul conteneur Python, sans port publié, sur le réseau de Caddy, avec les mêmes protections que celui de Seedwy. Il a son propre code et ne modifie pas le service de Seedwy.
+- **Compteur** : une base SQLite dans un volume ; réservation et quota tiennent dans une seule transaction. L'adresse IP est fournie par Caddy, jamais lue dans un en-tête du visiteur.
 - Toute réponse de LLM, y compris collée, est contrôlée contre le schéma et affichée comme du texte brut.
-- Clés : secrets Cloudflare, saisis par le porteur. Un mode simulé, sans clé, sert aux tests et au développement.
+- Clés : fichier d'environnement sur le serveur, saisi par le porteur, hors du dépôt. Un mode simulé, sans clé, sert aux tests et au développement.
 
 ## Vérification
 
@@ -167,11 +197,13 @@ Worker      POST /api/avis → contrôle de l'entrée → compteur (Durable Obje
 - Page : fin de phrase, pause, phrase en cours non colorée, curseur conservé, collage d'un long texte, téléphone de 360 px, clavier et lecteur d'écran, thème sombre.
 - Relais, avec fournisseurs simulés : quota par IP, budget sous 50 appels simultanés, passage de Sonnet à Sol, panne des deux, réponse invalide, entrée trop longue, changement de mois, aucune trace du texte dans les journaux.
 - Message qui tente de détourner la consigne : la réponse reste dans le schéma.
+- Encart d'aide : tournures explicites, tournures figurées, réponse du LLM avec `alerte`.
+- Contact : envoi simulé, champ leurre, limite, sujet sur plusieurs lignes, adresse absente de la page et du dépôt.
 - Vrais appels : 10 messages d'essai pour mesurer le coût moyen et la durée, puis l'enregistrement des exemples. Moins de 1 $ au total.
 
 ## Mise en ligne
 
-Le porteur crée le compte Cloudflare, saisit les clés, règle les plafonds chez les fournisseurs et donne son accord avant la mise en ligne. L'adresse gratuite `*.workers.dev` suffit pour commencer.
+Le porteur ajoute le sous-domaine, saisit les clés, règle les plafonds chez les fournisseurs et donne son accord avant la mise en ligne. L'état et la capacité du serveur n'ont pas été vérifiés : c'est la première étape de la mise en ligne.
 
 Le dépôt GitHub est privé aujourd'hui. Pour un portfolio, le lien vers le code suppose de le rendre public, avec une licence : **décision du porteur, hors de cette réalisation**. Sans cela, la page ne propose pas de lien vers le code.
 
