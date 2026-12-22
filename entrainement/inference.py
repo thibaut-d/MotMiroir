@@ -77,13 +77,22 @@ def probabilites(modele, texte, registre, traits_de=traits):
     return {nom: _sigmoide(v) for nom, v in z.items()}
 
 
-def analyser(modele, texte, registre, traits_de=traits):
-    """Critères, familles, score et teinte d'une phrase."""
+def _colore(nom):
+    """Critère ou famille de A à F ou H : ceux qui colorent la phrase en rouge."""
+    famille = nom[4:] if nom.startswith("fam:") else nom[0] if _CRITERE.match(nom) else ""
+    return famille != "" and famille in "ABCDEFH"
+
+
+def analyser(modele, texte, registre, traits_de=traits, confirmation=True):
+    """Critères, familles, score et teinte d'une phrase. Avec confirmation, rien n'est
+    coloré si la tête rouge dit non ; la famille G et les atouts n'en dépendent pas."""
     if not _LETTRE_OU_CHIFFRE.search(texte):
         return {"criteres": {}, "atouts": {}, "familles": [], "score": 0.0,
                 "teinte": "aucune", "rouge": 0.0}
     p = probabilites(modele, texte, registre, traits_de)
     retenu = {n for n, v in p.items() if v >= modele["tetes"][n]["seuil"]}
+    if confirmation and "rouge" not in retenu:
+        retenu = {n for n in retenu if not _colore(n)}
     signale = "rouge" in retenu or any(_CRITERE.match(c) and c[0] in "ABCDEF" for c in retenu)
     if signale and any(x in TRAITS_H1 for x in traits_de(texte, registre)):
         retenu.update(("H1", "fam:H"))

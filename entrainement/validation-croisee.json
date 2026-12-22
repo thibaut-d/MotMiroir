@@ -26,6 +26,16 @@
      0.0005,
      -0.0052,
      0.0061
+    ],
+    "rouge_precision": [
+     -0.0005,
+     -0.0078,
+     0.0069
+    ],
+    "rouge_rappel": [
+     0.002,
+     -0.0055,
+     0.0094
     ]
    },
    "N+llm - N": {
@@ -53,6 +63,53 @@
      0.0028,
      -0.0093,
      0.0148
+    ],
+    "rouge_precision": [
+     -0.0062,
+     -0.0209,
+     0.0085
+    ],
+    "rouge_rappel": [
+     0.0156,
+     -0.0012,
+     0.0323
+    ]
+   },
+   "N+llm+confirmation - N+llm": {
+    "familles_f1_macro": [
+     -0.0049,
+     -0.0216,
+     0.0119
+    ],
+    "fausses_alertes": [
+     -0.0546,
+     -0.0706,
+     -0.0386
+    ],
+    "objectif": [
+     -0.004,
+     -0.0178,
+     0.0098
+    ],
+    "rares_f1": [
+     -0.0101,
+     -0.0371,
+     0.0168
+    ],
+    "rouge_f1": [
+     -0.003,
+     -0.0157,
+     0.0096
+    ],
+    "rouge_precision": [
+     0.0478,
+     0.0314,
+     0.0641
+    ],
+    "rouge_rappel": [
+     -0.0668,
+     -0.0819,
+     -0.0518
     ]
    },
    "N+llm+paires - N+llm": {
@@ -80,6 +137,16 @@
      0.003,
      -0.0072,
      0.0133
+    ],
+    "rouge_precision": [
+     0.0032,
+     -0.01,
+     0.0164
+    ],
+    "rouge_rappel": [
+     0.003,
+     -0.0121,
+     0.0182
     ]
    },
    "N+regles - N": {
@@ -106,6 +173,16 @@
     "rouge_f1": [
      0.0019,
      -0.0117,
+     0.0154
+    ],
+    "rouge_precision": [
+     0.0058,
+     -0.0091,
+     0.0208
+    ],
+    "rouge_rappel": [
+     -0.0035,
+     -0.0224,
      0.0154
     ]
    },
@@ -134,12 +211,23 @@
      0.0031,
      -0.0118,
      0.018
+    ],
+    "rouge_precision": [
+     -0.0053,
+     -0.0202,
+     0.0096
+    ],
+    "rouge_rappel": [
+     0.0149,
+     -0.0081,
+     0.0379
     ]
    }
   },
   "gardes": {
    "N": true,
    "N+llm": true,
+   "N+llm+confirmation": true,
    "N+llm+paires": false,
    "N+regles": false
   },
@@ -154,7 +242,9 @@
     "phrases": 1782,
     "rares_f1": 0.24792307692307694,
     "rouge_f1": 0.725,
-    "secondes": 4.0,
+    "rouge_precision": 0.654,
+    "rouge_rappel": 0.812,
+    "secondes": 8.1,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -336,7 +426,9 @@
     "phrases": 1818,
     "rares_f1": 0.2514,
     "rouge_f1": 0.692,
-    "secondes": 3.9,
+    "rouge_precision": 0.662,
+    "rouge_rappel": 0.725,
+    "secondes": 8.4,
     "tetes": {
      "A1": {
       "f1": 0.387,
@@ -526,7 +618,9 @@
     "phrases": 1799,
     "rares_f1": 0.23120000000000002,
     "rouge_f1": 0.737,
-    "secondes": 4.3,
+    "rouge_precision": 0.703,
+    "rouge_rappel": 0.774,
+    "secondes": 8.2,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -716,7 +810,9 @@
     "phrases": 1791,
     "rares_f1": 0.28946666666666665,
     "rouge_f1": 0.719,
-    "secondes": 4.2,
+    "rouge_precision": 0.688,
+    "rouge_rappel": 0.754,
+    "secondes": 8.0,
     "tetes": {
      "A1": {
       "f1": 0.438,
@@ -906,7 +1002,9 @@
     "phrases": 1812,
     "rares_f1": 0.18333333333333335,
     "rouge_f1": 0.759,
-    "secondes": 4.2,
+    "rouge_precision": 0.712,
+    "rouge_rappel": 0.813,
+    "secondes": 8.1,
     "tetes": {
      "A1": {
       "f1": 0.308,
@@ -1096,7 +1194,9 @@
     "phrases": 1789,
     "rares_f1": 0.3174,
     "rouge_f1": 0.663,
-    "secondes": 4.2,
+    "rouge_precision": 0.592,
+    "rouge_rappel": 0.753,
+    "secondes": 8.1,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -1286,7 +1386,9 @@
     "phrases": 1797,
     "rares_f1": 0.21976923076923077,
     "rouge_f1": 0.7,
-    "secondes": 4.3,
+    "rouge_precision": 0.625,
+    "rouge_rappel": 0.795,
+    "secondes": 8.0,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -1468,7 +1570,9 @@
     "phrases": 1807,
     "rares_f1": 0.2807142857142857,
     "rouge_f1": 0.7,
-    "secondes": 4.5,
+    "rouge_precision": 0.659,
+    "rouge_rappel": 0.747,
+    "secondes": 8.8,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -1650,7 +1754,9 @@
     "phrases": 1794,
     "rares_f1": 0.20333333333333334,
     "rouge_f1": 0.723,
-    "secondes": 4.5,
+    "rouge_precision": 0.689,
+    "rouge_rappel": 0.759,
+    "secondes": 8.7,
     "tetes": {
      "A1": {
       "f1": 0.438,
@@ -1840,7 +1946,9 @@
     "phrases": 1815,
     "rares_f1": 0.107,
     "rouge_f1": 0.728,
-    "secondes": 4.5,
+    "rouge_precision": 0.653,
+    "rouge_rappel": 0.822,
+    "secondes": 8.8,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -2026,7 +2134,9 @@
     "phrases": 1787,
     "rares_f1": 0.29414285714285715,
     "rouge_f1": 0.701,
-    "secondes": 4.5,
+    "rouge_precision": 0.643,
+    "rouge_rappel": 0.77,
+    "secondes": 8.7,
     "tetes": {
      "A1": {
       "f1": 0.182,
@@ -2215,7 +2325,9 @@
     "phrases": 1785,
     "rares_f1": 0.24773333333333333,
     "rouge_f1": 0.718,
-    "secondes": 4.5,
+    "rouge_precision": 0.663,
+    "rouge_rappel": 0.784,
+    "secondes": 8.6,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -2405,7 +2517,9 @@
     "phrases": 1807,
     "rares_f1": 0.28292307692307694,
     "rouge_f1": 0.705,
-    "secondes": 4.0,
+    "rouge_precision": 0.62,
+    "rouge_rappel": 0.816,
+    "secondes": 8.1,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -2591,7 +2705,9 @@
     "phrases": 1796,
     "rares_f1": 0.3556,
     "rouge_f1": 0.718,
-    "secondes": 4.4,
+    "rouge_precision": 0.622,
+    "rouge_rappel": 0.848,
+    "secondes": 8.6,
     "tetes": {
      "A1": {
       "f1": 0.421,
@@ -2781,7 +2897,9 @@
     "phrases": 1795,
     "rares_f1": 0.23153333333333334,
     "rouge_f1": 0.735,
-    "secondes": 4.5,
+    "rouge_precision": 0.686,
+    "rouge_rappel": 0.791,
+    "secondes": 8.8,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -2967,7 +3085,9 @@
     "phrases": 1758,
     "rares_f1": 0.25053846153846154,
     "rouge_f1": 0.72,
-    "secondes": 4.5,
+    "rouge_precision": 0.665,
+    "rouge_rappel": 0.786,
+    "secondes": 8.7,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -3153,7 +3273,9 @@
     "phrases": 1838,
     "rares_f1": 0.23758333333333334,
     "rouge_f1": 0.669,
-    "secondes": 3.2,
+    "rouge_precision": 0.616,
+    "rouge_rappel": 0.733,
+    "secondes": 6.0,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -3335,7 +3457,9 @@
     "phrases": 1801,
     "rares_f1": 0.2946666666666667,
     "rouge_f1": 0.796,
-    "secondes": 3.4,
+    "rouge_precision": 0.772,
+    "rouge_rappel": 0.822,
+    "secondes": 6.4,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -3525,7 +3649,9 @@
     "phrases": 1808,
     "rares_f1": 0.3946,
     "rouge_f1": 0.728,
-    "secondes": 4.0,
+    "rouge_precision": 0.678,
+    "rouge_rappel": 0.787,
+    "secondes": 8.3,
     "tetes": {
      "A1": {
       "f1": 0.261,
@@ -3715,7 +3841,9 @@
     "phrases": 1773,
     "rares_f1": 0.2404,
     "rouge_f1": 0.737,
-    "secondes": 4.0,
+    "rouge_precision": 0.699,
+    "rouge_rappel": 0.778,
+    "secondes": 8.3,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -3905,7 +4033,9 @@
     "phrases": 1773,
     "rares_f1": 0.29442857142857143,
     "rouge_f1": 0.695,
-    "secondes": 4.0,
+    "rouge_precision": 0.626,
+    "rouge_rappel": 0.78,
+    "secondes": 8.3,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -4091,7 +4221,9 @@
     "phrases": 1805,
     "rares_f1": 0.21283333333333335,
     "rouge_f1": 0.755,
-    "secondes": 3.9,
+    "rouge_precision": 0.723,
+    "rouge_rappel": 0.789,
+    "secondes": 8.3,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -4277,7 +4409,9 @@
     "phrases": 1801,
     "rares_f1": 0.32785714285714285,
     "rouge_f1": 0.737,
-    "secondes": 4.3,
+    "rouge_precision": 0.665,
+    "rouge_rappel": 0.828,
+    "secondes": 8.5,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -4463,7 +4597,9 @@
     "phrases": 1851,
     "rares_f1": 0.3527142857142857,
     "rouge_f1": 0.689,
-    "secondes": 4.2,
+    "rouge_precision": 0.646,
+    "rouge_rappel": 0.738,
+    "secondes": 8.3,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -4645,7 +4781,9 @@
     "phrases": 1758,
     "rares_f1": 0.2422857142857143,
     "rouge_f1": 0.704,
-    "secondes": 4.3,
+    "rouge_precision": 0.639,
+    "rouge_rappel": 0.784,
+    "secondes": 8.3,
     "tetes": {
      "A1": {
       "f1": 0.643,
@@ -4837,7 +4975,9 @@
     "phrases": 2328,
     "rares_f1": 0.28092307692307694,
     "rouge_f1": 0.716,
-    "secondes": 5.5,
+    "rouge_precision": 0.636,
+    "rouge_rappel": 0.818,
+    "secondes": 11.1,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -5023,7 +5163,9 @@
     "phrases": 2367,
     "rares_f1": 0.3234,
     "rouge_f1": 0.709,
-    "secondes": 5.4,
+    "rouge_precision": 0.665,
+    "rouge_rappel": 0.758,
+    "secondes": 11.2,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -5213,7 +5355,9 @@
     "phrases": 2363,
     "rares_f1": 0.301,
     "rouge_f1": 0.722,
-    "secondes": 6.6,
+    "rouge_precision": 0.672,
+    "rouge_rappel": 0.78,
+    "secondes": 13.6,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -5403,7 +5547,9 @@
     "phrases": 2298,
     "rares_f1": 0.4222666666666667,
     "rouge_f1": 0.715,
-    "secondes": 6.4,
+    "rouge_precision": 0.675,
+    "rouge_rappel": 0.76,
+    "secondes": 13.4,
     "tetes": {
      "A1": {
       "f1": 0.552,
@@ -5593,7 +5739,9 @@
     "phrases": 2400,
     "rares_f1": 0.32126666666666664,
     "rouge_f1": 0.767,
-    "secondes": 5.8,
+    "rouge_precision": 0.693,
+    "rouge_rappel": 0.858,
+    "secondes": 12.6,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -5783,7 +5931,9 @@
     "phrases": 2347,
     "rares_f1": 0.3575333333333333,
     "rouge_f1": 0.661,
-    "secondes": 5.6,
+    "rouge_precision": 0.581,
+    "rouge_rappel": 0.766,
+    "secondes": 12.3,
     "tetes": {
      "A1": {
       "f1": 0.375,
@@ -5973,7 +6123,9 @@
     "phrases": 2364,
     "rares_f1": 0.3477692307692308,
     "rouge_f1": 0.705,
-    "secondes": 5.9,
+    "rouge_precision": 0.621,
+    "rouge_rappel": 0.815,
+    "secondes": 12.9,
     "tetes": {
      "A1": {
       "f1": 0.261,
@@ -6159,7 +6311,9 @@
     "phrases": 2356,
     "rares_f1": 0.3098571428571429,
     "rouge_f1": 0.705,
-    "secondes": 5.6,
+    "rouge_precision": 0.644,
+    "rouge_rappel": 0.778,
+    "secondes": 12.5,
     "tetes": {
      "A1": {
       "f1": 0.421,
@@ -6341,7 +6495,9 @@
     "phrases": 2370,
     "rares_f1": 0.3028,
     "rouge_f1": 0.722,
-    "secondes": 5.7,
+    "rouge_precision": 0.684,
+    "rouge_rappel": 0.765,
+    "secondes": 12.5,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -6531,7 +6687,9 @@
     "phrases": 2418,
     "rares_f1": 0.4308571428571429,
     "rouge_f1": 0.744,
-    "secondes": 5.6,
+    "rouge_precision": 0.661,
+    "rouge_rappel": 0.852,
+    "secondes": 12.4,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -6721,7 +6879,9 @@
     "phrases": 2324,
     "rares_f1": 0.34750000000000003,
     "rouge_f1": 0.697,
-    "secondes": 5.5,
+    "rouge_precision": 0.621,
+    "rouge_rappel": 0.796,
+    "secondes": 12.2,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -6910,7 +7070,9 @@
     "phrases": 2304,
     "rares_f1": 0.28953333333333336,
     "rouge_f1": 0.7,
-    "secondes": 5.5,
+    "rouge_precision": 0.641,
+    "rouge_rappel": 0.772,
+    "secondes": 12.4,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -7100,7 +7262,9 @@
     "phrases": 2383,
     "rares_f1": 0.43438461538461537,
     "rouge_f1": 0.724,
-    "secondes": 5.5,
+    "rouge_precision": 0.637,
+    "rouge_rappel": 0.838,
+    "secondes": 11.1,
     "tetes": {
      "A1": {
       "f1": 0.455,
@@ -7290,7 +7454,9 @@
     "phrases": 2375,
     "rares_f1": 0.3761333333333333,
     "rouge_f1": 0.698,
-    "secondes": 5.5,
+    "rouge_precision": 0.608,
+    "rouge_rappel": 0.819,
+    "secondes": 12.7,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -7480,7 +7646,9 @@
     "phrases": 2344,
     "rares_f1": 0.3092666666666667,
     "rouge_f1": 0.752,
-    "secondes": 5.9,
+    "rouge_precision": 0.691,
+    "rouge_rappel": 0.824,
+    "secondes": 12.4,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -7666,7 +7834,9 @@
     "phrases": 2316,
     "rares_f1": 0.3303076923076923,
     "rouge_f1": 0.713,
-    "secondes": 5.3,
+    "rouge_precision": 0.649,
+    "rouge_rappel": 0.791,
+    "secondes": 11.5,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -7852,7 +8022,9 @@
     "phrases": 2408,
     "rares_f1": 0.28225,
     "rouge_f1": 0.667,
-    "secondes": 6.5,
+    "rouge_precision": 0.584,
+    "rouge_rappel": 0.776,
+    "secondes": 10.4,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -8034,7 +8206,9 @@
     "phrases": 2329,
     "rares_f1": 0.43706666666666666,
     "rouge_f1": 0.782,
-    "secondes": 6.6,
+    "rouge_precision": 0.751,
+    "rouge_rappel": 0.816,
+    "secondes": 11.1,
     "tetes": {
      "A1": {
       "f1": 0.303,
@@ -8224,7 +8398,9 @@
     "phrases": 2375,
     "rares_f1": 0.4528,
     "rouge_f1": 0.737,
-    "secondes": 5.3,
+    "rouge_precision": 0.674,
+    "rouge_rappel": 0.813,
+    "secondes": 10.9,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -8414,7 +8590,9 @@
     "phrases": 2319,
     "rares_f1": 0.34873333333333334,
     "rouge_f1": 0.761,
-    "secondes": 5.4,
+    "rouge_precision": 0.712,
+    "rouge_rappel": 0.816,
+    "secondes": 11.4,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -8604,7 +8782,9 @@
     "phrases": 2316,
     "rares_f1": 0.47321428571428575,
     "rouge_f1": 0.717,
-    "secondes": 5.7,
+    "rouge_precision": 0.646,
+    "rouge_rappel": 0.805,
+    "secondes": 11.6,
     "tetes": {
      "A1": {
       "f1": 0.273,
@@ -8794,7 +8974,9 @@
     "phrases": 2381,
     "rares_f1": 0.3641666666666667,
     "rouge_f1": 0.749,
-    "secondes": 5.8,
+    "rouge_precision": 0.718,
+    "rouge_rappel": 0.784,
+    "secondes": 11.6,
     "tetes": {
      "A1": {
       "f1": 0.516,
@@ -8984,7 +9166,9 @@
     "phrases": 2332,
     "rares_f1": 0.38407142857142856,
     "rouge_f1": 0.736,
-    "secondes": 6.5,
+    "rouge_precision": 0.655,
+    "rouge_rappel": 0.841,
+    "secondes": 13.8,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -9170,7 +9354,9 @@
     "phrases": 2433,
     "rares_f1": 0.3695,
     "rouge_f1": 0.709,
-    "secondes": 6.5,
+    "rouge_precision": 0.671,
+    "rouge_rappel": 0.752,
+    "secondes": 13.8,
     "tetes": {
      "A1": {
       "f1": 0.308,
@@ -9356,7 +9542,9 @@
     "phrases": 2310,
     "rares_f1": 0.25342857142857145,
     "rouge_f1": 0.714,
-    "secondes": 6.5,
+    "rouge_precision": 0.655,
+    "rouge_rappel": 0.784,
+    "secondes": 13.6,
     "tetes": {
      "A1": {
       "f1": 0.64,
@@ -9540,6 +9728,4759 @@
     "traits": 7064
    }
   },
+  "N+llm+confirmation": {
+   "0": {
+    "familles_f1_macro": 0.457,
+    "fausses_alertes": 0.036,
+    "objectif": 0.592,
+    "phrases": 2328,
+    "rares_f1": 0.2834615384615385,
+    "rouge_f1": 0.727,
+    "rouge_precision": 0.703,
+    "rouge_rappel": 0.753,
+    "secondes": 12.7,
+    "tetes": {
+     "A1": {
+      "f1": 0.348,
+      "positifs": 13
+     },
+     "A2": {
+      "f1": 0.4,
+      "positifs": 2
+     },
+     "A3": {
+      "f1": 0.333,
+      "positifs": 7
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "A5": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.343,
+      "positifs": 18
+     },
+     "B2": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "B3": {
+      "f1": 0.465,
+      "positifs": 24
+     },
+     "B4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "B5": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "C1": {
+      "f1": 0.286,
+      "positifs": 16
+     },
+     "C2": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "C3": {
+      "f1": 0.25,
+      "positifs": 3
+     },
+     "C4": {
+      "f1": 0.667,
+      "positifs": 6
+     },
+     "D1": {
+      "f1": 0.421,
+      "positifs": 12
+     },
+     "D2": {
+      "f1": 0.6,
+      "positifs": 7
+     },
+     "D3": {
+      "f1": 0.308,
+      "positifs": 11
+     },
+     "D4": {
+      "f1": 0.182,
+      "positifs": 6
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "E1": {
+      "f1": 0.4,
+      "positifs": 3
+     },
+     "E2": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "E3": {
+      "f1": 1.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.333,
+      "positifs": 6
+     },
+     "F2": {
+      "f1": 0.222,
+      "positifs": 5
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "F4": {
+      "f1": 0.333,
+      "positifs": 8
+     },
+     "G1": {
+      "f1": 0.375,
+      "positifs": 5
+     },
+     "G2": {
+      "f1": 0.582,
+      "positifs": 29
+     },
+     "G3": {
+      "f1": 0.333,
+      "positifs": 7
+     },
+     "H1": {
+      "f1": 0.545,
+      "positifs": 5
+     },
+     "H2": {
+      "f1": 0.4,
+      "positifs": 7
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7090
+   },
+   "1": {
+    "familles_f1_macro": 0.382,
+    "fausses_alertes": 0.055,
+    "objectif": 0.533,
+    "phrases": 2367,
+    "rares_f1": 0.3028666666666667,
+    "rouge_f1": 0.684,
+    "rouge_precision": 0.694,
+    "rouge_rappel": 0.674,
+    "secondes": 12.6,
+    "tetes": {
+     "A1": {
+      "f1": 0.467,
+      "positifs": 19
+     },
+     "A2": {
+      "f1": 0.222,
+      "positifs": 5
+     },
+     "A3": {
+      "f1": 0.1,
+      "positifs": 6
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "A5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "B1": {
+      "f1": 0.389,
+      "positifs": 20
+     },
+     "B2": {
+      "f1": 0.167,
+      "positifs": 10
+     },
+     "B3": {
+      "f1": 0.409,
+      "positifs": 22
+     },
+     "B4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "B5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.4,
+      "positifs": 23
+     },
+     "C2": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "C3": {
+      "f1": 0.182,
+      "positifs": 8
+     },
+     "C4": {
+      "f1": 0.364,
+      "positifs": 9
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "D1": {
+      "f1": 0.261,
+      "positifs": 17
+     },
+     "D2": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "D3": {
+      "f1": 0.462,
+      "positifs": 9
+     },
+     "D4": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "E1": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 7
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 9
+     },
+     "F2": {
+      "f1": 0.286,
+      "positifs": 5
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "F4": {
+      "f1": 0.5,
+      "positifs": 7
+     },
+     "G1": {
+      "f1": 0.333,
+      "positifs": 7
+     },
+     "G2": {
+      "f1": 0.621,
+      "positifs": 12
+     },
+     "G3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "H1": {
+      "f1": 0.286,
+      "positifs": 4
+     },
+     "H2": {
+      "f1": 0.667,
+      "positifs": 1
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7146
+   },
+   "10": {
+    "familles_f1_macro": 0.398,
+    "fausses_alertes": 0.113,
+    "objectif": 0.5475,
+    "phrases": 2363,
+    "rares_f1": 0.277,
+    "rouge_f1": 0.697,
+    "rouge_precision": 0.703,
+    "rouge_rappel": 0.69,
+    "secondes": 10.2,
+    "tetes": {
+     "A1": {
+      "f1": 0.381,
+      "positifs": 14
+     },
+     "A2": {
+      "f1": 0.4,
+      "positifs": 5
+     },
+     "A3": {
+      "f1": 0.154,
+      "positifs": 11
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 10
+     },
+     "A5": {
+      "f1": 0.667,
+      "positifs": 4
+     },
+     "B1": {
+      "f1": 0.231,
+      "positifs": 13
+     },
+     "B2": {
+      "f1": 0.333,
+      "positifs": 8
+     },
+     "B3": {
+      "f1": 0.478,
+      "positifs": 27
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 7
+     },
+     "B5": {
+      "f1": 0.571,
+      "positifs": 4
+     },
+     "C1": {
+      "f1": 0.45,
+      "positifs": 19
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "C4": {
+      "f1": 0.0,
+      "positifs": 10
+     },
+     "C5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "D1": {
+      "f1": 0.414,
+      "positifs": 18
+     },
+     "D2": {
+      "f1": 0.286,
+      "positifs": 5
+     },
+     "D3": {
+      "f1": 0.625,
+      "positifs": 9
+     },
+     "D4": {
+      "f1": 0.25,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.154,
+      "positifs": 10
+     },
+     "F2": {
+      "f1": 0.267,
+      "positifs": 10
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "F4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "G1": {
+      "f1": 0.2,
+      "positifs": 3
+     },
+     "G2": {
+      "f1": 0.645,
+      "positifs": 19
+     },
+     "G3": {
+      "f1": 0.222,
+      "positifs": 5
+     },
+     "H1": {
+      "f1": 0.333,
+      "positifs": 5
+     },
+     "H2": {
+      "f1": 0.4,
+      "positifs": 1
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7133
+   },
+   "11": {
+    "familles_f1_macro": 0.446,
+    "fausses_alertes": 0.057,
+    "objectif": 0.586,
+    "phrases": 2298,
+    "rares_f1": 0.4396,
+    "rouge_f1": 0.726,
+    "rouge_precision": 0.733,
+    "rouge_rappel": 0.72,
+    "secondes": 9.9,
+    "tetes": {
+     "A1": {
+      "f1": 0.571,
+      "positifs": 16
+     },
+     "A2": {
+      "f1": 0.364,
+      "positifs": 4
+     },
+     "A3": {
+      "f1": 0.286,
+      "positifs": 9
+     },
+     "A4": {
+      "f1": 0.25,
+      "positifs": 6
+     },
+     "A5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.417,
+      "positifs": 15
+     },
+     "B2": {
+      "f1": 0.25,
+      "positifs": 4
+     },
+     "B3": {
+      "f1": 0.596,
+      "positifs": 23
+     },
+     "B4": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "B5": {
+      "f1": 0.857,
+      "positifs": 3
+     },
+     "C1": {
+      "f1": 0.458,
+      "positifs": 26
+     },
+     "C2": {
+      "f1": 0.8,
+      "positifs": 5
+     },
+     "C3": {
+      "f1": 0.462,
+      "positifs": 6
+     },
+     "C4": {
+      "f1": 0.6,
+      "positifs": 7
+     },
+     "C5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.6,
+      "positifs": 12
+     },
+     "D2": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "D3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "D4": {
+      "f1": 0.25,
+      "positifs": 5
+     },
+     "D5": {
+      "f1": 0.444,
+      "positifs": 6
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "E3": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 22
+     },
+     "F2": {
+      "f1": 0.286,
+      "positifs": 5
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "F4": {
+      "f1": 0.25,
+      "positifs": 10
+     },
+     "G1": {
+      "f1": 0.286,
+      "positifs": 10
+     },
+     "G2": {
+      "f1": 0.714,
+      "positifs": 22
+     },
+     "G3": {
+      "f1": 0.182,
+      "positifs": 8
+     },
+     "H1": {
+      "f1": 0.714,
+      "positifs": 8
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 6
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 6987
+   },
+   "12": {
+    "familles_f1_macro": 0.468,
+    "fausses_alertes": 0.07,
+    "objectif": 0.6185,
+    "phrases": 2400,
+    "rares_f1": 0.2820666666666667,
+    "rouge_f1": 0.769,
+    "rouge_precision": 0.745,
+    "rouge_rappel": 0.794,
+    "secondes": 10.0,
+    "tetes": {
+     "A1": {
+      "f1": 0.348,
+      "positifs": 14
+     },
+     "A2": {
+      "f1": 0.667,
+      "positifs": 3
+     },
+     "A3": {
+      "f1": 0.4,
+      "positifs": 6
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "A5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "B1": {
+      "f1": 0.556,
+      "positifs": 20
+     },
+     "B2": {
+      "f1": 0.154,
+      "positifs": 10
+     },
+     "B3": {
+      "f1": 0.621,
+      "positifs": 33
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "B5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "C1": {
+      "f1": 0.542,
+      "positifs": 25
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 3
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "C5": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.522,
+      "positifs": 13
+     },
+     "D2": {
+      "f1": 0.4,
+      "positifs": 6
+     },
+     "D3": {
+      "f1": 0.4,
+      "positifs": 10
+     },
+     "D4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "E1": {
+      "f1": 0.667,
+      "positifs": 6
+     },
+     "E2": {
+      "f1": 0.333,
+      "positifs": 5
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F2": {
+      "f1": 0.286,
+      "positifs": 5
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F4": {
+      "f1": 0.5,
+      "positifs": 6
+     },
+     "G1": {
+      "f1": 0.286,
+      "positifs": 2
+     },
+     "G2": {
+      "f1": 0.667,
+      "positifs": 13
+     },
+     "G3": {
+      "f1": 0.25,
+      "positifs": 4
+     },
+     "H1": {
+      "f1": 0.444,
+      "positifs": 4
+     },
+     "H2": {
+      "f1": 0.333,
+      "positifs": 5
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7257
+   },
+   "13": {
+    "familles_f1_macro": 0.472,
+    "fausses_alertes": 0.09,
+    "objectif": 0.5715,
+    "phrases": 2347,
+    "rares_f1": 0.38253333333333334,
+    "rouge_f1": 0.671,
+    "rouge_precision": 0.627,
+    "rouge_rappel": 0.721,
+    "secondes": 10.2,
+    "tetes": {
+     "A1": {
+      "f1": 0.4,
+      "positifs": 8
+     },
+     "A2": {
+      "f1": 0.571,
+      "positifs": 5
+     },
+     "A3": {
+      "f1": 0.0,
+      "positifs": 8
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "A5": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "B1": {
+      "f1": 0.258,
+      "positifs": 19
+     },
+     "B2": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "B3": {
+      "f1": 0.578,
+      "positifs": 20
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "B5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.293,
+      "positifs": 22
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 3
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "C4": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "C5": {
+      "f1": 0.4,
+      "positifs": 3
+     },
+     "D1": {
+      "f1": 0.583,
+      "positifs": 11
+     },
+     "D2": {
+      "f1": 0.364,
+      "positifs": 7
+     },
+     "D3": {
+      "f1": 0.571,
+      "positifs": 9
+     },
+     "D4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "E1": {
+      "f1": 0.667,
+      "positifs": 5
+     },
+     "E2": {
+      "f1": 0.333,
+      "positifs": 5
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 9
+     },
+     "F2": {
+      "f1": 0.154,
+      "positifs": 10
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F4": {
+      "f1": 0.533,
+      "positifs": 8
+     },
+     "G1": {
+      "f1": 0.333,
+      "positifs": 6
+     },
+     "G2": {
+      "f1": 0.767,
+      "positifs": 34
+     },
+     "G3": {
+      "f1": 0.316,
+      "positifs": 6
+     },
+     "H1": {
+      "f1": 1.0,
+      "positifs": 3
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 3
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7133
+   },
+   "14": {
+    "familles_f1_macro": 0.405,
+    "fausses_alertes": 0.112,
+    "objectif": 0.5585,
+    "phrases": 2364,
+    "rares_f1": 0.32284615384615384,
+    "rouge_f1": 0.712,
+    "rouge_precision": 0.669,
+    "rouge_rappel": 0.762,
+    "secondes": 10.0,
+    "tetes": {
+     "A1": {
+      "f1": 0.273,
+      "positifs": 13
+     },
+     "A2": {
+      "f1": 0.182,
+      "positifs": 5
+     },
+     "A3": {
+      "f1": 0.333,
+      "positifs": 3
+     },
+     "A4": {
+      "f1": 0.375,
+      "positifs": 12
+     },
+     "A5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "B1": {
+      "f1": 0.333,
+      "positifs": 17
+     },
+     "B2": {
+      "f1": 0.533,
+      "positifs": 11
+     },
+     "B3": {
+      "f1": 0.564,
+      "positifs": 22
+     },
+     "B4": {
+      "f1": 0.4,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.35,
+      "positifs": 21
+     },
+     "C2": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "C3": {
+      "f1": 0.5,
+      "positifs": 1
+     },
+     "C4": {
+      "f1": 0.8,
+      "positifs": 2
+     },
+     "C5": {
+      "f1": 1.0,
+      "positifs": 2
+     },
+     "D1": {
+      "f1": 0.419,
+      "positifs": 27
+     },
+     "D2": {
+      "f1": 0.462,
+      "positifs": 10
+     },
+     "D3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "D4": {
+      "f1": 0.154,
+      "positifs": 10
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "E2": {
+      "f1": 0.571,
+      "positifs": 4
+     },
+     "F1": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "F4": {
+      "f1": 0.25,
+      "positifs": 3
+     },
+     "G1": {
+      "f1": 0.267,
+      "positifs": 4
+     },
+     "G2": {
+      "f1": 0.5,
+      "positifs": 16
+     },
+     "G3": {
+      "f1": 0.143,
+      "positifs": 9
+     },
+     "H1": {
+      "f1": 0.444,
+      "positifs": 7
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 5
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7156
+   },
+   "15": {
+    "familles_f1_macro": 0.342,
+    "fausses_alertes": 0.09,
+    "objectif": 0.5125000000000001,
+    "phrases": 2356,
+    "rares_f1": 0.27364285714285713,
+    "rouge_f1": 0.683,
+    "rouge_precision": 0.677,
+    "rouge_rappel": 0.69,
+    "secondes": 13.7,
+    "tetes": {
+     "A1": {
+      "f1": 0.471,
+      "positifs": 6
+     },
+     "A2": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "A3": {
+      "f1": 0.143,
+      "positifs": 10
+     },
+     "A4": {
+      "f1": 0.111,
+      "positifs": 14
+     },
+     "B1": {
+      "f1": 0.207,
+      "positifs": 17
+     },
+     "B2": {
+      "f1": 0.25,
+      "positifs": 4
+     },
+     "B3": {
+      "f1": 0.612,
+      "positifs": 28
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 8
+     },
+     "B5": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "C1": {
+      "f1": 0.414,
+      "positifs": 32
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "C3": {
+      "f1": 0.2,
+      "positifs": 5
+     },
+     "C5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.375,
+      "positifs": 11
+     },
+     "D2": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "D3": {
+      "f1": 0.5,
+      "positifs": 7
+     },
+     "D4": {
+      "f1": 0.222,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F1": {
+      "f1": 0.25,
+      "positifs": 7
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "F4": {
+      "f1": 0.267,
+      "positifs": 9
+     },
+     "G1": {
+      "f1": 0.308,
+      "positifs": 4
+     },
+     "G2": {
+      "f1": 0.733,
+      "positifs": 28
+     },
+     "G3": {
+      "f1": 0.2,
+      "positifs": 13
+     },
+     "H1": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 3
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7105
+   },
+   "16": {
+    "familles_f1_macro": 0.435,
+    "fausses_alertes": 0.104,
+    "objectif": 0.575,
+    "phrases": 2370,
+    "rares_f1": 0.2614,
+    "rouge_f1": 0.715,
+    "rouge_precision": 0.725,
+    "rouge_rappel": 0.706,
+    "secondes": 12.2,
+    "tetes": {
+     "A1": {
+      "f1": 0.452,
+      "positifs": 19
+     },
+     "A2": {
+      "f1": 0.2,
+      "positifs": 4
+     },
+     "A3": {
+      "f1": 0.308,
+      "positifs": 11
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "A5": {
+      "f1": 0.5,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.439,
+      "positifs": 25
+     },
+     "B2": {
+      "f1": 0.333,
+      "positifs": 9
+     },
+     "B3": {
+      "f1": 0.656,
+      "positifs": 32
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "B5": {
+      "f1": 1.0,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.4,
+      "positifs": 29
+     },
+     "C2": {
+      "f1": 0.333,
+      "positifs": 3
+     },
+     "C3": {
+      "f1": 0.286,
+      "positifs": 4
+     },
+     "C4": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.485,
+      "positifs": 23
+     },
+     "D2": {
+      "f1": 0.308,
+      "positifs": 11
+     },
+     "D3": {
+      "f1": 0.2,
+      "positifs": 9
+     },
+     "D4": {
+      "f1": 0.2,
+      "positifs": 8
+     },
+     "D5": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 7
+     },
+     "E3": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "F1": {
+      "f1": 0.267,
+      "positifs": 11
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F4": {
+      "f1": 0.308,
+      "positifs": 6
+     },
+     "G1": {
+      "f1": 0.308,
+      "positifs": 7
+     },
+     "G2": {
+      "f1": 0.828,
+      "positifs": 14
+     },
+     "G3": {
+      "f1": 0.2,
+      "positifs": 2
+     },
+     "H1": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "H2": {
+      "f1": 0.286,
+      "positifs": 5
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7205
+   },
+   "17": {
+    "familles_f1_macro": 0.433,
+    "fausses_alertes": 0.065,
+    "objectif": 0.5945,
+    "phrases": 2418,
+    "rares_f1": 0.429,
+    "rouge_f1": 0.756,
+    "rouge_precision": 0.723,
+    "rouge_rappel": 0.793,
+    "secondes": 12.9,
+    "tetes": {
+     "A1": {
+      "f1": 0.522,
+      "positifs": 12
+     },
+     "A2": {
+      "f1": 0.333,
+      "positifs": 4
+     },
+     "A3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "A4": {
+      "f1": 0.167,
+      "positifs": 9
+     },
+     "A5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.462,
+      "positifs": 17
+     },
+     "B2": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "B3": {
+      "f1": 0.55,
+      "positifs": 22
+     },
+     "B4": {
+      "f1": 0.4,
+      "positifs": 1
+     },
+     "B5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "C1": {
+      "f1": 0.5,
+      "positifs": 18
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "C4": {
+      "f1": 0.286,
+      "positifs": 11
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.438,
+      "positifs": 16
+     },
+     "D2": {
+      "f1": 0.667,
+      "positifs": 4
+     },
+     "D3": {
+      "f1": 0.5,
+      "positifs": 6
+     },
+     "D4": {
+      "f1": 0.25,
+      "positifs": 5
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "E1": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E3": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.2,
+      "positifs": 6
+     },
+     "F2": {
+      "f1": 0.182,
+      "positifs": 10
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F4": {
+      "f1": 0.667,
+      "positifs": 4
+     },
+     "G1": {
+      "f1": 0.222,
+      "positifs": 2
+     },
+     "G2": {
+      "f1": 0.545,
+      "positifs": 11
+     },
+     "G3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "H1": {
+      "f1": 0.8,
+      "positifs": 5
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 4
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7304
+   },
+   "18": {
+    "familles_f1_macro": 0.466,
+    "fausses_alertes": 0.107,
+    "objectif": 0.5845,
+    "phrases": 2324,
+    "rares_f1": 0.39442857142857146,
+    "rouge_f1": 0.703,
+    "rouge_precision": 0.677,
+    "rouge_rappel": 0.73,
+    "secondes": 12.3,
+    "tetes": {
+     "A1": {
+      "f1": 0.19,
+      "positifs": 13
+     },
+     "A2": {
+      "f1": 0.333,
+      "positifs": 7
+     },
+     "A3": {
+      "f1": 0.545,
+      "positifs": 4
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "A5": {
+      "f1": 1.0,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.4,
+      "positifs": 13
+     },
+     "B2": {
+      "f1": 0.5,
+      "positifs": 9
+     },
+     "B3": {
+      "f1": 0.476,
+      "positifs": 23
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "B5": {
+      "f1": 0.75,
+      "positifs": 4
+     },
+     "C1": {
+      "f1": 0.4,
+      "positifs": 19
+     },
+     "C2": {
+      "f1": 0.857,
+      "positifs": 3
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 7
+     },
+     "C4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "D1": {
+      "f1": 0.545,
+      "positifs": 10
+     },
+     "D2": {
+      "f1": 0.222,
+      "positifs": 7
+     },
+     "D3": {
+      "f1": 0.364,
+      "positifs": 8
+     },
+     "D4": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "E1": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.2,
+      "positifs": 9
+     },
+     "F2": {
+      "f1": 0.4,
+      "positifs": 5
+     },
+     "F3": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "F4": {
+      "f1": 0.25,
+      "positifs": 4
+     },
+     "G1": {
+      "f1": 0.25,
+      "positifs": 6
+     },
+     "G2": {
+      "f1": 0.653,
+      "positifs": 30
+     },
+     "G3": {
+      "f1": 0.533,
+      "positifs": 9
+     },
+     "H1": {
+      "f1": 0.462,
+      "positifs": 9
+     },
+     "H2": {
+      "f1": 0.667,
+      "positifs": 1
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7066
+   },
+   "19": {
+    "familles_f1_macro": 0.499,
+    "fausses_alertes": 0.109,
+    "objectif": 0.601,
+    "phrases": 2304,
+    "rares_f1": 0.29946666666666666,
+    "rouge_f1": 0.703,
+    "rouge_precision": 0.687,
+    "rouge_rappel": 0.719,
+    "secondes": 11.9,
+    "tetes": {
+     "A1": {
+      "f1": 0.348,
+      "positifs": 15
+     },
+     "A2": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "A3": {
+      "f1": 0.154,
+      "positifs": 8
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "A5": {
+      "f1": 0.75,
+      "positifs": 5
+     },
+     "B1": {
+      "f1": 0.24,
+      "positifs": 12
+     },
+     "B2": {
+      "f1": 0.143,
+      "positifs": 12
+     },
+     "B3": {
+      "f1": 0.486,
+      "positifs": 20
+     },
+     "B4": {
+      "f1": 0.5,
+      "positifs": 1
+     },
+     "B5": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.485,
+      "positifs": 15
+     },
+     "C2": {
+      "f1": 0.909,
+      "positifs": 6
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "C4": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.414,
+      "positifs": 21
+     },
+     "D2": {
+      "f1": 0.4,
+      "positifs": 7
+     },
+     "D3": {
+      "f1": 0.286,
+      "positifs": 8
+     },
+     "D4": {
+      "f1": 0.444,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.2,
+      "positifs": 8
+     },
+     "E1": {
+      "f1": 0.4,
+      "positifs": 3
+     },
+     "E2": {
+      "f1": 0.2,
+      "positifs": 8
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.235,
+      "positifs": 14
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 9
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F4": {
+      "f1": 0.4,
+      "positifs": 6
+     },
+     "G1": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "G2": {
+      "f1": 0.625,
+      "positifs": 21
+     },
+     "G3": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "H1": {
+      "f1": 0.667,
+      "positifs": 9
+     },
+     "H2": {
+      "f1": 0.222,
+      "positifs": 7
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 6984
+   },
+   "2": {
+    "familles_f1_macro": 0.479,
+    "fausses_alertes": 0.1,
+    "objectif": 0.597,
+    "phrases": 2383,
+    "rares_f1": 0.4466923076923077,
+    "rouge_f1": 0.715,
+    "rouge_precision": 0.671,
+    "rouge_rappel": 0.765,
+    "secondes": 12.6,
+    "tetes": {
+     "A1": {
+      "f1": 0.5,
+      "positifs": 9
+     },
+     "A2": {
+      "f1": 0.364,
+      "positifs": 6
+     },
+     "A3": {
+      "f1": 0.4,
+      "positifs": 12
+     },
+     "A4": {
+      "f1": 0.167,
+      "positifs": 10
+     },
+     "A5": {
+      "f1": 0.75,
+      "positifs": 5
+     },
+     "B1": {
+      "f1": 0.435,
+      "positifs": 15
+     },
+     "B2": {
+      "f1": 0.333,
+      "positifs": 4
+     },
+     "B3": {
+      "f1": 0.565,
+      "positifs": 24
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "B5": {
+      "f1": 1.0,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.455,
+      "positifs": 26
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 4
+     },
+     "C3": {
+      "f1": 0.286,
+      "positifs": 3
+     },
+     "C4": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "C5": {
+      "f1": 0.8,
+      "positifs": 3
+     },
+     "D1": {
+      "f1": 0.381,
+      "positifs": 16
+     },
+     "D2": {
+      "f1": 0.444,
+      "positifs": 5
+     },
+     "D3": {
+      "f1": 0.545,
+      "positifs": 6
+     },
+     "D4": {
+      "f1": 0.25,
+      "positifs": 5
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "E1": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.182,
+      "positifs": 10
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F4": {
+      "f1": 0.333,
+      "positifs": 2
+     },
+     "G1": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "G2": {
+      "f1": 0.706,
+      "positifs": 28
+     },
+     "G3": {
+      "f1": 0.364,
+      "positifs": 7
+     },
+     "H1": {
+      "f1": 0.857,
+      "positifs": 4
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 2
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7133
+   },
+   "20": {
+    "familles_f1_macro": 0.41,
+    "fausses_alertes": 0.11,
+    "objectif": 0.5465,
+    "phrases": 2375,
+    "rares_f1": 0.3554,
+    "rouge_f1": 0.683,
+    "rouge_precision": 0.645,
+    "rouge_rappel": 0.725,
+    "secondes": 16.3,
+    "tetes": {
+     "A1": {
+      "f1": 0.4,
+      "positifs": 14
+     },
+     "A2": {
+      "f1": 0.308,
+      "positifs": 4
+     },
+     "A3": {
+      "f1": 0.4,
+      "positifs": 7
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "A5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "B1": {
+      "f1": 0.421,
+      "positifs": 11
+     },
+     "B2": {
+      "f1": 0.308,
+      "positifs": 9
+     },
+     "B3": {
+      "f1": 0.6,
+      "positifs": 22
+     },
+     "B4": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "B5": {
+      "f1": 0.857,
+      "positifs": 4
+     },
+     "C1": {
+      "f1": 0.324,
+      "positifs": 22
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 3
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "C4": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "C5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.4,
+      "positifs": 21
+     },
+     "D2": {
+      "f1": 0.0,
+      "positifs": 9
+     },
+     "D3": {
+      "f1": 0.222,
+      "positifs": 5
+     },
+     "D4": {
+      "f1": 0.286,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E1": {
+      "f1": 0.444,
+      "positifs": 5
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "F1": {
+      "f1": 0.4,
+      "positifs": 3
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F4": {
+      "f1": 0.769,
+      "positifs": 6
+     },
+     "G1": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "G2": {
+      "f1": 0.727,
+      "positifs": 16
+     },
+     "G3": {
+      "f1": 0.222,
+      "positifs": 4
+     },
+     "H1": {
+      "f1": 0.333,
+      "positifs": 3
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 4
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7206
+   },
+   "21": {
+    "familles_f1_macro": 0.476,
+    "fausses_alertes": 0.043,
+    "objectif": 0.6005,
+    "phrases": 2344,
+    "rares_f1": 0.2717333333333333,
+    "rouge_f1": 0.725,
+    "rouge_precision": 0.705,
+    "rouge_rappel": 0.747,
+    "secondes": 16.6,
+    "tetes": {
+     "A1": {
+      "f1": 0.381,
+      "positifs": 15
+     },
+     "A2": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "A3": {
+      "f1": 0.286,
+      "positifs": 10
+     },
+     "A4": {
+      "f1": 0.4,
+      "positifs": 3
+     },
+     "A5": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "B1": {
+      "f1": 0.378,
+      "positifs": 21
+     },
+     "B2": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "B3": {
+      "f1": 0.526,
+      "positifs": 32
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "B5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.4,
+      "positifs": 33
+     },
+     "C2": {
+      "f1": 0.4,
+      "positifs": 2
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "C4": {
+      "f1": 0.5,
+      "positifs": 5
+     },
+     "C5": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.414,
+      "positifs": 16
+     },
+     "D2": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "D3": {
+      "f1": 0.308,
+      "positifs": 10
+     },
+     "D4": {
+      "f1": 0.375,
+      "positifs": 9
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E1": {
+      "f1": 0.286,
+      "positifs": 3
+     },
+     "E2": {
+      "f1": 0.182,
+      "positifs": 9
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 8
+     },
+     "F2": {
+      "f1": 0.267,
+      "positifs": 13
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "F4": {
+      "f1": 0.444,
+      "positifs": 14
+     },
+     "G1": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "G2": {
+      "f1": 0.583,
+      "positifs": 26
+     },
+     "G3": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "H1": {
+      "f1": 0.737,
+      "positifs": 10
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 1
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7081
+   },
+   "22": {
+    "familles_f1_macro": 0.403,
+    "fausses_alertes": 0.134,
+    "objectif": 0.5589999999999999,
+    "phrases": 2316,
+    "rares_f1": 0.34715384615384615,
+    "rouge_f1": 0.715,
+    "rouge_precision": 0.7,
+    "rouge_rappel": 0.731,
+    "secondes": 13.6,
+    "tetes": {
+     "A1": {
+      "f1": 0.2,
+      "positifs": 10
+     },
+     "A2": {
+      "f1": 0.4,
+      "positifs": 7
+     },
+     "A3": {
+      "f1": 0.25,
+      "positifs": 6
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 12
+     },
+     "B1": {
+      "f1": 0.312,
+      "positifs": 24
+     },
+     "B2": {
+      "f1": 0.267,
+      "positifs": 11
+     },
+     "B3": {
+      "f1": 0.583,
+      "positifs": 24
+     },
+     "B4": {
+      "f1": 0.4,
+      "positifs": 3
+     },
+     "B5": {
+      "f1": 1.0,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.353,
+      "positifs": 23
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 3
+     },
+     "C3": {
+      "f1": 0.25,
+      "positifs": 4
+     },
+     "C4": {
+      "f1": 0.2,
+      "positifs": 9
+     },
+     "C5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "D1": {
+      "f1": 0.696,
+      "positifs": 13
+     },
+     "D2": {
+      "f1": 0.333,
+      "positifs": 5
+     },
+     "D3": {
+      "f1": 0.182,
+      "positifs": 10
+     },
+     "D4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 7
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E2": {
+      "f1": 0.545,
+      "positifs": 8
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.143,
+      "positifs": 12
+     },
+     "F2": {
+      "f1": 0.2,
+      "positifs": 4
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "F4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "G1": {
+      "f1": 0.267,
+      "positifs": 5
+     },
+     "G2": {
+      "f1": 0.714,
+      "positifs": 12
+     },
+     "G3": {
+      "f1": 0.5,
+      "positifs": 4
+     },
+     "H1": {
+      "f1": 0.462,
+      "positifs": 8
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 3
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7068
+   },
+   "23": {
+    "familles_f1_macro": 0.413,
+    "fausses_alertes": 0.019,
+    "objectif": 0.544,
+    "phrases": 2408,
+    "rares_f1": 0.27441666666666664,
+    "rouge_f1": 0.675,
+    "rouge_precision": 0.669,
+    "rouge_rappel": 0.681,
+    "secondes": 16.8,
+    "tetes": {
+     "A1": {
+      "f1": 0.5,
+      "positifs": 11
+     },
+     "A2": {
+      "f1": 0.286,
+      "positifs": 3
+     },
+     "A3": {
+      "f1": 0.571,
+      "positifs": 4
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "A5": {
+      "f1": 0.75,
+      "positifs": 5
+     },
+     "B1": {
+      "f1": 0.417,
+      "positifs": 13
+     },
+     "B2": {
+      "f1": 0.4,
+      "positifs": 7
+     },
+     "B3": {
+      "f1": 0.483,
+      "positifs": 16
+     },
+     "B4": {
+      "f1": 0.25,
+      "positifs": 5
+     },
+     "C1": {
+      "f1": 0.381,
+      "positifs": 10
+     },
+     "C2": {
+      "f1": 0.857,
+      "positifs": 3
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "C4": {
+      "f1": 0.444,
+      "positifs": 4
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "D1": {
+      "f1": 0.429,
+      "positifs": 9
+     },
+     "D2": {
+      "f1": 0.545,
+      "positifs": 7
+     },
+     "D3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "D4": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F1": {
+      "f1": 0.143,
+      "positifs": 11
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "F4": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "G1": {
+      "f1": 0.25,
+      "positifs": 6
+     },
+     "G2": {
+      "f1": 0.721,
+      "positifs": 34
+     },
+     "G3": {
+      "f1": 0.25,
+      "positifs": 16
+     },
+     "H1": {
+      "f1": 0.5,
+      "positifs": 2
+     },
+     "H2": {
+      "f1": 0.4,
+      "positifs": 8
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7231
+   },
+   "24": {
+    "familles_f1_macro": 0.48,
+    "fausses_alertes": 0.082,
+    "objectif": 0.631,
+    "phrases": 2329,
+    "rares_f1": 0.42706666666666665,
+    "rouge_f1": 0.782,
+    "rouge_precision": 0.798,
+    "rouge_rappel": 0.768,
+    "secondes": 16.9,
+    "tetes": {
+     "A1": {
+      "f1": 0.312,
+      "positifs": 15
+     },
+     "A2": {
+      "f1": 0.154,
+      "positifs": 6
+     },
+     "A3": {
+      "f1": 0.25,
+      "positifs": 10
+     },
+     "A4": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "A5": {
+      "f1": 1.0,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.571,
+      "positifs": 15
+     },
+     "B2": {
+      "f1": 0.0,
+      "positifs": 8
+     },
+     "B3": {
+      "f1": 0.677,
+      "positifs": 31
+     },
+     "B4": {
+      "f1": 0.286,
+      "positifs": 5
+     },
+     "B5": {
+      "f1": 1.0,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.56,
+      "positifs": 25
+     },
+     "C2": {
+      "f1": 0.857,
+      "positifs": 4
+     },
+     "C3": {
+      "f1": 0.25,
+      "positifs": 5
+     },
+     "C4": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "C5": {
+      "f1": 0.8,
+      "positifs": 3
+     },
+     "D1": {
+      "f1": 0.438,
+      "positifs": 22
+     },
+     "D2": {
+      "f1": 0.571,
+      "positifs": 7
+     },
+     "D3": {
+      "f1": 0.429,
+      "positifs": 8
+     },
+     "D4": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "E1": {
+      "f1": 0.857,
+      "positifs": 4
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 13
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F4": {
+      "f1": 0.333,
+      "positifs": 7
+     },
+     "G1": {
+      "f1": 0.333,
+      "positifs": 10
+     },
+     "G2": {
+      "f1": 0.684,
+      "positifs": 16
+     },
+     "G3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "H1": {
+      "f1": 0.286,
+      "positifs": 4
+     },
+     "H2": {
+      "f1": 0.25,
+      "positifs": 4
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7029
+   },
+   "3": {
+    "familles_f1_macro": 0.452,
+    "fausses_alertes": 0.075,
+    "objectif": 0.599,
+    "phrases": 2375,
+    "rares_f1": 0.3591333333333333,
+    "rouge_f1": 0.746,
+    "rouge_precision": 0.739,
+    "rouge_rappel": 0.753,
+    "secondes": 10.8,
+    "tetes": {
+     "A1": {
+      "f1": 0.364,
+      "positifs": 15
+     },
+     "A2": {
+      "f1": 0.222,
+      "positifs": 5
+     },
+     "A3": {
+      "f1": 0.333,
+      "positifs": 5
+     },
+     "A4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "A5": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.182,
+      "positifs": 14
+     },
+     "B2": {
+      "f1": 0.4,
+      "positifs": 5
+     },
+     "B3": {
+      "f1": 0.465,
+      "positifs": 26
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "B5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "C1": {
+      "f1": 0.368,
+      "positifs": 17
+     },
+     "C2": {
+      "f1": 1.0,
+      "positifs": 7
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "C4": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "C5": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.621,
+      "positifs": 18
+     },
+     "D2": {
+      "f1": 0.0,
+      "positifs": 8
+     },
+     "D3": {
+      "f1": 0.222,
+      "positifs": 6
+     },
+     "D4": {
+      "f1": 0.6,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 7
+     },
+     "E1": {
+      "f1": 0.571,
+      "positifs": 3
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "F1": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "F2": {
+      "f1": 0.333,
+      "positifs": 10
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F4": {
+      "f1": 0.727,
+      "positifs": 5
+     },
+     "G1": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "G2": {
+      "f1": 0.743,
+      "positifs": 16
+     },
+     "G3": {
+      "f1": 0.25,
+      "positifs": 5
+     },
+     "H1": {
+      "f1": 0.6,
+      "positifs": 7
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 2
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7208
+   },
+   "4": {
+    "familles_f1_macro": 0.408,
+    "fausses_alertes": 0.073,
+    "objectif": 0.5775,
+    "phrases": 2319,
+    "rares_f1": 0.36606666666666665,
+    "rouge_f1": 0.747,
+    "rouge_precision": 0.76,
+    "rouge_rappel": 0.735,
+    "secondes": 11.0,
+    "tetes": {
+     "A1": {
+      "f1": 0.381,
+      "positifs": 9
+     },
+     "A2": {
+      "f1": 0.364,
+      "positifs": 4
+     },
+     "A3": {
+      "f1": 0.0,
+      "positifs": 7
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 11
+     },
+     "A5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "B1": {
+      "f1": 0.343,
+      "positifs": 17
+     },
+     "B2": {
+      "f1": 0.133,
+      "positifs": 12
+     },
+     "B3": {
+      "f1": 0.556,
+      "positifs": 29
+     },
+     "B4": {
+      "f1": 0.286,
+      "positifs": 4
+     },
+     "B5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "C1": {
+      "f1": 0.556,
+      "positifs": 31
+     },
+     "C2": {
+      "f1": 0.8,
+      "positifs": 3
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "C4": {
+      "f1": 0.571,
+      "positifs": 5
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "D1": {
+      "f1": 0.571,
+      "positifs": 18
+     },
+     "D2": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "D3": {
+      "f1": 0.167,
+      "positifs": 6
+     },
+     "D4": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "D5": {
+      "f1": 0.286,
+      "positifs": 2
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 10
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 16
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 9
+     },
+     "F3": {
+      "f1": 0.5,
+      "positifs": 1
+     },
+     "F4": {
+      "f1": 0.167,
+      "positifs": 7
+     },
+     "G1": {
+      "f1": 0.421,
+      "positifs": 8
+     },
+     "G2": {
+      "f1": 0.714,
+      "positifs": 19
+     },
+     "G3": {
+      "f1": 0.25,
+      "positifs": 9
+     },
+     "H1": {
+      "f1": 0.667,
+      "positifs": 7
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 8
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7075
+   },
+   "5": {
+    "familles_f1_macro": 0.455,
+    "fausses_alertes": 0.039,
+    "objectif": 0.5875,
+    "phrases": 2316,
+    "rares_f1": 0.47285714285714286,
+    "rouge_f1": 0.72,
+    "rouge_precision": 0.678,
+    "rouge_rappel": 0.767,
+    "secondes": 9.1,
+    "tetes": {
+     "A1": {
+      "f1": 0.273,
+      "positifs": 14
+     },
+     "A2": {
+      "f1": 0.667,
+      "positifs": 4
+     },
+     "A3": {
+      "f1": 0.429,
+      "positifs": 6
+     },
+     "A4": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "A5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.516,
+      "positifs": 16
+     },
+     "B2": {
+      "f1": 0.182,
+      "positifs": 9
+     },
+     "B3": {
+      "f1": 0.652,
+      "positifs": 23
+     },
+     "B4": {
+      "f1": 0.8,
+      "positifs": 3
+     },
+     "B5": {
+      "f1": 0.8,
+      "positifs": 3
+     },
+     "C1": {
+      "f1": 0.235,
+      "positifs": 14
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "C3": {
+      "f1": 0.5,
+      "positifs": 4
+     },
+     "C4": {
+      "f1": 0.222,
+      "positifs": 8
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "D1": {
+      "f1": 0.522,
+      "positifs": 12
+     },
+     "D2": {
+      "f1": 0.182,
+      "positifs": 8
+     },
+     "D3": {
+      "f1": 0.5,
+      "positifs": 8
+     },
+     "D4": {
+      "f1": 0.727,
+      "positifs": 5
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "E3": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "F1": {
+      "f1": 0.286,
+      "positifs": 4
+     },
+     "F2": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F4": {
+      "f1": 0.5,
+      "positifs": 7
+     },
+     "G1": {
+      "f1": 0.267,
+      "positifs": 8
+     },
+     "G2": {
+      "f1": 0.667,
+      "positifs": 29
+     },
+     "G3": {
+      "f1": 0.333,
+      "positifs": 10
+     },
+     "H1": {
+      "f1": 0.625,
+      "positifs": 10
+     },
+     "H2": {
+      "f1": 0.4,
+      "positifs": 4
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7078
+   },
+   "6": {
+    "familles_f1_macro": 0.434,
+    "fausses_alertes": 0.054,
+    "objectif": 0.585,
+    "phrases": 2381,
+    "rares_f1": 0.38475000000000004,
+    "rouge_f1": 0.736,
+    "rouge_precision": 0.766,
+    "rouge_rappel": 0.708,
+    "secondes": 9.2,
+    "tetes": {
+     "A1": {
+      "f1": 0.483,
+      "positifs": 15
+     },
+     "A2": {
+      "f1": 0.182,
+      "positifs": 5
+     },
+     "A3": {
+      "f1": 0.4,
+      "positifs": 8
+     },
+     "A4": {
+      "f1": 0.2,
+      "positifs": 7
+     },
+     "A5": {
+      "f1": 0.667,
+      "positifs": 2
+     },
+     "B1": {
+      "f1": 0.267,
+      "positifs": 19
+     },
+     "B2": {
+      "f1": 0.182,
+      "positifs": 9
+     },
+     "B3": {
+      "f1": 0.605,
+      "positifs": 21
+     },
+     "B4": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "B5": {
+      "f1": 0.8,
+      "positifs": 3
+     },
+     "C1": {
+      "f1": 0.533,
+      "positifs": 26
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 4
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "C4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "C5": {
+      "f1": 0.857,
+      "positifs": 4
+     },
+     "D1": {
+      "f1": 0.414,
+      "positifs": 21
+     },
+     "D2": {
+      "f1": 0.429,
+      "positifs": 9
+     },
+     "D3": {
+      "f1": 0.125,
+      "positifs": 13
+     },
+     "D4": {
+      "f1": 0.444,
+      "positifs": 7
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "E1": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "E2": {
+      "f1": 0.25,
+      "positifs": 7
+     },
+     "E3": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 15
+     },
+     "F2": {
+      "f1": 0.167,
+      "positifs": 11
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "F4": {
+      "f1": 0.5,
+      "positifs": 8
+     },
+     "G1": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "G2": {
+      "f1": 0.638,
+      "positifs": 23
+     },
+     "G3": {
+      "f1": 0.333,
+      "positifs": 6
+     },
+     "H1": {
+      "f1": 0.5,
+      "positifs": 2
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 0
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7153
+   },
+   "7": {
+    "familles_f1_macro": 0.52,
+    "fausses_alertes": 0.083,
+    "objectif": 0.638,
+    "phrases": 2332,
+    "rares_f1": 0.3745,
+    "rouge_f1": 0.756,
+    "rouge_precision": 0.733,
+    "rouge_rappel": 0.781,
+    "secondes": 9.9,
+    "tetes": {
+     "A1": {
+      "f1": 0.211,
+      "positifs": 14
+     },
+     "A2": {
+      "f1": 0.571,
+      "positifs": 4
+     },
+     "A3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "A4": {
+      "f1": 0.333,
+      "positifs": 4
+     },
+     "B1": {
+      "f1": 0.486,
+      "positifs": 22
+     },
+     "B2": {
+      "f1": 0.444,
+      "positifs": 5
+     },
+     "B3": {
+      "f1": 0.607,
+      "positifs": 32
+     },
+     "B4": {
+      "f1": 0.2,
+      "positifs": 4
+     },
+     "B5": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "C1": {
+      "f1": 0.449,
+      "positifs": 26
+     },
+     "C2": {
+      "f1": 0.667,
+      "positifs": 5
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "C4": {
+      "f1": 0.4,
+      "positifs": 3
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.533,
+      "positifs": 17
+     },
+     "D2": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "D3": {
+      "f1": 0.267,
+      "positifs": 9
+     },
+     "D4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "D5": {
+      "f1": 0.2,
+      "positifs": 8
+     },
+     "E1": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "E2": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "F1": {
+      "f1": 0.545,
+      "positifs": 5
+     },
+     "F2": {
+      "f1": 0.2,
+      "positifs": 7
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "F4": {
+      "f1": 0.471,
+      "positifs": 6
+     },
+     "G1": {
+      "f1": 0.333,
+      "positifs": 9
+     },
+     "G2": {
+      "f1": 0.533,
+      "positifs": 11
+     },
+     "G3": {
+      "f1": 0.5,
+      "positifs": 6
+     },
+     "H1": {
+      "f1": 0.8,
+      "positifs": 5
+     },
+     "H2": {
+      "f1": 0.267,
+      "positifs": 12
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7101
+   },
+   "8": {
+    "familles_f1_macro": 0.417,
+    "fausses_alertes": 0.061,
+    "objectif": 0.5615,
+    "phrases": 2433,
+    "rares_f1": 0.3325,
+    "rouge_f1": 0.706,
+    "rouge_precision": 0.742,
+    "rouge_rappel": 0.674,
+    "secondes": 10.2,
+    "tetes": {
+     "A1": {
+      "f1": 0.333,
+      "positifs": 9
+     },
+     "A2": {
+      "f1": 0.25,
+      "positifs": 3
+     },
+     "A3": {
+      "f1": 0.2,
+      "positifs": 9
+     },
+     "A4": {
+      "f1": 0.286,
+      "positifs": 11
+     },
+     "A5": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "B1": {
+      "f1": 0.48,
+      "positifs": 13
+     },
+     "B2": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "B3": {
+      "f1": 0.444,
+      "positifs": 27
+     },
+     "B4": {
+      "f1": 0.5,
+      "positifs": 3
+     },
+     "B5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "C1": {
+      "f1": 0.278,
+      "positifs": 23
+     },
+     "C2": {
+      "f1": 0.857,
+      "positifs": 4
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "C5": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "D1": {
+      "f1": 0.417,
+      "positifs": 19
+     },
+     "D2": {
+      "f1": 0.0,
+      "positifs": 4
+     },
+     "D3": {
+      "f1": 0.667,
+      "positifs": 1
+     },
+     "D4": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "E1": {
+      "f1": 0.182,
+      "positifs": 10
+     },
+     "E2": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "E3": {
+      "f1": 1.0,
+      "positifs": 1
+     },
+     "F1": {
+      "f1": 0.0,
+      "positifs": 9
+     },
+     "F2": {
+      "f1": 0.75,
+      "positifs": 3
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "F4": {
+      "f1": 0.154,
+      "positifs": 6
+     },
+     "G1": {
+      "f1": 0.167,
+      "positifs": 4
+     },
+     "G2": {
+      "f1": 0.727,
+      "positifs": 17
+     },
+     "G3": {
+      "f1": 0.5,
+      "positifs": 4
+     },
+     "H1": {
+      "f1": 0.545,
+      "positifs": 5
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 3
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7255
+   },
+   "9": {
+    "familles_f1_macro": 0.429,
+    "fausses_alertes": 0.088,
+    "objectif": 0.5615,
+    "phrases": 2310,
+    "rares_f1": 0.23607142857142857,
+    "rouge_f1": 0.694,
+    "rouge_precision": 0.67,
+    "rouge_rappel": 0.719,
+    "secondes": 10.4,
+    "tetes": {
+     "A1": {
+      "f1": 0.64,
+      "positifs": 13
+     },
+     "A2": {
+      "f1": 0.333,
+      "positifs": 6
+     },
+     "A3": {
+      "f1": 0.286,
+      "positifs": 9
+     },
+     "A4": {
+      "f1": 0.4,
+      "positifs": 4
+     },
+     "A5": {
+      "f1": 0.286,
+      "positifs": 6
+     },
+     "B1": {
+      "f1": 0.37,
+      "positifs": 14
+     },
+     "B2": {
+      "f1": 0.4,
+      "positifs": 9
+     },
+     "B3": {
+      "f1": 0.356,
+      "positifs": 22
+     },
+     "B4": {
+      "f1": 0.4,
+      "positifs": 2
+     },
+     "B5": {
+      "f1": 0.5,
+      "positifs": 2
+     },
+     "C1": {
+      "f1": 0.478,
+      "positifs": 24
+     },
+     "C2": {
+      "f1": 0.0,
+      "positifs": 0
+     },
+     "C3": {
+      "f1": 0.0,
+      "positifs": 11
+     },
+     "C4": {
+      "f1": 0.182,
+      "positifs": 9
+     },
+     "C5": {
+      "f1": 0.0,
+      "positifs": 3
+     },
+     "D1": {
+      "f1": 0.467,
+      "positifs": 12
+     },
+     "D2": {
+      "f1": 0.4,
+      "positifs": 7
+     },
+     "D3": {
+      "f1": 0.444,
+      "positifs": 7
+     },
+     "D4": {
+      "f1": 0.222,
+      "positifs": 6
+     },
+     "D5": {
+      "f1": 0.0,
+      "positifs": 2
+     },
+     "E1": {
+      "f1": 0.333,
+      "positifs": 4
+     },
+     "E2": {
+      "f1": 0.333,
+      "positifs": 5
+     },
+     "E3": {
+      "f1": 0.0,
+      "positifs": 1
+     },
+     "F1": {
+      "f1": 0.333,
+      "positifs": 14
+     },
+     "F2": {
+      "f1": 0.222,
+      "positifs": 5
+     },
+     "F3": {
+      "f1": 0.0,
+      "positifs": 5
+     },
+     "F4": {
+      "f1": 0.4,
+      "positifs": 2
+     },
+     "G1": {
+      "f1": 0.545,
+      "positifs": 4
+     },
+     "G2": {
+      "f1": 0.696,
+      "positifs": 24
+     },
+     "G3": {
+      "f1": 0.0,
+      "positifs": 6
+     },
+     "H1": {
+      "f1": 0.286,
+      "positifs": 5
+     },
+     "H2": {
+      "f1": 0.0,
+      "positifs": 1
+     }
+    },
+    "tetes_entrainees": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "A5",
+     "B1",
+     "B2",
+     "B3",
+     "B4",
+     "B5",
+     "C1",
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D5",
+     "E1",
+     "E2",
+     "E3",
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "G1",
+     "G2",
+     "G3",
+     "H1",
+     "H2",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "fam:A",
+     "fam:B",
+     "fam:C",
+     "fam:D",
+     "fam:E",
+     "fam:F",
+     "fam:G",
+     "fam:H",
+     "rouge"
+    ],
+    "traits": 7064
+   }
+  },
   "N+llm+paires": {
    "0": {
     "familles_f1_macro": 0.463,
@@ -9548,7 +14489,9 @@
     "phrases": 2606,
     "rares_f1": 0.31238461538461537,
     "rouge_f1": 0.723,
-    "secondes": 12.8,
+    "rouge_precision": 0.635,
+    "rouge_rappel": 0.838,
+    "secondes": 18.0,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -9734,7 +14677,9 @@
     "phrases": 2645,
     "rares_f1": 0.3286,
     "rouge_f1": 0.708,
-    "secondes": 12.9,
+    "rouge_precision": 0.66,
+    "rouge_rappel": 0.764,
+    "secondes": 15.4,
     "tetes": {
      "A1": {
       "f1": 0.581,
@@ -9924,7 +14869,9 @@
     "phrases": 2641,
     "rares_f1": 0.3156,
     "rouge_f1": 0.737,
-    "secondes": 12.0,
+    "rouge_precision": 0.709,
+    "rouge_rappel": 0.768,
+    "secondes": 10.2,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -10114,7 +15061,9 @@
     "phrases": 2576,
     "rares_f1": 0.4422666666666667,
     "rouge_f1": 0.718,
-    "secondes": 11.7,
+    "rouge_precision": 0.672,
+    "rouge_rappel": 0.771,
+    "secondes": 10.1,
     "tetes": {
      "A1": {
       "f1": 0.485,
@@ -10304,7 +15253,9 @@
     "phrases": 2678,
     "rares_f1": 0.40700000000000003,
     "rouge_f1": 0.775,
-    "secondes": 12.1,
+    "rouge_precision": 0.716,
+    "rouge_rappel": 0.845,
+    "secondes": 9.9,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -10490,7 +15441,9 @@
     "phrases": 2625,
     "rares_f1": 0.3556,
     "rouge_f1": 0.674,
-    "secondes": 11.9,
+    "rouge_precision": 0.59,
+    "rouge_rappel": 0.786,
+    "secondes": 9.2,
     "tetes": {
      "A1": {
       "f1": 0.333,
@@ -10680,7 +15633,9 @@
     "phrases": 2642,
     "rares_f1": 0.39676923076923076,
     "rouge_f1": 0.707,
-    "secondes": 11.9,
+    "rouge_precision": 0.624,
+    "rouge_rappel": 0.815,
+    "secondes": 10.2,
     "tetes": {
      "A1": {
       "f1": 0.273,
@@ -10862,7 +15817,9 @@
     "phrases": 2634,
     "rares_f1": 0.3000714285714286,
     "rouge_f1": 0.707,
-    "secondes": 11.7,
+    "rouge_precision": 0.642,
+    "rouge_rappel": 0.785,
+    "secondes": 10.2,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -11044,7 +16001,9 @@
     "phrases": 2648,
     "rares_f1": 0.31893333333333335,
     "rouge_f1": 0.746,
-    "secondes": 12.6,
+    "rouge_precision": 0.705,
+    "rouge_rappel": 0.791,
+    "secondes": 10.6,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -11234,7 +16193,9 @@
     "phrases": 2696,
     "rares_f1": 0.4620714285714286,
     "rouge_f1": 0.762,
-    "secondes": 12.5,
+    "rouge_precision": 0.667,
+    "rouge_rappel": 0.889,
+    "secondes": 10.9,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -11424,7 +16385,9 @@
     "phrases": 2602,
     "rares_f1": 0.36114285714285715,
     "rouge_f1": 0.685,
-    "secondes": 12.5,
+    "rouge_precision": 0.625,
+    "rouge_rappel": 0.757,
+    "secondes": 10.9,
     "tetes": {
      "A1": {
       "f1": 0.182,
@@ -11613,7 +16576,9 @@
     "phrases": 2582,
     "rares_f1": 0.36113333333333336,
     "rouge_f1": 0.701,
-    "secondes": 12.4,
+    "rouge_precision": 0.645,
+    "rouge_rappel": 0.766,
+    "secondes": 11.3,
     "tetes": {
      "A1": {
       "f1": 0.261,
@@ -11803,7 +16768,9 @@
     "phrases": 2661,
     "rares_f1": 0.438,
     "rouge_f1": 0.728,
-    "secondes": 13.0,
+    "rouge_precision": 0.639,
+    "rouge_rappel": 0.846,
+    "secondes": 15.8,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -11993,7 +16960,9 @@
     "phrases": 2653,
     "rares_f1": 0.4050666666666667,
     "rouge_f1": 0.691,
-    "secondes": 12.5,
+    "rouge_precision": 0.598,
+    "rouge_rappel": 0.819,
+    "secondes": 11.4,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -12183,7 +17152,9 @@
     "phrases": 2622,
     "rares_f1": 0.3232,
     "rouge_f1": 0.75,
-    "secondes": 12.3,
+    "rouge_precision": 0.688,
+    "rouge_rappel": 0.824,
+    "secondes": 11.2,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -12369,7 +17340,9 @@
     "phrases": 2594,
     "rares_f1": 0.37753846153846154,
     "rouge_f1": 0.701,
-    "secondes": 12.5,
+    "rouge_precision": 0.637,
+    "rouge_rappel": 0.78,
+    "secondes": 9.8,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -12555,7 +17528,9 @@
     "phrases": 2686,
     "rares_f1": 0.28933333333333333,
     "rouge_f1": 0.679,
-    "secondes": 12.4,
+    "rouge_precision": 0.604,
+    "rouge_rappel": 0.776,
+    "secondes": 8.6,
     "tetes": {
      "A1": {
       "f1": 0.471,
@@ -12737,7 +17712,9 @@
     "phrases": 2607,
     "rares_f1": 0.5021333333333333,
     "rouge_f1": 0.789,
-    "secondes": 4.7,
+    "rouge_precision": 0.763,
+    "rouge_rappel": 0.816,
+    "secondes": 7.9,
     "tetes": {
      "A1": {
       "f1": 0.485,
@@ -12927,7 +17904,9 @@
     "phrases": 2653,
     "rares_f1": 0.43766666666666665,
     "rouge_f1": 0.741,
-    "secondes": 12.9,
+    "rouge_precision": 0.676,
+    "rouge_rappel": 0.82,
+    "secondes": 12.1,
     "tetes": {
      "A1": {
       "f1": 0.435,
@@ -13117,7 +18096,9 @@
     "phrases": 2597,
     "rares_f1": 0.4096,
     "rouge_f1": 0.749,
-    "secondes": 13.0,
+    "rouge_precision": 0.693,
+    "rouge_rappel": 0.816,
+    "secondes": 13.5,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -13307,7 +18288,9 @@
     "phrases": 2594,
     "rares_f1": 0.49092857142857144,
     "rouge_f1": 0.725,
-    "secondes": 12.8,
+    "rouge_precision": 0.639,
+    "rouge_rappel": 0.836,
+    "secondes": 12.1,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -13497,7 +18480,9 @@
     "phrases": 2659,
     "rares_f1": 0.3710833333333333,
     "rouge_f1": 0.723,
-    "secondes": 12.9,
+    "rouge_precision": 0.688,
+    "rouge_rappel": 0.762,
+    "secondes": 10.6,
     "tetes": {
      "A1": {
       "f1": 0.516,
@@ -13687,7 +18672,9 @@
     "phrases": 2610,
     "rares_f1": 0.3625,
     "rouge_f1": 0.753,
-    "secondes": 12.9,
+    "rouge_precision": 0.677,
+    "rouge_rappel": 0.848,
+    "secondes": 10.5,
     "tetes": {
      "A1": {
       "f1": 0.182,
@@ -13873,7 +18860,9 @@
     "phrases": 2711,
     "rares_f1": 0.37014285714285716,
     "rouge_f1": 0.707,
-    "secondes": 12.1,
+    "rouge_precision": 0.673,
+    "rouge_rappel": 0.745,
+    "secondes": 11.7,
     "tetes": {
      "A1": {
       "f1": 0.25,
@@ -14059,7 +19048,9 @@
     "phrases": 2588,
     "rares_f1": 0.27185714285714285,
     "rouge_f1": 0.719,
-    "secondes": 12.0,
+    "rouge_precision": 0.66,
+    "rouge_rappel": 0.79,
+    "secondes": 10.6,
     "tetes": {
      "A1": {
       "f1": 0.593,
@@ -14251,7 +19242,9 @@
     "phrases": 4110,
     "rares_f1": 0.2133076923076923,
     "rouge_f1": 0.728,
-    "secondes": 6.9,
+    "rouge_precision": 0.651,
+    "rouge_rappel": 0.825,
+    "secondes": 14.2,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -14433,7 +19426,9 @@
     "phrases": 4185,
     "rares_f1": 0.2916,
     "rouge_f1": 0.71,
-    "secondes": 6.6,
+    "rouge_precision": 0.686,
+    "rouge_rappel": 0.736,
+    "secondes": 14.7,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -14623,7 +19618,9 @@
     "phrases": 4162,
     "rares_f1": 0.26166666666666666,
     "rouge_f1": 0.718,
-    "secondes": 6.5,
+    "rouge_precision": 0.683,
+    "rouge_rappel": 0.756,
+    "secondes": 12.6,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -14813,7 +19810,9 @@
     "phrases": 4089,
     "rares_f1": 0.44880000000000003,
     "rouge_f1": 0.723,
-    "secondes": 6.9,
+    "rouge_precision": 0.709,
+    "rouge_rappel": 0.737,
+    "secondes": 12.3,
     "tetes": {
      "A1": {
       "f1": 0.467,
@@ -15003,7 +20002,9 @@
     "phrases": 4212,
     "rares_f1": 0.19886666666666666,
     "rouge_f1": 0.761,
-    "secondes": 7.1,
+    "rouge_precision": 0.701,
+    "rouge_rappel": 0.832,
+    "secondes": 13.2,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -15193,7 +20194,9 @@
     "phrases": 4136,
     "rares_f1": 0.28153333333333336,
     "rouge_f1": 0.661,
-    "secondes": 6.5,
+    "rouge_precision": 0.585,
+    "rouge_rappel": 0.76,
+    "secondes": 13.1,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -15383,7 +20386,9 @@
     "phrases": 4161,
     "rares_f1": 0.21646153846153846,
     "rouge_f1": 0.697,
-    "secondes": 6.3,
+    "rouge_precision": 0.613,
+    "rouge_rappel": 0.808,
+    "secondes": 12.9,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -15565,7 +20570,9 @@
     "phrases": 4163,
     "rares_f1": 0.3612142857142857,
     "rouge_f1": 0.728,
-    "secondes": 6.2,
+    "rouge_precision": 0.689,
+    "rouge_rappel": 0.772,
+    "secondes": 12.6,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -15751,7 +20758,9 @@
     "phrases": 4164,
     "rares_f1": 0.293,
     "rouge_f1": 0.711,
-    "secondes": 7.9,
+    "rouge_precision": 0.681,
+    "rouge_rappel": 0.743,
+    "secondes": 14.4,
     "tetes": {
      "A1": {
       "f1": 0.424,
@@ -15941,7 +20950,9 @@
     "phrases": 4233,
     "rares_f1": 0.09271428571428571,
     "rouge_f1": 0.755,
-    "secondes": 7.7,
+    "rouge_precision": 0.683,
+    "rouge_rappel": 0.844,
+    "secondes": 14.4,
     "tetes": {
      "A1": {
       "f1": 0.435,
@@ -16127,7 +21138,9 @@
     "phrases": 4111,
     "rares_f1": 0.33721428571428574,
     "rouge_f1": 0.705,
-    "secondes": 7.8,
+    "rouge_precision": 0.655,
+    "rouge_rappel": 0.763,
+    "secondes": 14.3,
     "tetes": {
      "A1": {
       "f1": 0.1,
@@ -16316,7 +21329,9 @@
     "phrases": 4089,
     "rares_f1": 0.19573333333333334,
     "rouge_f1": 0.694,
-    "secondes": 7.8,
+    "rouge_precision": 0.656,
+    "rouge_rappel": 0.737,
+    "secondes": 14.6,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -16506,7 +21521,9 @@
     "phrases": 4190,
     "rares_f1": 0.25561538461538463,
     "rouge_f1": 0.736,
-    "secondes": 6.6,
+    "rouge_precision": 0.661,
+    "rouge_rappel": 0.831,
+    "secondes": 14.5,
     "tetes": {
      "A1": {
       "f1": 0.455,
@@ -16692,7 +21709,9 @@
     "phrases": 4171,
     "rares_f1": 0.3066,
     "rouge_f1": 0.696,
-    "secondes": 7.9,
+    "rouge_precision": 0.609,
+    "rouge_rappel": 0.812,
+    "secondes": 14.0,
     "tetes": {
      "A1": {
       "f1": 0.444,
@@ -16882,7 +21901,9 @@
     "phrases": 4139,
     "rares_f1": 0.3018,
     "rouge_f1": 0.747,
-    "secondes": 7.8,
+    "rouge_precision": 0.699,
+    "rouge_rappel": 0.802,
+    "secondes": 14.5,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -17072,7 +22093,9 @@
     "phrases": 4074,
     "rares_f1": 0.24323076923076922,
     "rouge_f1": 0.708,
-    "secondes": 6.8,
+    "rouge_precision": 0.673,
+    "rouge_rappel": 0.747,
+    "secondes": 12.4,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -17254,7 +22277,9 @@
     "phrases": 4246,
     "rares_f1": 0.23158333333333334,
     "rouge_f1": 0.675,
-    "secondes": 6.7,
+    "rouge_precision": 0.619,
+    "rouge_rappel": 0.741,
+    "secondes": 12.7,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -17436,7 +22461,9 @@
     "phrases": 4130,
     "rares_f1": 0.29146666666666665,
     "rouge_f1": 0.798,
-    "secondes": 5.9,
+    "rouge_precision": 0.766,
+    "rouge_rappel": 0.832,
+    "secondes": 12.0,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -17626,7 +22653,9 @@
     "phrases": 4183,
     "rares_f1": 0.4148,
     "rouge_f1": 0.732,
-    "secondes": 6.6,
+    "rouge_precision": 0.674,
+    "rouge_rappel": 0.8,
+    "secondes": 14.2,
     "tetes": {
      "A1": {
       "f1": 0.333,
@@ -17816,7 +22845,9 @@
     "phrases": 4092,
     "rares_f1": 0.2950666666666667,
     "rouge_f1": 0.734,
-    "secondes": 6.6,
+    "rouge_precision": 0.703,
+    "rouge_rappel": 0.768,
+    "secondes": 13.8,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -18006,7 +23037,9 @@
     "phrases": 4089,
     "rares_f1": 0.29264285714285715,
     "rouge_f1": 0.7,
-    "secondes": 6.6,
+    "rouge_precision": 0.631,
+    "rouge_rappel": 0.786,
+    "secondes": 14.3,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -18192,7 +23225,9 @@
     "phrases": 4186,
     "rares_f1": 0.26758333333333334,
     "rouge_f1": 0.74,
-    "secondes": 6.0,
+    "rouge_precision": 0.714,
+    "rouge_rappel": 0.768,
+    "secondes": 11.1,
     "tetes": {
      "A1": {
       "f1": 0.467,
@@ -18382,7 +23417,9 @@
     "phrases": 4133,
     "rares_f1": 0.2973571428571429,
     "rouge_f1": 0.736,
-    "secondes": 5.6,
+    "rouge_precision": 0.68,
+    "rouge_rappel": 0.801,
+    "secondes": 11.4,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -18568,7 +23605,9 @@
     "phrases": 4284,
     "rares_f1": 0.3407857142857143,
     "rouge_f1": 0.687,
-    "secondes": 6.9,
+    "rouge_precision": 0.66,
+    "rouge_rappel": 0.716,
+    "secondes": 13.1,
     "tetes": {
      "A1": {
       "f1": 0.154,
@@ -18750,7 +23789,9 @@
     "phrases": 4068,
     "rares_f1": 0.24042857142857144,
     "rouge_f1": 0.72,
-    "secondes": 7.0,
+    "rouge_precision": 0.665,
+    "rouge_rappel": 0.784,
+    "secondes": 13.3,
     "tetes": {
      "A1": {
       "f1": 0.692,
@@ -18942,7 +23983,9 @@
     "phrases": 4656,
     "rares_f1": 0.3086923076923077,
     "rouge_f1": 0.709,
-    "secondes": 10.0,
+    "rouge_precision": 0.618,
+    "rouge_rappel": 0.831,
+    "secondes": 16.6,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -19128,7 +24171,9 @@
     "phrases": 4734,
     "rares_f1": 0.3238666666666667,
     "rouge_f1": 0.717,
-    "secondes": 9.9,
+    "rouge_precision": 0.667,
+    "rouge_rappel": 0.775,
+    "secondes": 16.5,
     "tetes": {
      "A1": {
       "f1": 0.387,
@@ -19318,7 +24363,9 @@
     "phrases": 4726,
     "rares_f1": 0.3196,
     "rouge_f1": 0.731,
-    "secondes": 8.6,
+    "rouge_precision": 0.679,
+    "rouge_rappel": 0.792,
+    "secondes": 14.5,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -19508,7 +24555,9 @@
     "phrases": 4596,
     "rares_f1": 0.4686,
     "rouge_f1": 0.725,
-    "secondes": 8.6,
+    "rouge_precision": 0.693,
+    "rouge_rappel": 0.76,
+    "secondes": 14.1,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -19698,7 +24747,9 @@
     "phrases": 4800,
     "rares_f1": 0.33953333333333335,
     "rouge_f1": 0.757,
-    "secondes": 8.7,
+    "rouge_precision": 0.694,
+    "rouge_rappel": 0.832,
+    "secondes": 14.1,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -19888,7 +24939,9 @@
     "phrases": 4694,
     "rares_f1": 0.3694,
     "rouge_f1": 0.667,
-    "secondes": 8.7,
+    "rouge_precision": 0.583,
+    "rouge_rappel": 0.779,
+    "secondes": 14.5,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -20078,7 +25131,9 @@
     "phrases": 4728,
     "rares_f1": 0.40653846153846157,
     "rouge_f1": 0.71,
-    "secondes": 7.7,
+    "rouge_precision": 0.622,
+    "rouge_rappel": 0.828,
+    "secondes": 14.0,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -20264,7 +25319,9 @@
     "phrases": 4712,
     "rares_f1": 0.30014285714285716,
     "rouge_f1": 0.701,
-    "secondes": 7.7,
+    "rouge_precision": 0.642,
+    "rouge_rappel": 0.772,
+    "secondes": 13.1,
     "tetes": {
      "A1": {
       "f1": 0.333,
@@ -20450,7 +25507,9 @@
     "phrases": 4740,
     "rares_f1": 0.30233333333333334,
     "rouge_f1": 0.731,
-    "secondes": 10.6,
+    "rouge_precision": 0.684,
+    "rouge_rappel": 0.786,
+    "secondes": 20.5,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -20640,7 +25699,9 @@
     "phrases": 4836,
     "rares_f1": 0.45521428571428574,
     "rouge_f1": 0.759,
-    "secondes": 10.7,
+    "rouge_precision": 0.67,
+    "rouge_rappel": 0.874,
+    "secondes": 18.4,
     "tetes": {
      "A1": {
       "f1": 0.522,
@@ -20830,7 +25891,9 @@
     "phrases": 4648,
     "rares_f1": 0.37457142857142856,
     "rouge_f1": 0.708,
-    "secondes": 11.3,
+    "rouge_precision": 0.637,
+    "rouge_rappel": 0.796,
+    "secondes": 18.2,
     "tetes": {
      "A1": {
       "f1": 0.1,
@@ -21019,7 +26082,9 @@
     "phrases": 4608,
     "rares_f1": 0.35373333333333334,
     "rouge_f1": 0.706,
-    "secondes": 10.5,
+    "rouge_precision": 0.65,
+    "rouge_rappel": 0.772,
+    "secondes": 19.8,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -21209,7 +26274,9 @@
     "phrases": 4766,
     "rares_f1": 0.4298461538461539,
     "rouge_f1": 0.722,
-    "secondes": 10.0,
+    "rouge_precision": 0.638,
+    "rouge_rappel": 0.831,
+    "secondes": 16.7,
     "tetes": {
      "A1": {
       "f1": 0.476,
@@ -21399,7 +26466,9 @@
     "phrases": 4750,
     "rares_f1": 0.39666666666666667,
     "rouge_f1": 0.675,
-    "secondes": 11.4,
+    "rouge_precision": 0.589,
+    "rouge_rappel": 0.79,
+    "secondes": 18.3,
     "tetes": {
      "A1": {
       "f1": 0.421,
@@ -21589,7 +26658,9 @@
     "phrases": 4688,
     "rares_f1": 0.3238,
     "rouge_f1": 0.746,
-    "secondes": 10.6,
+    "rouge_precision": 0.677,
+    "rouge_rappel": 0.83,
+    "secondes": 18.1,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -21775,7 +26846,9 @@
     "phrases": 4632,
     "rares_f1": 0.35107692307692306,
     "rouge_f1": 0.702,
-    "secondes": 10.1,
+    "rouge_precision": 0.654,
+    "rouge_rappel": 0.758,
+    "secondes": 20.4,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -21961,7 +27034,9 @@
     "phrases": 4816,
     "rares_f1": 0.3134166666666667,
     "rouge_f1": 0.662,
-    "secondes": 10.0,
+    "rouge_precision": 0.592,
+    "rouge_rappel": 0.75,
+    "secondes": 20.6,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -22143,7 +27218,9 @@
     "phrases": 4658,
     "rares_f1": 0.49853333333333333,
     "rouge_f1": 0.793,
-    "secondes": 4.0,
+    "rouge_precision": 0.752,
+    "rouge_rappel": 0.838,
+    "secondes": 16.0,
     "tetes": {
      "A1": {
       "f1": 0.323,
@@ -22333,7 +27410,9 @@
     "phrases": 4750,
     "rares_f1": 0.4640666666666667,
     "rouge_f1": 0.743,
-    "secondes": 9.9,
+    "rouge_precision": 0.68,
+    "rouge_rappel": 0.82,
+    "secondes": 16.6,
     "tetes": {
      "A1": {
       "f1": 0.273,
@@ -22523,7 +27602,9 @@
     "phrases": 4638,
     "rares_f1": 0.366,
     "rouge_f1": 0.765,
-    "secondes": 9.8,
+    "rouge_precision": 0.712,
+    "rouge_rappel": 0.827,
+    "secondes": 16.6,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -22713,7 +27794,9 @@
     "phrases": 4632,
     "rares_f1": 0.45185714285714285,
     "rouge_f1": 0.702,
-    "secondes": 9.1,
+    "rouge_precision": 0.63,
+    "rouge_rappel": 0.792,
+    "secondes": 15.1,
     "tetes": {
      "A1": {
       "f1": 0.435,
@@ -22903,7 +27986,9 @@
     "phrases": 4762,
     "rares_f1": 0.354,
     "rouge_f1": 0.746,
-    "secondes": 6.4,
+    "rouge_precision": 0.711,
+    "rouge_rappel": 0.784,
+    "secondes": 10.5,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -23093,7 +28178,9 @@
     "phrases": 4664,
     "rares_f1": 0.37692857142857145,
     "rouge_f1": 0.734,
-    "secondes": 6.2,
+    "rouge_precision": 0.668,
+    "rouge_rappel": 0.815,
+    "secondes": 10.0,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -23279,7 +28366,9 @@
     "phrases": 4866,
     "rares_f1": 0.3787142857142857,
     "rouge_f1": 0.696,
-    "secondes": 8.8,
+    "rouge_precision": 0.658,
+    "rouge_rappel": 0.738,
+    "secondes": 13.9,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -23465,7 +28554,9 @@
     "phrases": 4620,
     "rares_f1": 0.27021428571428574,
     "rouge_f1": 0.723,
-    "secondes": 8.6,
+    "rouge_precision": 0.667,
+    "rouge_rappel": 0.79,
+    "secondes": 14.2,
     "tetes": {
      "A1": {
       "f1": 0.64,
@@ -23657,7 +28748,9 @@
     "phrases": 1782,
     "rares_f1": 0.24792307692307694,
     "rouge_f1": 0.723,
-    "secondes": 3.9,
+    "rouge_precision": 0.651,
+    "rouge_rappel": 0.812,
+    "secondes": 5.1,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -23839,7 +28932,9 @@
     "phrases": 1818,
     "rares_f1": 0.2528666666666667,
     "rouge_f1": 0.692,
-    "secondes": 3.8,
+    "rouge_precision": 0.662,
+    "rouge_rappel": 0.725,
+    "secondes": 5.0,
     "tetes": {
      "A1": {
       "f1": 0.387,
@@ -24029,7 +29124,9 @@
     "phrases": 1799,
     "rares_f1": 0.23120000000000002,
     "rouge_f1": 0.731,
-    "secondes": 3.9,
+    "rouge_precision": 0.697,
+    "rouge_rappel": 0.768,
+    "secondes": 5.4,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -24219,7 +29316,9 @@
     "phrases": 1791,
     "rares_f1": 0.3418,
     "rouge_f1": 0.719,
-    "secondes": 3.8,
+    "rouge_precision": 0.688,
+    "rouge_rappel": 0.754,
+    "secondes": 5.3,
     "tetes": {
      "A1": {
       "f1": 0.438,
@@ -24409,7 +29508,9 @@
     "phrases": 1812,
     "rares_f1": 0.18333333333333335,
     "rouge_f1": 0.75,
-    "secondes": 3.8,
+    "rouge_precision": 0.696,
+    "rouge_rappel": 0.813,
+    "secondes": 5.3,
     "tetes": {
      "A1": {
       "f1": 0.308,
@@ -24599,7 +29700,9 @@
     "phrases": 1789,
     "rares_f1": 0.2822,
     "rouge_f1": 0.661,
-    "secondes": 3.8,
+    "rouge_precision": 0.593,
+    "rouge_rappel": 0.747,
+    "secondes": 5.4,
     "tetes": {
      "A1": {
       "f1": 0.353,
@@ -24789,7 +29892,9 @@
     "phrases": 1797,
     "rares_f1": 0.21861538461538463,
     "rouge_f1": 0.699,
-    "secondes": 3.8,
+    "rouge_precision": 0.616,
+    "rouge_rappel": 0.808,
+    "secondes": 5.4,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -24971,7 +30076,9 @@
     "phrases": 1807,
     "rares_f1": 0.2909285714285714,
     "rouge_f1": 0.708,
-    "secondes": 3.8,
+    "rouge_precision": 0.669,
+    "rouge_rappel": 0.753,
+    "secondes": 5.3,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -25153,7 +30260,9 @@
     "phrases": 1794,
     "rares_f1": 0.20333333333333334,
     "rouge_f1": 0.723,
-    "secondes": 3.7,
+    "rouge_precision": 0.689,
+    "rouge_rappel": 0.759,
+    "secondes": 6.2,
     "tetes": {
      "A1": {
       "f1": 0.438,
@@ -25343,7 +30452,9 @@
     "phrases": 1815,
     "rares_f1": 0.11092857142857143,
     "rouge_f1": 0.719,
-    "secondes": 3.6,
+    "rouge_precision": 0.649,
+    "rouge_rappel": 0.807,
+    "secondes": 6.1,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -25529,7 +30640,9 @@
     "phrases": 1787,
     "rares_f1": 0.38092857142857145,
     "rouge_f1": 0.707,
-    "secondes": 3.7,
+    "rouge_precision": 0.648,
+    "rouge_rappel": 0.776,
+    "secondes": 6.0,
     "tetes": {
      "A1": {
       "f1": 0.182,
@@ -25718,7 +30831,9 @@
     "phrases": 1785,
     "rares_f1": 0.24773333333333333,
     "rouge_f1": 0.706,
-    "secondes": 3.7,
+    "rouge_precision": 0.655,
+    "rouge_rappel": 0.766,
+    "secondes": 6.2,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -25908,7 +31023,9 @@
     "phrases": 1807,
     "rares_f1": 0.26646153846153847,
     "rouge_f1": 0.705,
-    "secondes": 3.9,
+    "rouge_precision": 0.62,
+    "rouge_rappel": 0.816,
+    "secondes": 5.1,
     "tetes": {
      "A1": {
       "f1": 0.417,
@@ -26094,7 +31211,9 @@
     "phrases": 1796,
     "rares_f1": 0.3556,
     "rouge_f1": 0.727,
-    "secondes": 3.7,
+    "rouge_precision": 0.636,
+    "rouge_rappel": 0.848,
+    "secondes": 6.1,
     "tetes": {
      "A1": {
       "f1": 0.421,
@@ -26284,7 +31403,9 @@
     "phrases": 1795,
     "rares_f1": 0.23033333333333333,
     "rouge_f1": 0.739,
-    "secondes": 3.7,
+    "rouge_precision": 0.685,
+    "rouge_rappel": 0.802,
+    "secondes": 6.1,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -26470,7 +31591,9 @@
     "phrases": 1758,
     "rares_f1": 0.26892307692307693,
     "rouge_f1": 0.713,
-    "secondes": 3.7,
+    "rouge_precision": 0.668,
+    "rouge_rappel": 0.764,
+    "secondes": 6.2,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -26656,7 +31779,9 @@
     "phrases": 1838,
     "rares_f1": 0.20983333333333334,
     "rouge_f1": 0.672,
-    "secondes": 3.6,
+    "rouge_precision": 0.62,
+    "rouge_rappel": 0.733,
+    "secondes": 6.0,
     "tetes": {
      "A1": {
       "f1": 0.533,
@@ -26838,7 +31963,9 @@
     "phrases": 1801,
     "rares_f1": 0.2946666666666667,
     "rouge_f1": 0.795,
-    "secondes": 3.8,
+    "rouge_precision": 0.774,
+    "rouge_rappel": 0.816,
+    "secondes": 7.8,
     "tetes": {
      "A1": {
       "f1": 0.457,
@@ -27028,7 +32155,9 @@
     "phrases": 1808,
     "rares_f1": 0.3990666666666667,
     "rouge_f1": 0.724,
-    "secondes": 3.8,
+    "rouge_precision": 0.67,
+    "rouge_rappel": 0.787,
+    "secondes": 5.1,
     "tetes": {
      "A1": {
       "f1": 0.261,
@@ -27218,7 +32347,9 @@
     "phrases": 1773,
     "rares_f1": 0.30706666666666665,
     "rouge_f1": 0.738,
-    "secondes": 3.9,
+    "rouge_precision": 0.697,
+    "rouge_rappel": 0.784,
+    "secondes": 5.2,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -27408,7 +32539,9 @@
     "phrases": 1773,
     "rares_f1": 0.29442857142857143,
     "rouge_f1": 0.691,
-    "secondes": 3.9,
+    "rouge_precision": 0.624,
+    "rouge_rappel": 0.774,
+    "secondes": 5.2,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -27594,7 +32727,9 @@
     "phrases": 1805,
     "rares_f1": 0.21283333333333335,
     "rouge_f1": 0.749,
-    "secondes": 3.8,
+    "rouge_precision": 0.718,
+    "rouge_rappel": 0.784,
+    "secondes": 5.1,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -27780,7 +32915,9 @@
     "phrases": 1801,
     "rares_f1": 0.32785714285714285,
     "rouge_f1": 0.736,
-    "secondes": 3.7,
+    "rouge_precision": 0.667,
+    "rouge_rappel": 0.821,
+    "secondes": 5.1,
     "tetes": {
      "A1": {
       "f1": 0.286,
@@ -27966,7 +33103,9 @@
     "phrases": 1851,
     "rares_f1": 0.42414285714285715,
     "rouge_f1": 0.698,
-    "secondes": 3.8,
+    "rouge_precision": 0.662,
+    "rouge_rappel": 0.738,
+    "secondes": 5.4,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -28148,7 +33287,9 @@
     "phrases": 1758,
     "rares_f1": 0.2422857142857143,
     "rouge_f1": 0.716,
-    "secondes": 3.8,
+    "rouge_precision": 0.658,
+    "rouge_rappel": 0.784,
+    "secondes": 5.3,
     "tetes": {
      "A1": {
       "f1": 0.643,

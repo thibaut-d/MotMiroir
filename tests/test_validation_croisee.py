@@ -60,6 +60,10 @@ class ValidationCroisee(unittest.TestCase):
         with self.assertRaises(ValueError):
             donnees_du_pli(self.exs, {1, 2}, "N+llm+paires", self.llm, 1)
 
+    def test_confirmation_ne_change_pas_les_donnees(self):
+        self.assertEqual(donnees_du_pli(self.exs, {1, 2}, "N+llm+confirmation", self.llm, 1),
+                         donnees_du_pli(self.exs, {1, 2}, "N+llm", self.llm, 1))
+
     def test_test_gele_refuse(self):
         with self.assertRaises(ValueError):
             donnees_du_pli(self.exs + [_ex(9, split="test")], {1}, "N", self.llm, 1)

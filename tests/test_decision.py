@@ -72,6 +72,21 @@ class Decision(unittest.TestCase):
         self.assertEqual(self._paires(0.12, bruit=0.05)["retenu"], "N+llm")
         self.assertEqual(self._paires(0.10, objectif=0.58)["retenu"], "N+llm")
 
+    def test_confirmation(self):
+        def essai(alertes, rappel, bruit=0.0):
+            m = {v: _serie(0.6) for v in ("R0", "N", "N+regles", "N+tout", "N+llm", "N+llm+confirmation")}
+            for v, serie in m.items():
+                for i, x in enumerate(serie):
+                    nouveau = v.endswith("confirmation")
+                    x["rouge_rappel"] = rappel if nouveau else 0.80
+                    x["fausses_alertes"] = alertes + (bruit if i % 2 else -bruit) if nouveau else 0.13
+            return decider(m)
+        d = essai(0.07, 0.72)
+        self.assertTrue(d["gardes"]["N+llm+confirmation"])
+        self.assertEqual(d["retenu"], "N")  # règle d'affichage : le modèle à entraîner ne change pas
+        self.assertFalse(essai(0.07, 0.69)["gardes"]["N+llm+confirmation"])
+        self.assertFalse(essai(0.12, 0.79, bruit=0.05)["gardes"]["N+llm+confirmation"])
+
     def test_les_deux(self):
         les_deux = {"N_regles": _serie(0.62), "N_llm": _serie(0.61, rares=0.45)}
         self.assertEqual(self._retenu(**les_deux, N_tout=_serie(0.62, rares=0.46)), "N+tout")

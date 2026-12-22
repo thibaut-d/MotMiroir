@@ -8,9 +8,11 @@ import statistics
 from scipy.stats import t
 
 GARDE_FOU = -0.01
+PERTE_DE_RAPPEL = -0.10
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
-                ("N+llm+paires", "N+llm"))
-CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "familles_f1_macro")
+                ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"))
+CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "rouge_precision", "rouge_rappel",
+        "familles_f1_macro")
 
 
 def intervalle(ecarts, ratio=0.25, niveau=0.90):
@@ -47,6 +49,10 @@ def decider(mesures):
                                   and ecart(mesures, "N+llm+paires", "N+llm", "objectif")[0] >= GARDE_FOU)
         if retenu == "N+llm" and gardes["N+llm+paires"]:
             retenu = "N+llm+paires"
+    if "N+llm+confirmation" in mesures:  # règle d'affichage, même modèle
+        gardes["N+llm+confirmation"] = (
+            ecart(mesures, "N+llm+confirmation", "N+llm", "fausses_alertes")[2] < 0
+            and ecart(mesures, "N+llm+confirmation", "N+llm", "rouge_rappel")[0] >= PERTE_DE_RAPPEL)
     ecarts = {f"{v} - {ref}": {cle: [round(x, 4) for x in ecart(mesures, v, ref, cle)]
                                for cle in CLES if cle in mesures[v][0]}
               for v, ref in COMPARAISONS if v in mesures}

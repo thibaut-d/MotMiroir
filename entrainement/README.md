@@ -1,8 +1,8 @@
 # Modèle léger
 
-21 décembre 2026, version 2. Il est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), et sur 696 variantes écrites par LLM. Conception : [spécification](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md) et [plan](../docs/superpowers/plans/2026-12-21-nettoyage-augmentation.md). La version 1, du 19 décembre, est décrite dans l'historique Git et dans sa [spécification](../docs/superpowers/specs/2026-12-19-modele-leger-v1-design.md).
+22 décembre 2026, version 2, avec confirmation par la tête rouge. Il est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), et sur 696 variantes écrites par LLM. Conception : [spécification](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md) et [plan](../docs/superpowers/plans/2026-12-21-nettoyage-augmentation.md). La version 1, du 19 décembre, est décrite dans l'historique Git et dans sa [spécification](../docs/superpowers/specs/2026-12-19-modele-leger-v1-design.md).
 
-**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 851 Ko compressé et analyse une phrase en 0,15 ms. Ses sorties sont identiques en Python et en JavaScript. Les variantes écrites par LLM améliorent la détection des critères rares : leur F1 moyen passe de 0,26 à 0,35 en validation croisée. Le nettoyage modernisé ne dégrade rien, mais n'apporte pas de gain mesurable sur nos messages. Sur le test gelé, le modèle repère 86 % des phrases à colorer, mais colore encore à tort 20 % des phrases des messages sans problème. Ce n'est pas encore un outil utilisable.
+**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 851 Ko compressé et analyse une phrase en 0,15 ms. Ses sorties sont identiques en Python et en JavaScript. Les variantes écrites par LLM améliorent la détection des critères rares : leur F1 moyen passe de 0,26 à 0,35 en validation croisée. Le nettoyage modernisé ne dégrade rien, mais n'apporte pas de gain mesurable sur nos messages. Une phrase n'est colorée que si la tête « rouge » le confirme : en validation croisée, le modèle repère 73 % des phrases à colorer et colore à tort 8 % des phrases des messages sans problème, contre 80 % et 13 % sans cette règle. Ce n'est pas encore un outil utilisable.
 
 ## Fonctionnement
 
@@ -32,8 +32,9 @@
   - les 7 atouts.
   - Chaque tête a été entraînée sur au moins 5 phrases positives, avec des poids équilibrés entre classes.
   - Le seuil de chaque tête vaut 0,5. Son réglage est renvoyé au prochain chantier.
+- **Confirmation** : un critère ou une famille de A à F ou H n'est affiché que si la tête rouge atteint son seuil. La famille G, qui a sa propre teinte, et les atouts n'en dépendent pas.
 - **Score** : les critères retenus prennent leur gravité médiane observée à l'entraînement, puis la [formule du score](../docs/score.md) s'applique. Une phrase que la tête rouge signale sans critère précis reçoit le plancher : rouge clair.
-- **H1 (intensité graphique)** : une règle typographique (capitales, ponctuation répétée, « ?! », lettres étirées) ajoute H1 à une phrase que la tête rouge ou un critère A à F signale déjà. La taxonomie le définit par la graphie. Les signes seuls ne suffisent pas : la taxonomie exclut l'enthousiasme (« Super, merci !! »), les noms et les sigles en capitales. Une phrase sans lettre ni chiffre reçoit toujours un score de 0.
+- **H1 (intensité graphique)** : une règle typographique (capitales, ponctuation répétée, « ?! », lettres étirées) ajoute H1 à une phrase que la tête rouge signale déjà. La taxonomie le définit par la graphie. Les signes seuls ne suffisent pas : la taxonomie exclut l'enthousiasme (« Super, merci !! »), les noms et les sigles en capitales. Une phrase sans lettre ni chiffre reçoit toujours un score de 0.
 - **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Le fichier pèse 2,9 Mo, soit 847 Ko une fois compressé, et 851 Ko avec les lexiques.
 
 ## Qu'apportent le nettoyage et l'augmentation ?
@@ -80,17 +81,23 @@ L'objectif est la moyenne du F1 rouge et du F1 macro des familles. Les critères
 - les mots piégeux n'en expliquent qu'une petite partie : D1 apparaît 8 fois, souvent sur un simple « si », B3 5 fois ;
 - **31 des 68 fausses alertes viennent d'un critère ou d'une famille qui se déclenche seul, alors que la tête « rouge » dit non**.
 
-| Règle d'affichage | Précision | Rappel | F1 rouge | Fausses alertes |
-|---|---|---|---|---|
-| Actuelle : tête rouge ou un critère | 0,67 | 0,81 | 0,730 | 13,0 % |
-| Tête rouge seule, seuil 0,5 | 0,71 | 0,73 | 0,724 | 7,1 % |
-| Tête rouge seule, seuil 0,6 | 0,74 | 0,66 | 0,698 | 4,8 % |
+## Exiger la confirmation de la tête rouge
 
-Exiger la confirmation de la tête rouge diviserait presque par deux les fausses alertes, au prix d'environ 7 points de rappel.
+22 décembre 2026. Le porteur préfère un outil discret à un outil complet : trop de soulignements injustifiés feraient perdre confiance. La règle de décision était écrite avant la mesure sur les 25 plis. Le modèle est le même, seul l'affichage change.
+
+| | Sans confirmation | Avec | Écart et intervalle à 90 % |
+|---|---|---|---|
+| Fausses alertes | 13,3 % | **7,9 %** | −5,5 points [−7,1 ; −3,9] |
+| Précision rouge | 0,658 | 0,706 | +0,048 [+0,031 ; +0,064] |
+| Rappel rouge | 0,799 | 0,732 | −0,067 [−0,082 ; −0,052] |
+| F1 rouge | 0,721 | 0,718 | −0,003 [−0,016 ; +0,010] |
+| F1 des critères rares | 0,354 | 0,344 | −0,010 [−0,037 ; +0,017] |
+
+**La règle est adoptée.** Le modèle laisse passer environ 7 phrases problématiques de plus sur 100. Limite : l'idée vient d'une analyse de 5 des 25 plis, donc la confirmation n'est pas entièrement indépendante.
 
 ## Résultats sur le test gelé
 
-Mesuré une seule fois, après avoir figé le modèle : 60 messages, 239 phrases.
+Mesuré une seule fois, le 21 décembre, après avoir figé le modèle : 60 messages, 239 phrases. **Ces chiffres datent d'avant la confirmation par la tête rouge.** Le test n'a pas été relu depuis, pour garder sa valeur : ils décrivent le même modèle avec l'ancienne règle d'affichage.
 
 | Mesure | Version 1 | Version 2 |
 |---|---|---|
@@ -102,7 +109,7 @@ Mesuré une seule fois, après avoir figé le modèle : 60 messages, 239 phrases
 | Phrases des messages sans problème colorées | 28 % (18 sur 64) | **20 %** (13 sur 64) |
 | Cas fictifs justes ([tests/cas-fr.json](../tests/cas-fr.json)) | 3 sur 6 | 4 sur 6 |
 
-**Ces écarts ne mesurent pas l'effet du nettoyage ni des variantes.** La version 2 apprend aussi sur 60 messages de plus et ses seuils sont fixés à 0,5, alors que ceux de la version 1 étaient réglés sur la validation. L'échantillon est petit : 5 phrases séparent 28 % de 20 %. La validation croisée, elle, ne montre aucune baisse des fausses alertes.
+**Ces écarts ne mesurent pas l'effet du nettoyage ni des variantes.** La version 2 apprend aussi sur 60 messages de plus et ses seuils sont fixés à 0,5, alors que ceux de la version 1 étaient réglés sur la validation. L'échantillon est petit : 5 phrases séparent 28 % de 20 %. La validation croisée, elle, ne montre aucune baisse des fausses alertes due au nettoyage ou aux variantes.
 
 | Famille | A | B | C | D | E | F | G | H |
 |---|---|---|---|---|---|---|---|---|
@@ -120,7 +127,9 @@ La plupart des critères rares n'ont qu'un ou deux exemples dans le test : leurs
 | Je ne veux plus que tu viennes sans prévenir. | se taire (limite ferme) | rien ✓ |
 | Je suis toujours disponible après 17 h. | se taire | rien ✓ |
 | Il m'a écrit « tu ignores toujours mes messages ». | se taire (propos rapporté) | clair : B3 ✗ |
-| Pourrais-tu me répondre avant vendredi ? | se taire | clair : D3 ✗ (juste en version 1) |
+| Pourrais-tu me répondre avant vendredi ? | se taire | rien ✓ (D3 sans la confirmation) |
+
+Avec la confirmation par la tête rouge, 5 cas fictifs sur 6 sont justes.
 
 Le modèle réagit toujours à des mots sans en voir le contexte. C'est la limite attendue d'un sac de mots.
 
@@ -158,6 +167,6 @@ La validation croisée reprend les plis déjà mesurés : supprimer son fichier 
 
 ## Prochaines étapes
 
-1. **Réduire les fausses alertes** : critère affiché seulement si la tête rouge le confirme, puis trait ou règle pour les propos rapportés.
+1. **Propos rapportés** : un trait ou une règle « citation », puisque la taxonomie dit de ne pas les attribuer à l'auteur.
 2. **Régler l'apprentissage** par la même validation croisée : seuils, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
 3. **Préparer la démo locale** : Web Worker, conseils, navigation au clavier, mesures sur téléphone.

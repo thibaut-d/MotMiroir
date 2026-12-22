@@ -24,7 +24,7 @@ from entrainement.donnees import exemples, paires_retenues, variantes_llm
 from entrainement.entrainer import ajuster, evaluer
 from outils.augmentation_llm import ECARTES, RARES
 
-VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+paires")
+VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+confirmation", "N+llm+paires")
 CRITERES_RARES = frozenset(set(RARES) - ECARTES)
 REGLAGES = {"C": 0.3, "min_df": 2, "seuil_fixe": 0.5}
 
@@ -55,7 +55,7 @@ def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=()):
         if not paires:
             raise ValueError("cette variante demande des paires")
         donnees += [{**p, "split": "entrainement"} for p in paires]
-    if variante in ("N+llm", "N+tout", "N+llm+paires"):
+    if variante in ("N+llm", "N+tout", "N+llm+paires", "N+llm+confirmation"):
         donnees += [{**v, "split": "entrainement"} for e in originaux
                     for v in llm.get((e["message"], e["index"]), ())]
     return originaux, donnees, evaluation
@@ -77,11 +77,13 @@ def mesurer(base, positifs, paires, variante, numero):
     traits_de = (pretraitement_v1 if variante == "R0" else pretraitement).traits
     debut = time.perf_counter()
     modele, _ = ajuster(originaux, donnees, evaluation, graine=1, traits_de=traits_de, **REGLAGES)
-    m = evaluer(modele, evaluation, traits_de)
+    # Les autres variantes sont mesurées avec l'ancienne règle d'affichage.
+    m = evaluer(modele, evaluation, traits_de, confirmation=variante == "N+llm+confirmation")
     return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2,
             "rares_f1": rares_f1(m["tetes"], set(modele["tetes"])),
             "fausses_alertes": m["fausses_alertes_sans_probleme"],
-            "rouge_f1": m["rouge_f1"], "familles_f1_macro": m["familles_f1_macro"],
+            "rouge_f1": m["rouge_f1"], "rouge_precision": m["rouge_precision"],
+            "rouge_rappel": m["rouge_rappel"], "familles_f1_macro": m["familles_f1_macro"],
             "tetes": m["tetes"], "tetes_entrainees": sorted(modele["tetes"]),
             "phrases": len(donnees), "traits": len(modele["traits"]),
             "secondes": round(time.perf_counter() - debut, 1)}
@@ -131,7 +133,7 @@ def main(argv=None):
         series = list(rapport["mesures"][v].values())
         print(v, len(series), {c: round(statistics.mean(s[c] for s in series if s[c] is not None), 3)
                                for c in ("objectif", "rares_f1", "fausses_alertes", "rouge_f1",
-                                         "familles_f1_macro", "secondes")})
+                                         "rouge_precision", "rouge_rappel", "familles_f1_macro", "secondes")})
 
 
 if __name__ == "__main__":

@@ -178,14 +178,14 @@ def _f1(vp, fp, fn):
     return 2 * vp / (2 * vp + fp + fn) if vp else 0.0
 
 
-def evaluer(modele, exs, traits_de=traits):
+def evaluer(modele, exs, traits_de=traits, confirmation=True):
     """Mesures phrase par phrase sur un jeu déjà étiqueté."""
     compte = Counter()
     par_tete = Counter()
     familles = set("ABCDEFGH")
     alertes = sans_pb = teinte_ok = 0
     for e in exs:
-        r = analyser(modele, e["texte"], e["registre"], traits_de)
+        r = analyser(modele, e["texte"], e["registre"], traits_de, confirmation)
         or_ = cibles(e)
         pred_rouge = r["teinte"] != "aucune"
         compte["rouge", pred_rouge, "rouge" in or_] += 1

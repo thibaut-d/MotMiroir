@@ -62,7 +62,12 @@ PHRASES = [
     "JAMAIIIS, TRÈÈÈS", "24/7 et 1/2 heure", "10/10 !", "le 5/3/2026", "🤷‍♀️ 🤦🏽‍♂️", "je t'aime <3",
     "<30 degrés", "Tu n'as pas lu le chapitre iii", "ouiiii", "wwww mmm XXX",
     "taxd", "👨‍👩‍👧 dimanche", "Rose arrive à 3 h", "ALLEEEZ !!!",
+    "Encore merci pour le repas !!",  # H1 seul, non confirmé par la tête rouge
     "Rdv le 1er mars 2026 à 9 h, 15,50 €", "constructor et __proto__, toString",
+)] + [(t, "formel") for t in (
+    # Un critère ou une famille se déclenche seul : la tête rouge ne confirme pas.
+    "Si on prend le 14, je peux réserver la salle.", "Tu m'envoies un petit mot de confirmation ?",
+    "Si tu préfères, on peut décaler à mardi.",
 )]
 
 DECOUPES = [

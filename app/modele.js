@@ -234,16 +234,24 @@
     return s < MOYEN ? "clair" : s < SOUTENU ? "moyen" : "soutenu";
   }
 
+  // Critère ou famille de A à F ou H : ceux qui colorent la phrase en rouge.
+  function colore(nom) {
+    const famille = nom.startsWith("fam:") ? nom.slice(4) : RE_CRITERE.test(nom) ? nom[0] : "";
+    return famille !== "" && "ABCDEFH".includes(famille);
+  }
+
   function analyser(modele, texte, registre) {
     if (!RE_LETTRE_OU_CHIFFRE.test(texte)) {
       return { criteres: {}, atouts: {}, familles: [], score: 0.0, teinte: "aucune", rouge: 0.0 };
     }
     const p = probabilites(modele, texte, registre);
     const ensemble = new Set(Object.keys(p).filter((n) => p[n] >= modele.tetes[n].seuil));
+    // Rien n'est coloré si la tête rouge dit non ; la famille G et les atouts n'en dépendent pas.
+    if (!ensemble.has("rouge")) {
+      for (const nom of Array.from(ensemble)) if (colore(nom)) ensemble.delete(nom);
+    }
     // H1 précise une phrase déjà jugée problématique (voir inference.py).
-    const signale = ensemble.has("rouge") ||
-      Array.from(ensemble).some((c) => RE_CRITERE.test(c) && "ABCDEF".includes(c[0]));
-    if (signale && traits(texte, registre).some((x) => TRAITS_H1.includes(x))) {
+    if (ensemble.has("rouge") && traits(texte, registre).some((x) => TRAITS_H1.includes(x))) {
       ensemble.add("H1");
       ensemble.add("fam:H");
     }
