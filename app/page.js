@@ -1,19 +1,15 @@
-// Étape 1 : le petit modèle relit chaque phrase terminée, dans le navigateur.
+// Étape 1 : le petit modèle relit chaque phrase terminée, dans le navigateur. Et les trois vues de la page.
 (function (global) {
   "use strict";
   const $ = (id) => document.getElementById(id);
   const G = global.MOTMIROIR_GRILLE, EXEMPLES = global.MOTMIROIR_EXEMPLES;
-  const zone = $("message"), registre = $("registre"), cartes = $("cartes"), resume = $("resume");
+  const zone = $("message"), registre = $("registre"), fiche = $("fiche"), resume = $("resume");
   const M = global.MOTMIROIR_MODELE, MM = global.MotMiroir;
-
-  if (!M || !MM || M.pretraitement !== MM.PRETRAITEMENT_VERSION) {
-    resume.textContent = "Le petit modèle n'a pas pu se charger. Rechargez la page.";
-    return;
-  }
-
-  let etat = { texte: "", phrases: [], analyses: 0 }, exemple = null, choisie = -1, vues = "";
-  let brouillon = null; // {texte, registre} écrit par le visiteur, rendu par « Écrire le mien »
-  const abonnes = [], surExemple = [];
+  const NIVEAUX = { clair: "À relire", moyen: "Peut mal passer", soutenu: "Risque fort", aucune: "Demande peu claire" };
+  const RANG = { aucune: 0, clair: 1, moyen: 2, soutenu: 3 };
+  const VERDICTS = { confirme: "Confirmé", fausse_alerte: "Fausse alerte", manque: "Ajouté par le LLM" };
+  const PROCHE = 0.35; // une famille reconnue est précisée par son critère le plus probable au-dessus de ce score
+  const RAISONS_MAX = 3;
 
   function creer(balise, classe, texte) {
     const e = document.createElement(balise);
@@ -21,6 +17,15 @@
     if (texte !== undefined) e.textContent = texte;
     return e;
   }
+
+  for (const p of document.querySelectorAll(".points")) {
+    for (let i = 0; i < 100; i++) p.append(creer("i", i < Number(p.dataset.nombre) ? "plein" : ""));
+  }
+
+  let etat = { texte: "", phrases: [], analyses: 0 }, exemple = null, choisie = -1, vue = "", vueFiche = "";
+  let brouillon = null; // {texte, registre} écrit par le visiteur, rendu quand il revient à son message
+  let avis = null;      // {registre, phrases: Map(texte → {verdict, criteres, remarque})}, posé par second-avis.js
+  const abonnes = [], surExemple = [];
 
   // Un appel anonyme, sans texte ; son échec ne change rien pour le visiteur.
   function compter(evenement) {
@@ -33,47 +38,106 @@
   function analyser(texte) {
     const a = MM.analyser(M, texte, registre.value);
     a.g = a.familles.includes("G") || Object.keys(a.criteres).some((c) => c[0] === "G");
+    a.p = MM.probabilites(M, MM.sansCitations(texte), registre.value);
     return a;
   }
 
+  function verdict(phrase) {
+    const v = avis && avis.registre === registre.value && avis.phrases.get(phrase.texte);
+    return v && v.verdict !== "rien" ? v : null;
+  }
+  const marque = (phrase) => ({ fausse_alerte: "leve", manque: "ajout" })[(verdict(phrase) || {}).verdict] || "";
   const signalee = (a) => !!a && (a.teinte !== "aucune" || a.g);
+  const aRevoir = (p) => signalee(p.analyse) || !!verdict(p);
 
-  // Libellés à afficher et conseil du critère le plus grave, sinon de la famille, sinon général.
+  // Toutes les raisons retenues, de la plus probable à la moins probable, chacune avec son conseil.
   function expliquer(a) {
-    const codes = Object.keys(a.criteres).sort((x, y) => a.criteres[y] - a.criteres[x] || (x < y ? -1 : 1));
-    const familles = a.familles.filter((f) => !codes.some((c) => c[0] === f));
-    const noms = codes.map((c) => G.criteres[c].libelle).concat(codes.length ? [] : familles.map((f) => G.familles[f].libelle));
-    const conseil = codes.length ? G.criteres[codes[0]].conseil : familles.length ? G.familles[familles[0]].conseil : G.general;
-    return { noms: noms.length ? noms : ["À relire"], conseil };
+    const codes = Object.keys(a.criteres), familles = [];
+    for (const f of a.familles) {
+      if (codes.some((c) => c[0] === f)) continue;
+      const proche = Object.keys(G.criteres).filter((c) => c[0] === f && a.p[c] >= PROCHE).sort((x, y) => a.p[y] - a.p[x])[0];
+      if (proche) codes.push(proche);
+      else familles.push({ ...G.familles[f], p: a.p["fam:" + f] });
+    }
+    const raisons = codes.map((c) => ({ ...G.criteres[c], p: a.p[c] }));
+    if (!raisons.length) raisons.push(...familles);
+    if (!raisons.length) raisons.push({ libelle: "À relire", court: G.general, p: a.rouge });
+    return raisons.sort((x, y) => (y.p ?? 0) - (x.p ?? 0)).slice(0, RAISONS_MAX);
+  }
+
+  function rendreRaison(r) {
+    const bloc = creer("div", "raison"), nom = creer("div", "nom", r.libelle);
+    bloc.append(nom);
+    if (r.p !== undefined) {
+      const jauge = creer("progress"), pour = Math.round(r.p * 100);
+      nom.append(creer("span", "", pour + " %"));
+      jauge.max = 100;
+      jauge.value = pour;
+      jauge.setAttribute("aria-label", "Score");
+      bloc.append(jauge);
+    }
+    bloc.append(creer("p", "", r.court));
+    return bloc;
   }
 
   function choisir(i) {
     choisie = i;
     editeur.choisir(i);
-    for (const c of cartes.querySelectorAll(".carte")) {
-      c.classList.toggle("choisie", Number(c.dataset.phrase) === i);
+    rendreFiche();
+  }
+
+  function rendreFiche() {
+    const liste = etat.phrases.map((p, i) => i).filter((i) => aRevoir(etat.phrases[i]));
+    const p = etat.phrases[choisie], rang = liste.indexOf(choisie);
+    fiche.hidden = rang < 0;
+    const v = rang < 0 ? null : verdict(p);
+    // Reconstruire une fiche identique ferait perdre sa place au clavier.
+    const nouvelle = rang < 0 ? "" : JSON.stringify([liste, choisie, p.texte, registre.value, v]);
+    if (nouvelle === vueFiche) return;
+    vueFiche = nouvelle;
+    const actif = document.activeElement && fiche.contains(document.activeElement) ? document.activeElement.dataset.sens : null;
+    fiche.replaceChildren();
+    if (rang < 0) return;
+    const tete = creer("div", "fiche-tete");
+    const niveau = v ? creer("span", "niveau renfort", VERDICTS[v.verdict])
+      : creer("span", "niveau t-" + p.analyse.teinte, NIVEAUX[p.analyse.teinte]);
+    tete.append(niveau);
+    if (liste.length > 1) {
+      const pas = creer("div", "pas");
+      const bouton = (sens, signe, nom) => {
+        const b = creer("button", "", signe);
+        b.type = "button";
+        b.dataset.sens = sens;
+        b.setAttribute("aria-label", nom);
+        b.addEventListener("click", () => choisir(liste[(rang + Number(sens) + liste.length) % liste.length]));
+        return b;
+      };
+      pas.append(bouton("-1", "‹", "Phrase signalée précédente"), creer("span", "", rang + 1 + " sur " + liste.length),
+        bouton("1", "›", "Phrase signalée suivante"));
+      tete.append(pas);
     }
+    fiche.append(tete, creer("p", "cache", p.texte));
+    if (v) {
+      const noms = v.criteres.map((c) => G.criteres[c].libelle).join(", ");
+      const bloc = creer("div", "raison");
+      if (noms) bloc.append(creer("div", "nom", noms));
+      bloc.append(creer("p", "", v.remarque));
+      fiche.append(bloc);
+    } else fiche.append(...expliquer(p.analyse).map(rendreRaison));
+    if (actif) { const b = fiche.querySelector('[data-sens="' + actif + '"]'); if (b) b.focus(); }
   }
 
   function afficher() {
-    const signalees = etat.phrases.map((p, i) => [p, i]).filter(([p]) => signalee(p.analyse));
-    // Reconstruire des cartes identiques ferait perdre sa place au clavier.
-    const nouvelles = JSON.stringify(signalees.map(([p, i]) => [i, p.texte, p.analyse.criteres, p.analyse.familles, p.analyse.teinte]));
-    if (nouvelles !== vues) cartes.replaceChildren(...signalees.map(([p, i]) => {
-      const { noms, conseil } = expliquer(p.analyse);
-      const li = creer("li"), carte = creer("button", "carte"), extrait = creer("span", "extrait");
-      carte.type = "button";
-      carte.dataset.phrase = i;
-      extrait.append(creer("span", p.analyse.teinte !== "aucune" ? "t-" + p.analyse.teinte : "g", p.texte));
-      carte.append(extrait, creer("span", "noms", noms.join(" · ")), creer("span", "conseil", conseil));
-      carte.addEventListener("click", () => choisir(i));
-      li.append(carte);
-      return li;
-    }));
-    vues = nouvelles;
-    const n = etat.phrases.length, k = signalees.length, lues = etat.phrases.filter((p) => p.analyse).length;
-    resume.textContent = !n ? "Écrivez un message, ou partez d'un exemple."
-      : k ? (k > 1 ? k + " phrases signalées" : "1 phrase signalée") + " sur " + n + "."
+    const n = etat.phrases.length, revoir = etat.phrases.filter(aRevoir), lues = etat.phrases.filter((p) => p.analyse).length;
+    const reste = revoir.filter((p) => (verdict(p) || {}).verdict !== "fausse_alerte").length;
+    if (!etat.phrases[choisie] || !aRevoir(etat.phrases[choisie])) {
+      const poids = (p) => (p.analyse ? RANG[p.analyse.teinte] : 0);
+      choisie = revoir.length ? etat.phrases.indexOf(revoir.reduce((x, y) => (poids(y) > poids(x) ? y : x))) : -1;
+      editeur.choisir(choisie);
+    }
+    rendreFiche();
+    resume.textContent = !n ? "Chaque phrase est relue quand vous la terminez."
+      : reste ? (reste > 1 ? reste + " phrases à revoir" : "1 phrase à revoir") + " sur " + n + "."
       : lues < n ? "Chaque phrase est relue quand vous la terminez."
       : "Rien n'est signalé. Cela ne garantit pas que le message passera bien.";
     const alertes = etat.phrases.filter((p) => p.analyse).map((p) => global.MotMiroirAlerte.reperer(p.texte));
@@ -84,70 +148,127 @@
 
   function afficherCompteur() {
     const a = etat.analyses, cout = global.MOTMIROIR_MESURES && global.MOTMIROIR_MESURES.cout_moyen;
-    let texte = (a > 1 ? a + " phrases analysées" : a + " phrase analysée") + " ici, pour 0 $ et sans envoyer votre texte.";
+    let texte = (a > 1 ? a + " phrases relues" : a + " phrase relue") + " sur votre appareil : 0 $.";
     if (cout && a) {
-      texte += " Appeler le LLM à chaque fois aurait coûté environ " +
+      texte += " Avec un LLM à chaque fois : environ " +
         (a * cout).toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " $.";
     }
     $("compteur").textContent = texte;
   }
 
-  function marquerExemple() {
-    const intact = exemple && zone.value === exemple.texte && registre.value === exemple.registre;
-    for (const b of $("exemples").children) {
-      b.setAttribute("aria-pressed", String(!!intact && b.dataset.id === exemple.id));
+  const exempleIntact = () => (exemple && zone.value === exemple.texte && registre.value === exemple.registre ? exemple : null);
+
+  function rendreTete() {
+    const x = exempleIntact(), avatar = $("avatar");
+    $("qui").textContent = x ? x.titre : "Votre message";
+    avatar.hidden = !x;
+    if (x) {
+      avatar.className = "avatar a-" + EXEMPLES.indexOf(x);
+      avatar.textContent = initiale(x);
     }
-    return intact ? exemple : null;
   }
 
+  const initiale = (x) => x.titre.replace(/^(Le|Votre) /, "")[0].toUpperCase();
+
   const editeur = global.MotMiroirEditeur.creer(zone, $("calque"), {
-    pause: 1200, analyser,
+    pause: 1200, analyser, marque,
     surChangement(e) {
       etat = e;
       afficher();
-      const intact = marquerExemple();
-      for (const f of abonnes) f(etat, intact);
+      rendreTete();
+      for (const f of abonnes) f(etat, exempleIntact());
     },
-    surChoix: choisir, // sans défiler : le visiteur est en train d'écrire
+    surChoix: (i) => { if (aRevoir(etat.phrases[i])) choisir(i); }, // sans défiler : le visiteur est en train d'écrire
   });
 
-  function ouvrir(x) {
-    exemple = x;
-    registre.value = x.registre;
-    editeur.reinitialiser(x.texte);
+  function garderBrouillon() {
+    if (!exempleIntact()) brouillon = zone.value.trim() ? { texte: zone.value, registre: registre.value } : null;
   }
 
-  const VIDE = { id: "", titre: "Écrire le mien", registre: "non_precise", texte: "" };
-  for (const x of EXEMPLES.concat(VIDE)) {
-    const b = creer("button", "", x.titre);
+  function ouvrir(x, texte) {
+    exemple = x;
+    registre.value = texte.registre;
+    choisie = -1;
+    editeur.reinitialiser(texte.texte);
+  }
+
+  // Vues : #relire, #ecrire, #exemple-<id>, #coulisses.
+  function router(premiere) {
+    const ancre = location.hash.slice(1), x = EXEMPLES.find((e) => ancre === "exemple-" + e.id);
+    const demandee = x || ancre === "ecrire" ? ancre : ancre === "coulisses" ? ancre : "relire";
+    if (demandee === vue) return;
+    vue = demandee;
+    garderBrouillon();
+    if (x) {
+      if (exempleIntact() !== x) ouvrir(x, x);
+      for (const f of surExemple) f(x);
+    } else if (vue === "ecrire" && exempleIntact()) {
+      ouvrir(null, brouillon || { texte: "", registre: "non_precise" });
+      for (const f of surExemple) f({ texte: zone.value });
+    }
+    const section = x || vue === "ecrire" ? "message" : vue;
+    for (const s of ["relire", "message", "coulisses"]) $("v-" + s).hidden = s !== section;
+    for (const o of document.querySelectorAll("[data-onglet]")) {
+      if ((section === "coulisses") === (o.dataset.onglet === "coulisses")) o.setAttribute("aria-current", "page");
+      else o.removeAttribute("aria-current");
+    }
+    $("saisie").textContent = brouillon ? brouillon.texte.trim().slice(0, 120) : "Écrivez votre message…";
+    $("saisie").classList.toggle("brouillon", !!brouillon);
+    if (premiere) return;
+    global.scrollTo(0, 0);
+    if (vue === "ecrire") zone.focus();
+    else $("v-" + section).querySelector("h1").focus({ preventScroll: true });
+  }
+
+  function aller(ancre) {
+    location.hash = ancre;
+    router();
+  }
+
+  EXEMPLES.forEach((x, i) => {
+    const li = creer("li"), b = creer("button"), textes = creer("span"), avatar = creer("span", "avatar a-" + i, initiale(x));
     b.type = "button";
     b.dataset.id = x.id;
+    avatar.setAttribute("aria-hidden", "true");
+    textes.append(creer("strong", "", x.titre), creer("span", "apercu", x.texte));
+    b.append(avatar, textes);
     b.addEventListener("click", () => {
-      const intact = marquerExemple();
-      if (!intact) brouillon = zone.value.trim() ? { id: "", texte: zone.value, registre: registre.value } : null;
-      if (x === VIDE) {
-        if (intact) ouvrir(brouillon || VIDE);
-        zone.focus();
-        return;
-      }
-      ouvrir(x);
-      for (const f of surExemple) f(x);
+      aller("exemple-" + x.id);
       compter("exemple");
     });
-    $("exemples").append(b);
+    li.append(b);
+    $("exemples").append(li);
+  });
+
+  if (!M || !MM || M.pretraitement !== MM.PRETRAITEMENT_VERSION) {
+    $("saisie").disabled = true;
+    $("saisie").textContent = "Le petit modèle n'a pas pu se charger. Rechargez la page.";
+    for (const b of $("exemples").querySelectorAll("button")) b.disabled = true;
+    return;
   }
+
+  $("saisie").addEventListener("click", () => aller("ecrire"));
   registre.addEventListener("change", () => editeur.reinitialiser());
+  global.addEventListener("hashchange", () => router());
 
   global.MotMiroirPage = {
-    creer, compter, signalee,
+    creer, compter, signalee, exempleIntact, aller, VERDICTS,
     etat: () => etat,
-    exempleIntact: marquerExemple,
     terminer: () => editeur.terminer(),
+    // Marque les phrases du message selon l'avis ; null l'efface. Une phrase réécrite perd sa marque.
+    poserAvis(nouveau) {
+      avis = nouveau;
+      if (avis) {
+        const i = etat.phrases.findIndex((p) => ["fausse_alerte", "manque"].includes((verdict(p) || {}).verdict));
+        if (i >= 0) choisie = i;
+      }
+      editeur.choisir(choisie);
+      afficher();
+    },
     surExemple(f) { surExemple.push(f); },
-    abonner(f) { abonnes.push(f); f(etat, marquerExemple()); },
+    abonner(f) { abonnes.push(f); f(etat, exempleIntact()); },
   };
 
-  // Le premier exemple est déjà dans la page : on garde ce que le visiteur a pu taper entre-temps.
-  exemple = EXEMPLES[0];
-  editeur.reinitialiser();
+  editeur.reinitialiser(); // le navigateur a pu rendre un texte au rechargement
+  router(true);
 })(window);

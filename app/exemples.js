@@ -3,7 +3,7 @@
 window.MOTMIROIR_EXEMPLES = [
  {
   "id": "collegue",
-  "titre": "Collègue",
+  "titre": "Karim, collègue",
   "registre": "professionnel",
   "texte": "Salut Karim. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?",
   "avis": {
@@ -78,7 +78,7 @@ window.MOTMIROIR_EXEMPLES = [
  },
  {
   "id": "couple",
-  "titre": "Couple",
+  "titre": "Votre conjoint",
   "registre": "proche",
   "texte": "Tu es un amour d'avoir préparé le dîner hier. Mais tu ne me préviens jamais quand tu rentres tard. Quand on aime quelqu'un, on pense à l'appeler. J'aimerais qu'on trouve une solution ensemble.",
   "avis": {
@@ -152,7 +152,7 @@ window.MOTMIROIR_EXEMPLES = [
  },
  {
   "id": "voisin",
-  "titre": "Voisin",
+  "titre": "Le voisin",
   "registre": "formel",
   "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines. Soit vous le faites taire, soit j'appelle la mairie. Merci d'avance pour votre immense sens du respect.",
   "avis": {
@@ -213,7 +213,7 @@ window.MOTMIROIR_EXEMPLES = [
  },
  {
   "id": "client",
-  "titre": "Client",
+  "titre": "Service client",
   "registre": "professionnel",
   "texte": "Madame, j'attends ma commande depuis le 3 décembre. Votre service est lamentable. Vous me prenez vraiment pour un idiot. Je souhaite être remboursé avant vendredi.",
   "avis": {
@@ -287,7 +287,7 @@ window.MOTMIROIR_EXEMPLES = [
  },
  {
   "id": "banal",
-  "titre": "Message banal",
+  "titre": "Léa",
   "registre": "proche",
   "texte": "Coucou Léa, merci pour samedi, c'était super. Tu peux me rendre mon livre quand tu passes ? On se voit dimanche chez maman.",
   "avis": {

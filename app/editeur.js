@@ -35,7 +35,8 @@
     return suite;
   }
 
-  // options : pause (ms), analyser(texte) → {teinte, g}, surChangement({texte, phrases, analyses}), surChoix(i)
+  // options : pause (ms), analyser(texte) → {teinte, g}, surChangement({texte, phrases, analyses}), surChoix(i),
+  // marque(phrase) → classe à ajouter, facultatif
   function creer(zone, calque, options) {
     let cache = new Map(), phrases = [], analyses = 0, choisie = -1, minuterie = null;
 
@@ -71,7 +72,7 @@
         const span = document.createElement("span");
         const a = s.analyse;
         span.className = "phrase" + (a && a.teinte !== "aucune" ? " t-" + a.teinte : "") + (a && a.g ? " g" : "") +
-          (i === choisie ? " choisie" : "");
+          (options.marque && options.marque(s) ? " " + options.marque(s) : "") + (i === choisie ? " choisie" : "");
         span.textContent = texte.slice(s.debut, s.fin);
         morceaux.append(span);
         place = s.fin;

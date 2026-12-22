@@ -15,13 +15,12 @@ REMPLACEMENTS = [
      "Sauf pour les exemples non modifiés, les réponses du LLM sont simulées."),
     ("en second recours</title>\n", "en second recours</title>\n" + '<meta name="claude:search" content="Version d\'essai de MotMiroir, un outil pour relire '
      "un message délicat en français. On écrit un message, un petit modèle colore les phrases qui peuvent mal passer et "
-     'donne un conseil ; l\'avis du LLM est enregistré pour les exemples, simulé sinon. Page de texte sobre, avec exemples et explication de la démarche.">\n'),
+     'donne un conseil ; l\'avis du LLM est enregistré pour les exemples, simulé sinon. Présentation de messagerie, avec exemples et coulisses du projet.">\n'),
     ('<script src="grille.js" defer></script>', '<script src="essai.js"></script>\n<script src="grille.js" defer></script>'),
-    ("  </header>", "    " + BANDEAU + "\n  </header>"),
+    ("  </header>\n", "  </header>\n  " + BANDEAU + "\n"),
     ("Votre message part chez OpenAI. Nous ne le gardons pas.",
      "En ligne, votre message partira chez OpenAI. Dans cet essai, rien ne part."),
-    ('<a href="contact.html">Contact et questions sur vos données</a>',
-     "Contact et questions sur vos données : page désactivée dans cet essai."),
+    (' <a href="contact.html">Contact</a>', ""),
 ]
 
 
@@ -34,6 +33,8 @@ def preparer(dist=RACINE / "dist-essai"):
     shutil.rmtree(dist, ignore_errors=True)
     shutil.copytree(APP, dist, ignore=shutil.ignore_patterns(*ECARTES, "contact.html"))
     shutil.copy(Path(__file__).with_name("essai.js"), dist)
+    methode = (APP / "methode.html").read_text(encoding="utf-8")
+    (dist / "methode.html").write_text(methode.replace(' <a href="contact.html">Contact</a>', ""), encoding="utf-8", newline="\n")
     (dist / "index.html").write_text(html, encoding="utf-8", newline="\n")
     return dist
 

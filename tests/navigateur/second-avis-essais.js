@@ -15,8 +15,11 @@
   for (const x of X) x.avis = null;
   window.MOTMIROIR_MESURES = { cout_moyen: null };
 
+  const exemple = (id) => { P.aller("relire"); $("#exemples [data-id=" + id + "]").click(); };
+  exemple("collegue");
+
   // Service injoignable au chargement : l'étape 1 marche et le parcours à copier existe.
-  vrai(document.querySelectorAll("#cartes .carte").length === 2, "étape 1 sans service");
+  vrai(!$("#fiche").hidden, "étape 1 sans service");
   vrai(!bouton.disabled, "bouton actif sur un exemple");
   bouton.click(); await attendre(20);
   vrai($("#erreur").textContent.includes("n'a pas pu être joint"), "réseau coupé expliqué");
@@ -37,9 +40,15 @@
   bouton.click(); await attendre(20);
   egal(avis().length, n, "exemple enregistré : aucun appel");
   let t = $("#reponse").textContent;
+  egal($("#bilan").textContent, "1 confirmée1 corrigée1 ajoutée", "bilan");
+  egal([...$$("#calque .phrase")].map((x) => [x.classList.contains("leve"), x.classList.contains("ajout")]),
+    [[false, false], [false, false], [true, false], [false, true]], "le message porte les corrections");
+  vrai($("#appel").hidden, "pas de second appel à proposer");
+  let fiches = "";
+  for (let i = 0; i < 3; i++) { fiches += $("#fiche").textContent; $("#fiche [data-sens='1']").click(); }
   vrai(t.includes("Réponse enregistrée le 22 décembre 2026 avec Claude Sonnet 5.5, sans appel."), "mention enregistrée");
-  vrai(["Confirmé", "Fausse alerte du petit modèle", "Manqué par le petit modèle", "Généralisation"].every((x) => t.includes(x)), "verdicts");
-  vrai(!t.includes("Remarque 1."), "les phrases sans changement ne sont pas listées");
+  vrai(["Confirmé", "Fausse alerte", "Ajouté par le LLM", "Généralisation", "Remarque 2.", "Remarque 3.", "Remarque 4."].every((x) => fiches.includes(x)), "verdicts");
+  vrai(!fiches.includes("Remarque 1."), "les phrases sans changement ne sont pas listées");
   vrai(t.includes("<img src=x onerror=alert(1)>") && !$("#reponse img"), "texte brut");
   vrai($("#reponse .encart").textContent.includes("3114"), "encart demandé par le LLM");
   vrai(!visible("#perime"), "avis à jour");
@@ -49,14 +58,14 @@
   REPONSES["/api/avis"] = repondre();
   REPONSES["/api/etat"] = [200, { restants: 2, budget: true, simule: false }];
   $("#registre").value = "proche"; $("#registre").dispatchEvent(new Event("change"));
-  vrai(visible("#perime"), "registre changé : version précédente");
+  vrai(visible("#perime") && visible("#appel"), "registre changé : version précédente");
   bouton.click(); await attendre(20);
   egal([avis().length, avis().at(-1).corps.registre], [n + 1, "proche"], "registre changé : un appel");
   vrai($("#reponse").textContent.includes("Avis de Claude Sonnet 5.5, demandé à l'instant."), "mention en direct");
   vrai(!$("#reponse").textContent.includes("enregistrée"), "jamais dite enregistrée");
   vrai($("#restants").textContent.includes("2 avis restants"), "compte à jour");
   taper(X[0].texte + "!");
-  vrai($("#perime").textContent.includes("Cet avis porte sur la version précédente de votre message."), "marqué après modification");
+  vrai($("#perime").textContent.includes("Le message a changé depuis le second avis."), "marqué après modification");
 
   // Double clic, et modification pendant l'attente.
   n = avis().length;
@@ -90,7 +99,7 @@
     REPONSES["/api/etat"] = [200, Object.assign({ simule: false }, e)];
     await window.MotMiroirSecondAvis.actualiser();
     vrai(bouton.disabled && $("#restants").textContent.length > 0, "bouton inactif : " + JSON.stringify(e));
-    $("#exemples [data-id=collegue]").click();
+    exemple("collegue");
     vrai(!bouton.disabled, "mais la réponse enregistrée reste disponible");
     taper("Autre chose.");
   }
@@ -115,7 +124,8 @@
   taper("Tu es toujours en retard. Et deux. Et trois.");
   $("#colle").value = "Voici :\n```json\n" + colle + "\n```"; $("#afficher").click();
   t = $("#reponse").textContent;
-  vrai(t.includes("Réponse que vous avez collée.") && t.includes("Collée.") && t.includes("Conseil collé."), "collage affiché");
+  vrai(t.includes("Réponse que vous avez collée.") && t.includes("Conseil collé."), "collage affiché");
+  vrai($("#fiche").textContent.includes("Collée."), "remarque collée");
   vrai(visible("#perime"), "le collage porte sur le texte copié");
   vrai(!$("#reponse .precedent"), "pas de comparaison avec l'avis d'un autre texte");
   egal($("#erreur-colle").textContent, "", "erreur de collage effacée");
@@ -138,12 +148,16 @@
   // Vider la zone pour réécrire garde l'avis, marqué comme ancien.
   taper("");
   vrai($("#reponse").textContent.includes("Conseil collé.") && visible("#perime"), "zone vidée : avis gardé");
-  $("#exemples [data-id='']").click();
-  vrai($("#reponse").textContent.includes("Conseil collé."), "« Écrire le mien » garde l'avis");
 
   // Changer d'exemple efface l'avis d'un autre message.
-  $("#exemples [data-id=voisin]").click();
-  egal($("#reponse").textContent, "", "avis d'un autre message effacé");
+  exemple("voisin");
+  egal([$("#reponse").textContent, $("#bilan").hidden], ["", true], "avis d'un autre message effacé");
+  X.find((x) => x.id === "voisin").avis = null;
+  REPONSES["/api/avis"] = repondre();
+  bouton.click(); await attendre(30);
+  vrai(!$("#bilan").hidden, "avis sur l'exemple");
+  P.aller("ecrire");
+  egal([$("#reponse").textContent, $("#bilan").hidden], ["", true], "l'avis d'un exemple ne suit pas le brouillon");
 
   // Compteur d'économies.
   vrai(!/aurait coûté/.test($("#compteur").textContent), "pas de montant sans mesure");

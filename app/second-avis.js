@@ -5,9 +5,6 @@
   if (!P) return;
   const $ = (id) => document.getElementById(id);
   const bouton = $("demander"), copier = $("copier"), registre = $("registre");
-  const VERDICTS = {
-    confirme: "Confirmé", fausse_alerte: "Fausse alerte du petit modèle", manque: "Manqué par le petit modèle",
-  };
   const ERREURS = {
     quota: "Vous avez utilisé vos avis du mois.",
     cadence: "Trop de demandes d'affilée. Réessayez dans quelques minutes.",
@@ -19,7 +16,7 @@
   const SUITE = " Vous pouvez utiliser votre propre LLM ci-dessous.";
   let service = null;    // dernier état connu du service, null s'il est injoignable
   let enAttente = false;
-  let affiche = null;    // {texte, registre} du message sur lequel porte l'avis affiché
+  let affiche = null;    // {texte, registre, demande, avis, source} du dernier avis affiché
   let copie = null;      // {demande, texte, registre} au moment de la copie
 
   function photographier() {
@@ -46,10 +43,12 @@
     const exemple = P.exempleIntact(), enregistre = !!(exemple && exemple.avis);
     const raison = enregistre ? "" : empechement(P.etat().phrases);
     bouton.disabled = enAttente || !!raison;
-    $("restants").textContent = enregistre ? "Pour cet exemple, la réponse est déjà enregistrée : rien n'est envoyé."
+    $("restants").textContent = enregistre ? "Ici, la réponse est déjà enregistrée : rien n'est envoyé."
       : raison || (service ? service.restants + " avis restant" + (service.restants > 1 ? "s" : "") + " ce mois-ci." : "");
     $("bandeau").hidden = !(service && service.simule);
-    $("perime").hidden = !affiche || (affiche.texte === P.etat().texte && affiche.registre === registre.value);
+    const aJour = !!affiche && affiche.texte === P.etat().texte && affiche.registre === registre.value;
+    $("perime").hidden = !affiche || aJour;
+    $("appel").hidden = aJour && !enAttente;
     if (copier.open) $("prompt").value = V.prompt(photographier().demande);
   }
 
@@ -71,38 +70,49 @@
   function effacer() {
     affiche = null;
     $("reponse").replaceChildren();
+    $("bilan").hidden = true;
+    P.poserAvis(null);
+  }
+
+  const pluriel = (n, mot) => n + " " + mot + (n > 1 ? "s" : "");
+  const BILAN = [["confirme", "confirmée"], ["fausse_alerte", "corrigée"], ["manque", "ajoutée"]];
+
+  function resumer(avis) {
+    const lignes = BILAN.map(([v, mot]) => [avis.phrases.filter((p) => p.verdict === v).length, mot]).filter(([n]) => n)
+      .map(([n, mot]) => pluriel(n, mot));
+    $("bilan").replaceChildren(...(lignes.length ? lignes : ["Le LLM ne signale rien"]).map((l) => P.creer("li", "", l)));
+    $("bilan").hidden = false;
   }
 
   // Pour comparer deux LLM : l'avis déjà affiché sur le même message, replié sous le nouveau.
   function garder(photo) {
     if (!affiche || affiche.texte !== photo.texte || affiche.registre !== photo.registre) return null;
-    const precedent = P.creer("details", "precedent");
-    for (const x of $("reponse").querySelectorAll(".precedent")) x.remove();
-    precedent.append(P.creer("summary", "", "Comparer avec l'avis précédent"), ...$("reponse").childNodes);
-    return precedent;
+    const e = P.creer, bloc = e("details", "pli precedent"), liste = e("ul");
+    for (const p of affiche.avis.phrases) {
+      if (p.verdict === "rien") continue;
+      const li = e("li"), noms = p.criteres.map((c) => G.criteres[c].libelle).join(", ");
+      li.append(e("strong", "", P.VERDICTS[p.verdict] + (noms ? " : " + noms : "")),
+        e("p", "", affiche.demande.phrases[p.n - 1].texte), e("p", "note", p.remarque));
+      liste.append(li);
+    }
+    bloc.append(e("summary", "", "Comparer avec l'avis précédent"), liste, e("p", "", affiche.avis.conseil), e("p", "note", affiche.source));
+    return bloc;
   }
 
   function montrer(avis, photo, source) {
-    const e = P.creer, bloc = $("reponse"), encart = e("div", "encart"), liste = e("ol", "cartes");
+    const e = P.creer, encart = e("div", "encart"), ensemble = e("details", "pli ensemble");
     global.MotMiroirAlerte.afficher(encart, avis.alerte);
-    for (const p of avis.phrases) {
-      if (p.verdict === "rien") continue;
-      const carte = e("li", "carte"), noms = p.criteres.map((c) => G.criteres[c].libelle).join(" · ");
-      carte.append(e("span", "extrait", photo.demande.phrases[p.n - 1].texte),
-        e("span", "noms", VERDICTS[p.verdict] + (noms ? " : " + noms : "")), e("span", "conseil", p.remarque));
-      liste.append(carte);
-    }
+    ensemble.append(e("summary", "", "Conseil d'ensemble"), e("p", "", avis.conseil));
     const ancien = garder(photo);
-    bloc.replaceChildren(encart, e("h3", "", "Ce que le second avis change"));
-    if (liste.children.length) bloc.append(liste);
-    else bloc.append(e("p", "", "Le LLM ne signale rien, lui non plus. Cela ne garantit pas que le message passera bien."));
-    bloc.append(e("h3", "", "Conseil pour ce message"), e("p", "grand-conseil", avis.conseil), e("p", "note", source));
-    if (ancien) bloc.append(ancien);
-    affiche = photo;
+    $("reponse").replaceChildren(encart, ensemble, e("p", "note", source));
+    if (ancien) $("reponse").append(ancien);
+    resumer(avis);
+    affiche = Object.assign({ avis, source }, photo);
+    P.poserAvis({ registre: photo.registre, phrases: new Map(avis.phrases.map((p) => [photo.demande.phrases[p.n - 1].texte, p])) });
     dire("");
     rafraichir();
-    bloc.focus({ preventScroll: true });
-    bloc.scrollIntoView({ block: "nearest" });
+    $("bilan").focus({ preventScroll: true });
+    $("v-message").scrollIntoView({ block: "start" }); // les changements se lisent dans le message
   }
 
   function echouer(raison) {
@@ -143,7 +153,7 @@
     }
     P.terminer();
     enAttente = true;
-    $("attente").textContent = "Le LLM relit votre message. Cela prend en général quelques secondes.";
+    $("attente").textContent = "Le LLM relit votre message…";
     rafraichir();
     await appeler(photographier());
     enAttente = false;

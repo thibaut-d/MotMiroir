@@ -33,6 +33,12 @@ class Grille(unittest.TestCase):
         for c in self.g["criteres"].values():
             self.assertIsNone(re.search(r"\[|\*\*", c["definition"] + c["conseil"]))
 
+    def test_conseils_courts(self):
+        page = fichiers()[RACINE / "app" / "grille.js"]
+        g = json.loads(page[page.index("= {") + 2:page.rindex(";")])
+        for c in [*g["criteres"].values(), *g["familles"].values()]:
+            self.assertTrue(0 < len(c["court"]) <= 65, c["court"])
+
     def test_fichiers_generes_a_jour(self):
         for chemin, contenu in fichiers().items():
             self.assertEqual(chemin.read_text(encoding="utf-8"), contenu, chemin.name)

@@ -5,6 +5,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 INDEX = (RACINE / "app" / "index.html").read_text(encoding="utf-8").replace("\u00a0", " ")
+METHODE = (RACINE / "app" / "methode.html").read_text(encoding="utf-8").replace("\u00a0", " ")
 CONTACT = (RACINE / "app" / "contact.html").read_text(encoding="utf-8").replace("\u00a0", " ")
 RAPPORT = (RACINE / "entrainement" / "README.md").read_text(encoding="utf-8")
 COURTES = (RACINE / "docs/superpowers/specs/2026-12-22-phrases-courtes-design.md").read_text(encoding="utf-8")
@@ -12,7 +13,7 @@ ADRESSE = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 
 
 def ligne(debut):
-    m = re.search(rf"<tr><td>{debut}.*?</tr>", INDEX)
+    m = re.search(rf"<tr><td>{debut}.*?</tr>", METHODE)
     return re.findall(r"(\d+) %", m.group(0))
 
 
@@ -27,14 +28,16 @@ class Textes(unittest.TestCase):
         self.assertIn("43 sur 60 (72 %)", COURTES)
         self.assertIn("13 sur 57 (23 %)", COURTES)
         for texte in ("851 Ko", "0,15 ms", "de 0,26 à 0,35", "540 messages", "696", "48 "):
-            self.assertIn(texte, INDEX)
+            self.assertIn(texte, METHODE)
             self.assertIn(texte, RAPPORT)
         self.assertIn("contre 80 % et 13 % sans cette règle", RAPPORT)
+        self.assertEqual(re.findall(r'data-nombre="(\d+)"', INDEX), ligne("Messages fictifs"))
+        self.assertEqual(re.findall(r"<figcaption>(\d+) ", INDEX), ligne("Messages fictifs"))
 
     def test_fournisseur_nomme_pres_du_bouton(self):
         apres = INDEX[INDEX.index('id="demander"'):][:400]
         self.assertIn("OpenAI", apres)
-        self.assertNotIn("Anthropic", INDEX)  # à remettre si Claude est ajouté au service
+        self.assertNotIn("Anthropic", INDEX + METHODE)  # à remettre si Claude est ajouté au service
 
     def test_autre_llm_toujours_propose(self):
         copier = INDEX[INDEX.index('<details id="copier"'):]
@@ -49,16 +52,17 @@ class Textes(unittest.TestCase):
                     self.assertEqual(adresses, set(), f.name)
 
     def test_source_des_prenoms(self):
-        self.assertIn("Fichier des prénoms de l'INSEE", INDEX)
-        self.assertIn("Licence Ouverte", INDEX)
+        self.assertIn("Fichier des prénoms de l'INSEE", METHODE)
+        self.assertIn("Licence Ouverte", METHODE)
 
     def test_liens(self):
         self.assertIn("https://www.linkedin.com/in/", INDEX)
         self.assertNotIn("github.com", INDEX)
         self.assertIn('href="contact.html"', INDEX)
+        self.assertIn('href="methode.html"', INDEX)
 
     def test_aucun_script_ni_style_en_ligne(self):
-        for page in (INDEX, CONTACT):
+        for page in (INDEX, METHODE, CONTACT):
             self.assertIsNone(re.search(r"<script(?![^>]*src=)|<style|\sstyle=|\son\w+=", page))
 
     def test_formulaire(self):
@@ -67,7 +71,7 @@ class Textes(unittest.TestCase):
         self.assertNotIn("<script", CONTACT)
 
     def test_fichiers_references_existent(self):
-        for page in (INDEX, CONTACT):
+        for page in (INDEX, METHODE, CONTACT):
             for f in re.findall(r'(?:src|href)="([\w.-]+\.(?:js|css|html))"', page):
                 self.assertTrue((RACINE / "app" / f).exists(), f)
         self.assertNotIn("&amp;amp;", unescape(INDEX))

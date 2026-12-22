@@ -31,30 +31,45 @@
   };
   for (const [attendu, textes] of Object.entries(cas)) for (const t of textes) egal(A.reperer(t), attendu, t);
 
-  // Au chargement : le premier exemple est déjà relu.
-  const zone = $("#message"), cartes = () => $$("#cartes .carte");
-  egal(zone.value, X[0].texte, "premier exemple affiché");
-  egal(document.documentElement.dataset.statique, X[0].texte, "le HTML contient déjà ce texte");
-  egal(cartes().length, 2, "deux phrases signalées dans le premier exemple");
-  vrai(cartes()[0].textContent.includes("Généralisation"), "libellé du critère");
-  vrai(cartes()[0].textContent.includes(G.criteres.B3.conseil), "conseil du critère");
-  egal($$("#calque .phrase").length, 4, "quatre phrases dans le calque");
+  // Au chargement : la liste des exemples, pas encore de message.
+  const zone = $("#message"), P = window.MotMiroirPage, texteFiche = () => $("#fiche").textContent;
+  const signalees = () => $$("#calque .phrase").filter((p) => /\bt-|\bg\b/.test(p.className));
+  const vues = () => ["relire", "message", "coulisses"].filter((v) => !$("#v-" + v).hidden);
+  const exemple = (id) => $("#exemples [data-id=" + id + "]").click();
+  const revenir = () => P.aller("relire");
+  egal([vues(), zone.value, X.length, $$("#exemples button").length], [["relire"], "", 5, 5], "accueil");
+  vrai($$("#exemples button").every((b, i) => b.textContent.includes(X[i].titre) && b.textContent.includes(X[i].texte)), "nom et aperçu");
+
+  exemple("collegue");
+  egal([vues(), zone.value, $("#qui").textContent], [["message"], X[0].texte, X[0].titre], "un exemple ouvre son message");
+  egal([signalees().length, $$("#calque .phrase").length], [2, 4], "deux phrases signalées sur quatre");
+  vrai($("#resume").textContent.includes("2 phrases à revoir sur 4"), "résumé");
+  vrai(texteFiche().includes("Généralisation") && texteFiche().includes(G.criteres.B3.court), "la fiche s'ouvre avec raison et conseil");
   vrai($("#encart").hidden, "pas d'encart");
-  egal(X.length, 5, "cinq exemples");
 
   function taper(t) {
     zone.value = t; zone.setSelectionRange(t.length, t.length); zone.dispatchEvent(new Event("input"));
   }
   const avant = APPELS.length;
-  taper("Tu es un amour d'avoir préparé le dîner hier.");
-  egal(cartes().length, 1, "compliment coloré à tort");
-  const m = window.MotMiroir.analyser(window.MOTMIROIR_MODELE, zone.value, $("#registre").value);
-  egal(Object.keys(m.criteres), [], "sans critère");
-  vrai(cartes()[0].textContent.includes(G.familles[m.familles[0]].conseil), "conseil de la famille");
+  // Toutes les raisons, de la plus probable à la moins probable, chacune avec son score et son conseil.
+  $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
+  taper("Tu ne préviens jamais personne.");
+  const p = window.MotMiroir.probabilites(window.MOTMIROIR_MODELE, zone.value, "professionnel");
+  const raisons = $$("#fiche .raison");
+  vrai(raisons.length >= 2 && texteFiche().includes("Reproche") && texteFiche().includes("Jugement sur la personne"), "plusieurs raisons");
+  vrai(texteFiche().includes("Généralisation"), "famille reconnue précisée par son critère");
+  const scores = raisons.map((r) => Number(r.querySelector("progress").value));
+  egal(scores, scores.slice().sort((x, y) => y - x), "par probabilité");
+  vrai(scores.includes(Math.round(p.C1 * 100)), "score du modèle");
+  vrai(raisons.every((r) => r.querySelector("p").textContent.length > 5), "un conseil par raison");
+
+  revenir(); exemple("couple");
+  vrai(texteFiche().includes(G.familles.F.court) || texteFiche().includes("Indirect"), "famille seule : son conseil");
+  $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
   taper("À cause de toi, j'ai présenté ta partie sans préparation.");
-  vrai(cartes()[0].textContent.includes(G.general), "conseil général");
+  vrai(texteFiche().includes(G.general), "conseil général");
   taper("On se voit dimanche chez maman.");
-  egal(cartes().length, 0, "rien de signalé");
+  egal([signalees().length, $("#fiche").hidden], [0, true], "rien de signalé");
   vrai($("#resume").textContent.includes("Rien n'est signalé. Cela ne garantit pas que le message passera bien."), "sans garantie");
   taper("");
   egal([$("#resume").textContent.includes("signalé"), $$("#calque .phrase").length], [false, 0], "zone vide");
@@ -66,52 +81,59 @@
   vrai($("#encart").hidden, "phrase en cours : on attend");
   await attendre(1300);
   vrai(!$("#encart").hidden, "encart après la pause");
-  egal(APPELS.length, avant, "aucune requête pendant la frappe");
+  egal(APPELS.slice(avant).filter((a) => a.url !== "/api/compte").length, 0, "aucune requête pendant la frappe");
 
-  taper("Tu es toujours en retard. Tu es nul.");
-  cartes()[1].click();
-  egal($$("#calque .phrase").map((p) => p.classList.contains("choisie")), [false, true], "carte vers phrase");
+  // Toucher une phrase ouvre sa fiche ; les flèches passent d'une phrase signalée à l'autre.
+  const choisies = () => $$("#calque .phrase").map((x) => x.classList.contains("choisie"));
+  taper("Tu es toujours en retard. Merci. Tu es nul.");
+  $("#fiche [data-sens='1']").focus();
+  $("#fiche [data-sens='1']").click();
+  const apres = choisies();
+  egal([apres[1], apres.filter(Boolean).length], [false, 1], "la flèche saute la phrase anodine");
+  vrai(document.activeElement.dataset.sens === "1", "le clavier reste sur la flèche");
   zone.setSelectionRange(3, 3); zone.dispatchEvent(new Event("click"));
-  egal(cartes().map((c) => c.classList.contains("choisie")), [true, false], "phrase vers carte");
+  egal(choisies(), [true, false, false], "phrase touchée");
+  zone.setSelectionRange(28, 28); zone.dispatchEvent(new Event("click"));
+  egal(choisies(), [true, false, false], "toucher une phrase anodine ne change rien");
 
-  // Toucher une phrase pour la corriger ne déplace pas la page.
   let defilements = 0;
   Element.prototype.scrollIntoView = () => { defilements++; };
   taper("Tu es nul. ".repeat(14));
   zone.setSelectionRange(140, 140); zone.dispatchEvent(new Event("click"));
-  egal([defilements, cartes()[12].classList.contains("choisie")], [0, true], "pas de défilement");
+  egal([defilements, choisies()[12]], [0, true], "pas de défilement");
 
   // Rien n'est reconstruit sans changement : le clavier et le lecteur d'écran restent en place.
-  taper("Je vais me tuer. Tu es nul. Et puis");
-  const carteAvant = cartes()[0], encartAvant = $("#encart").firstChild;
-  carteAvant.focus();
+  taper("Je vais me tuer. Tu es nul. Tu es toujours en retard. Et puis");
+  const fleche = $("#fiche [data-sens='1']"), encartAvant = $("#encart").firstChild;
+  fleche.focus();
   await attendre(1300);
-  egal([cartes()[0] === carteAvant, document.activeElement === carteAvant, $("#encart").firstChild === encartAvant],
-    [true, true, true], "cartes et encart conservés");
+  egal([$("#fiche [data-sens='1']") === fleche, document.activeElement === fleche, $("#encart").firstChild === encartAvant],
+    [true, true, true], "fiche et encart conservés");
 
   // Le brouillon du visiteur revient après un détour par un exemple.
   taper("Mon brouillon à moi.");
   $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
-  $("#exemples [data-id=voisin]").click();
-  $("#exemples [data-id=client]").click();
-  $("#exemples [data-id='']").click();
-  egal([zone.value, $("#registre").value], ["Mon brouillon à moi.", "formel"], "brouillon rendu");
-  $("#exemples [data-id='']").click();
-  egal(zone.value, "Mon brouillon à moi.", "un second clic n'efface rien");
+  revenir();
+  vrai($("#saisie").textContent.includes("Mon brouillon"), "brouillon annoncé à l'accueil");
+  exemple("voisin"); revenir(); exemple("client"); revenir();
+  $("#saisie").click();
+  egal([zone.value, $("#registre").value, vues()], ["Mon brouillon à moi.", "formel", ["message"]], "brouillon rendu");
+  P.aller("coulisses");
+  egal([vues(), $$("[data-onglet][aria-current]").map((a) => a.dataset.onglet)], [["coulisses"], ["coulisses"]], "coulisses");
+  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 73], [100, 8]], "grilles de points");
+  P.aller("ecrire");
+  egal(zone.value, "Mon brouillon à moi.", "un détour par les coulisses n'efface rien");
   taper("");
-  $("#registre").value = "non_precise"; $("#registre").dispatchEvent(new Event("change"));
 
-  for (const b of $$("#exemples button")) {
-    b.click();
-    const x = X.find((e) => e.id === b.dataset.id);
-    egal([zone.value, $("#registre").value], x ? [x.texte, x.registre] : ["", "non_precise"], "exemple " + b.textContent);
-    egal($$("#exemples button[aria-pressed=true]").length, 1, "un seul exemple actif");
+  for (const x of X) {
+    revenir(); exemple(x.id);
+    egal([zone.value, $("#registre").value, $("#qui").textContent], [x.texte, x.registre, x.titre], "exemple " + x.id);
   }
-  $("#exemples [data-id=banal]").click();
-  egal(cartes().length, 0, "message banal : rien");
-  zone.dispatchEvent(new Event("input"));
+  egal([signalees().length, $("#fiche").hidden], [0, true], "message banal : rien");
   taper(zone.value + " Bises.");
-  egal($$("#exemples button[aria-pressed=true]").length, 0, "exemple modifié");
-  vrai(/\d+ phrases analysées/.test($("#compteur").textContent), "compteur");
+  egal($("#qui").textContent, "Votre message", "exemple modifié");
+  history.back(); await attendre(600);
+  egal(vues(), ["relire"], "le bouton retour du navigateur marche");
+  vrai(/\d+ phrases relues/.test($("#compteur").textContent), "compteur");
   finir();
 })();

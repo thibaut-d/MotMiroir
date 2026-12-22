@@ -66,7 +66,7 @@ class Verifications(unittest.TestCase):
                 (app / nom).write_text(f"window.{variable} = {json.dumps(valeur)};\n", encoding="utf-8")
             preparer(app, dist)
             noms = {f.name for f in dist.iterdir()}
-            self.assertLessEqual({"index.html", "contact.html", "modele-donnees.js", "second-avis.js"}, noms)
+            self.assertLessEqual({"index.html", "methode.html", "contact.html", "modele-donnees.js", "second-avis.js"}, noms)
             for f in ("modele-donnees.js", "index.html"):
                 self.assertEqual(gzip.decompress((dist / f"{f}.gz").read_bytes()), (dist / f).read_bytes())
             poids = sum((dist / f"{f}.gz").stat().st_size for f in ("modele-donnees.js", "lexiques.js"))

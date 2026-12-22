@@ -21,54 +21,57 @@
 </head>
 <body>
 <main>
-  <header>
-    <h1>MotMiroir</h1>
-    <p class="chapeau">Relisez un message délicat avant de l'envoyer. Un petit modèle travaille dans votre navigateur. Un LLM n'intervient que si vous le demandez.</p>
+  <header class="barre">
+    <strong class="marque">MotMiroir</strong>
+    <nav class="onglets" aria-label="Pages"><a href="#relire" data-onglet="relire" aria-current="page">Relire</a><a href="#coulisses" data-onglet="coulisses">Coulisses</a></nav>
   </header>
 
-  <section id="outil" aria-label="Relire un message">
-    <div id="exemples" class="exemples" role="group" aria-label="Partir d'un exemple"></div>
-
-    <label for="message" class="etiquette">Votre message</label>
-    <div class="zone">
-      <div id="calque" aria-hidden="true"></div>
-      <textarea id="message" autocomplete="off" spellcheck="true" aria-describedby="resume" placeholder="Écrivez ou collez votre message…">Salut Karim. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?</textarea>
-    </div>
-
-    <div class="sous-zone">
-      <label for="registre">Vous écrivez à
-        <select id="registre" autocomplete="off">
-          <option value="non_precise">non précisé</option>
-          <option value="proche">un proche</option>
-          <option value="professionnel" selected>quelqu'un du travail</option>
-          <option value="formel">quelqu'un que vous vouvoyez</option>
-        </select>
-      </label>
-      <p class="legende" aria-hidden="true">
-        <span class="l-clair">à relire</span><span class="l-moyen">peut mal passer</span><span class="l-soutenu">risque fort</span><span class="l-g">demande peu claire</span>
-      </p>
-    </div>
-
-    <div id="encart" class="encart" role="status" hidden></div>
-    <p id="resume" role="status">Le petit modèle se charge…</p>
-    <ol id="cartes" class="cartes"></ol>
-    <p id="compteur" class="note"></p>
+  <section id="v-relire" class="vue">
+    <h1 tabindex="-1">Ce message va‑t‑il bien passer ?</h1>
+    <button type="button" id="saisie" class="saisie">Écrivez votre message…</button>
+    <h2>Ou essayez avec un exemple</h2>
+    <ul id="exemples" class="fils"></ul>
+    <noscript><p>Cette démo a besoin de JavaScript : le petit modèle tourne dans votre navigateur.</p></noscript>
   </section>
 
-  <section id="avis" aria-labelledby="titre-avis">
-    <h2 id="titre-avis">Besoin d'un avis plus fin ?</h2>
-    <p>Le petit modèle réagit aux mots. Un LLM comprend mieux le contexte, mais chaque appel coûte de l'argent : il reste un second recours.</p>
-    <p id="bandeau" class="bandeau" hidden>Version de développement : les réponses du LLM sont simulées.</p>
-    <button type="button" id="demander" class="bouton" disabled>Demander l'avis du LLM</button>
-    <p class="note">Votre message part chez OpenAI. Nous ne le gardons pas. <span id="restants"></span></p>
-    <p id="attente" role="status"></p>
-    <p id="erreur" class="erreur" role="alert" hidden></p>
-    <p id="perime" class="bandeau" role="status" hidden>Cet avis porte sur la version précédente de votre message.</p>
-    <div id="reponse" tabindex="-1"></div>
+  <section id="v-message" class="vue" hidden>
+    <div class="tete">
+      <a href="#relire" class="retour" aria-label="Retour aux messages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <span id="avatar" class="avatar" aria-hidden="true"></span>
+      <h1 id="qui" tabindex="-1">Votre message</h1>
+    </div>
+    <label for="message" class="cache">Votre message</label>
+    <div class="zone">
+      <div id="calque" aria-hidden="true"></div>
+      <textarea id="message" autocomplete="off" spellcheck="true" aria-describedby="resume" placeholder="Écrivez ou collez votre message…"></textarea>
+    </div>
+    <label for="registre" class="registre">Vous écrivez à
+      <select id="registre" autocomplete="off">
+        <option value="non_precise" selected>non précisé</option>
+        <option value="proche">un proche</option>
+        <option value="professionnel">quelqu'un du travail</option>
+        <option value="formel">quelqu'un que vous vouvoyez</option>
+      </select>
+    </label>
 
-    <p class="autre">Par commodité, la démo appelle GPT-6.1 Sol, réglé pour répondre vite et à bas coût. Pour un LLM plus puissant, ou pour comparer, copiez la même consigne dans celui de votre choix. Il n'y a pas de limite.</p>
-    <details id="copier" class="copier">
+    <div id="encart" class="encart" role="status" hidden></div>
+    <p id="attente" class="attente" role="status"></p>
+    <ul id="bilan" class="bilan" tabindex="-1" aria-label="Ce que le second avis change" hidden></ul>
+    <p id="resume" role="status">Le petit modèle se charge…</p>
+    <div id="fiche" class="fiche" hidden></div>
+    <p id="perime" class="note" role="status" hidden>Le message a changé depuis le second avis.</p>
+
+    <p id="bandeau" class="bandeau" hidden>Version de développement : les réponses du LLM sont simulées.</p>
+    <div id="appel">
+      <button type="button" id="demander" class="bouton large" disabled>Demander un second avis</button>
+      <p class="note">Votre message part chez OpenAI. Nous ne le gardons pas. <span id="restants"></span></p>
+    </div>
+    <p id="erreur" class="erreur" role="alert" hidden></p>
+    <div id="reponse"></div>
+
+    <details id="copier" class="pli">
       <summary>Utiliser le LLM de votre choix</summary>
+      <p>Pour un LLM plus puissant, ou pour comparer. Sans limite.</p>
       <ol>
         <li>
           <label for="prompt">Copiez cette consigne. Elle contient votre message.</label>
@@ -85,68 +88,31 @@
         </li>
       </ol>
     </details>
+    <p id="compteur" class="note"></p>
   </section>
 
-  <section id="demarche" aria-labelledby="titre-demarche">
-    <h2 id="titre-demarche">Comment ça marche</h2>
-    <p>Envoyer chaque phrase à un LLM marcherait, mais il faudrait payer et transmettre le texte à chaque fois. Cette démo essaie une cascade : un modèle minuscule fait le premier tri sur l'appareil, et le LLM ne sert que pour les cas où l'on en a besoin.</p>
-
-    <svg class="schema" viewBox="0 0 340 330" role="img" aria-labelledby="schema-titre">
-      <title id="schema-titre">Chaque phrase passe par le petit modèle, dans le navigateur, qui donne un conseil. Si l'auteur le demande, le message entier part vers le LLM, qui confirme, corrige ou complète.</title>
-      <defs><marker id="pointe" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8Z" fill="context-stroke"/></marker></defs>
-      <rect class="boite" x="20" y="10" width="300" height="50" rx="6"/><text x="36" y="40">Vous terminez une phrase</text>
-      <path class="fleche" d="M170 60V92" marker-end="url(#pointe)"/>
-      <rect class="boite" x="20" y="94" width="300" height="84" rx="6"/><text x="36" y="122">Petit modèle, dans votre navigateur</text>
-      <text class="petit" x="36" y="144">à chaque phrase, environ 0,15 ms</text><text class="petit" x="36" y="163">0 $, aucun texte envoyé</text>
-      <path class="fleche option" d="M170 178V232" marker-end="url(#pointe)"/><text class="petit" x="182" y="210">si vous le demandez</text>
-      <rect class="boite option" x="20" y="234" width="300" height="84" rx="6"/><text x="36" y="262">LLM, chez son fournisseur</text>
-      <text class="petit" x="36" y="284">message entier, quelques secondes</text><text class="petit" x="36" y="303">chaque appel est payant</text>
-    </svg>
-
-    <h3>Les données</h3>
-    <p>Le petit modèle a appris sur 540 messages fictifs et 696 phrases ajoutées pour les cas rares. Tous ont été écrits par des LLM, et les étiquettes viennent aussi de LLM, qui suivaient une grille de 32 critères : généralisation, menace, sous-entendu, etc. Aucun message réel n'a servi.</p>
-    <p>Pour reconnaître les prénoms, le modèle utilise une liste tirée du <a href="https://www.insee.fr/fr/statistiques/8595130?sommaire=8595113">Fichier des prénoms de l'INSEE</a> (naissances de 1900 à 2025), sous Licence Ouverte.</p>
-
-    <h3>Le petit modèle</h3>
-    <p>C'est un sac de mots : il regarde quels mots, paires de mots et morceaux de mots sont présents, puis 48 régressions logistiques décident. Il pèse 851 Ko et répond en 0,15 ms environ, mesuré sur un ordinateur. Le même calcul existe en Python et en JavaScript, et un test vérifie que les deux donnent le même résultat.</p>
-
-    <h3>Ce qui a marché, et ce qui n'a pas marché</h3>
-    <p>Chaque règle de décision a été écrite avant la mesure. Voici quatre idées essayées ; deux ont été abandonnées.</p>
-    <div class="tableau"><table>
-      <thead><tr><th scope="col">Idée</th><th scope="col">Effet mesuré</th><th scope="col">Décision</th></tr></thead>
-      <tbody>
-        <tr><td>Ajouter des phrases écrites par un LLM pour les critères rares</td><td>score F1 moyen de ces critères : de 0,26 à 0,35</td><td>gardée</td></tr>
-        <tr><td>Ne colorer que si la question générale « cette phrase pose-t-elle problème ? » répond oui</td><td>fausses alertes : de 13 % à 8 % ; phrases repérées : de 80 % à 73 %</td><td>gardée</td></tr>
-        <tr><td>Fabriquer des variantes avec des synonymes et des fautes de frappe</td><td>aucun gain démontré</td><td>abandonnée</td></tr>
-        <tr><td>Ajouter des paires de phrases presque identiques, l'une anodine, l'autre non</td><td>aucune baisse démontrée des fausses alertes</td><td>abandonnée</td></tr>
-      </tbody>
-    </table></div>
-
-    <h3>Les limites</h3>
-    <div class="tableau"><table>
-      <thead><tr><th scope="col">Mesuré sur</th><th scope="col">Phrases à problème repérées</th><th scope="col">Phrases anodines colorées à tort</th></tr></thead>
-      <tbody>
-        <tr><td>Messages fictifs, en validation croisée</td><td class="nombre">73 %</td><td class="nombre">8 %</td></tr>
-        <tr><td>60 messages mis de côté, mesurés une seule fois</td><td class="nombre">86 %</td><td class="nombre">20 %</td></tr>
-        <tr><td>117 phrases courtes, dont beaucoup écrites pour le piéger</td><td class="nombre">72 %</td><td class="nombre">23 %</td></tr>
-      </tbody>
-    </table></div>
-    <p>La deuxième ligne date d'avant les deux dernières règles d'affichage. Nous n'avons pas refait la mesure, pour ne pas user ce test.</p>
-    <p>Le modèle ne comprend pas les phrases. « Tu es un amour » ressemble pour lui à « Tu es un égoïste », et l'ironie lui échappe. L'exemple « Couple » a été choisi pour montrer ce genre d'erreur. L'outil suit une grille : il ne sait pas comment une personne précise recevra votre message.</p>
-
-    <h3>Pourquoi il n'y a pas de match contre le LLM</h3>
-    <p>Les étiquettes ont été écrites par des modèles Claude, pas par des personnes. S'en servir pour noter un autre LLM mesurerait surtout son accord avec Claude. La démo montre seulement ce que le second avis confirme, corrige ou ajoute.</p>
-
-    <h3>Vos données et le coût</h3>
-    <p>Le petit modèle travaille sur votre appareil : votre texte n'est pas envoyé. Il ne part que si vous demandez l'avis du LLM. Il passe alors par notre serveur, qui ne l'enregistre pas, puis va chez OpenAI (GPT-6.1 Sol), selon ses propres conditions. Si vous copiez la consigne dans un autre LLM, ce sont les conditions de ce dernier qui s'appliquent.</p>
-    <p>Le budget est de 10 $ par mois, avec 3 avis par adresse IP. Pour compter ces avis, le serveur garde une empreinte de votre adresse, pas l'adresse elle-même, et l'efface à la fin du mois. Des collègues derrière la même connexion partagent donc les mêmes avis. Nous comptons aussi, sans texte ni identité, les exemples ouverts, les avis affichés et les consignes copiées. Il n'y a pas de cookie.</p>
-    <p>Le compteur sous le message multiplie le nombre de phrases analysées par le coût moyen d'un appel au LLM, mesuré sur nos essais.</p>
-    <p>Les exemples ont été écrits et choisis pour la démo. Leurs réponses enregistrées viennent d'un seul appel chacune, sans choisir la meilleure.</p>
+  <section id="v-coulisses" class="vue" hidden>
+    <h1 tabindex="-1">Le petit modèle d'abord, le LLM en renfort</h1>
+    <div class="relais">
+      <div class="etape petit"><h2>Petit modèle</h2><strong>0 $</strong><p>À chaque phrase, dans votre navigateur. Il réagit aux mots.</p></div>
+      <div class="etape grand"><h2>LLM</h2><strong>&lt; 1 centime</strong><p>À la demande, chez OpenAI. Il comprend le contexte.</p></div>
+    </div>
+    <figure class="mesure"><figcaption>73 phrases à problème repérées sur 100</figcaption><div class="points" data-nombre="73" aria-hidden="true"></div></figure>
+    <figure class="mesure"><figcaption>8 phrases anodines colorées à tort sur 100</figcaption><div class="points faux" data-nombre="8" aria-hidden="true"></div></figure>
+    <p class="note">Mesuré sur des messages fictifs. Les phrases pièges font davantage d'erreurs.</p>
+    <h2>Quatre idées testées</h2>
+    <ul class="idees">
+      <li class="oui"><strong>Gardée</strong> Des exemples écrits par un LLM pour les cas rares</li>
+      <li class="oui"><strong>Gardée</strong> Confirmer avant de colorer</li>
+      <li class="non"><strong>Abandonnée</strong> Synonymes et fautes de frappe</li>
+      <li class="non"><strong>Abandonnée</strong> Paires de phrases presque identiques</li>
+    </ul>
+    <p><a href="methode.html" class="bouton second">Lire la méthode et les limites</a></p>
   </section>
 
   <footer>
     <p>MotMiroir est un projet de <a href="https://www.linkedin.com/in/thibautdeveraux" rel="author">Thibaut Deveraux</a>, ingénieur en IA. Voir aussi <a href="https://seedwy.com">Seedwy</a>.</p>
-    <p><a href="contact.html">Contact et questions sur vos données</a></p>
+    <p><a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
   </footer>
 </main>
 </body>
