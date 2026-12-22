@@ -155,6 +155,15 @@ Les paires n'ont pas été retenues. Une analyse sur 5 des 25 plis montre que pr
 - L'objectif et le F1 des critères rares sont rapportés, sans servir à décider.
 - Le modèle n'est pas réentraîné et le test gelé n'est pas remesuré.
 
+## Citations : règle du 22 décembre
+
+La taxonomie (règle 4) n'attribue pas à l'auteur un propos rapporté. La base ne contient presque pas de cas : 3 phrases marquées sur 2 247 hors test, dont aucune avec guillemets. On écrit donc une règle, sans apprentissage.
+
+- **Portée** : le texte entre guillemets est retiré de l'analyse quand un verbe de parole l'introduit ou le suit, sauf si c'est l'auteur qui parle (« je te dis : « … » »). Le reste de la phrase est analysé normalement.
+- **Hors portée** : le discours indirect (« il dit que je suis nul »), les guillemets d'ironie ou de distance, une citation coupée en plusieurs phrases.
+- **Vérification** : 50 phrases écrites par un agent qui ne connaît pas la règle, lues après son écriture : 20 citations blessantes dans une phrase anodine, 20 pièges où l'auteur est lui-même problématique malgré des guillemets, 10 cas de discours indirect pour information.
+- **Adoption** : les fausses alertes sur les 20 citations sont au moins divisées par deux, au plus une détection est perdue sur les 20 pièges, et sur les 25 plis l'objectif ne baisse pas de plus de 0,005 en moyenne et les fausses alertes n'augmentent pas.
+
 ## Ce qui est laissé au réalisateur
 
 - Le contenu exact des lexiques, du dictionnaire de synonymes et de la liste protégée, en respectant les principes ci-dessus.
