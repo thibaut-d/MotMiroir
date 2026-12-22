@@ -3,9 +3,9 @@
 Usage : python -m outils.enregistrer_exemples essais      (écrit app/mesures.js)
         python -m outils.enregistrer_exemples exemples    (écrit app/exemples.js)
 
-Les clés sont lues dans .env. Le total des deux commandes ne peut pas dépasser 1 $ : avant chaque
+Les clés sont lues dans .env ; une seule suffit, et son fournisseur fait alors tous les appels. Le total des deux commandes ne peut pas dépasser 1 $ : avant chaque
 appel, son coût maximal doit tenir dans ce qui reste. Tout est consigné dans donnees/demo/appels.json,
-et rien n'est relancé : un message déjà essayé ou un exemple déjà enregistré est sauté.
+et rien n'est relancé : un message déjà essayé avec le même LLM ou un exemple déjà enregistré est sauté.
 """
 import datetime
 import json
@@ -14,9 +14,12 @@ import sys
 import time
 from pathlib import Path
 
+import anthropic
+import openai
+
 from outils.preparer_site import APP, RACINE, demande_de, lire_js
 from serveur.consigne import ReponseInvalide, controler
-from serveur.fournisseurs import Echec, clients
+from serveur.fournisseurs import DELAI, Echec, Sol, Sonnet
 
 JOURNAL = RACINE / "donnees" / "demo" / "appels.json"
 PLAFOND = 1_000_000  # micro-dollars
@@ -51,15 +54,26 @@ class PlafondAtteint(Exception):
 
 
 def charger_cles(chemin=RACINE / ".env"):
-    """Met les deux clés dans l'environnement, sans jamais les afficher."""
+    """Met les clés de .env dans l'environnement, sans jamais les afficher, et rend le nom de celles qu'on a."""
     if chemin.exists():
         for ligne in chemin.read_text(encoding="utf-8-sig").splitlines():
             nom, egal, valeur = ligne.partition("=")
             if egal and nom.strip() in CLES and valeur.strip():
                 os.environ[nom.strip()] = valeur.strip().strip("\"'")
-    manquantes = [c for c in CLES if not os.environ.get(c)]
-    if manquantes:
-        raise SystemExit("Clé absente de .env : " + ", ".join(manquantes))
+    presentes = [c for c in CLES if os.environ.get(c)]
+    if not presentes:
+        raise SystemExit("Aucune clé dans .env : " + " ou ".join(CLES))
+    return presentes
+
+
+def disponibles(cles):
+    """Sonnet d'abord, puis Sol, pour les seules clés présentes."""
+    liste = []
+    if "ANTHROPIC_API_KEY" in cles:
+        liste.append(Sonnet(anthropic.Anthropic(max_retries=0, timeout=DELAI)))
+    if "OPENAI_API_KEY" in cles:
+        liste.append(Sol(openai.OpenAI(max_retries=0, timeout=DELAI)))
+    return liste
 
 
 def lire_journal(chemin):
@@ -109,10 +123,11 @@ def ecrire_js(chemin, valeur):
 
 def essais(fournisseurs, app=APP, chemin=JOURNAL):
     journal = lire_journal(chemin)
-    faits = {a["nom"] for a in journal}
+    faits = {(a["nom"], a["modele"]) for a in journal}
     for nom, rang, registre, texte in ESSAIS:
-        if f"essai:{nom}" not in faits:
-            montrer(appeler(f"essai:{nom}", fournisseurs[rang], demande_de(texte, registre), journal, chemin))
+        f = fournisseurs[min(rang, len(fournisseurs) - 1)]
+        if (f"essai:{nom}", f.libelle) not in faits:
+            montrer(appeler(f"essai:{nom}", f, demande_de(texte, registre), journal, chemin))
     # Coût d'un avis du LLM principal : c'est lui que la page met en regard du petit modèle.
     principal = [a for a in journal if a["nom"].startswith("essai:") and a["modele"] == fournisseurs[0].libelle and a["reponse"]]
     if not principal:
@@ -153,9 +168,9 @@ def main(args):
     if len(args) != 1 or args[0] not in commandes:
         raise SystemExit(__doc__)
     sys.stdout.reconfigure(encoding="utf-8")
-    charger_cles()
+    fournisseurs = disponibles(charger_cles())
     try:
-        journal = commandes[args[0]](clients())
+        journal = commandes[args[0]](fournisseurs)
     except PlafondAtteint as e:
         raise SystemExit(str(e))
     print(f"\nTotal depuis le début : {sum(a['cout'] for a in journal) / 1e6:.4f} $ en {len(journal)} appels.")

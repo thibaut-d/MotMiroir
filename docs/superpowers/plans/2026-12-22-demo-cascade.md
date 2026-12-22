@@ -254,8 +254,9 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 
 - [x] **Step 1:** Relecture indépendante de toute la branche, et corrections, **avant** tout appel payant.
 - [x] **Préparation (sans clé ni dépense) :** `outils/enregistrer_exemples.py` écrit et testé avec de faux fournisseurs (pire cas des 15 appels, sans secours pour les exemples : 0,92 $) ; version d'essai privée (`outils/preparer_essai.py`) ; brouillon `docs/post-linkedin.md` ; numéros d'aide vérifiés le 22 décembre 2026 (service-public.gouv.fr, 3114.fr, urgence114.fr).
-- [ ] **Step 2:** 10 messages d'essai, dont un qui tente de détourner la consigne et un par fournisseur au moins : coût, durée, respect du schéma. Écrire le coût moyen et la date dans `app/mesures.js`. Arrêt automatique à 1 $.
-- [ ] **Step 3:** Enregistrer un avis par exemple, en un seul passage, sans choisir parmi plusieurs réponses. Si aucune ne corrige une erreur du petit modèle, le dire au porteur et changer d'exemple plutôt que relancer le même.
-- [ ] **Step 4:** Revérifier 3114, 15, 17, 112 et 114 sur service-public.gouv.fr. Suite complète → OK ; `python -m outils.preparer_site` → `dist/` prêt.
-- [ ] **Step 5:** Commit « Enregistrer les avis des exemples ».
+- [x] **Step 2** (avec GPT-6.1 Sol seul, le porteur n'ayant mis que la clé OpenAI ; 10 essais, tous conformes, 0,03 $)**:** 10 messages d'essai, dont un qui tente de détourner la consigne et un par fournisseur au moins : coût, durée, respect du schéma. Écrire le coût moyen et la date dans `app/mesures.js`. Arrêt automatique à 1 $.
+- [x] **Step 3** (5 avis de GPT-6.1 Sol ; les deux erreurs visées sont corrigées)**:** Enregistrer un avis par exemple, en un seul passage, sans choisir parmi plusieurs réponses. Si aucune ne corrige une erreur du petit modèle, le dire au porteur et changer d'exemple plutôt que relancer le même.
+- [x] **Step 4:** Revérifier 3114, 15, 17, 112 et 114 sur service-public.gouv.fr. Suite complète → OK ; `python -m outils.preparer_site` → `dist/` prêt.
+- [x] **Step 5:** Commit « Enregistrer les avis des exemples ».
+- [ ] **Avant la mise en ligne :** ajouter la clé Anthropic, ou adapter la page et le service à OpenAI seul (la page annonce Claude Sonnet d'abord).
 - [ ] **Step 6:** Avec l'accord explicite du porteur : inventaire du serveur, installation (DNS déjà prêt grâce au wildcard du porteur), puis essai réel depuis un téléphone (exemple, avis, contact).

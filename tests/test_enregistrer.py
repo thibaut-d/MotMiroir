@@ -79,13 +79,22 @@ class Enregistrement(unittest.TestCase):
 
     def test_cles(self):
         env = self.app / ".env"
-        env.write_text('# note\nANTHROPIC_API_KEY="abc"\nAUTRE=x\n', encoding="utf-8-sig")
+        env.write_text("ANTHROPIC_API_KEY=\nAUTRE=x\n", encoding="utf-8")
         with mock.patch.dict(os.environ, {}, clear=True):
-            with self.assertRaises(SystemExit) as refus:
+            with self.assertRaises(SystemExit):
                 E.charger_cles(env)
-            self.assertIn("OPENAI_API_KEY", str(refus.exception))
-            self.assertNotIn("abc", str(refus.exception))
-            self.assertEqual(dict(os.environ), {"ANTHROPIC_API_KEY": "abc"})
+            env.write_text('# note\nANTHROPIC_API_KEY=\nOPENAI_API_KEY="abc"\nAUTRE=x\n', encoding="utf-8-sig")
+            self.assertEqual(E.charger_cles(env), ["OPENAI_API_KEY"])
+            self.assertEqual(dict(os.environ), {"OPENAI_API_KEY": "abc"})
+
+    def test_un_seul_fournisseur_puis_un_second(self):
+        b = Faux("B")
+        self.lancer(E.essais, b)
+        self.assertEqual((b.appels, lire_js(self.app / "mesures.js")["appels"]), (10, 10))
+        a = Faux("A", cout=20_000)
+        self.lancer(E.essais, a, b)
+        self.assertEqual((a.appels, b.appels), (8, 10))
+        self.assertEqual(lire_js(self.app / "mesures.js")["cout_moyen"], 0.02)
 
 
 class VersionEssai(unittest.TestCase):

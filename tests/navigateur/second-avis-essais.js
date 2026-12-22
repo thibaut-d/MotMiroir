@@ -11,6 +11,9 @@
       criteres: p.signale.length ? ["B3"] : [], remarque: p.signale.length ? "Une remarque." : "" })),
     conseil: "Un conseil.", alerte: "aucune", modele: "Claude Sonnet 5.5", source: "direct" }, plus)];
   await attendre(50);
+  // Les vrais avis enregistrés et la vraie mesure ne servent pas ici.
+  for (const x of X) x.avis = null;
+  window.MOTMIROIR_MESURES = { cout_moyen: null };
 
   // Service injoignable au chargement : l'étape 1 marche et le parcours à copier existe.
   vrai(document.querySelectorAll("#cartes .carte").length === 2, "étape 1 sans service");

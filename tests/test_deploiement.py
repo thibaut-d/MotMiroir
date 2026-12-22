@@ -56,6 +56,8 @@ class Verifications(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             app, dist = Path(d) / "app", Path(d) / "dist"
             shutil.copytree(APP, app)
+            sans = [{**e, "avis": None} for e in complets()]
+            (app / "exemples.js").write_text(f"window.MOTMIROIR_EXEMPLES = {json.dumps(sans)};\n", encoding="utf-8")
             with self.assertRaises(SystemExit):
                 preparer(app, dist)
             self.assertFalse(dist.exists())
@@ -70,6 +72,11 @@ class Verifications(unittest.TestCase):
             poids = sum((dist / f"{f}.gz").stat().st_size for f in ("modele-donnees.js", "lexiques.js"))
             self.assertEqual(round(poids / 1024), 851)  # le chiffre donné sur la page
             self.assertFalse({"parite.html", "parite-attendu.js"} & noms)
+
+
+class SiteReel(unittest.TestCase):
+    def test_exemples_et_mesures_du_depot(self):
+        self.assertEqual(verifier(lire_js(APP / "exemples.js"), lire_js(APP / "mesures.js")), [])
 
 
 class Installation(unittest.TestCase):

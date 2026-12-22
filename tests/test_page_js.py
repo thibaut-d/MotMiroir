@@ -16,7 +16,8 @@ def exemples():
 class Exemples(unittest.TestCase):
     def test_absents_des_donnees(self):
         base = "".join(p.read_text(encoding="utf-8") for m in ("*.json", "*.jsonl")
-                       for p in (RACINE / "donnees").rglob(m))
+                       for p in (RACINE / "donnees").rglob(m)
+                       if "demo" not in p.parts)  # donnees/demo : journal des appels, jamais appris
         for e in exemples():
             for phrase in re.split(r"(?<=[.?!]) ", e["texte"])[1:]:
                 self.assertNotIn(phrase, base)
