@@ -143,8 +143,8 @@ def test_purge_efface_les_empreintes_du_mois_passe(self): ...
 - Consumes: `systeme`, `contenu`, `SCHEMA`, `controler`, `Compteur`.
 - Produces: `cout_max(fournisseur, demande) -> int` ; `Sonnet(client)`, `Sol(client)` et `Simule()`, chacun avec `nom`, `modele` et `appeler(demande) -> tuple[dict, int]` (réponse brute, coût réel) ; `Echec(cout: int | None)` ; `donner_avis(demande, ip, compteur, fournisseurs) -> dict`, soit l'avis contrôlé plus `{"modele", "source": "direct" | "simule"}` ; lève `Indisponible(raison)`, avec `raison` dans `quota`, `budget`, `panne`.
 
-- [ ] **Step 1:** Relire la documentation : référence `claude-api` pour Sonnet, [page de Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol) pour le nom, les prix et l'effort. Installer `anthropic` et `openai` dans `.venv` ; figer les versions dans `requirements.txt`.
-- [ ] **Step 2: Tests en échec**, avec de faux clients qui enregistrent leurs arguments
+- [x] **Step 1:** Relire la documentation : référence `claude-api` pour Sonnet, [page de Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol) pour le nom, les prix et l'effort. Installer `anthropic` et `openai` dans `.venv` ; figer les versions dans `requirements.txt`.
+- [x] **Step 2: Tests en échec**, avec de faux clients qui enregistrent leurs arguments
 
 ```python
 def test_arguments_sonnet(self):   # effort "low", output_config.format = SCHEMA, ni temperature ni thinking désactivé
@@ -157,8 +157,8 @@ def test_erreur_http_coute_zero(self): ...
 def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sortie maximale
 ```
 
-- [ ] **Step 3:** Écrire. 4 000 jetons de sortie au plus, réflexion comprise ; délai de 40 s ; `max_retries=0`. Jetons d'entrée majorés par le nombre d'octets UTF-8 de la consigne, du contenu et du schéma, plus 1 000. Pas de `fallbacks` côté Anthropic : le secours est Sol, dans son propre budget.
-- [ ] **Step 4:** Relancer → OK. **Step 5:** Commit « Appeler Sonnet, puis Sol en secours ».
+- [x] **Step 3:** Écrire. 4 000 jetons de sortie au plus, réflexion comprise ; délai de 40 s ; `max_retries=0`. Jetons d'entrée majorés par le nombre d'octets UTF-8 de la consigne, du contenu et du schéma, plus 1 000. Pas de `fallbacks` côté Anthropic : le secours est Sol, dans son propre budget.
+- [x] **Step 4:** Relancer → OK. **Step 5:** Commit « Appeler Sonnet, puis Sol en secours ».
 
 ### Task 5: Service HTTP et formulaire de contact
 
