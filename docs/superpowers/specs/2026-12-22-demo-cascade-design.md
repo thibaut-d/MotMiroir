@@ -27,7 +27,7 @@ Ce document remplace, pour la démo, les parties du [cahier des charges](../../c
 - Comparer les scores des deux modèles, ou proclamer un gagnant.
 - Réécrire le message de l'auteur.
 - Comptes, historique, votes, base collaborative, indicateurs de message (I1 à I4), version anglaise.
-- Réentraîner le modèle léger dans ce chantier. Les phrases courtes font l'objet d'un [chantier préalable](2026-12-22-phrases-courtes-design.md), accepté par le porteur.
+- Réentraîner le modèle léger dans ce chantier. Les phrases courtes font l'objet d'un [chantier préalable](2026-12-22-phrases-courtes-design.md), accepté par le porteur. Son premier essai a été refusé : la démo garde le modèle en place, avec l'accord du porteur.
 
 ## Anti-objectifs
 
@@ -163,9 +163,9 @@ Cinq messages courts, un par situation : collègue, couple, voisin, client, et u
 
 ## Architecture
 
-**Hébergement, à approuver par le porteur.** La première version prévoyait Cloudflare Workers. Le formulaire de Seedwy montre que le porteur a déjà un serveur, avec Caddy, Docker et un relais de courrier qui fonctionne. Proposition : y installer la démo, par exemple sur `motmiroir.seedwy.com`.
+**Hébergement : le serveur existant**, approuvé par le porteur le 22 décembre 2026. La première version prévoyait Cloudflare Workers, mais le porteur a déjà un serveur, avec Caddy, Docker et un relais de courrier qui fonctionne. Adresse proposée : `motmiroir.seedwy.com` *(choix de Claude)*.
 
-| | Serveur existant *(proposé)* | Cloudflare Workers |
+| | Serveur existant *(retenu)* | Cloudflare Workers |
 |---|---|---|
 | Compte à créer | aucun | un |
 | Formulaire de contact | relais de courrier déjà en place, sur le même serveur | appel au service de Seedwy, à modifier |
