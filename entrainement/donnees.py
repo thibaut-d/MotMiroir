@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 FAMILLES_ROUGES = set("ABCDEFH")
+CRITERES = [f + str(i) for f, n in zip("ABCDEFGH", (5, 5, 5, 5, 3, 4, 3, 2)) for i in range(1, n + 1)]
 
 
 def exemples(chemin):
@@ -58,8 +59,32 @@ def courtes_retenues(chemin):
             for l in lignes if not l["rejets"]]
 
 
+def historiques(phrases, bilan):
+    """Phrases du corpus de 2021, aux étiquettes partielles : `cibles` donne les têtes positives,
+    `connus` celles dont la réponse est connue. Les autres têtes ignorent la phrase."""
+    lignes = json.loads(Path(phrases).read_text(encoding="utf-8"))
+    gardees = {n: c["tete"] for n, c in
+               json.loads(Path(bilan).read_text(encoding="utf-8"))["correspondances"].items() if c["gardee"]}
+    sortie = []
+    for p in lignes:
+        if p["usage"] not in ("apprentissage", "verification") or p.get("exclue"):
+            continue
+        if p["groupe"] == "anodine":
+            positives, connus = set(), {"rouge", *CRITERES, *("fam:" + f for f in "ABCDEFGH")}
+        else:
+            positives = {"rouge"} | {gardees[t] for t in p["tips"] if t in gardees}
+            positives |= {"fam:" + t[0] for t in positives if t in CRITERES}
+            connus = positives | set(gardees.values())
+        sortie.append({"texte": p["texte"], "registre": "non_precise", "message": f"historique-{p['id']}",
+                       "index": 0, "cible": "", "criteres": {}, "atouts": {}, "augmente": True,
+                       "cibles": positives, "connus": connus})
+    return sortie
+
+
 def cibles(ex):
     """Étiquettes binaires d'une phrase : rouge, familles, critères, atouts."""
+    if "cibles" in ex:
+        return set(ex["cibles"])
     c = set(ex["criteres"]) | set(ex["atouts"])
     familles = {code[0] for code in ex["criteres"]}
     c.update("fam:" + f for f in familles)

@@ -1,0 +1,62 @@
+{
+ "correspondances": {
+  "labelling": {
+   "tete": "A1",
+   "retrouvees": 16,
+   "phrases": 50,
+   "gardee": false
+  },
+  "comparison": {
+   "tete": "A5",
+   "retrouvees": 4,
+   "phrases": 33,
+   "gardee": false
+  },
+  "interpretation": {
+   "tete": "B2",
+   "retrouvees": 15,
+   "phrases": 35,
+   "gardee": false
+  },
+  "generalisation": {
+   "tete": "B3",
+   "retrouvees": 17,
+   "phrases": 62,
+   "gardee": false
+  },
+  "reproach": {
+   "tete": "C1",
+   "retrouvees": 6,
+   "phrases": 90,
+   "gardee": false
+  },
+  "sacrifice": {
+   "tete": "C3",
+   "retrouvees": 10,
+   "phrases": 31,
+   "gardee": false
+  },
+  "unsolicited": {
+   "tete": "fam:D",
+   "retrouvees": 18,
+   "phrases": 38,
+   "gardee": false
+  }
+ },
+ "statuts": {
+  "blessante": {
+   "confirmees": 186,
+   "phrases": 210,
+   "suffisant": true
+  },
+  "anodine": {
+   "confirmees": 29,
+   "phrases": 30,
+   "suffisant": true
+  }
+ },
+ "controle": {
+  "blessante": 87,
+  "anodine": 98
+ }
+}

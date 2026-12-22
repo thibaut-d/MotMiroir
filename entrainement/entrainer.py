@@ -134,13 +134,20 @@ def ajuster(originaux, donnees, val, C, min_df, graine, traits_de=traits, seuil_
     X, Xv = _matrice(donnees, index, traits_de), _matrice(val, index, traits_de)
     cibles_lot = [cibles(e) for e in donnees]
     cibles_val = [cibles(e) for e in val]
+    # Étiquettes partielles (corpus historique) : une tête ignore les phrases dont elle ne sait rien.
+    partielles = any("connus" in e for e in donnees)
+    masse = np.array([e.get("poids", 1.0) for e in donnees])
     tetes, controle, utilises = {}, {}, set()
     for nom in tetes_noms:
         y = np.array([nom in c for c in cibles_lot], dtype=int)
         # alpha = 1/C : C est l'inverse de la régularisation L2 (scikit-learn ≥ 1.10).
         clf = LogisticRegression(alpha=1 / C, class_weight="balanced",
                                  max_iter=5000, random_state=graine)
-        clf.fit(X, y)
+        if partielles:
+            su = np.array([nom in e.get("connus", (nom,)) for e in donnees])
+            clf.fit(X[su], y[su], sample_weight=masse[su])
+        else:
+            clf.fit(X, y)
         w = np.round(clf.coef_[0], 4)
         b = round(float(clf.intercept_[0]), 4)
         nonnuls = [(int(j), float(w[j])) for j in np.nonzero(w)[0]]

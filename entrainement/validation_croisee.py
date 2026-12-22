@@ -1,7 +1,8 @@
 """Compare nettoyage et augmentations par validation croisée répétée, par message.
 
 Usage : python -m entrainement.validation_croisee BASE.jsonl POSITIFS.jsonl SORTIE.json \
-            [--paires PAIRES.jsonl] [--courtes COURTES.jsonl] [--variantes R0,N] [--processus 4]
+            [--paires PAIRES.jsonl] [--courtes COURTES.jsonl] \
+            [--historique PHRASES.json --bilan BILAN.json] [--variantes R0,N] [--processus 4]
 
 Le test gelé n'est jamais lu. Une relance reprend les plis déjà mesurés.
 """
@@ -20,15 +21,15 @@ from pathlib import Path
 from entrainement import pretraitement, pretraitement_v1
 from entrainement.augmentation import variantes_regles
 from entrainement.decision import decider
-from entrainement.donnees import courtes_retenues, exemples, paires_retenues, variantes_llm
+from entrainement.donnees import courtes_retenues, exemples, historiques, paires_retenues, variantes_llm
 from entrainement.entrainer import ajuster, evaluer
 from outils.augmentation_llm import ECARTES, RARES
 
 VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+confirmation", "N+llm+citations", "N+llm+paires",
-             "N+llm+courtes")
-DEMANDENT = {"N+llm+paires": "paires", "N+llm+courtes": "courtes"}
-CONFIRMEES = ("N+llm+confirmation", "N+llm+citations", "N+llm+courtes")
-SANS_CITATIONS = ("N+llm+citations", "N+llm+courtes")
+             "N+llm+courtes", "N+llm+historique")
+DEMANDENT = {"N+llm+paires": "paires", "N+llm+courtes": "courtes", "N+llm+historique": "historique"}
+CONFIRMEES = ("N+llm+confirmation", "N+llm+citations", "N+llm+courtes", "N+llm+historique")
+SANS_CITATIONS = ("N+llm+citations", "N+llm+courtes", "N+llm+historique")
 CRITERES_RARES = frozenset(set(RARES) - ECARTES)
 REGLAGES = {"C": 0.3, "min_df": 2, "seuil_fixe": 0.5}
 
@@ -45,7 +46,7 @@ def plis(messages, k=5, repetitions=5, graine=2029):
     return sortie
 
 
-def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes=()):
+def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes=(), historique=()):
     """(originaux, données augmentées, évaluation). Seules les variantes des
     messages d'apprentissage sont utilisées."""
     if any(e["split"] == "test" for e in exs):
@@ -63,6 +64,12 @@ def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes
         if not courtes:
             raise ValueError("cette variante demande des phrases courtes")
         donnees += [{**c, "split": "entrainement"} for c in courtes]
+    if variante == "N+llm+historique":
+        if not historique:
+            raise ValueError("cette variante demande le corpus historique")
+        # Tout le corpus historique réuni pèse autant que les phrases de la base.
+        poids = len(originaux) / len(historique)
+        donnees += [{**h, "split": "entrainement", "poids": poids} for h in historique]
     if variante == "N+tout" or variante.startswith("N+llm"):
         donnees += [{**v, "split": "entrainement"} for e in originaux
                     for v in llm.get((e["message"], e["index"]), ())]
@@ -76,13 +83,14 @@ def rares_f1(tetes, avec_tete):
     return statistics.mean(f1) if f1 else None
 
 
-def mesurer(base, positifs, paires, courtes, variante, numero):
+def mesurer(base, positifs, paires, courtes, historique, variante, numero):
     exs = [e for e in exemples(base) if e["split"] != "test"]
     apprentissage, _ = plis({e["message"] for e in exs})[numero]
     originaux, donnees, evaluation = donnees_du_pli(exs, apprentissage, variante,
                                                    variantes_llm(positifs), numero,
                                                    paires_retenues(paires) if paires else (),
-                                                   courtes_retenues(courtes) if courtes else ())
+                                                   courtes_retenues(courtes) if courtes else (),
+                                                   historiques(*historique) if historique else ())
     traits_de = (pretraitement_v1 if variante == "R0" else pretraitement).traits
     debut = time.perf_counter()
     modele, _ = ajuster(originaux, donnees, evaluation, graine=1, traits_de=traits_de, **REGLAGES)
@@ -112,9 +120,14 @@ def main(argv=None):
     a.add_argument("sortie", type=Path)
     a.add_argument("--paires")
     a.add_argument("--courtes")
+    a.add_argument("--historique")
+    a.add_argument("--bilan")
     a.add_argument("--variantes")
     a.add_argument("--processus", type=int, default=4)
     args = a.parse_args(argv)
+    if bool(args.historique) != bool(args.bilan):
+        a.error("--historique et --bilan vont ensemble")
+    historique = (args.historique, args.bilan) if args.historique else None
     connues = [v for v in VARIANTES if v not in DEMANDENT or getattr(args, DEMANDENT[v])]
     variantes = args.variantes.split(",") if args.variantes else connues
     if set(variantes) - set(connues):
@@ -130,7 +143,7 @@ def main(argv=None):
             faits = rapport["mesures"].setdefault(v, {})
             for n in range(25):
                 if str(n) not in faits:
-                    taches[executeur.submit(mesurer, args.base, args.positifs, args.paires, args.courtes, v, n)] = (v, n)
+                    taches[executeur.submit(mesurer, args.base, args.positifs, args.paires, args.courtes, historique, v, n)] = (v, n)
         for tache in as_completed(taches):
             v, n = taches[tache]
             rapport["mesures"][v][str(n)] = tache.result()
