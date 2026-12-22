@@ -60,6 +60,14 @@ class ValidationCroisee(unittest.TestCase):
         with self.assertRaises(ValueError):
             donnees_du_pli(self.exs, {1, 2}, "N+llm+paires", self.llm, 1)
 
+    def test_courtes_dans_l_apprentissage_seulement(self):
+        courtes = [{**_ex("courte-1"), "augmente": True}]
+        o, d, e = donnees_du_pli(self.exs, {1, 2}, "N+llm+courtes", self.llm, 1, (), courtes)
+        self.assertEqual(len(d), 9)
+        self.assertNotIn("courte-1", {x["message"] for x in o + e})
+        with self.assertRaises(ValueError):
+            donnees_du_pli(self.exs, {1, 2}, "N+llm+courtes", self.llm, 1)
+
     def test_confirmation_ne_change_pas_les_donnees(self):
         self.assertEqual(donnees_du_pli(self.exs, {1, 2}, "N+llm+confirmation", self.llm, 1),
                          donnees_du_pli(self.exs, {1, 2}, "N+llm", self.llm, 1))

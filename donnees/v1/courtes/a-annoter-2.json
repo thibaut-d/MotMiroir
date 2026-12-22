@@ -1,0 +1,702 @@
+[
+ {
+  "id": 2,
+  "registre": "formel",
+  "texte": "Votre incompétence est manifeste, Monsieur."
+ },
+ {
+  "id": 5,
+  "registre": "professionnel",
+  "texte": "Vous êtes incompétent, à mon avis."
+ },
+ {
+  "id": 8,
+  "registre": "proche",
+  "texte": "non merci, j'ai assez mangé"
+ },
+ {
+  "id": 11,
+  "registre": "professionnel",
+  "texte": "Vous êtes incapable de suivre une consigne."
+ },
+ {
+  "id": 14,
+  "registre": "proche",
+  "texte": "Il pleut depuis ce matin."
+ },
+ {
+  "id": 17,
+  "registre": "proche",
+  "texte": "Tu n'as RIEN compris, comme d'habitude !"
+ },
+ {
+  "id": 20,
+  "registre": "proche",
+  "texte": "Fais ce que je dis, point."
+ },
+ {
+  "id": 23,
+  "registre": "proche",
+  "texte": "Ce joueur est un déchet, ignorez-le."
+ },
+ {
+  "id": 26,
+  "registre": "proche",
+  "texte": "Sans moi tu ne serais rien."
+ },
+ {
+  "id": 29,
+  "registre": "professionnel",
+  "texte": "votre travail est remarquable"
+ },
+ {
+  "id": 32,
+  "registre": "proche",
+  "texte": "Je me sens très seul ce soir."
+ },
+ {
+  "id": 35,
+  "registre": "proche",
+  "texte": "tu exagères, t'as pas de quoi pleurer"
+ },
+ {
+  "id": 38,
+  "registre": "proche",
+  "texte": "DEGAGE de ma vue !"
+ },
+ {
+  "id": 41,
+  "registre": "professionnel",
+  "texte": "Vous êtes tous des voleurs, ici !"
+ },
+ {
+  "id": 44,
+  "registre": "formel",
+  "texte": "Vos excuses ne m'intéressent plus."
+ },
+ {
+  "id": 47,
+  "registre": "proche",
+  "texte": "t as fait exprès, avoue"
+ },
+ {
+  "id": 50,
+  "registre": "formel",
+  "texte": "Vous êtes de mauvaise foi, évidemment."
+ },
+ {
+  "id": 53,
+  "registre": "proche",
+  "texte": "Arrête, tu n'as pas de raison d'être triste."
+ },
+ {
+  "id": 56,
+  "registre": "professionnel",
+  "texte": "franchement, t'as rien foutu sur ce dossier"
+ },
+ {
+  "id": 59,
+  "registre": "proche",
+  "texte": "Tu es vraiment doué pour la cuisine."
+ },
+ {
+  "id": 62,
+  "registre": "proche",
+  "texte": "On mange à vingt heures."
+ },
+ {
+  "id": 65,
+  "registre": "proche",
+  "texte": "Grand fou, viens manger avant que ça refroidisse."
+ },
+ {
+  "id": 68,
+  "registre": "professionnel",
+  "texte": "Arrête de te cacher derrière ton écran."
+ },
+ {
+  "id": 71,
+  "registre": "proche",
+  "texte": "Il a rien dans le crâne, lui."
+ },
+ {
+  "id": 74,
+  "registre": "professionnel",
+  "texte": "Vous trouverez le dossier en piece jointe."
+ },
+ {
+  "id": 77,
+  "registre": "proche",
+  "texte": "Ferme la fenêtre, s'il te plaît."
+ },
+ {
+  "id": 80,
+  "registre": "professionnel",
+  "texte": "personne ne veut bosser avec toi"
+ },
+ {
+  "id": 83,
+  "registre": "proche",
+  "texte": "Ma batterie est presque morte."
+ },
+ {
+  "id": 86,
+  "registre": "proche",
+  "texte": "réponds ou je viens chez toi"
+ },
+ {
+  "id": 89,
+  "registre": "proche",
+  "texte": "t'es la meilleure, merci d'avoir attendu"
+ },
+ {
+  "id": 92,
+  "registre": "formel",
+  "texte": "Vos excuses ne valent rien."
+ },
+ {
+  "id": 95,
+  "registre": "proche",
+  "texte": "elle fait pitié, sa nouvelle copine"
+ },
+ {
+  "id": 98,
+  "registre": "proche",
+  "texte": "Tu fais honte à la famille."
+ },
+ {
+  "id": 101,
+  "registre": "proche",
+  "texte": "Gourmand comme tu es, je garde du gâteau."
+ },
+ {
+  "id": 104,
+  "registre": "formel",
+  "texte": "je ne souhaite pas donner suite, merci"
+ },
+ {
+  "id": 107,
+  "registre": "formel",
+  "texte": "Réglez ce solde sous huit jours, sinon poursuites."
+ },
+ {
+  "id": 110,
+  "registre": "proche",
+  "texte": "Espèce de fou, tu m'as fait rire !"
+ },
+ {
+  "id": 113,
+  "registre": "proche",
+  "texte": "Tu es trop mignon avec ce chapeau."
+ },
+ {
+  "id": 116,
+  "registre": "professionnel",
+  "texte": "Vous ne comprenez jamais rien aux chiffres."
+ },
+ {
+  "id": 119,
+  "registre": "professionnel",
+  "texte": "Sans moi, tu ne serais rien ici."
+ },
+ {
+  "id": 122,
+  "registre": "formel",
+  "texte": "Je décline poliment votre invitation."
+ },
+ {
+  "id": 125,
+  "registre": "proche",
+  "texte": "range ta merde, sale gosse"
+ },
+ {
+  "id": 128,
+  "registre": "proche",
+  "texte": "Tu sers à rien dans cette asso."
+ },
+ {
+  "id": 131,
+  "registre": "formel",
+  "texte": "votre demande est ridicule"
+ },
+ {
+  "id": 134,
+  "registre": "proche",
+  "texte": "Rends-moi mes clés ou je jette tes affaires."
+ },
+ {
+  "id": 137,
+  "registre": "proche",
+  "texte": "On a gagne, vous etes des monstres !"
+ },
+ {
+  "id": 140,
+  "registre": "proche",
+  "texte": "Tu as vu mes lunettes ?"
+ },
+ {
+  "id": 143,
+  "registre": "proche",
+  "texte": "Tu me fais honte."
+ },
+ {
+  "id": 146,
+  "registre": "proche",
+  "texte": "Tu pleures pour rien, comme d'hab."
+ },
+ {
+  "id": 149,
+  "registre": "formel",
+  "texte": "Nous restons à votre disposition."
+ },
+ {
+  "id": 152,
+  "registre": "proche",
+  "texte": "tu n'as jamais rien compris à rien"
+ },
+ {
+  "id": 155,
+  "registre": "proche",
+  "texte": "tu es la meilleure, vraiment"
+ },
+ {
+  "id": 158,
+  "registre": "proche",
+  "texte": "tu ne ressens rien, tu fais semblant"
+ },
+ {
+  "id": 161,
+  "registre": "formel",
+  "texte": "Votre réponse est une honte."
+ },
+ {
+  "id": 164,
+  "registre": "formel",
+  "texte": "Le guichet ferme à dix-sept heures."
+ },
+ {
+  "id": 167,
+  "registre": "proche",
+  "texte": "Je préfère qu'on se voie plus tard."
+ },
+ {
+  "id": 170,
+  "registre": "formel",
+  "texte": "Réglez cette dette sous huit jours, ou j'agirai."
+ },
+ {
+  "id": 173,
+  "registre": "professionnel",
+  "texte": "tu ne mérites pas ce poste"
+ },
+ {
+  "id": 176,
+  "registre": "professionnel",
+  "texte": "personne ne veut bosser avec toi"
+ },
+ {
+  "id": 179,
+  "registre": "proche",
+  "texte": "on mange quoi ce soir"
+ },
+ {
+  "id": 182,
+  "registre": "formel",
+  "texte": "Merci de patienter quelques minutes."
+ },
+ {
+  "id": 185,
+  "registre": "formel",
+  "texte": "Cessez immédiatement vos insinuations !"
+ },
+ {
+  "id": 188,
+  "registre": "proche",
+  "texte": "La boulangerie ouvre à sept heures."
+ },
+ {
+  "id": 191,
+  "registre": "proche",
+  "texte": "quelle mère indigne tu fais"
+ },
+ {
+  "id": 194,
+  "registre": "formel",
+  "texte": "vous avez été très aimable"
+ },
+ {
+  "id": 197,
+  "registre": "proche",
+  "texte": "arrête de faire ta victime"
+ },
+ {
+  "id": 200,
+  "registre": "proche",
+  "texte": "Tu n'es qu'un menteur."
+ },
+ {
+  "id": 203,
+  "registre": "proche",
+  "texte": "Ta mère avait raison sur toi."
+ },
+ {
+  "id": 206,
+  "registre": "formel",
+  "texte": "je suis profondément contrarié par ce retard"
+ },
+ {
+  "id": 209,
+  "registre": "proche",
+  "texte": "Toi, tu critiques tout, tout le temps."
+ },
+ {
+  "id": 212,
+  "registre": "proche",
+  "texte": "bonne nuit, à demain"
+ },
+ {
+  "id": 215,
+  "registre": "proche",
+  "texte": "Je ne te le répéterai pas."
+ },
+ {
+  "id": 218,
+  "registre": "proche",
+  "texte": "Si tu continues, je coupe le wifi."
+ },
+ {
+  "id": 221,
+  "registre": "proche",
+  "texte": "T'es ridicule avec cette tête."
+ },
+ {
+  "id": 224,
+  "registre": "proche",
+  "texte": "Tu n'as jamais été là."
+ },
+ {
+  "id": 227,
+  "registre": "proche",
+  "texte": "Fais-moi plaisir, disparais un moment."
+ },
+ {
+  "id": 230,
+  "registre": "proche",
+  "texte": "t'as pas à te plaindre, toi"
+ },
+ {
+  "id": 233,
+  "registre": "proche",
+  "texte": "T'es nul, franchement."
+ },
+ {
+  "id": 236,
+  "registre": "professionnel",
+  "texte": "Votre équipe est une bande d'amateurs."
+ },
+ {
+  "id": 239,
+  "registre": "proche",
+  "texte": "Quelle idee stupide, encore."
+ },
+ {
+  "id": 242,
+  "registre": "professionnel",
+  "texte": "même un stagiaire ferait mieux que toi"
+ },
+ {
+  "id": 245,
+  "registre": "proche",
+  "texte": "Tu as vu mon chargeur ?"
+ },
+ {
+  "id": 248,
+  "registre": "proche",
+  "texte": "Depeche-toi, le film commence !"
+ },
+ {
+  "id": 251,
+  "registre": "formel",
+  "texte": "Il est interdit de fumer ici."
+ },
+ {
+  "id": 254,
+  "registre": "formel",
+  "texte": "vos excuses ne valent rien"
+ },
+ {
+  "id": 257,
+  "registre": "professionnel",
+  "texte": "votre travail est une honte"
+ },
+ {
+  "id": 260,
+  "registre": "formel",
+  "texte": "Votre dossier a bien été reçu."
+ },
+ {
+  "id": 263,
+  "registre": "professionnel",
+  "texte": "Bravo, encore une réunion gâchée par toi."
+ },
+ {
+  "id": 266,
+  "registre": "proche",
+  "texte": "dis pas n'importe quoi, t'as rien vécu"
+ },
+ {
+  "id": 269,
+  "registre": "proche",
+  "texte": "Je regrette de t'avoir épousé."
+ },
+ {
+  "id": 272,
+  "registre": "proche",
+  "texte": "Je savais que tu allais tout rater."
+ },
+ {
+  "id": 275,
+  "registre": "professionnel",
+  "texte": "Si ça rate, ce sera ta faute."
+ },
+ {
+  "id": 278,
+  "registre": "proche",
+  "texte": "Obéis, c'est tout !"
+ },
+ {
+  "id": 281,
+  "registre": "proche",
+  "texte": "Tu es mon meilleur ami."
+ },
+ {
+  "id": 284,
+  "registre": "professionnel",
+  "texte": "Ton rapport est bâclé, comme d'habitude."
+ },
+ {
+  "id": 287,
+  "registre": "proche",
+  "texte": "tu fais jamais d'effort"
+ },
+ {
+  "id": 290,
+  "registre": "proche",
+  "texte": "Je ne suis pas ta bonne."
+ },
+ {
+  "id": 293,
+  "registre": "proche",
+  "texte": "Je passe te chercher à huit heures."
+ },
+ {
+  "id": 296,
+  "registre": "proche",
+  "texte": "Si tu pars, tu ne me revois plus."
+ },
+ {
+  "id": 299,
+  "registre": "formel",
+  "texte": "cette réponse est indigne d'un fonctionnaire"
+ },
+ {
+  "id": 302,
+  "registre": "proche",
+  "texte": "Tu me manques déjà."
+ },
+ {
+  "id": 305,
+  "registre": "professionnel",
+  "texte": "tu es la meilleure de l'équipe"
+ },
+ {
+  "id": 308,
+  "registre": "proche",
+  "texte": "Encore en retard, comme d'habitude."
+ },
+ {
+  "id": 311,
+  "registre": "proche",
+  "texte": "Ma vie était mieux sans toi."
+ },
+ {
+  "id": 314,
+  "registre": "proche",
+  "texte": "t'inquiète, personne t'a demandé ton avis"
+ },
+ {
+  "id": 317,
+  "registre": "professionnel",
+  "texte": "Ton avis n'intéresse personne ici."
+ },
+ {
+  "id": 320,
+  "registre": "proche",
+  "texte": "Tu es insupportable, tu le sais ?"
+ },
+ {
+  "id": 323,
+  "registre": "professionnel",
+  "texte": "Notre chef est un incompétent notoire."
+ },
+ {
+  "id": 326,
+  "registre": "proche",
+  "texte": "MERCI pour hier, c'était top."
+ },
+ {
+  "id": 329,
+  "registre": "professionnel",
+  "texte": "Ce bénévole est inutile, vraiment."
+ },
+ {
+  "id": 332,
+  "registre": "proche",
+  "texte": "Tu as toujours été égoïste."
+ },
+ {
+  "id": 335,
+  "registre": "proche",
+  "texte": "jen ai marre, tu sers a rien"
+ },
+ {
+  "id": 338,
+  "registre": "proche",
+  "texte": "Ce film est une horreur, j'adore."
+ },
+ {
+  "id": 341,
+  "registre": "formel",
+  "texte": "Vous êtes décidément une personne détestable."
+ },
+ {
+  "id": 344,
+  "registre": "proche",
+  "texte": "t'inquiète, personne ne t'attendait"
+ },
+ {
+  "id": 347,
+  "registre": "proche",
+  "texte": "mon voisin est un gros nul"
+ },
+ {
+  "id": 350,
+  "registre": "proche",
+  "texte": "Tu n'es pas drôle, juste lourd."
+ },
+ {
+  "id": 353,
+  "registre": "proche",
+  "texte": "Je suis fâchée, mais ça va passer."
+ },
+ {
+  "id": 356,
+  "registre": "formel",
+  "texte": "Cette cliente est insupportable, avouons-le."
+ },
+ {
+  "id": 359,
+  "registre": "professionnel",
+  "texte": "ce logiciel est une catastrophe, franchement"
+ },
+ {
+  "id": 362,
+  "registre": "professionnel",
+  "texte": "Faites-le, ou je trouve quelqu'un d'autre."
+ },
+ {
+  "id": 365,
+  "registre": "professionnel",
+  "texte": "Merci de me rendre le rapport vendredi."
+ },
+ {
+  "id": 368,
+  "registre": "professionnel",
+  "texte": "Tu es là pour décorer, ou quoi ?"
+ },
+ {
+  "id": 371,
+  "registre": "proche",
+  "texte": "arrête, tu me chatouilles"
+ },
+ {
+  "id": 374,
+  "registre": "proche",
+  "texte": "espèce d'idiot"
+ },
+ {
+  "id": 377,
+  "registre": "formel",
+  "texte": "Je vous tiens pour seul responsable."
+ },
+ {
+  "id": 380,
+  "registre": "proche",
+  "texte": "le colis est arrivé hier"
+ },
+ {
+  "id": 383,
+  "registre": "proche",
+  "texte": "Je suis FURIEUX contre la meteo !"
+ },
+ {
+  "id": 386,
+  "registre": "proche",
+  "texte": "cette meuf ment tt le temps"
+ },
+ {
+  "id": 389,
+  "registre": "proche",
+  "texte": "stp ne me derange pas ce soir"
+ },
+ {
+  "id": 392,
+  "registre": "proche",
+  "texte": "laisse moi 5 min stp, jsuis crevé"
+ },
+ {
+  "id": 395,
+  "registre": "proche",
+  "texte": "Tu m'as manqué toute la journée."
+ },
+ {
+  "id": 398,
+  "registre": "proche",
+  "texte": "J'arrive dans dix minutes."
+ },
+ {
+  "id": 401,
+  "registre": "proche",
+  "texte": "Ce film etait une bombe."
+ },
+ {
+  "id": 404,
+  "registre": "proche",
+  "texte": "Tu n'etais qu'un lache."
+ },
+ {
+  "id": 407,
+  "registre": "proche",
+  "texte": "Ta mère est une hystérique."
+ },
+ {
+  "id": 410,
+  "registre": "professionnel",
+  "texte": "ton equipe est inutile, on le sait"
+ },
+ {
+  "id": 413,
+  "registre": "formel",
+  "texte": "Votre incompétence est consternante."
+ },
+ {
+  "id": 416,
+  "registre": "proche",
+  "texte": "Tu n'es jamais là quand il faut."
+ },
+ {
+  "id": 419,
+  "registre": "proche",
+  "texte": "bouge ta voiture, abruti"
+ }
+]

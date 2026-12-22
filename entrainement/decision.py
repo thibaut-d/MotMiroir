@@ -9,9 +9,11 @@ from scipy.stats import t
 
 GARDE_FOU = -0.01
 PERTE_DE_RAPPEL = -0.10
+ALERTES_COURTES = 0.01
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
-                ("N+llm+citations", "N+llm+confirmation"))
+                ("N+llm+citations", "N+llm+confirmation"),
+                ("N+llm+courtes", "N+llm+citations"))
 CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "rouge_precision", "rouge_rappel",
         "familles_f1_macro")
 
@@ -54,6 +56,10 @@ def decider(mesures):
         gardes["N+llm+confirmation"] = (
             ecart(mesures, "N+llm+confirmation", "N+llm", "fausses_alertes")[2] < 0
             and ecart(mesures, "N+llm+confirmation", "N+llm", "rouge_rappel")[0] >= PERTE_DE_RAPPEL)
+    if "N+llm+courtes" in mesures:  # conditions 3 et 4 ; le contrôle est mesuré à part
+        gardes["N+llm+courtes"] = (
+            ecart(mesures, "N+llm+courtes", "N+llm+citations", "objectif")[0] >= GARDE_FOU
+            and ecart(mesures, "N+llm+courtes", "N+llm+citations", "fausses_alertes")[0] <= ALERTES_COURTES)
     ecarts = {f"{v} - {ref}": {cle: [round(x, 4) for x in ecart(mesures, v, ref, cle)]
                                for cle in CLES if cle in mesures[v][0]}
               for v, ref in COMPARAISONS if v in mesures}

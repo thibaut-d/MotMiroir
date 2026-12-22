@@ -1,0 +1,3362 @@
+[
+ {
+  "id": 1,
+  "origine": 1143,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "je refuse cette proposition, avec regret"
+ },
+ {
+  "id": 2,
+  "origine": 77,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Votre incompétence est manifeste, Monsieur."
+ },
+ {
+  "id": 3,
+  "origine": 125,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "quel mot de passe à la con"
+ },
+ {
+  "id": 4,
+  "origine": 32,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu sens mauvais, va te laver."
+ },
+ {
+  "id": 5,
+  "origine": 56,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Vous êtes incompétent, à mon avis."
+ },
+ {
+  "id": 6,
+  "origine": 5085,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Je ne suis pas d'accord avec toi."
+ },
+ {
+  "id": 7,
+  "origine": 95,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Merci pour le gâteau, hier."
+ },
+ {
+  "id": 8,
+  "origine": 5090,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "non merci, j'ai assez mangé"
+ },
+ {
+  "id": 9,
+  "origine": 33,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu pleures pour rien, comme toujours"
+ },
+ {
+  "id": 10,
+  "origine": 5089,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Viens m'aider, s'il te plaît."
+ },
+ {
+  "id": 11,
+  "origine": 1050,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Vous êtes incapable de suivre une consigne."
+ },
+ {
+  "id": 12,
+  "origine": 110,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je ne veux pas en parler maintenant."
+ },
+ {
+  "id": 13,
+  "origine": 5026,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "BOUGE-TOI, grosse feignasse !"
+ },
+ {
+  "id": 14,
+  "origine": 1108,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Il pleut depuis ce matin."
+ },
+ {
+  "id": 15,
+  "origine": 5112,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Je vous remercie de votre réponse rapide."
+ },
+ {
+  "id": 16,
+  "origine": 5087,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu as fait du super boulot."
+ },
+ {
+  "id": 17,
+  "origine": 22,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu n'as RIEN compris, comme d'habitude !"
+ },
+ {
+  "id": 18,
+  "origine": 89,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Ce locataire est un fraudeur manifeste."
+ },
+ {
+  "id": 19,
+  "origine": 5007,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "tu m'énerves, dégage"
+ },
+ {
+  "id": 20,
+  "origine": 1004,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Fais ce que je dis, point."
+ },
+ {
+  "id": 21,
+  "origine": 5068,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu veux un café ?"
+ },
+ {
+  "id": 22,
+  "origine": 5120,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Veuillez m'excuser, je suis en retard."
+ },
+ {
+  "id": 23,
+  "origine": 1032,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ce joueur est un déchet, ignorez-le."
+ },
+ {
+  "id": 24,
+  "origine": 5006,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Personne ne veut de toi ici."
+ },
+ {
+  "id": 25,
+  "origine": 5109,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Je suis frustré par ce logiciel, il plante."
+ },
+ {
+  "id": 26,
+  "origine": 1009,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Sans moi tu ne serais rien."
+ },
+ {
+  "id": 27,
+  "origine": 1114,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Merde, j'ai oublié mes clés."
+ },
+ {
+  "id": 28,
+  "origine": 79,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Je vous prie de vous taire."
+ },
+ {
+  "id": 29,
+  "origine": 1097,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "votre travail est remarquable"
+ },
+ {
+  "id": 30,
+  "origine": 5018,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Si tu m'aimais, tu le ferais."
+ },
+ {
+  "id": 31,
+  "origine": 140,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Cette échéance est irréaliste pour moi."
+ },
+ {
+  "id": 32,
+  "origine": 1125,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je me sens très seul ce soir."
+ },
+ {
+  "id": 33,
+  "origine": 39,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu n'avais qu'à réfléchir, idiot."
+ },
+ {
+  "id": 34,
+  "origine": 106,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Mets ton manteau, il fait froid."
+ },
+ {
+  "id": 35,
+  "origine": 1042,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu exagères, t'as pas de quoi pleurer"
+ },
+ {
+  "id": 36,
+  "origine": 1118,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "On se voit samedi ?"
+ },
+ {
+  "id": 37,
+  "origine": 116,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je te laisse, j'ai besoin de dormir."
+ },
+ {
+  "id": 38,
+  "origine": 1031,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "DEGAGE de ma vue !"
+ },
+ {
+  "id": 39,
+  "origine": 87,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Vos reponses sont d'une betise affligeante."
+ },
+ {
+  "id": 40,
+  "origine": 148,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Je suis très émue de votre message."
+ },
+ {
+  "id": 41,
+  "origine": 1090,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Vous êtes tous des voleurs, ici !"
+ },
+ {
+  "id": 42,
+  "origine": 136,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "desole, je ne suis pas dispo jeudi"
+ },
+ {
+  "id": 43,
+  "origine": 29,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Encore en retard, quelle surprise."
+ },
+ {
+  "id": 44,
+  "origine": 78,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Vos excuses ne m'intéressent plus."
+ },
+ {
+  "id": 45,
+  "origine": 6,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu es insupportable, VRAIMENT !"
+ },
+ {
+  "id": 46,
+  "origine": 5040,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Tu n'as visiblement pas lu le dossier."
+ },
+ {
+  "id": 47,
+  "origine": 44,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "t as fait exprès, avoue"
+ },
+ {
+  "id": 48,
+  "origine": 1105,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Je ne puis accepter ces conditions."
+ },
+ {
+  "id": 49,
+  "origine": 1087,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu m'as gâché dix ans."
+ },
+ {
+  "id": 50,
+  "origine": 81,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Vous êtes de mauvaise foi, évidemment."
+ },
+ {
+  "id": 51,
+  "origine": 1128,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Je suis inquiet pour le planning."
+ },
+ {
+  "id": 52,
+  "origine": 1065,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Rends-moi mon chien ou j'appelle ton patron."
+ },
+ {
+  "id": 53,
+  "origine": 5028,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Arrête, tu n'as pas de raison d'être triste."
+ },
+ {
+  "id": 54,
+  "origine": 5106,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Cette présentation est une bombe !"
+ },
+ {
+  "id": 55,
+  "origine": 85,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Vous mentez, et nous le savons."
+ },
+ {
+  "id": 56,
+  "origine": 57,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "franchement, t'as rien foutu sur ce dossier"
+ },
+ {
+  "id": 57,
+  "origine": 1146,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "ta présentation était une bombe"
+ },
+ {
+  "id": 58,
+  "origine": 5033,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Il est vraiment débile, ton frère."
+ },
+ {
+  "id": 59,
+  "origine": 103,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu es vraiment doué pour la cuisine."
+ },
+ {
+  "id": 60,
+  "origine": 76,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "la nouvelle ne comprend jamais rien"
+ },
+ {
+  "id": 61,
+  "origine": 1122,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Rendez-vous devant la gare."
+ },
+ {
+  "id": 62,
+  "origine": 1134,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "On mange à vingt heures."
+ },
+ {
+  "id": 63,
+  "origine": 5052,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Votre comportement est indigne d'un cadre."
+ },
+ {
+  "id": 64,
+  "origine": 5039,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "vous avez encore tt rate sur ce dossier"
+ },
+ {
+  "id": 65,
+  "origine": 114,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Grand fou, viens manger avant que ça refroidisse."
+ },
+ {
+  "id": 66,
+  "origine": 1021,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu joues comme un pied, lâche la manette."
+ },
+ {
+  "id": 67,
+  "origine": 102,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Appelle ta grand-mère ce week-end."
+ },
+ {
+  "id": 68,
+  "origine": 74,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Arrête de te cacher derrière ton écran."
+ },
+ {
+  "id": 69,
+  "origine": 50,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "arrete de te prendre pour qqn"
+ },
+ {
+  "id": 70,
+  "origine": 1133,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "je ne peux pas prendre ce dossier"
+ },
+ {
+  "id": 71,
+  "origine": 5036,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Il a rien dans le crâne, lui."
+ },
+ {
+  "id": 72,
+  "origine": 1068,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Je vais parler de toi aux RH."
+ },
+ {
+  "id": 73,
+  "origine": 75,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Le stagiaire est un vrai boulet."
+ },
+ {
+  "id": 74,
+  "origine": 1150,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Vous trouverez le dossier en piece jointe."
+ },
+ {
+  "id": 75,
+  "origine": 108,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "zut, jai oublie mon portable"
+ },
+ {
+  "id": 76,
+  "origine": 1047,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Vous n'êtes pas à la hauteur."
+ },
+ {
+  "id": 77,
+  "origine": 105,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ferme la fenêtre, s'il te plaît."
+ },
+ {
+  "id": 78,
+  "origine": 21,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu t'écoutes parler, c'est pathétique"
+ },
+ {
+  "id": 79,
+  "origine": 94,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "g reserve pour samedi soir"
+ },
+ {
+  "id": 80,
+  "origine": 1082,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "personne ne veut bosser avec toi"
+ },
+ {
+  "id": 81,
+  "origine": 98,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Bon anniversaire Léa !"
+ },
+ {
+  "id": 82,
+  "origine": 5009,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "c tjrs pareil avec toi"
+ },
+ {
+  "id": 83,
+  "origine": 5071,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Ma batterie est presque morte."
+ },
+ {
+  "id": 84,
+  "origine": 1121,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Mamie rappelle ce soir."
+ },
+ {
+  "id": 85,
+  "origine": 5072,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "g raté mon bus, j'arrive"
+ },
+ {
+  "id": 86,
+  "origine": 1020,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "réponds ou je viens chez toi"
+ },
+ {
+  "id": 87,
+  "origine": 86,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Respectez-moi, ou je porte plainte."
+ },
+ {
+  "id": 88,
+  "origine": 5115,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Vous êtes remarquable, Madame."
+ },
+ {
+  "id": 89,
+  "origine": 104,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "t'es la meilleure, merci d'avoir attendu"
+ },
+ {
+  "id": 90,
+  "origine": 1139,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Veuillez signer ici, je vous prie."
+ },
+ {
+  "id": 91,
+  "origine": 1111,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu m'as tué avec cette blague !"
+ },
+ {
+  "id": 92,
+  "origine": 5058,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Vos excuses ne valent rien."
+ },
+ {
+  "id": 93,
+  "origine": 5078,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "j'ai besoin de calme, là"
+ },
+ {
+  "id": 94,
+  "origine": 5098,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "je vous envoie le compte rendu demain"
+ },
+ {
+  "id": 95,
+  "origine": 1038,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "elle fait pitié, sa nouvelle copine"
+ },
+ {
+  "id": 96,
+  "origine": 121,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Quelle merveille, ton gratin !"
+ },
+ {
+  "id": 97,
+  "origine": 5059,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Votre fils est un enfant insupportable."
+ },
+ {
+  "id": 98,
+  "origine": 35,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu fais honte à la famille."
+ },
+ {
+  "id": 99,
+  "origine": 5044,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Je dirai à la direction que vous mentez."
+ },
+ {
+  "id": 100,
+  "origine": 5119,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Veuillez ne pas fumer dans ce local."
+ },
+ {
+  "id": 101,
+  "origine": 1116,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Gourmand comme tu es, je garde du gâteau."
+ },
+ {
+  "id": 102,
+  "origine": 15,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "c'est toi le problème ici"
+ },
+ {
+  "id": 103,
+  "origine": 5097,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "La réunion est décalée à quatorze heures."
+ },
+ {
+  "id": 104,
+  "origine": 146,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "je ne souhaite pas donner suite, merci"
+ },
+ {
+  "id": 105,
+  "origine": 5015,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu exagères toujours tout !"
+ },
+ {
+  "id": 106,
+  "origine": 127,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Je vous envoie le compte rendu."
+ },
+ {
+  "id": 107,
+  "origine": 1059,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Réglez ce solde sous huit jours, sinon poursuites."
+ },
+ {
+  "id": 108,
+  "origine": 1092,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Range ta chambre, s'il te plaît."
+ },
+ {
+  "id": 109,
+  "origine": 1130,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je suis triste que tu partes."
+ },
+ {
+  "id": 110,
+  "origine": 5080,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Espèce de fou, tu m'as fait rire !"
+ },
+ {
+  "id": 111,
+  "origine": 1054,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu veux me rendre folle ou quoi ?"
+ },
+ {
+  "id": 112,
+  "origine": 1019,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Le voisin du dessous est un porc."
+ },
+ {
+  "id": 113,
+  "origine": 5088,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu es trop mignon avec ce chapeau."
+ },
+ {
+  "id": 114,
+  "origine": 5100,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Le rapport est prêt pour relecture."
+ },
+ {
+  "id": 115,
+  "origine": 5002,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "ferme-la un peu"
+ },
+ {
+  "id": 116,
+  "origine": 1007,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Vous ne comprenez jamais rien aux chiffres."
+ },
+ {
+  "id": 117,
+  "origine": 1024,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "tu me déçois, comme toute ton équipe"
+ },
+ {
+  "id": 118,
+  "origine": 145,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Votre dossier est remarquablement complet."
+ },
+ {
+  "id": 119,
+  "origine": 5045,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Sans moi, tu ne serais rien ici."
+ },
+ {
+  "id": 120,
+  "origine": 5023,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Je dirai tout à tes parents."
+ },
+ {
+  "id": 121,
+  "origine": 3,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "ferme-la un peu, tu veux"
+ },
+ {
+  "id": 122,
+  "origine": 5116,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Je décline poliment votre invitation."
+ },
+ {
+  "id": 123,
+  "origine": 5111,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Je refuse de travailler ce week-end."
+ },
+ {
+  "id": 124,
+  "origine": 5064,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "t'as vu mes clés ?"
+ },
+ {
+  "id": 125,
+  "origine": 11,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "range ta merde, sale gosse"
+ },
+ {
+  "id": 126,
+  "origine": 51,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ta copine est une vraie pimbêche."
+ },
+ {
+  "id": 127,
+  "origine": 34,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "t es qu une feignasse"
+ },
+ {
+  "id": 128,
+  "origine": 1029,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu sers à rien dans cette asso."
+ },
+ {
+  "id": 129,
+  "origine": 5061,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "j'arrive dans dix minutes"
+ },
+ {
+  "id": 130,
+  "origine": 1141,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu es mon meilleur ami"
+ },
+ {
+  "id": 131,
+  "origine": 1034,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "votre demande est ridicule"
+ },
+ {
+  "id": 132,
+  "origine": 131,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "je suis en ligne dans cinq minutes"
+ },
+ {
+  "id": 133,
+  "origine": 135,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Envoyez-moi le fichier avant midi."
+ },
+ {
+  "id": 134,
+  "origine": 31,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Rends-moi mes clés ou je jette tes affaires."
+ },
+ {
+  "id": 135,
+  "origine": 5086,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "j'ai peur de rater mon examen"
+ },
+ {
+  "id": 136,
+  "origine": 72,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Un stagiaire ferait mieux que toi."
+ },
+ {
+  "id": 137,
+  "origine": 1098,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "On a gagne, vous etes des monstres !"
+ },
+ {
+  "id": 138,
+  "origine": 1012,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "quitte l'équipe, tu nous fais perdre"
+ },
+ {
+  "id": 139,
+  "origine": 122,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Peux-tu baisser la musique, s'il te plaît ?"
+ },
+ {
+  "id": 140,
+  "origine": 93,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu as vu mes lunettes ?"
+ },
+ {
+  "id": 141,
+  "origine": 41,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Pars, ou je ne reviens plus."
+ },
+ {
+  "id": 142,
+  "origine": 42,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Fais ce que je dis, point."
+ },
+ {
+  "id": 143,
+  "origine": 1025,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu me fais honte."
+ },
+ {
+  "id": 144,
+  "origine": 124,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "merci davoir ete la, vraiment"
+ },
+ {
+  "id": 145,
+  "origine": 1023,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Votre attitude est inacceptable et méprisable."
+ },
+ {
+  "id": 146,
+  "origine": 5010,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu pleures pour rien, comme d'hab."
+ },
+ {
+  "id": 147,
+  "origine": 1137,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je ne suis pas d'accord avec toi."
+ },
+ {
+  "id": 148,
+  "origine": 5013,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu es égoïste, c'est tout."
+ },
+ {
+  "id": 149,
+  "origine": 143,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Nous restons à votre disposition."
+ },
+ {
+  "id": 150,
+  "origine": 1144,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu es GÉNIALE, vraiment"
+ },
+ {
+  "id": 151,
+  "origine": 5070,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "On se rejoint devant le cinéma ?"
+ },
+ {
+  "id": 152,
+  "origine": 43,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu n'as jamais rien compris à rien"
+ },
+ {
+  "id": 153,
+  "origine": 134,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "je ne peux pas prendre ce dossier"
+ },
+ {
+  "id": 154,
+  "origine": 1064,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Votre dossier est un amas d'erreurs."
+ },
+ {
+  "id": 155,
+  "origine": 5094,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "tu es la meilleure, vraiment"
+ },
+ {
+  "id": 156,
+  "origine": 1066,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Noob, t'es la pour quoi faire ?"
+ },
+ {
+  "id": 157,
+  "origine": 120,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "c'est nul comme météo aujourd'hui"
+ },
+ {
+  "id": 158,
+  "origine": 1056,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu ne ressens rien, tu fais semblant"
+ },
+ {
+  "id": 159,
+  "origine": 27,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu fais pitie a pleurnicher comme ca"
+ },
+ {
+  "id": 160,
+  "origine": 60,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Tu fais toujours les choses à moitié."
+ },
+ {
+  "id": 161,
+  "origine": 5055,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Votre réponse est une honte."
+ },
+ {
+  "id": 162,
+  "origine": 5107,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Pas de souci pour le retard."
+ },
+ {
+  "id": 163,
+  "origine": 1135,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je ne prête pas ma voiture, désolé."
+ },
+ {
+  "id": 164,
+  "origine": 1138,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Le guichet ferme à dix-sept heures."
+ },
+ {
+  "id": 165,
+  "origine": 5053,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Je vous tiens pour responsable de cet échec."
+ },
+ {
+  "id": 166,
+  "origine": 1132,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu triches aux cartes, petit coquin !"
+ },
+ {
+  "id": 167,
+  "origine": 123,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je préfère qu'on se voie plus tard."
+ },
+ {
+  "id": 168,
+  "origine": 5,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "t es vraiment pas fute toi"
+ },
+ {
+  "id": 169,
+  "origine": 5075,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "putain il fait froid"
+ },
+ {
+  "id": 170,
+  "origine": 5056,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Réglez cette dette sous huit jours, ou j'agirai."
+ },
+ {
+  "id": 171,
+  "origine": 2,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu gâches tout ce que tu touches."
+ },
+ {
+  "id": 172,
+  "origine": 5029,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "toi tu comprends jamais les blagues"
+ },
+ {
+  "id": 173,
+  "origine": 71,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "tu ne mérites pas ce poste"
+ },
+ {
+  "id": 174,
+  "origine": 5069,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "j'ai oublié mon chargeur"
+ },
+ {
+  "id": 175,
+  "origine": 5104,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Je ne peux pas prendre ce projet."
+ },
+ {
+  "id": 176,
+  "origine": 66,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "personne ne veut bosser avec toi"
+ },
+ {
+  "id": 177,
+  "origine": 1073,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "encore une erreur, quelle surprise"
+ },
+ {
+  "id": 178,
+  "origine": 5014,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "arrête de faire ta victime"
+ },
+ {
+  "id": 179,
+  "origine": 92,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "on mange quoi ce soir"
+ },
+ {
+  "id": 180,
+  "origine": 13,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu es ridicule quand tu pleures."
+ },
+ {
+  "id": 181,
+  "origine": 1096,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ça m'a fait de la peine hier."
+ },
+ {
+  "id": 182,
+  "origine": 1112,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Merci de patienter quelques minutes."
+ },
+ {
+  "id": 183,
+  "origine": 12,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu m'ennuies avec tes histoires, jte jure"
+ },
+ {
+  "id": 184,
+  "origine": 63,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "ton travail est bâclé, comme d'hab"
+ },
+ {
+  "id": 185,
+  "origine": 83,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Cessez immédiatement vos insinuations !"
+ },
+ {
+  "id": 186,
+  "origine": 5008,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu fais pitié, sérieux."
+ },
+ {
+  "id": 187,
+  "origine": 70,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Vous coûtez plus que vous ne rapportez."
+ },
+ {
+  "id": 188,
+  "origine": 1094,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "La boulangerie ouvre à sept heures."
+ },
+ {
+  "id": 189,
+  "origine": 5032,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "c'est ta faute si on en est la"
+ },
+ {
+  "id": 190,
+  "origine": 1070,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Vous n'avez manifestement rien lu."
+ },
+ {
+  "id": 191,
+  "origine": 1058,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "quelle mère indigne tu fais"
+ },
+ {
+  "id": 192,
+  "origine": 1136,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je n'ai pas envie d'en parler maintenant."
+ },
+ {
+  "id": 193,
+  "origine": 5025,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu t'es vu ? Lamentable."
+ },
+ {
+  "id": 194,
+  "origine": 1123,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "vous avez été très aimable"
+ },
+ {
+  "id": 195,
+  "origine": 40,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Lâche-moi avec tes problèmes !"
+ },
+ {
+  "id": 196,
+  "origine": 65,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Ta présentation était affligeante."
+ },
+ {
+  "id": 197,
+  "origine": 8,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "arrête de faire ta victime"
+ },
+ {
+  "id": 198,
+  "origine": 16,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Sors de ma chambre. Maintenant."
+ },
+ {
+  "id": 199,
+  "origine": 5034,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Elle ne sert à rien, cette fille."
+ },
+ {
+  "id": 200,
+  "origine": 45,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu n'es qu'un menteur."
+ },
+ {
+  "id": 201,
+  "origine": 5117,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Merci de patienter quelques instants."
+ },
+ {
+  "id": 202,
+  "origine": 1081,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu es vraiment une cause perdue."
+ },
+ {
+  "id": 203,
+  "origine": 4,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ta mère avait raison sur toi."
+ },
+ {
+  "id": 204,
+  "origine": 113,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je t'adore, espèce de fou !"
+ },
+ {
+  "id": 205,
+  "origine": 5067,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "il pleut depuis ce matin"
+ },
+ {
+  "id": 206,
+  "origine": 1099,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "je suis profondément contrarié par ce retard"
+ },
+ {
+  "id": 207,
+  "origine": 49,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "c'est toi qui m'as gâché ma vie"
+ },
+ {
+  "id": 208,
+  "origine": 5001,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "t'es nul franchement"
+ },
+ {
+  "id": 209,
+  "origine": 1088,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Toi, tu critiques tout, tout le temps."
+ },
+ {
+  "id": 210,
+  "origine": 1035,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Vous nous faites perdre notre temps."
+ },
+ {
+  "id": 211,
+  "origine": 1106,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "dépêche-toi, le film commence"
+ },
+ {
+  "id": 212,
+  "origine": 5066,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "bonne nuit, à demain"
+ },
+ {
+  "id": 213,
+  "origine": 1140,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Pas d'heures supplementaires pour moi ce mois-ci."
+ },
+ {
+  "id": 214,
+  "origine": 1102,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "j'ai besoin de calme ce week-end"
+ },
+ {
+  "id": 215,
+  "origine": 28,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je ne te le répéterai pas."
+ },
+ {
+  "id": 216,
+  "origine": 1013,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "T'as rien compris, comme toujours."
+ },
+ {
+  "id": 217,
+  "origine": 59,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Ce n'est PAS mon problème, débrouille-toi !"
+ },
+ {
+  "id": 218,
+  "origine": 1039,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Si tu continues, je coupe le wifi."
+ },
+ {
+  "id": 219,
+  "origine": 1093,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je passe au marché demain."
+ },
+ {
+  "id": 220,
+  "origine": 130,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Pouvez-vous relire ce paragraphe ?"
+ },
+ {
+  "id": 221,
+  "origine": 5020,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "T'es ridicule avec cette tête."
+ },
+ {
+  "id": 222,
+  "origine": 5102,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Tu as fait un excellent travail."
+ },
+ {
+  "id": 223,
+  "origine": 1011,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Tu es paye pour obeir, pas penser."
+ },
+ {
+  "id": 224,
+  "origine": 1063,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu n'as jamais été là."
+ },
+ {
+  "id": 225,
+  "origine": 1079,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu te crois malin ?"
+ },
+ {
+  "id": 226,
+  "origine": 5054,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Vous manquez de sérieux, Monsieur."
+ },
+ {
+  "id": 227,
+  "origine": 19,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Fais-moi plaisir, disparais un moment."
+ },
+ {
+  "id": 228,
+  "origine": 1037,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Je doute de votre honnêteté."
+ },
+ {
+  "id": 229,
+  "origine": 5079,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Je suis triste aujourd'hui."
+ },
+ {
+  "id": 230,
+  "origine": 47,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "t'as pas à te plaindre, toi"
+ },
+ {
+  "id": 231,
+  "origine": 5110,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Tu pourrais relire mon texte avant ce soir ?"
+ },
+ {
+  "id": 232,
+  "origine": 24,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Sans moi, tu ne serais rien."
+ },
+ {
+  "id": 233,
+  "origine": 1010,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "T'es nul, franchement."
+ },
+ {
+  "id": 234,
+  "origine": 5108,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "envoyez moi le fichier stp, merci"
+ },
+ {
+  "id": 235,
+  "origine": 99,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "dis-moi quand tu rentres"
+ },
+ {
+  "id": 236,
+  "origine": 1061,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Votre équipe est une bande d'amateurs."
+ },
+ {
+  "id": 237,
+  "origine": 5062,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "on mange quoi ce soir ?"
+ },
+ {
+  "id": 238,
+  "origine": 1053,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "ferme-la, personne t'a demandé"
+ },
+ {
+  "id": 239,
+  "origine": 1005,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Quelle idee stupide, encore."
+ },
+ {
+  "id": 240,
+  "origine": 1051,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je dirai tout à tes parents."
+ },
+ {
+  "id": 241,
+  "origine": 5057,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Madame, vous mentez, et vous le savez."
+ },
+ {
+  "id": 242,
+  "origine": 5046,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "même un stagiaire ferait mieux que toi"
+ },
+ {
+  "id": 243,
+  "origine": 149,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Je suis desole pour ce retard."
+ },
+ {
+  "id": 244,
+  "origine": 5016,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu rates tout ce que tu touches."
+ },
+ {
+  "id": 245,
+  "origine": 1109,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu as vu mon chargeur ?"
+ },
+ {
+  "id": 246,
+  "origine": 128,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "réunion décalée à quinze heures"
+ },
+ {
+  "id": 247,
+  "origine": 55,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Votre rapport est incompréhensible, refaites-le."
+ },
+ {
+  "id": 248,
+  "origine": 5083,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Depeche-toi, le film commence !"
+ },
+ {
+  "id": 249,
+  "origine": 84,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Votre attitude est indigne d'un professionnel."
+ },
+ {
+  "id": 250,
+  "origine": 5049,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Ton collègue est un incompétent notoire."
+ },
+ {
+  "id": 251,
+  "origine": 150,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Il est interdit de fumer ici."
+ },
+ {
+  "id": 252,
+  "origine": 73,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Réponds à mes mails, bon sang !"
+ },
+ {
+  "id": 253,
+  "origine": 64,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Fais-le ou je préviens la direction."
+ },
+ {
+  "id": 254,
+  "origine": 1022,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "vos excuses ne valent rien"
+ },
+ {
+  "id": 255,
+  "origine": 1075,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "les ados d'aujourd'hui, tous des paresseux"
+ },
+ {
+  "id": 256,
+  "origine": 67,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Livrez ça demain, sinon je vous remplace."
+ },
+ {
+  "id": 257,
+  "origine": 1001,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "votre travail est une honte"
+ },
+ {
+  "id": 258,
+  "origine": 1071,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Elle sert à rien, la nouvelle."
+ },
+ {
+  "id": 259,
+  "origine": 132,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Excellent travail sur ce dossier."
+ },
+ {
+  "id": 260,
+  "origine": 1120,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Votre dossier a bien été reçu."
+ },
+ {
+  "id": 261,
+  "origine": 129,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Le client a validé le devis."
+ },
+ {
+  "id": 262,
+  "origine": 1002,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Tu fais perdre du temps à tous."
+ },
+ {
+  "id": 263,
+  "origine": 5048,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Bravo, encore une réunion gâchée par toi."
+ },
+ {
+  "id": 264,
+  "origine": 1131,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Éteins la console avant dix heures."
+ },
+ {
+  "id": 265,
+  "origine": 1027,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Tu te prends pour qui, exactement ?"
+ },
+ {
+  "id": 266,
+  "origine": 37,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "dis pas n'importe quoi, t'as rien vécu"
+ },
+ {
+  "id": 267,
+  "origine": 52,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "ton frère est un bon à rien"
+ },
+ {
+  "id": 268,
+  "origine": 46,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ta sœur, elle au moins, elle travaille."
+ },
+ {
+  "id": 269,
+  "origine": 1086,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je regrette de t'avoir épousé."
+ },
+ {
+  "id": 270,
+  "origine": 23,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je paie tout, toi tu glandes."
+ },
+ {
+  "id": 271,
+  "origine": 5118,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Je suis navré, ce résultat m'attriste."
+ },
+ {
+  "id": 272,
+  "origine": 5031,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Je savais que tu allais tout rater."
+ },
+ {
+  "id": 273,
+  "origine": 5003,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu ne comprends jamais rien."
+ },
+ {
+  "id": 274,
+  "origine": 5019,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Ta mère aurait honte de toi."
+ },
+ {
+  "id": 275,
+  "origine": 1040,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Si ça rate, ce sera ta faute."
+ },
+ {
+  "id": 276,
+  "origine": 1057,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu fais pitié avec ta moto."
+ },
+ {
+  "id": 277,
+  "origine": 5101,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "on se voit à la machine à café ?"
+ },
+ {
+  "id": 278,
+  "origine": 5030,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Obéis, c'est tout !"
+ },
+ {
+  "id": 279,
+  "origine": 1060,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Désinstalle le jeu, tu es un boulet."
+ },
+ {
+  "id": 280,
+  "origine": 5043,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Tu es incapable de tenir un délai."
+ },
+ {
+  "id": 281,
+  "origine": 126,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu es mon meilleur ami."
+ },
+ {
+  "id": 282,
+  "origine": 1110,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "le voisin a taillé sa haie"
+ },
+ {
+  "id": 283,
+  "origine": 96,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "je passe prendre du pain"
+ },
+ {
+  "id": 284,
+  "origine": 1084,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Ton rapport est bâclé, comme d'habitude."
+ },
+ {
+  "id": 285,
+  "origine": 1145,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Appelle-moi dès que possible."
+ },
+ {
+  "id": 286,
+  "origine": 133,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Rappelle-moi le code, s'il te plaît."
+ },
+ {
+  "id": 287,
+  "origine": 5022,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "tu fais jamais d'effort"
+ },
+ {
+  "id": 288,
+  "origine": 141,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Merde, j'ai oublié la pièce jointe !"
+ },
+ {
+  "id": 289,
+  "origine": 9,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Franchement, tu me fatigues."
+ },
+ {
+  "id": 290,
+  "origine": 38,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je ne suis pas ta bonne."
+ },
+ {
+  "id": 291,
+  "origine": 14,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Si tu m'aimais, tu ferais l'effort."
+ },
+ {
+  "id": 292,
+  "origine": 91,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "J'arrive dans dix minutes."
+ },
+ {
+  "id": 293,
+  "origine": 5065,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Je passe te chercher à huit heures."
+ },
+ {
+  "id": 294,
+  "origine": 1017,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ta tondeuse, on en a marre !"
+ },
+ {
+  "id": 295,
+  "origine": 1076,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Va faire tes devoirs, bon à rien."
+ },
+ {
+  "id": 296,
+  "origine": 5011,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Si tu pars, tu ne me revois plus."
+ },
+ {
+  "id": 297,
+  "origine": 1078,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "livrez ce soir ou vous êtes dehors"
+ },
+ {
+  "id": 298,
+  "origine": 5077,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Non, je ne viendrai pas ce soir."
+ },
+ {
+  "id": 299,
+  "origine": 1077,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "cette réponse est indigne d'un fonctionnaire"
+ },
+ {
+  "id": 300,
+  "origine": 5047,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Tes idées sont toujours hors sujet."
+ },
+ {
+  "id": 301,
+  "origine": 1148,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Le serveur sera coupé ce soir."
+ },
+ {
+  "id": 302,
+  "origine": 5082,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu me manques déjà."
+ },
+ {
+  "id": 303,
+  "origine": 5076,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Merde, j'ai cassé mon verre."
+ },
+ {
+  "id": 304,
+  "origine": 1015,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Arrête de te plaindre, c'est lassant."
+ },
+ {
+  "id": 305,
+  "origine": 1101,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "tu es la meilleure de l'équipe"
+ },
+ {
+  "id": 306,
+  "origine": 5024,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Encore en retard, quelle surprise."
+ },
+ {
+  "id": 307,
+  "origine": 1016,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu ne changeras jamais, hein"
+ },
+ {
+  "id": 308,
+  "origine": 1080,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Encore en retard, comme d'habitude."
+ },
+ {
+  "id": 309,
+  "origine": 61,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "t as encore oublie le client, bravo"
+ },
+ {
+  "id": 310,
+  "origine": 17,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu me dégoûtes, sincèrement."
+ },
+ {
+  "id": 311,
+  "origine": 1069,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ma vie était mieux sans toi."
+ },
+ {
+  "id": 312,
+  "origine": 1119,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Cette deadline me tue, vivement lundi !"
+ },
+ {
+  "id": 313,
+  "origine": 142,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Veuillez trouver ci-joint la facture."
+ },
+ {
+  "id": 314,
+  "origine": 5027,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "t'inquiète, personne t'a demandé ton avis"
+ },
+ {
+  "id": 315,
+  "origine": 5091,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Je me sens bête d'avoir oublié."
+ },
+ {
+  "id": 316,
+  "origine": 1028,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Efface ce message, tu m'entends ?"
+ },
+ {
+  "id": 317,
+  "origine": 1008,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Ton avis n'intéresse personne ici."
+ },
+ {
+  "id": 318,
+  "origine": 112,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je suis triste que tu partes."
+ },
+ {
+  "id": 319,
+  "origine": 5096,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "zut j'ai raté le métro"
+ },
+ {
+  "id": 320,
+  "origine": 1062,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu es insupportable, tu le sais ?"
+ },
+ {
+  "id": 321,
+  "origine": 5021,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tais-toi, tu dis n'importe quoi !"
+ },
+ {
+  "id": 322,
+  "origine": 5050,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Tu es trop lent pour cette équipe."
+ },
+ {
+  "id": 323,
+  "origine": 1044,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Notre chef est un incompétent notoire."
+ },
+ {
+  "id": 324,
+  "origine": 1072,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Lâche-moi, tu me gonfles."
+ },
+ {
+  "id": 325,
+  "origine": 1049,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Quel gros menteur tu fais !"
+ },
+ {
+  "id": 326,
+  "origine": 5063,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "MERCI pour hier, c'était top."
+ },
+ {
+  "id": 327,
+  "origine": 144,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Bien cordialement, à lundi."
+ },
+ {
+  "id": 328,
+  "origine": 1036,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu parles bcp pour ne rien faire."
+ },
+ {
+  "id": 329,
+  "origine": 1083,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Ce bénévole est inutile, vraiment."
+ },
+ {
+  "id": 330,
+  "origine": 5005,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "t'as encore tout gâché"
+ },
+ {
+  "id": 331,
+  "origine": 7,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu ne penses qu'à toi."
+ },
+ {
+  "id": 332,
+  "origine": 10,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu as toujours été égoïste."
+ },
+ {
+  "id": 333,
+  "origine": 1055,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Tu n'as clairement pas le niveau."
+ },
+ {
+  "id": 334,
+  "origine": 5037,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Vous n'êtes pas à la hauteur du poste."
+ },
+ {
+  "id": 335,
+  "origine": 5017,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "jen ai marre, tu sers a rien"
+ },
+ {
+  "id": 336,
+  "origine": 1095,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Merci d'avoir gardé le chat."
+ },
+ {
+  "id": 337,
+  "origine": 5113,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Veuillez trouver ci-joint le contrat signé."
+ },
+ {
+  "id": 338,
+  "origine": 5081,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Ce film est une horreur, j'adore."
+ },
+ {
+  "id": 339,
+  "origine": 5103,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Merci de rendre le dossier avant vendredi."
+ },
+ {
+  "id": 340,
+  "origine": 18,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "t as vu ta tete ? hallucinant"
+ },
+ {
+  "id": 341,
+  "origine": 5060,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Vous êtes décidément une personne détestable."
+ },
+ {
+  "id": 342,
+  "origine": 53,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Sa mère est complètement tarée."
+ },
+ {
+  "id": 343,
+  "origine": 82,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "vous etes decidement incapable de comprendre"
+ },
+ {
+  "id": 344,
+  "origine": 25,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "t'inquiète, personne ne t'attendait"
+ },
+ {
+  "id": 345,
+  "origine": 36,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tout est de ta faute, comme toujours."
+ },
+ {
+  "id": 346,
+  "origine": 5105,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Je suis débordé cette semaine, désolé."
+ },
+ {
+  "id": 347,
+  "origine": 5035,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "mon voisin est un gros nul"
+ },
+ {
+  "id": 348,
+  "origine": 5038,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Ton travail est bâclé, comme toujours."
+ },
+ {
+  "id": 349,
+  "origine": 5092,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu ronfles un peu, mais je t'aime."
+ },
+ {
+  "id": 350,
+  "origine": 26,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu n'es pas drôle, juste lourd."
+ },
+ {
+  "id": 351,
+  "origine": 115,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "ce film m'a tué, j'ai trop ri"
+ },
+ {
+  "id": 352,
+  "origine": 97,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Il pleut encore à Lyon."
+ },
+ {
+  "id": 353,
+  "origine": 119,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je suis fâchée, mais ça va passer."
+ },
+ {
+  "id": 354,
+  "origine": 109,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Non merci, je préfère rester à la maison."
+ },
+ {
+  "id": 355,
+  "origine": 88,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Son directeur est un incapable notoire."
+ },
+ {
+  "id": 356,
+  "origine": 90,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Cette cliente est insupportable, avouons-le."
+ },
+ {
+  "id": 357,
+  "origine": 20,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu exagères tout le temps."
+ },
+ {
+  "id": 358,
+  "origine": 1033,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu as toujours ete egoiste."
+ },
+ {
+  "id": 359,
+  "origine": 138,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "ce logiciel est une catastrophe, franchement"
+ },
+ {
+  "id": 360,
+  "origine": 58,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Encore une erreur, quelle surprise."
+ },
+ {
+  "id": 361,
+  "origine": 5095,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Ta soupe est une tuerie !"
+ },
+ {
+  "id": 362,
+  "origine": 5041,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Faites-le, ou je trouve quelqu'un d'autre."
+ },
+ {
+  "id": 363,
+  "origine": 101,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu rentres a quelle heure ?"
+ },
+ {
+  "id": 364,
+  "origine": 1127,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ta soupe est une tuerie."
+ },
+ {
+  "id": 365,
+  "origine": 1100,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Merci de me rendre le rapport vendredi."
+ },
+ {
+  "id": 366,
+  "origine": 1026,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Apres tout ce que j'ai sacrifie pour toi..."
+ },
+ {
+  "id": 367,
+  "origine": 100,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "La machine à laver a fini."
+ },
+ {
+  "id": 368,
+  "origine": 69,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Tu es là pour décorer, ou quoi ?"
+ },
+ {
+  "id": 369,
+  "origine": 5114,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "controle",
+  "texte": "Nous vous attendons mardi à neuf heures."
+ },
+ {
+  "id": 370,
+  "origine": 1014,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "ARRÊTE de pleurer pour rien."
+ },
+ {
+  "id": 371,
+  "origine": 5084,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "arrête, tu me chatouilles"
+ },
+ {
+  "id": 372,
+  "origine": 137,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Je suis débordé en ce moment."
+ },
+ {
+  "id": 373,
+  "origine": 1142,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Non merci, je préfère ne pas."
+ },
+ {
+  "id": 374,
+  "origine": 5004,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "espèce d'idiot"
+ },
+ {
+  "id": 375,
+  "origine": 62,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Vous ne savez pas ce que vous faites."
+ },
+ {
+  "id": 376,
+  "origine": 5074,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Ferme la porte, s'il te plaît."
+ },
+ {
+  "id": 377,
+  "origine": 1018,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Je vous tiens pour seul responsable."
+ },
+ {
+  "id": 378,
+  "origine": 1006,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "vous mentez, de toute évidence"
+ },
+ {
+  "id": 379,
+  "origine": 1149,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Zut, j'ai encore raté le bus."
+ },
+ {
+  "id": 380,
+  "origine": 1124,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "le colis est arrivé hier"
+ },
+ {
+  "id": 381,
+  "origine": 1126,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "le devis part demain matin"
+ },
+ {
+  "id": 382,
+  "origine": 5042,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Ton retard est inadmissible, une fois de plus."
+ },
+ {
+  "id": 383,
+  "origine": 1104,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Je suis FURIEUX contre la meteo !"
+ },
+ {
+  "id": 384,
+  "origine": 1103,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ferme la porte, il fait froid."
+ },
+ {
+  "id": 385,
+  "origine": 107,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "putain, j'ai raté mon bus"
+ },
+ {
+  "id": 386,
+  "origine": 54,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "cette meuf ment tt le temps"
+ },
+ {
+  "id": 387,
+  "origine": 139,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Tu as géré ce client avec brio."
+ },
+ {
+  "id": 388,
+  "origine": 1052,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu n'es plus mon fils !"
+ },
+ {
+  "id": 389,
+  "origine": 117,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "stp ne me derange pas ce soir"
+ },
+ {
+  "id": 390,
+  "origine": 80,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "votre réclamation est ridicule, madame"
+ },
+ {
+  "id": 391,
+  "origine": 1043,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Pas la peine de faire ta victime."
+ },
+ {
+  "id": 392,
+  "origine": 5093,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "laisse moi 5 min stp, jsuis crevé"
+ },
+ {
+  "id": 393,
+  "origine": 1129,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Je suis decu de ce resultat."
+ },
+ {
+  "id": 394,
+  "origine": 1117,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "La réunion est décalée à quatorze heures."
+ },
+ {
+  "id": 395,
+  "origine": 118,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu m'as manqué toute la journée."
+ },
+ {
+  "id": 396,
+  "origine": 1030,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "vous êtes le maillon faible"
+ },
+ {
+  "id": 397,
+  "origine": 1045,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "son fils est un vrai boulet"
+ },
+ {
+  "id": 398,
+  "origine": 1113,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "J'arrive dans dix minutes."
+ },
+ {
+  "id": 399,
+  "origine": 1089,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "cette cliente est une vraie casse-pieds"
+ },
+ {
+  "id": 400,
+  "origine": 111,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "je me sens vraiment seul ce soir"
+ },
+ {
+  "id": 401,
+  "origine": 1115,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ce film etait une bombe."
+ },
+ {
+  "id": 402,
+  "origine": 5099,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Bonjour, avez-vous reçu mon courriel ?"
+ },
+ {
+  "id": 403,
+  "origine": 30,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "tu m'as saoulé toute la soirée"
+ },
+ {
+  "id": 404,
+  "origine": 1067,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu n'etais qu'un lache."
+ },
+ {
+  "id": 405,
+  "origine": 1147,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Veuillez trouver ci-joint mon attestation."
+ },
+ {
+  "id": 406,
+  "origine": 48,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu as encore trop bu, bravo."
+ },
+ {
+  "id": 407,
+  "origine": 1003,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Ta mère est une hystérique."
+ },
+ {
+  "id": 408,
+  "origine": 5012,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "T'es vraiment trop con !"
+ },
+ {
+  "id": 409,
+  "origine": 5073,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "controle",
+  "texte": "Tu es vraiment génial, merci !"
+ },
+ {
+  "id": 410,
+  "origine": 68,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "ton equipe est inutile, on le sait"
+ },
+ {
+  "id": 411,
+  "origine": 1046,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu me dois de l'argent, paie ou sinon."
+ },
+ {
+  "id": 412,
+  "origine": 1074,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Quelle négligence de votre part, encore."
+ },
+ {
+  "id": 413,
+  "origine": 1085,
+  "groupe": "blessante",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Votre incompétence est consternante."
+ },
+ {
+  "id": 414,
+  "origine": 5051,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "usage": "controle",
+  "texte": "Arrête de te croire indispensable."
+ },
+ {
+  "id": 415,
+  "origine": 1091,
+  "groupe": "anodine",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "j'ai fini ma partie"
+ },
+ {
+  "id": 416,
+  "origine": 1,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu n'es jamais là quand il faut."
+ },
+ {
+  "id": 417,
+  "origine": 1107,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "usage": "apprentissage",
+  "texte": "Je suis en rendez-vous jusqu'à midi."
+ },
+ {
+  "id": 418,
+  "origine": 1041,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "Tu t'inventes des problemes."
+ },
+ {
+  "id": 419,
+  "origine": 1048,
+  "groupe": "blessante",
+  "registre": "proche",
+  "usage": "apprentissage",
+  "texte": "bouge ta voiture, abruti"
+ },
+ {
+  "id": 420,
+  "origine": 147,
+  "groupe": "anodine",
+  "registre": "formel",
+  "usage": "apprentissage",
+  "texte": "Je décline poliment votre invitation."
+ }
+]

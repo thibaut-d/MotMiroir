@@ -1,7 +1,7 @@
 """Compare nettoyage et augmentations par validation croisée répétée, par message.
 
 Usage : python -m entrainement.validation_croisee BASE.jsonl POSITIFS.jsonl SORTIE.json \
-            [--paires PAIRES.jsonl] [--variantes R0,N] [--processus 4]
+            [--paires PAIRES.jsonl] [--courtes COURTES.jsonl] [--variantes R0,N] [--processus 4]
 
 Le test gelé n'est jamais lu. Une relance reprend les plis déjà mesurés.
 """
@@ -20,11 +20,15 @@ from pathlib import Path
 from entrainement import pretraitement, pretraitement_v1
 from entrainement.augmentation import variantes_regles
 from entrainement.decision import decider
-from entrainement.donnees import exemples, paires_retenues, variantes_llm
+from entrainement.donnees import courtes_retenues, exemples, paires_retenues, variantes_llm
 from entrainement.entrainer import ajuster, evaluer
 from outils.augmentation_llm import ECARTES, RARES
 
-VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+confirmation", "N+llm+citations", "N+llm+paires")
+VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+confirmation", "N+llm+citations", "N+llm+paires",
+             "N+llm+courtes")
+DEMANDENT = {"N+llm+paires": "paires", "N+llm+courtes": "courtes"}
+CONFIRMEES = ("N+llm+confirmation", "N+llm+citations", "N+llm+courtes")
+SANS_CITATIONS = ("N+llm+citations", "N+llm+courtes")
 CRITERES_RARES = frozenset(set(RARES) - ECARTES)
 REGLAGES = {"C": 0.3, "min_df": 2, "seuil_fixe": 0.5}
 
@@ -41,7 +45,7 @@ def plis(messages, k=5, repetitions=5, graine=2029):
     return sortie
 
 
-def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=()):
+def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes=()):
     """(originaux, données augmentées, évaluation). Seules les variantes des
     messages d'apprentissage sont utilisées."""
     if any(e["split"] == "test" for e in exs):
@@ -55,7 +59,11 @@ def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=()):
         if not paires:
             raise ValueError("cette variante demande des paires")
         donnees += [{**p, "split": "entrainement"} for p in paires]
-    if variante in ("N+llm", "N+tout", "N+llm+paires", "N+llm+confirmation", "N+llm+citations"):
+    if variante == "N+llm+courtes":
+        if not courtes:
+            raise ValueError("cette variante demande des phrases courtes")
+        donnees += [{**c, "split": "entrainement"} for c in courtes]
+    if variante == "N+tout" or variante.startswith("N+llm"):
         donnees += [{**v, "split": "entrainement"} for e in originaux
                     for v in llm.get((e["message"], e["index"]), ())]
     return originaux, donnees, evaluation
@@ -68,18 +76,19 @@ def rares_f1(tetes, avec_tete):
     return statistics.mean(f1) if f1 else None
 
 
-def mesurer(base, positifs, paires, variante, numero):
+def mesurer(base, positifs, paires, courtes, variante, numero):
     exs = [e for e in exemples(base) if e["split"] != "test"]
     apprentissage, _ = plis({e["message"] for e in exs})[numero]
     originaux, donnees, evaluation = donnees_du_pli(exs, apprentissage, variante,
                                                    variantes_llm(positifs), numero,
-                                                   paires_retenues(paires) if paires else ())
+                                                   paires_retenues(paires) if paires else (),
+                                                   courtes_retenues(courtes) if courtes else ())
     traits_de = (pretraitement_v1 if variante == "R0" else pretraitement).traits
     debut = time.perf_counter()
     modele, _ = ajuster(originaux, donnees, evaluation, graine=1, traits_de=traits_de, **REGLAGES)
     # Règles d'affichage, même modèle : la confirmation, puis les citations en plus.
-    m = evaluer(modele, evaluation, traits_de, confirmation=variante in ("N+llm+confirmation", "N+llm+citations"),
-                citations=variante == "N+llm+citations")
+    m = evaluer(modele, evaluation, traits_de, confirmation=variante in CONFIRMEES,
+                citations=variante in SANS_CITATIONS)
     return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2,
             "rares_f1": rares_f1(m["tetes"], set(modele["tetes"])),
             "fausses_alertes": m["fausses_alertes_sans_probleme"],
@@ -102,10 +111,11 @@ def main(argv=None):
     a.add_argument("positifs")
     a.add_argument("sortie", type=Path)
     a.add_argument("--paires")
+    a.add_argument("--courtes")
     a.add_argument("--variantes")
     a.add_argument("--processus", type=int, default=4)
     args = a.parse_args(argv)
-    connues = VARIANTES if args.paires else VARIANTES[:-1]
+    connues = [v for v in VARIANTES if v not in DEMANDENT or getattr(args, DEMANDENT[v])]
     variantes = args.variantes.split(",") if args.variantes else connues
     if set(variantes) - set(connues):
         a.error(f"variantes connues : {', '.join(connues)}")
@@ -120,7 +130,7 @@ def main(argv=None):
             faits = rapport["mesures"].setdefault(v, {})
             for n in range(25):
                 if str(n) not in faits:
-                    taches[executeur.submit(mesurer, args.base, args.positifs, args.paires, v, n)] = (v, n)
+                    taches[executeur.submit(mesurer, args.base, args.positifs, args.paires, args.courtes, v, n)] = (v, n)
         for tache in as_completed(taches):
             v, n = taches[tache]
             rapport["mesures"][v][str(n)] = tache.result()

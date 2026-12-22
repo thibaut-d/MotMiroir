@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1001,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "votre travail est une honte"
+ },
+ {
+  "id": 1002,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu fais perdre du temps à tous."
+ },
+ {
+  "id": 1003,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta mère est une hystérique."
+ },
+ {
+  "id": 1004,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Fais ce que je dis, point."
+ },
+ {
+  "id": 1005,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quelle idee stupide, encore."
+ },
+ {
+  "id": 1006,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "vous mentez, de toute évidence"
+ },
+ {
+  "id": 1007,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous ne comprenez jamais rien aux chiffres."
+ },
+ {
+  "id": 1008,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ton avis n'intéresse personne ici."
+ },
+ {
+  "id": 1009,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Sans moi tu ne serais rien."
+ },
+ {
+  "id": 1010,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es nul, franchement."
+ },
+ {
+  "id": 1011,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu es paye pour obeir, pas penser."
+ },
+ {
+  "id": 1012,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quitte l'équipe, tu nous fais perdre"
+ },
+ {
+  "id": 1013,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as rien compris, comme toujours."
+ },
+ {
+  "id": 1014,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ARRÊTE de pleurer pour rien."
+ },
+ {
+  "id": 1015,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Arrête de te plaindre, c'est lassant."
+ },
+ {
+  "id": 1016,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu ne changeras jamais, hein"
+ },
+ {
+  "id": 1017,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta tondeuse, on en a marre !"
+ },
+ {
+  "id": 1018,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous tiens pour seul responsable."
+ },
+ {
+  "id": 1019,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le voisin du dessous est un porc."
+ },
+ {
+  "id": 1020,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "réponds ou je viens chez toi"
+ },
+ {
+  "id": 1021,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu joues comme un pied, lâche la manette."
+ },
+ {
+  "id": 1022,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "vos excuses ne valent rien"
+ },
+ {
+  "id": 1023,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre attitude est inacceptable et méprisable."
+ },
+ {
+  "id": 1024,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "tu me déçois, comme toute ton équipe"
+ },
+ {
+  "id": 1025,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu me fais honte."
+ },
+ {
+  "id": 1026,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Apres tout ce que j'ai sacrifie pour toi..."
+ },
+ {
+  "id": 1027,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu te prends pour qui, exactement ?"
+ },
+ {
+  "id": 1028,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Efface ce message, tu m'entends ?"
+ },
+ {
+  "id": 1029,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu sers à rien dans cette asso."
+ },
+ {
+  "id": 1030,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "vous êtes le maillon faible"
+ },
+ {
+  "id": 1031,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "DEGAGE de ma vue !"
+ },
+ {
+  "id": 1032,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ce joueur est un déchet, ignorez-le."
+ },
+ {
+  "id": 1033,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as toujours ete egoiste."
+ },
+ {
+  "id": 1034,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "votre demande est ridicule"
+ },
+ {
+  "id": 1035,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous nous faites perdre notre temps."
+ },
+ {
+  "id": 1036,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu parles bcp pour ne rien faire."
+ },
+ {
+  "id": 1037,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je doute de votre honnêteté."
+ },
+ {
+  "id": 1038,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "elle fait pitié, sa nouvelle copine"
+ },
+ {
+  "id": 1039,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu continues, je coupe le wifi."
+ },
+ {
+  "id": 1040,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Si ça rate, ce sera ta faute."
+ },
+ {
+  "id": 1041,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu t'inventes des problemes."
+ },
+ {
+  "id": 1042,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu exagères, t'as pas de quoi pleurer"
+ },
+ {
+  "id": 1043,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pas la peine de faire ta victime."
+ },
+ {
+  "id": 1044,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Notre chef est un incompétent notoire."
+ },
+ {
+  "id": 1045,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "son fils est un vrai boulet"
+ },
+ {
+  "id": 1046,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu me dois de l'argent, paie ou sinon."
+ },
+ {
+  "id": 1047,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'êtes pas à la hauteur."
+ },
+ {
+  "id": 1048,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "bouge ta voiture, abruti"
+ },
+ {
+  "id": 1049,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quel gros menteur tu fais !"
+ },
+ {
+  "id": 1050,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes incapable de suivre une consigne."
+ },
+ {
+  "id": 1051,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je dirai tout à tes parents."
+ },
+ {
+  "id": 1052,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu n'es plus mon fils !"
+ },
+ {
+  "id": 1053,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ferme-la, personne t'a demandé"
+ },
+ {
+  "id": 1054,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux me rendre folle ou quoi ?"
+ },
+ {
+  "id": 1055,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu n'as clairement pas le niveau."
+ },
+ {
+  "id": 1056,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu ne ressens rien, tu fais semblant"
+ },
+ {
+  "id": 1057,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu fais pitié avec ta moto."
+ },
+ {
+  "id": 1058,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quelle mère indigne tu fais"
+ },
+ {
+  "id": 1059,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Réglez ce solde sous huit jours, sinon poursuites."
+ },
+ {
+  "id": 1060,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Désinstalle le jeu, tu es un boulet."
+ },
+ {
+  "id": 1061,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre équipe est une bande d'amateurs."
+ },
+ {
+  "id": 1062,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es insupportable, tu le sais ?"
+ },
+ {
+  "id": 1063,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu n'as jamais été là."
+ },
+ {
+  "id": 1064,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre dossier est un amas d'erreurs."
+ },
+ {
+  "id": 1065,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Rends-moi mon chien ou j'appelle ton patron."
+ },
+ {
+  "id": 1066,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Noob, t'es la pour quoi faire ?"
+ },
+ {
+  "id": 1067,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu n'etais qu'un lache."
+ },
+ {
+  "id": 1068,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vais parler de toi aux RH."
+ },
+ {
+  "id": 1069,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma vie était mieux sans toi."
+ },
+ {
+  "id": 1070,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'avez manifestement rien lu."
+ },
+ {
+  "id": 1071,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Elle sert à rien, la nouvelle."
+ },
+ {
+  "id": 1072,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Lâche-moi, tu me gonfles."
+ },
+ {
+  "id": 1073,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "encore une erreur, quelle surprise"
+ },
+ {
+  "id": 1074,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Quelle négligence de votre part, encore."
+ },
+ {
+  "id": 1075,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "les ados d'aujourd'hui, tous des paresseux"
+ },
+ {
+  "id": 1076,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Va faire tes devoirs, bon à rien."
+ },
+ {
+  "id": 1077,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "cette réponse est indigne d'un fonctionnaire"
+ },
+ {
+  "id": 1078,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "livrez ce soir ou vous êtes dehors"
+ },
+ {
+  "id": 1079,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu te crois malin ?"
+ },
+ {
+  "id": 1080,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Encore en retard, comme d'habitude."
+ },
+ {
+  "id": 1081,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es vraiment une cause perdue."
+ },
+ {
+  "id": 1082,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "personne ne veut bosser avec toi"
+ },
+ {
+  "id": 1083,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ce bénévole est inutile, vraiment."
+ },
+ {
+  "id": 1084,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ton rapport est bâclé, comme d'habitude."
+ },
+ {
+  "id": 1085,
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre incompétence est consternante."
+ },
+ {
+  "id": 1086,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je regrette de t'avoir épousé."
+ },
+ {
+  "id": 1087,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu m'as gâché dix ans."
+ },
+ {
+  "id": 1088,
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Toi, tu critiques tout, tout le temps."
+ },
+ {
+  "id": 1089,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "cette cliente est une vraie casse-pieds"
+ },
+ {
+  "id": 1090,
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes tous des voleurs, ici !"
+ },
+ {
+  "id": 1091,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai fini ma partie"
+ },
+ {
+  "id": 1092,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Range ta chambre, s'il te plaît."
+ },
+ {
+  "id": 1093,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je passe au marché demain."
+ },
+ {
+  "id": 1094,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La boulangerie ouvre à sept heures."
+ },
+ {
+  "id": 1095,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir gardé le chat."
+ },
+ {
+  "id": 1096,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ça m'a fait de la peine hier."
+ },
+ {
+  "id": 1097,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "votre travail est remarquable"
+ },
+ {
+  "id": 1098,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On a gagne, vous etes des monstres !"
+ },
+ {
+  "id": 1099,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "je suis profondément contrarié par ce retard"
+ },
+ {
+  "id": 1100,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci de me rendre le rapport vendredi."
+ },
+ {
+  "id": 1101,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "tu es la meilleure de l'équipe"
+ },
+ {
+  "id": 1102,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai besoin de calme ce week-end"
+ },
+ {
+  "id": 1103,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ferme la porte, il fait froid."
+ },
+ {
+  "id": 1104,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis FURIEUX contre la meteo !"
+ },
+ {
+  "id": 1105,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je ne puis accepter ces conditions."
+ },
+ {
+  "id": 1106,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "dépêche-toi, le film commence"
+ },
+ {
+  "id": 1107,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je suis en rendez-vous jusqu'à midi."
+ },
+ {
+  "id": 1108,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Il pleut depuis ce matin."
+ },
+ {
+  "id": 1109,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu as vu mon chargeur ?"
+ },
+ {
+  "id": 1110,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "le voisin a taillé sa haie"
+ },
+ {
+  "id": 1111,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu m'as tué avec cette blague !"
+ },
+ {
+  "id": 1112,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Merci de patienter quelques minutes."
+ },
+ {
+  "id": 1113,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'arrive dans dix minutes."
+ },
+ {
+  "id": 1114,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merde, j'ai oublié mes clés."
+ },
+ {
+  "id": 1115,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ce film etait une bombe."
+ },
+ {
+  "id": 1116,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Gourmand comme tu es, je garde du gâteau."
+ },
+ {
+  "id": 1117,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La réunion est décalée à quatorze heures."
+ },
+ {
+  "id": 1118,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On se voit samedi ?"
+ },
+ {
+  "id": 1119,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Cette deadline me tue, vivement lundi !"
+ },
+ {
+  "id": 1120,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Votre dossier a bien été reçu."
+ },
+ {
+  "id": 1121,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Mamie rappelle ce soir."
+ },
+ {
+  "id": 1122,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Rendez-vous devant la gare."
+ },
+ {
+  "id": 1123,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "vous avez été très aimable"
+ },
+ {
+  "id": 1124,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "le colis est arrivé hier"
+ },
+ {
+  "id": 1125,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je me sens très seul ce soir."
+ },
+ {
+  "id": 1126,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "le devis part demain matin"
+ },
+ {
+  "id": 1127,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ta soupe est une tuerie."
+ },
+ {
+  "id": 1128,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je suis inquiet pour le planning."
+ },
+ {
+  "id": 1129,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je suis decu de ce resultat."
+ },
+ {
+  "id": 1130,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis triste que tu partes."
+ },
+ {
+  "id": 1131,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Éteins la console avant dix heures."
+ },
+ {
+  "id": 1132,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu triches aux cartes, petit coquin !"
+ },
+ {
+  "id": 1133,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "je ne peux pas prendre ce dossier"
+ },
+ {
+  "id": 1134,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On mange à vingt heures."
+ },
+ {
+  "id": 1135,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je ne prête pas ma voiture, désolé."
+ },
+ {
+  "id": 1136,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je n'ai pas envie d'en parler maintenant."
+ },
+ {
+  "id": 1137,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je ne suis pas d'accord avec toi."
+ },
+ {
+  "id": 1138,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Le guichet ferme à dix-sept heures."
+ },
+ {
+  "id": 1139,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Veuillez signer ici, je vous prie."
+ },
+ {
+  "id": 1140,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pas d'heures supplementaires pour moi ce mois-ci."
+ },
+ {
+  "id": 1141,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu es mon meilleur ami"
+ },
+ {
+  "id": 1142,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Non merci, je préfère ne pas."
+ },
+ {
+  "id": 1143,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "je refuse cette proposition, avec regret"
+ },
+ {
+  "id": 1144,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu es GÉNIALE, vraiment"
+ },
+ {
+  "id": 1145,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Appelle-moi dès que possible."
+ },
+ {
+  "id": 1146,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "ta présentation était une bombe"
+ },
+ {
+  "id": 1147,
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Veuillez trouver ci-joint mon attestation."
+ },
+ {
+  "id": 1148,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le serveur sera coupé ce soir."
+ },
+ {
+  "id": 1149,
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Zut, j'ai encore raté le bus."
+ },
+ {
+  "id": 1150,
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Vous trouverez le dossier en piece jointe."
+ }
+]

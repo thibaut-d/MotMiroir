@@ -26,6 +26,8 @@ Référence : le modèle en place (`N+llm+citations`). Variante : le même avec 
 3. 25 plis : l'objectif ne baisse pas de plus de 0,01 en moyenne ;
 4. 25 plis : les fausses alertes n'augmentent pas de plus de 1 point en moyenne.
 
+Une phrase est repérée ou colorée si sa teinte n'est pas « aucune ». Le contrôle se fait en registre « non précisé », celui de la page par défaut ; le résultat avec le registre fourni est rapporté sans décider. Précision ajoutée avant l'annotation et la mesure.
+
 Un second essai est possible, avec un contrôle neuf et les mêmes conditions. Pas de troisième. Le test gelé n'est pas remesuré.
 
 ## Limite

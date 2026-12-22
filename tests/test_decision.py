@@ -87,6 +87,18 @@ class Decision(unittest.TestCase):
         self.assertFalse(essai(0.07, 0.69)["gardes"]["N+llm+confirmation"])
         self.assertFalse(essai(0.12, 0.79, bruit=0.05)["gardes"]["N+llm+confirmation"])
 
+    def test_courtes(self):
+        def garde(alertes, objectif=0.6):
+            m = {v: _serie(0.6) for v in ("R0", "N", "N+regles", "N+tout", "N+llm", "N+llm+confirmation", "N+llm+citations")}
+            m["N+llm+courtes"] = _serie(objectif)
+            for v, a in (("N+llm+citations", 0.08), ("N+llm+courtes", alertes)):
+                for x in m[v]:
+                    x["fausses_alertes"] = a
+            return decider(m)["gardes"]["N+llm+courtes"]
+        self.assertTrue(garde(0.085))
+        self.assertFalse(garde(0.10))
+        self.assertFalse(garde(0.08, objectif=0.58))
+
     def test_les_deux(self):
         les_deux = {"N_regles": _serie(0.62), "N_llm": _serie(0.61, rares=0.45)}
         self.assertEqual(self._retenu(**les_deux, N_tout=_serie(0.62, rares=0.46)), "N+tout")

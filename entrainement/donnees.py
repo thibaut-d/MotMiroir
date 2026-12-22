@@ -46,6 +46,18 @@ def paires_retenues(chemin):
             for l in lignes if not l["rejets"]]
 
 
+def courtes_retenues(chemin):
+    """Phrases courtes retenues pour l'apprentissage. Elles ne viennent d'aucun
+    message de la base ; chacune est sa propre source."""
+    lignes = [json.loads(l) for l in Path(chemin).read_text(encoding="utf-8").splitlines()]
+    if any(l["usage"] != "apprentissage" for l in lignes):
+        raise ValueError("les phrases de contrôle ne servent jamais à l'apprentissage")
+    return [{"texte": l["texte"], "registre": l["registre"], "message": f"courte-{l['id']}",
+             "index": 0, "cible": "", "criteres": dict(l["consensus"]["criteres"]),
+             "atouts": dict(l["consensus"]["atouts"]), "augmente": True}
+            for l in lignes if not l["rejets"]]
+
+
 def cibles(ex):
     """Étiquettes binaires d'une phrase : rouge, familles, critères, atouts."""
     c = set(ex["criteres"]) | set(ex["atouts"])

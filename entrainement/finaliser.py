@@ -1,25 +1,30 @@
 """Modèle final : la variante retenue par la validation croisée, ajustée sur tous
 les messages hors test gelé, avec les mêmes réglages.
 
-Usage : python -m entrainement.finaliser BASE.jsonl POSITIFS.jsonl VALIDATION.json SORTIE.js [PAIRES.jsonl]
+Usage : python -m entrainement.finaliser BASE.jsonl POSITIFS.jsonl VALIDATION.json SORTIE.js [--paires PAIRES.jsonl] [--courtes COURTES.jsonl]
 """
+import argparse
 import json
-import sys
 from pathlib import Path
 
-from entrainement.donnees import exemples, paires_retenues, variantes_llm
+from entrainement.donnees import courtes_retenues, exemples, paires_retenues, variantes_llm
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, exporter
 from entrainement.validation_croisee import REGLAGES, donnees_du_pli
 
 
-def finaliser(base, positifs, validation, sortie, paires=None):
+def finaliser(base, positifs, validation, sortie, paires=None, courtes=None):
     retenu = json.loads(Path(validation).read_text(encoding="utf-8"))["decision"]["retenu"]
     if retenu is None:
         raise ValueError("aucune variante retenue : le nettoyage v2 a été rejeté")
+    if courtes:
+        if retenu != "N+llm":
+            raise ValueError("les phrases courtes ont été mesurées avec N+llm seulement")
+        retenu = "N+llm+courtes"
     exs = [e for e in exemples(base) if e["split"] != "test"]
     messages = {e["message"] for e in exs}
     originaux, donnees, _ = donnees_du_pli(exs, messages, retenu, variantes_llm(positifs), 0,
-                                            paires_retenues(paires) if paires else ())
+                                            paires_retenues(paires) if paires else (),
+                                            courtes_retenues(courtes) if courtes else ())
     # Seuils fixes : val ne sert qu'au contrôle des probabilités, une phrase suffit.
     modele, _ = ajuster(originaux, donnees, originaux[:1], graine=1, **REGLAGES)
     modele["version"] = f"base-v1/{retenu}/{len(messages)}-messages/" + modele["version"]
@@ -29,5 +34,10 @@ def finaliser(base, positifs, validation, sortie, paires=None):
 
 
 if __name__ == "__main__":
-    m = finaliser(*sys.argv[1:6])
+    a = argparse.ArgumentParser()
+    for nom in ("base", "positifs", "validation", "sortie"):
+        a.add_argument(nom)
+    a.add_argument("--paires")
+    a.add_argument("--courtes")
+    m = finaliser(**vars(a.parse_args()))
     print(m["version"], len(m["traits"]), "traits,", len(m["tetes"]), "têtes")
