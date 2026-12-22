@@ -1,0 +1,49 @@
+# Compléter la base avant un nouveau modèle : conception et règle
+
+23 décembre 2026. Demandé par le porteur après l'[essai du corpus historique](2026-12-22-corpus-historique-design.md). Règle fixée avant l'écriture des phrases et avant toute mesure.
+
+## Pourquoi
+
+Le corpus de 2021 améliore le modèle en moyenne, mais fait perdre 28 points sur les questions accusatrices (E2) et 13 sur les phrases de plus de 20 mots. Il contient quatre fois plus de questions anodines que de questions à problème, et presque aucune longue phrase à problème.
+
+## Données ajoutées
+
+Phrases fictives, une par entrée, écrites par des agents qui ne connaissent ni le modèle ni ses erreurs. [Consignes](../../../donnees/v1/complement/consignes.md).
+
+| Type | Problème | Anodine | Contrôle (problème / anodine) |
+|---|---|---|---|
+| Question | 100 | 80 | 50 / 50 |
+| Esquive explicite, ou report daté | 30 | 30 | |
+| Phrase de 21 à 45 mots | 90 | 70 | 50 / 50 |
+
+- **Apprentissage** : deux rédacteurs, 200 phrases chacun. **Contrôle** : un troisième rédacteur, 200 phrases.
+- **Second contrôle** : 100 phrases à problème et 100 anodines du corpus historique, tirées parmi celles d'apprentissage. Elles et leurs quasi-doublons quittent l'apprentissage. L'ancien contrôle n'est pas réutilisé et reste hors de l'apprentissage.
+- **Annotation** à l'aveugle par d'autres agents, tout mélangé. Une phrase est retenue si l'annotation confirme le statut : au moins un critère de A à F ou H, ou aucun critère.
+- Une phrase d'apprentissage identique ou presque (80 % de mots communs) à une phrase de contrôle est retirée.
+- Les contrôles ne sont pas lus avant la mesure. Les phrases du corpus restent hors de Git.
+
+## Deux variantes, un seul passage au contrôle
+
+- **V1** : modèle en place, corpus historique (poids total égal à la base) et complément (poids 1 par phrase).
+- **V2** : comme V1, mais les questions anodines du corpus sont allégées pour peser autant que ses questions à problème. Même chose pour les phrases de plus de 20 mots.
+
+Les 25 plis servent à choisir : parmi les variantes qui remplissent les conditions 1 à 3, celle au meilleur objectif. Elle seule est mesurée sur les contrôles. Si aucune ne les remplit, les contrôles ne sont pas utilisés.
+
+## Règle de décision
+
+Référence : le modèle en place (`N+llm+citations`). Adoption si toutes les conditions sont réunies :
+
+1. 25 plis : l'objectif ne baisse pas de plus de 0,01 en moyenne ;
+2. 25 plis : les fausses alertes n'augmentent pas de plus de 1 point en moyenne ;
+3. 25 plis, **garde-fou par type** : aucun groupe d'au moins 20 phrases à problème ne perd plus de 5 points de repérage. Groupes : chaque critère de A à F ou H, les questions, et les longueurs 1-6, 7-12, 13-20 et 21 mots ou plus ;
+4. contrôle historique, problèmes : au moins 75 % repérés, et pas plus de 2 points de moins que la référence ;
+5. contrôle historique, anodines : au plus 15 % colorées, et au moins 10 points de moins que la référence ;
+6. contrôle fictif : ni les questions ni les longues phrases à problème ne perdent plus de 5 points de repérage, et ni les questions ni les longues phrases anodines ne sont colorées plus de 5 points de plus ;
+7. modèle compressé : 1,5 Mo au plus.
+
+Une phrase est repérée si sa teinte n'est pas « aucune ». Contrôles en registre « non précisé ». Le test gelé n'est pas remesuré.
+
+## Limites
+
+- Le garde-fou porte sur une vingtaine de groupes, certains de 20 à 30 phrases : il peut refuser un bon modèle par hasard. C'est le prix accepté pour ne plus cacher un recul derrière une moyenne.
+- Rédaction, étiquettes et contrôle fictif viennent de LLM.
