@@ -97,7 +97,7 @@ select { max-width: 100%; min-height: 2.75rem; padding: 0 0.5rem; background: va
 summary { cursor: pointer; min-height: 2.75rem; display: list-item; padding: 0.6rem 0; color: var(--accent); }
 .erreur { font-weight: 600; }
 
-.schema { width: 100%; height: auto; margin: 1rem 0; }
+.schema { display: block; width: 100%; max-width: 24rem; height: auto; margin: 1rem 0; }
 .schema .boite { fill: var(--feuille); stroke: var(--encre); }
 .schema .option { stroke-dasharray: 5 4; }
 .schema text { fill: var(--encre); font: 15px var(--outil); }
