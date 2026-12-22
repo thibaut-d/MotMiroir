@@ -241,10 +241,10 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 
 **Interfaces:** Produces: `python -m outils.preparer_site` → `dist/`, sans `parite.html` ni `parite-attendu.js` ; refuse si un exemple n'a pas d'avis réel, si son `demande` ne correspond plus à son texte, ou si `cout_moyen` est nul.
 
-- [ ] **Step 1: Tests en échec** : chaque refus ci-dessus ; `compose.yml` a `read_only`, `cap_drop: [ALL]`, `no-new-privileges`, l'utilisateur 65534 et aucun `ports` ; le fichier d'exemple ne contient aucune valeur.
-- [ ] **Step 2:** Lancer → échec. **Step 3:** Écrire. Caddy : `X-MotMiroir-IP {http.request.remote.host}`, corps limité à 16 384 octets (49 152 pour le contact), `encode zstd gzip`, CSP `default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'`. Le README donne les étapes, le retour arrière et l'inventaire à faire sur le serveur : mémoire et disque libres, réseau `hyphagraph-edge`, nom exact du volume `socket-smtp`.
-- [ ] **Step 4:** Relancer → OK, puis construire l'image et passer un avis simulé et un contact simulé à travers Caddy, en local.
-- [ ] **Step 5:** Commit « Préparer l'installation sur le serveur ».
+- [x] **Step 1: Tests en échec** : chaque refus ci-dessus ; `compose.yml` a `read_only`, `cap_drop: [ALL]`, `no-new-privileges`, l'utilisateur 65534 et aucun `ports` ; le fichier d'exemple ne contient aucune valeur.
+- [x] **Step 2:** Lancer → échec. **Step 3:** Écrire. Caddy : `X-MotMiroir-IP {http.request.remote.host}`, corps limité à 16 384 octets (49 152 pour le contact), `encode zstd gzip`, CSP `default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'`. Le README donne les étapes, le retour arrière et l'inventaire à faire sur le serveur : mémoire et disque libres, réseau `hyphagraph-edge`, nom exact du volume `socket-smtp`.
+- [x] **Step 4:** Relancer → OK, puis construire l'image et passer un avis simulé et un contact simulé à travers Caddy, en local.
+- [x] **Step 5:** Commit « Préparer l'installation sur le serveur ».
 
 ### Task 11: Vrais appels, exemples enregistrés et mise en ligne
 

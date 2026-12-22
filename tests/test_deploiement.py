@@ -1,0 +1,96 @@
+import copy
+import json
+import re
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+from outils.preparer_site import APP, demande_de, lire_js, preparer, verifier
+from outils.servir_demo import CSP
+from serveur.compteur import Compteur
+from serveur.releve import releve
+
+DEPLOY = Path(__file__).resolve().parent.parent / "deploy"
+MESURES = {"cout_moyen": 0.01, "date": "2026-12-22", "appels": 10}
+
+
+def complets():
+    exemples = copy.deepcopy(lire_js(APP / "exemples.js"))
+    for e in exemples:
+        d = demande_de(e["texte"], e["registre"])
+        e["avis"] = {"date": "2026-12-22", "modele": "Claude Sonnet 5.5", "demande": d, "reponse": {
+            "phrases": [{"n": p["n"], "verdict": "confirme" if p["signale"] else "rien", "criteres": [], "remarque": ""}
+                        for p in d["phrases"]], "conseil": "Un conseil.", "alerte": "aucune"}}
+    return exemples
+
+
+class Verifications(unittest.TestCase):
+    def test_tout_est_pret(self):
+        self.assertEqual(verifier(complets(), MESURES), [])
+
+    def refuse(self, motif, exemples, mesures=MESURES):
+        problemes = verifier(exemples, mesures)
+        self.assertEqual(len(problemes), 1, problemes)
+        self.assertIn(motif, problemes[0])
+
+    def test_refus(self):
+        e = complets()
+        e[2]["avis"] = None
+        self.refuse("voisin : pas d'avis enregistré", e)
+        e = complets()
+        e[0]["texte"] += " Merci."
+        self.refuse("collegue : l'avis porte sur un autre texte", e)
+        e = complets()
+        e[1]["avis"]["reponse"]["phrases"].pop()
+        self.refuse("couple : avis invalide", e)
+        e = complets()
+        e[1]["avis"]["modele"] = "réponse simulée"
+        self.refuse("couple : avis simulé", e)
+        self.refuse("coût moyen non mesuré", complets(), {**MESURES, "cout_moyen": None})
+
+    def test_dossier_produit(self):
+        with tempfile.TemporaryDirectory() as d:
+            app, dist = Path(d) / "app", Path(d) / "dist"
+            shutil.copytree(APP, app)
+            with self.assertRaises(SystemExit):
+                preparer(app, dist)
+            self.assertFalse(dist.exists())
+            for nom, variable, valeur in (("exemples.js", "MOTMIROIR_EXEMPLES", complets()),
+                                          ("mesures.js", "MOTMIROIR_MESURES", MESURES)):
+                (app / nom).write_text(f"window.{variable} = {json.dumps(valeur)};\n", encoding="utf-8")
+            preparer(app, dist)
+            noms = {f.name for f in dist.iterdir()}
+            self.assertLessEqual({"index.html", "contact.html", "modele-donnees.js", "second-avis.js"}, noms)
+            self.assertFalse({"parite.html", "parite-attendu.js"} & noms)
+
+
+class Installation(unittest.TestCase):
+    def test_conteneur_durci(self):
+        c = (DEPLOY / "compose.yml").read_text(encoding="utf-8")
+        for attendu in ("read_only: true", "cap_drop: [ALL]", "no-new-privileges:true", "user: '65534:65534'"):
+            self.assertIn(attendu, c)
+        self.assertNotIn("ports:", c)
+
+    def test_exemple_sans_valeur(self):
+        for ligne in (DEPLOY / "motmiroir.env.example").read_text(encoding="utf-8").splitlines():
+            self.assertRegex(ligne, r"^(#.*|[A-Z_]+=)$")
+
+    def test_caddy(self):
+        c = (DEPLOY / "motmiroir.caddy").read_text(encoding="utf-8")
+        self.assertIn(CSP, c)
+        self.assertEqual(len(re.findall(r"header_up X-MotMiroir-IP \{http\.request\.remote\.host\}", c)),
+                         c.count("reverse_proxy"))
+        self.assertIn("max_size 16384", c)
+        self.assertIn("max_size 49152", c)
+
+    def test_releve(self):
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
+            c = Compteur(Path(d) / "b.sqlite", b"s", {"sonnet": 5_000_000, "sol": 5_000_000}, 3)
+            c.reserver("192.0.2.1", "sonnet", 1_230_000)
+            c.compter("avis")
+            self.assertEqual(releve(c), "sonnet : 1.23 $ sur 5.00 $\nsol : 0.00 $ sur 5.00 $\navis : 1")
+
+
+if __name__ == "__main__":
+    unittest.main()

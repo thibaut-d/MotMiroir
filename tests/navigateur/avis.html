@@ -2,6 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8"><title>avis</title></head><body>
 <script src="essais.js"></script><script src="attendu.js"></script>
 <script src="grille.js"></script><script src="consigne.js"></script><script src="avis.js"></script>
+<script src="exemples.js"></script><script src="modele-donnees.js"></script><script src="lexiques.js"></script><script src="modele.js"></script>
 <script>
 const A = window.ATTENDU, V = window.MotMiroirAvis;
 for (const c of A.cas) {
@@ -32,5 +33,10 @@ egal(V.lireCollage("x " + JSON.stringify(piege), c0.demande).conseil, piege.cons
 leve(() => V.lireCollage("Désolé, je ne peux pas.", c0.demande), "sans JSON");
 leve(() => V.lireCollage("{}", c0.demande), "objet vide");
 leve(() => V.lireCollage(j.slice(0, -5), c0.demande), "JSON coupé");
+window.MOTMIROIR_EXEMPLES.forEach((e, i) => {
+  const phrases = window.MotMiroir.decouper(e.texte);
+  egal(V.demande(phrases, phrases.map((p) => window.MotMiroir.analyser(window.MOTMIROIR_MODELE, p, e.registre)), e.registre),
+    A.exemples[i], "demande de Python pour " + e.id);
+});
 finir();
 </script></body></html>

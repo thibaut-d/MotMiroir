@@ -1,0 +1,36 @@
+# Démo MotMiroir. À copier dans /srv/caddy-sites/ sur le serveur, puis valider et recharger Caddy.
+motmiroir.seedwy.com {
+	encode zstd gzip
+
+	header {
+		Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+
+	handle /api/* {
+		request_body {
+			max_size 16384
+		}
+		reverse_proxy motmiroir-service:8080 {
+			header_up X-MotMiroir-IP {http.request.remote.host}
+		}
+	}
+
+	handle /contact/envoyer {
+		request_body {
+			max_size 49152
+		}
+		reverse_proxy motmiroir-service:8080 {
+			header_up X-MotMiroir-IP {http.request.remote.host}
+		}
+	}
+
+	handle {
+		root * /srv/motmiroir/site/current
+		header Cache-Control "no-cache"
+		file_server
+	}
+}
