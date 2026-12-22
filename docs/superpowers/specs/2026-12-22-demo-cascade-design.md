@@ -203,7 +203,7 @@ Service     POST /api/avis → contrôle de l'entrée → compteur (SQLite)
 
 ## Mise en ligne
 
-Le porteur ajoute le sous-domaine, saisit les clés, règle les plafonds chez les fournisseurs et donne son accord avant la mise en ligne. L'état et la capacité du serveur n'ont pas été vérifiés : c'est la première étape de la mise en ligne.
+Le sous-domaine répond déjà grâce au wildcard DNS du porteur. Le porteur saisit les clés, règle les plafonds chez les fournisseurs et donne son accord avant la mise en ligne. L'état et la capacité du serveur n'ont pas été vérifiés : c'est la première étape de la mise en ligne.
 
 Le dépôt GitHub est privé aujourd'hui. Pour un portfolio, le lien vers le code suppose de le rendre public, avec une licence : **décision du porteur, hors de cette réalisation**. Sans cela, la page ne propose pas de lien vers le code.
 

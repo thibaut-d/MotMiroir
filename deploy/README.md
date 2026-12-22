@@ -6,7 +6,7 @@ La page est statique et servie par le Caddy d'entrée. Un seul conteneur relaie 
 
 1. Créer une clé chez Anthropic et une chez OpenAI, réservées à la démo.
 2. Régler un plafond de dépense mensuel chez chaque fournisseur : c'est le second garde-fou, si notre compteur se trompait.
-3. Ajouter l'enregistrement DNS de `motmiroir.seedwy.com` vers le serveur.
+3. DNS : rien à ajouter, un enregistrement générique (wildcard) dirige déjà `motmiroir.seedwy.com` vers la même adresse que `seedwy.com` (vérifié le 22 décembre 2026).
 
 ## Inventaire du serveur
 

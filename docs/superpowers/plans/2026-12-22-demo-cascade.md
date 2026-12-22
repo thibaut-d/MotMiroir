@@ -257,4 +257,4 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 - [ ] **Step 3:** Enregistrer un avis par exemple, en un seul passage, sans choisir parmi plusieurs réponses. Si aucune ne corrige une erreur du petit modèle, le dire au porteur et changer d'exemple plutôt que relancer le même.
 - [ ] **Step 4:** Revérifier 3114, 15, 17, 112 et 114 sur service-public.gouv.fr. Suite complète → OK ; `python -m outils.preparer_site` → `dist/` prêt.
 - [ ] **Step 5:** Commit « Enregistrer les avis des exemples ».
-- [ ] **Step 6:** Avec l'accord explicite du porteur : inventaire du serveur, sous-domaine, installation, puis essai réel depuis un téléphone (exemple, avis, contact).
+- [ ] **Step 6:** Avec l'accord explicite du porteur : inventaire du serveur, installation (DNS déjà prêt grâce au wildcard du porteur), puis essai réel depuis un téléphone (exemple, avis, contact).
