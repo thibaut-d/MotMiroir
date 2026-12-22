@@ -146,6 +146,15 @@ Fixée avant la production des paires. Le porteur a abandonné le second avis hu
 - Les paires sont gardées si l'intervalle à 90 % de l'écart de fausses alertes est entièrement négatif et si l'objectif ne baisse pas de plus de 0,01 en moyenne.
 - Le test gelé n'est pas remesuré dans cette étape : il a déjà servi pour la version 2.
 
+## Confirmation par la tête rouge : règle du 22 décembre
+
+Les paires n'ont pas été retenues. Une analyse sur 5 des 25 plis montre que près de la moitié des fausses alertes viennent d'un critère ou d'une famille qui se déclenche alors que la tête rouge dit non. Le porteur préfère un outil discret à un outil complet, en acceptant une perte de rappel d'environ 8 points.
+
+- Un critère ou une famille de A à F ou H n'est affiché que si la tête rouge atteint son seuil. La famille G, qui a sa propre teinte, et les atouts ne changent pas.
+- Mesure sur les 25 plis, avec le même modèle `N+llm`. La règle est adoptée si l'intervalle à 90 % de l'écart de fausses alertes est entièrement négatif et si le rappel rouge ne perd pas plus de 0,10 en moyenne.
+- L'objectif et le F1 des critères rares sont rapportés, sans servir à décider.
+- Le modèle n'est pas réentraîné et le test gelé n'est pas remesuré.
+
 ## Ce qui est laissé au réalisateur
 
 - Le contenu exact des lexiques, du dictionnaire de synonymes et de la liste protégée, en respectant les principes ci-dessus.
