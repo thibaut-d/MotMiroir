@@ -91,9 +91,10 @@ class Decision(unittest.TestCase):
         def garde(alertes, objectif=0.6):
             m = {v: _serie(0.6) for v in ("R0", "N", "N+regles", "N+tout", "N+llm", "N+llm+confirmation", "N+llm+citations")}
             m["N+llm+courtes"] = _serie(objectif)
-            for v, a in (("N+llm+citations", 0.08), ("N+llm+courtes", alertes)):
-                for x in m[v]:
-                    x["fausses_alertes"] = a
+            for v, serie in m.items():
+                for x in serie:
+                    x["fausses_alertes"] = alertes if v == "N+llm+courtes" else 0.08
+                    x["rouge_rappel"] = 0.73
             return decider(m)["gardes"]["N+llm+courtes"]
         self.assertTrue(garde(0.085))
         self.assertFalse(garde(0.10))
