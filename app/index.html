@@ -14,6 +14,9 @@
 <script src="editeur.js" defer></script>
 <script src="modele-donnees.js" defer></script>
 <script src="page.js" defer></script>
+<script src="consigne.js" defer></script>
+<script src="avis.js" defer></script>
+<script src="second-avis.js" defer></script>
 </head>
 <body>
 <main>
@@ -49,6 +52,37 @@
     <p id="resume" role="status">Le petit modèle se charge…</p>
     <ol id="cartes" class="cartes"></ol>
     <p id="compteur" class="note"></p>
+  </section>
+
+  <section id="avis" aria-labelledby="titre-avis">
+    <h2 id="titre-avis">Besoin d'un avis plus fin ?</h2>
+    <p>Le petit modèle réagit aux mots. Un LLM comprend mieux le contexte, mais chaque appel coûte de l'argent : il reste un second recours.</p>
+    <p id="bandeau" class="bandeau" hidden>Version de développement : les réponses du LLM sont simulées.</p>
+    <button type="button" id="demander" class="bouton" disabled>Demander l'avis du LLM</button>
+    <p class="note">Votre message part chez Anthropic, ou chez OpenAI en secours. Nous ne le gardons pas. <span id="restants"></span></p>
+    <p id="attente" role="status"></p>
+    <p id="erreur" class="erreur" role="alert" hidden></p>
+    <p id="perime" class="bandeau" role="status" hidden>Cet avis porte sur la version précédente de votre message.</p>
+    <div id="reponse" tabindex="-1"></div>
+
+    <details id="copier" class="copier">
+      <summary>Utiliser votre propre LLM</summary>
+      <ol>
+        <li>
+          <label for="prompt">Copiez cette consigne. Elle contient votre message.</label>
+          <textarea id="prompt" readonly spellcheck="false"></textarea>
+          <button type="button" id="copier-prompt" class="bouton second">Copier la consigne</button>
+          <span id="copie" role="status"></span>
+        </li>
+        <li>Collez-la dans ChatGPT, Claude, Le Chat ou un autre LLM.</li>
+        <li>
+          <label for="colle">Collez ici sa réponse, telle quelle.</label>
+          <textarea id="colle" spellcheck="false" autocomplete="off"></textarea>
+          <button type="button" id="afficher" class="bouton second">Afficher cette réponse</button>
+          <p id="erreur-colle" class="erreur" role="alert"></p>
+        </li>
+      </ol>
+    </details>
   </section>
 </main>
 </body>

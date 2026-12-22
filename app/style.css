@@ -33,6 +33,7 @@ button { cursor: pointer; }
   min-height: 2.75rem; padding: 0.6rem 1.1rem; border: 1px solid var(--accent); border-radius: 0.4rem;
   background: var(--accent); color: var(--sur-accent); font-weight: 600;
 }
+.bouton + .note { margin-top: 0.6rem; }
 .bouton.second { background: none; color: var(--accent); }
 .bouton:disabled { background: none; border-color: var(--trait); color: var(--doux); cursor: not-allowed; }
 

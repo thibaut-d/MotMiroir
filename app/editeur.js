@@ -93,6 +93,7 @@
 
     return {
       choisir(i) { choisie = i; peindre(); },
+      terminer() { clearTimeout(minuterie); relire(true); }, // analyse aussi la phrase en cours
       // Tout est à relire : registre changé, ou nouveau texte si `texte` est donné.
       reinitialiser(texte) {
         clearTimeout(minuterie);

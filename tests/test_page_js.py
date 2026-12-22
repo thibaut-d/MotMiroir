@@ -26,3 +26,6 @@ class Exemples(unittest.TestCase):
 class PageJS(unittest.TestCase):
     def test_page(self):
         verifier_index(self, "page-essais.js")
+
+    def test_second_avis(self):
+        verifier_index(self, "second-avis-essais.js")

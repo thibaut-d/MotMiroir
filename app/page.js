@@ -133,7 +133,7 @@
     creer, compter, signalee,
     etat: () => etat,
     exempleIntact: marquerExemple,
-    relire: () => editeur.reinitialiser(),
+    terminer: () => editeur.terminer(),
     abonner(f) { abonnes.push(f); f(etat, marquerExemple()); },
   };
 

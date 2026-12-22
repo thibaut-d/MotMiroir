@@ -1,0 +1,180 @@
+// Étape 2 : l'avis du LLM, seulement quand le visiteur le demande.
+(function (global) {
+  "use strict";
+  const P = global.MotMiroirPage, V = global.MotMiroirAvis, C = global.MOTMIROIR_CONSIGNE, G = global.MOTMIROIR_GRILLE;
+  if (!P) return;
+  const $ = (id) => document.getElementById(id);
+  const bouton = $("demander"), copier = $("copier"), registre = $("registre");
+  const VERDICTS = {
+    confirme: "Confirmé", fausse_alerte: "Fausse alerte du petit modèle", manque: "Manqué par le petit modèle",
+  };
+  const ERREURS = {
+    quota: "Vous avez utilisé vos avis du mois.",
+    cadence: "Trop de demandes d'affilée. Réessayez dans quelques minutes.",
+    budget: "Le budget du mois est épuisé.",
+    panne: "Les deux LLM ne répondent pas pour le moment. Cet essai ne compte pas dans vos avis.",
+    demande: "Votre message n'a pas pu être lu par le service.",
+    reseau: "Le service n'a pas pu être joint.",
+  };
+  const SUITE = " Vous pouvez utiliser votre propre LLM ci-dessous.";
+  let service = null;    // dernier état connu du service, null s'il est injoignable
+  let enAttente = false;
+  let affiche = null;    // {texte, registre} du message sur lequel porte l'avis affiché
+  let copie = null;      // {demande, texte, registre} au moment de la copie
+
+  function photographier() {
+    const e = P.etat();
+    return {
+      texte: e.texte, registre: registre.value,
+      demande: V.demande(e.phrases.map((p) => p.texte),
+        e.phrases.map((p) => p.analyse || { criteres: {}, familles: [], teinte: "aucune" }), registre.value),
+    };
+  }
+
+  // Raison pour laquelle un appel est impossible, ou "".
+  function empechement(phrases) {
+    const longueur = phrases.reduce((n, p) => n + p.texte.length, 0);
+    if (!phrases.length) return "Écrivez d'abord un message.";
+    if (longueur > C.caracteres_max) return "Le LLM lit 1 500 caractères au plus ; votre message en a " + longueur.toLocaleString("fr-FR") + ".";
+    if (phrases.length > C.phrases_max) return "Le LLM lit 20 phrases au plus ; votre message en a " + phrases.length + ".";
+    if (service && !service.restants) return "Vous avez utilisé vos avis du mois. Vous pouvez encore utiliser votre propre LLM.";
+    if (service && !service.budget) return "Le budget du mois est épuisé. Vous pouvez utiliser votre propre LLM.";
+    return "";
+  }
+
+  function rafraichir() {
+    const exemple = P.exempleIntact(), enregistre = !!(exemple && exemple.avis);
+    const raison = enregistre ? "" : empechement(P.etat().phrases);
+    bouton.disabled = enAttente || !!raison;
+    $("restants").textContent = enregistre ? "Pour cet exemple, la réponse est déjà enregistrée : rien n'est envoyé."
+      : raison || (service ? service.restants + " avis restant" + (service.restants > 1 ? "s" : "") + " ce mois-ci." : "");
+    $("bandeau").hidden = !(service && service.simule);
+    $("perime").hidden = !affiche || (affiche.texte === P.etat().texte && affiche.registre === registre.value);
+    if (copier.open) $("prompt").value = V.prompt(photographier().demande);
+  }
+
+  async function actualiser() {
+    try {
+      const r = await fetch("/api/etat");
+      service = r.ok ? await r.json() : null;
+    } catch (e) {
+      service = null;
+    }
+    rafraichir();
+  }
+
+  function dire(message) {
+    $("erreur").textContent = message;
+    $("erreur").hidden = !message;
+  }
+
+  function effacer() {
+    affiche = null;
+    $("reponse").replaceChildren();
+  }
+
+  function montrer(avis, photo, source) {
+    const e = P.creer, bloc = $("reponse"), encart = e("div", "encart"), liste = e("ol", "cartes");
+    global.MotMiroirAlerte.afficher(encart, avis.alerte);
+    for (const p of avis.phrases) {
+      if (p.verdict === "rien") continue;
+      const carte = e("li", "carte"), noms = p.criteres.map((c) => G.criteres[c].libelle).join(" · ");
+      carte.append(e("span", "extrait", photo.demande.phrases[p.n - 1].texte),
+        e("span", "noms", VERDICTS[p.verdict] + (noms ? " : " + noms : "")), e("span", "conseil", p.remarque));
+      liste.append(carte);
+    }
+    bloc.replaceChildren(encart, e("h3", "", "Ce que le second avis change"));
+    if (liste.children.length) bloc.append(liste);
+    else bloc.append(e("p", "", "Le LLM ne signale rien, lui non plus. Cela ne garantit pas que le message passera bien."));
+    bloc.append(e("h3", "", "Conseil pour ce message"), e("p", "grand-conseil", avis.conseil), e("p", "note", source));
+    affiche = photo;
+    dire("");
+    rafraichir();
+    bloc.focus({ preventScroll: true });
+    bloc.scrollIntoView({ block: "nearest" });
+  }
+
+  function echouer(raison) {
+    dire((ERREURS[raison] || ERREURS.reseau) + SUITE);
+    copier.open = true;
+    rafraichir();
+  }
+
+  async function appeler(photo) {
+    const arret = new AbortController(), minuterie = setTimeout(() => arret.abort(), 110000);
+    try {
+      const r = await fetch("/api/avis", {
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(photo.demande),
+        signal: arret.signal,
+      });
+      const corps = await r.json();
+      if (!r.ok) return echouer(corps.raison);
+      montrer(V.controler(corps, photo.demande), photo,
+        corps.source === "simule" ? "Réponse simulée : aucun LLM n'a été appelé." : "Avis de " + corps.modele + ", demandé à l'instant.");
+    } catch (e) {
+      echouer("reseau");
+    } finally {
+      clearTimeout(minuterie);
+    }
+  }
+
+  bouton.addEventListener("click", async () => {
+    if (enAttente) return;
+    dire("");
+    const exemple = P.exempleIntact();
+    if (exemple && exemple.avis) {
+      const a = exemple.avis;
+      const date = new Date(a.date + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+      montrer(V.controler(a.reponse, a.demande), { texte: exemple.texte, registre: exemple.registre, demande: a.demande },
+        "Réponse enregistrée le " + date + " avec " + a.modele + ", sans appel.");
+      P.compter("avis_enregistre");
+      return;
+    }
+    P.terminer();
+    enAttente = true;
+    $("attente").textContent = "Le LLM relit votre message. Cela prend en général quelques secondes.";
+    rafraichir();
+    await appeler(photographier());
+    enAttente = false;
+    $("attente").textContent = "";
+    await actualiser();
+  });
+
+  copier.addEventListener("toggle", rafraichir);
+
+  function retenir() {
+    P.terminer();
+    copie = photographier();
+    $("prompt").value = V.prompt(copie.demande);
+    P.compter("prompt_copie");
+  }
+  $("prompt").addEventListener("copy", () => { if (!copie || copie.texte !== P.etat().texte) copie = photographier(); });
+  $("copier-prompt").addEventListener("click", async () => {
+    retenir();
+    try {
+      await navigator.clipboard.writeText($("prompt").value);
+      $("copie").textContent = "Copié.";
+    } catch (e) {
+      $("prompt").select();
+      $("copie").textContent = "Copie refusée par le navigateur : le texte est sélectionné, copiez-le à la main.";
+    }
+  });
+  $("afficher").addEventListener("click", () => {
+    const photo = copie || photographier();
+    try {
+      const avis = V.lireCollage($("colle").value, photo.demande);
+      $("erreur-colle").textContent = "";
+      montrer(avis, photo, "Réponse que vous avez collée.");
+    } catch (e) {
+      $("erreur-colle").textContent = "Cette réponse n'a pas pu être lue. Vérifiez que vous avez collé toute la réponse, " +
+        "et qu'elle porte sur la dernière consigne copiée.";
+    }
+  });
+
+  P.abonner((etat, exemple) => {
+    if (affiche && exemple && affiche.texte !== exemple.texte) effacer();
+    rafraichir();
+  });
+  global.MotMiroirSecondAvis = { actualiser };
+  actualiser();
+})(window);

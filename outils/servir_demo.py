@@ -1,0 +1,49 @@
+"""Sert la page et le service simulé sur http://localhost:8766, sans clé ni dépense.
+
+Usage : python -m outils.servir_demo   (les formulaires de contact ne partent nulle part)
+"""
+import tempfile
+from http.server import SimpleHTTPRequestHandler
+from pathlib import Path
+
+from serveur.compteur import Compteur
+from serveur.fournisseurs import Simule
+from serveur.service import ENTETE_IP, Requete, creer_serveur
+
+APP = Path(__file__).resolve().parent.parent / "app"
+# La même politique que deploy/motmiroir.caddy.
+CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; "
+       "form-action 'self'; base-uri 'none'; frame-ancestors 'none'")
+
+
+class Locale(Requete, SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(APP), **kwargs)
+
+    def parse_request(self):
+        ok = super().parse_request()
+        if ok:
+            del self.headers[ENTETE_IP]
+            self.headers[ENTETE_IP] = "127.0.0.1"  # le rôle de Caddy en ligne
+        return ok
+
+    def end_headers(self):
+        self.send_header("Content-Security-Policy", CSP)
+        super().end_headers()
+
+    def do_GET(self):
+        if self.path.startswith("/api/"):
+            return Requete.do_GET(self)
+        SimpleHTTPRequestHandler.do_GET(self)
+
+
+def main():
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
+        compteur = Compteur(Path(d) / "demo.sqlite", b"local", {"simule": 0}, 3)
+        print("http://localhost:8766", flush=True)
+        creer_serveur(8766, compteur, [Simule()], lambda mail: None, "http://localhost:8766", "de@example.test",
+                      "a@example.test", hote="127.0.0.1", requete=Locale).serve_forever()
+
+
+if __name__ == "__main__":
+    main()

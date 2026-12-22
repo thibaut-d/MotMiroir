@@ -213,7 +213,7 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 **Interfaces:**
 - Consumes: `MotMiroirAvis`, routes de la tâche 5, `MOTMIROIR_EXEMPLES`.
 
-- [ ] **Step 1: Tests en échec**, avec `fetch` remplacé
+- [x] **Step 1: Tests en échec**, avec `fetch` remplacé
   - Zone vide ou message au-delà des limites : bouton inactif, avec la raison.
   - Exemple non modifié : aucun appel à `/api/avis`, mention « réponse enregistrée le … ».
   - Exemple modifié d'un caractère ou registre changé : un appel. Double clic : un seul appel.
@@ -223,9 +223,9 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
   - `<img onerror>` dans une remarque : affiché tel quel. `alerte: "detresse"` : même encart que la règle locale.
   - `simule: true` : bandeau « réponses simulées ».
   - Le compteur affiche `phrases terminées × MOTMIROIR_MESURES.cout_moyen` ; sans mesure, pas de montant.
-- [ ] **Step 2:** Lancer → échec. **Step 3:** Écrire. Le brouillon n'est jamais modifié. Attente annoncée aux lecteurs d'écran.
-- [ ] **Step 4:** Relancer → OK, puis essayer le parcours complet dans le navigateur intégré avec le service simulé (entrée `demo-complete` dans `.claude/launch.json`, qui sert aussi `app/`).
-- [ ] **Step 5:** Commit « Demander un second avis au LLM ».
+- [x] **Step 2:** Lancer → échec. **Step 3:** Écrire. Le brouillon n'est jamais modifié. Attente annoncée aux lecteurs d'écran.
+- [x] **Step 4:** Relancer → OK, puis essayer le parcours complet dans le navigateur intégré avec le service simulé (entrée `demo-complete` dans `.claude/launch.json`, qui sert aussi `app/`).
+- [x] **Step 5:** Commit « Demander un second avis au LLM ».
 
 ### Task 9: Explications et page de contact
 
