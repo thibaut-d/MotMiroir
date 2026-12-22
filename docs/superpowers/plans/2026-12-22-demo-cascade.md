@@ -117,7 +117,7 @@ def test_consigne_js_a_jour(self): ...
   - `etat(ip: str, cout_max: dict[str, int]) -> {"restants": int, "budget": bool}`
   - `compter(evenement: str)`, avec `EVENEMENTS = {"exemple", "avis_enregistre", "avis", "prompt_copie"}` ; `purger()`
 
-- [ ] **Step 1: Tests en échec**
+- [x] **Step 1: Tests en échec**
 
 ```python
 def test_cinquante_simultanes_ne_depassent_pas(self):
@@ -132,8 +132,8 @@ def test_ipv6_meme_64(self): ...                       # une seule place pour un
 def test_purge_efface_les_empreintes_du_mois_passe(self): ...
 ```
 
-- [ ] **Step 2:** Lancer → échec. **Step 3:** Écrire. Empreinte : HMAC-SHA256 de `AAAA-MM|adresse`. Les totaux par mois restent après la purge, sans empreinte.
-- [ ] **Step 4:** Relancer → OK. **Step 5:** Commit « Tenir le budget et le quota dans SQLite ».
+- [x] **Step 2:** Lancer → échec. **Step 3:** Écrire. Empreinte : HMAC-SHA256 de `AAAA-MM|adresse`. Les totaux par mois restent après la purge, sans empreinte.
+- [x] **Step 4:** Relancer → OK. **Step 5:** Commit « Tenir le budget et le quota dans SQLite ».
 
 ### Task 4: Appels aux fournisseurs
 
