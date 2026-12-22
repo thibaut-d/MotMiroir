@@ -47,13 +47,13 @@ def paires_retenues(chemin):
             for l in lignes if not l["rejets"]]
 
 
-def courtes_retenues(chemin):
+def courtes_retenues(chemin, nom="courte"):
     """Phrases courtes retenues pour l'apprentissage. Elles ne viennent d'aucun
     message de la base ; chacune est sa propre source."""
     lignes = [json.loads(l) for l in Path(chemin).read_text(encoding="utf-8").splitlines()]
     if any(l["usage"] != "apprentissage" for l in lignes):
         raise ValueError("les phrases de contrôle ne servent jamais à l'apprentissage")
-    return [{"texte": l["texte"], "registre": l["registre"], "message": f"courte-{l['id']}",
+    return [{"texte": l["texte"], "registre": l["registre"], "message": f"{nom}-{l['id']}",
              "index": 0, "cible": "", "criteres": dict(l["consensus"]["criteres"]),
              "atouts": dict(l["consensus"]["atouts"]), "augmente": True}
             for l in lignes if not l["rejets"]]
@@ -79,6 +79,18 @@ def historiques(phrases, bilan):
                        "index": 0, "cible": "", "criteres": {}, "atouts": {}, "augmente": True,
                        "cibles": positives, "connus": connus})
     return sortie
+
+
+def equilibrer(historique):
+    """Ajoute `part` : les questions anodines pèsent en tout autant que les questions à problème, et de
+    même pour les phrases de plus de 20 mots. Une phrase des deux sortes prend la plus petite part."""
+    sortes = (lambda h: "?" in h["texte"], lambda h: len(h["texte"].split()) > 20)
+    parts = []
+    for sorte in sortes:
+        n = [sum(sorte(h) and bool(h["cibles"]) == p for h in historique) for p in (True, False)]
+        parts.append(min(1, n[0] / n[1]) if n[1] else 1)
+    return [{**h, "part": 1 if h["cibles"] else min([p for s, p in zip(sortes, parts) if s(h)], default=1)}
+            for h in historique]
 
 
 def cibles(ex):

@@ -10,10 +10,13 @@ from scipy.stats import t
 GARDE_FOU = -0.01
 PERTE_DE_RAPPEL = -0.10
 ALERTES_COURTES = 0.01
+PERTE_PAR_TYPE, PASSAGES_MIN = -0.05, 100  # 20 phrases, vues chacune dans 5 plis
+COMPLEMENTS = ("N+llm+complement", "N+llm+complement-equilibre")
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
                 ("N+llm+citations", "N+llm+confirmation"),
-                ("N+llm+courtes", "N+llm+citations"), ("N+llm+historique", "N+llm+citations"))
+                ("N+llm+courtes", "N+llm+citations"), ("N+llm+historique", "N+llm+citations"),
+                *((v, "N+llm+citations") for v in COMPLEMENTS))
 CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "rouge_precision", "rouge_rappel",
         "familles_f1_macro")
 
@@ -32,6 +35,32 @@ def ecart(mesures, variante, reference, cle):
     """Intervalle de variante - reference, sur les plis où la mesure existe."""
     return intervalle([a[cle] - b[cle] for a, b in zip(mesures[variante], mesures[reference], strict=True)
                        if a[cle] is not None and b[cle] is not None])
+
+
+def pertes(mesures, variante, reference):
+    """{type de phrase: écart de repérage}, tous plis réunis, pour les types assez fréquents."""
+    def total(nom, g):
+        c = [m["reperage"].get(g, (0, 0)) for m in mesures[nom]]
+        return sum(x[0] for x in c), sum(x[1] for x in c)
+    sortie = {}
+    for g in sorted({g for m in mesures[reference] for g in m["reperage"]}):
+        (a, n), (b, _) = total(reference, g), total(variante, g)
+        if n >= PASSAGES_MIN:
+            sortie[g] = (b - a) / n
+    return sortie
+
+
+def choisir_complement(mesures, reference="N+llm+citations"):
+    """Conditions 1 à 3 de la règle « complément », puis la variante au meilleur objectif."""
+    sortie = {}
+    for v in COMPLEMENTS:
+        p = pertes(mesures, v, reference)
+        sortie[v] = {"objectif": ecart(mesures, v, reference, "objectif")[0] >= GARDE_FOU,
+                     "fausses_alertes": ecart(mesures, v, reference, "fausses_alertes")[0] <= ALERTES_COURTES,
+                     "types": all(x >= PERTE_PAR_TYPE for x in p.values()), "pertes": {g: round(x, 3) for g, x in p.items()}}
+    admises = [v for v in COMPLEMENTS if all(sortie[v][c] for c in ("objectif", "fausses_alertes", "types"))]
+    sortie["retenue"] = max(admises, key=lambda v: statistics.mean(m["objectif"] for m in mesures[v]), default=None)
+    return sortie
 
 
 def decider(mesures):
@@ -63,4 +92,7 @@ def decider(mesures):
     ecarts = {f"{v} - {ref}": {cle: [round(x, 4) for x in ecart(mesures, v, ref, cle)]
                                for cle in CLES if cle in mesures[v][0]}
               for v, ref in COMPARAISONS if v in mesures}
-    return {"gardes": gardes, "retenu": retenu, "ecarts": ecarts}
+    decision = {"gardes": gardes, "retenu": retenu, "ecarts": ecarts}
+    if all(v in mesures for v in COMPLEMENTS):
+        decision["complement"] = choisir_complement(mesures)
+    return decision
