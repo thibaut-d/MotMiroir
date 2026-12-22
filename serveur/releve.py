@@ -1,8 +1,10 @@
-"""Affiche les dépenses et les compteurs du mois. Usage : python -m serveur.releve"""
+"""Affiche les dépenses et les compteurs du mois. Usage : python -m serveur.releve
+
+N'importe pas le service : il chargerait les deux bibliothèques d'API dans le même conteneur.
+"""
 import os
 
-from serveur.compteur import Compteur
-from serveur.service import lire_reglages
+from serveur.compteur import Compteur, budgets
 
 
 def releve(compteur):
@@ -11,5 +13,4 @@ def releve(compteur):
 
 
 if __name__ == "__main__":
-    r = lire_reglages(os.environ)
-    print(releve(Compteur(r["base"], r["secret"], r["budgets"], r["quota"])))
+    print(releve(Compteur(os.environ["MOTMIROIR_BASE"], b"", budgets(os.environ), 0)))

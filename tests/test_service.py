@@ -117,6 +117,13 @@ class Service(unittest.TestCase):
         self.assertEqual([self.avis()[0] for _ in range(11)], [200] * 10 + [429])
         self.assertEqual(self.avis()[1], {"raison": "cadence"})
 
+    def test_cadence_par_reseau_ipv6(self):
+        self.demarrer([Simule()], quota=100)
+        codes = [self.avis(ip=f"2001:db8:1:2::{i:x}")[0] for i in range(1, 12)]
+        self.assertEqual(codes, [200] * 10 + [429])
+        self.assertEqual([self.contact(ip=f"2001:db8:1:2::{i:x}")[0] for i in range(1, 5)], [200] * 3 + [429])
+        self.assertEqual(self.contact(ip="2001:db8:1:3::1")[0], 200)
+
     def test_budget_et_panne(self):
         self.demarrer([])
         self.assertEqual(self.avis(), (503, {"raison": "budget"}))

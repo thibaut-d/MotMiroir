@@ -3,6 +3,7 @@
 La page est copiée à côté des fichiers de app/. Elle appelle `finir(ecarts, total)`,
 fourni par essais.js, qui écrit « TESTS OK n/n » ou « TESTS ECHEC n/m » et le détail.
 """
+import os
 import re
 import shutil
 import subprocess
@@ -14,6 +15,15 @@ from tests.test_parite_js import APP, EDGE
 
 PAGES = Path(__file__).resolve().parent / "navigateur"
 RE_FIN = re.compile(r"TESTS (OK|ECHEC) (\d+)/(\d+)")
+
+
+def fermer(profil):
+    """Edge se relance sous un autre numéro : on retrouve ses processus par leur dossier de profil."""
+    commande = ("Get-CimInstance Win32_Process -Filter \"Name='msedge.exe'\" | "
+                "Where-Object { $_.CommandLine -and $_.CommandLine.Contains($env:PROFIL_ESSAI) } | "
+                "ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }")
+    subprocess.run(["powershell", "-NoProfile", "-Command", commande], capture_output=True,
+                   env={**os.environ, "PROFIL_ESSAI": str(profil)})
 
 
 def lancer(page, fichiers=None, ouvrir=None, delai=60):
@@ -43,7 +53,7 @@ def lancer(page, fichiers=None, ouvrir=None, delai=60):
                 time.sleep(0.2)
             return texte
         finally:
-            subprocess.run(["taskkill", "/T", "/F", "/PID", str(p.pid)], capture_output=True)
+            fermer(profil)
             p.wait(timeout=10)
 
 

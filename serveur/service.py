@@ -9,11 +9,10 @@ import smtplib
 import sys
 from collections import defaultdict, deque
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from ipaddress import ip_address
 from threading import BoundedSemaphore, Lock, Thread
 from time import monotonic, sleep
 
-from serveur.compteur import Compteur
+from serveur.compteur import Compteur, budgets, reseau
 from serveur.consigne import DemandeInvalide, lire_demande
 from serveur.contact import MessageInvalide, lire_message, ouvrir_envoi, page
 from serveur.fournisseurs import DEMANDE_MAX, Indisponible, Simule, clients, donner_avis
@@ -71,7 +70,7 @@ class Requete(BaseHTTPRequestHandler):
 
     def adresse(self):
         try:
-            return str(ip_address(self.headers.get(ENTETE_IP, "")))
+            return reseau(self.headers.get(ENTETE_IP, ""))
         except ValueError:
             raise Refus(400, "adresse") from None
 
@@ -199,10 +198,9 @@ def lire_reglages(env):
                     "CONTACT_FROM", "CONTACT_TO", "CONTACT_SOCKET"):
             if not env.get(nom):
                 raise SystemExit(f"Variable manquante : {nom}")
-    micro = lambda nom: round(float(env.get(nom) or 5) * 1_000_000)
     return {
         "simule": simule,
-        "budgets": {"sonnet": micro("MOTMIROIR_BUDGET_SONNET"), "sol": micro("MOTMIROIR_BUDGET_SOL")},
+        "budgets": budgets(env),
         "quota": int(env.get("MOTMIROIR_QUOTA") or 3),
         "secret": (env.get("MOTMIROIR_SECRET") or "simule").encode(),
         "origine": env.get("MOTMIROIR_ORIGINE") or "http://localhost:8766",
@@ -225,8 +223,7 @@ def purger_sans_fin(compteur):
 
 def main():
     r = lire_reglages(os.environ)
-    budgets = {**r["budgets"], "simule": 0}
-    compteur = Compteur(r["base"], r["secret"], budgets, r["quota"])
+    compteur = Compteur(r["base"], r["secret"], {**r["budgets"], "simule": 0}, r["quota"])
     compteur.purger()
     Thread(target=purger_sans_fin, args=(compteur,), daemon=True).start()
     if r["simule"]:

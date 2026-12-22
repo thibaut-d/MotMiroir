@@ -28,6 +28,11 @@ class Indisponible(Exception):
         self.raison = raison
 
 
+def _cout_http(code):
+    """Une erreur 4xx, ou un refus pour surcharge, n'a rien produit. Les autres 5xx ont pu être facturées."""
+    return 0 if code < 500 or code in (503, 529) else None
+
+
 class _Fournisseur:
     source = "direct"
     prix_entree_max = prix_sortie = 0.0  # micro-dollars par jeton
@@ -58,7 +63,7 @@ class Sonnet(_Fournisseur):
                 messages=[{"role": "user", "content": contenu(demande)}],
                 output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}})
         except anthropic.APIStatusError as e:
-            raise Echec(0, f"HTTP {e.status_code}") from None
+            raise Echec(_cout_http(e.status_code), f"HTTP {e.status_code}") from None
         except anthropic.APIConnectionError as e:
             raise Echec(None, type(e).__name__) from None
         cout = math.ceil(r.usage.input_tokens * 2.0 + r.usage.output_tokens * self.prix_sortie)
@@ -78,7 +83,7 @@ class Sol(_Fournisseur):
                 reasoning={"effort": "low"}, store=False,
                 text={"format": {"type": "json_schema", "name": "avis", "schema": SCHEMA, "strict": True}})
         except openai.APIStatusError as e:
-            raise Echec(0, f"HTTP {e.status_code}") from None
+            raise Echec(_cout_http(e.status_code), f"HTTP {e.status_code}") from None
         except openai.APIConnectionError as e:
             raise Echec(None, type(e).__name__) from None
         if r.usage is None:

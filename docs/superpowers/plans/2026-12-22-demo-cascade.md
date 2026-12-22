@@ -252,7 +252,7 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 
 **Files:** Create `outils/enregistrer_exemples.py` ; Modify `app/exemples.js`, `app/mesures.js`
 
-- [ ] **Step 1:** Relecture indépendante de toute la branche, et corrections, **avant** tout appel payant.
+- [x] **Step 1:** Relecture indépendante de toute la branche, et corrections, **avant** tout appel payant.
 - [ ] **Step 2:** 10 messages d'essai, dont un qui tente de détourner la consigne et un par fournisseur au moins : coût, durée, respect du schéma. Écrire le coût moyen et la date dans `app/mesures.js`. Arrêt automatique à 1 $.
 - [ ] **Step 3:** Enregistrer un avis par exemple, en un seul passage, sans choisir parmi plusieurs réponses. Si aucune ne corrige une erreur du petit modèle, le dire au porteur et changer d'exemple plutôt que relancer le même.
 - [ ] **Step 4:** Revérifier 3114, 15, 17, 112 et 114 sur service-public.gouv.fr. Suite complète → OK ; `python -m outils.preparer_site` → `dist/` prêt.

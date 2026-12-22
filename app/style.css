@@ -55,6 +55,10 @@ button { cursor: pointer; }
 .zone textarea { background: none; resize: none; overflow: hidden; outline: none; height: 100%; }
 .zone textarea::placeholder { color: var(--doux); opacity: 1; }
 #calque { color: transparent; pointer-events: none; user-select: none; }
+/* Safari sur iOS ajoute 3 px de marge interne à un textarea, qu'on ne peut pas retirer. */
+@supports (-webkit-touch-callout: none) {
+  #calque { padding-inline: calc(1rem + 3px); }
+}
 .phrase { border-radius: 0.2rem; }
 .t-clair { background: var(--clair); }
 .t-moyen { background: var(--moyen); }

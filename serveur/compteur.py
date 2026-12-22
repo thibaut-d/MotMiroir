@@ -23,6 +23,22 @@ CREATE TABLE IF NOT EXISTS evenements (mois TEXT NOT NULL, nom TEXT NOT NULL, no
 """
 
 
+# Un avis raté mais facturé est rendu au visiteur ; au-delà, un seul visiteur viderait le budget de tous.
+ECHECS_FACTURES_MAX = 3
+
+
+def budgets(env):
+    """Part mensuelle de chaque fournisseur, en micro-dollars."""
+    return {nom: round(float(env.get(f"MOTMIROIR_BUDGET_{nom.upper()}") or 5) * 1_000_000) for nom in ("sonnet", "sol")}
+
+
+def reseau(ip):
+    """Adresse à compter : une IPv4, ou le /64 d'une IPv6, dont un abonné dispose en général en entier."""
+    a = ip_address(ip)
+    a = getattr(a, "ipv4_mapped", None) or a
+    return str(a if a.version == 4 else ip_network((a, 64), strict=False).network_address)
+
+
 class QuotaAtteint(Exception):
     pass
 
@@ -61,15 +77,16 @@ class Compteur:
         return self.maintenant().astimezone(timezone.utc).strftime("%Y-%m")
 
     def _empreinte(self, ip, mois):
-        a = ip_address(ip)
-        a = getattr(a, "ipv4_mapped", None) or a
-        if a.version == 6:  # un abonné dispose en général de tout un /64
-            a = ip_network((a, 64), strict=False).network_address
-        return hmac.new(self.secret, f"{mois}|{a}".encode(), hashlib.sha256).hexdigest()
+        return hmac.new(self.secret, f"{mois}|{reseau(ip)}".encode(), hashlib.sha256).hexdigest()
 
-    def _utilises(self, b, ip, mois):
-        return b.execute("SELECT COUNT(*) FROM avis WHERE mois=? AND empreinte=? AND compte=1",
-                         (mois, self._empreinte(ip, mois))).fetchone()[0]
+    def _restants(self, b, ip, mois):
+        qui = (mois, self._empreinte(ip, mois))
+        rates = b.execute("SELECT COUNT(*) FROM avis WHERE mois=? AND empreinte=? AND compte=0 AND "
+                          "EXISTS (SELECT 1 FROM appels WHERE appels.avis=avis.id AND cout>0)", qui).fetchone()[0]
+        if rates >= ECHECS_FACTURES_MAX:
+            return 0
+        utilises = b.execute("SELECT COUNT(*) FROM avis WHERE mois=? AND empreinte=? AND compte=1", qui).fetchone()[0]
+        return max(0, self.quota - utilises)
 
     @staticmethod
     def _depense(b, fournisseur, mois):
@@ -79,7 +96,7 @@ class Compteur:
     def reserver(self, ip, fournisseur, cout_max, avis=None):
         mois = self._mois()
         with self._transaction() as b:
-            if avis is None and self._utilises(b, ip, mois) >= self.quota:
+            if avis is None and self._restants(b, ip, mois) == 0:
                 raise QuotaAtteint
             if self._depense(b, fournisseur, mois) + cout_max > self.budgets[fournisseur]:
                 raise BudgetEpuise
@@ -105,7 +122,7 @@ class Compteur:
         mois = self._mois()
         with self._transaction() as b:
             return {
-                "restants": max(0, self.quota - self._utilises(b, ip, mois)),
+                "restants": self._restants(b, ip, mois),
                 "budget": any(self._depense(b, f, mois) + c <= self.budgets[f] for f, c in cout_max.items()),
             }
 

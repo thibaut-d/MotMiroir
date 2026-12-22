@@ -23,6 +23,9 @@ class Contact(unittest.TestCase):
         self.assertEqual(m["Subject"], "MotMiroir · Données personnelles")
         self.assertEqual(str(m["Reply-To"]), "visiteur@example.test")
 
+    def test_espaces_insecables(self):
+        self.assertEqual(lire(sujet="Une question\u00a0?\u202f!")["Subject"], "MotMiroir · Une question ? !")
+
     def test_refus(self):
         for nom, champs in {
             "leurre": {"site": "http://spam.test"},

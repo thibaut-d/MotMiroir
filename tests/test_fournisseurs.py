@@ -127,6 +127,35 @@ class Fournisseurs(unittest.TestCase):
         self.assertEqual(e.exception.raison, "panne")
         self.assertEqual(self.restants(), 3)
 
+    def test_echecs_factures_plafonnes(self):
+        # Rendre la place sans limite laisserait un seul visiteur vider le budget de tous.
+        for _ in range(3):
+            with self.assertRaises(Indisponible) as e:
+                self.avis(message(fin="max_tokens"), reponse(statut="incomplete"))
+            self.assertEqual(e.exception.raison, "panne")
+        self.assertEqual(self.restants(), 0)
+        with self.assertRaises(Indisponible) as e:
+            self.avis(message(), reponse())
+        self.assertEqual(e.exception.raison, "quota")
+        self.assertEqual(self.faux_sonnet.appels, [])
+
+    def test_echecs_gratuits_non_comptes(self):
+        refus = anthropic.RateLimitError("x", response=httpx.Response(429, request=REQUETE), body=None)
+        refus_sol = openai.RateLimitError("x", response=httpx.Response(429, request=REQUETE), body=None)
+        for _ in range(5):
+            with self.assertRaises(Indisponible):
+                self.avis(refus, refus_sol)
+        self.assertEqual(self.restants(), 3)
+
+    def test_erreur_du_serveur_garde_la_reservation(self):
+        # 504 : la réponse a pu être produite, donc facturée. 529 : le modèle n'a pas tourné.
+        for code, attendu in ((504, Sonnet(None).cout_max(DEMANDE)), (500, Sonnet(None).cout_max(DEMANDE)), (529, 0)):
+            with self.subTest(code):
+                self.chemin = self.chemin.with_name(f"e{code}.sqlite")
+                self.c = self.compteur()
+                self.avis(anthropic.InternalServerError("x", response=httpx.Response(code, request=REQUETE), body=None), reponse())
+                self.assertEqual(self.c.depense("sonnet"), attendu)
+
     def test_reponse_coupee_comptee_au_cout_reel(self):
         self.avis(message(fin="max_tokens", sortie=4000), reponse())
         self.assertEqual(self.c.depense("sonnet"), 3000 * 2 + 4000 * 10)

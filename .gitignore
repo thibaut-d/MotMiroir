@@ -1,6 +1,7 @@
 archives-locales/
 .env
 .env.*
+*.env
 !.env.example
 *.pem
 *.key

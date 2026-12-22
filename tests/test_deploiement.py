@@ -3,6 +3,8 @@ import gzip
 import json
 import re
 import shutil
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,7 +12,7 @@ from pathlib import Path
 from outils.preparer_site import APP, demande_de, lire_js, preparer, verifier
 from outils.servir_demo import CSP
 from serveur.compteur import Compteur
-from serveur.releve import releve
+from serveur.releve import budgets, releve
 
 DEPLOY = Path(__file__).resolve().parent.parent / "deploy"
 MESURES = {"cout_moyen": 0.01, "date": "2026-12-22", "appels": 10}
@@ -77,6 +79,10 @@ class Installation(unittest.TestCase):
             self.assertIn(attendu, c)
         self.assertNotIn("ports:", c)
 
+    def test_fichiers_secrets_ignores(self):
+        for f in ("deploy/motmiroir.env", "deploy/.env", ".env"):
+            self.assertEqual(subprocess.run(["git", "check-ignore", "-q", f], cwd=DEPLOY.parent).returncode, 0, f)
+
     def test_exemple_sans_valeur(self):
         for ligne in (DEPLOY / "motmiroir.env.example").read_text(encoding="utf-8").splitlines():
             self.assertRegex(ligne, r"^(#.*|[A-Z_]+=)$")
@@ -86,9 +92,20 @@ class Installation(unittest.TestCase):
         self.assertIn(CSP, c)
         self.assertEqual(len(re.findall(r"header_up X-MotMiroir-IP \{http\.request\.remote\.host\}", c)),
                          c.count("reverse_proxy"))
+        self.assertIn("handle_errors", c)  # sinon les adresses des visiteurs iraient dans le journal des erreurs
         self.assertIn("precompressed gzip", c)
         self.assertIn("max_size 16384", c)
         self.assertIn("max_size 49152", c)
+
+    def test_releve_leger(self):
+        code = "import sys, serveur.releve; print({'anthropic', 'openai'} & set(sys.modules))"
+        r = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=DEPLOY.parent)
+        self.assertEqual(r.stdout.strip(), "set()", r.stderr)  # même conteneur que le service, 256 Mo en tout
+        self.assertEqual(budgets({"MOTMIROIR_BUDGET_SOL": "2.5"}), {"sonnet": 5_000_000, "sol": 2_500_000})
+
+    def test_variable_du_volume_retrouvee(self):
+        self.assertIn("deploy/.env", (DEPLOY / "README.md").read_text(encoding="utf-8"))
+        self.assertNotIn("export VOLUME", (DEPLOY / "README.md").read_text(encoding="utf-8"))
 
     def test_releve(self):
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:

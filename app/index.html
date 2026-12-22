@@ -104,6 +104,7 @@
 
     <h3>Les données</h3>
     <p>Le petit modèle a appris sur 540 messages fictifs et 696 phrases ajoutées pour les cas rares. Tous ont été écrits par des LLM, et les étiquettes viennent aussi de LLM, qui suivaient une grille de 32 critères : généralisation, menace, sous-entendu, etc. Aucun message réel n'a servi.</p>
+    <p>Pour reconnaître les prénoms, le modèle utilise une liste tirée du <a href="https://www.insee.fr/fr/statistiques/8595130?sommaire=8595113">Fichier des prénoms de l'INSEE</a> (naissances de 1900 à 2025), sous Licence Ouverte.</p>
 
     <h3>Le petit modèle</h3>
     <p>C'est un sac de mots : il regarde quels mots, paires de mots et morceaux de mots sont présents, puis 48 régressions logistiques décident. Il pèse 851 Ko et répond en 0,15 ms environ, mesuré sur un ordinateur. Le même calcul existe en Python et en JavaScript, et un test vérifie que les deux donnent le même résultat.</p>

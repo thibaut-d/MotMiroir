@@ -43,6 +43,10 @@ class Textes(unittest.TestCase):
                     adresses = {a for a in ADRESSE.findall(f.read_text(encoding="utf-8")) if not a.endswith("example.test") and a != "git@github.com"}
                     self.assertEqual(adresses, set(), f.name)
 
+    def test_source_des_prenoms(self):
+        self.assertIn("Fichier des prénoms de l'INSEE", INDEX)
+        self.assertIn("Licence Ouverte", INDEX)
+
     def test_liens(self):
         self.assertIn("https://www.linkedin.com/in/", INDEX)
         self.assertNotIn("github.com", INDEX)

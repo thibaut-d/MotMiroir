@@ -118,6 +118,12 @@
   vrai(APPELS.some((a) => a.url === "/api/compte" && a.corps.evenement === "prompt_copie"), "copie comptée");
   vrai(APPELS.filter((a) => a.url === "/api/compte").every((a) => Object.keys(a.corps).length === 1), "compteurs sans texte");
 
+  // Vider la zone pour réécrire garde l'avis, marqué comme ancien.
+  taper("");
+  vrai($("#reponse").textContent.includes("Conseil collé.") && visible("#perime"), "zone vidée : avis gardé");
+  $("#exemples [data-id='']").click();
+  vrai($("#reponse").textContent.includes("Conseil collé."), "« Écrire le mien » garde l'avis");
+
   // Changer d'exemple efface l'avis d'un autre message.
   $("#exemples [data-id=voisin]").click();
   egal($("#reponse").textContent, "", "avis d'un autre message effacé");

@@ -35,4 +35,16 @@ motmiroir.seedwy.com {
 			precompressed gzip
 		}
 	}
+
+	# Sans ce bloc, Caddy écrirait dans son journal l'adresse du visiteur à chaque panne du service.
+	handle_errors {
+		@api path /api/*
+		handle @api {
+			header Content-Type "application/json"
+			respond `{"raison": "reseau"}` {err.status_code}
+		}
+		handle {
+			respond "{err.status_code} {err.status_text}" {err.status_code}
+		}
+	}
 }

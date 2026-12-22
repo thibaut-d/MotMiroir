@@ -171,8 +171,9 @@
     }
   });
 
-  P.abonner((etat, exemple) => {
-    if (affiche && exemple && affiche.texte !== exemple.texte) effacer();
+  P.abonner(rafraichir);
+  P.surExemple((x) => {
+    if (affiche && affiche.texte !== x.texte) effacer();
     rafraichir();
   });
   global.MotMiroirSecondAvis = { actualiser };

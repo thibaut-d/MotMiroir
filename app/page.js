@@ -11,8 +11,9 @@
     return;
   }
 
-  let etat = { texte: "", phrases: [], analyses: 0 }, exemple = null, choisie = -1;
-  const abonnes = [];
+  let etat = { texte: "", phrases: [], analyses: 0 }, exemple = null, choisie = -1, vues = "";
+  let brouillon = null; // {texte, registre} écrit par le visiteur, rendu par « Écrire le mien »
+  const abonnes = [], surExemple = [];
 
   function creer(balise, classe, texte) {
     const e = document.createElement(balise);
@@ -46,19 +47,19 @@
     return { noms: noms.length ? noms : ["À relire"], conseil };
   }
 
-  function choisir(i, defiler) {
+  function choisir(i) {
     choisie = i;
     editeur.choisir(i);
     for (const c of cartes.querySelectorAll(".carte")) {
-      const oui = Number(c.dataset.phrase) === i;
-      c.classList.toggle("choisie", oui);
-      if (oui && defiler) c.scrollIntoView({ block: "nearest" });
+      c.classList.toggle("choisie", Number(c.dataset.phrase) === i);
     }
   }
 
   function afficher() {
     const signalees = etat.phrases.map((p, i) => [p, i]).filter(([p]) => signalee(p.analyse));
-    cartes.replaceChildren(...signalees.map(([p, i]) => {
+    // Reconstruire des cartes identiques ferait perdre sa place au clavier.
+    const nouvelles = JSON.stringify(signalees.map(([p, i]) => [i, p.texte, p.analyse.criteres, p.analyse.familles, p.analyse.teinte]));
+    if (nouvelles !== vues) cartes.replaceChildren(...signalees.map(([p, i]) => {
       const { noms, conseil } = expliquer(p.analyse);
       const li = creer("li"), carte = creer("button", "carte"), extrait = creer("span", "extrait");
       carte.type = "button";
@@ -69,6 +70,7 @@
       li.append(carte);
       return li;
     }));
+    vues = nouvelles;
     const n = etat.phrases.length, k = signalees.length, lues = etat.phrases.filter((p) => p.analyse).length;
     resume.textContent = !n ? "Écrivez un message, ou partez d'un exemple."
       : k ? (k > 1 ? k + " phrases signalées" : "1 phrase signalée") + " sur " + n + "."
@@ -106,7 +108,7 @@
       const intact = marquerExemple();
       for (const f of abonnes) f(etat, intact);
     },
-    surChoix: (i) => choisir(i, true),
+    surChoix: choisir, // sans défiler : le visiteur est en train d'écrire
   });
 
   function ouvrir(x) {
@@ -121,9 +123,16 @@
     b.type = "button";
     b.dataset.id = x.id;
     b.addEventListener("click", () => {
+      const intact = marquerExemple();
+      if (!intact) brouillon = zone.value.trim() ? { id: "", texte: zone.value, registre: registre.value } : null;
+      if (x === VIDE) {
+        if (intact) ouvrir(brouillon || VIDE);
+        zone.focus();
+        return;
+      }
       ouvrir(x);
-      if (x === VIDE) zone.focus();
-      else compter("exemple");
+      for (const f of surExemple) f(x);
+      compter("exemple");
     });
     $("exemples").append(b);
   }
@@ -134,6 +143,7 @@
     etat: () => etat,
     exempleIntact: marquerExemple,
     terminer: () => editeur.terminer(),
+    surExemple(f) { surExemple.push(f); },
     abonner(f) { abonnes.push(f); f(etat, marquerExemple()); },
   };
 

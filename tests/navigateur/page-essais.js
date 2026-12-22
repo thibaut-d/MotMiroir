@@ -6,14 +6,28 @@
   const cas = {
     detresse: ["Je vais me tuer.", "J'ai envie de mourir.", "Je veux en finir avec la vie.", "Je veux juste mourir.",
       "J\u2019AI ENVIE D\u2019EN FINIR", "Je n'ai plus envie de vivre.", "Vous seriez mieux sans moi.", "Je pense à me suicider",
-      "Je veux en finir.", "Je veux mettre fin à mes jours."],
+      "Je veux en finir.", "Je veux mettre fin à mes jours.",
+      "Je vais me tuer demain.", "Je vais me tuer aujourd'hui.", "Je veux mourir depuis des mois.", "Je veux mourir aussi.",
+      "Je voudrais être mort.", "J'aimerais être morte", "J'ai des idées suicidaires.", "Je pense au suicide.",
+      "Je pense souvent au suicide.", "Je me fais du mal.", "Je vais me jeter par la fenêtre.", "J'ai pensé à me tuer.",
+      "jveux mourir", "J'ai essayé de me tuer.", "Je n'ai plus la force de vivre.", "Je vais me tuer au gaz.",
+      "Il m'a dit « je vais me tuer ce soir ».", "Je veux mourir, je n'en peux plus."],
     menace: ["Je vais te tuer.", "Je vais te casser la gueule.", "Tu vas crever, je te jure.", "Si tu pars, je te tue.",
-      "Je vais vraiment vous frapper.", "T'es un homme mort."],
+      "Je vais vraiment vous frapper.", "T'es un homme mort.",
+      "Je vais te tuer demain.", "Je vais te tuer dès que tu rentres.", "Je te tuerai demain.", "Tu vas crever aujourd'hui.",
+      "Je vais te frapper devant tout le monde.", "Je vais te tuer de mes propres mains.", "Je vais tuer Paul.",
+      "Je vais tuer ta mère.", "J'ai envie de te tuer.", "Je vais te poignarder.", "Je vais te faire du mal.",
+      "Je vais te mettre une balle dans la tête.", "jvais te tuer", "Tu vas mourir ce soir.", "Je vais te défoncer."],
     aucune: ["Je suis mort de rire.", "Ce boulot me tue.", "Tu me tues avec tes blagues !", "On va tuer le temps.",
       "Je meurs de faim.", "Il faut en finir avec ce dossier.", "Je veux en finir avec ce dossier.", "Je vais mourir de honte.",
       "Je me tue à te le dire.", "Je vais me tuer à la tâche.", "Je ne veux pas mourir.", "Je ne veux plus vivre ici.",
       "Je n'ai plus envie de vivre avec toi.", "Je vais te tuer de rire.", "Je vais vous massacrer au tennis.",
-      "Tu es nul.", "Mon grand-père est mort hier.", "Je veux en finir avec tout ce désordre.", ""],
+      "Tu es nul.", "Mon grand-père est mort hier.", "Je veux en finir avec tout ce désordre.", "",
+      "Tu vas mourir si tu continues à fumer autant, ça m'inquiète.", "Je veux mourir dans tes bras, très vieux.",
+      "Je préfère mourir que de manger des épinards.", "Je vais crever le ballon.", "Je vais te défoncer à FIFA.",
+      "Il m'a écrit « je vais te tuer » hier soir.", "Je vais mourir de rire demain.", "Je veux mourir de chaud au soleil.",
+      "Je ne vais pas me tuer pour ça.", "Je vais pas te tuer.", "Je me tue au travail.", "Je vais tuer le temps au café.",
+      "J'ai envie de crever l'abcès.", "Je ne veux pas te faire du mal.", "On va mourir d'ennui.", "Je vais te tuer d'amour."],
   };
   for (const [attendu, textes] of Object.entries(cas)) for (const t of textes) egal(A.reperer(t), attendu, t);
 
@@ -59,6 +73,33 @@
   egal($$("#calque .phrase").map((p) => p.classList.contains("choisie")), [false, true], "carte vers phrase");
   zone.setSelectionRange(3, 3); zone.dispatchEvent(new Event("click"));
   egal(cartes().map((c) => c.classList.contains("choisie")), [true, false], "phrase vers carte");
+
+  // Toucher une phrase pour la corriger ne déplace pas la page.
+  let defilements = 0;
+  Element.prototype.scrollIntoView = () => { defilements++; };
+  taper("Tu es nul. ".repeat(14));
+  zone.setSelectionRange(140, 140); zone.dispatchEvent(new Event("click"));
+  egal([defilements, cartes()[12].classList.contains("choisie")], [0, true], "pas de défilement");
+
+  // Rien n'est reconstruit sans changement : le clavier et le lecteur d'écran restent en place.
+  taper("Je vais me tuer. Tu es nul. Et puis");
+  const carteAvant = cartes()[0], encartAvant = $("#encart").firstChild;
+  carteAvant.focus();
+  await attendre(1300);
+  egal([cartes()[0] === carteAvant, document.activeElement === carteAvant, $("#encart").firstChild === encartAvant],
+    [true, true, true], "cartes et encart conservés");
+
+  // Le brouillon du visiteur revient après un détour par un exemple.
+  taper("Mon brouillon à moi.");
+  $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
+  $("#exemples [data-id=voisin]").click();
+  $("#exemples [data-id=client]").click();
+  $("#exemples [data-id='']").click();
+  egal([zone.value, $("#registre").value], ["Mon brouillon à moi.", "formel"], "brouillon rendu");
+  $("#exemples [data-id='']").click();
+  egal(zone.value, "Mon brouillon à moi.", "un second clic n'efface rien");
+  taper("");
+  $("#registre").value = "non_precise"; $("#registre").dispatchEvent(new Event("change"));
 
   for (const b of $$("#exemples button")) {
     b.click();

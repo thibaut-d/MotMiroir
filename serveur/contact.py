@@ -27,6 +27,8 @@ def lire_message(corps, expediteur, destinataire):
         raise MessageInvalide("champs") from None
     _exiger(set(champs) <= {"sujet", "message", "email", "site"} and all(len(v) == 1 for v in champs.values()), "champs")
     champs = {k: v[0].replace("\r\n", "\n").strip() for k, v in champs.items()}
+    if "sujet" in champs:  # « Une question ? » collé depuis un traitement de texte
+        champs["sujet"] = champs["sujet"].replace("\u00a0", " ").replace("\u202f", " ")
     _exiger(not champs.get("site"), "leurre")
     sujet, texte = champs.get("sujet") or "Contact général", champs.get("message", "")
     _exiger(len(sujet) <= SUJET_MAX and sujet.isprintable(), "sujet")
