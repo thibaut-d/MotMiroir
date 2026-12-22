@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi tu réponds jamais quand on t'écrit, c'est si compliqué de lâcher ton téléphone deux secondes pour répondre à un message ?"
+ },
+ {
+  "id": 2,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as vraiment cru que personne verrait que t'as laissé toute la vaisselle de la semaine dans l'évier ?"
+ },
+ {
+  "id": 3,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est si difficile de rincer ta tasse avant de la poser dans le lavabo ?"
+ },
+ {
+  "id": 4,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu comptes t'excuser un jour ou tu attends que tout le monde ait oublié"
+ },
+ {
+  "id": 5,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "encore en retard ? sérieux, tu le fais exprès"
+ },
+ {
+  "id": 6,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi faut-il toujours que ce soit moi qui prépare les réunions de l'asso pendant que toi tu regardes tranquillement ton téléphone ?"
+ },
+ {
+  "id": 7,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu t'es regardé avant de me faire la leçon sur le bruit ?"
+ },
+ {
+  "id": 8,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah bon, tu as enfin trouvé cinq minutes pour répondre à ta propre sœur ?"
+ },
+ {
+  "id": 9,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu crois que mes courses se paient toutes seules pendant que tu te fais livrer des sushis ?"
+ },
+ {
+  "id": 10,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'étais où quand on a déménagé le canapé, à part dans ton lit"
+ },
+ {
+  "id": 11,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quel genre de voisin laisse sa poubelle devant la porte des autres pendant trois jours"
+ },
+ {
+  "id": 12,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu peux m'expliquer pourquoi je dois toujours te rappeler trois fois avant que tu fasses ce que tu as promis ?"
+ },
+ {
+  "id": 13,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Franchement, qui a eu l'idée de te confier la caisse de l'association ?"
+ },
+ {
+  "id": 14,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux qu'on t'applaudisse parce que tu as sorti le chien une fois ce mois-ci ?"
+ },
+ {
+  "id": 15,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est quoi ton problème avec les horaires, t'as jamais vu une montre ?"
+ },
+ {
+  "id": 16,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pk tu m'invites jamais quand tu fais des trucs avec les autres, j'ai l'air si chiant que ça"
+ },
+ {
+  "id": 17,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es sûre que tu as compris la consigne, ou tu fais semblant comme d'habitude ?"
+ },
+ {
+  "id": 18,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Et tu t'étonnes qu'on ne te propose plus rien le week-end ?"
+ },
+ {
+  "id": 19,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as pas honte de demander de l'argent après avoir annulé la veille ?"
+ },
+ {
+  "id": 20,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Comment peux-tu encore parler d'efforts quand personne ne t'a vu dans la cuisine depuis septembre ?"
+ },
+ {
+  "id": 21,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as perdu la langue, ou tu ne sais juste pas dire merci ?"
+ },
+ {
+  "id": 22,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "alors comme ça madame n'a pas le temps de passer chercher son fils mais elle a le temps d'aller chez le coiffeur ?"
+ },
+ {
+  "id": 23,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pouvez-vous m'expliquer comment un dossier aussi simple a pu rester bloqué trois semaines sur votre bureau ?"
+ },
+ {
+  "id": 24,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez lu le cahier des charges avant de nous envoyer cette maquette, ou c'est un brouillon ?"
+ },
+ {
+  "id": 25,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Combien de fois faudra-t-il vous répéter que les factures se saisissent avant le vendredi ?"
+ },
+ {
+  "id": 26,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "C'est vraiment tout ce que vous avez réussi à produire en deux semaines ?"
+ },
+ {
+  "id": 27,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "vous êtes toujours aussi lente à répondre aux mails ou c'est réservé à mon service"
+ },
+ {
+  "id": 28,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce que quelqu'un dans cette équipe lit les comptes rendus avant de poser des questions déjà traitées ?"
+ },
+ {
+  "id": 29,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu as remarqué que tu coupes la parole à tout le monde en réunion, ou tu t'en fiches ?"
+ },
+ {
+  "id": 30,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui a validé ce planning sans consulter ceux qui devront le tenir, un stagiaire ?"
+ },
+ {
+  "id": 31,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je suppose que ton absence de vendredi était, comme toujours, indispensable ?"
+ },
+ {
+  "id": 32,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Faut-il vraiment que le client découvre vos erreurs avant vous ?"
+ },
+ {
+  "id": 33,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu veux le titre ou juste le salaire, puisque le travail, on le fait à ta place ?"
+ },
+ {
+  "id": 34,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "pourquoi est-ce toujours à mon équipe de rattraper les retards de la vôtre"
+ },
+ {
+  "id": 35,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avez-vous au moins essayé de joindre le fournisseur avant de nous annoncer que tout était perdu ?"
+ },
+ {
+  "id": 36,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu pensais que personne ne vérifierait les chiffres que tu as présentés ce matin ?"
+ },
+ {
+  "id": 37,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Il vous faut une formation pour comprendre un tableau à trois colonnes ?"
+ },
+ {
+  "id": 38,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Auriez-vous l'obligeance de m'expliquer en quoi votre incompétence relève de ma responsabilité ?"
+ },
+ {
+  "id": 39,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Dois-je comprendre que la lecture de mon courrier recommandé n'entre pas dans vos priorités ?"
+ },
+ {
+  "id": 40,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre service est-il capable de traiter une demande sans la perdre une deuxième fois"
+ },
+ {
+  "id": 41,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Est-il si exigeant de demander que les convocations soient envoyées avant le jour même de la réunion ?"
+ },
+ {
+  "id": 42,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Faut-il que j'écrive en majuscules pour que vous consentiez enfin à lire mes messages ?"
+ },
+ {
+  "id": 43,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, êtes-vous seulement consciente du désagrément que votre négligence a causé à l'ensemble des parents ?"
+ },
+ {
+  "id": 44,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Les statuts de l'association vous paraissent-ils optionnels, Monsieur le président ?"
+ },
+ {
+  "id": 45,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pensez-vous sincèrement que cette excuse suffira à réparer trois mois de négligence ?"
+ },
+ {
+  "id": 46,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'avez donc pas jugé utile de prévenir les adhérents de ce changement de salle ?"
+ },
+ {
+  "id": 47,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Peut-on espérer, un jour, une réponse qui ne soit pas un accusé de réception automatique ?"
+ },
+ {
+  "id": 48,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, vos enfants font-ils exprès de jouer au ballon sous mes fenêtres chaque dimanche matin ?"
+ },
+ {
+  "id": 49,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Doit-on en conclure que le règlement de la copropriété ne s'applique qu'aux autres ?"
+ },
+ {
+  "id": 50,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Auriez-vous la bonté de m'indiquer si vous comptez un jour rembourser ce que vous devez à l'association ?"
+ },
+ {
+  "id": 51,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pourquoi tu as changé de numéro, il y a eu un souci avec ton opérateur ?"
+ },
+ {
+  "id": 52,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu as encore de la place dans ta voiture pour dimanche, ou je demande à Camille ?"
+ },
+ {
+  "id": 53,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on se fait un ciné jeudi soir si tu es libre"
+ },
+ {
+  "id": 54,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "T'as des nouvelles de ta mère depuis son opération ?"
+ },
+ {
+  "id": 55,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu veux que je ramène du pain en rentrant, ou vous en avez déjà ?"
+ },
+ {
+  "id": 56,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Sérieux, tu as vraiment fini ton mémoire en trois semaines ? Bravo, comment tu as fait ?"
+ },
+ {
+  "id": 57,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Qu'est-ce qui t'a empêché de venir hier soir, tu étais malade ?"
+ },
+ {
+  "id": 58,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu sais à quelle heure ferme la boulangerie le dimanche"
+ },
+ {
+  "id": 59,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu as toujours la clé de la cave, ou on la cherche chez Léo ?"
+ },
+ {
+  "id": 60,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Est-ce que ça te dérange si je gare ma voiture devant chez toi ce week-end ?"
+ },
+ {
+  "id": 61,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on peut s'arranger pour le loyer de janvier, genre le payer en deux fois"
+ },
+ {
+  "id": 62,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu es toujours partant pour la randonnée du 14, ou tu préfères reporter à cause de la météo ?"
+ },
+ {
+  "id": 63,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Jamais goûté le gâteau de Nora ? Tu m'en diras des nouvelles, tu veux la recette ?"
+ },
+ {
+  "id": 64,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu sais pourquoi la machine à laver du sous-sol est encore en panne ?"
+ },
+ {
+  "id": 65,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je peux te rappeler vers 19 h ou c'est trop tard pour toi"
+ },
+ {
+  "id": 66,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Vous êtes combien à venir mercredi pour la coloc, que je prévois assez à manger ?"
+ },
+ {
+  "id": 67,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Comment s'est passé ton premier jour à l'école, ça t'a plu ?"
+ },
+ {
+  "id": 68,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu veux bien me prêter ta perceuse samedi, je te la rends dimanche soir"
+ },
+ {
+  "id": 69,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Peux-tu m'envoyer la dernière version du devis avant midi ?"
+ },
+ {
+  "id": 70,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Est-ce que la réunion de jeudi est toujours maintenue à 14 h ?"
+ },
+ {
+  "id": 71,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourquoi le serveur a-t-il redémarré cette nuit, quelqu'un a lancé la mise à jour ?"
+ },
+ {
+  "id": 72,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Quel est le délai habituel pour une commande de cartouches d'encre ?"
+ },
+ {
+  "id": 73,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "As-tu eu le temps de regarder le dossier de Marc, ou je le transmets à Inès ?"
+ },
+ {
+  "id": 74,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourrais-tu me dire qui s'occupe des clés de la salle de réunion ?"
+ },
+ {
+  "id": 75,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Vous avez encore des créneaux libres la semaine prochaine pour un rendez-vous de suivi ?"
+ },
+ {
+  "id": 76,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "quelles pièces dois-je joindre au formulaire pour que ma demande de congé soit validée"
+ },
+ {
+  "id": 77,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Il manque toujours le bon de livraison dans le colis, voulez-vous que je vous le renvoie par mail ?"
+ },
+ {
+  "id": 78,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "On valide le budget lundi ou on attend le retour de la direction ?"
+ },
+ {
+  "id": 79,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "est-ce que tu peux relire ma présentation avant que je l'envoie au client"
+ },
+ {
+  "id": 80,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Jamais utilisé ce logiciel de facturation, quelqu'un peut-il me montrer comment on l'ouvre ?"
+ },
+ {
+  "id": 81,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer les horaires d'ouverture de la mairie pendant les fêtes ?"
+ },
+ {
+  "id": 82,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Serait-il possible d'obtenir un duplicata de mon attestation de domicile ?"
+ },
+ {
+  "id": 83,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Quels documents faut-il fournir pour inscrire mon fils à la cantine à la rentrée de janvier ?"
+ },
+ {
+  "id": 84,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame la directrice, la réunion avec les parents d'élèves aura-t-elle toujours lieu en salle des fêtes ou à l'école ?"
+ },
+ {
+  "id": 85,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "L'assemblée générale se tiendra-t-elle bien le samedi 17 à dix heures, comme annoncé dans la convocation ?"
+ },
+ {
+  "id": 86,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous me préciser pourquoi mon dossier est encore en cours d'instruction ?"
+ },
+ {
+  "id": 87,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Monsieur le syndic, à quelle date est prévue la révision de l'ascenseur ?"
+ },
+ {
+  "id": 88,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Auriez-vous la gentillesse de me faire savoir si le colis est toujours en cours d'acheminement ?"
+ },
+ {
+  "id": 89,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Est-il envisageable de décaler ma visite de contrôle d'une semaine en raison d'un déplacement professionnel ?"
+ },
+ {
+  "id": 90,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Puis-je régler la cotisation annuelle de l'association par virement plutôt que par chèque"
+ },
+ {
+  "id": 91,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ça ne te regarde pas, point final."
+ },
+ {
+  "id": 92,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On en reparlera quand tu auras retrouvé ton calme."
+ },
+ {
+  "id": 93,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je n'ai rien à te dire, débrouille-toi"
+ },
+ {
+  "id": 94,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quand tu auras arrêté de crier, peut-être que je te répondrai."
+ },
+ {
+  "id": 95,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Passons, ce n'est pas un sujet pour toi."
+ },
+ {
+  "id": 96,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je ne vais pas perdre mon temps à te l'expliquer, tu ne comprendrais pas de toute façon."
+ },
+ {
+  "id": 97,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ce n'est pas à toi que je dois des comptes, alors laisse tomber."
+ },
+ {
+  "id": 98,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pas question d'en discuter avec quelqu'un dans cet état."
+ },
+ {
+  "id": 99,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "On verra quand tu seras capable de m'écouter sans hurler."
+ },
+ {
+  "id": 100,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "tu poses toujours les mêmes questions, je ne réponds plus"
+ },
+ {
+  "id": 101,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Si tu tiens vraiment à le savoir, redemande-moi quand tu auras fait tes preuves."
+ },
+ {
+  "id": 102,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous répondrai le jour où vous cesserez de me parler sur ce ton."
+ },
+ {
+  "id": 103,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Mes affaires ne vous concernent en rien, Madame."
+ },
+ {
+  "id": 104,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Revenez me voir quand vous aurez appris à demander poliment."
+ },
+ {
+  "id": 105,
+  "type": "esquive",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je n'ai aucune explication à vous fournir, circulez."
+ },
+ {
+  "id": 106,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je te redis ça lundi, là j'ai pas encore toutes les infos"
+ },
+ {
+  "id": 107,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Désolé, je ne peux pas venir samedi, j'ai déjà un engagement familial."
+ },
+ {
+  "id": 108,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je préfère ne pas prêter ma voiture, mais je peux te déposer si tu veux."
+ },
+ {
+  "id": 109,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je te dirai ça après la réunion de 15 h, promis"
+ },
+ {
+  "id": 110,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On en parle ce soir ? Là je suis en rendez-vous jusqu'à 18 h."
+ },
+ {
+  "id": 111,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je ne sais pas encore, je dois d'abord en discuter avec mon mari, je te dis ça dimanche."
+ },
+ {
+  "id": 112,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ce soir je suis crevée, on se rappelle demain après le travail ?"
+ },
+ {
+  "id": 113,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pour ça il faut voir avec Sandrine, c'est elle qui gère les inscriptions."
+ },
+ {
+  "id": 114,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je te réponds demain matin, le temps de relire le contrat."
+ },
+ {
+  "id": 115,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Nous reviendrons vers vous d'ici vendredi avec une proposition chiffrée."
+ },
+ {
+  "id": 116,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci de ta proposition, mais je ne donne pas mon avis sur les dossiers des collègues."
+ },
+ {
+  "id": 117,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Ce n'est pas de mon ressort, adressez-vous au secrétariat."
+ },
+ {
+  "id": 118,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je ne peux pas vous communiquer cette information, elle est confidentielle, mais le service client pourra vous orienter."
+ },
+ {
+  "id": 119,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "La décision sera prise au conseil du 12 janvier, je vous informerai ensuite."
+ },
+ {
+  "id": 120,
+  "type": "esquive",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pour la clé de la salle, voyez avec le gardien, il tient le registre."
+ },
+ {
+  "id": 121,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je voulais te dire que la soirée était sympa et que la bouffe était bonne, mais franchement, quand tu invites les gens et que tu disparais pendant deux heures, ça fait un peu égoïste."
+ },
+ {
+  "id": 122,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bon, j'ai fini par ranger la cuisine hier soir, comme d'habitude, puisque visiblement tu penses que le ménage se fait tout seul quand tu n'es pas là, et je t'en remercie sincèrement."
+ },
+ {
+  "id": 123,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Avec les voisins du troisième on s'entendait bien jusqu'à ce que vous emménagiez, et depuis, entre vos cris et votre musique, on se demande si quelqu'un vous a déjà appris à vivre en immeuble."
+ },
+ {
+  "id": 124,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu sais, tout le monde à l'asso a bien vu que tu avais proposé ton aide pour la kermesse seulement quand il restait plus rien à faire, c'est assez pratique comme méthode"
+ },
+ {
+  "id": 125,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai pas envie de me disputer avant les fêtes, mais t'as quand même dit que tu viendrais m'aider à déménager, et comme toujours tu t'es évaporé au dernier moment, donc bon."
+ },
+ {
+  "id": 126,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Mon chéri, je comprends que tu sois fatigué, mais depuis que tu as repris le travail on dirait que la maison et les enfants ne sont plus ton problème, ce qui est très confortable."
+ },
+ {
+  "id": 127,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci pour le cadeau, il est joli, même si je me demande si tu l'as choisi toi-même ou si tu as juste pris ce qui restait au rayon, vu que tu ne t'intéresses jamais à ce que j'aime."
+ },
+ {
+  "id": 128,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Les colocs, on a voté en réunion, et la majorité trouve que tu laisses traîner tes affaires partout, alors soit tu fais un effort, soit on cherche quelqu'un de plus adulte pour ta chambre."
+ },
+ {
+  "id": 129,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai pas d'avis sur le restau mais bon toi tu choisis toujours les endroits que tu aimes et jamais ceux où les autres peuvent manger, on a l'habitude maintenant"
+ },
+ {
+  "id": 130,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton frère a au moins eu la décence de prévenir qu'il ne viendrait pas, alors que toi tu laisses toute la famille attendre devant le gâteau comme si on n'avait que ça à faire."
+ },
+ {
+  "id": 131,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis contente que tu aies eu ta promotion, vraiment, et j'imagine que c'est plus facile de réussir quand on ne perd pas de temps à s'occuper de ses amis ou de ses parents."
+ },
+ {
+  "id": 132,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le boulanger du coin a changé de recette, le pain est un peu moins bon, mais bon, de toute façon, vous les commerçants, vous finissez toujours par ne plus vous soucier de personne."
+ },
+ {
+  "id": 133,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "si tu avais écouté la moitié de ce que je te dis depuis des mois, on n'en serait pas là, mais comme d'habitude tu préfères avoir raison plutôt que de m'entendre"
+ },
+ {
+  "id": 134,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je passe samedi récupérer mes affaires, et si tu pouvais éviter de faire la tête comme si c'était moi la méchante dans cette histoire, ce serait déjà un progrès par rapport à d'habitude."
+ },
+ {
+  "id": 135,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On est très contents de ton aide pour le déménagement, vraiment, et tu pourrais presque nous convaincre que tu es utile quand tu daignes soulever un carton sur trois."
+ },
+ {
+  "id": 136,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Écoute, ta soirée de samedi était réussie, mais si tu pouvais penser une fois à ceux qui ont des enfants à coucher, on n'aurait pas à partir à 22 h comme des pestiférés."
+ },
+ {
+  "id": 137,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "à force de me répéter que tu as tout donné pour cette famille, tu oublies que personne ne t'a rien demandé et que tes sacrifices, on les paie encore aujourd'hui avec des reproches"
+ },
+ {
+  "id": 138,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ça me fait plaisir que tu t'investisses enfin dans la chorale, même si tout le monde sait que tu viens surtout pour être au centre de l'attention, comme à chaque fois."
+ },
+ {
+  "id": 139,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai relu ton message trois fois pour être sûr de ne pas me tromper, et non, tu ne t'excuses pas, tu expliques juste pourquoi tout est de ma faute, comme d'habitude."
+ },
+ {
+  "id": 140,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je t'ai gardé une part de tarte, au cas où tu daignerais te souvenir qu'on existe et que tu ferais l'effort de passer nous dire bonjour avant la fin de l'année"
+ },
+ {
+  "id": 141,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous remercie pour le rapport, qui est clair dans l'ensemble, mais il est regrettable que vous n'ayez pas relu les chiffres du deuxième tableau, vu que même un stagiaire aurait repéré l'erreur."
+ },
+ {
+  "id": 142,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour la réunion de demain, merci d'arriver à l'heure cette fois, car nous avons déjà perdu assez de temps la dernière fois à vous attendre pour commencer, comme à chaque réunion."
+ },
+ {
+  "id": 143,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je note que le projet est livré avec deux semaines de retard, mais ne vous inquiétez pas, personne ne s'attendait à ce que vous respectiez les délais, c'est devenu une tradition dans votre équipe."
+ },
+ {
+  "id": 144,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "ton travail sur le site est correct, mais je trouve dommage que tu n'oses jamais proposer d'idées, on dirait que tu attends toujours que quelqu'un d'autre réfléchisse à ta place"
+ },
+ {
+  "id": 145,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les nouveaux outils sont en place depuis lundi, et je comprends que certains aient du mal, mais ceux qui n'arrivent pas à cliquer sur trois boutons devraient peut-être reconsidérer leur place ici."
+ },
+ {
+  "id": 146,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci de transmettre le dossier à Julie, qui, elle au moins, sait répondre dans les délais, contrairement à d'autres qui promettent monts et merveilles puis disparaissent pendant dix jours."
+ },
+ {
+  "id": 147,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je suis ravi que tu aies trouvé un moment pour participer au projet, même si, vu ton niveau d'implication habituel, nous aurions préféré que tu restes tranquillement dans ton coin."
+ },
+ {
+  "id": 148,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le client est mécontent de la présentation, et à vrai dire, quand on envoie un document avec autant de fautes, on ne peut pas attendre autre chose de lui que de la déception."
+ },
+ {
+  "id": 149,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je me permets de vous rappeler que la facture est impayée depuis soixante jours, et que si vous continuez à nous prendre pour une banque, nous cesserons de vous livrer sans prévenir"
+ },
+ {
+  "id": 150,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez fait un effort cette semaine, c'est vrai, mais entre nous, il faudrait que ça dure plus de trois jours avant qu'on puisse vous donner un peu de crédit."
+ },
+ {
+  "id": 151,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "j'ai transmis ta demande de congé à la direction, mais ne compte pas trop dessus, vu le nombre de fois où tu as déjà laissé ton équipe en difficulté au pire moment"
+ },
+ {
+  "id": 152,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comme je l'ai écrit trois fois dans mes précédents messages, que visiblement vous ne lisez pas, la livraison doit se faire avant midi, et non pas quand cela vous arrange."
+ },
+ {
+  "id": 153,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "la formation de la semaine dernière s'est bien passée dans l'ensemble, hormis quelques collègues qui ont passé l'après-midi sur leur téléphone, ce qui en dit long sur leur sérieux"
+ },
+ {
+  "id": 154,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous félicite pour l'obtention du contrat, et je suppose qu'avec un tel talent pour flatter la direction, vous n'aurez plus besoin de vous soucier de la qualité du travail."
+ },
+ {
+  "id": 155,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous écris pour vous signaler, une fois de plus, que votre chien aboie toute la nuit, et je m'étonne que des personnes aussi bien élevées que vous puissent ignorer ce que signifie le mot voisinage."
+ },
+ {
+  "id": 156,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Malgré mes trois relances restées sans réponse, je veux croire que votre silence relève d'une simple distraction, et non d'un mépris délibéré à l'égard des familles qui font confiance à votre établissement."
+ },
+ {
+  "id": 157,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame la présidente, nous avons bien reçu votre bilan financier, dont la présentation laisse penser que vous n'avez jamais eu à rendre de comptes à personne, ce que nous vous invitons à corriger."
+ },
+ {
+  "id": 158,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous prenons acte de votre excuse, qui nous semble aussi peu crédible que les précédentes, et nous vous prions de ne pas en abuser davantage auprès d'adhérents qui ont davantage de mémoire que vous ne l'espérez."
+ },
+ {
+  "id": 159,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous remercie de votre réponse tardive, que j'ai reçue après la fermeture du dossier, et je note avec intérêt que la diligence semble être une qualité que votre administration réserve à ses propres intérêts."
+ },
+ {
+  "id": 160,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Comme le règlement de copropriété l'exige, je vous prie de bien vouloir retirer votre vélo du hall, que vous semblez considérer comme votre garage personnel au mépris de tous vos voisins."
+ },
+ {
+  "id": 161,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre commerce est certes bien situé, mais il est regrettable que le personnel traite les clients avec une condescendance que l'on ne tolère habituellement que chez ceux qui n'ont jamais eu besoin d'être aimables pour réussir."
+ },
+ {
+  "id": 162,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me permets de vous faire remarquer que l'enseignant de ma fille semble avoir confondu le métier d'éducateur avec celui de gardien de prison, ce qui expliquerait sans doute la tristesse des enfants en sortant."
+ },
+ {
+  "id": 163,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur le trésorier, je vous remercie de votre exposé, qui avait le mérite de la brièveté, hélas au détriment de la vérité, que vous semblez traiter avec la même légèreté que les cotisations des membres."
+ },
+ {
+  "id": 164,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous regrettons que votre réponse ne contienne aucun élément concret, mais nous nous y étions préparés, tant votre administration a l'habitude de répondre par de belles phrases sans jamais rien régler."
+ },
+ {
+  "id": 165,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Les propos que vous avez tenus lors de la dernière assemblée m'ont profondément surpris, venant de quelqu'un qui prétend défendre les intérêts de tous alors qu'il ne défend manifestement que les siens."
+ },
+ {
+  "id": 166,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je voulais te remercier pour samedi, la soirée était vraiment bien, et merci d'avoir gardé les enfants pendant qu'on faisait les courses, ça nous a énormément aidés et on te le rendra volontiers."
+ },
+ {
+  "id": 167,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je ne suis pas d'accord avec toi sur le choix de la couleur du salon, mais je comprends ton point de vue, alors si on en reparlait demain avec des échantillons sous les yeux ?"
+ },
+ {
+  "id": 168,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ces derniers temps, je me sens un peu débordé, et j'ai besoin de passer quelques soirées au calme, ce n'est pas contre toi, j'ai simplement besoin de recharger mes batteries."
+ },
+ {
+  "id": 169,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on a fini par trouver une place sur le parking de la gare, après avoir tourné vingt minutes, donc on aura dix minutes de retard mais on arrive, ne commencez pas sans nous"
+ },
+ {
+  "id": 170,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pour le repas de dimanche, Léa apporte le dessert, Hugo les boissons, et moi je prépare le plat principal, il me manque juste quelqu'un pour mettre la table à midi."
+ },
+ {
+  "id": 171,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai été un peu triste de ne pas être invitée à ton anniversaire, mais je sais que tu avais peu de places, alors je voulais juste te dire que je pense à toi."
+ },
+ {
+  "id": 172,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Comme les travaux dans la rue commencent lundi, je te conseille de garer ta voiture ailleurs dès dimanche soir, sinon tu risques de la retrouver bloquée pour plusieurs jours."
+ },
+ {
+  "id": 173,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je préfère ne pas prêter mon vélo en ce moment, il est un peu fragile, mais si tu as besoin de te déplacer samedi, je peux très bien t'emmener en voiture."
+ },
+ {
+  "id": 174,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "hier j'ai vu ton message trop tard, j'étais dans le train sans réseau, du coup je te rappelle ce soir après le dîner et on regarde ensemble pour les billets"
+ },
+ {
+  "id": 175,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ça fait longtemps qu'on ne s'est pas vus, tu me manques un peu, et si tu as un moment avant la fin du mois, j'aimerais bien qu'on prenne un café ensemble."
+ },
+ {
+  "id": 176,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je t'avoue que j'ai eu du mal avec ta blague de l'autre soir, parce que ça touchait un sujet sensible pour moi, mais je préférais te le dire plutôt que de le garder."
+ },
+ {
+  "id": 177,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "En colocation, on a décidé de faire un tableau pour les tâches ménagères, chacun choisit ses créneaux, et si quelqu'un n'est pas disponible une semaine, il échange avec un autre."
+ },
+ {
+  "id": 178,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir pensé à moi pour le mariage, je suis très touché, mais je ne pourrai pas venir à cause de mon travail, et j'en suis vraiment désolé, tu me connais."
+ },
+ {
+  "id": 179,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai ramené les clés chez la gardienne ce matin, elle les a mises dans la boîte aux lettres, donc tu peux passer les récupérer quand tu veux, même tard, elle ne dérange pas"
+ },
+ {
+  "id": 180,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Mon fils a eu de la fièvre cette nuit, donc on ne viendra pas à la sortie de ce matin, mais on espère que vous passerez un bon moment et on se rattrapera la semaine prochaine"
+ },
+ {
+  "id": 181,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je me suis senti un peu mis de côté pendant la discussion, ce n'est sans doute pas voulu, mais j'aurais aimé qu'on me demande aussi mon avis sur la destination des vacances."
+ },
+ {
+  "id": 182,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous confirme que la livraison aura lieu mardi entre 9 h et 12 h, et je vous enverrai le numéro de suivi dès que le colis aura quitté l'entrepôt demain après-midi."
+ },
+ {
+  "id": 183,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je comprends vos arguments sur le calendrier, mais je pense que nous prenons un risque important en avançant la mise en ligne, et je propose qu'on en discute lundi avec l'équipe technique."
+ },
+ {
+  "id": 184,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci pour votre retour détaillé sur le rapport, j'ai pris en compte la plupart des remarques et je vous renvoie une version corrigée d'ici jeudi avec les tableaux mis à jour."
+ },
+ {
+  "id": 185,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je suis en congé du 24 au 31 décembre, pour toute urgence concernant le dossier Moreau, vous pouvez contacter Julien, qui a toutes les informations et pourra décider à ma place."
+ },
+ {
+  "id": 186,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai un peu de mal à tenir le rythme depuis l'arrivée du nouveau projet, pourrions-nous regarder ensemble mes priorités de la semaine pour voir ce qui peut attendre janvier ?"
+ },
+ {
+  "id": 187,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "lors de la dernière réunion, nous avons décidé de remplacer les ordinateurs du deuxième étage en février, et chaque service doit transmettre sa liste de besoins avant le 15 janvier"
+ },
+ {
+  "id": 188,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je ne suis pas en mesure d'accepter cette mission dans les délais proposés, mais si vous pouvez la repousser de deux semaines, je serai heureux de m'en occuper avec toute l'attention nécessaire."
+ },
+ {
+  "id": 189,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bonjour, je vous écris suite à notre échange téléphonique de ce matin, pour récapituler ce dont nous avons convenu : un devis modifié, une visite sur site le 9 et une signature fin janvier."
+ },
+ {
+  "id": 190,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Félicitations à toute l'équipe pour le lancement, le travail de ces derniers mois était considérable, et je voulais en particulier remercier ceux qui sont restés tard jeudi soir pour finaliser les tests."
+ },
+ {
+  "id": 191,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai remarqué une erreur dans le tableau des horaires de la semaine prochaine, il semble que le mardi soit compté deux fois, pourriez-vous vérifier avant que je ne le diffuse à tous ?"
+ },
+ {
+  "id": 192,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je préfère qu'on évite de parler de mes résultats en réunion générale, ce n'est pas un problème de fond, mais je serai plus à l'aise pour en discuter en tête à tête avec vous."
+ },
+ {
+  "id": 193,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, Monsieur, je vous prie de bien vouloir trouver ci-joint les justificatifs demandés pour mon dossier d'inscription, et je reste à votre disposition pour tout renseignement complémentaire que vous jugeriez nécessaire."
+ },
+ {
+  "id": 194,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous avons le plaisir de vous informer que l'assemblée générale de l'association aura lieu le samedi 17 janvier à dix heures, dans la salle polyvalente, et que votre présence nous serait précieuse."
+ },
+ {
+  "id": 195,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Suite à votre courrier du 3 décembre, je vous confirme que les travaux de ravalement débuteront le 5 mars et qu'un échafaudage sera installé devant l'entrée de l'immeuble pour une durée d'environ trois semaines."
+ },
+ {
+  "id": 196,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie sincèrement pour l'attention que vous avez portée à ma réclamation, et je tiens à souligner la réactivité de votre service, qui a permis de régler la situation en quarante-huit heures."
+ },
+ {
+  "id": 197,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je me permets de vous signaler que la barrière du parking ne fonctionne plus depuis lundi, ce qui gêne plusieurs résidents, et je vous serais reconnaissant de bien vouloir faire intervenir un technicien dès que possible."
+ },
+ {
+  "id": 198,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Tout en comprenant les contraintes budgétaires évoquées par le conseil, je ne partage pas l'avis selon lequel le remplacement des fenêtres peut attendre, et je souhaiterais que ce point soit soumis au vote."
+ },
+ {
+  "id": 199,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Les parents d'élèves sont invités à déposer les formulaires d'autorisation de sortie avant le vendredi 9 janvier auprès de l'enseignante de la classe, afin que l'organisation du déplacement puisse être finalisée à temps."
+ },
+ {
+  "id": 200,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je regrette de ne pouvoir assister à la réunion de jeudi pour raison de santé, mais je vous ai fait parvenir par courriel mes remarques sur l'ordre du jour, et je vous remercie de les lire en séance."
+ }
+]

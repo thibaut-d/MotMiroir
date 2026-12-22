@@ -47,3 +47,18 @@ Une phrase est repérée si sa teinte n'est pas « aucune ». Contrôles en regi
 
 - Le garde-fou porte sur une vingtaine de groupes, certains de 20 à 30 phrases : il peut refuser un bon modèle par hasard. C'est le prix accepté pour ne plus cacher un recul derrière une moyenne.
 - Rédaction, étiquettes et contrôle fictif viennent de LLM.
+
+## Premier essai : refusé sur les plis, contrôles non ouverts
+
+396 phrases d'apprentissage retenues sur 400. Les deux variantes remplissent les conditions 1 et 2 et manquent la condition 3 : E2 −25 et −12 points, phrases de plus de 20 mots −12 et −10, F1 −8 et −10. Les contrôles n'ont été ni mesurés ni lus ; ils restent valables.
+
+## Second essai : 3 000 phrases de plus
+
+Demandé par le porteur le 23 décembre 2026. Écrit avant la rédaction.
+
+- **Rédaction** : 15 rédacteurs, 200 phrases chacun, chacun ses sujets. [Consignes](../../../donnees/v1/complement/ajout/consignes.md). Par lot : 60 questions à problème et 20 anodines, 53 longues à problème et 27 anodines, 27 ironiques ou à sous-entendu, 13 compliments ou remerciements sincères.
+- **Étiquettes partielles** : l'intention du rédacteur n'instruit que la tête générale (« pose problème » ou non). Les critères précis restent inconnus, donc masqués.
+- **Vérification** : 300 phrases tirées au hasard, à parts égales dans les six types, annotées à l'aveugle. Un type confirmé à moins de 90 % est écarté en entier.
+- **Retrait** des doublons, des quasi-doublons entre lots, et de toute phrase proche d'une phrase de contrôle ou de la base hors apprentissage.
+- **Règle de décision** : les sept conditions ci-dessus, inchangées, et les mêmes contrôles, ouverts une seule fois. Les variantes, notamment le poids du corpus de 2021, seront fixées ici avant la mesure.
+- **Limite de la condition 3** : deux séries de variantes auront été comparées sur les mêmes plis, ce qui rend les chiffres des plis un peu optimistes. Les contrôles, eux, restent neufs.
