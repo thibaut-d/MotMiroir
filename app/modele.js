@@ -179,6 +179,37 @@
     return phrases;
   }
 
+  // Propos rapportés entre guillemets : copie de entrainement/citations.py.
+  const L = "A-Za-zÀ-ÖØ-öø-ÿ";
+  const VERBES = "dit|dis|disait|disais|disent|dites|disant|[ée]crit|[ée]cris|[ée]crivait|[ée]crivez|[ée]crivent|r[ée]pond|r[ée]ponds|r[ée]pondu|r[ée]pondait|r[ée]pondent|r[ée]pondez|r[ée]p[ée]t[ée]|r[ée]p[èe]te|r[ée]p[ée]tait|r[ée]torqu[ée]|lanc[ée]|lance|balanc[ée]|balance|sorti|cri[ée]|crie|criait|hurl[ée]|hurle|affirm[ée]|affirme|pr[ée]tend|pr[ée]tendu|expliqu[ée]|explique|annonc[ée]|annonce|demand[ée]|demande|trait[ée]e?|traite|gliss[ée]|not[ée]|ajout[ée]|conclu";
+  const RE_PAROLE = new RegExp("(?<![" + L + "])(?:" + VERBES +
+    "|messages?|mails?|sms|texto|commentaire|courrier|selon)(?![" + L + "])", "gi");
+  const RE_AUTEUR = new RegExp("(?<![" + L + "])(?:(?:mon|mes)|(?:je|j') ?(?:(?:te|vous|me|lui|leur|le|la|les|ne|t'|l'|m'|n') ?)*" +
+    "(?:(?:ai|avais|vais) )?(?:(?:d[ée]j[àa]|toujours|juste|bien|encore) )*) ?$", "i");
+  const AVANT = 40, APRES = 30;
+
+  function sansCitations(texte) {
+    const propre = nettoyer(texte);
+    const parole = (s) => Array.from(s.matchAll(RE_PAROLE));
+    let sortie = "", fin = 0;
+    for (const m of propre.matchAll(/"[^"]*"/g)) {
+      const apresCitation = m.index + m[0].length;
+      const avant = propre.slice(fin, m.index).split(/[.!?;]/).pop();
+      const suite = propre.slice(apresCitation).split('"')[0].split(/[.!?;]/)[0].slice(0, APRES);
+      const introduite = parole(avant).filter((p) => avant.length - p.index - p[0].length <= AVANT);
+      let rapportee;
+      if (introduite.length) {
+        rapportee = !RE_AUTEUR.test(avant.slice(0, introduite[introduite.length - 1].index));
+      } else {
+        const p = parole(suite);
+        rapportee = p.length > 0 && !p.some((x) => RE_AUTEUR.test(suite.slice(0, x.index)));
+      }
+      sortie += propre.slice(fin, m.index) + (rapportee ? '""' : m[0]);
+      fin = apresCitation;
+    }
+    return sortie + propre.slice(fin);
+  }
+
   const caches = new WeakMap();
 
   function inverse(modele) {
@@ -241,6 +272,7 @@
   }
 
   function analyser(modele, texte, registre) {
+    texte = sansCitations(texte);
     if (!RE_LETTRE_OU_CHIFFRE.test(texte)) {
       return { criteres: {}, atouts: {}, familles: [], score: 0.0, teinte: "aucune", rouge: 0.0 };
     }
@@ -269,6 +301,6 @@
   }
 
   global.MotMiroir = {
-    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, traits, decouper, probabilites, score, teinte, analyser,
+    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, traits, decouper, sansCitations, probabilites, score, teinte, analyser,
   };
 })(typeof window !== "undefined" ? window : globalThis);

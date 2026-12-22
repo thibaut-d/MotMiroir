@@ -7,6 +7,7 @@ import math
 import re
 from pathlib import Path
 
+from entrainement.citations import sans_citations
 from entrainement.pretraitement import BLANCS, ESPACES, traits
 from outils.score import SEUIL, score, teinte
 
@@ -83,9 +84,12 @@ def _colore(nom):
     return famille != "" and famille in "ABCDEFH"
 
 
-def analyser(modele, texte, registre, traits_de=traits, confirmation=True):
+def analyser(modele, texte, registre, traits_de=traits, confirmation=True, citations=True):
     """Critères, familles, score et teinte d'une phrase. Avec confirmation, rien n'est
-    coloré si la tête rouge dit non ; la famille G et les atouts n'en dépendent pas."""
+    coloré si la tête rouge dit non ; la famille G et les atouts n'en dépendent pas.
+    Avec citations, les propos rapportés entre guillemets sont ignorés."""
+    if citations:
+        texte = sans_citations(texte)
     if not _LETTRE_OU_CHIFFRE.search(texte):
         return {"criteres": {}, "atouts": {}, "familles": [], "score": 0.0,
                 "teinte": "aucune", "rouge": 0.0}

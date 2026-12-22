@@ -74,8 +74,9 @@ class PariteJS(unittest.TestCase):
 
     def test_cas_du_pretraitement_couverts(self):
         from entrainement.parite import PHRASES
+        from tests.test_citations import GARDEES, RETIREES
         from tests.test_pretraitement import CAS, EMOJIS
-        self.assertLessEqual(set(CAS) | set(EMOJIS), {t for t, _ in PHRASES})
+        self.assertLessEqual(set(CAS) | set(EMOJIS) | set(RETIREES) | set(GARDEES), {t for t, _ in PHRASES})
 
 
 if __name__ == "__main__":

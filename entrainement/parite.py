@@ -68,6 +68,15 @@ PHRASES = [
     # Un critère ou une famille se déclenche seul : la tête rouge ne confirme pas.
     "Si on prend le 14, je peux réserver la salle.", "Tu m'envoies un petit mot de confirmation ?",
     "Si tu préfères, on peut décaler à mardi.",
+)] + [(t, "proche") for t in (
+    # Cas de tests/test_citations.py.
+    "Il m'a écrit « tu es nul » hier.", "Le gardien m'a dit : \"vos enfants sont des sauvages\".",
+    "« Tu es nul », m'a-t-elle répondu.", "Il a DIT “tu es nul” puis “dégage”.",
+    "J'ai reçu un message : « tu es nul ».", "À chaque fois tu réponds « on verra » et rien ne change.",
+    "Je te dis « tu es nul ».", "Je te l'ai déjà dit : « tu es nul ».", "« Tu es nul », je te l'ai écrit.",
+    "Quel « génie » tu fais.", "« bénévole » ne veut pas dire « quand ça m'arrange »",
+    "Ne me fais pas le coup du « j'avais pas vu ».", "Tu es nul.", "Il a dit « tu es nul",
+    "Tu as tout dit. Quel « génie » !",
 )]
 
 DECOUPES = [
