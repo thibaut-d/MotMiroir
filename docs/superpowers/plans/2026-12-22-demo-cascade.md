@@ -43,7 +43,7 @@
 **Interfaces:**
 - Produces: `extraire(taxonomie: str, familles: dict) -> dict`, de forme `{"criteres": {"A1": {"libelle", "definition", "conseil"}}, "familles": {"A": {"libelle", "conseil"}}, "general": str}`. Commande : `python -m outils.extraire_grille`.
 
-- [ ] **Step 1: Test en échec**
+- [x] **Step 1: Test en échec**
 
 ```python
 def test_trente_deux_criteres_complets(self):
@@ -58,10 +58,10 @@ def test_fichiers_generes_a_jour(self): ...          # régénérer en mémoire 
 def test_aucun_renvoi_bibliographique(self): ...     # ni « [ » ni « ** » dans définitions et conseils
 ```
 
-- [ ] **Step 2:** `.venv/Scripts/python -m unittest tests.test_grille` → échec d'import.
-- [ ] **Step 3:** Écrire `extraire` : titres `#### X9 — Libellé`, lignes `- **Définition.**` et `- **Conseil générique.**`. Écrire à la main les 8 conseils de famille et le conseil général : une ou deux phrases, qui qualifient la phrase et jamais la personne.
-- [ ] **Step 4:** Générer les fichiers, relancer le test → OK. Relire les 32 conseils à la suite ; corriger dans la taxonomie si besoin, puis régénérer.
-- [ ] **Step 5:** Commit « Tirer la grille et les conseils de la taxonomie ».
+- [x] **Step 2:** `.venv/Scripts/python -m unittest tests.test_grille` → échec d'import.
+- [x] **Step 3:** Écrire `extraire` : titres `#### X9 — Libellé`, lignes `- **Définition.**` et `- **Conseil générique.**`. Écrire à la main les 8 conseils de famille et le conseil général : une ou deux phrases, qui qualifient la phrase et jamais la personne.
+- [x] **Step 4:** Générer les fichiers, relancer le test → OK. Relire les 32 conseils à la suite ; corriger dans la taxonomie si besoin, puis régénérer.
+- [x] **Step 5:** Commit « Tirer la grille et les conseils de la taxonomie ».
 
 ### Task 2: Consigne partagée et contrôle de la réponse
 
