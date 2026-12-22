@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>avis</title></head><body>
+<script src="essais.js"></script><script src="attendu.js"></script>
+<script src="grille.js"></script><script src="consigne.js"></script><script src="avis.js"></script>
+<script>
+const A = window.ATTENDU, V = window.MotMiroirAvis;
+for (const c of A.cas) {
+  if (c.attendu === "invalide") leve(() => V.controler(c.reponse, c.demande), c.nom);
+  else egal(V.controler(c.reponse, c.demande), c.attendu, c.nom);
+}
+const p = V.prompt(A.demande);
+vrai(p.includes(A.systeme), "le prompt contient la consigne de Python");
+vrai(p.includes(A.contenu), "le prompt contient la même demande que Python");
+vrai(p.includes('"fausse_alerte"'), "le prompt contient le schéma");
+
+const analyses = [
+  { criteres: { B3: 2, A1: 1 }, familles: ["A", "B"], teinte: "moyen" },
+  { criteres: { G1: 1 }, familles: ["C", "G"], teinte: "clair" },
+  { criteres: {}, familles: [], teinte: "clair" },
+  { criteres: {}, familles: [], teinte: "aucune" },
+];
+egal(V.demande(["a", "b", "c", "d"], analyses, "proche"), { registre: "proche", phrases: [
+  { n: 1, texte: "a", signale: ["A1", "B3"] }, { n: 2, texte: "b", signale: ["G1", "C"] },
+  { n: 3, texte: "c", signale: ["rouge"] }, { n: 4, texte: "d", signale: [] }] }, "demande");
+
+const c0 = A.cas[0], j = JSON.stringify(c0.reponse);
+egal(V.lireCollage(j, c0.demande), c0.attendu, "JSON nu");
+egal(V.lireCollage("Voici mon avis {en JSON} :\n" + j + "\nBonne journée }", c0.demande), c0.attendu, "JSON entouré");
+egal(V.lireCollage("```json\n" + j + "\n```", c0.demande), c0.attendu, "bloc de code");
+const piege = JSON.parse(j); piege.conseil = 'Accolade } et "guillemet {"';
+egal(V.lireCollage("x " + JSON.stringify(piege), c0.demande).conseil, piege.conseil, "accolades dans un texte");
+leve(() => V.lireCollage("Désolé, je ne peux pas.", c0.demande), "sans JSON");
+leve(() => V.lireCollage("{}", c0.demande), "objet vide");
+leve(() => V.lireCollage(j.slice(0, -5), c0.demande), "JSON coupé");
+finir();
+</script></body></html>

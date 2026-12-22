@@ -1,0 +1,756 @@
+[
+ {
+  "nom": "valide",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": [
+      "B3"
+     ]
+    },
+    {
+     "n": 2,
+     "texte": "Phrase 2.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Oui."
+    },
+    {
+     "n": 2,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Oui."
+    },
+    {
+     "n": 2,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "signalée et rien",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": [
+      "B3"
+     ]
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "fausse_alerte",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "signalée et manque",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": [
+      "C"
+     ]
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "manque",
+     "criteres": [
+      "C1"
+     ],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [
+      "C1"
+     ],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "non signalée et confirme",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [
+      "A2"
+     ],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "manque",
+     "criteres": [
+      "A2"
+     ],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "non signalée et fausse alerte",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "fausse_alerte",
+     "criteres": [
+      "A2"
+     ],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "critère inconnu ou répété",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": [
+      "rouge"
+     ]
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [
+      "Z9",
+      "B3",
+      "B3"
+     ],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "critères vidés",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": [
+      "B3"
+     ]
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "fausse_alerte",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "fausse_alerte",
+     "criteres": [],
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "ordre rétabli",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": [
+      "B3"
+     ]
+    },
+    {
+     "n": 2,
+     "texte": "Phrase 2.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 2,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Oui."
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Oui."
+    },
+    {
+     "n": 2,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "textes coupés",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": [
+      "B3"
+     ]
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [],
+     "remarque": "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+    }
+   ],
+   "conseil": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀",
+   "alerte": "aucune"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": [],
+     "remarque": "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé…"
+    }
+   ],
+   "conseil": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀…",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "alerte gardée",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "detresse"
+  },
+  "attendu": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "detresse"
+  }
+ },
+ {
+  "nom": "numéro manquant",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Phrase 2.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "numéro en double",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Phrase 2.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "numéro en trop",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "verdict inconnu",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "bof",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "alerte inconnue",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "oui"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "conseil vide",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "  ",
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "conseil absent",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "critères en texte",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": [
+      "B3"
+     ]
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "confirme",
+     "criteres": "B3",
+     "remarque": "x"
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "numéro booléen",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": true,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Un conseil.",
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ },
+ {
+  "nom": "tableau",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": [
+   1
+  ],
+  "attendu": "invalide"
+ },
+ {
+  "nom": "nul",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": null,
+  "attendu": "invalide"
+ },
+ {
+  "nom": "phrases nulles",
+  "demande": {
+   "registre": "non_precise",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Phrase 1.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    null
+   ],
+   "conseil": "x",
+   "alerte": "aucune"
+  },
+  "attendu": "invalide"
+ }
+]

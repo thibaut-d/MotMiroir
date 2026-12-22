@@ -88,7 +88,7 @@ Forme de la réponse, tous champs obligatoires, sans propriété supplémentaire
 
 Règles de `controler`, les mêmes dans les deux langages : chaque numéro présent une fois, sinon invalide ; critère inconnu retiré ; verdict accordé au signalement (phrase signalée et « rien » → `fausse_alerte` ; signalée et « manque » → `confirme` ; non signalée et « confirme » → `manque` ; non signalée et « fausse_alerte » → `rien`) ; `criteres` vidé pour `rien` et `fausse_alerte` ; remarque coupée à 300 caractères et conseil à 700, avec « … ».
 
-- [ ] **Step 1: Tests en échec**
+- [x] **Step 1: Tests en échec**
 
 ```python
 def test_limites(self):            # 1 501 caractères, 21 phrases, 0 phrase, registre inconnu, champ en trop → DemandeInvalide
@@ -101,10 +101,10 @@ def test_consigne_js_a_jour(self): ...
 ```
 
 `avis-cas.json` couvre chaque règle ci-dessus. `avis.html` rejoue les mêmes cas, vérifie que `prompt` contient exactement `systeme()` et `contenu()` de Python, et teste `lireCollage` : JSON nu, JSON entouré de texte, bloc ```` ```json ````, texte sans JSON (→ erreur).
-- [ ] **Step 2:** Lancer les deux fichiers de test → échec.
-- [ ] **Step 3:** Écrire la consigne : rôle, grille (code, libellé, définition), sens des quatre verdicts, une remarque d'une phrase, un conseil de trois phrases au plus, pas de texte de remplacement, `alerte`. `contenu` rend le JSON compact de la demande (`json.dumps(..., ensure_ascii=False, separators=(",", ":"))`, identique à `JSON.stringify`). `prompt` ajoute à la consigne le schéma et « réponds seulement avec ce JSON ».
-- [ ] **Step 4:** Relancer → OK, et `TESTS OK` dans Edge.
-- [ ] **Step 5:** Commit « Partager la consigne et le contrôle des avis ».
+- [x] **Step 2:** Lancer les deux fichiers de test → échec.
+- [x] **Step 3:** Écrire la consigne : rôle, grille (code, libellé, définition), sens des quatre verdicts, une remarque d'une phrase, un conseil de trois phrases au plus, pas de texte de remplacement, `alerte`. `contenu` rend le JSON compact de la demande (`json.dumps(..., ensure_ascii=False, separators=(",", ":"))`, identique à `JSON.stringify`). `prompt` ajoute à la consigne le schéma et « réponds seulement avec ce JSON ».
+- [x] **Step 4:** Relancer → OK, et `TESTS OK` dans Edge.
+- [x] **Step 5:** Commit « Partager la consigne et le contrôle des avis ».
 
 ### Task 3: Compteur de budget et de quota
 
