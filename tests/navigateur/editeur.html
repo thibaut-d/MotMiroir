@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>editeur</title></head><body>
+<div class="zone"><div id="calque" aria-hidden="true"></div><textarea id="message"></textarea></div>
+<script src="essais.js"></script><script src="modele-donnees.js"></script><script src="lexiques.js"></script>
+<script src="modele.js"></script><script src="editeur.js"></script>
+<script>
+const E = window.MotMiroirEditeur, MM = window.MotMiroir, M = window.MOTMIROIR_MODELE;
+const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+const zone = document.getElementById("message"), calque = document.getElementById("calque");
+
+const textes = [
+  "Tu es nul. On en parle ce soir ?", "Ligne une.\r\nLigne deux.\r\n\r\nFin", "\n\n  Bonjour !\u00a0 Tu viens ?  \n",
+  "Tu es nul 😀😀. Vraiment 👩‍👧 ! Oui.", "J'ai vu M. Dupont. Il va bien.", "J'ai vu M.  Dupont. Il\u00a0va bien.",
+  "Non. Non. Non.", "« Tu exagères. » « Non. »", "", "   ", "sans point", "Bon… Alors ?! Et toi",
+];
+for (const t of textes) {
+  const s = E.segments(t);
+  egal(s.map((x) => x.texte), MM.decouper(t), "phrases de " + t);
+  let fin = 0;
+  for (const x of s) {
+    const serre = (y) => y.replace(/\s+/g, "");
+    egal(serre(t.slice(x.debut, x.fin)), serre(x.texte), "place de " + x.texte);
+    vrai(x.debut >= fin && !t.slice(fin, x.debut).trim(), "rien d'oublié avant " + x.texte);
+    fin = x.fin;
+  }
+  egal(t.slice(fin).trim(), "", "rien d'oublié à la fin de " + t);
+}
+egal(E.segments("Un. Deux\nTrois").map((x) => x.finie), [true, true, false], "phrases finies");
+egal(E.segments("Vraiment ! Bon… Et « non. »").map((x) => x.finie), [true, true, true], "fins variées");
+
+let vues = [], etat = null, choix = null;
+const editeur = E.creer(zone, calque, {
+  pause: 1200,
+  analyser: (t) => { vues.push(t); return t.includes("nul") ? { teinte: "moyen", g: false } : { teinte: "aucune", g: true }; },
+  surChangement: (e) => { etat = e; }, surChoix: (i) => { choix = i; },
+});
+function taper(texte, curseur) {
+  zone.value = texte;
+  zone.setSelectionRange(curseur ?? texte.length, curseur ?? texte.length);
+  zone.dispatchEvent(new Event("input"));
+}
+const couleurs = () => Array.from(calque.querySelectorAll(".phrase")).map((x) => x.className);
+
+(async () => {
+  taper("Tu es nul");
+  egal([vues, couleurs()], [[], ["phrase"]], "phrase en cours ni analysée ni colorée");
+  for (const fin of [".", " ?", "!", "…", "\n"]) {
+    taper(""); vues = []; editeur.reinitialiser();
+    taper("Tu es nul" + fin);
+    egal([vues.length, couleurs()], [1, ["phrase t-moyen"]], "analysée dès « " + JSON.stringify(fin) + " »");
+  }
+  vues = [];
+  taper("Tu es nul\nOn en parle");
+  egal(vues, [], "la phrase inchangée n'est pas réanalysée");
+  egal(etat.phrases.map((p) => !!p.analyse), [true, false], "la seconde est en cours");
+  await attendre(900);
+  egal(vues, [], "rien avant la pause");
+  await attendre(500);
+  egal([vues, couleurs()], [["On en parle"], ["phrase t-moyen", "phrase g"]], "analysée après 1,2 s");
+  egal(etat.analyses, 6, "les analyses sont comptées");
+
+  vues = [];
+  taper("Tu es si nul\nOn en parle", 8);
+  egal(vues, [], "pas d'analyse à chaque lettre au milieu d'une phrase finie");
+  egal([zone.value, zone.selectionStart, zone.selectionEnd], ["Tu es si nul\nOn en parle", 8, 8], "curseur et texte intacts");
+  await attendre(1300);
+  egal(vues, ["Tu es si nul"], "puis après la pause");
+  egal([zone.selectionStart, zone.value.length], [8, 24], "curseur intact après la pause");
+  vrai(calque.textContent.startsWith(zone.value), "le calque porte exactement le texte");
+
+  zone.setSelectionRange(15, 15); zone.dispatchEvent(new Event("click"));
+  egal(choix, 1, "toucher une phrase la choisit");
+  editeur.choisir(0);
+  egal(couleurs()[0], "phrase t-moyen choisie", "phrase mise en avant");
+
+  editeur.ecrire("Tu es nul. D'accord.");
+  egal([zone.value, etat.phrases.every((p) => p.analyse)], ["Tu es nul. D'accord.", true], "texte posé par un exemple");
+
+  const long = Array.from({ length: 500 }, (_, i) => "Tu es toujours en retard au bureau " + i + ".").join(" ").slice(0, 20000);
+  const vrai2 = document.createElement("div"), zone2 = zone.cloneNode();
+  document.body.append(vrai2, zone2);
+  E.creer(zone2, vrai2, { pause: 1200, analyser: (t) => MM.analyser(M, t, "non_precise"), surChangement() {} });
+  MM.analyser(M, "Mise en route.", "non_precise");
+  const debut = performance.now();
+  zone2.value = long; zone2.dispatchEvent(new Event("input"));
+  const ms = performance.now() - debut;
+  vrai(ms < 200, "collage de 20 000 caractères en " + ms.toFixed(0) + " ms");
+  egal(vrai2.querySelectorAll(".t-clair, .t-moyen, .t-soutenu").length > 100, true, "long texte coloré");
+  console.log("COLLAGE_MS " + ms.toFixed(0));
+  finir();
+})();
+</script></body></html>

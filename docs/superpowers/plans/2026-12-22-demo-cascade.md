@@ -185,9 +185,9 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 - Consumes: `MotMiroir.decouper`.
 - Produces: `segments(texte) -> [{texte, debut, fin, finie}]` ; `creer(textarea, calque, {pause: 1200, surPhrases}) -> {colorer(i, {teinte, g}), choisir(i), texte()}`. `surPhrases(segments, {pause: bool})` ne reçoit que les phrases à analyser.
 
-- [ ] **Step 1: Tests en échec** : pour chaque texte, `segments` retrouve les phrases de `decouper` à leur place exacte (`\r\n`, espaces insécables, émojis, « M. Dupont », lignes vides, deux phrases identiques) ; phrase en cours non colorée ; colorée dès « . », « ? », « ! », « … » ou un retour à la ligne ; colorée après 1 200 ms sans point ; une phrase inchangée n'est pas analysée deux fois ; `selectionStart` et `value` inchangés par la coloration ; collage de 20 000 caractères traité en moins de 200 ms, modèle compris.
-- [ ] **Step 2:** Lancer → échec. **Step 3:** Écrire. Technique : le `textarea` garde le texte, sur fond transparent ; un calque `aria-hidden` placé dessous, de mêmes métriques, porte les couleurs. La zone grandit avec le texte, donc sans défilement interne.
-- [ ] **Step 4:** Relancer → OK. **Step 5:** Commit « Colorer les phrases dans la zone de saisie ».
+- [x] **Step 1: Tests en échec** : pour chaque texte, `segments` retrouve les phrases de `decouper` à leur place exacte (`\r\n`, espaces insécables, émojis, « M. Dupont », lignes vides, deux phrases identiques) ; phrase en cours non colorée ; colorée dès « . », « ? », « ! », « … » ou un retour à la ligne ; colorée après 1 200 ms sans point ; une phrase inchangée n'est pas analysée deux fois ; `selectionStart` et `value` inchangés par la coloration ; collage de 20 000 caractères traité en moins de 200 ms, modèle compris.
+- [x] **Step 2:** Lancer → échec. **Step 3:** Écrire. Technique : le `textarea` garde le texte, sur fond transparent ; un calque `aria-hidden` placé dessous, de mêmes métriques, porte les couleurs. La zone grandit avec le texte, donc sans défilement interne.
+- [x] **Step 4:** Relancer → OK. **Step 5:** Commit « Colorer les phrases dans la zone de saisie ».
 
 ### Task 7: Étape 1 dans la page
 
