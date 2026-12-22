@@ -68,3 +68,19 @@ Le contrôle vient du même corpus que l'apprentissage : il mesure le style de c
 **Selon la règle, la variante n'est pas adoptée.** Elle manque la condition 2 de deux phrases, alors que toutes les comparaisons avec la référence lui sont favorables. Une adoption serait une exception décidée par le porteur, à signaler comme telle.
 
 **Après coup, à titre descriptif.** Sur les 117 phrases courtes de contrôle, étrangères à ce corpus : 52 blessantes repérées sur 60 (43 pour la référence) et 11 anodines colorées sur 57 (13). Cette lecture n'était pas prévue par la règle et ne la remplace pas.
+
+## Décision du porteur et diagnostic
+
+22 décembre 2026. Le porteur préfère améliorer la base avant de publier un nouveau modèle : le modèle en place reste. Les exemples et leurs réponses enregistrées ne changent pas.
+
+Analyse exploratoire sur les 25 plis, part des phrases à problème colorées, avant et après ajout du corpus :
+
+| Groupe | Phrases | Avant | Après |
+|---|---|---|---|
+| E2, question accusatrice | 25 | 80 % | **52 %** |
+| E3, réponse à côté | 11 | 49 % | 31 % |
+| Phrases de 21 mots et plus | 75 | 79 % | **66 %** |
+| D1, menace | 81 | 72 % | 77 % |
+| Phrases de 6 mots au plus | 86 | 42 % | 58 % |
+
+**Cause probable.** Le corpus contient 1 170 questions anodines pour 291 à problème : il apprend au modèle qu'une question est anodine. Il ne contient que 124 phrases à problème de plus de 20 mots. Les effectifs de E2 et E3 sont petits.
