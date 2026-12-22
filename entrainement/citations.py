@@ -16,7 +16,7 @@ _VERBES = ("dit|dis|disait|disais|disent|dites|disant|[ée]crit|[ée]cris|[ée]c
 _PAROLE = re.compile(f"(?<![{_L}])(?:{_VERBES}|messages?|mails?|sms|texto|commentaire|courrier|selon)(?![{_L}])", re.I)
 # « je te dis », « je vous l'ai déjà écrit », « mon message » : c'est l'auteur qui parle.
 _AUTEUR = re.compile(
-    f"(?<![{_L}])(?:(?:mon|mes)|(?:je|j') ?(?:(?:te|vous|me|lui|leur|le|la|les|ne|t'|l'|m'|n') ?)*"
+    f"(?<![{_L}])(?:(?:mon|mes)(?: (?:messages?|mails?|sms|texto|commentaire|courrier))?|(?:je|j') ?(?:(?:te|vous|me|lui|leur|le|la|les|ne|t'|l'|m'|n') ?)*"
     "(?:(?:ai|avais|vais) )?(?:(?:d[ée]j[àa]|toujours|juste|bien|encore) )*) ?$", re.I)
 _CITATION = re.compile('"[^"]*"')
 _FIN = re.compile(r"[.!?;]")

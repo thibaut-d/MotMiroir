@@ -184,7 +184,7 @@
   const VERBES = "dit|dis|disait|disais|disent|dites|disant|[ée]crit|[ée]cris|[ée]crivait|[ée]crivez|[ée]crivent|r[ée]pond|r[ée]ponds|r[ée]pondu|r[ée]pondait|r[ée]pondent|r[ée]pondez|r[ée]p[ée]t[ée]|r[ée]p[èe]te|r[ée]p[ée]tait|r[ée]torqu[ée]|lanc[ée]|lance|balanc[ée]|balance|sorti|cri[ée]|crie|criait|hurl[ée]|hurle|affirm[ée]|affirme|pr[ée]tend|pr[ée]tendu|expliqu[ée]|explique|annonc[ée]|annonce|demand[ée]|demande|trait[ée]e?|traite|gliss[ée]|not[ée]|ajout[ée]|conclu|pr[ée]viens|pr[ée]venu|maintiens|jure|promets|assure";
   const RE_PAROLE = new RegExp("(?<![" + L + "])(?:" + VERBES +
     "|messages?|mails?|sms|texto|commentaire|courrier|selon)(?![" + L + "])", "gi");
-  const RE_AUTEUR = new RegExp("(?<![" + L + "])(?:(?:mon|mes)|(?:je|j') ?(?:(?:te|vous|me|lui|leur|le|la|les|ne|t'|l'|m'|n') ?)*" +
+  const RE_AUTEUR = new RegExp("(?<![" + L + "])(?:(?:mon|mes)(?: (?:messages?|mails?|sms|texto|commentaire|courrier))?|(?:je|j') ?(?:(?:te|vous|me|lui|leur|le|la|les|ne|t'|l'|m'|n') ?)*" +
     "(?:(?:ai|avais|vais) )?(?:(?:d[ée]j[àa]|toujours|juste|bien|encore) )*) ?$", "i");
   const AVANT = 40, APRES = 30, MOTS_CITES = 4;
 
