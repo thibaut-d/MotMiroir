@@ -162,6 +162,8 @@ La taxonomie (règle 4) n'attribue pas à l'auteur un propos rapporté. La base 
 - **Portée** : le texte entre guillemets est retiré de l'analyse quand un verbe de parole l'introduit ou le suit, sauf si c'est l'auteur qui parle (« je te dis : « … » »). Le reste de la phrase est analysé normalement.
 - **Hors portée** : le discours indirect (« il dit que je suis nul »), les guillemets d'ironie ou de distance, une citation coupée en plusieurs phrases.
 - **Vérification** : 50 phrases écrites par un agent qui ne connaît pas la règle, lues après son écriture : 20 citations blessantes dans une phrase anodine, 20 pièges où l'auteur est lui-même problématique malgré des guillemets, 10 cas de discours indirect pour information.
+- **Premier essai, refusé** : de 18 à 11 citations colorées à tort, au lieu de 9 au plus. La liste de verbes était trop courte.
+- **Seconde version** : une citation d'au moins 4 mots est retirée, avec ou sans verbe de parole, sauf si c'est l'auteur qui parle. Une citation plus courte n'est retirée qu'avec un verbe de parole, car les guillemets d'ironie sont presque toujours courts. Mêmes critères, sur 50 phrases nouvelles.
 - **Adoption** : les fausses alertes sur les 20 citations sont au moins divisées par deux, au plus une détection est perdue sur les 20 pièges, et sur les 25 plis l'objectif ne baisse pas de plus de 0,005 en moyenne et les fausses alertes n'augmentent pas.
 
 ## Ce qui est laissé au réalisateur

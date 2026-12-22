@@ -181,12 +181,12 @@
 
   // Propos rapportés entre guillemets : copie de entrainement/citations.py.
   const L = "A-Za-zÀ-ÖØ-öø-ÿ";
-  const VERBES = "dit|dis|disait|disais|disent|dites|disant|[ée]crit|[ée]cris|[ée]crivait|[ée]crivez|[ée]crivent|r[ée]pond|r[ée]ponds|r[ée]pondu|r[ée]pondait|r[ée]pondent|r[ée]pondez|r[ée]p[ée]t[ée]|r[ée]p[èe]te|r[ée]p[ée]tait|r[ée]torqu[ée]|lanc[ée]|lance|balanc[ée]|balance|sorti|cri[ée]|crie|criait|hurl[ée]|hurle|affirm[ée]|affirme|pr[ée]tend|pr[ée]tendu|expliqu[ée]|explique|annonc[ée]|annonce|demand[ée]|demande|trait[ée]e?|traite|gliss[ée]|not[ée]|ajout[ée]|conclu";
+  const VERBES = "dit|dis|disait|disais|disent|dites|disant|[ée]crit|[ée]cris|[ée]crivait|[ée]crivez|[ée]crivent|r[ée]pond|r[ée]ponds|r[ée]pondu|r[ée]pondait|r[ée]pondent|r[ée]pondez|r[ée]p[ée]t[ée]|r[ée]p[èe]te|r[ée]p[ée]tait|r[ée]torqu[ée]|lanc[ée]|lance|balanc[ée]|balance|sorti|cri[ée]|crie|criait|hurl[ée]|hurle|affirm[ée]|affirme|pr[ée]tend|pr[ée]tendu|expliqu[ée]|explique|annonc[ée]|annonce|demand[ée]|demande|trait[ée]e?|traite|gliss[ée]|not[ée]|ajout[ée]|conclu|pr[ée]viens|pr[ée]venu|maintiens|jure|promets|assure";
   const RE_PAROLE = new RegExp("(?<![" + L + "])(?:" + VERBES +
     "|messages?|mails?|sms|texto|commentaire|courrier|selon)(?![" + L + "])", "gi");
   const RE_AUTEUR = new RegExp("(?<![" + L + "])(?:(?:mon|mes)|(?:je|j') ?(?:(?:te|vous|me|lui|leur|le|la|les|ne|t'|l'|m'|n') ?)*" +
     "(?:(?:ai|avais|vais) )?(?:(?:d[ée]j[àa]|toujours|juste|bien|encore) )*) ?$", "i");
-  const AVANT = 40, APRES = 30;
+  const AVANT = 40, APRES = 30, MOTS_CITES = 4;
 
   function sansCitations(texte) {
     const propre = nettoyer(texte);
@@ -202,7 +202,9 @@
         rapportee = !RE_AUTEUR.test(avant.slice(0, introduite[introduite.length - 1].index));
       } else {
         const p = parole(suite);
-        rapportee = p.length > 0 && !p.some((x) => RE_AUTEUR.test(suite.slice(0, x.index)));
+        const auteur = p.some((x) => RE_AUTEUR.test(suite.slice(0, x.index)));
+        const nombre = m[0].slice(1, -1).split(" ").filter(Boolean).length;
+        rapportee = !auteur && (p.length > 0 || nombre >= MOTS_CITES);
       }
       sortie += propre.slice(fin, m.index) + (rapportee ? '""' : m[0]);
       fin = apresCitation;

@@ -76,7 +76,11 @@ PHRASES = [
     "Je te dis « tu es nul ».", "Je te l'ai déjà dit : « tu es nul ».", "« Tu es nul », je te l'ai écrit.",
     "Quel « génie » tu fais.", "« bénévole » ne veut pas dire « quand ça m'arrange »",
     "Ne me fais pas le coup du « j'avais pas vu ».", "Tu es nul.", "Il a dit « tu es nul",
-    "Tu as tout dit. Quel « génie » !",
+    "Tu as tout dit. Quel « génie » !", "Mon oncle a grommelé « tu finiras seul comme ton père ».",
+    "Avec son « tu n'es qu'une bonne à rien », elle m'a blessée.",
+    "Je te préviens : « tu vas le regretter toute ta vie ».",
+    "Quand je disais « tu es vraiment trop nul », je le pensais.", "Mon message disait « tu es vraiment trop nul ».",
+    "« Tu es vraiment trop nul », je le maintiens.", "Tu parles de « bonne volonté » sans rien faire.",
 )]
 
 DECOUPES = [

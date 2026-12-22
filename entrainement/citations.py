@@ -11,7 +11,8 @@ _VERBES = ("dit|dis|disait|disais|disent|dites|disant|[ée]crit|[ée]cris|[ée]c
            "r[ée]pond|r[ée]ponds|r[ée]pondu|r[ée]pondait|r[ée]pondent|r[ée]pondez|r[ée]p[ée]t[ée]|r[ée]p[èe]te|"
            "r[ée]p[ée]tait|r[ée]torqu[ée]|lanc[ée]|lance|balanc[ée]|balance|sorti|cri[ée]|crie|criait|hurl[ée]|"
            "hurle|affirm[ée]|affirme|pr[ée]tend|pr[ée]tendu|expliqu[ée]|explique|annonc[ée]|annonce|demand[ée]|"
-           "demande|trait[ée]e?|traite|gliss[ée]|not[ée]|ajout[ée]|conclu")
+           "demande|trait[ée]e?|traite|gliss[ée]|not[ée]|ajout[ée]|conclu|"
+           "pr[ée]viens|pr[ée]venu|maintiens|jure|promets|assure")
 _PAROLE = re.compile(f"(?<![{_L}])(?:{_VERBES}|messages?|mails?|sms|texto|commentaire|courrier|selon)(?![{_L}])", re.I)
 # « je te dis », « je vous l'ai déjà écrit », « mon message » : c'est l'auteur qui parle.
 _AUTEUR = re.compile(
@@ -20,16 +21,13 @@ _AUTEUR = re.compile(
 _CITATION = re.compile('"[^"]*"')
 _FIN = re.compile(r"[.!?;]")
 AVANT, APRES = 40, 30
-
-
-def _parole(morceau):
-    """Le morceau contient-il une parole qui n'est pas celle de l'auteur ?"""
-    trouves = list(_PAROLE.finditer(morceau))
-    return bool(trouves) and not any(_AUTEUR.search(morceau[:m.start()]) for m in trouves)
+MOTS_CITES = 4
 
 
 def sans_citations(texte):
-    """Texte nettoyé où chaque citation introduite ou suivie par un verbe de parole est vidée."""
+    """Texte nettoyé où les propos rapportés sont vidés : toute citation d'au moins
+    MOTS_CITES mots, ou plus courte mais introduite ou suivie par un verbe de parole.
+    Les paroles de l'auteur lui-même sont gardées."""
     propre = nettoyer(texte)
     sortie, fin = "", 0
     for m in _CITATION.finditer(propre):
@@ -40,7 +38,9 @@ def sans_citations(texte):
         if introduite:
             rapportee = not _AUTEUR.search(avant[:introduite[-1].start()])
         else:
-            rapportee = _parole(suite[:APRES])
+            suivie = list(_PAROLE.finditer(suite[:APRES]))
+            auteur = any(_AUTEUR.search(suite[:p.start()]) for p in suivie)
+            rapportee = not auteur and (bool(suivie) or len(m.group()[1:-1].split()) >= MOTS_CITES)
         sortie += propre[fin:m.start()] + ('""' if rapportee else m.group())
         fin = m.end()
     return sortie + propre[fin:]

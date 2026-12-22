@@ -11,12 +11,17 @@ RETIREES = {
     "Il a DIT “tu es nul” puis “dégage”.": 'Il a DIT "" puis "dégage".',
     "J'ai reçu un message : « tu es nul ».": 'J\'ai reçu un message : "".',
     "À chaque fois tu réponds « on verra » et rien ne change.": 'À chaque fois tu réponds "" et rien ne change.',
+    # Au moins quatre mots : verbe de parole inutile.
+    "Mon oncle a grommelé « tu finiras seul comme ton père ».": 'Mon oncle a grommelé "".',
+    "Avec son « tu n'es qu'une bonne à rien », elle m'a blessée.": 'Avec son "", elle m\'a blessée.',
 }
 GARDEES = (
     "Je te dis « tu es nul ».", "Je te l'ai déjà dit : « tu es nul ».", "« Tu es nul », je te l'ai écrit.",
     "Quel « génie » tu fais.", "« bénévole » ne veut pas dire « quand ça m'arrange »",
     "Ne me fais pas le coup du « j'avais pas vu ».", "Tu es nul.", "Il a dit « tu es nul",
-    "Tu as tout dit. Quel « génie » !",
+    "Tu as tout dit. Quel « génie » !", "Je te préviens : « tu vas le regretter toute ta vie ».",
+    "Quand je disais « tu es vraiment trop nul », je le pensais.", "Mon message disait « tu es vraiment trop nul ».",
+    "« Tu es vraiment trop nul », je le maintiens.", "Tu parles de « bonne volonté » sans rien faire.",
 )
 
 

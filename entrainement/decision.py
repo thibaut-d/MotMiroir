@@ -10,7 +10,8 @@ from scipy.stats import t
 GARDE_FOU = -0.01
 PERTE_DE_RAPPEL = -0.10
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
-                ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"))
+                ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
+                ("N+llm+citations", "N+llm+confirmation"))
 CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "rouge_precision", "rouge_rappel",
         "familles_f1_macro")
 

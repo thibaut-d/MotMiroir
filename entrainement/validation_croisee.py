@@ -24,7 +24,7 @@ from entrainement.donnees import exemples, paires_retenues, variantes_llm
 from entrainement.entrainer import ajuster, evaluer
 from outils.augmentation_llm import ECARTES, RARES
 
-VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+confirmation", "N+llm+paires")
+VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+confirmation", "N+llm+citations", "N+llm+paires")
 CRITERES_RARES = frozenset(set(RARES) - ECARTES)
 REGLAGES = {"C": 0.3, "min_df": 2, "seuil_fixe": 0.5}
 
@@ -55,7 +55,7 @@ def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=()):
         if not paires:
             raise ValueError("cette variante demande des paires")
         donnees += [{**p, "split": "entrainement"} for p in paires]
-    if variante in ("N+llm", "N+tout", "N+llm+paires", "N+llm+confirmation"):
+    if variante in ("N+llm", "N+tout", "N+llm+paires", "N+llm+confirmation", "N+llm+citations"):
         donnees += [{**v, "split": "entrainement"} for e in originaux
                     for v in llm.get((e["message"], e["index"]), ())]
     return originaux, donnees, evaluation
@@ -77,8 +77,9 @@ def mesurer(base, positifs, paires, variante, numero):
     traits_de = (pretraitement_v1 if variante == "R0" else pretraitement).traits
     debut = time.perf_counter()
     modele, _ = ajuster(originaux, donnees, evaluation, graine=1, traits_de=traits_de, **REGLAGES)
-    # Les autres variantes sont mesurées avec l'ancienne règle d'affichage.
-    m = evaluer(modele, evaluation, traits_de, confirmation=variante == "N+llm+confirmation")
+    # Règles d'affichage, même modèle : la confirmation, puis les citations en plus.
+    m = evaluer(modele, evaluation, traits_de, confirmation=variante in ("N+llm+confirmation", "N+llm+citations"),
+                citations=variante == "N+llm+citations")
     return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2,
             "rares_f1": rares_f1(m["tetes"], set(modele["tetes"])),
             "fausses_alertes": m["fausses_alertes_sans_probleme"],
