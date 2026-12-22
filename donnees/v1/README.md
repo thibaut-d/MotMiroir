@@ -107,3 +107,7 @@ Le dossier [augmentation](augmentation/) contient des phrases écrites par Claud
 - [positifs](augmentation/positifs/consignes.md) : 861 variantes de phrases à critère rare, dont 696 utilisées. Celles qui portent C4, E2 ou E3 sont écartées, car leurs étiquettes tiennent mal sur une phrase isolée.
 - [pilote](augmentation/pilote/consignes.md), [pilote 2](augmentation/pilote-2/consignes.md) et [essai 3](augmentation/pilote-3/consignes.md) : essais de paires minimales.
 - [paires](augmentation/paires/consignes.md) : 205 paires, dont 139 retenues au tri. Elles n'ont pas réduit les fausses alertes de façon démontrée et ne servent pas au modèle livré.
+
+## Phrases de contrôle pour les citations
+
+Le dossier [citations](citations/consignes.md) contient deux lots de 50 phrases écrites par Claude Sonnet pour vérifier la règle des propos rapportés. Elles ne servent jamais à l'entraînement. Les deux lots ont été lus : une nouvelle version de la règle demanderait des phrases nouvelles.

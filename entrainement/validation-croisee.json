@@ -77,9 +77,9 @@
    },
    "N+llm+citations - N+llm+confirmation": {
     "familles_f1_macro": [
-     0.0002,
-     -0.0004,
-     0.0008
+     -0.0003,
+     -0.0017,
+     0.001
     ],
     "fausses_alertes": [
      0.0,
@@ -87,9 +87,9 @@
      0.0
     ],
     "objectif": [
-     0.0002,
-     -0.0004,
-     0.0008
+     -0.0002,
+     -0.0012,
+     0.0009
     ],
     "rares_f1": [
      0.0,
@@ -97,14 +97,14 @@
      0.0
     ],
     "rouge_f1": [
-     0.0002,
-     -0.0006,
+     0.0,
+     -0.0009,
      0.0009
     ],
     "rouge_precision": [
-     0.0,
-     -0.0001,
-     0.0002
+     -0.0003,
+     -0.0015,
+     0.0009
     ],
     "rouge_rappel": [
      0.0002,
@@ -9775,7 +9775,7 @@
     "rouge_f1": 0.727,
     "rouge_precision": 0.703,
     "rouge_rappel": 0.753,
-    "secondes": 12.2,
+    "secondes": 13.5,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -9955,15 +9955,15 @@
     "traits": 7090
    },
    "1": {
-    "familles_f1_macro": 0.382,
+    "familles_f1_macro": 0.379,
     "fausses_alertes": 0.055,
-    "objectif": 0.533,
+    "objectif": 0.5305,
     "phrases": 2367,
     "rares_f1": 0.3028666666666667,
-    "rouge_f1": 0.684,
-    "rouge_precision": 0.694,
+    "rouge_f1": 0.682,
+    "rouge_precision": 0.69,
     "rouge_rappel": 0.674,
-    "secondes": 11.6,
+    "secondes": 12.7,
     "tetes": {
      "A1": {
       "f1": 0.467,
@@ -9994,7 +9994,7 @@
       "positifs": 10
      },
      "B3": {
-      "f1": 0.409,
+      "f1": 0.4,
       "positifs": 22
      },
      "B4": {
@@ -10155,7 +10155,7 @@
     "rouge_f1": 0.697,
     "rouge_precision": 0.703,
     "rouge_rappel": 0.69,
-    "secondes": 12.0,
+    "secondes": 14.9,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -10347,7 +10347,7 @@
     "rouge_f1": 0.726,
     "rouge_precision": 0.733,
     "rouge_rappel": 0.72,
-    "secondes": 11.8,
+    "secondes": 13.7,
     "tetes": {
      "A1": {
       "f1": 0.571,
@@ -10539,7 +10539,7 @@
     "rouge_f1": 0.769,
     "rouge_precision": 0.745,
     "rouge_rappel": 0.794,
-    "secondes": 12.0,
+    "secondes": 14.7,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -10727,7 +10727,7 @@
     "rouge_f1": 0.671,
     "rouge_precision": 0.627,
     "rouge_rappel": 0.721,
-    "secondes": 12.3,
+    "secondes": 15.4,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -10919,7 +10919,7 @@
     "rouge_f1": 0.712,
     "rouge_precision": 0.669,
     "rouge_rappel": 0.762,
-    "secondes": 11.9,
+    "secondes": 14.9,
     "tetes": {
      "A1": {
       "f1": 0.273,
@@ -11103,7 +11103,7 @@
     "rouge_f1": 0.683,
     "rouge_precision": 0.677,
     "rouge_rappel": 0.69,
-    "secondes": 11.8,
+    "secondes": 15.0,
     "tetes": {
      "A1": {
       "f1": 0.471,
@@ -11287,7 +11287,7 @@
     "rouge_f1": 0.715,
     "rouge_precision": 0.725,
     "rouge_rappel": 0.706,
-    "secondes": 11.7,
+    "secondes": 13.6,
     "tetes": {
      "A1": {
       "f1": 0.452,
@@ -11471,15 +11471,15 @@
     "traits": 7205
    },
    "17": {
-    "familles_f1_macro": 0.433,
+    "familles_f1_macro": 0.428,
     "fausses_alertes": 0.065,
-    "objectif": 0.5945,
+    "objectif": 0.591,
     "phrases": 2418,
     "rares_f1": 0.429,
-    "rouge_f1": 0.756,
-    "rouge_precision": 0.723,
+    "rouge_f1": 0.754,
+    "rouge_precision": 0.718,
     "rouge_rappel": 0.793,
-    "secondes": 11.8,
+    "secondes": 14.1,
     "tetes": {
      "A1": {
       "f1": 0.522,
@@ -11510,7 +11510,7 @@
       "positifs": 3
      },
      "B3": {
-      "f1": 0.55,
+      "f1": 0.537,
       "positifs": 22
      },
      "B4": {
@@ -11522,7 +11522,7 @@
       "positifs": 1
      },
      "C1": {
-      "f1": 0.5,
+      "f1": 0.488,
       "positifs": 18
      },
      "C2": {
@@ -11671,7 +11671,7 @@
     "rouge_f1": 0.703,
     "rouge_precision": 0.677,
     "rouge_rappel": 0.73,
-    "secondes": 11.4,
+    "secondes": 13.8,
     "tetes": {
      "A1": {
       "f1": 0.19,
@@ -11862,7 +11862,7 @@
     "rouge_f1": 0.703,
     "rouge_precision": 0.687,
     "rouge_rappel": 0.719,
-    "secondes": 11.3,
+    "secondes": 13.4,
     "tetes": {
      "A1": {
       "f1": 0.348,
@@ -12054,7 +12054,7 @@
     "rouge_f1": 0.715,
     "rouge_precision": 0.671,
     "rouge_rappel": 0.765,
-    "secondes": 12.1,
+    "secondes": 13.4,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -12238,15 +12238,15 @@
     "traits": 7133
    },
    "20": {
-    "familles_f1_macro": 0.41,
+    "familles_f1_macro": 0.409,
     "fausses_alertes": 0.11,
-    "objectif": 0.5465,
+    "objectif": 0.546,
     "phrases": 2375,
     "rares_f1": 0.3554,
     "rouge_f1": 0.683,
     "rouge_precision": 0.645,
     "rouge_rappel": 0.725,
-    "secondes": 11.4,
+    "secondes": 13.4,
     "tetes": {
      "A1": {
       "f1": 0.4,
@@ -12438,7 +12438,7 @@
     "rouge_f1": 0.725,
     "rouge_precision": 0.705,
     "rouge_rappel": 0.747,
-    "secondes": 11.2,
+    "secondes": 13.2,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -12626,7 +12626,7 @@
     "rouge_f1": 0.715,
     "rouge_precision": 0.7,
     "rouge_rappel": 0.731,
-    "secondes": 11.2,
+    "secondes": 13.2,
     "tetes": {
      "A1": {
       "f1": 0.2,
@@ -12806,15 +12806,15 @@
     "traits": 7068
    },
    "23": {
-    "familles_f1_macro": 0.414,
+    "familles_f1_macro": 0.41,
     "fausses_alertes": 0.019,
-    "objectif": 0.5445,
+    "objectif": 0.5425,
     "phrases": 2408,
     "rares_f1": 0.27441666666666664,
     "rouge_f1": 0.675,
     "rouge_precision": 0.669,
     "rouge_rappel": 0.681,
-    "secondes": 11.1,
+    "secondes": 12.7,
     "tetes": {
      "A1": {
       "f1": 0.5,
@@ -12998,7 +12998,7 @@
     "rouge_f1": 0.782,
     "rouge_precision": 0.798,
     "rouge_rappel": 0.768,
-    "secondes": 5.9,
+    "secondes": 6.9,
     "tetes": {
      "A1": {
       "f1": 0.312,
@@ -13190,7 +13190,7 @@
     "rouge_f1": 0.746,
     "rouge_precision": 0.739,
     "rouge_rappel": 0.753,
-    "secondes": 12.1,
+    "secondes": 12.7,
     "tetes": {
      "A1": {
       "f1": 0.364,
@@ -13382,7 +13382,7 @@
     "rouge_f1": 0.751,
     "rouge_precision": 0.761,
     "rouge_rappel": 0.741,
-    "secondes": 11.8,
+    "secondes": 13.0,
     "tetes": {
      "A1": {
       "f1": 0.381,
@@ -13574,7 +13574,7 @@
     "rouge_f1": 0.72,
     "rouge_precision": 0.678,
     "rouge_rappel": 0.767,
-    "secondes": 11.9,
+    "secondes": 12.7,
     "tetes": {
      "A1": {
       "f1": 0.273,
@@ -13766,7 +13766,7 @@
     "rouge_f1": 0.736,
     "rouge_precision": 0.766,
     "rouge_rappel": 0.708,
-    "secondes": 11.7,
+    "secondes": 13.0,
     "tetes": {
      "A1": {
       "f1": 0.483,
@@ -13958,7 +13958,7 @@
     "rouge_f1": 0.756,
     "rouge_precision": 0.733,
     "rouge_rappel": 0.781,
-    "secondes": 11.9,
+    "secondes": 13.2,
     "tetes": {
      "A1": {
       "f1": 0.211,
@@ -14146,7 +14146,7 @@
     "rouge_f1": 0.706,
     "rouge_precision": 0.742,
     "rouge_rappel": 0.674,
-    "secondes": 11.8,
+    "secondes": 14.1,
     "tetes": {
      "A1": {
       "f1": 0.333,
@@ -14334,7 +14334,7 @@
     "rouge_f1": 0.694,
     "rouge_precision": 0.67,
     "rouge_rappel": 0.719,
-    "secondes": 12.0,
+    "secondes": 14.0,
     "tetes": {
      "A1": {
       "f1": 0.64,

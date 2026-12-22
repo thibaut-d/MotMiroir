@@ -33,6 +33,7 @@
   - Chaque tête a été entraînée sur au moins 5 phrases positives, avec des poids équilibrés entre classes.
   - Le seuil de chaque tête vaut 0,5. Son réglage est renvoyé au prochain chantier.
 - **Confirmation** : un critère ou une famille de A à F ou H n'est affiché que si la tête rouge atteint son seuil. La famille G, qui a sa propre teinte, et les atouts n'en dépendent pas.
+- **Citations** ([citations.py](citations.py)) : un propos rapporté entre guillemets est retiré avant l'analyse. C'est le cas d'une citation d'au moins 4 mots, ou plus courte avec un verbe de parole, sauf si c'est l'auteur qui parle.
 - **Score** : les critères retenus prennent leur gravité médiane observée à l'entraînement, puis la [formule du score](../docs/score.md) s'applique. Une phrase que la tête rouge signale sans critère précis reçoit le plancher : rouge clair.
 - **H1 (intensité graphique)** : une règle typographique (capitales, ponctuation répétée, « ?! », lettres étirées) ajoute H1 à une phrase que la tête rouge signale déjà. La taxonomie le définit par la graphie. Les signes seuls ne suffisent pas : la taxonomie exclut l'enthousiasme (« Super, merci !! »), les noms et les sigles en capitales. Une phrase sans lettre ni chiffre reçoit toujours un score de 0.
 - **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Le fichier pèse 2,9 Mo, soit 847 Ko une fois compressé, et 851 Ko avec les lexiques.
@@ -95,9 +96,25 @@ L'objectif est la moyenne du F1 rouge et du F1 macro des familles. Les critères
 
 **La règle est adoptée.** Le modèle laisse passer environ 7 phrases problématiques de plus sur 100. Limite : l'idée vient d'une analyse de 5 des 25 plis, donc la confirmation n'est pas entièrement indépendante.
 
+## Ignorer les propos rapportés
+
+22 décembre 2026. La taxonomie n'attribue pas à l'auteur les propos qu'il rapporte. La base n'en contient presque pas (3 phrases marquées sur 2 247 hors test), donc le modèle ne peut pas l'apprendre : c'est une règle écrite à la main. Elle a été vérifiée sur des [phrases de contrôle](../donnees/v1/citations/consignes.md) écrites par un agent qui ne la connaissait pas, avec des critères fixés d'avance.
+
+| | Citations blessantes colorées à tort (20) | Pièges encore détectés (20, l'auteur est blessant) | Décision |
+|---|---|---|---|
+| Première règle, lot 1 | 18 → 11 | 20 → 20 | refusée (9 au plus) |
+| **Seconde règle, lot 2** (phrases nouvelles) | 18 → **9** | 18 → 18 | adoptée, tout juste |
+
+Sur les 25 plis, rien ne bouge : objectif −0,0002, fausses alertes inchangées.
+
+- **La règle retire bien 18 citations sur 20.** Dans 7 des 9 cas qui restent, c'est le reste de la phrase qui est coloré, par exemple « j'ai peur sans savoir quoi faire ». C'est une fausse alerte ordinaire du modèle.
+- **Le discours indirect n'est pas traité** : « il dit que je suis nul » reste coloré dans 12 cas sur 20 (les deux lots).
+- **Une citation coupée en plusieurs phrases** n'est pas reconnue non plus.
+- Les lots sont petits et écrits par un LLM : 9 sur 20 est une indication, pas une mesure précise.
+
 ## Résultats sur le test gelé
 
-Mesuré une seule fois, le 21 décembre, après avoir figé le modèle : 60 messages, 239 phrases. **Ces chiffres datent d'avant la confirmation par la tête rouge.** Le test n'a pas été relu depuis, pour garder sa valeur : ils décrivent le même modèle avec l'ancienne règle d'affichage.
+Mesuré une seule fois, le 21 décembre, après avoir figé le modèle : 60 messages, 239 phrases. **Ces chiffres datent d'avant la confirmation par la tête rouge et la règle des citations.** Le test n'a pas été relu depuis, pour garder sa valeur : ils décrivent le même modèle avec l'ancien affichage.
 
 | Mesure | Version 1 | Version 2 |
 |---|---|---|
@@ -126,10 +143,10 @@ La plupart des critères rares n'ont qu'un ou deux exemples dans le test : leurs
 | C'est évident que tu fais ça pour me vexer. | intervenir | clair : familles B et C ✓ |
 | Je ne veux plus que tu viennes sans prévenir. | se taire (limite ferme) | rien ✓ |
 | Je suis toujours disponible après 17 h. | se taire | rien ✓ |
-| Il m'a écrit « tu ignores toujours mes messages ». | se taire (propos rapporté) | clair : B3 ✗ |
+| Il m'a écrit « tu ignores toujours mes messages ». | se taire (propos rapporté) | rien ✓ (B3 sans la règle des citations) |
 | Pourrais-tu me répondre avant vendredi ? | se taire | rien ✓ (D3 sans la confirmation) |
 
-Avec la confirmation par la tête rouge, 5 cas fictifs sur 6 sont justes.
+Avec la confirmation par la tête rouge et la règle des citations, les 6 cas fictifs sont justes. Ils ont servi à orienter ces règles : ce n'est pas une mesure.
 
 Le modèle réagit toujours à des mots sans en voir le contexte. C'est la limite attendue d'un sac de mots.
 
@@ -161,12 +178,11 @@ La validation croisée reprend les plis déjà mesurés : supprimer son fichier 
 
 ## Ce qui manque
 
-- **Des phrases neutres ordinaires et variées** : beaucoup de fausses alertes portent sur des phrases banales, sans mot piégeux. Il manque aussi des propos rapportés.
+- **Des phrases neutres ordinaires et variées** : beaucoup de fausses alertes portent sur des phrases banales, sans mot piégeux. Il manque aussi du discours indirect (« il dit que je suis nul »).
 - **Des émojis.** La base n'en contient que 14 hors test. Les classes colère, tristesse, rire et affection n'ont donc aucun poids : 😡 ne change rien à l'analyse.
 - **De vrais messages**, ou des relectures humaines.
 
 ## Prochaines étapes
 
-1. **Propos rapportés** : un trait ou une règle « citation », puisque la taxonomie dit de ne pas les attribuer à l'auteur.
-2. **Régler l'apprentissage** par la même validation croisée : seuils, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
-3. **Préparer la démo locale** : Web Worker, conseils, navigation au clavier, mesures sur téléphone.
+1. **Régler l'apprentissage** par la même validation croisée : seuils, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
+2. **Préparer la démo locale** : Web Worker, conseils, navigation au clavier, mesures sur téléphone.

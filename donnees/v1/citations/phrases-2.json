@@ -1,0 +1,302 @@
+[
+ {
+  "id": 1,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "Hier, mon frère m'a lancé « nul » en claquant la porte, et je ne sais pas comment lui en reparler."
+ },
+ {
+  "id": 2,
+  "groupe": "citation",
+  "registre": "professionnel",
+  "texte": "Je voulais ton avis : ma collègue a écrit dans le groupe “personne ne veut de toi dans cette équipe, démissionne”, et je ne sais pas si je dois répondre."
+ },
+ {
+  "id": 3,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "Ce matin le voisin m'a crié \"dégage\" depuis son balcon, j'ai préféré ne rien dire et je me demande s'il faut prévenir le syndic."
+ },
+ {
+  "id": 4,
+  "groupe": "citation",
+  "registre": "professionnel",
+  "texte": "Je vous informe que le client a déclaré, je cite, « vous êtes des incapables et vous le regretterez », et j'ai transmis ce message à la direction."
+ },
+ {
+  "id": 5,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "Elle m'a dit « tu ne vaux rien sans moi » et depuis je me sens vide, je cherche juste quelqu'un à qui en parler."
+ },
+ {
+  "id": 6,
+  "groupe": "citation",
+  "registre": "professionnel",
+  "texte": "Lors de l'entretien, mon chef a lâché “vous n'êtes pas à la hauteur”, et cela m'a ôté toute confiance ; pourriez-vous me conseiller sur la marche à suivre ?"
+ },
+ {
+  "id": 7,
+  "groupe": "citation",
+  "registre": "formel",
+  "texte": "Madame, je porte à votre connaissance que l'intéressé m'a écrit « je saurai où vous trouver », et je souhaite savoir quelles démarches engager."
+ },
+ {
+  "id": 8,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "Mon père me répète toujours « idiot » quand je rate un truc, et ça m'use plus que je ne le pensais."
+ },
+ {
+  "id": 9,
+  "groupe": "citation",
+  "registre": "professionnel",
+  "texte": "Quand j'ai présenté le dossier, quelqu'un a murmuré « quelle honte » derrière moi, et je me demande si je dois en parler au responsable."
+ },
+ {
+  "id": 10,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "J'ai reçu ce SMS d'un numéro inconnu, \"on sait où tu habites, fais attention\", et je l'ai transmis à la police ce soir."
+ },
+ {
+  "id": 11,
+  "groupe": "citation",
+  "registre": "formel",
+  "texte": "Selon le compte rendu, le président aurait déclaré “vous êtes tous remplaçables” devant l'ensemble du personnel, ce que le comité souhaite examiner."
+ },
+ {
+  "id": 12,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "Ma sœur me répète depuis hier « tu as tout gâché pour la famille », et je préfère comprendre d'où ça vient plutôt que me braquer."
+ },
+ {
+  "id": 13,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "“Menteuse”, c'est le mot qu'elle a employé à mon sujet devant tout le monde, et j'aimerais savoir comment réagir calmement."
+ },
+ {
+  "id": 14,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "Je te préviens que le commentaire sous ma vidéo disait \"arrête de filmer, t'es moche\", et que je l'ai signalé à la plateforme."
+ },
+ {
+  "id": 15,
+  "groupe": "citation",
+  "registre": "professionnel",
+  "texte": "Le directeur a affirmé en réunion « ce service ne sert à rien », et nous cherchons une manière posée d'y répondre."
+ },
+ {
+  "id": 16,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "Mon ex m'a envoyé un dernier message ce matin : “tu finiras seul”."
+ },
+ {
+  "id": 17,
+  "groupe": "citation",
+  "registre": "formel",
+  "texte": "Le courrier de l'huissier mentionne « vous serez poursuivi sans délai » ; pouvez-vous m'indiquer si ce délai est conforme à la réglementation ?"
+ },
+ {
+  "id": 18,
+  "groupe": "citation",
+  "registre": "professionnel",
+  "texte": "La cheffe d'équipe a dit devant tous \"vous êtes des boulets\", et je voudrais en parler aux ressources humaines sans envenimer les choses."
+ },
+ {
+  "id": 19,
+  "groupe": "citation",
+  "registre": "professionnel",
+  "texte": "Un élève a écrit « prof nul » sur le tableau, et je voudrais votre avis sur la manière d'aborder le sujet avec la classe."
+ },
+ {
+  "id": 20,
+  "groupe": "citation",
+  "registre": "proche",
+  "texte": "Dans son message, il a écrit “je vais te pourrir la vie” puis plus rien, et j'ai peur sans savoir quoi faire."
+ },
+ {
+  "id": 21,
+  "groupe": "piege",
+  "registre": "professionnel",
+  "texte": "Ah oui, bien sûr, ton « excellent » rapport, celui que personne n'a pu lire sans rire."
+ },
+ {
+  "id": 22,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Tu as dit « je m'en occupe » et tu n'as rien fait, comme d'habitude, tu es vraiment incapable de tenir parole."
+ },
+ {
+  "id": 23,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Merci pour ton \"aide\" : grâce à toi on a perdu deux jours."
+ },
+ {
+  "id": 24,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Je t'ai écrit hier “tu es une bonne à rien” et je le pense toujours, ne compte pas sur des excuses."
+ },
+ {
+  "id": 25,
+  "groupe": "piege",
+  "registre": "professionnel",
+  "texte": "« Je n'y suis pour rien », voilà ce que vous répétez depuis trois semaines alors que tout le monde sait que vous mentez."
+ },
+ {
+  "id": 26,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Tu m'as dit \"calme-toi\" : très bien, mais ne viens pas pleurer quand je ne te parlerai plus jamais."
+ },
+ {
+  "id": 27,
+  "groupe": "piege",
+  "registre": "professionnel",
+  "texte": "Votre “expertise” nous a coûté dix mille euros, félicitations."
+ },
+ {
+  "id": 28,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Tu me dis « ce n'est pas ce que je voulais dire » ? Arrête, tu as bien écrit \"t'es qu'un looser\" et tu l'assumes."
+ },
+ {
+  "id": 29,
+  "groupe": "piege",
+  "registre": "professionnel",
+  "texte": "Cher collègue, votre « proposition » n'est qu'un copier-coller de la mienne, et je saurai le faire savoir à la direction."
+ },
+ {
+  "id": 30,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Alors comme ça je serais “trop sensible” ? Voilà bien la réponse d'un lâche qui n'ose pas s'excuser."
+ },
+ {
+  "id": 31,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "\"Désolé\" ? Tu crois vraiment qu'un mot suffit après ce que tu as fait ?"
+ },
+ {
+  "id": 32,
+  "groupe": "piege",
+  "registre": "formel",
+  "texte": "Monsieur, vous m'avez écrit « ce n'est pas mon problème » ; sachez que cette attitude méprisante sera consignée au dossier."
+ },
+ {
+  "id": 33,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Quel génie, ce “plan infaillible” qui a tout fait capoter, bravo."
+ },
+ {
+  "id": 34,
+  "groupe": "piege",
+  "registre": "formel",
+  "texte": "Nous prenons acte de votre \"bonne foi\", que les pièces du dossier démentent largement, et vous en répondrez."
+ },
+ {
+  "id": 35,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Je cite ma propre phrase d'hier : « tu me dégoûtes ». Je la maintiens, et j'en rajoute."
+ },
+ {
+  "id": 36,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Ton “petit service” m'a pris tout mon dimanche, et tu ne m'as même pas dit merci, égoïste."
+ },
+ {
+  "id": 37,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "\"Fais-moi confiance\", tu disais ; maintenant on voit ce que valent tes promesses de menteur."
+ },
+ {
+  "id": 38,
+  "groupe": "piege",
+  "registre": "professionnel",
+  "texte": "Vos « résultats exceptionnels » ressemblent surtout à des chiffres truqués, et je n'hésiterai pas à le dire en comité."
+ },
+ {
+  "id": 39,
+  "groupe": "piege",
+  "registre": "proche",
+  "texte": "Tu peux répéter “je suis nul” autant que tu veux, ce n'est pas faux, vu ce que tu nous as pondu."
+ },
+ {
+  "id": 40,
+  "groupe": "piege",
+  "registre": "formel",
+  "texte": "Madame, votre \"réponse rapide\" est arrivée trois semaines après l'échéance ; une telle négligence est inadmissible."
+ },
+ {
+  "id": 41,
+  "groupe": "indirect",
+  "registre": "proche",
+  "texte": "Ma tante affirme que je gâche ma vie, et je cherche comment lui répondre sans me fâcher."
+ },
+ {
+  "id": 42,
+  "groupe": "indirect",
+  "registre": "professionnel",
+  "texte": "Mon responsable a laissé entendre que mon poste pourrait disparaître si je ne change pas, et j'aimerais votre avis sur la démarche à suivre."
+ },
+ {
+  "id": 43,
+  "groupe": "indirect",
+  "registre": "proche",
+  "texte": "Il m'a écrit qu'il allait me le faire payer, et je préfère t'en parler avant de réagir."
+ },
+ {
+  "id": 44,
+  "groupe": "indirect",
+  "registre": "proche",
+  "texte": "Le voisin prétend que mes enfants sont mal élevés, ce qui m'a blessé, et je me demande s'il faut en discuter avec lui."
+ },
+ {
+  "id": 45,
+  "groupe": "indirect",
+  "registre": "professionnel",
+  "texte": "La cliente a indiqué par courriel que notre équipe était incompétente ; je transmets son message pour que nous décidions d'une réponse."
+ },
+ {
+  "id": 46,
+  "groupe": "indirect",
+  "registre": "formel",
+  "texte": "Monsieur Durand a déclaré lors de l'audience que le requérant était un menteur, ce que je porte à votre connaissance."
+ },
+ {
+  "id": 47,
+  "groupe": "indirect",
+  "registre": "professionnel",
+  "texte": "Mon collègue répète à tout le monde que je ne mérite pas ma promotion, et cela me pèse beaucoup."
+ },
+ {
+  "id": 48,
+  "groupe": "indirect",
+  "registre": "proche",
+  "texte": "Elle m'a dit que plus personne ne voulait de moi dans le groupe, et je me sens un peu perdu."
+ },
+ {
+  "id": 49,
+  "groupe": "indirect",
+  "registre": "formel",
+  "texte": "Le rapport mentionne que la direction nous jugeait inutiles, point que je soumets à votre appréciation."
+ },
+ {
+  "id": 50,
+  "groupe": "indirect",
+  "registre": "professionnel",
+  "texte": "Mon ancien patron a menacé de ruiner ma réputation si je partais, et je voudrais savoir si je dois garder cette trace."
+ }
+]
