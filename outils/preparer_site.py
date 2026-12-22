@@ -2,6 +2,7 @@
 
 Usage : python -m outils.preparer_site
 """
+import gzip
 import json
 import re
 import shutil
@@ -64,6 +65,9 @@ def preparer(app=APP, dist=RACINE / "dist"):
         raise SystemExit("La démo n'est pas prête :\n- " + "\n- ".join(problemes))
     shutil.rmtree(dist, ignore_errors=True)
     shutil.copytree(app, dist, ignore=shutil.ignore_patterns(*ECARTES))
+    # Compressés d'avance au niveau maximal : Caddy, à la volée, donne un modèle plus lourd de 8 %.
+    for f in [f for f in dist.iterdir() if f.suffix in {".html", ".js", ".css"}]:
+        f.with_name(f.name + ".gz").write_bytes(gzip.compress(f.read_bytes(), 9, mtime=0))
     return dist
 
 

@@ -1,4 +1,5 @@
 import copy
+import gzip
 import json
 import re
 import shutil
@@ -62,6 +63,10 @@ class Verifications(unittest.TestCase):
             preparer(app, dist)
             noms = {f.name for f in dist.iterdir()}
             self.assertLessEqual({"index.html", "contact.html", "modele-donnees.js", "second-avis.js"}, noms)
+            for f in ("modele-donnees.js", "index.html"):
+                self.assertEqual(gzip.decompress((dist / f"{f}.gz").read_bytes()), (dist / f).read_bytes())
+            poids = sum((dist / f"{f}.gz").stat().st_size for f in ("modele-donnees.js", "lexiques.js"))
+            self.assertEqual(round(poids / 1024), 851)  # le chiffre donné sur la page
             self.assertFalse({"parite.html", "parite-attendu.js"} & noms)
 
 
@@ -81,6 +86,7 @@ class Installation(unittest.TestCase):
         self.assertIn(CSP, c)
         self.assertEqual(len(re.findall(r"header_up X-MotMiroir-IP \{http\.request\.remote\.host\}", c)),
                          c.count("reverse_proxy"))
+        self.assertIn("precompressed gzip", c)
         self.assertIn("max_size 16384", c)
         self.assertIn("max_size 49152", c)
 

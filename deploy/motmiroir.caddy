@@ -31,6 +31,8 @@ motmiroir.seedwy.com {
 	handle {
 		root * /srv/motmiroir/site/current
 		header Cache-Control "no-cache"
-		file_server
+		file_server {
+			precompressed gzip
+		}
 	}
 }
