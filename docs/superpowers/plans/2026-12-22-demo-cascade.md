@@ -173,9 +173,9 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
   - `creer_serveur(port, compteur, fournisseurs, envoyer, origine) -> ThreadingHTTPServer` ; `python -m serveur.service`
 - Variables : `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `MOTMIROIR_SECRET`, `MOTMIROIR_ORIGINE`, `MOTMIROIR_BASE`, `MOTMIROIR_BUDGET_SONNET`, `MOTMIROIR_BUDGET_SOL`, `MOTMIROIR_QUOTA`, `MOTMIROIR_SIMULE`, `CONTACT_FROM`, `CONTACT_TO`, `CONTACT_TO_VISIBLE`, `CONTACT_SOCKET`.
 
-- [ ] **Step 1: Tests en échec**, sur un vrai serveur local avec fournisseurs simulés : chaque code de retour ci-dessus ; adresse lue seulement dans `X-MotMiroir-IP`, et 400 si elle manque ; 10 demandes d'avis par adresse en 10 minutes au plus ; 8 appels au LLM simultanés au plus ; le texte « phrase-temoin-7431 » absent de stdout, stderr et de la base, y compris après une exception. Contact : sujet « MotMiroir · Contact général » par défaut ; champ leurre ; quatrième envoi refusé ; retour à la ligne dans le sujet → 400 ; sujet de 120 et message de 4 000 caractères au plus ; `Reply-To` ; panne du relais → 503.
-- [ ] **Step 2:** Lancer → échec. **Step 3:** Écrire, en partant de `C:\code\cours\deploy\contact\service.py` (mêmes limites, même socket, `log_message` muet). `purger()` au démarrage puis toutes les heures. Démarrage refusé si une clé manque hors mode simulé.
-- [ ] **Step 4:** Relancer → OK. **Step 5:** Commit « Servir les avis et le formulaire de contact ».
+- [x] **Step 1: Tests en échec**, sur un vrai serveur local avec fournisseurs simulés : chaque code de retour ci-dessus ; adresse lue seulement dans `X-MotMiroir-IP`, et 400 si elle manque ; 10 demandes d'avis par adresse en 10 minutes au plus ; 8 appels au LLM simultanés au plus ; le texte « phrase-temoin-7431 » absent de stdout, stderr et de la base, y compris après une exception. Contact : sujet « MotMiroir · Contact général » par défaut ; champ leurre ; quatrième envoi refusé ; retour à la ligne dans le sujet → 400 ; sujet de 120 et message de 4 000 caractères au plus ; `Reply-To` ; panne du relais → 503.
+- [x] **Step 2:** Lancer → échec. **Step 3:** Écrire, en partant de `C:\code\cours\deploy\contact\service.py` (mêmes limites, même socket, `log_message` muet). `purger()` au démarrage puis toutes les heures. Démarrage refusé si une clé manque hors mode simulé.
+- [x] **Step 4:** Relancer → OK. **Step 5:** Commit « Servir les avis et le formulaire de contact ».
 
 ### Task 6: Zone de saisie colorée
 

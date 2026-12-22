@@ -1,0 +1,242 @@
+"""Service de la démo, derrière Caddy : avis du LLM, état du quota et formulaire de contact.
+
+Aucun texte de visiteur ni aucune adresse IP n'est journalisé. L'adresse vient de l'en-tête
+X-MotMiroir-IP, que Caddy pose lui-même ; le service ne publie aucun port.
+"""
+import json
+import os
+import smtplib
+import sys
+from collections import defaultdict, deque
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from ipaddress import ip_address
+from threading import BoundedSemaphore, Lock, Thread
+from time import monotonic, sleep
+
+from serveur.compteur import Compteur
+from serveur.consigne import DemandeInvalide, lire_demande
+from serveur.contact import MessageInvalide, lire_message, ouvrir_envoi, page
+from serveur.fournisseurs import DEMANDE_MAX, Indisponible, Simule, clients, donner_avis
+
+ENTETE_IP = "X-MotMiroir-IP"
+FENETRE = 600  # secondes
+SIMULTANES = 8
+EVENEMENTS_PAGE = {"exemple", "avis_enregistre", "prompt_copie"}
+
+
+class Limite:
+    """Nombre de demandes par adresse et au total, sur dix minutes, en mémoire."""
+
+    def __init__(self, par_adresse, globale):
+        self.max_adresse, self.max_globale = par_adresse, globale
+        self.par_adresse, self.globale, self.verrou = defaultdict(deque), deque(), Lock()
+
+    def accepte(self, adresse):
+        with self.verrou:
+            maintenant = monotonic()
+            for file in (*self.par_adresse.values(), self.globale):
+                while file and file[0] <= maintenant - FENETRE:
+                    file.popleft()
+            self.par_adresse = defaultdict(deque, ((a, f) for a, f in self.par_adresse.items() if f))
+            if len(self.globale) >= self.max_globale or len(self.par_adresse.get(adresse, ())) >= self.max_adresse:
+                return False
+            self.globale.append(maintenant)
+            self.par_adresse[adresse].append(maintenant)
+            return True
+
+
+class Refus(Exception):
+    def __init__(self, code, raison):
+        super().__init__(raison)
+        self.code, self.raison = code, raison
+
+
+class Requete(BaseHTTPRequestHandler):
+    timeout = 8
+    server_version, sys_version = "MotMiroir", ""
+
+    def log_message(self, *_):
+        pass
+
+    def repondre(self, code, corps=b"", genre="application/json"):
+        if not isinstance(corps, bytes):
+            corps = json.dumps(corps, ensure_ascii=False).encode()
+        self.send_response(code)
+        if code != 204:
+            self.send_header("Content-Type", f"{genre}; charset=utf-8")
+            self.send_header("Content-Length", str(len(corps)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(corps)
+
+    def adresse(self):
+        try:
+            return str(ip_address(self.headers.get(ENTETE_IP, "")))
+        except ValueError:
+            raise Refus(400, "adresse") from None
+
+    def lire(self, genre, taille_max):
+        if self.headers.get("Origin") != self.server.origine:
+            raise Refus(403, "origine")
+        if self.headers.get_content_type() != genre:
+            raise Refus(415, "format")
+        try:
+            longueur = int(self.headers.get("Content-Length", "0"))
+        except ValueError:
+            raise Refus(400, "longueur") from None
+        if longueur > taille_max:
+            raise Refus(413, "longueur")
+        if longueur <= 0:
+            raise Refus(400, "longueur")
+        return self.rfile.read(longueur)
+
+    def do_GET(self):
+        s = self.server
+        try:
+            if self.path != "/api/etat":
+                raise Refus(404, "route")
+            etat = s.compteur.etat(self.adresse(), {f.nom: f.cout_max(DEMANDE_MAX) for f in s.fournisseurs})
+            self.repondre(200, {**etat, "simule": any(f.source == "simule" for f in s.fournisseurs)})
+        except Refus as e:
+            self.repondre(e.code, {"raison": e.raison})
+
+    def do_POST(self):
+        if self.path == "/contact/envoyer":
+            return self.contact()
+        try:
+            if self.path == "/api/avis":
+                self.avis()
+            elif self.path == "/api/compte":
+                self.compte()
+            else:
+                raise Refus(404, "route")
+        except Refus as e:
+            self.close_connection = True
+            self.repondre(e.code, {"raison": e.raison})
+
+    def avis(self):
+        s, ip = self.server, self.adresse()
+        corps = self.lire("application/json", 16_384)
+        try:
+            demande = lire_demande(corps)
+        except DemandeInvalide:
+            raise Refus(400, "demande") from None
+        if not s.limite_avis.accepte(ip):
+            raise Refus(429, "cadence")
+        if not s.places.acquire(timeout=15):
+            raise Refus(503, "panne")
+        try:
+            resultat = donner_avis(demande, ip, s.compteur, s.fournisseurs)
+        except Indisponible as e:
+            raise Refus(429 if e.raison == "quota" else 503, e.raison) from None
+        finally:
+            s.places.release()
+        self.repondre(200, resultat)
+
+    def compte(self):
+        ip = self.adresse()
+        corps = self.lire("application/json", 200)
+        try:
+            evenement = json.loads(corps)["evenement"]
+            connu = evenement in EVENEMENTS_PAGE
+        except (ValueError, TypeError, KeyError, RecursionError):
+            connu = False
+        if not connu:
+            raise Refus(400, "evenement")
+        if self.server.limite_compte.accepte(ip):
+            self.server.compteur.compter(evenement)
+        self.repondre(204)
+
+    def contact(self):
+        s = self.server
+
+        def dire(code, titre, texte):
+            self.repondre(code, page(titre, texte), "text/html")
+        try:
+            ip = self.adresse()
+            corps = self.lire("application/x-www-form-urlencoded", 49_152)
+            if not s.limite_contact.accepte(ip):
+                raise Refus(429, "cadence")
+            mail = lire_message(corps, s.expediteur, s.destinataire)
+        except Refus as e:
+            self.close_connection = True
+            titre, texte = {
+                413: ("Message trop long", "Le message doit rester sous 4 000 caractères."),
+                429: ("Trop de tentatives", "Réessayez dans quelques minutes."),
+            }.get(e.code, ("Envoi refusé", "Réessayez depuis le formulaire."))
+            return dire(e.code, titre, texte)
+        except MessageInvalide:
+            return dire(400, "Champs à vérifier", "Vérifiez le sujet, le message et l'adresse de réponse.")
+        try:
+            s.envoyer(mail)
+        except (OSError, smtplib.SMTPException):
+            return dire(503, "Le message n'a pas été envoyé", "Revenez au formulaire et réessayez plus tard.")
+        dire(200, "Merci pour votre message", "Votre message a été transmis.")
+
+
+class Serveur(ThreadingHTTPServer):
+    daemon_threads = True
+
+    def handle_error(self, request, client_address):
+        # Le message d'une erreur peut contenir le texte d'un visiteur : on n'en garde que le type.
+        print(f"requête interrompue : {type(sys.exc_info()[1]).__name__}", file=sys.stderr, flush=True)
+
+
+def creer_serveur(port, compteur, fournisseurs, envoyer, origine, expediteur, destinataire, hote="0.0.0.0",
+                  requete=Requete):
+    s = Serveur((hote, port), requete)
+    s.compteur, s.fournisseurs, s.envoyer, s.origine = compteur, fournisseurs, envoyer, origine
+    s.expediteur, s.destinataire = expediteur, destinataire
+    s.limite_avis, s.limite_compte, s.limite_contact = Limite(10, 300), Limite(60, 3000), Limite(3, 30)
+    s.places = BoundedSemaphore(SIMULTANES)
+    return s
+
+
+def lire_reglages(env):
+    simule = env.get("MOTMIROIR_SIMULE") == "1"
+    if not simule:
+        for nom in ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "MOTMIROIR_SECRET", "MOTMIROIR_ORIGINE", "MOTMIROIR_BASE",
+                    "CONTACT_FROM", "CONTACT_TO", "CONTACT_SOCKET"):
+            if not env.get(nom):
+                raise SystemExit(f"Variable manquante : {nom}")
+    micro = lambda nom: round(float(env.get(nom) or 5) * 1_000_000)
+    return {
+        "simule": simule,
+        "budgets": {"sonnet": micro("MOTMIROIR_BUDGET_SONNET"), "sol": micro("MOTMIROIR_BUDGET_SOL")},
+        "quota": int(env.get("MOTMIROIR_QUOTA") or 3),
+        "secret": (env.get("MOTMIROIR_SECRET") or "simule").encode(),
+        "origine": env.get("MOTMIROIR_ORIGINE") or "http://localhost:8766",
+        "base": env.get("MOTMIROIR_BASE") or "motmiroir.sqlite",
+        "expediteur": env.get("CONTACT_FROM") or "de@example.test",
+        "destinataire": env.get("CONTACT_TO_VISIBLE") or env.get("CONTACT_TO") or "a@example.test",
+        "destinataire_reel": env.get("CONTACT_TO"),
+        "socket": env.get("CONTACT_SOCKET"),
+    }
+
+
+def purger_sans_fin(compteur):
+    while True:
+        sleep(3600)
+        try:
+            compteur.purger()
+        except Exception as e:
+            print(f"purge : {type(e).__name__}", file=sys.stderr, flush=True)
+
+
+def main():
+    r = lire_reglages(os.environ)
+    budgets = {**r["budgets"], "simule": 0}
+    compteur = Compteur(r["base"], r["secret"], budgets, r["quota"])
+    compteur.purger()
+    Thread(target=purger_sans_fin, args=(compteur,), daemon=True).start()
+    if r["simule"]:
+        fournisseurs, envoyer = [Simule()], lambda mail: None
+    else:
+        fournisseurs = clients()
+        envoyer = ouvrir_envoi(r["socket"], r["destinataire_reel"], r["expediteur"].rpartition("@")[2])
+    creer_serveur(8080, compteur, fournisseurs, envoyer, r["origine"], r["expediteur"],
+                  r["destinataire"]).serve_forever()
+
+
+if __name__ == "__main__":
+    main()

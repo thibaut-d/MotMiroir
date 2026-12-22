@@ -1,0 +1,217 @@
+import contextlib
+import http.client
+import io
+import json
+import smtplib
+import tempfile
+import threading
+import time
+import unittest
+from pathlib import Path
+from urllib.parse import urlencode
+
+from serveur.compteur import Compteur
+from serveur.fournisseurs import Simule
+from serveur.service import creer_serveur, lire_reglages
+
+ORIGINE = "https://motmiroir.example.test"
+TEMOIN = "phrase-temoin-7431"
+
+
+def demande(texte=TEMOIN):
+    return json.dumps({"registre": "proche", "phrases": [{"n": 1, "texte": texte, "signale": []}]},
+                      ensure_ascii=False).encode()  # comme JSON.stringify
+
+
+class Lent(Simule):
+    def __init__(self):
+        super().__init__()
+        self.en_cours = self.maximum = 0
+        self.verrou = threading.Lock()
+
+    def appeler(self, d):
+        with self.verrou:
+            self.en_cours += 1
+            self.maximum = max(self.maximum, self.en_cours)
+        time.sleep(0.2)
+        with self.verrou:
+            self.en_cours -= 1
+        return super().appeler(d)
+
+
+class Plante(Simule):
+    def appeler(self, d):
+        raise RuntimeError(d["phrases"][0]["texte"])
+
+
+class Service(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
+        self.addCleanup(d.cleanup)
+        self.dossier = Path(d.name)
+        self.recus = []
+        self.demarrer([Simule()])
+
+    def demarrer(self, fournisseurs, quota=3, envoyer=None):
+        if hasattr(self, "serveur"):
+            self.arreter()
+        self.compteur = Compteur(self.dossier / "b.sqlite", b"s", {"simule": 0}, quota)
+        self.serveur = creer_serveur(0, self.compteur, fournisseurs, envoyer or self.recus.append, ORIGINE,
+                                     "de@example.test", "a@example.test", hote="127.0.0.1")
+        threading.Thread(target=self.serveur.serve_forever, daemon=True).start()
+
+    def arreter(self):
+        self.serveur.shutdown()
+        self.serveur.server_close()
+
+    def tearDown(self):
+        self.arreter()
+
+    def appel(self, methode, chemin, corps=None, ip="192.0.2.1", origine=ORIGINE, genre="application/json", **plus):
+        c = http.client.HTTPConnection("127.0.0.1", self.serveur.server_port, timeout=20)
+        try:
+            entetes = {k: v for k, v in {"Origin": origine, "X-MotMiroir-IP": ip, "Content-Type": genre, **plus}.items()
+                       if v is not None}
+            c.request(methode, chemin, corps, entetes)
+            r = c.getresponse()
+            texte = r.read().decode()
+            self.entetes = r.headers
+            return r.status, json.loads(texte) if r.headers.get_content_type() == "application/json" else texte
+        finally:
+            c.close()
+
+    def avis(self, corps=None, **plus):
+        return self.appel("POST", "/api/avis", demande() if corps is None else corps, **plus)
+
+    def test_avis(self):
+        code, r = self.avis()
+        self.assertEqual(code, 200)
+        self.assertEqual((r["source"], r["phrases"][0]["verdict"]), ("simule", "rien"))
+        self.assertEqual(self.entetes["Cache-Control"], "no-store")
+        self.assertEqual(self.appel("GET", "/api/etat")[1], {"restants": 2, "budget": True, "simule": True})
+
+    def test_refus(self):
+        self.assertEqual(self.avis("{")[0], 400)
+        self.assertEqual(self.avis(ip=None)[0], 400)
+        self.assertEqual(self.avis(ip="n'importe quoi")[0], 400)
+        self.assertEqual(self.avis(ip=None, **{"X-Forwarded-For": "192.0.2.1"})[0], 400)
+        self.assertEqual(self.avis(origine="https://ailleurs.test")[0], 403)
+        self.assertEqual(self.avis(origine=None)[0], 403)
+        self.assertEqual(self.avis(genre="text/plain")[0], 415)
+        self.assertEqual(self.avis("a" * 16_385)[0], 413)
+        self.assertEqual(self.appel("GET", "/api/autre")[0], 404)
+        self.assertEqual(self.appel("POST", "/api/etat", "{}")[0], 404)
+        self.assertEqual(self.appel("GET", "/api/etat", ip=None)[0], 400)
+
+    def test_demande_maximale_acceptee(self):
+        self.assertEqual(self.avis(demande("😀" * 1500))[0], 200)
+
+    def test_quota(self):
+        for _ in range(3):
+            self.assertEqual(self.avis()[0], 200)
+        self.assertEqual(self.avis(), (429, {"raison": "quota"}))
+        self.assertEqual(self.avis(ip="192.0.2.2")[0], 200)
+
+    def test_cadence(self):
+        self.demarrer([Simule()], quota=100)
+        self.assertEqual([self.avis()[0] for _ in range(11)], [200] * 10 + [429])
+        self.assertEqual(self.avis()[1], {"raison": "cadence"})
+
+    def test_budget_et_panne(self):
+        self.demarrer([])
+        self.assertEqual(self.avis(), (503, {"raison": "budget"}))
+        self.demarrer([Plante()])
+        with contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(self.avis(), (503, {"raison": "panne"}))
+
+    def test_huit_appels_simultanes_au_plus(self):
+        lent = Lent()
+        self.demarrer([lent])
+        codes = []
+        fils = [threading.Thread(target=lambda i=i: codes.append(self.avis_direct(f"10.0.0.{i}"))) for i in range(20)]
+        for f in fils:
+            f.start()
+        for f in fils:
+            f.join()
+        self.assertEqual(codes, [200] * 20)
+        self.assertEqual(lent.maximum, 8)
+
+    def avis_direct(self, ip):
+        c = http.client.HTTPConnection("127.0.0.1", self.serveur.server_port, timeout=20)
+        c.request("POST", "/api/avis", demande(),
+                  {"Origin": ORIGINE, "X-MotMiroir-IP": ip, "Content-Type": "application/json"})
+        r = c.getresponse()
+        r.read()
+        c.close()
+        return r.status
+
+    def test_aucune_trace_du_texte(self):
+        journal = io.StringIO()
+        with contextlib.redirect_stderr(journal), contextlib.redirect_stdout(journal):
+            self.avis()
+            self.demarrer([Plante()])
+            self.avis()
+            self.contact(message=TEMOIN)
+            self.appel("GET", "/api/" + TEMOIN)
+        self.assertNotIn("7431", journal.getvalue())
+        self.assertNotIn("192.0.2.1", journal.getvalue())
+        self.assertIn("RuntimeError", journal.getvalue())
+        for f in self.dossier.iterdir():
+            self.assertNotIn(b"7431", f.read_bytes())
+            self.assertNotIn(b"192.0.2.1", f.read_bytes())
+
+    def test_compte(self):
+        self.assertEqual(self.appel("POST", "/api/compte", '{"evenement":"exemple"}')[0], 204)
+        self.assertEqual(self.compteur.evenements(), {"exemple": 1})
+        self.assertEqual(self.appel("POST", "/api/compte", '{"evenement":"avis"}')[0], 400)
+        self.assertEqual(self.appel("POST", "/api/compte", '[]')[0], 400)
+
+    def contact(self, ip="192.0.2.1", **champs):
+        return self.appel("POST", "/contact/envoyer", urlencode({"message": "Bonjour", **champs}), ip=ip,
+                          genre="application/x-www-form-urlencoded")
+
+    def test_contact(self):
+        code, page = self.contact(sujet="Essai")
+        self.assertEqual(code, 200)
+        self.assertIn("Votre message a été transmis", page)
+        self.assertEqual(self.recus[0]["Subject"], "MotMiroir · Essai")
+        self.assertEqual(self.contact(site="x")[0], 400)
+        self.assertEqual(self.contact(message="")[0], 400)
+        self.assertEqual(self.contact()[0], 429)
+        self.assertEqual(self.contact(ip="192.0.2.2")[0], 200)
+        self.assertEqual(len(self.recus), 2)
+
+    def test_contact_relais_en_panne(self):
+        def panne(_):
+            raise smtplib.SMTPServerDisconnected
+        self.demarrer([Simule()], envoyer=panne)
+        self.assertEqual(self.contact()[0], 503)
+
+
+class Reglages(unittest.TestCase):
+    COMPLET = {"ANTHROPIC_API_KEY": "a", "OPENAI_API_KEY": "b", "MOTMIROIR_SECRET": "c" * 32,
+               "MOTMIROIR_ORIGINE": ORIGINE, "MOTMIROIR_BASE": "/x", "CONTACT_FROM": "a@b.test", "CONTACT_TO": "c@d.test",
+               "CONTACT_SOCKET": "/run/s"}
+
+    def test_valeurs_par_defaut(self):
+        r = lire_reglages(self.COMPLET)
+        self.assertEqual(r["budgets"], {"sonnet": 5_000_000, "sol": 5_000_000})
+        self.assertEqual((r["quota"], r["simule"], r["destinataire"]), (3, False, "c@d.test"))
+
+    def test_reglables(self):
+        r = lire_reglages({**self.COMPLET, "MOTMIROIR_BUDGET_SONNET": "7.5", "MOTMIROIR_BUDGET_SOL": "2.5",
+                           "MOTMIROIR_QUOTA": "5"})
+        self.assertEqual(r["budgets"], {"sonnet": 7_500_000, "sol": 2_500_000})
+        self.assertEqual(r["quota"], 5)
+
+    def test_chaque_variable_est_exigee(self):
+        for nom in self.COMPLET:
+            with self.subTest(nom), self.assertRaisesRegex(SystemExit, nom):
+                lire_reglages({**self.COMPLET, nom: ""})
+
+    def test_simule_sans_cle(self):
+        self.assertTrue(lire_reglages({"MOTMIROIR_SIMULE": "1"})["simule"])
+
+
+if __name__ == "__main__":
+    unittest.main()
