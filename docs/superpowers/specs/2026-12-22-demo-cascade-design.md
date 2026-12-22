@@ -115,7 +115,7 @@ Sur la même page, sous l'outil. En termes compréhensibles par un ingénieur qu
 2. d'où viennent les données : messages fictifs écrits et étiquetés par des LLM, selon une grille de 32 critères ;
 3. le petit modèle : sac de mots, 851 Ko, environ 0,15 ms par phrase, parité Python et JavaScript ;
 4. ce qui a marché et ce qui a échoué, avec les chiffres du [rapport](../../../entrainement/README.md) : variantes LLM gardées, synonymes et paires minimales refusés, confirmation par la tête générale ;
-5. les limites : 73 % des phrases problématiques repérées et 8 % de fausses alertes, en validation croisée sur des messages fictifs. Les chiffres du test gelé (86 % et 20 %) sont donnés aussi, avec la précision qu'ils datent d'avant les deux dernières règles d'affichage ; le test n'est pas remesuré *(choix de Claude)*. L'outil suit une grille, il ne sait pas comment une personne recevra le message ;
+5. les limites : 73 % des phrases problématiques repérées et 8 % de fausses alertes, en validation croisée sur des messages fictifs. Les chiffres du test gelé (86 % et 20 %) sont donnés aussi, avec la précision qu'ils datent d'avant les deux dernières règles d'affichage ; le test n'est pas remesuré *(choix de Claude)*. Sur des phrases courtes, dont beaucoup écrites pour le piéger, il en repère 72 % et colore à tort 23 % des anodines, surtout des compliments en « tu es » ([essai](2026-12-22-phrases-courtes-design.md)). L'outil suit une grille, il ne sait pas comment une personne recevra le message ;
 6. pourquoi on ne note pas Claude avec ces données : ses modèles ont écrit les étiquettes ;
 7. confidentialité, coûts, code source.
 

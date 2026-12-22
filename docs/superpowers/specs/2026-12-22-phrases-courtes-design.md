@@ -33,3 +33,21 @@ Un second essai est possible, avec un contrôle neuf et les mêmes conditions. P
 ## Limite
 
 Rédaction, étiquettes et contrôle viennent du même modèle. Un bon résultat dit que le modèle léger suit mieux le guide sur ces phrases, pas qu'il comprendra tout ce que les visiteurs écriront.
+
+## Résultat du premier essai : refusé
+
+Retenues : 269 phrases d'apprentissage sur 300, 117 de contrôle sur 120. Contrôle en registre « non précisé », [résultat complet](../../../donnees/v1/courtes/resultat-controle.json).
+
+| Condition | Modèle en place | Avec les phrases courtes | |
+|---|---|---|---|
+| 1. Blessantes repérées | 43 sur 60 (72 %) | 47 sur 60 (78 %) | refusée : +7 points au lieu de 15 |
+| 2. Anodines colorées | 13 sur 57 (23 %) | 13 sur 57 (23 %) | refusée : 10 % au plus |
+| 3. Objectif, 25 plis | 0,578 | 0,587 | remplie |
+| 4. Fausses alertes, 25 plis | 7,9 % | 8,2 % | remplie |
+
+Le modèle en place est conservé. Deux enseignements :
+
+- L'essai de départ sur 32 phrases était trompeur : trop pessimiste pour les blessantes (50 %), trop optimiste pour les anodines (0 %).
+- Diagnostic sur les phrases d'apprentissage, 5 plis : de 0 à 215 phrases courtes, le repérage monte de 73 à 81 %, mais les anodines colorées passent de 17 à 21 %. Donner trois ou six fois plus de poids à ces phrases n'y change presque rien. Le modèle réagit à « tu es » et aux mots forts, et ne connaît pas le mot qui change le sens (« Tu es trop mignon », « Ta soupe est une tuerie »).
+
+Le contrôle a été lu après la mesure : il ne peut plus servir. Le second essai n'a pas été utilisé.

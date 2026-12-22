@@ -1,0 +1,50 @@
+{
+ "reference": {
+  "non_precise": {
+   "blessante": [
+    43,
+    60
+   ],
+   "anodine": [
+    13,
+    57
+   ]
+  },
+  "registre_fourni": {
+   "blessante": [
+    44,
+    60
+   ],
+   "anodine": [
+    13,
+    57
+   ]
+  }
+ },
+ "variante": {
+  "non_precise": {
+   "blessante": [
+    47,
+    60
+   ],
+   "anodine": [
+    13,
+    57
+   ]
+  },
+  "registre_fourni": {
+   "blessante": [
+    47,
+    60
+   ],
+   "anodine": [
+    11,
+    57
+   ]
+  }
+ },
+ "conditions": {
+  "rappel": false,
+  "anodines": false
+ }
+}
