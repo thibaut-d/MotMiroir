@@ -56,7 +56,7 @@ Page en français, conçue d'abord pour un téléphone, avec thème clair et som
 │                                              │
 │ [Collègue] [Couple] [Voisin] [Client] [Vide] │
 │ ┌──────────────────────────────────────────┐ │
-│ │ Karim, tu es toujours en retard. ▒▒▒▒▒▒  │ │
+│ │ Tu es toujours en retard. ▒▒▒▒▒▒▒▒▒▒▒▒▒  │ │
 │ │ On peut en parler ce soir ?              │ │
 │ └──────────────────────────────────────────┘ │
 │ ▸ Généralisation · Reproche                  │
@@ -66,8 +66,8 @@ Page en français, conçue d'abord pour un téléphone, avec thème clair et som
 │ 2 phrases relues ici · 0 $ · rien envoyé     │
 │ ──────────────────────────────────────────── │
 │ [ Demander l'avis du LLM ]                   │
-│ Le message part chez Anthropic. 3 avis       │
-│ restants ce mois-ci.                         │
+│ Le message part chez Anthropic, ou chez      │
+│ OpenAI en secours. 3 avis restants.          │
 ├──────────────────────────────────────────────┤
 │ Comment ça marche                            │
 └──────────────────────────────────────────────┘
@@ -85,7 +85,7 @@ Page en français, conçue d'abord pour un téléphone, avec thème clair et som
 
 ### Étape 2 : le LLM, sur demande
 
-- Un bouton, inactif tant que la zone est vide. À côté : le fournisseur qui recevra le texte, et le nombre d'avis restants. Le clic vaut accord pour cet envoi.
+- Un bouton, inactif tant que la zone est vide. À côté : « Le message part chez Anthropic, ou chez OpenAI en secours », et le nombre d'avis restants. Le clic vaut accord pour cet envoi, secours compris *(choix de Claude)*.
 - **Exemple non modifié** : la réponse enregistrée s'affiche aussitôt, avec « réponse enregistrée le … avec Claude Sonnet 5.5, sans appel ».
 - **Texte écrit ou modifié** : un appel, qui porte sur tout le message.
 - En un seul appel, le LLM reçoit le message découpé, le registre et ce que le petit modèle a trouvé. Il rend :
@@ -115,13 +115,13 @@ Sur la même page, sous l'outil. En termes compréhensibles par un ingénieur qu
 2. d'où viennent les données : messages fictifs écrits et étiquetés par des LLM, selon une grille de 32 critères ;
 3. le petit modèle : sac de mots, 851 Ko, environ 0,15 ms par phrase, parité Python et JavaScript ;
 4. ce qui a marché et ce qui a échoué, avec les chiffres du [rapport](../../../entrainement/README.md) : variantes LLM gardées, synonymes et paires minimales refusés, confirmation par la tête générale ;
-5. les limites : 73 % des phrases problématiques repérées et 8 % de fausses alertes, en validation croisée sur des messages fictifs ; l'outil suit une grille, il ne sait pas comment une personne recevra le message ;
+5. les limites : 73 % des phrases problématiques repérées et 8 % de fausses alertes, en validation croisée sur des messages fictifs. Les chiffres du test gelé (86 % et 20 %) sont donnés aussi, avec la précision qu'ils datent d'avant les deux dernières règles d'affichage ; le test n'est pas remesuré *(choix de Claude)*. L'outil suit une grille, il ne sait pas comment une personne recevra le message ;
 6. pourquoi on ne note pas Claude avec ces données : ses modèles ont écrit les étiquettes ;
 7. confidentialité, coûts, code source.
 
 ## Exemples
 
-Cinq messages courts, un par situation : collègue, couple, voisin, client, et un message banal sans problème. Au moins un montre une erreur du petit modèle que le LLM corrige, et c'est dit. Ils sont écrits pour la démo : aucun ne vient du test gelé ni des phrases de contrôle. Les réponses enregistrées viennent d'appels réels, faits avec le même code que la production, sans choisir la meilleure de plusieurs réponses.
+Cinq messages courts, un par situation : collègue, couple, voisin, client, et un message banal sans problème. Ils sont choisis pour être parlants, et la page le dit *(choix de Claude)*. Le premier est une réussite du petit modèle. Au moins un montre une erreur que le LLM corrige, et c'est dit. Ils sont écrits pour la démo : aucun ne vient du test gelé ni des phrases de contrôle. Les réponses enregistrées viennent d'appels réels, faits avec le même code que la production, sans choisir la meilleure de plusieurs réponses.
 
 ## Budget et limites
 
