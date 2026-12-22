@@ -14,12 +14,9 @@ import sys
 import time
 from pathlib import Path
 
-import anthropic
-import openai
-
 from outils.preparer_site import APP, RACINE, demande_de, lire_js
 from serveur.consigne import ReponseInvalide, controler
-from serveur.fournisseurs import DELAI, Echec, Sol, Sonnet
+from serveur.fournisseurs import Echec, clients
 
 JOURNAL = RACINE / "donnees" / "demo" / "appels.json"
 PLAFOND = 1_000_000  # micro-dollars
@@ -64,16 +61,6 @@ def charger_cles(chemin=RACINE / ".env"):
     if not presentes:
         raise SystemExit("Aucune clé dans .env : " + " ou ".join(CLES))
     return presentes
-
-
-def disponibles(cles):
-    """Sonnet d'abord, puis Sol, pour les seules clés présentes."""
-    liste = []
-    if "ANTHROPIC_API_KEY" in cles:
-        liste.append(Sonnet(anthropic.Anthropic(max_retries=0, timeout=DELAI)))
-    if "OPENAI_API_KEY" in cles:
-        liste.append(Sol(openai.OpenAI(max_retries=0, timeout=DELAI)))
-    return liste
 
 
 def lire_journal(chemin):
@@ -168,7 +155,7 @@ def main(args):
     if len(args) != 1 or args[0] not in commandes:
         raise SystemExit(__doc__)
     sys.stdout.reconfigure(encoding="utf-8")
-    fournisseurs = disponibles(charger_cles())
+    fournisseurs = clients({c: os.environ[c] for c in charger_cles()})
     try:
         journal = commandes[args[0]](fournisseurs)
     except PlafondAtteint as e:

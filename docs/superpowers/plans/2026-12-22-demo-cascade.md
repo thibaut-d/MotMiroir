@@ -258,5 +258,5 @@ def test_cout_max_couvre_le_cout_reel(self): ...        # 1 500 caractères, sor
 - [x] **Step 3** (5 avis de GPT-6.1 Sol ; les deux erreurs visées sont corrigées)**:** Enregistrer un avis par exemple, en un seul passage, sans choisir parmi plusieurs réponses. Si aucune ne corrige une erreur du petit modèle, le dire au porteur et changer d'exemple plutôt que relancer le même.
 - [x] **Step 4:** Revérifier 3114, 15, 17, 112 et 114 sur service-public.gouv.fr. Suite complète → OK ; `python -m outils.preparer_site` → `dist/` prêt.
 - [x] **Step 5:** Commit « Enregistrer les avis des exemples ».
-- [ ] **Avant la mise en ligne :** ajouter la clé Anthropic, ou adapter la page et le service à OpenAI seul (la page annonce Claude Sonnet d'abord).
+- [x] **Avant la mise en ligne :** page et service adaptés à OpenAI seul, consigne à copier toujours proposée (décision du porteur).
 - [ ] **Step 6:** Avec l'accord explicite du porteur : inventaire du serveur, installation (DNS déjà prêt grâce au wildcard du porteur), puis essai réel depuis un téléphone (exemple, avis, contact).

@@ -12,7 +12,7 @@
     quota: "Vous avez utilisé vos avis du mois.",
     cadence: "Trop de demandes d'affilée. Réessayez dans quelques minutes.",
     budget: "Le budget du mois est épuisé.",
-    panne: "Les deux LLM ne répondent pas pour le moment. Cet essai ne compte pas dans vos avis.",
+    panne: "Le LLM ne répond pas pour le moment. Cet essai ne compte pas dans vos avis.",
     demande: "Votre message n'a pas pu être lu par le service.",
     reseau: "Le service n'a pas pu être joint.",
   };
@@ -73,6 +73,15 @@
     $("reponse").replaceChildren();
   }
 
+  // Pour comparer deux LLM : l'avis déjà affiché sur le même message, replié sous le nouveau.
+  function garder(photo) {
+    if (!affiche || affiche.texte !== photo.texte || affiche.registre !== photo.registre) return null;
+    const precedent = P.creer("details", "precedent");
+    for (const x of $("reponse").querySelectorAll(".precedent")) x.remove();
+    precedent.append(P.creer("summary", "", "Comparer avec l'avis précédent"), ...$("reponse").childNodes);
+    return precedent;
+  }
+
   function montrer(avis, photo, source) {
     const e = P.creer, bloc = $("reponse"), encart = e("div", "encart"), liste = e("ol", "cartes");
     global.MotMiroirAlerte.afficher(encart, avis.alerte);
@@ -83,10 +92,12 @@
         e("span", "noms", VERDICTS[p.verdict] + (noms ? " : " + noms : "")), e("span", "conseil", p.remarque));
       liste.append(carte);
     }
+    const ancien = garder(photo);
     bloc.replaceChildren(encart, e("h3", "", "Ce que le second avis change"));
     if (liste.children.length) bloc.append(liste);
     else bloc.append(e("p", "", "Le LLM ne signale rien, lui non plus. Cela ne garantit pas que le message passera bien."));
     bloc.append(e("h3", "", "Conseil pour ce message"), e("p", "grand-conseil", avis.conseil), e("p", "note", source));
+    if (ancien) bloc.append(ancien);
     affiche = photo;
     dire("");
     rafraichir();

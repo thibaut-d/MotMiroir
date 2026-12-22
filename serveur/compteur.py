@@ -28,8 +28,9 @@ ECHECS_FACTURES_MAX = 3
 
 
 def budgets(env):
-    """Part mensuelle de chaque fournisseur, en micro-dollars."""
-    return {nom: round(float(env.get(f"MOTMIROIR_BUDGET_{nom.upper()}") or 5) * 1_000_000) for nom in ("sonnet", "sol")}
+    """Part mensuelle de chaque fournisseur, en micro-dollars. Claude n'en a une que si on la lui donne."""
+    return {nom: round(float(env.get(f"MOTMIROIR_BUDGET_{nom.upper()}") or defaut) * 1_000_000)
+            for nom, defaut in (("sonnet", 0), ("sol", 10))}
 
 
 def reseau(ip):

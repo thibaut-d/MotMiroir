@@ -60,14 +60,15 @@
     <p>Le petit modèle réagit aux mots. Un LLM comprend mieux le contexte, mais chaque appel coûte de l'argent : il reste un second recours.</p>
     <p id="bandeau" class="bandeau" hidden>Version de développement : les réponses du LLM sont simulées.</p>
     <button type="button" id="demander" class="bouton" disabled>Demander l'avis du LLM</button>
-    <p class="note">Votre message part chez Anthropic, ou chez OpenAI en secours. Nous ne le gardons pas. <span id="restants"></span></p>
+    <p class="note">Votre message part chez OpenAI. Nous ne le gardons pas. <span id="restants"></span></p>
     <p id="attente" role="status"></p>
     <p id="erreur" class="erreur" role="alert" hidden></p>
     <p id="perime" class="bandeau" role="status" hidden>Cet avis porte sur la version précédente de votre message.</p>
     <div id="reponse" tabindex="-1"></div>
 
+    <p class="autre">Par commodité, la démo appelle GPT-6.1 Sol, réglé pour répondre vite et à bas coût. Pour un LLM plus puissant, ou pour comparer, copiez la même consigne dans celui de votre choix. Il n'y a pas de limite.</p>
     <details id="copier" class="copier">
-      <summary>Utiliser votre propre LLM</summary>
+      <summary>Utiliser le LLM de votre choix</summary>
       <ol>
         <li>
           <label for="prompt">Copiez cette consigne. Elle contient votre message.</label>
@@ -134,10 +135,10 @@
     <p>Le modèle ne comprend pas les phrases. « Tu es un amour » ressemble pour lui à « Tu es un égoïste », et l'ironie lui échappe. L'exemple « Couple » a été choisi pour montrer ce genre d'erreur. L'outil suit une grille : il ne sait pas comment une personne précise recevra votre message.</p>
 
     <h3>Pourquoi il n'y a pas de match contre le LLM</h3>
-    <p>Des modèles Claude ont écrit les étiquettes. Noter Claude avec son propre corrigé ne prouverait rien. La démo montre seulement ce que le second avis confirme, corrige ou ajoute.</p>
+    <p>Les étiquettes ont été écrites par des modèles Claude, pas par des personnes. S'en servir pour noter un autre LLM mesurerait surtout son accord avec Claude. La démo montre seulement ce que le second avis confirme, corrige ou ajoute.</p>
 
     <h3>Vos données et le coût</h3>
-    <p>Le petit modèle travaille sur votre appareil : votre texte n'est pas envoyé. Il ne part que si vous demandez l'avis du LLM. Il passe alors par notre serveur, qui ne l'enregistre pas, puis va chez Anthropic (Claude Sonnet 5.5) ou, en secours, chez OpenAI (GPT-6.1 Sol), selon leurs propres conditions.</p>
+    <p>Le petit modèle travaille sur votre appareil : votre texte n'est pas envoyé. Il ne part que si vous demandez l'avis du LLM. Il passe alors par notre serveur, qui ne l'enregistre pas, puis va chez OpenAI (GPT-6.1 Sol), selon ses propres conditions. Si vous copiez la consigne dans un autre LLM, ce sont les conditions de ce dernier qui s'appliquent.</p>
     <p>Le budget est de 10 $ par mois, avec 3 avis par adresse IP. Pour compter ces avis, le serveur garde une empreinte de votre adresse, pas l'adresse elle-même, et l'efface à la fin du mois. Des collègues derrière la même connexion partagent donc les mêmes avis. Nous comptons aussi, sans texte ni identité, les exemples ouverts, les avis affichés et les consignes copiées. Il n'y a pas de cookie.</p>
     <p>Le compteur sous le message multiplie le nombre de phrases analysées par le coût moyen d'un appel au LLM, mesuré sur nos essais.</p>
     <p>Les exemples ont été écrits et choisis pour la démo. Leurs réponses enregistrées viennent d'un seul appel chacune, sans choisir la meilleure.</p>

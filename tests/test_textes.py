@@ -31,10 +31,15 @@ class Textes(unittest.TestCase):
             self.assertIn(texte, RAPPORT)
         self.assertIn("contre 80 % et 13 % sans cette règle", RAPPORT)
 
-    def test_fournisseurs_nommes_pres_du_bouton(self):
+    def test_fournisseur_nomme_pres_du_bouton(self):
         apres = INDEX[INDEX.index('id="demander"'):][:400]
-        self.assertIn("Anthropic", apres)
         self.assertIn("OpenAI", apres)
+        self.assertNotIn("Anthropic", INDEX)  # à remettre si Claude est ajouté au service
+
+    def test_autre_llm_toujours_propose(self):
+        copier = INDEX[INDEX.index('<details id="copier"'):]
+        self.assertNotIn("hidden", copier[:copier.index("</summary>")])
+        self.assertIn("LLM plus puissant", INDEX)
 
     def test_aucune_adresse(self):
         for dossier in ("app", "serveur", "deploy", "outils"):

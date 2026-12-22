@@ -2,16 +2,18 @@ import contextlib
 import http.client
 import io
 import json
+import os
 import smtplib
 import tempfile
 import threading
 import time
 import unittest
+from unittest import mock
 from pathlib import Path
 from urllib.parse import urlencode
 
 from serveur.compteur import Compteur
-from serveur.fournisseurs import Simule
+from serveur.fournisseurs import Simule, clients
 from serveur.service import creer_serveur, lire_reglages
 
 ORIGINE = "https://motmiroir.example.test"
@@ -196,13 +198,13 @@ class Service(unittest.TestCase):
 
 
 class Reglages(unittest.TestCase):
-    COMPLET = {"ANTHROPIC_API_KEY": "a", "OPENAI_API_KEY": "b", "MOTMIROIR_SECRET": "c" * 32,
+    COMPLET = {"OPENAI_API_KEY": "b", "MOTMIROIR_SECRET": "c" * 32,
                "MOTMIROIR_ORIGINE": ORIGINE, "MOTMIROIR_BASE": "/x", "CONTACT_FROM": "a@b.test", "CONTACT_TO": "c@d.test",
                "CONTACT_SOCKET": "/run/s"}
 
     def test_valeurs_par_defaut(self):
         r = lire_reglages(self.COMPLET)
-        self.assertEqual(r["budgets"], {"sonnet": 5_000_000, "sol": 5_000_000})
+        self.assertEqual(r["budgets"], {"sonnet": 0, "sol": 10_000_000})
         self.assertEqual((r["quota"], r["simule"], r["destinataire"]), (3, False, "c@d.test"))
 
     def test_reglables(self):
@@ -215,6 +217,12 @@ class Reglages(unittest.TestCase):
         for nom in self.COMPLET:
             with self.subTest(nom), self.assertRaisesRegex(SystemExit, nom):
                 lire_reglages({**self.COMPLET, nom: ""})
+
+    def test_claude_seulement_avec_sa_cle(self):
+        for env, noms in (({"OPENAI_API_KEY": "b"}, ["sol"]),
+                          ({"ANTHROPIC_API_KEY": "a", "OPENAI_API_KEY": "b"}, ["sonnet", "sol"])):
+            with mock.patch.dict(os.environ, env):
+                self.assertEqual([f.nom for f in clients(env)], noms)
 
     def test_simule_sans_cle(self):
         self.assertTrue(lire_reglages({"MOTMIROIR_SIMULE": "1"})["simule"])

@@ -1,6 +1,6 @@
 "use strict";
 (async () => {
-  const $ = (s) => document.querySelector(s), attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+  const $ = (s) => document.querySelector(s), $$ = (s) => document.querySelectorAll(s), attendre = (ms) => new Promise((r) => setTimeout(r, ms));
   const X = window.MOTMIROIR_EXEMPLES, P = window.MotMiroirPage, V = window.MotMiroirAvis;
   const zone = $("#message"), bouton = $("#demander"), avis = () => APPELS.filter((a) => a.url === "/api/avis");
   const visible = (s) => { const e = $(s); return !!e && !e.closest("[hidden]"); };
@@ -74,7 +74,7 @@
 
   // Refus et pannes.
   for (const [code, raison, mot] of [[429, "quota", "vos avis du mois"], [429, "cadence", "quelques minutes"],
-    [503, "budget", "budget du mois"], [503, "panne", "ne répondent pas"], [400, "demande", "n'a pas pu être lu"], [502, "x", "n'a pas pu être joint"]]) {
+    [503, "budget", "budget du mois"], [503, "panne", "ne répond pas"], [400, "demande", "n'a pas pu être lu"], [502, "x", "n'a pas pu être joint"]]) {
     $("#copier").open = false;
     REPONSES["/api/avis"] = [code, { raison }];
     bouton.click(); await attendre(20);
@@ -117,9 +117,23 @@
   t = $("#reponse").textContent;
   vrai(t.includes("Réponse que vous avez collée.") && t.includes("Collée.") && t.includes("Conseil collé."), "collage affiché");
   vrai(visible("#perime"), "le collage porte sur le texte copié");
+  vrai(!$("#reponse .precedent"), "pas de comparaison avec l'avis d'un autre texte");
   egal($("#erreur-colle").textContent, "", "erreur de collage effacée");
   vrai(APPELS.some((a) => a.url === "/api/compte" && a.corps.evenement === "prompt_copie"), "copie comptée");
   vrai(APPELS.filter((a) => a.url === "/api/compte").every((a) => Object.keys(a.corps).length === 1), "compteurs sans texte");
+
+  // Comparer : l'avis déjà affiché pour le même message reste sous la réponse collée.
+  taper("Tu es toujours en retard.");
+  REPONSES["/api/etat"] = [200, { restants: 2, budget: true, simule: false }];
+  REPONSES["/api/avis"] = repondre({ conseil: "Conseil en direct." });
+  bouton.click(); await attendre(30);
+  $("#copier-prompt").click(); await attendre(20);
+  for (let i = 0; i < 2; i++) {
+    $("#colle").value = colle; $("#afficher").click();
+    const ancien = $$("#reponse .precedent");
+    egal(ancien.length, 1, "un seul avis précédent");
+    vrai(ancien[0].textContent.includes(i ? "Conseil collé." : "Conseil en direct."), "avis précédent gardé " + i);
+  }
 
   // Vider la zone pour réécrire garde l'avis, marqué comme ancien.
   taper("");

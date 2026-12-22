@@ -194,7 +194,7 @@ def creer_serveur(port, compteur, fournisseurs, envoyer, origine, expediteur, de
 def lire_reglages(env):
     simule = env.get("MOTMIROIR_SIMULE") == "1"
     if not simule:
-        for nom in ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "MOTMIROIR_SECRET", "MOTMIROIR_ORIGINE", "MOTMIROIR_BASE",
+        for nom in ("OPENAI_API_KEY", "MOTMIROIR_SECRET", "MOTMIROIR_ORIGINE", "MOTMIROIR_BASE",
                     "CONTACT_FROM", "CONTACT_TO", "CONTACT_SOCKET"):
             if not env.get(nom):
                 raise SystemExit(f"Variable manquante : {nom}")
@@ -229,7 +229,7 @@ def main():
     if r["simule"]:
         fournisseurs, envoyer = [Simule()], lambda mail: None
     else:
-        fournisseurs = clients()
+        fournisseurs = clients(os.environ)
         envoyer = ouvrir_envoi(r["socket"], r["destinataire_reel"], r["expediteur"].rpartition("@")[2])
     creer_serveur(8080, compteur, fournisseurs, envoyer, r["origine"], r["expediteur"],
                   r["destinataire"]).serve_forever()

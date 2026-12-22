@@ -96,6 +96,10 @@ select { max-width: 100%; min-height: 2.75rem; padding: 0 0.5rem; background: va
   display: block; width: 100%; padding: 0.7rem 0.8rem; background: var(--feuille); border: 1px solid var(--doux); border-radius: 0.4rem;
 }
 .copier textarea { min-height: 7rem; font: 0.875rem/1.5 ui-monospace, Consolas, monospace; margin: 0.4rem 0 0.75rem; }
+.autre { margin-top: 2rem; }
+.copier > summary { display: inline-block; padding: 0.6rem 1.1rem; border: 1px solid var(--accent); border-radius: 0.4rem; font-weight: 600; }
+.copier[open] > summary { margin-bottom: 0.75rem; }
+.precedent { margin-top: 1rem; border-top: 1px solid var(--trait); }
 .copier ol { padding-left: 1.3rem; }
 .copier li { margin-bottom: 1rem; }
 summary { cursor: pointer; min-height: 2.75rem; display: list-item; padding: 0.6rem 0; color: var(--accent); }

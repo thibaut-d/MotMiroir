@@ -4,8 +4,8 @@ La page est statique et servie par le Caddy d'entrée. Un seul conteneur relaie 
 
 ## Avant : ce que fait le porteur
 
-1. Créer une clé chez Anthropic et une chez OpenAI, réservées à la démo.
-2. Régler un plafond de dépense mensuel chez chaque fournisseur : c'est le second garde-fou, si notre compteur se trompait.
+1. Créer une clé chez OpenAI, réservée à la démo.
+2. Régler un plafond de dépense mensuel chez OpenAI : c'est le second garde-fou, si notre compteur se trompait.
 3. DNS : rien à ajouter, un enregistrement générique (wildcard) dirige déjà `motmiroir.seedwy.com` vers la même adresse que `seedwy.com` (vérifié le 22 décembre 2026).
 
 ## Inventaire du serveur
@@ -56,4 +56,4 @@ Puis essayer depuis un téléphone : un exemple, un avis réel, un message de co
 
 - Dépenses du mois : `docker compose -f deploy/compose.yml exec service python -m serveur.releve`.
 - Les journaux du service ne contiennent que le type des pannes, jamais de texte ni d'adresse. Caddy écrirait l'adresse du visiteur à chaque panne ; le bloc `handle_errors` l'évite. Pour le vérifier en ligne : arrêter le service, ouvrir la page, puis chercher `remote_ip` dans le journal de Caddy. Ne pas ajouter de directive `log` à ce site.
-- Pour tout arrêter côté LLM sans toucher à la page : `MOTMIROIR_BUDGET_SONNET=0.01` et `MOTMIROIR_BUDGET_SOL=0.01`, puis `up -d`.
+- Pour tout arrêter côté LLM sans toucher à la page : `MOTMIROIR_BUDGET_SOL=0`, puis `up -d`.

@@ -1,5 +1,7 @@
 # Démo publique « petit modèle d'abord, LLM en second recours » : conception
 
+> **Mise à jour du 22 décembre 2026, décidée par le porteur : ChatGPT seul.** La démo appelle GPT-6.1 Sol avec tout le budget (10 $ par mois), à l'effort `low`, le plus rapide que Sol accepte. Claude n'est utilisé que si on ajoute sa clé et un budget. La consigne à copier est toujours proposée, sans limite, pour un LLM plus puissant ou pour comparer ; l'avis précédent sur le même message reste alors consultable. Là où la suite dit « Anthropic d'abord, OpenAI en secours », c'est cette note qui fait foi.
+
 Rédigé le 22 décembre 2026. Les choix marqués *(choix de Claude)* sont des propositions que le porteur peut corriger. Les autres ont été décidés par lui.
 
 ## Intention

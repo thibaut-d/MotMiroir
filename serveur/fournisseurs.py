@@ -1,4 +1,4 @@
-"""Appels aux LLM : Sonnet d'abord, Sol en secours, chacun dans sa part du budget."""
+"""Appels au LLM : GPT-6.1 Sol. Si une clé Anthropic est fournie, Claude Sonnet passe d'abord et Sol le secourt."""
 import json
 import math
 import sys
@@ -80,7 +80,7 @@ class Sol(_Fournisseur):
         try:
             r = self.client.responses.create(
                 model=self.modele, max_output_tokens=SORTIE_MAX, instructions=systeme(), input=contenu(demande),
-                reasoning={"effort": "low"}, store=False,
+                reasoning={"effort": "low"}, store=False,  # « low » : le plus rapide que Sol accepte
                 text={"format": {"type": "json_schema", "name": "avis", "schema": SCHEMA, "strict": True}})
         except openai.APIStatusError as e:
             raise Echec(_cout_http(e.status_code), f"HTTP {e.status_code}") from None
@@ -114,10 +114,14 @@ class Simule(_Fournisseur):
         return {"phrases": phrases, "conseil": "Conseil simulé : aucun LLM n'a été appelé.", "alerte": "aucune"}, 0
 
 
-def clients(delai=DELAI):
-    """Les deux fournisseurs réels ; les clés viennent de l'environnement."""
-    return [Sonnet(anthropic.Anthropic(max_retries=0, timeout=delai)),
-            Sol(openai.OpenAI(max_retries=0, timeout=delai))]
+def clients(env, delai=DELAI):
+    """Les fournisseurs dont la clé est présente ; les bibliothèques la lisent dans l'environnement."""
+    liste = []
+    if env.get("ANTHROPIC_API_KEY"):
+        liste.append(Sonnet(anthropic.Anthropic(max_retries=0, timeout=delai)))
+    if env.get("OPENAI_API_KEY"):
+        liste.append(Sol(openai.OpenAI(max_retries=0, timeout=delai)))
+    return liste
 
 
 def donner_avis(demande, ip, compteur, fournisseurs):

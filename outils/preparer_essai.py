@@ -18,8 +18,8 @@ REMPLACEMENTS = [
      'donne un conseil ; l\'avis du LLM est enregistré pour les exemples, simulé sinon. Page de texte sobre, avec exemples et explication de la démarche.">\n'),
     ('<script src="grille.js" defer></script>', '<script src="essai.js"></script>\n<script src="grille.js" defer></script>'),
     ("  </header>", "    " + BANDEAU + "\n  </header>"),
-    ("Votre message part chez Anthropic, ou chez OpenAI en secours. Nous ne le gardons pas.",
-     "En ligne, votre message partira chez Anthropic, ou chez OpenAI en secours. Dans cet essai, rien ne part."),
+    ("Votre message part chez OpenAI. Nous ne le gardons pas.",
+     "En ligne, votre message partira chez OpenAI. Dans cet essai, rien ne part."),
     ('<a href="contact.html">Contact et questions sur vos données</a>',
      "Contact et questions sur vos données : page désactivée dans cet essai."),
 ]

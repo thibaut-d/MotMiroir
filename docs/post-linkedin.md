@@ -2,7 +2,7 @@
 
 Statut au 22 décembre 2026 : texte accepté, publication reportée à une période plus propice, choisie par le porteur.
 
-Vérifié le 22 décembre 2026 sur 15 vrais appels à GPT-6.1 Sol : de 0,14 à 0,74 centime par avis, et le LLM corrige bien le compliment et l'ironie des exemples. À revérifier si Claude devient le LLM principal. Le lien ne marche qu'après la mise en ligne.
+Vérifié le 22 décembre 2026 sur 15 vrais appels à GPT-6.1 Sol : de 0,14 à 0,74 centime par avis, et le LLM corrige bien le compliment et l'ironie des exemples. Le lien ne marche qu'après la mise en ligne.
 
 ---
 

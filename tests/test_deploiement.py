@@ -108,7 +108,7 @@ class Installation(unittest.TestCase):
         code = "import sys, serveur.releve; print({'anthropic', 'openai'} & set(sys.modules))"
         r = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=DEPLOY.parent)
         self.assertEqual(r.stdout.strip(), "set()", r.stderr)  # même conteneur que le service, 256 Mo en tout
-        self.assertEqual(budgets({"MOTMIROIR_BUDGET_SOL": "2.5"}), {"sonnet": 5_000_000, "sol": 2_500_000})
+        self.assertEqual(budgets({"MOTMIROIR_BUDGET_SOL": "2.5"}), {"sonnet": 0, "sol": 2_500_000})
 
     def test_variable_du_volume_retrouvee(self):
         self.assertIn("deploy/.env", (DEPLOY / "README.md").read_text(encoding="utf-8"))
@@ -120,6 +120,10 @@ class Installation(unittest.TestCase):
             c.reserver("192.0.2.1", "sonnet", 1_230_000)
             c.compter("avis")
             self.assertEqual(releve(c), "sonnet : 1.23 $ sur 5.00 $\nsol : 0.00 $ sur 5.00 $\navis : 1")
+            c.budgets["sonnet"] = 0
+            self.assertIn("sonnet : 1.23 $", releve(c))  # une dépense passée reste visible
+            c = Compteur(Path(d) / "c.sqlite", b"s", {"sonnet": 0, "sol": 5_000_000}, 3)
+            self.assertEqual(releve(c), "sol : 0.00 $ sur 5.00 $")
 
 
 if __name__ == "__main__":
