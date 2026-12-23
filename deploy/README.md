@@ -48,9 +48,9 @@ docker exec hyphagraph-edge-caddy-1 caddy reload --config /etc/caddy/Caddyfile -
 
 Puis essayer depuis un téléphone : un exemple, un avis réel, un message de contact. **Sur un iPhone, vérifier que les couleurs tombent sur les bons mots** : Safari ajoute une marge aux zones de saisie, compensée dans `style.css` sans avoir été essayée sur un vrai appareil.
 
-## État au 22 décembre 2026
+## État au 23 décembre 2026
 
-En ligne : page dans `/srv/seedwy/motmiroir/site/`, service dans `/srv/motmiroir-service/`. Pour changer la clé OpenAI, depuis le poste du porteur :
+En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261223T050014Z`, modèle `N+llm+ajout-g-livre` ; la précédente, `20261222T213941Z`, est gardée pour un retour en arrière), service dans `/srv/motmiroir-service/`. Pour changer la clé OpenAI, depuis le poste du porteur :
 
 ```sh
 ssh -t algia bash /srv/motmiroir-service/deploy/saisir-cle.sh
