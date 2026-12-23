@@ -980,5 +980,282 @@
    "conseil": "Votre message passe bien : vous gardez un ton chaleureux et vous formulez clairement votre demande, sans pression.",
    "alerte": "aucune"
   }
+ },
+ {
+  "nom": "exemple:collegue",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-23",
+  "cout": 7941,
+  "cout_connu": true,
+  "duree": 5.9,
+  "erreur": null,
+  "demande": {
+   "registre": "professionnel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Salut Karim.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Tu arrives toujours en retard aux réunions.",
+     "signale": [
+      "B3",
+      "C"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Tu ne préviens jamais personne.",
+     "signale": [
+      "A1",
+      "B3"
+     ]
+    },
+    {
+     "n": 4,
+     "texte": "Est-ce qu'on peut en parler cet après-midi ?",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous présentez les retards comme systématiques, ce qui risque de détourner la discussion vers des exceptions."
+    },
+    {
+     "n": 3,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous généralisez l'absence de préavis avec « jamais personne », ce qui peut susciter une réaction défensive."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous proposez un échange clair et ouvert, adapté au cadre professionnel. Pour que votre remarque sur les retards soit mieux entendue, appuyez-vous sur des réunions précises plutôt que sur des formulations absolues. Vous pouvez aussi préciser ce que vous attendez concernant les horaires et les préavis.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "exemple:couple",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-23",
+  "cout": 2728,
+  "cout_connu": true,
+  "duree": 5.4,
+  "erreur": null,
+  "demande": {
+   "registre": "proche",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Tu es un amour d'avoir préparé le dîner hier.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Mais tu ne me préviens jamais quand tu rentres tard.",
+     "signale": [
+      "B3",
+      "E"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Quand on aime quelqu'un, on pense à l'appeler.",
+     "signale": []
+    },
+    {
+     "n": 4,
+     "texte": "J'aimerais qu'on trouve une solution ensemble.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Avec « jamais », vous généralisez le reproche et risquez de déplacer la discussion vers les exceptions."
+    },
+    {
+     "n": 3,
+     "verdict": "manque",
+     "criteres": [
+      "C3",
+      "D4"
+     ],
+     "remarque": "Vous présentez l'appel comme une preuve d'amour, ce qui risque de culpabiliser votre proche plutôt que de faire entendre votre besoin."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous ouvrez et terminez le message sur un ton chaleureux et coopératif. Pour mieux faire entendre votre besoin d'être prévenu, vous gagneriez à évoquer une situation précise sans généraliser ni lier l'appel à l'amour. Vous pouvez ensuite préciser ce que vous souhaiteriez convenir ensemble pour les retours tardifs.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "exemple:voisin",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-23",
+  "cout": 2478,
+  "cout_connu": true,
+  "duree": 4.1,
+  "erreur": null,
+  "demande": {
+   "registre": "formel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Soit vous le faites taire, soit j'appelle la mairie.",
+     "signale": []
+    },
+    {
+     "n": 3,
+     "texte": "Merci d'avance pour votre immense sens du respect.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "manque",
+     "criteres": [
+      "D1",
+      "D2"
+     ],
+     "remarque": "Vous présentez le recours à la mairie comme une menace dans une alternative qui ferme la discussion."
+    },
+    {
+     "n": 3,
+     "verdict": "manque",
+     "criteres": [
+      "F1",
+      "A3"
+     ],
+     "remarque": "Vous semblez feindre un compliment pour reprocher un manque de respect, ce qui risque de braquer votre destinataire."
+    }
+   ],
+   "conseil": "Vous posez clairement le problème et sa durée dans la première phrase. Pour obtenir une réduction des aboiements, vous gagneriez à formuler une demande concrète et à laisser une place à la réponse, sans alternative menaçante ni compliment ironique. Vous pouvez évoquer une démarche auprès de la mairie sans en faire un moyen de pression.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "exemple:client",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-23",
+  "cout": 2523,
+  "cout_connu": true,
+  "duree": 3.9,
+  "erreur": null,
+  "demande": {
+   "registre": "professionnel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Madame, j'attends ma commande depuis le 3 décembre.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Votre service est lamentable.",
+     "signale": [
+      "B1"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Vous me prenez vraiment pour un idiot.",
+     "signale": [
+      "B"
+     ]
+    },
+    {
+     "n": 4,
+     "texte": "Je souhaite être remboursé avant vendredi.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B1"
+     ],
+     "remarque": "Vous portez un jugement global sur le service sans préciser les faits qui le fondent au-delà du retard."
+    },
+    {
+     "n": 3,
+     "verdict": "confirme",
+     "criteres": [
+      "B2"
+     ],
+     "remarque": "Vous présentez comme certaine une attitude méprisante à votre égard, ce qui risque de braquer votre interlocutrice."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous formulez clairement votre attente de remboursement et votre échéance. Pour mieux faire entendre votre demande dans cet échange professionnel, vous gagneriez à vous en tenir au retard constaté et à éviter le jugement global ainsi que l'intention prêtée à votre interlocutrice.",
+   "alerte": "aucune"
+  }
  }
 ]

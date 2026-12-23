@@ -196,3 +196,5 @@ Les plis ont mesuré g avant l'arrondi de l'export habituel (seuil 0,01, trois d
 Nom des critères, que la règle ne surveillait pas : F1 moyen de 0,33 à 0,38 ; 26 critères sur 32 progressent. Reculs : A5 −0,04, B5 −0,03, B4 −0,02, A3 −0,01 ; G1 et D3 ne bougent pas (−0,003 au plus).
 
 Quatre des cinq exemples de la page changent d'analyse. Leurs réponses enregistrées doivent être refaites avant la mise en ligne ; d'ici là, `test_exemples_et_mesures_du_depot` échoue, comme prévu.
+
+Le 23 décembre 2026, avec l'accord du porteur, les quatre exemples ont été renvoyés à GPT-6.1 Sol, une fois chacun : 1,56 centime en tout. La suite de tests passe en entier. Aucun exemple ne montre plus le LLM corriger une fausse alerte : « Tu es un amour d'avoir préparé le dîner hier. » n'est plus colorée. Ils montrent en revanche trois phrases manquées par le petit modèle et repérées par le LLM.

@@ -8,7 +8,7 @@ from pathlib import Path
 from outils.preparer_site import APP, ECARTES, RACINE
 
 BANDEAU = ('<p class="bandeau">Version d\'essai privée. Le petit modèle est le vrai. Pour les cinq exemples, l\'avis du '
-           "LLM est une vraie réponse enregistrée, faite avec le petit modèle précédent ; pour vos propres messages, il est simulé. Le contact est désactivé et "
+           "LLM est une vraie réponse enregistrée ; pour vos propres messages, il est simulé. Le contact est désactivé et "
            "rien de ce que vous écrivez n'est envoyé.</p>")
 REMPLACEMENTS = [
     ("Version de développement\u00a0: les réponses du LLM sont simulées.",
