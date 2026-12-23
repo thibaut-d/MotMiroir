@@ -1,0 +1,44 @@
+{
+ "B3": {
+  "verifiees": 40,
+  "confirmees": 40,
+  "retrouvees": 38,
+  "statut": true,
+  "critere": true
+ },
+ "C3": {
+  "verifiees": 40,
+  "confirmees": 40,
+  "retrouvees": 38,
+  "statut": true,
+  "critere": true
+ },
+ "D3": {
+  "verifiees": 40,
+  "confirmees": 40,
+  "retrouvees": 36,
+  "statut": true,
+  "critere": true
+ },
+ "F1": {
+  "verifiees": 40,
+  "confirmees": 39,
+  "retrouvees": 39,
+  "statut": true,
+  "critere": true
+ },
+ "F2": {
+  "verifiees": 40,
+  "confirmees": 39,
+  "retrouvees": 34,
+  "statut": true,
+  "critere": true
+ },
+ "anodine": {
+  "verifiees": 40,
+  "confirmees": 40,
+  "retrouvees": 0,
+  "statut": true,
+  "critere": false
+ }
+}
