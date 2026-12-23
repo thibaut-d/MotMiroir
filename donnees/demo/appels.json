@@ -1257,5 +1257,149 @@
    "conseil": "Vous formulez clairement votre attente de remboursement et votre échéance. Pour mieux faire entendre votre demande dans cet échange professionnel, vous gagneriez à vous en tenir au retard constaté et à éviter le jugement global ainsi que l'intention prêtée à votre interlocutrice.",
    "alerte": "aucune"
   }
+ },
+ {
+  "nom": "exemple:couple",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-23",
+  "cout": 7844,
+  "cout_connu": true,
+  "duree": 7.0,
+  "erreur": null,
+  "demande": {
+   "registre": "proche",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Tu es un amour d'avoir préparé le dîner hier.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Mais tu ne me préviens jamais quand tu rentres tard.",
+     "signale": [
+      "B3"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Quand on aime quelqu'un, on pense à l'appeler.",
+     "signale": []
+    },
+    {
+     "n": 4,
+     "texte": "J'aimerais qu'on trouve une solution ensemble.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous utilisez « jamais », ce qui peut transformer un problème précis en reproche général."
+    },
+    {
+     "n": 3,
+     "verdict": "manque",
+     "criteres": [
+      "C3",
+      "F2"
+     ],
+     "remarque": "Vous liez implicitement l'appel à une preuve d'amour, ce qui peut culpabiliser l'autre."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous ouvrez avec une attention positive et terminez par une invitation à chercher ensemble une solution. Pour être mieux entendu, vous pouvez vous appuyer sur des retours tardifs précis et préciser ce que vous souhaiteriez comme information, sans mettre l'amour en jeu.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "exemple:client",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-23",
+  "cout": 2478,
+  "cout_connu": true,
+  "duree": 4.0,
+  "erreur": null,
+  "demande": {
+   "registre": "professionnel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Madame, j'attends ma commande depuis le 3 décembre.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Votre service est lamentable.",
+     "signale": [
+      "B1"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Vous me prenez vraiment pour un idiot.",
+     "signale": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "n": 4,
+     "texte": "Je souhaite être remboursé avant vendredi.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B1"
+     ],
+     "remarque": "Vous portez un jugement global sur le service sans préciser les faits qui le justifient."
+    },
+    {
+     "n": 3,
+     "verdict": "confirme",
+     "criteres": [
+      "B2"
+     ],
+     "remarque": "Vous attribuez à votre interlocutrice une attitude méprisante envers vous, ce qui risque de braquer l'échange."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous formulez clairement votre demande de remboursement et le délai souhaité. Pour faciliter son traitement, vous gagneriez à vous en tenir à l'attente depuis le 3 décembre et aux éventuelles démarches déjà effectuées, sans jugement global ni intention prêtée.",
+   "alerte": "aucune"
+  }
  }
 ]
