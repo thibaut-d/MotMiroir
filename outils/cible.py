@@ -1,8 +1,8 @@
 """Enrichissement ciblé : réunion des lots et du jeu de mesure, annotation à l'aveugle, puis tri.
 
 Usage :
-  python -m outils.cible reunir [cible | cible2]
-  python -m outils.cible trancher [cible | cible2]
+  python -m outils.cible reunir [cible | cible2 | recours]
+  python -m outils.cible trancher [cible | cible2 | recours]
 
 Règle : docs/superpowers/specs/2026-12-23-complement-base-design.md, « Quatrième essai » et « Cinquième essai ». Aucune phrase n'est affichée.
 """
@@ -17,7 +17,8 @@ from outils.corpus_historique import SEUIL_PROCHE
 from outils.phrases_courtes import forme
 
 GRAINE, PAR_TYPE = 2034, 40
-LOTS = {"cible": (6, 4), "cible2": (3, 2)}  # rédacteurs, annotateurs
+LOTS = {"cible": (6, 4), "cible2": (3, 2), "recours": (3, 2)}  # rédacteurs, annotateurs
+JEUX = {"cible": ("mesure",), "cible2": (), "recours": ("mesure", "controle")}  # écrits à part, jamais appris
 SEUIL_STATUT, SEUIL_CRITERE = 0.9, 0.6
 
 
@@ -96,8 +97,12 @@ def main(action, nom="cible"):
         if nom == "cible2":
             reservees += jsonl(PUBLIC / "cible/mesure-brute.jsonl")
             connues += jsonl(PUBLIC / "cible/apprentissage.jsonl")
+        if nom == "recours":
+            reservees += jsonl(PUBLIC / "cible/mesure-brute.jsonl")
+            connues += jsonl(PUBLIC / "cible/apprentissage.jsonl") + jsonl(PUBLIC / "cible2/apprentissage.jsonl")
         lignes, mesure = reunir([_lire(dossier / f"redaction-{k + 1}.json") for k in range(redacteurs)],
-                                _lire(dossier / "redaction-mesure.json") if nom == "cible" else [], reservees, connues)
+                                [{**p, "jeu": jeu} for jeu in JEUX[nom] for p in _lire(dossier / f"redaction-{jeu}.json")],
+                                reservees, connues)
         _ecrire(dossier / "phrases.jsonl", lignes, lignes=True)
         _ecrire(dossier / "mesure-brute.jsonl", mesure, lignes=True)
         s = [{c: l[c] for c in ("id", "registre", "texte")}
@@ -112,7 +117,9 @@ def main(action, nom="cible"):
         a, m, bilan = trancher(jsonl(dossier / "phrases.jsonl"), jsonl(dossier / "mesure-brute.jsonl"),
                                [x for k in range(annotateurs) for x in _lire(dossier / f"annotations-{k + 1}.json")])
         _ecrire(dossier / "apprentissage.jsonl", a, lignes=True)
-        _ecrire(dossier / "mesure.jsonl", m, lignes=True)
+        _ecrire(dossier / "mesure.jsonl", [l for l in m if l.get("jeu", "mesure") == "mesure"], lignes=True)
+        if "controle" in JEUX[nom]:
+            _ecrire(dossier / "controle.jsonl", [l for l in m if l["jeu"] == "controle"], lignes=True)
         _ecrire(dossier / "bilan.json", bilan)
         for t, b in bilan.items():
             print(t, b)

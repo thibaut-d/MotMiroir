@@ -55,6 +55,28 @@ class Cible(unittest.TestCase):
         self.assertFalse(verdict_mesure(r, {**r, "C3": [29, 60]}))
         self.assertFalse(verdict_mesure(r, {**r, "anodine": [6, 60]}))
 
+    def test_regle_recours(self):
+        from entrainement.decision import verdict_recours
+        r = {"A2": [20, 30], "D1": [20, 40], "D2": [20, 40], "H2": [30, 40], "anodine": [5, 60]}
+        self.assertTrue(verdict_recours(r, {**r, "D1": [30, 40], "D2": [22, 40]}))    # 12 de plus sur 80 : 15 points
+        self.assertFalse(verdict_recours(r, {**r, "D1": [30, 40], "D2": [21, 40]}))
+        for t, n in (("A2", [19, 30]), ("H2", [29, 40]), ("anodine", [6, 60])):
+            self.assertFalse(verdict_recours(r, {**r, "D1": [40, 40], t: n}))
+
+    def test_recours_appris(self):
+        from entrainement.validation_croisee import donnees_du_pli
+        exs = [{"message": m, "index": 0, "split": "entrainement", "texte": "a b", "criteres": {}, "atouts": {}} for m in (1, 2)]
+        def lot(nom, n):
+            return [{"texte": f"{nom} {i}", "cibles": {"rouge"}, "connus": {"rouge"}} for i in range(n)]
+        lots = {n: lot(n, 2) for n in ("historique", "complement", "ajout", "cible", "polies")}
+        _, d, _ = donnees_du_pli(exs, {1}, "N+llm+ajout-i", {}, 0, **lots, recours=lot("recours", 4))
+        r = [x for x in d if x["texte"].startswith("recours")]
+        self.assertEqual((len(r), r[0]["poids"]), (4, 0.1))    # une fois la base, répartie sur 10 phrases ajoutées
+        _, d, _ = donnees_du_pli(exs, {1}, "N+llm+ajout-g-livre", {}, 0, **lots, recours=lot("recours", 4))
+        self.assertFalse([x for x in d if x["texte"].startswith("recours")])
+        with self.assertRaises(ValueError):
+            donnees_du_pli(exs, {1}, "N+llm+ajout-i", {}, 0, **lots)
+
 
 if __name__ == "__main__":
     unittest.main()
