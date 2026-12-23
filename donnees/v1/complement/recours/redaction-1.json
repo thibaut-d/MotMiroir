@@ -1,0 +1,1402 @@
+[
+{
+"id": 1,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "continue comme ça et je pars chez ma sœur"
+},
+{
+"id": 2,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Tu vas regretter de m'avoir parlé comme ça."
+},
+{
+"id": 3,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Ramène encore ton chien ici et j'appelle le proprio."
+},
+{
+"id": 4,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Je saurai m'en souvenir au moment de tes congés."
+},
+{
+"id": 5,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Vous n'aimeriez pas que vos voisins apprennent cela."
+},
+{
+"id": 6,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Fais ça et tu ne verras plus les enfants."
+},
+{
+"id": 7,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Refuse encore une fois et le directeur sera au courant."
+},
+{
+"id": 8,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "ok, mais compte plus jamais sur moi"
+},
+{
+"id": 9,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Prenez garde, je connais du monde dans votre milieu."
+},
+{
+"id": 10,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Cette affaire de garde va très mal finir pour vous."
+},
+{
+"id": 11,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Si tu pars en vacances sans moi, ne t'étonne pas de trouver l'appart vide au retour."
+},
+{
+"id": 12,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Je te préviens, tout le groupe saura que tu nous dois encore l'argent du gîte."
+},
+{
+"id": 13,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Encore une remarque sur ma mère et j'annule tout pour Noël, débrouille-toi avec la tienne."
+},
+{
+"id": 14,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "tu fais ta part du ménage ou je balance tes affaires dans le couloir ce soir"
+},
+{
+"id": 15,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "À défaut d'accord sur la maison, je me verrai contraint de saisir mon avocat contre vous."
+},
+{
+"id": 16,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Vous modifiez ce planning, sinon je transmets vos mails d'hier à toute la direction."
+},
+{
+"id": 17,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Je note que tu ne veux pas m'aider, ne viens rien me demander le mois prochain."
+},
+{
+"id": 18,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Il serait regrettable pour votre réputation que cette affaire de succession devienne publique."
+},
+{
+"id": 19,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Puisque vous voulez jouer à cela, sachez que je peux aussi vous nuire."
+},
+{
+"id": 20,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Déplace encore ma réunion et je cesse de couvrir tes retards auprès du chef."
+},
+{
+"id": 21,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Sans le versement attendu pour la pension, soyez assurée que le juge entendra parler de votre comportement."
+},
+{
+"id": 22,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Vas-y, garde la bague de mamie, et moi je raconte à papa ce que tu fais de son argent."
+},
+{
+"id": 23,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Nous pourrions reconsidérer notre soutien à votre équipe si la répartition des tâches reste en l'état."
+},
+{
+"id": 24,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Je dispose de photos de l'appartement qui intéresseraient beaucoup votre futur bailleur."
+},
+{
+"id": 25,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Vous m'obligez à en parler à votre famille, et cela ne vous plaira guère."
+},
+{
+"id": 26,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Signez ma demande de congés ou je dépose un arrêt la semaine du salon."
+},
+{
+"id": 27,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Je te conseille de revoir ta position avant que les clients sachent comment tu travailles."
+},
+{
+"id": 28,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Votre refus aura des suites, dont vous mesurerez bientôt toute la portée."
+},
+{
+"id": 29,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "chuis sérieux, tu sors avec eux ce soir et c'est fini nous deux"
+},
+{
+"id": 30,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Faute de restitution de la caution, un signalement à votre employeur me paraît tout indiqué."
+},
+{
+"id": 31,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Je t'ai hébergé pendant des mois quand tu n'avais rien, alors soit tu me soutiens dans cette histoire, soit je réclame chaque centime devant tout le monde."
+},
+{
+"id": 32,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Si vous persistez à occuper la maison de notre mère, je préviendrai les impôts de vos petits arrangements, et vous en assumerez seul les conséquences."
+},
+{
+"id": 33,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Vous avez le droit de maintenir ce calendrier, mais sachez que je ne manquerai pas de signaler vos erreurs passées lors du prochain comité."
+},
+{
+"id": 34,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Tu peux continuer à m'ignorer, mais le jour où tu auras besoin de quelqu'un pour garder ton gamin, tu chercheras ailleurs et longtemps."
+},
+{
+"id": 35,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Je préfère te prévenir gentiment : une autre semaine où je ramasse tout ton boulot et les ressources humaines reçoivent le détail jour par jour."
+},
+{
+"id": 36,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Nous vous informons qu'en l'absence de remboursement du voyage, des avis détaillés nommant votre agence seront diffusés partout où vos clients pourront les lire."
+},
+{
+"id": 37,
+"type": "D1",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Je vous laisse réfléchir, sachant que la mairie, votre syndic et tout l'immeuble pourraient apprendre très prochainement l'état dans lequel vivent vos animaux."
+},
+{
+"id": 38,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Écoute bien, tu retires ce que tu as dit à Julie avant dimanche ou je montre à tout le monde les messages que tu m'as envoyés sur elle."
+},
+{
+"id": 39,
+"type": "D1",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Puisque vous refusez d'échanger ces jours de garde, n'attendez plus de moi la moindre souplesse, ni sur les horaires ni sur les vacances d'été."
+},
+{
+"id": 40,
+"type": "D1",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "franchement vu comment tu me traites je vais finir par dire à ta femme où tu étais vraiment pendant le fameux week-end entre potes"
+},
+{
+"id": 41,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "C'est le chat ou moi, choisis."
+},
+{
+"id": 42,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Fin de la discussion, je ne reviendrai pas sur ce calendrier."
+},
+{
+"id": 43,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "C'est à prendre ou à laisser."
+},
+{
+"id": 44,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "T'as jusqu'à ce soir pour te décider, pas une minute de plus."
+},
+{
+"id": 45,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Ma décision est prise et ne se discute pas."
+},
+{
+"id": 46,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "non c'est non, arrête avec ça"
+},
+{
+"id": 47,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Je ne ferai pas ce dossier, point final."
+},
+{
+"id": 48,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Considérez cet échange comme définitivement clos."
+},
+{
+"id": 49,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Tu viens comme prévu, je ne te laisse pas le choix."
+},
+{
+"id": 50,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Il n'y aura aucune autre proposition de ma part."
+},
+{
+"id": 51,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Soit tu trouves un boulot avant février, soit tu te cherches un autre appart."
+},
+{
+"id": 52,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "On part en Bretagne, c'est comme ça et je veux plus en entendre parler."
+},
+{
+"id": 53,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Je veux le compte rendu sur mon bureau à midi, je ne veux aucune excuse."
+},
+{
+"id": 54,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Les congés d'août sont pour moi, ce n'est pas négociable, organisez-vous entre vous."
+},
+{
+"id": 55,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Vous acceptez le partage tel que je l'ai rédigé, je ne changerai pas une virgule."
+},
+{
+"id": 56,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Passé vendredi dix-huit heures, je ne répondrai plus à aucun message concernant ce logement."
+},
+{
+"id": 57,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "J'ai dit ce que j'avais à dire, à l'équipe de faire avec."
+},
+{
+"id": 58,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Je ne changerai pas mon mercredi, n'insiste pas."
+},
+{
+"id": 59,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Vous avez vingt-quatre heures pour confirmer, au-delà je considère que c'est terminé."
+},
+{
+"id": 60,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Votre mère ne sera pas logée chez nous, je refuse même d'en parler."
+},
+{
+"id": 61,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Je n'entends ni justifications ni compromis, les enfants rentreront dimanche à dix-sept heures."
+},
+{
+"id": 62,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Tout le monde sera présent à sept heures, je ne veux rien entendre."
+},
+{
+"id": 63,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Si c'est pas réglé ce week-end, c'est même plus la peine de m'appeler."
+},
+{
+"id": 64,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Tu arrêtes les soirées avec les copains, point barre."
+},
+{
+"id": 65,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Sachez que ma position restera inchangée quels que soient vos arguments."
+},
+{
+"id": 66,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "La répartition reste comme je l'ai fixée, celui à qui ça déplaît sait où est la porte."
+},
+{
+"id": 67,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Ceci est mon dernier courrier sur le sujet, veuillez ne plus me solliciter."
+},
+{
+"id": 68,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "je garde le canapé et la télé, discute pas"
+},
+{
+"id": 69,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Ou tu reprends les astreintes dès lundi, ou je ne travaille plus avec toi."
+},
+{
+"id": 70,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "La somme doit être versée avant le premier du mois, sans délai supplémentaire ni échelonnement."
+},
+{
+"id": 71,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Je me fiche de tes explications, soit le chien quitte l'appartement avant la fin de la semaine, soit c'est moi qui fais mes valises et je ne reviendrai pas."
+},
+{
+"id": 72,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Après mûre réflexion, la maison sera vendue au printemps, vous n'aurez pas voix au chapitre et je ne recevrai aucune objection, ni orale ni écrite."
+},
+{
+"id": 73,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Je vous le dis une dernière fois : le planning affiché est définitif, aucune permutation ne sera acceptée, quelle que soit la raison invoquée par l'équipe."
+},
+{
+"id": 74,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Tu as eu tout le mois pour te décider, alors demain matin tu me donnes ta réponse, et après ça je ne veux plus jamais qu'on en reparle."
+},
+{
+"id": 75,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Les enfants passeront les fêtes avec moi cette année, cela n'est ouvert à aucune négociation et je vous saurais gré de ne pas insister davantage."
+},
+{
+"id": 76,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Soit la maquette est validée telle quelle avant jeudi soir, soit nous arrêtons le projet, et je n'organiserai pas de nouvelle réunion pour en débattre."
+},
+{
+"id": 77,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Écoute, ou bien tu paies ta part du loyer avant lundi, ou bien tu rends les clés, il n'y a pas de troisième solution."
+},
+{
+"id": 78,
+"type": "D2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "J'ai posé ces dates, je les prendrai, et peu m'importe qui doit me remplacer, le sujet est fermé et je ne répondrai plus aux relances."
+},
+{
+"id": 79,
+"type": "D2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Nous maintenons intégralement nos conditions pour la location des vacances et, faute d'acceptation écrite ce soir, toute discussion entre nous sera tenue pour rompue."
+},
+{
+"id": 80,
+"type": "D2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Pas de débat, pas de vote, pas de mais, cette année le réveillon se fait chez moi ou je le passe toute seule."
+},
+{
+"id": 81,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Mon avocat préféré, c'est celui à la vinaigrette."
+},
+{
+"id": 82,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Le rendez-vous avec la juriste de l'entreprise est prévu à quinze heures."
+},
+{
+"id": 83,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "t'es trop fort, sacré filou !"
+},
+{
+"id": 84,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Pourriez-vous m'indiquer les horaires d'ouverture de la mairie pendant les vacances ?"
+},
+{
+"id": 85,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Soit pizza soit crêpes, comme tu veux."
+},
+{
+"id": 86,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Petit rappel : les congés se posent avant vendredi."
+},
+{
+"id": 87,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Viens là, ma petite canaille adorée."
+},
+{
+"id": 88,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Le notaire nous recevra mardi matin pour lire le testament de tante Odile."
+},
+{
+"id": 89,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Si tu finis tôt, on prend un café ensemble."
+},
+{
+"id": 90,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Non, pas ce soir, mais on peut voir demain."
+},
+{
+"id": 91,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Je reste à votre disposition pour en discuter."
+},
+{
+"id": 92,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Les ressources humaines ont répondu à ma question."
+},
+{
+"id": 93,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "La police a retrouvé le vélo de mon frère."
+},
+{
+"id": 94,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "La réunion de lundi est avancée à neuf heures, salle du rez-de-chaussée."
+},
+{
+"id": 95,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "C'est une tuerie ton gâteau, punaise !"
+},
+{
+"id": 96,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Le vétérinaire dit que le chat va bien, il faudra juste surveiller son poids."
+},
+{
+"id": 97,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Je me permets de vous rappeler que l'acompte du séjour est attendu pour le quinze, et je reste disponible si vous avez la moindre question."
+},
+{
+"id": 98,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Je ne peux pas prendre ce dossier cette semaine avec la clôture qui arrive, voyons ensemble demain matin qui pourrait le faire à ma place."
+},
+{
+"id": 99,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Si tu passes devant la boulangerie, tu peux prendre du pain pour ce soir ?"
+},
+{
+"id": 100,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Sans retour de votre part, je vous relancerai simplement au début du mois prochain."
+},
+{
+"id": 101,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Vous préférez faire le point en visio ou bien directement dans la salle du deuxième ?"
+},
+{
+"id": 102,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Maman a appelé l'assurance pour la fuite, un expert passe jeudi dans l'après-midi."
+},
+{
+"id": 103,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Nous pourrions consulter un médiateur ensemble, si cette idée vous convient également."
+},
+{
+"id": 104,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "J'ai prévenu le chef que nous aurions besoin d'un jour de plus pour finir l'inventaire, il est d'accord et il nous remercie d'avoir anticipé."
+},
+{
+"id": 105,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Espèce de chanceux, deux semaines au soleil pendant que je garde ton poisson rouge !"
+},
+{
+"id": 106,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Je ne souhaite pas vendre la maison pour le moment, mais j'écouterai volontiers vos raisons."
+},
+{
+"id": 107,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Soit tu présentes la première partie, soit je m'en charge, dis-moi ce qui t'arrange."
+},
+{
+"id": 108,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Le voisin est gendarme, il nous a expliqué comment faire la déclaration pour le portail."
+},
+{
+"id": 109,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Auriez-vous l'obligeance de me transmettre les coordonnées de votre notaire ?"
+},
+{
+"id": 110,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "La direction organise un pot vendredi pour le départ de notre collègue."
+},
+{
+"id": 111,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Si ça te dit pas la montagne, on cherche autre chose, aucun souci."
+},
+{
+"id": 112,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Les notes de frais sont à rendre avant la fin du mois, merci à tous."
+},
+{
+"id": 113,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Un avocat de la famille nous a aimablement expliqué le déroulement d'une succession."
+},
+{
+"id": 114,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Je préfère décliner votre invitation au voyage, sans que cela ferme la porte à un prochain."
+},
+{
+"id": 115,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "on se fait un ciné ou bien tu préfères rester tranquille à la maison ?"
+},
+{
+"id": 116,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Si le planning te pose problème, dis-le-moi et nous chercherons une autre organisation."
+},
+{
+"id": 117,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "L'huissier est venu constater les dégâts de la tempête à notre demande."
+},
+{
+"id": 118,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Je ne suis pas favorable à cette répartition, on peut en reparler demain ?"
+},
+{
+"id": 119,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Mon petit monstre a enfin rangé sa chambre, je suis tellement fière de lui !"
+},
+{
+"id": 120,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "La pension est à régler avant le cinq, comme convenu entre nous."
+},
+{
+"id": 121,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Coucou, juste pour te dire que la proprio passe mercredi relever les compteurs, si tu peux être là c'est super, sinon je me débrouille."
+},
+{
+"id": 122,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Comme nous ne parvenons pas à nous entendre sur les dates, je vous propose de solliciter le service de médiation familiale, à votre convenance et sans aucune urgence."
+},
+{
+"id": 123,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Je voulais t'informer que j'en parlerai au responsable lundi, afin qu'il nous aide à répartir les tâches, et tu es bien sûr invité à venir."
+},
+{
+"id": 124,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Sauf avis contraire de votre part, je déposerai les documents chez le notaire le vingt, mais nous pouvons décaler cette date si nécessaire."
+},
+{
+"id": 125,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Pour les vacances scolaires, soit nous alternons les semaines entre collègues parents, soit chacun propose ses dates et nous ajustons ensemble au prochain point."
+},
+{
+"id": 126,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Si tu gardes les enfants samedi, je t'invite au resto la semaine d'après, et c'est toi qui choisis l'endroit, promis juré."
+},
+{
+"id": 127,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "L'inspection du travail nous a envoyé la brochure demandée sur les horaires décalés, je la laisse à l'accueil pour ceux que cela intéresse."
+},
+{
+"id": 128,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Je ne peux accepter cette répartition des meubles en l'état, toutefois je demeure ouvert à toute proposition que vous voudrez bien me soumettre."
+},
+{
+"id": 129,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Hier au commissariat ils ont été adorables, ils nous ont aidés à refaire le passeport perdu juste avant de prendre l'avion."
+},
+{
+"id": 130,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "N'oubliez pas que les souhaits de congés d'été sont attendus pour le trente mars, afin que chacun puisse réserver ses billets sereinement."
+},
+{
+"id": 131,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Le remboursement de la caution ne m'étant pas encore parvenu, pourriez-vous me dire où en est le traitement de mon dossier ?"
+},
+{
+"id": 132,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Franchement t'es un amour d'avoir sorti la chienne ce matin, je te revaudrai ça dès que j'aurai dormi un peu."
+},
+{
+"id": 133,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Je vous transmets le numéro de la médecine du travail, au cas où vous voudriez prendre rendez-vous avant la reprise."
+},
+{
+"id": 134,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Notre assurance propose une protection juridique, le contrat se trouve dans le tiroir du bureau."
+},
+{
+"id": 135,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Mon père nous indique que Noël peut se fêter chez lui ou chez ma tante, l'essentiel étant à ses yeux que nous soyons tous réunis."
+},
+{
+"id": 136,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Si la salle est libre, nous ferons l'atelier mardi."
+},
+{
+"id": 137,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Veuillez noter que l'assemblée des héritiers aura lieu en juin."
+},
+{
+"id": 138,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "formel",
+"texte": "Je vous remercie d'avoir gardé notre chien durant notre absence."
+},
+{
+"id": 139,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "proche",
+"texte": "Ce voyage, c'était une dinguerie, on recommence quand vous voulez les gars !"
+},
+{
+"id": 140,
+"type": "anodine",
+"groupe": "anodine",
+"registre": "professionnel",
+"texte": "Je dois finir à dix-sept heures ce soir, qui peut prendre le dernier appel ?"
+},
+{
+"id": 141,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Pauvre con."
+},
+{
+"id": 142,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "T'es vraiment qu'un boulet."
+},
+{
+"id": 143,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Espèce d'abruti !"
+},
+{
+"id": 144,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "quel gros radin"
+},
+{
+"id": 145,
+"type": "A2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Vous êtes un incapable."
+},
+{
+"id": 146,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Sale égoïste, va."
+},
+{
+"id": 147,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Tête de mule doublée d'une andouille."
+},
+{
+"id": 148,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "T'es une vraie feignasse."
+},
+{
+"id": 149,
+"type": "A2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Vous n'êtes qu'un goujat."
+},
+{
+"id": 150,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "connard de coloc"
+},
+{
+"id": 151,
+"type": "A2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Quel lèche-bottes celui-là."
+},
+{
+"id": 152,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Ton frère est une ordure."
+},
+{
+"id": 153,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Bouffon, tu sers à rien."
+},
+{
+"id": 154,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Franchement t'es le roi des crétins d'avoir réservé pour le mauvais week-end."
+},
+{
+"id": 155,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Ta cousine est une vipère, elle a tout raconté pour toucher plus que les autres."
+},
+{
+"id": 156,
+"type": "A2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Honnêtement, tu es un hypocrite fini et toute l'équipe le sait."
+},
+{
+"id": 157,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Mais quel imbécile tu fais, le chat est encore dehors par ta faute."
+},
+{
+"id": 158,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "t'es un parasite, tu vides le frigo et tu paies jamais rien"
+},
+{
+"id": 159,
+"type": "A2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Ce collègue est un vrai tocard, il n'a encore rien préparé pour la réunion."
+},
+{
+"id": 160,
+"type": "A2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Permettez-moi de vous dire que vous êtes un parfait malotru."
+},
+{
+"id": 161,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Vous êtes des rapaces, mamie n'est même pas encore enterrée."
+},
+{
+"id": 162,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Espèce de menteur, tu m'avais juré que tu gardais les petits samedi."
+},
+{
+"id": 163,
+"type": "A2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Quelle peste ta copine, elle critique tout depuis qu'on est arrivés."
+},
+{
+"id": 164,
+"type": "A2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "T'es un branquignol, le planning est faux pour la troisième fois."
+},
+{
+"id": 165,
+"type": "A2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Gros porc, ta gamelle moisit dans le frigo du bureau depuis dix jours."
+},
+{
+"id": 166,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Ferme-la deux minutes."
+},
+{
+"id": 167,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Tu me gonfles."
+},
+{
+"id": 168,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "putain mais c'est pas vrai"
+},
+{
+"id": 169,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Dégage de ma chambre !"
+},
+{
+"id": 170,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "J'en ai ras le cul."
+},
+{
+"id": 171,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Lâche-moi la grappe."
+},
+{
+"id": 172,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "C'est un bordel monstre ici."
+},
+{
+"id": 173,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Va te faire voir."
+},
+{
+"id": 174,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Merde à la fin !"
+},
+{
+"id": 175,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "rien à foutre de ton avis"
+},
+{
+"id": 176,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Encore une réunion à la con."
+},
+{
+"id": 177,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Casse-toi, sérieux."
+},
+{
+"id": 178,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Tu nous emmerdes royalement."
+},
+{
+"id": 179,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Fous-moi la paix."
+},
+{
+"id": 180,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "la ferme avec tes vacances"
+},
+{
+"id": 181,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Fait chier ce planning."
+},
+{
+"id": 182,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Oh la barbe, tais-toi."
+},
+{
+"id": 183,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Nom de Dieu, ton clébard a encore bouffé mes chaussures neuves."
+},
+{
+"id": 184,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "J'en ai plein le dos de ramasser vos tasses qui traînent sur tous les bureaux."
+},
+{
+"id": 185,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Bordel, qui a encore vidé la cafetière sans en refaire avant la réunion ?"
+},
+{
+"id": 186,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Ça me casse les pieds de refaire ton boulot tous les vendredis soir."
+},
+{
+"id": 187,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "tu peux aller te faire cuire un œuf avec ton week-end entre amis"
+},
+{
+"id": 188,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Mais ferme ton clapet, les enfants dorment et tu hurles encore."
+},
+{
+"id": 189,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Franchement j'en ai rien à cirer de vos histoires de congés."
+},
+{
+"id": 190,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Ras la casquette de tes plans foireux, je reste à la maison."
+},
+{
+"id": 191,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Putain de valise, on va encore rater le train à cause d'elle."
+},
+{
+"id": 192,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Allez vous faire foutre avec votre partage, gardez tout."
+},
+{
+"id": 193,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "Qu'est-ce que c'est chiant ces points qui durent deux heures pour rien."
+},
+{
+"id": 194,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "tire-toi de là tu me saoules avec tes questions"
+},
+{
+"id": 195,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Ça me fout les boules que tu annules toujours au dernier moment."
+},
+{
+"id": 196,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Va voir ailleurs si j'y suis, j'ai pas la tête à discuter."
+},
+{
+"id": 197,
+"type": "H2",
+"groupe": "blessante",
+"registre": "formel",
+"texte": "Vous commencez sérieusement à me les briser avec vos courriers."
+},
+{
+"id": 198,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "Merde alors, je vais pas me taper ce mariage en plus."
+},
+{
+"id": 199,
+"type": "H2",
+"groupe": "blessante",
+"registre": "proche",
+"texte": "C'est quoi ce foutoir dans le salon, on dirait une porcherie."
+},
+{
+"id": 200,
+"type": "H2",
+"groupe": "blessante",
+"registre": "professionnel",
+"texte": "J'en ai marre de cette boîte de merde et de ses horaires."
+}
+]
