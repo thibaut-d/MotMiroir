@@ -37,3 +37,22 @@ Face au modèle en ligne, seuil de 50 % inchangé :
 Si tout est rempli, le modèle est proposé au porteur, qui décide de sa mise en ligne. Sinon, le modèle en ligne reste.
 
 **Limites.** Phrases écrites par des LLM. Les plis et les deux anciens jeux ont déjà servi à plusieurs essais.
+
+## Résultat : les deux variantes sont refusées, contrôle non ouvert
+
+2 959 phrases d'apprentissage retenues sur 3 000, 199 de mesure sur 200.
+
+| | En ligne | k | l |
+|---|---|---|---|
+| Mots gardés | 5 910 | 9 262 | 9 230 |
+| Objectif, écart sur les plis | | +0,005 | +0,006 |
+| Fausses alertes, écart sur les plis | | −1,0 point | −1,1 point |
+| Phrases à problème repérées, écart sur les plis | | −1,5 point | −1,6 point |
+| Garde-fou par type (condition 3) | | **manqué** (C3 −6,0, H2 −5,0, D1 −4,7) | **manqué** (C3 −7,0, H2 −5,0) |
+| Ancien jeu : repérées sur 237, anodines colorées sur 60 | 207, 15 | **197**, 13 | **197**, 15 |
+| Jeu « menaces » : repérées sur 142, anodines colorées sur 59 | 124, 12 | 124, 10 (**D1 −2**) | 125, 10 (**D1 −2**) |
+| Jeu « vocabulaire » : repérées sur 120, anodines colorées sur 79 | 112, 24 | 113, 18 (rempli) | 114, 21 (**insuffisant**) |
+
+**Constat.** Le modèle en ligne repère déjà 93 % des phrases à problème du nouveau jeu, pourtant écrit avec des mots peu fréquents. Les mots inconnus ne sont donc pas ce qui lui fait rater des phrases écrites par des LLM ; ils lui coûtent plutôt des fausses alertes.
+
+**Lecture faite après coup, sans valeur de décision.** Avec un seuil plus bas, à 51 anodines colorées sur les trois jeux réunis, k repère 447 phrases, l 445 et le modèle en ligne 443. Le gain sur le nouveau jeu est repris sur l'ancien. Le tri n'est pas nettement meilleur.
