@@ -110,3 +110,32 @@ Demandé par le porteur le 24 décembre 2026. Écrit avant la rédaction des phr
 - **Règle** : celle du second essai, sans aucun changement, face à `N+llm+ajout-n`. Contrôle « vocabulaire », jamais ouvert, une fois.
 
 **Limite.** Les classes ont été choisies d'après l'ancien jeu et les plis : leurs progrès sur ces mesures seront un peu flatteurs. Le contrôle, lui, est neuf, mais n'a pas de décompte par classe.
+
+### Résultat du troisième essai : q et r refusées à 50 %, contrôle toujours fermé
+
+910 phrases retenues sur 920.
+
+| | En ligne (n) | q | r |
+|---|---|---|---|
+| Mots gardés | 6 279 | 9 723 | 9 682 |
+| Objectif, écart sur les plis | | +0,011 | +0,010 |
+| Fausses alertes, écart sur les plis | | −1,3 point | −1,5 point |
+| Phrases à problème repérées, écart sur les plis | | −0,3 point | −0,9 point |
+| Condition 3 | | **manquée** (H1 −11,1 ; 5 permis) | **manquée** (H1 −12,6 ; D3 −7,4 ; F1 −3,0) |
+| Trois autres jeux : colorées et nommées sur 495, anodines colorées sur 166 | 438, 252, 44 | **425**, 261, 41 | **433**, **249**, 43 |
+| Jeu « vocabulaire » : colorées et nommées sur 120, anodines colorées sur 79 | 111, 47, 19 | 114, 71, 15 | 115, 71, 17 |
+| Fichier compressé | 854 Ko | 1 210 Ko | 1 167 Ko |
+
+Avec les phrases par classe, q perd moins que o sur A4, C3 et F2 dans les plis, et davantage sur H1, D3 et F1.
+
+**Lecture faite après coup, sans valeur de décision : q selon le seuil de la tête générale.** Le modèle en ligne reste à 50 %.
+
+| | En ligne, 50 % | q, 50 % | q, 45 % | q, 42,5 % | q, 40 % |
+|---|---|---|---|---|---|
+| Plis : phrases à problème repérées | 78,5 % | 78,2 % | 81,1 % | 82,6 % | 83,8 % |
+| Plis : fausses alertes | 4,4 % | 3,1 % | 4,2 % | 4,8 % | 5,5 % |
+| Plis : condition 3 | | non (H1 −11,1) | non (H1 −6,7) | **oui** (H1 −4,4) | **oui** |
+| Trois autres jeux : colorées, nommées, anodines colorées | 438, 252, 44 | 425, 261, 41 | 440, 265, 45 | 444, 267, 45 | 445, 267, 45 |
+| Jeu « vocabulaire » : colorées, nommées, anodines colorées | 111, 47, 19 | 114, 71, 15 | 116, 71, 20 | 116, 71, 20 | 116, 71, 21 |
+
+À 42,5 %, seuil le plus haut des cinq essayés où la condition 3 passe, il manque à la règle une anodine sur les trois autres jeux et une sur le jeu « vocabulaire ».
