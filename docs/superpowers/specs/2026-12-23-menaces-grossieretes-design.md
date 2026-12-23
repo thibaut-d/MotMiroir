@@ -80,3 +80,7 @@ Aucune phrase aujourd'hui colorée ne peut cesser de l'être : il n'y a donc pas
 | Anodines colorées, nouveau jeu (sur 59) | 12 | **14** | **15** |
 
 Le seuil 0,8 colorerait le témoin du voisin, mais échange 3 points de repérage contre 2 points de fausses alertes. Le modèle et sa règle d'affichage restent inchangés. L'option `certitude` existe en Python, éteinte par défaut ; la page ne l'a pas.
+
+## Piste discrète, sans couleur
+
+Accord du porteur le 23 décembre 2026, pour la version d'essai privée seulement. Quand la règle au seuil 0,8 aurait coloré une phrase, la page affiche « Piste à vérifier » avec le critère, son score et son conseil, sans couleur. La piste disparaît quand le LLM juge la phrase sans problème. Le modèle et les couleurs ne changent pas. Limite : le score dépend du registre ; le témoin du voisin est à 0,84 en « vouvoiement » mais à 0,57 en « non précisé », sans piste dans ce cas.

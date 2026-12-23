@@ -72,6 +72,15 @@
   taper(X[0].texte + "!");
   vrai($("#perime").textContent.includes("Le message a changé depuis le second avis."), "marqué après modification");
 
+  // Une piste que le LLM n'a pas retenue disparaît.
+  $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
+  taper("Soit vous le faites taire, soit j'appelle la mairie.");
+  egal($$("#calque .piste").length, 1, "piste avant l'avis");
+  REPONSES["/api/avis"] = [200, { phrases: [{ n: 1, verdict: "rien", criteres: [], remarque: "" }], conseil: "Rien.", alerte: "aucune", modele: "m", source: "direct" }];
+  bouton.click(); await attendre(20);
+  egal([$$("#calque .piste").length, $("#fiche").hidden], [0, true], "piste écartée par le LLM");
+  $("#registre").value = "proche"; $("#registre").dispatchEvent(new Event("change"));
+
   // Double clic, et modification pendant l'attente.
   n = avis().length;
   REPONSES["/api/avis"] = async () => { await attendre(80); return repondre()(); };

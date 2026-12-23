@@ -10,6 +10,7 @@
   const VERDICTS = { confirme: "Confirmé", fausse_alerte: "Fausse alerte", manque: "Ajouté par le LLM" };
   const PROCHE = 0.35; // une famille reconnue est précisée par son critère le plus probable au-dessus de ce score
   const PISTE = 0.3; // sans raison retenue, la famille la plus probable au-dessus de ce score sert de piste
+  const CERTITUDE = 0.8; // un critère non confirmé donne une piste, sans couleur, au-dessus de ce score
   const RAISONS_MAX = 3;
 
   function creer(balise, classe, texte) {
@@ -40,6 +41,8 @@
     const a = MM.analyser(M, texte, registre.value);
     a.g = a.familles.includes("G") || Object.keys(a.criteres).some((c) => c[0] === "G");
     a.p = MM.probabilites(M, MM.sansCitations(texte), registre.value);
+    a.piste = a.teinte !== "aucune" || a.g ? "" : Object.keys(G.criteres)
+      .filter((c) => c[0] !== "G" && a.p[c] >= CERTITUDE).sort((x, y) => a.p[y] - a.p[x])[0] || "";
     return a;
   }
 
@@ -47,12 +50,15 @@
     const v = avis && avis.registre === registre.value && avis.phrases.get(phrase.texte);
     return v && v.verdict !== "rien" ? v : null;
   }
-  const marque = (phrase) => ({ fausse_alerte: "leve", manque: "ajout" })[(verdict(phrase) || {}).verdict] || "";
+  // Une piste ne tient que tant que le LLM ne s'est pas prononcé sur la phrase.
+  const enPiste = (p) => !!p.analyse && !!p.analyse.piste && !(avis && avis.registre === registre.value && avis.phrases.has(p.texte));
+  const marque = (phrase) => ({ fausse_alerte: "leve", manque: "ajout" })[(verdict(phrase) || {}).verdict] || (enPiste(phrase) ? "piste" : "");
   const signalee = (a) => !!a && (a.teinte !== "aucune" || a.g);
-  const aRevoir = (p) => signalee(p.analyse) || !!verdict(p);
+  const aRevoir = (p) => signalee(p.analyse) || !!verdict(p) || enPiste(p);
 
   // Toutes les raisons retenues, de la plus probable à la moins probable, chacune avec son conseil.
   function expliquer(a) {
+    if (a.piste) return [{ ...G.criteres[a.piste], libelle: G.criteres[a.piste].libelle + " ?", p: a.p[a.piste] }];
     const codes = Object.keys(a.criteres), familles = [];
     for (const f of a.familles) {
       if (codes.some((c) => c[0] === f)) continue;
@@ -105,6 +111,7 @@
     if (rang < 0) return;
     const tete = creer("div", "fiche-tete");
     const niveau = v ? creer("span", "niveau renfort", VERDICTS[v.verdict])
+      : enPiste(p) ? creer("span", "niveau piste", "Piste à vérifier")
       : creer("span", "niveau t-" + p.analyse.teinte, NIVEAUX[p.analyse.teinte]);
     tete.append(niveau);
     if (liste.length > 1) {
@@ -121,7 +128,7 @@
         bouton("1", "›", "Phrase signalée suivante"));
       tete.append(pas);
     }
-    fiche.append(tete, creer("p", liste.length > 1 ? "citee" : "cache", p.texte));
+    fiche.append(tete, creer("p", liste.length > 1 || enPiste(p) ? "citee" : "cache", p.texte));
     if (v) {
       const noms = v.criteres.map((c) => G.criteres[c].libelle).join(", ");
       const bloc = creer("div", "raison");
@@ -134,7 +141,9 @@
 
   function afficher() {
     const n = etat.phrases.length, revoir = etat.phrases.filter(aRevoir), lues = etat.phrases.filter((p) => p.analyse).length;
-    const reste = revoir.filter((p) => (verdict(p) || {}).verdict !== "fausse_alerte").length;
+    const pistes = revoir.filter(enPiste).length;
+    const reste = revoir.filter((p) => (verdict(p) || {}).verdict !== "fausse_alerte").length - pistes;
+    const suite = pistes > 1 ? pistes + " pistes à vérifier." : "une piste à vérifier.";
     if (!etat.phrases[choisie] || !aRevoir(etat.phrases[choisie])) {
       const poids = (p) => (p.analyse ? RANG[p.analyse.teinte] : 0);
       choisie = revoir.length ? etat.phrases.indexOf(revoir.reduce((x, y) => (poids(y) > poids(x) ? y : x))) : -1;
@@ -142,7 +151,8 @@
     }
     rendreFiche();
     resume.textContent = !n ? "Chaque phrase est relue quand vous la terminez."
-      : reste ? (reste > 1 ? reste + " phrases à revoir" : "1 phrase à revoir") + " sur " + n + "."
+      : reste ? (reste > 1 ? reste + " phrases à revoir" : "1 phrase à revoir") + " sur " + n + (pistes ? ", et " + suite : ".")
+      : pistes ? "Rien de net, mais " + suite
       : lues < n ? "Chaque phrase est relue quand vous la terminez."
       : "Rien n'est signalé. Cela ne garantit pas que le message passera bien.";
     const alertes = etat.phrases.filter((p) => p.analyse).map((p) => global.MotMiroirAlerte.reperer(p.texte));
