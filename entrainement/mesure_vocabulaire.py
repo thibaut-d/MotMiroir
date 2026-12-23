@@ -1,10 +1,10 @@
-"""Vocabulaire enrichi : 25 plis, puis les trois jeux de mesure. N'affiche que des décomptes.
+"""Vocabulaire enrichi, face au modèle en ligne : 25 plis, puis les quatre jeux de mesure. N'affiche que des décomptes.
 
 Usage : python -m entrainement.mesure_vocabulaire SORTIE.json
         python -m entrainement.mesure_vocabulaire --controle VARIANTE SORTIE.json   (une seule fois)
         python -m entrainement.mesure_vocabulaire --exporter VARIANTE MODELE.js
 
-Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md. Une relance reprend les plis déjà mesurés.
+Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md, « Second essai ». Une relance reprend les plis déjà mesurés.
 """
 import os
 
@@ -16,16 +16,19 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from entrainement import mesure_vecteurs as mv
-from entrainement.decision import ALERTES_COURTES, EN_LIGNE, GARDE_FOU, LEGERES, ecart, pertes, sans_perte
+from entrainement.decision import ALERTES_COURTES, GARDE_FOU, ecart, pertes, sans_perte
 from entrainement.donnees import FAMILLES_ROUGES, ajoutees, courtes_retenues, exemples, historiques, variantes_llm
-from entrainement.entrainer import ajuster, elaguer, evaluer, exporter, libelles
+from entrainement.entrainer import ELAGAGE, ajuster, elaguer, evaluer, exporter, libelles
+from entrainement.inference import analyser, charger_modele
+from entrainement.mesure_nommer import lire
 from entrainement.pretraitement import traits
 from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, reperage
 
 N = mv.C + "vocabulaire/"
-VARIANTES = {"k": 1.6, "l": 1.0}  # poids total de l'ajout, rapporté à la base
-JEUX = {**mv.JEUX, "vocabulaire": N + "mesure.jsonl"}
-AJOUTS = ("ajout-", "cible-", "polie-", "vocabulaire-")
+EN_LIGNE, LIVRE = "N+llm+ajout-n", "app/modele-donnees.js"
+VARIANTES = {"o": 1.5 * (5712 + 2959) / 5712, "p": 1.5}  # poids total de l'ajout, rapporté à la base
+ANCIENS = ("ancien", "menaces", "parle")
+AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-")
 TETES = frozenset(n for n in libelles() if not n.startswith("P")) | {"rouge"}
 
 
@@ -45,22 +48,24 @@ def vocabulaire(chemin):
 
 
 def apprendre(variante, numero=None):
-    if variante == "en ligne":
-        return mv.apprendre(variante, numero)[::2]
+    """(modèle, évaluation). « en ligne » refait le modèle livré, sans le vocabulaire, pour vérifier ce code."""
     V1, C = mv.V1, mv.C
     exs = [e for e in exemples(V1 + "base.jsonl") if e["split"] != "test"]
     messages = {e["message"] for e in exs}
+    voc = [] if variante == "en ligne" else vocabulaire(N + "apprentissage.jsonl")
     originaux, donnees, evaluation = donnees_du_pli(
         exs, messages if numero is None else plis(messages)[numero][0], EN_LIGNE,
         variantes_llm(V1 + "augmentation/positifs/positifs.jsonl"), numero or 0,
         historique=historiques(mv.PRIVE + "complement/corpus.json", V1 + "historique/bilan.json"),
         complement=courtes_retenues(C + "apprentissage.jsonl", "complement"), ajout=ajoutees(C + "ajout/apprentissage.jsonl"),
-        cible=ajoutees(C + "cible/apprentissage.jsonl", "cible"),
-        polies=ajoutees(C + "cible2/apprentissage.jsonl", "polie") + vocabulaire(N + "apprentissage.jsonl"))
-    part = VARIANTES[variante]
+        cible=ajoutees(C + "cible/apprentissage.jsonl", "cible"), polies=ajoutees(C + "cible2/apprentissage.jsonl", "polie"),
+        recours=ajoutees(C + "recours/apprentissage.jsonl", "recours"),
+        parlees=ajoutees(C + "parle/apprentissage.jsonl", "parlee") + voc)
+    # donnees_du_pli donne à l'ajout 1,5 fois la base, vocabulaire compris.
+    part = VARIANTES.get(variante, 1.5) / 1.5
     donnees = [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees]
     modele, _ = ajuster(originaux, donnees, evaluation or originaux[:1], graine=1, **REGLAGES)
-    return elaguer(modele, *LEGERES[EN_LIGNE]), evaluation
+    return elaguer(modele, ELAGAGE), evaluation
 
 
 def pli(variante, numero):
@@ -71,67 +76,88 @@ def pli(variante, numero):
             "mots": sum(t.startswith("m:") for t in modele["traits"]), "reperage": reperage(modele, evaluation, traits)}
 
 
-def compter(variante, jeux):
-    from entrainement.inference import analyser
-    modele, _ = apprendre(variante)
-    sortie = {"mots": sum(t.startswith("m:") for t in modele["traits"])}
-    for nom, chemin in jeux.items():
-        n = sortie[nom] = {}
-        for l in map(json.loads, Path(chemin).read_text(encoding="utf-8").splitlines()):
-            if not l["rejets"]:
-                c = n.setdefault("anodine" if l["groupe"] == "anodine" else l["type"], [0, 0])
-                c[0] += analyser(modele, l["texte"], "non_precise")["teinte"] != "aucune"
-                c[1] += 1
-    return sortie
+def jeux():
+    """{jeu: [(texte, anodine, critères attendus)]}, contrôle exclu."""
+    def lignes(chemin):
+        return [l for l in map(json.loads, Path(chemin).read_text(encoding="utf-8").splitlines()) if not l["rejets"]]
+    return {"ancien": [(l["texte"], l["groupe"] == "anodine", {l["type"]}) for l in lignes(mv.C + "cible/mesure.jsonl")],
+            **{nom: [(l["texte"], l["groupe"] == "anodine", set(l["notes"])) for l in lire(lot, "mesure")]
+               for nom, lot in (("menaces", "recours"), ("parle", "parle"))},
+            "vocabulaire": [(l["texte"], l["groupe"] == "anodine", set(l["criteres"])) for l in lignes(N + "mesure.jsonl")]}
 
 
-def parts(n):
-    """(part de problèmes repérés, part d'anodines colorées)."""
-    b = [c for t, c in n.items() if t != "anodine"]
-    return sum(c[0] for c in b) / sum(c[1] for c in b), n["anodine"][0] / n["anodine"][1]
+def compter(modele, phrases):
+    n = {"colorees": 0, "nommees": 0, "problemes": 0, "anodines_colorees": 0, "anodines": 0}
+    for texte, anodine, attendus in phrases:
+        r = analyser(modele, texte, "non_precise")
+        vue = r["teinte"] != "aucune"
+        if anodine:
+            n["anodines"] += 1
+            n["anodines_colorees"] += vue
+        else:
+            n["problemes"] += 1
+            n["colorees"] += vue
+            n["nommees"] += bool(set(r["criteres"]) & attendus)
+    return n
 
 
-def verdict_vocabulaire(reference, variante):
-    """Condition 5 : +3 points repérés sans anodine de plus, ou -5 points d'anodines sans repérage de moins."""
-    (r, a), (R, A) = parts(reference), parts(variante)
-    return (R - r >= 0.03 - 1e-9 and A <= a) or (a - A >= 0.05 - 1e-9 and R >= r)
+def compter_jeux(variante):
+    modele = charger_modele(LIVRE) if variante == "livre" else apprendre(variante)[0]
+    return {"mots": sum(t.startswith("m:") for t in modele["traits"]), **{j: compter(modele, p) for j, p in jeux().items()}}
+
+
+def sans_recul(ref, n):
+    return n["colorees"] >= ref["colorees"] and n["nommees"] >= ref["nommees"] and n["anodines_colorees"] <= ref["anodines_colorees"]
+
+
+def verdict_anciens(ref, n):
+    """Condition 4."""
+    def somme(x):
+        return {c: sum(x[j][c] for j in ANCIENS) for c in x["ancien"]}
+    return sans_recul(somme(ref), somme(n)) and all(n[j]["colorees"] >= ref[j]["colorees"] - 2 for j in ANCIENS)
+
+
+def verdict_vocabulaire(ref, n):
+    """Condition 5."""
+    p, a = ref["problemes"], ref["anodines"]
+    return sans_recul(ref, n) and (n["colorees"] - ref["colorees"] >= 0.03 * p - 1e-9 or n["nommees"] - ref["nommees"] >= 0.05 * p - 1e-9
+                                   or ref["anodines_colorees"] - n["anodines_colorees"] >= 0.05 * a - 1e-9)
 
 
 def main(args):
     if args[0] == "--exporter":
         return exporter(apprendre(args[1])[0], args[2])
     if args[0] == "--controle":
-        jeu = {"controle": N + "controle.jsonl"}
-        with ProcessPoolExecutor(2) as e:
-            a, b = e.map(compter, ("en ligne", args[1]), (jeu, jeu))
-        (r, x), (R, X) = parts(a["controle"]), parts(b["controle"])
-        resultat = {"en ligne": a, args[1]: b, "accepte": R >= r and X <= x}
+        if Path(args[2]).exists():
+            raise SystemExit("contrôle déjà ouvert")
+        p = [(l["texte"], l["groupe"] == "anodine", set(l["criteres"]))
+             for l in map(json.loads, Path(N + "controle.jsonl").read_text(encoding="utf-8").splitlines()) if not l["rejets"]]
+        ref, n = compter(charger_modele(LIVRE), p), compter(apprendre(args[1])[0], p)
+        resultat = {"livre": ref, args[1]: n, "accepte": sans_recul(ref, n)}
         mv.ecrire(args[2], resultat)
         return print(json.dumps(resultat, ensure_ascii=False))
     sortie = Path(args[0])
     r = json.loads(sortie.read_text(encoding="utf-8")) if sortie.exists() else {"plis": {}, "jeux": {}}
     with ProcessPoolExecutor(10) as e:
-        taches = {e.submit(compter, v, JEUX): ("jeux", v) for v in ("en ligne", *VARIANTES) if v not in r["jeux"]}
+        taches = {e.submit(compter_jeux, v): ("jeux", v) for v in ("livre", "en ligne", *VARIANTES) if v not in r["jeux"]}
         taches.update({e.submit(pli, v, n): (v, str(n)) for v in VARIANTES for n in range(25) if str(n) not in r["plis"].get(v, {})})
         for t in as_completed(taches):
             v, n = taches[t]
             (r["jeux"] if v == "jeux" else r["plis"].setdefault(v, {}))[n] = t.result()
             mv.ecrire(sortie, r)
-    stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"]
-    mesures = {v: [stockes[v][str(n)] for n in range(25)] for v in (EN_LIGNE, "N+llm+citations")}
-    ref = r["jeux"]["en ligne"]
-    print("en ligne", ref)
+    ref = r["jeux"]["livre"]
+    print("livré", ref, "| refait à l'identique :", ref == r["jeux"]["en ligne"])
+    stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"][EN_LIGNE]
+    mesures = {EN_LIGNE: [stockes[str(n)] for n in range(25)]}
     for v in VARIANTES:
         mesures[v] = [r["plis"][v][str(n)] for n in range(25)]
         o, f, j = ecart(mesures, v, EN_LIGNE, "objectif"), ecart(mesures, v, EN_LIGNE, "fausses_alertes"), r["jeux"][v]
-        print("==", v, {"1": o[0] >= GARDE_FOU, "2": f[0] <= ALERTES_COURTES,
-                        "3": sans_perte(mesures, v, EN_LIGNE) and sans_perte(mesures, v),
-                        "4": {k: mv.verdict_jeu(ref[k], j[k]) for k in mv.JEUX}, "5": verdict_vocabulaire(ref["vocabulaire"], j["vocabulaire"])})
+        print("==", v, {"1": o[0] >= GARDE_FOU, "2": f[0] <= ALERTES_COURTES, "3": sans_perte(mesures, v, EN_LIGNE),
+                        "4": verdict_anciens(ref, j), "5": verdict_vocabulaire(ref["vocabulaire"], j["vocabulaire"])})
         for c in ("objectif", "fausses_alertes", "rouge_rappel", "rouge_precision", "familles_f1_macro"):
             print("  ", c, round(sum(m[c] for m in mesures[v]) / 25, 4), [round(x, 4) for x in ecart(mesures, v, EN_LIGNE, c)])
-        for base in (EN_LIGNE, "N+llm+citations"):
-            print("   types face à", base, sorted((round(x, 3), g) for g, x in pertes(mesures, v, base).items())[:6])
-        print("  ", j, "vocabulaire :", [round(x, 3) for x in (*parts(ref["vocabulaire"]), *parts(j["vocabulaire"]))])
+        print("   types", sorted((round(x, 3), g) for g, x in pertes(mesures, v, EN_LIGNE).items())[:7])
+        print("  ", j)
 
 
 if __name__ == "__main__":

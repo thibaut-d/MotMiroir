@@ -56,3 +56,26 @@ Si tout est rempli, le modèle est proposé au porteur, qui décide de sa mise e
 **Constat.** Le modèle en ligne repère déjà 93 % des phrases à problème du nouveau jeu, pourtant écrit avec des mots peu fréquents. Les mots inconnus ne sont donc pas ce qui lui fait rater des phrases écrites par des LLM ; ils lui coûtent plutôt des fausses alertes.
 
 **Lecture faite après coup, sans valeur de décision.** Avec un seuil plus bas, à 51 anodines colorées sur les trois jeux réunis, k repère 447 phrases, l 445 et le modèle en ligne 443. Le gain sur le nouveau jeu est repris sur l'ancien. Le tri n'est pas nettement meilleur.
+
+## Second essai : face au vrai modèle en ligne
+
+Écrit avant la mesure. Pendant le premier essai, une autre session a mis en ligne `N+llm+ajout-n` (menaces, grossièretés et français parlé en plus, le problème nommé). Le premier essai comparait donc au modèle précédent. Ses variantes k et l n'ont rien à voir avec celles du même nom dans la règle « nommer le problème ».
+
+Mêmes phrases de vocabulaire, ajoutées à `N+llm+ajout-n` :
+
+| Variante | Poids total du corpus de 2021 | Poids total de l'ajout |
+|---|---|---|
+| `N+llm+ajout-o` | 0,5 fois la base | 2,28 fois la base (chaque phrase pèse comme aujourd'hui) |
+| `N+llm+ajout-p` | 0,5 fois la base | 1,5 fois la base, comme aujourd'hui |
+
+Une phrase est « nommée » si un critère affiché est aussi noté par l'annotateur (ancien jeu : le critère visé). Face à `N+llm+ajout-n` :
+
+1. plis : objectif, −0,01 au plus bas ;
+2. plis : fausses alertes, +1 point au plus ;
+3. plis : par type, 2 points de perte au plus (5 pour les petits groupes) ;
+4. les trois autres jeux de mesure (ancien, menaces, parlé) réunis : pas moins de phrases à problème colorées ni nommées, pas plus d'anodines colorées ; sur chacun, 2 phrases colorées de moins au plus ;
+5. jeu « vocabulaire » : au moins 3 points de phrases colorées en plus ou 5 points de phrases nommées en plus, sans anodine colorée de plus ; ou au moins 5 points d'anodines colorées en moins ; dans tous les cas, ni moins de colorées ni moins de nommées ;
+6. contrôle « vocabulaire », jamais ouvert, une fois, pour la meilleure en objectif parmi celles qui remplissent 1 à 5 : pas moins de colorées ni de nommées, pas plus d'anodines colorées ;
+7. 1,5 Mo compressé au plus.
+
+**Ce qui change dans la règle.** La condition 4 juge les jeux réunis, parce qu'ils sont trois et qu'une phrase d'écart sur un seul relève du hasard ; les variantes du premier essai, à −10 sur l'ancien jeu, l'auraient manquée aussi. Le nom du problème compte, puisque c'est ce qu'apporte le modèle en ligne. Le jeu « vocabulaire » a déjà servi une fois, en décomptes seulement ; seul le contrôle fait foi.

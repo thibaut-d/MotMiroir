@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from entrainement.mesure_vocabulaire import TETES, verdict_vocabulaire, vocabulaire
+from entrainement.mesure_vocabulaire import TETES, verdict_anciens, verdict_vocabulaire, vocabulaire
 from outils.vocabulaire import trancher
 
 
@@ -32,10 +32,17 @@ class Vocabulaire(unittest.TestCase):
         self.assertEqual(TETES - v[0]["connus"], {"C1", "fam:C", "B2"})
         self.assertFalse(any(t.startswith("P") for t in TETES))
 
-    def test_verdict(self):
-        r = {"vocabulaire": [70, 100], "anodine": [20, 100]}
-        for b, a, ok in ((73, 20, True), (72, 20, False), (75, 21, False), (70, 15, True), (69, 10, False)):
-            self.assertEqual(verdict_vocabulaire(r, {"vocabulaire": [b, 100], "anodine": [a, 100]}), ok)
+    def test_verdicts(self):
+        def n(c, k, a):
+            return {"colorees": c, "nommees": k, "problemes": 100, "anodines_colorees": a, "anodines": 100}
+        r = n(70, 40, 20)
+        for x, ok in ((n(73, 40, 20), True), (n(72, 40, 20), False), (n(70, 45, 20), True), (n(70, 40, 15), True),
+                      (n(75, 45, 21), False), (n(69, 50, 10), False), (n(80, 39, 10), False)):
+            self.assertEqual(verdict_vocabulaire(r, x), ok)
+        ref = {"ancien": r, "menaces": r, "parle": r}
+        self.assertTrue(verdict_anciens(ref, {"ancien": n(68, 40, 20), "menaces": n(71, 40, 19), "parle": n(71, 40, 21)}))
+        self.assertFalse(verdict_anciens(ref, {"ancien": n(67, 40, 20), "menaces": n(75, 40, 20), "parle": r}))
+        self.assertFalse(verdict_anciens(ref, {"ancien": n(69, 40, 20), "menaces": r, "parle": r}))
 
 
 if __name__ == "__main__":
