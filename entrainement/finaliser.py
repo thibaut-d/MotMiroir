@@ -8,7 +8,7 @@ import argparse
 import json
 from pathlib import Path
 
-from entrainement.decision import AJOUTS, COMPLEMENTS
+from entrainement.decision import AJOUTS, COMPLEMENTS, LEGERES
 from entrainement.donnees import ajoutees, courtes_retenues, exemples, historiques, paires_retenues, variantes_llm
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, exporter
 from entrainement.validation_croisee import REGLAGES, donnees_du_pli
@@ -28,7 +28,7 @@ def finaliser(base, positifs, validation, sortie, paires=None, courtes=None, his
             raise ValueError("le corpus historique a été mesuré avec N+llm seulement, et demande son bilan")
         retenu = "N+llm+historique"
     if complement:
-        if retenu != "N+llm+historique" or variante not in (*COMPLEMENTS, *AJOUTS):
+        if retenu != "N+llm+historique" or variante not in (*COMPLEMENTS, *AJOUTS, *LEGERES):
             raise ValueError("le complément demande le corpus historique et le nom de sa variante")
         retenu = variante
     exs = [e for e in exemples(base) if e["split"] != "test"]
@@ -44,7 +44,7 @@ def finaliser(base, positifs, validation, sortie, paires=None, courtes=None, his
     # Seuils fixes : val ne sert qu'au contrôle des probabilités, une phrase suffit.
     modele, _ = ajuster(originaux, donnees, originaux[:1], graine=1, **REGLAGES)
     modele["version"] = f"base-v1/{retenu}/{len(messages)}-messages/" + modele["version"]
-    modele = elaguer(modele, ELAGAGE)
+    modele = elaguer(modele, *LEGERES.get(retenu, (ELAGAGE,)))
     exporter(modele, sortie)
     return modele
 

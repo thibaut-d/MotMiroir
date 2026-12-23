@@ -21,20 +21,20 @@ from pathlib import Path
 
 from entrainement import pretraitement, pretraitement_v1
 from entrainement.augmentation import variantes_regles
-from entrainement.decision import AJOUTS, CIBLES, COMPLEMENTS, POLIES, SANS_SINCERES, decider
+from entrainement.decision import AJOUTS, CIBLES, COMPLEMENTS, LEGERES, POLIES, SANS_SINCERES, decider
 from entrainement.donnees import FAMILLES_ROUGES, ajoutees, cibles, courtes_retenues, equilibrer, exemples, historiques, paires_retenues, variantes_llm
-from entrainement.entrainer import ajuster, evaluer
+from entrainement.entrainer import ajuster, elaguer, evaluer
 from entrainement.inference import analyser
 from outils.augmentation_llm import ECARTES, RARES
 
 VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+confirmation", "N+llm+citations", "N+llm+paires",
-             "N+llm+courtes", "N+llm+historique", *COMPLEMENTS, *AJOUTS)
+             "N+llm+courtes", "N+llm+historique", *COMPLEMENTS, *AJOUTS, *LEGERES)
 DEMANDENT = {"N+llm+paires": "paires", "N+llm+courtes": "courtes", "N+llm+historique": "historique",
              **dict.fromkeys(COMPLEMENTS, "complement"), **dict.fromkeys(AJOUTS, "ajout"), **dict.fromkeys(CIBLES, "cible"),
-             **dict.fromkeys(POLIES, "polies")}
+             **dict.fromkeys((*POLIES, *LEGERES), "polies")}
 CONFIRMEES = ("N+llm+confirmation", "N+llm+citations", "N+llm+courtes", "N+llm+historique",
-              *COMPLEMENTS, *AJOUTS)
-SANS_CITATIONS = ("N+llm+citations", "N+llm+courtes", "N+llm+historique", *COMPLEMENTS, *AJOUTS)
+              *COMPLEMENTS, *AJOUTS, *LEGERES)
+SANS_CITATIONS = ("N+llm+citations", "N+llm+courtes", "N+llm+historique", *COMPLEMENTS, *AJOUTS, *LEGERES)
 CRITERES_RARES = frozenset(set(RARES) - ECARTES)
 REGLAGES = {"C": 0.3, "min_df": 2, "seuil_fixe": 0.5}
 
@@ -54,6 +54,8 @@ def plis(messages, k=5, repetitions=5, graine=2029):
 def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes=(), historique=(), complement=(), ajout=(), cible=(), polies=()):
     """(originaux, données augmentées, évaluation). Seules les variantes des
     messages d'apprentissage sont utilisées."""
+    if variante in LEGERES:
+        variante = "N+llm+ajout-g"
     if any(e["split"] == "test" for e in exs):
         raise ValueError("le test gelé ne participe pas à la validation croisée")
     originaux = [{**e, "split": "entrainement"} for e in exs if e["message"] in apprentissage]
@@ -145,6 +147,8 @@ def mesurer(base, positifs, paires, courtes, historique, complement, ajout, cibl
     traits_de = (pretraitement_v1 if variante == "R0" else pretraitement).traits
     debut = time.perf_counter()
     modele, _ = ajuster(originaux, donnees, evaluation, graine=1, traits_de=traits_de, **REGLAGES)
+    if variante in LEGERES:
+        modele = elaguer(modele, *LEGERES[variante])
     # Règles d'affichage, même modèle : la confirmation, puis les citations en plus.
     affichage = {"confirmation": variante in CONFIRMEES, "citations": variante in SANS_CITATIONS}
     m = evaluer(modele, evaluation, traits_de, **affichage)
@@ -184,8 +188,9 @@ def main(argv=None):
     if bool(args.historique) != bool(args.bilan):
         a.error("--historique et --bilan vont ensemble")
     historique = (args.historique, args.bilan) if args.historique else None
+    # Une version légère n'est mesurée que sur demande.
     connues = [v for v in VARIANTES if v not in DEMANDENT or getattr(args, DEMANDENT[v])]
-    variantes = args.variantes.split(",") if args.variantes else connues
+    variantes = args.variantes.split(",") if args.variantes else [v for v in connues if v not in LEGERES]
     if set(variantes) - set(connues):
         a.error(f"variantes connues : {', '.join(connues)}")
     rapport = {"reglages": REGLAGES, "mesures": {}}
@@ -204,6 +209,7 @@ def main(argv=None):
             v, n = taches[tache]
             rapport["mesures"][v][str(n)] = tache.result()
             _ecrire(args.sortie, rapport)
+    connues = [v for v in connues if v not in LEGERES or len(rapport["mesures"].get(v, {})) == 25]
     if all(len(rapport["mesures"].get(v, {})) == 25 for v in connues):
         rapport["decision"] = decider({v: [rapport["mesures"][v][str(n)] for n in range(25)]
                                        for v in connues})

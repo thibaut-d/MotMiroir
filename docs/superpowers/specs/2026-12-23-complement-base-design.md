@@ -167,3 +167,14 @@ Une seule ouverture, pour g seule. Phrases colorées, modèle en place puis g :
 | Taille compressée | 851 Ko (avec lexiques) | 1 595 260 octets | **7 : manquée** (1,5 Mo au plus) |
 
 Aucune mesure des contrôles ne recule. Le modèle n'est pas adopté : la règle demandait les sept conditions. Ces contrôles ont servi et ne sont plus neufs ; un nouvel essai demandera un contrôle neuf.
+
+## Décision du porteur : adopter g, allégée, si elle reste aussi bonne
+
+Le 23 décembre 2026, le porteur accepte d'adopter g malgré la condition 5 manquée (24 % des anodines historiques colorées pour 15 % visés, contre 44 % aujourd'hui). **C'est un écart à la règle fixée d'avance**, décidé après avoir vu les contrôles. L'objectif de 15 % reste à atteindre.
+
+Allègement, fixé avant la mesure : `N+llm+ajout-g-leger3` (poids sous 0,03 retirés, deux décimales) ; si elle échoue, `-leger2` (0,02). Adoption si :
+
+1. conditions 1 à 3 durcies remplies sur les 25 plis, face au modèle en place ;
+2. jeu de mesure : aucun type sous le modèle en place, pas plus d'anodines colorées ;
+3. contrôles, déjà ouverts, employés comme simple vérification : aucune ligne moins bonne que le modèle en place ;
+4. 1,5 Mo compressé au plus.

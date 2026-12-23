@@ -17,13 +17,15 @@ AJOUTS = {"N+llm+ajout-a": (0.1, 0.5), "N+llm+ajout-b": (0.1, 1), "N+llm+ajout-c
           "N+llm+ajout-g": (0.5, 1), "N+llm+ajout-h": (0.5, 1.5)}  # corpus, ajout
 CIBLES = ("N+llm+ajout-e", "N+llm+ajout-f")
 POLIES = ("N+llm+ajout-g", "N+llm+ajout-h")
+# Même apprentissage que g ; poids retirés sous le seuil, puis arrondis : (seuil, décimales).
+LEGERES = {"N+llm+ajout-g-leger3": (0.03, 2), "N+llm+ajout-g-leger2": (0.02, 2)}
 SANS_SINCERES = ("N+llm+ajout-d", *CIBLES, *POLIES)
 PERTE_GRAND_TYPE, PASSAGES_GRAND = -0.02, 200  # 40 phrases, vues chacune dans 5 plis
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
                 ("N+llm+citations", "N+llm+confirmation"),
                 ("N+llm+courtes", "N+llm+citations"), ("N+llm+historique", "N+llm+citations"),
-                *((v, "N+llm+citations") for v in (*COMPLEMENTS, *AJOUTS)))
+                *((v, "N+llm+citations") for v in (*COMPLEMENTS, *AJOUTS, *LEGERES)))
 CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "rouge_precision", "rouge_rappel",
         "familles_f1_macro")
 
@@ -117,8 +119,8 @@ def decider(mesures):
         decision["complement"] = choisir_complement(mesures)
     if all(v in mesures for v in AJOUTS):
         decision["ajout"] = choisir_complement(mesures, variantes=tuple(AJOUTS))
-    for nom, groupe in (("cible", CIBLES), ("polies", POLIES)):
-        if all(v in mesures for v in groupe):
+    for nom, groupe in (("cible", CIBLES), ("polies", POLIES), ("legeres", tuple(v for v in LEGERES if v in mesures))):
+        if groupe and all(v in mesures for v in groupe):
             decision[nom] = {v: {"objectif": ecart(mesures, v, "N+llm+citations", "objectif")[0] >= GARDE_FOU,
                                  "fausses_alertes": ecart(mesures, v, "N+llm+citations", "fausses_alertes")[0] <= ALERTES_COURTES,
                                  "types": sans_perte(mesures, v),
