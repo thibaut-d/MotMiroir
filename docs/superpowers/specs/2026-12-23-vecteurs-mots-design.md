@@ -29,3 +29,22 @@ Face au modèle en ligne (`N+llm+ajout-g-livre`) :
 6. modèle et dictionnaire : 1,5 Mo compressés au plus.
 
 Si tout est rempli, l'adoption est proposée au porteur. Sinon le modèle en ligne reste.
+
+## Résultat : trois variantes refusées, contrôle toujours fermé
+
+Écarts avec le modèle en ligne ; entre crochets, l'intervalle à 90 %.
+
+| | V1, moyenne faible | V2, moyenne forte | V3, voisins |
+|---|---|---|---|
+| Objectif, plis | +0,008 [−0,001 ; +0,018] | **+0,010 [0,000 ; +0,021]** | 0,000 |
+| Phrases à problème repérées, plis (77,7 % en ligne) | +2,2 points | **+2,8 points** | +0,1 |
+| Fausses alertes, plis (4,4 % en ligne) | −0,1 point | 0,0 | −0,2 |
+| Pire type (hors H1, petit groupe) | −0,3 point | −1,0 | −1,3 |
+| Ancien jeu, problèmes sur 237 (207 en ligne) | **198** | **194** | 209 |
+| Nouveau jeu, problèmes sur 142 (124 en ligne) | **119** | **115** | 123 |
+| Anodines colorées, deux jeux sur 119 (27 en ligne) | 24 | 21 | 27 |
+| Conditions manquées | 1, 4 | 4 | 1, 3, 4 |
+
+V2 remplit les conditions 1 à 3 et échoue à la 4 : elle repère 22 phrases à problème de moins sur les deux jeux, pour 6 anodines colorées de moins. V3 ne change presque rien.
+
+**Analyse faite après coup, sans valeur de décision.** Aire sous la courbe de la tête générale, qui ne dépend pas du seuil, sur les deux jeux réunis : 0,888 en ligne, 0,894 pour V1, 0,896 pour V2 (écart de V2 : −0,001 à +0,016). Au même nombre d'anodines colorées (27), V2 repérerait 338 phrases contre 341. Les vecteurs ne trient donc pas moins bien ; ils déplacent le point de réglage vers la prudence sur ces jeux.
