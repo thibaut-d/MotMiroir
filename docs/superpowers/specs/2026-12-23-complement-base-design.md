@@ -110,3 +110,19 @@ La règle s'applique : le modèle en place reste. Les contrôles restent fermés
 - sur le jeu de mesure, aucun des cinq types ne repère moins de phrases que le modèle en place, et les anodines ne sont pas plus colorées.
 
 Les autres conditions ne changent pas. La tolérance de 2 points correspond au bruit de la mesure, pas à une baisse acceptée.
+
+### Quatrième essai : refusé de peu, contrôles non ouverts
+
+Tous les types sont confirmés à l'aveugle (98 % des statuts au moins, 85 % des critères au moins). 1 196 phrases d'apprentissage, 297 de mesure.
+
+| | Variante e | Variante f |
+|---|---|---|
+| Objectif, 25 plis | +0,037 | +0,037 |
+| Fausses alertes, 25 plis | −3,2 points | −3,0 points |
+| 21 mots et plus (75 phrases) | **−4,3 points** | **−3,7 points** |
+| Autres groupes d'au moins 40 phrases, pire | −1,0 | −1,3 |
+| Groupes de 20 à 39 phrases, pire (H2) | −4,0 | −4,0 |
+
+Jeu de mesure, phrases repérées, modèle en place puis e puis f : B3 37, 40, 40 sur 40 ; C3 53, **52, 52** sur 59 ; D3 31, 32, 32 sur 40 ; F1 44, 52, 53 sur 60 ; F2 31, 31, 31 sur 38 ; anodines colorées 23, 15, 13 sur 60.
+
+Condition 3 manquée par les longues phrases et par une phrase C3.
