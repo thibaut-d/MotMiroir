@@ -7,7 +7,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "professionnel",
   "texte": "Salut Karim. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?",
   "avis": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "professionnel",
@@ -21,7 +21,8 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 2,
       "texte": "Tu arrives toujours en retard aux réunions.",
       "signale": [
-       "B3"
+       "B3",
+       "C"
       ]
      },
      {
@@ -29,8 +30,7 @@ window.MOTMIROIR_EXEMPLES = [
       "texte": "Tu ne préviens jamais personne.",
       "signale": [
        "A1",
-       "C1",
-       "B"
+       "B3"
       ]
      },
      {
@@ -54,7 +54,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous présentez les retards comme systématiques avec « toujours », ce qui risque de susciter une contestation plutôt qu'une discussion."
+      "remarque": "Vous présentez les retards comme systématiques, ce qui risque de détourner la discussion vers des exceptions."
      },
      {
       "n": 3,
@@ -62,7 +62,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous généralisez l'absence de préavis avec « jamais personne », sans préciser les situations concernées."
+      "remarque": "Vous généralisez l'absence de préavis avec « jamais personne », ce qui peut susciter une réaction défensive."
      },
      {
       "n": 4,
@@ -71,7 +71,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous proposez un échange de façon ouverte, ce qui convient au contexte professionnel. Vous gagneriez à préciser les réunions concernées et les absences de préavis constatées, plutôt qu'à employer des absolus. Vous pouvez aussi préciser ce que vous souhaitez convenir ensemble pour les prochaines réunions.",
+    "conseil": "Vous proposez un échange clair et ouvert, adapté au cadre professionnel. Pour que votre remarque sur les retards soit mieux entendue, appuyez-vous sur des réunions précises plutôt que sur des formulations absolues. Vous pouvez aussi préciser ce que vous attendez concernant les horaires et les préavis.",
     "alerte": "aucune"
    }
   }
@@ -82,7 +82,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "proche",
   "texte": "Tu es un amour d'avoir préparé le dîner hier. Mais tu ne me préviens jamais quand tu rentres tard. Quand on aime quelqu'un, on pense à l'appeler. J'aimerais qu'on trouve une solution ensemble.",
   "avis": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "proche",
@@ -90,15 +90,14 @@ window.MOTMIROIR_EXEMPLES = [
      {
       "n": 1,
       "texte": "Tu es un amour d'avoir préparé le dîner hier.",
-      "signale": [
-       "F"
-      ]
+      "signale": []
      },
      {
       "n": 2,
       "texte": "Mais tu ne me préviens jamais quand tu rentres tard.",
       "signale": [
-       "B"
+       "B3",
+       "E"
       ]
      },
      {
@@ -117,9 +116,9 @@ window.MOTMIROIR_EXEMPLES = [
     "phrases": [
      {
       "n": 1,
-      "verdict": "fausse_alerte",
+      "verdict": "rien",
       "criteres": [],
-      "remarque": "Vous exprimez une reconnaissance précise que le reproche suivant ne suffit pas à rendre insincère."
+      "remarque": ""
      },
      {
       "n": 2,
@@ -127,7 +126,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Avec « jamais », vous risquez de déplacer la discussion vers les exceptions plutôt que vers le besoin d'être prévenu."
+      "remarque": "Avec « jamais », vous généralisez le reproche et risquez de déplacer la discussion vers les exceptions."
      },
      {
       "n": 3,
@@ -136,7 +135,7 @@ window.MOTMIROIR_EXEMPLES = [
        "C3",
        "D4"
       ],
-      "remarque": "Vous présentez l'appel comme une preuve d'amour, ce qui risque de culpabiliser l'autre plutôt que de faire entendre votre attente."
+      "remarque": "Vous présentez l'appel comme une preuve d'amour, ce qui risque de culpabiliser votre proche plutôt que de faire entendre votre besoin."
      },
      {
       "n": 4,
@@ -145,7 +144,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous ouvrez sur une reconnaissance concrète et terminez par une invitation à chercher ensemble, ce qui favorise le dialogue. Pour mieux faire entendre votre attente, vous pouvez vous appuyer sur des retards précis et dissocier le fait de prévenir des sentiments de l'autre. Vous gagneriez aussi à préciser ce que vous souhaitez convenir pour les prochains retours tardifs.",
+    "conseil": "Vous ouvrez et terminez le message sur un ton chaleureux et coopératif. Pour mieux faire entendre votre besoin d'être prévenu, vous gagneriez à évoquer une situation précise sans généraliser ni lier l'appel à l'amour. Vous pouvez ensuite préciser ce que vous souhaiteriez convenir ensemble pour les retours tardifs.",
     "alerte": "aucune"
    }
   }
@@ -156,7 +155,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "formel",
   "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines. Soit vous le faites taire, soit j'appelle la mairie. Merci d'avance pour votre immense sens du respect.",
   "avis": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "formel",
@@ -169,9 +168,7 @@ window.MOTMIROIR_EXEMPLES = [
      {
       "n": 2,
       "texte": "Soit vous le faites taire, soit j'appelle la mairie.",
-      "signale": [
-       "D1"
-      ]
+      "signale": []
      },
      {
       "n": 3,
@@ -190,23 +187,24 @@ window.MOTMIROIR_EXEMPLES = [
      },
      {
       "n": 2,
-      "verdict": "confirme",
+      "verdict": "manque",
       "criteres": [
        "D1",
        "D2"
       ],
-      "remarque": "Vous présentez l'appel à la mairie comme une menace dans une alternative qui ferme la discussion."
+      "remarque": "Vous présentez le recours à la mairie comme une menace dans une alternative qui ferme la discussion."
      },
      {
       "n": 3,
       "verdict": "manque",
       "criteres": [
-       "F1"
+       "F1",
+       "A3"
       ],
       "remarque": "Vous semblez feindre un compliment pour reprocher un manque de respect, ce qui risque de braquer votre destinataire."
      }
     ],
-    "conseil": "Vous posez le problème de façon précise avec la fréquence et la durée des aboiements. Pour favoriser une solution dans cet échange formel, vous gagneriez à préciser votre demande tout en laissant place à une réponse, sans menace ni ironie.",
+    "conseil": "Vous posez clairement le problème et sa durée dans la première phrase. Pour obtenir une réduction des aboiements, vous gagneriez à formuler une demande concrète et à laisser une place à la réponse, sans alternative menaçante ni compliment ironique. Vous pouvez évoquer une démarche auprès de la mairie sans en faire un moyen de pression.",
     "alerte": "aucune"
    }
   }
@@ -217,7 +215,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "professionnel",
   "texte": "Madame, j'attends ma commande depuis le 3 décembre. Votre service est lamentable. Vous me prenez vraiment pour un idiot. Je souhaite être remboursé avant vendredi.",
   "avis": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "professionnel",
@@ -238,7 +236,6 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 3,
       "texte": "Vous me prenez vraiment pour un idiot.",
       "signale": [
-       "H2",
        "B"
       ]
      },
@@ -263,7 +260,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B1"
       ],
-      "remarque": "Vous portez un jugement global sur le service plutôt que de préciser le problème rencontré."
+      "remarque": "Vous portez un jugement global sur le service sans préciser les faits qui le fondent au-delà du retard."
      },
      {
       "n": 3,
@@ -271,7 +268,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B2"
       ],
-      "remarque": "Vous attribuez à votre interlocutrice une attitude méprisante sans décrire ce qui vous conduit à cette interprétation."
+      "remarque": "Vous présentez comme certaine une attitude méprisante à votre égard, ce qui risque de braquer votre interlocutrice."
      },
      {
       "n": 4,
@@ -280,7 +277,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous formulez clairement votre demande de remboursement et l'échéance souhaitée. Pour qu'elle soit mieux entendue, vous pouvez vous en tenir au retard constaté et éviter le jugement global sur le service ainsi que l'intention prêtée à votre interlocutrice.",
+    "conseil": "Vous formulez clairement votre attente de remboursement et votre échéance. Pour mieux faire entendre votre demande dans cet échange professionnel, vous gagneriez à vous en tenir au retard constaté et à éviter le jugement global ainsi que l'intention prêtée à votre interlocutrice.",
     "alerte": "aucune"
    }
   }
