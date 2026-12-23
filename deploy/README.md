@@ -51,7 +51,7 @@ Puis essayer depuis un téléphone : un exemple, un avis réel, un message de co
 
 ## État au 23 décembre 2026
 
-En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261223T205312Z`, modèle `N+llm+ajout-n` ; la précédente, `20261223T140402Z`, est gardée pour un retour en arrière), service dans `/srv/motmiroir-service/`. Le 23 décembre 2026, les parties Comprendre et Contribuer ont été ajoutées ; l'image précédente du service reste sous l'étiquette `motmiroir-service:avant-contribuer`, à n'utiliser qu'avec les pages d'avant. Le même jour, le nom « Le pèse-mots », l'onglet L'expérience et la page Proposer une phrase ont suivi ; l'image d'avant est `motmiroir-service:avant-phrases`, à utiliser avec les pages `20261223T140402Z`.
+En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261223T222837Z`, modèle `N+llm+ajout-n` ; la précédente, `20261223T205312Z`, sans le cours détaillé, est gardée pour un retour en arrière et marche avec le même service), service dans `/srv/motmiroir-service/`. Le 23 décembre 2026, les parties Comprendre et Contribuer ont été ajoutées ; l'image précédente du service reste sous l'étiquette `motmiroir-service:avant-contribuer`, à n'utiliser qu'avec les pages d'avant. Le même jour, le nom « Le pèse-mots », l'onglet L'expérience et la page Proposer une phrase ont suivi ; l'image d'avant est `motmiroir-service:avant-phrases`, à utiliser avec les pages `20261223T140402Z`.
 
 Pour changer la clé OpenAI, depuis le poste du porteur :
 
