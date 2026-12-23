@@ -5,6 +5,7 @@ app/modele.js reproduit exactement ces fonctions ; le test de parité le vérifi
 import json
 import math
 import re
+from itertools import accumulate
 from pathlib import Path
 
 from entrainement.citations import sans_citations
@@ -27,7 +28,17 @@ def charger_modele(chemin):
     texte = Path(chemin).read_text(encoding="utf-8").strip()
     if texte.startswith("window."):
         texte = texte.split("=", 1)[1].strip().rstrip(";")
-    return json.loads(texte)
+    return deployer(json.loads(texte))
+
+
+def deployer(modele):
+    """Inverse de entrainer.compacter ; un modèle déjà déployé est rendu tel quel."""
+    if isinstance(modele["traits"], dict):
+        return modele
+    tetes = {nom: {**{c: v for c, v in t.items() if c not in ("indices", "valeurs")},
+                   "poids": [[i, v / 1000] for i, v in zip(accumulate(t["indices"]), t["valeurs"])]}
+             for nom, t in modele["tetes"].items()}
+    return {**modele, "traits": {nom: i for i, nom in enumerate(modele["traits"])}, "tetes": tetes}
 
 
 def decouper(texte):

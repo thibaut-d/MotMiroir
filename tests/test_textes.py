@@ -1,3 +1,4 @@
+import json
 import re
 import unittest
 from html import unescape
@@ -8,7 +9,6 @@ INDEX = (RACINE / "app" / "index.html").read_text(encoding="utf-8").replace("\u0
 METHODE = (RACINE / "app" / "methode.html").read_text(encoding="utf-8").replace("\u00a0", " ")
 CONTACT = (RACINE / "app" / "contact.html").read_text(encoding="utf-8").replace("\u00a0", " ")
 RAPPORT = (RACINE / "entrainement" / "README.md").read_text(encoding="utf-8")
-COURTES = (RACINE / "docs/superpowers/specs/2026-12-22-phrases-courtes-design.md").read_text(encoding="utf-8")
 ADRESSE = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 
 
@@ -19,18 +19,22 @@ def ligne(debut):
 
 class Textes(unittest.TestCase):
     def test_chiffres_du_rapport(self):
-        self.assertEqual(ligne("Messages fictifs"), ["73", "8"])
-        self.assertIn("repère 73 % des phrases à colorer et colore à tort 8 %", RAPPORT)
-        self.assertEqual(ligne("60 messages"), ["86", "20"])
-        self.assertIn("0,63 / 0,86", RAPPORT)
-        self.assertIn("**20 %** (13 sur 64)", RAPPORT)
-        self.assertEqual(ligne("117 phrases"), ["72", "23"])
-        self.assertIn("43 sur 60 (72 %)", COURTES)
-        self.assertIn("13 sur 57 (23 %)", COURTES)
-        for texte in ("851 Ko", "0,15 ms", "de 0,26 à 0,35", "540 messages", "696", "48 "):
+        self.assertEqual(ligne("Messages fictifs"), ["78", "4"])
+        self.assertIn("repère 78 % des phrases à colorer et colore à tort 4 %", RAPPORT)
+        decision = json.loads((RACINE / "entrainement/validation-croisee.json").read_text(encoding="utf-8"))
+        plis = decision["mesures"]["N+llm+ajout-g-livre"].values()
+        self.assertEqual([str(round(100 * sum(p[c] for p in plis) / 25)) for c in ("rouge_rappel", "fausses_alertes")], ["78", "4"])
+        c = json.loads((RACINE / "donnees/v1/complement/resultat-controle-livre.json").read_text(encoding="utf-8"))["variante"]
+        def part(*n):
+            return str(round(100 * sum(x[0] for x in n) / sum(x[1] for x in n)))
+        self.assertEqual(ligne("187 phrases"), [part(c["historique"]["blessante"]), part(c["historique"]["anodine"])])
+        q, l = c["fictif"]["question"], c["fictif"]["longue"]
+        self.assertEqual(ligne("198 questions"), [part(q["blessante"], l["blessante"]), part(q["anodine"], l["anodine"])])
+        for texte in ("753 Ko", "0,4 ms", "de 0,26 à 0,35", "540 messages", "696", "4 986", "9 844", "48 "):
             self.assertIn(texte, METHODE)
-            self.assertIn(texte, RAPPORT)
-        self.assertIn("contre 80 % et 13 % sans cette règle", RAPPORT)
+            self.assertIn(texte.replace("de 0,26 à 0,35", "0,26"), RAPPORT)
+        self.assertIn("| Fausses alertes | 13,3 % | **7,9 %** |", RAPPORT)
+        self.assertIn("| Rappel rouge | 0,799 | 0,732 |", RAPPORT)
         self.assertEqual(re.findall(r'data-nombre="(\d+)"', INDEX), ligne("Messages fictifs"))
         self.assertEqual(re.findall(r"<figcaption>(\d+) ", INDEX), ligne("Messages fictifs"))
 

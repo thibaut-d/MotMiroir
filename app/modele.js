@@ -214,19 +214,28 @@
 
   const caches = new WeakMap();
 
-  function inverse(modele) {
-    let inv = caches.get(modele.tetes);
-    if (!inv) {
-      inv = new Map();
+  // Format compact (traits en liste, écarts entre numéros, poids en millièmes) ou déployé.
+  function poidsDe(tete) {
+    if (tete.poids) return tete.poids;
+    let i = 0;
+    return tete.indices.map((ecart, k) => [(i += ecart), tete.valeurs[k] / 1000]);
+  }
+
+  function preparer(modele) {
+    let pret = caches.get(modele.tetes);
+    if (!pret) {
+      const inverse = new Map();
       for (const [nom, tete] of Object.entries(modele.tetes)) {
-        for (const [i, w] of tete.poids) {
-          if (!inv.has(i)) inv.set(i, []);
-          inv.get(i).push([nom, w]);
+        for (const [i, w] of poidsDe(tete)) {
+          if (!inverse.has(i)) inverse.set(i, []);
+          inverse.get(i).push([nom, w]);
         }
       }
-      caches.set(modele.tetes, inv);
+      const index = new Map(Array.isArray(modele.traits) ? modele.traits.map((t, i) => [t, i]) : Object.entries(modele.traits));
+      pret = { inverse, index };
+      caches.set(modele.tetes, pret);
     }
-    return inv;
+    return pret;
   }
 
   function sigmoide(z) {
@@ -234,16 +243,15 @@
   }
 
   function probabilites(modele, texte, registre) {
-    const index = modele.traits;
+    const { index, inverse } = preparer(modele);
     const actifs = new Set();
     for (const t of traits(texte, registre)) {
-      if (Object.prototype.hasOwnProperty.call(index, t)) actifs.add(index[t]);
+      if (index.has(t)) actifs.add(index.get(t));
     }
     const z = {};
     for (const [nom, tete] of Object.entries(modele.tetes)) z[nom] = tete.biais;
-    const inv = inverse(modele);
     for (const i of Array.from(actifs).sort((a, b) => a - b)) {
-      for (const [nom, w] of inv.get(i) || []) z[nom] += w;
+      for (const [nom, w] of inverse.get(i) || []) z[nom] += w;
     }
     const p = {};
     for (const [nom, v] of Object.entries(z)) p[nom] = sigmoide(v);

@@ -188,3 +188,11 @@ Phrases de plus de 20 mots : −2,1 points pour `-leger3`, −2,4 pour `-leger2`
 Écrit avant la mesure. Le fichier de g range chaque poids avec son numéro de trait. En séparant les numéros (écarts successifs) et les poids (entiers, en millièmes), il passe de 1 595 260 à environ 768 000 octets compressés. Les poids et donc les réponses sont identiques : ce n'est pas une nouvelle variante.
 
 Les plis ont mesuré g avant l'arrondi de l'export habituel (seuil 0,01, trois décimales). `N+llm+ajout-g-livre` mesure la version exacte à livrer. Adoption si elle remplit les quatre points ci-dessus, **limite de 2 points comprise**. Sinon, rien n'est adopté et la suite revient au porteur : aucun autre allègement ne sera essayé.
+
+### Adopté dans la branche, pas encore en ligne
+
+`N+llm+ajout-g-livre` remplit les quatre points : objectif +0,043 [+0,022 ; +0,063], fausses alertes −3,5 points [−5,8 ; −1,2], pire groupe −1,9 (21 mots et plus) ; jeu de mesure accepté ; aucune ligne des contrôles sous le modèle en place ; 767 520 octets au format compact, poids identiques.
+
+Nom des critères, que la règle ne surveillait pas : F1 moyen de 0,33 à 0,38 ; 26 critères sur 32 progressent. Reculs : A5 −0,04, B5 −0,03, B4 −0,02, A3 −0,01 ; G1 et D3 ne bougent pas (−0,003 au plus).
+
+Quatre des cinq exemples de la page changent d'analyse. Leurs réponses enregistrées doivent être refaites avant la mise en ligne ; d'ici là, `test_exemples_et_mesures_du_depot` échoue, comme prévu.

@@ -1,8 +1,27 @@
 # Modèle léger
 
-22 décembre 2026, version 2, avec confirmation par la tête rouge. Il est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), et sur 696 variantes écrites par LLM. Conception : [spécification](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md) et [plan](../docs/superpowers/plans/2026-12-21-nettoyage-augmentation.md). La version 1, du 19 décembre, est décrite dans l'historique Git et dans sa [spécification](../docs/superpowers/specs/2026-12-19-modele-leger-v1-design.md).
+23 décembre 2026, version 3. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 4 986 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) et [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md). Les versions précédentes sont dans l'historique Git.
 
-**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 851 Ko compressé et analyse une phrase en 0,15 ms. Ses sorties sont identiques en Python et en JavaScript. Les variantes écrites par LLM améliorent la détection des critères rares : leur F1 moyen passe de 0,26 à 0,35 en validation croisée. Le nettoyage modernisé ne dégrade rien, mais n'apporte pas de gain mesurable sur nos messages. Une phrase n'est colorée que si la tête « rouge » le confirme : en validation croisée, le modèle repère 73 % des phrases à colorer et colore à tort 8 % des phrases des messages sans problème, contre 80 % et 13 % sans cette règle. Ce n'est pas encore un outil utilisable.
+**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 753 Ko compressé et analyse une phrase en 0,4 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 78 % des phrases à colorer et colore à tort 4 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+
+## Version 3 : des milliers de phrases en plus
+
+| | Version 2 | Version 3 |
+|---|---|---|
+| Phrases à colorer repérées, 25 plis | 73,2 % | **77,7 %** |
+| Fausses alertes, 25 plis | 7,9 % | **4,4 %** |
+| Phrases de 6 mots au plus, repérées | | +14 points |
+| Phrases de plus de 20 mots, repérées | 79,5 % | 77,6 % |
+| Contrôle, phrases de 2021 à problème | 72 sur 90 | **81 sur 90 (90 %)** |
+| Contrôle, phrases de 2021 anodines colorées | 43 sur 97 | **23 sur 97 (24 %)** |
+| Contrôle, questions et longues phrases à problème | 88 sur 100 | **95 sur 100** |
+| Contrôle, questions et longues phrases anodines colorées | 44 sur 98 | **12 sur 98 (12 %)** |
+
+- **Écart à la règle.** La règle demandait 15 % au plus d'anodines de 2021 colorées. Le modèle en colore 24 %. Le porteur l'a adopté quand même, après avoir vu ce résultat, parce qu'il progresse partout ailleurs sans recul au-delà de la tolérance.
+- **Cinq essais** ont été comparés sur les mêmes plis, ce qui rend leurs chiffres un peu optimistes. Les contrôles, eux, étaient neufs. Ils ont servi et ne le sont plus.
+- **Un recul connu** : « Soit vous le faites taire, soit j'appelle la mairie », coloré par la version 2, ne l'est plus.
+
+Les sections qui suivent décrivent les choix de la version 2, toujours en place, et ses mesures.
 
 ## Fonctionnement
 
@@ -24,7 +43,7 @@
     - capitales : un mot de 5 lettres ou plus, un mot courant comme « TU » ou « PAS », ou deux mots de suite (les sigles comme RH ou CAF ne comptent pas) ;
     - ponctuation : « !! », « ?? », « ?! », « ? », « ... » ;
     - lettres étirées, guillemets.
-  - Environ 8 300 traits sont retenus.
+  - Environ 28 000 traits sont retenus.
 - **Têtes** : une régression logistique par sortie, pour un total de 48 têtes :
   - la tête « rouge » ;
   - les 8 familles ;
@@ -36,7 +55,7 @@
 - **Citations** ([citations.py](citations.py)) : un propos rapporté entre guillemets est retiré avant l'analyse. C'est le cas d'une citation d'au moins 4 mots, ou plus courte avec un verbe de parole, sauf si c'est l'auteur qui parle.
 - **Score** : les critères retenus prennent leur gravité médiane observée à l'entraînement, puis la [formule du score](../docs/score.md) s'applique. Une phrase que la tête rouge signale sans critère précis reçoit le plancher : rouge clair.
 - **H1 (intensité graphique)** : une règle typographique (capitales, ponctuation répétée, « ?! », lettres étirées) ajoute H1 à une phrase que la tête rouge signale déjà. La taxonomie le définit par la graphie. Les signes seuls ne suffisent pas : la taxonomie exclut l'enthousiasme (« Super, merci !! »), les noms et les sigles en capitales. Une phrase sans lettre ni chiffre reçoit toujours un score de 0.
-- **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Le fichier pèse 2,9 Mo, soit 847 Ko une fois compressé, et 851 Ko avec les lexiques.
+- **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Les traits sont rangés en liste, leurs numéros en écarts successifs et les poids en millièmes entiers : le fichier pèse 2,5 Mo, soit 750 Ko une fois compressé, et 753 Ko avec les lexiques. Sans ce rangement, il ferait le double.
 
 ## Qu'apportent le nettoyage et l'augmentation ?
 
@@ -156,7 +175,7 @@ Le modèle réagit toujours à des mots sans en voir le contexte. C'est la limit
 - **Parité** : [app/parite.html](../app/parite.html) compare JavaScript et Python sur des cas fictifs. Ils couvrent accents, élisions, capitales, espaces spéciales, émojis, texte vide, ponctuation seule et découpage en phrases. Tous passent. Les 2 943 phrases hors test (base et variantes LLM) ont aussi été comparées, sans écart.
   - Le test `tests/test_parite_js.py` lance la page dans Edge sans interface et lit le résultat dans le journal de la console, car Edge n'écrit pas le DOM sur la sortie standard sous Windows.
   - On a vérifié qu'il échoue quand le JS diverge.
-- **Latence** : environ 0,15 ms par phrase en JavaScript (Edge sans interface, ordinateur portable) et 1 à 2 ms en Python. Il faudra la mesurer sur un téléphone modeste.
+- **Latence** : environ 0,4 ms par phrase en JavaScript, après 0,2 à 0,4 s de préparation à la première analyse (Edge sans interface, ordinateur portable) et 1 à 2 ms en Python. Il faudra la mesurer sur un téléphone modeste.
 - **Démo** : [app/index.html](../app/index.html) s'ouvre directement ou via `python -m http.server 8765 --directory app`.
   - Elle découpe le texte, colore les phrases et liste les critères, ou la famille quand aucun critère n'est sûr.
   - Une politique de sécurité interdit tout appel réseau, et rien n'est conservé.
@@ -186,3 +205,5 @@ La validation croisée reprend les plis déjà mesurés : supprimer son fichier 
 
 1. **Régler l'apprentissage** par la même validation croisée : seuils, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
 2. **Préparer la démo locale** : Web Worker, conseils, navigation au clavier, mesures sur téléphone.
+
+Le modèle livré demande en plus le corpus de 2021, qui n'est pas publié. Ajouter aux deux commandes : `--historique archives-locales/complement/corpus.json --bilan donnees/v1/historique/bilan.json --complement donnees/v1/complement/apprentissage.jsonl --ajout donnees/v1/complement/ajout/apprentissage.jsonl --cible donnees/v1/complement/cible/apprentissage.jsonl --polies donnees/v1/complement/cible2/apprentissage.jsonl`, et `--variante N+llm+ajout-g-livre` pour `finaliser`.

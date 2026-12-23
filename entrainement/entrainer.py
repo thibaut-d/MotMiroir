@@ -247,8 +247,27 @@ def elaguer(modele, seuil, decimales=3):
             "version": modele["version"] + f"/elague-{seuil}"}
 
 
+def compacter(modele):
+    """Même modèle, rangé pour mieux se compresser : traits en liste, écarts entre
+    numéros de traits et poids en millièmes. Rend le modèle tel quel si un poids
+    est plus précis que le millième ou si les numéros ne se suivent pas."""
+    noms = sorted(modele["traits"], key=modele["traits"].get)
+    if [modele["traits"][n] for n in noms] != list(range(len(noms))):
+        return modele
+    tetes = {}
+    for nom, tete in modele["tetes"].items():
+        poids = sorted(tete["poids"])
+        valeurs = [round(w * 1000) for _, w in poids]
+        if any(v / 1000 != w for v, (_, w) in zip(valeurs, poids)):
+            return modele
+        numeros = [i for i, _ in poids]
+        tetes[nom] = {**{c: v for c, v in tete.items() if c != "poids"},
+                      "indices": [b - a for a, b in zip([0, *numeros], numeros)], "valeurs": valeurs}
+    return {**modele, "traits": noms, "tetes": tetes}
+
+
 def exporter(modele, chemin):
-    texte = json.dumps(modele, ensure_ascii=False, separators=(",", ":"))
+    texte = json.dumps(compacter(modele), ensure_ascii=False, separators=(",", ":"))
     Path(chemin).parent.mkdir(parents=True, exist_ok=True)
     with open(chemin, "w", encoding="utf-8", newline="\n") as f:
         f.write("window.MOTMIROIR_MODELE = " + texte + ";\n")

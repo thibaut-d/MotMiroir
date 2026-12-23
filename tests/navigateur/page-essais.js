@@ -53,7 +53,7 @@
   const avant = APPELS.length;
   // Toutes les raisons, de la plus probable à la moins probable, chacune avec son score et son conseil.
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Tu ne préviens jamais personne.");
+  taper("Tu es égoïste et tu oublies toujours tout.");
   const p = window.MotMiroir.probabilites(window.MOTMIROIR_MODELE, zone.value, "professionnel");
   const raisons = $$("#fiche .raison");
   vrai(raisons.length >= 2 && texteFiche().includes("Reproche") && texteFiche().includes("Jugement sur la personne"), "plusieurs raisons");
@@ -64,9 +64,10 @@
   vrai(raisons.every((r) => r.querySelector("p").textContent.length > 5), "un conseil par raison");
 
   revenir(); exemple("couple");
-  vrai(texteFiche().includes(G.familles.F.court) || texteFiche().includes("Indirect"), "famille seule : son conseil");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("À cause de toi, j'ai présenté ta partie sans préparation.");
+  taper("Tu es un amour.");
+  vrai([G.familles.A, ...Object.keys(G.criteres).filter((c) => c[0] === "A").map((c) => G.criteres[c])].some((x) => texteFiche().includes(x.court)), "famille seule : son conseil");
+  taper("Tu mens.");
   vrai(texteFiche().includes(G.general), "conseil général");
   taper("On se voit dimanche chez maman.");
   egal([signalees().length, $("#fiche").hidden], [0, true], "rien de signalé");
@@ -120,7 +121,7 @@
   egal([zone.value, $("#registre").value, vues()], ["Mon brouillon à moi.", "formel", ["message"]], "brouillon rendu");
   P.aller("coulisses");
   egal([vues(), $$("[data-onglet][aria-current]").map((a) => a.dataset.onglet)], [["coulisses"], ["coulisses"]], "coulisses");
-  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 73], [100, 8]], "grilles de points");
+  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 78], [100, 4]], "grilles de points");
   P.aller("ecrire");
   egal(zone.value, "Mon brouillon à moi.", "un détour par les coulisses n'efface rien");
   taper("");
@@ -132,7 +133,8 @@
   egal([signalees().length, $("#fiche").hidden], [0, true], "message banal : rien");
   taper(zone.value + " Bises.");
   egal($("#qui").textContent, "Votre message", "exemple modifié");
-  history.back(); await attendre(600);
+  history.back();
+  for (let i = 0; i < 100 && vues()[0] !== "relire"; i++) await attendre(50);
   egal(vues(), ["relire"], "le bouton retour du navigateur marche");
   vrai(/\d+ phrases relues/.test($("#compteur").textContent), "compteur");
   finir();
