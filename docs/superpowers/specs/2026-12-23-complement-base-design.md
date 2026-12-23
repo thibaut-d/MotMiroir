@@ -90,3 +90,23 @@ La meilleure en objectif parmi celles qui remplissent les conditions 1 à 3 pass
 `N+llm+ajout-d` remplit les conditions 1 et 2 : objectif +0,031 [+0,015 ; +0,047], fausses alertes −3,4 points [−5,8 ; −0,9], soit 7,9 % → 4,5 %. Elle manque la condition 3 sur un seul groupe, C3 : −6,0 points pour 5 permis. C3 compte 20 phrases vues chacune cinq fois : l'écart est de 6 passages sur 100, un de trop. F1 est à −2,6, E2 à 0, les questions à +1,4, les phrases de 21 mots et plus à −1,3, celles de 6 mots au plus à +11,6.
 
 La règle s'applique : le modèle en place reste. Les contrôles restent fermés et neufs.
+
+## Décision du porteur : pas d'exception, on enrichit encore
+
+23 décembre 2026. Le porteur refuse toute baisse de performance et demande de continuer à enrichir la base. L'arrêt prévu après le troisième essai est donc levé par lui. Les contrôles restent fermés. Écrit avant la rédaction des nouvelles phrases.
+
+## Quatrième essai : enrichissement ciblé
+
+**Données.** Six rédacteurs, 200 phrases chacun, sur les types en recul ou trop rares. Par lot : culpabilisation (C3) 45, ironie (F1) 45, sous-entendu (F2) 20, exigence (D3) 25, généralisation (B3) 25, et 40 anodines qui leur ressemblent, sauf à l'ironie. [Consignes](../../../donnees/v1/complement/cible/consignes.md).
+
+**Jeu de mesure.** Un septième rédacteur écrit 300 phrases : C3 60, F1 60, F2 40, D3 40, B3 40, anodines 60. Elles n'entrent jamais dans l'apprentissage. Raison : dans la base, une seule phrase C3 pèse 5 points, ce qui ne permet pas de voir une petite baisse. Ce jeu sert au choix ; les contrôles restent seuls juges à la fin.
+
+**Étiquettes.** L'intention donne le statut (« pose problème ») et le critère visé avec sa famille ; le reste est inconnu, donc masqué. 40 phrases par type sont annotées à l'aveugle. Statut confirmé à moins de 90 % : type écarté. Critère retrouvé à moins de 60 % : seul le statut est gardé. Le jeu de mesure est annoté en entier ; seules ses phrases au statut confirmé comptent.
+
+**Variantes.** Celle du troisième essai, plus ces phrases, réunies à l'ajout et de même poids par phrase : `N+llm+ajout-e` (poids total 1 fois la base) et `N+llm+ajout-f` (1,5 fois).
+
+**Condition 3, durcie :**
+- sur les plis, aucun groupe d'au moins 40 phrases ne perd plus de 2 points, et aucun groupe de 20 à 39 phrases plus de 5 points (une phrase y pèse 2,5 à 5 points) ;
+- sur le jeu de mesure, aucun des cinq types ne repère moins de phrases que le modèle en place, et les anodines ne sont pas plus colorées.
+
+Les autres conditions ne changent pas. La tolérance de 2 points correspond au bruit de la mesure, pas à une baisse acceptée.
