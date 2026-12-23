@@ -128,6 +128,8 @@ select { max-width: 100%; min-height: 2.75rem; padding: 0 0.5rem; background: va
 .erreur { font-weight: 600; }
 #reponse:empty { display: none; }
 #reponse { display: grid; gap: 0.75rem; }
+.conseil { background: var(--feuille); border-radius: 1rem; border-top: 0.4rem solid var(--renfort); padding: 1rem; }
+.conseil p { margin-top: 0.4rem; }
 .pli { background: var(--feuille); border-radius: 1rem; padding: 0 1rem; }
 .pli[open] { padding-bottom: 1rem; }
 .pli > summary { min-height: 3rem; padding: 0.75rem 0; font-weight: 600; cursor: pointer; }

@@ -100,12 +100,13 @@
   }
 
   function montrer(avis, photo, source) {
-    const e = P.creer, encart = e("div", "encart"), ensemble = e("details", "pli ensemble");
+    const e = P.creer, encart = e("div", "encart"), ensemble = e("section", "conseil");
     global.MotMiroirAlerte.afficher(encart, avis.alerte);
-    ensemble.append(e("summary", "", "Conseil d'ensemble"), e("p", "", avis.conseil));
+    ensemble.append(e("h2", "", "Conseil d'ensemble"), e("p", "", avis.conseil));
     const ancien = garder(photo);
     $("reponse").replaceChildren(encart, ensemble, e("p", "note", source));
     if (ancien) $("reponse").append(ancien);
+    $("bilan").after($("reponse")); // le conseil d'abord ; toucher une phrase ramène sa fiche devant (page.js)
     resumer(avis);
     affiche = Object.assign({ avis, source }, photo);
     P.poserAvis({ registre: photo.registre, phrases: new Map(avis.phrases.map((p) => [photo.demande.phrases[p.n - 1].texte, p])) });

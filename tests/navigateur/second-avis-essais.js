@@ -50,7 +50,12 @@
   vrai(["Confirmé", "Fausse alerte", "Ajouté par le LLM", "Généralisation", "Remarque 2.", "Remarque 3.", "Remarque 4."].every((x) => fiches.includes(x)), "verdicts");
   vrai(!fiches.includes("Remarque 1."), "les phrases sans changement ne sont pas listées");
   vrai(t.includes("<img src=x onerror=alert(1)>") && !$("#reponse img"), "texte brut");
+  vrai($("#reponse .conseil p") && $("#reponse .conseil p").checkVisibility({ contentVisibilityAuto: true }) && !$("#reponse .conseil").closest("details"), "conseil d'ensemble visible sans rien ouvrir");
   vrai($("#reponse .encart").textContent.includes("3114"), "encart demandé par le LLM");
+  const avant = (a, b) => !!($(a).compareDocumentPosition($(b)) & Node.DOCUMENT_POSITION_FOLLOWING);
+  vrai(avant("#bilan", "#reponse") && avant("#reponse", "#fiche"), "le conseil arrive avant le détail des phrases");
+  { const ici = P.etat().phrases[0].texte.length + 5; zone.setSelectionRange(ici, ici); zone.dispatchEvent(new Event("click")); }
+  vrai(avant("#fiche", "#reponse") && visible("#reponse .conseil"), "toucher une phrase ramène sa fiche devant");
   vrai(!visible("#perime"), "avis à jour");
   vrai(!$("#copier").open || !visible("#erreur"), "erreur effacée");
 

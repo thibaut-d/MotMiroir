@@ -178,7 +178,11 @@
       rendreTete();
       for (const f of abonnes) f(etat, exempleIntact());
     },
-    surChoix: (i) => { if (aRevoir(etat.phrases[i])) choisir(i); }, // sans défiler : le visiteur est en train d'écrire
+    surChoix: (i) => { // sans défiler : le visiteur est en train d'écrire
+      if (!aRevoir(etat.phrases[i])) return;
+      choisir(i);
+      fiche.after($("reponse")); // la phrase touchée passe devant le conseil du LLM
+    },
   });
 
   function garderBrouillon() {
