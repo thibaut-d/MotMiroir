@@ -1,7 +1,7 @@
 // Version d'essai : remplace le service. Aucune requête ne part, l'avis du LLM est fabriqué ici.
 (function (global) {
   "use strict";
-  let restants = 3;
+  let restants = 3, avisRecus = 0;
   const repondre = (corps, code) => new Response(JSON.stringify(corps), { status: code || 200 });
   const etat = () => ({ restants, budget: true, simule: true });
 
@@ -19,7 +19,7 @@
   global.fetch = async (adresse, options) => {
     if (adresse === "/api/etat") return repondre(etat());
     if (adresse === "/api/compte") return repondre({});
-    if (adresse === "/api/proposition") return new Response(JSON.stringify({ numero: 1 }), { status: 200 });
+    if (adresse === "/api/proposition") return repondre({ numero: ++avisRecus });
     if (adresse !== "/api/avis") throw new TypeError("Réseau coupé dans la version d'essai.");
     await new Promise((r) => setTimeout(r, 1500));
     if (!restants) return repondre({ raison: "quota" }, 429);

@@ -50,7 +50,9 @@ Puis essayer depuis un téléphone : un exemple, un avis réel, un message de co
 
 ## État au 23 décembre 2026
 
-En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261223T050014Z`, modèle `N+llm+ajout-g-livre` ; la précédente, `20261222T213941Z`, est gardée pour un retour en arrière), service dans `/srv/motmiroir-service/`. Pour changer la clé OpenAI, depuis le poste du porteur :
+En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261223T050014Z`, modèle `N+llm+ajout-g-livre` ; la précédente, `20261222T213941Z`, est gardée pour un retour en arrière), service dans `/srv/motmiroir-service/`. Le 23 décembre 2026, les parties Comprendre et Contribuer ont été ajoutées ; l'image précédente du service reste sous l'étiquette `motmiroir-service:avant-contribuer`, à n'utiliser qu'avec les pages d'avant.
+
+Pour changer la clé OpenAI, depuis le poste du porteur :
 
 ```sh
 ssh -t algia bash /srv/motmiroir-service/deploy/saisir-cle.sh
