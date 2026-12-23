@@ -23,6 +23,7 @@ from serveur.relecture import chemin as chemin_propositions
 ENTETE_IP = "X-MotMiroir-IP"
 FENETRE = 600  # secondes
 SIMULTANES = 8
+RESTE_MAX, RESTE_DUREE = 65_536, 1  # octets et secondes accordés au corps d'une demande refusée
 EVENEMENTS_PAGE = {"exemple", "avis_enregistre", "prompt_copie"}
 
 
@@ -55,6 +56,7 @@ class Refus(Exception):
 
 class Requete(BaseHTTPRequestHandler):
     timeout = 8
+    corps_lu = False
     server_version, sys_version = "MotMiroir", ""
 
     def log_message(self, *_):
@@ -90,7 +92,23 @@ class Requete(BaseHTTPRequestHandler):
             raise Refus(413, "longueur")
         if longueur <= 0:
             raise Refus(400, "longueur")
+        self.corps_lu = True
         return self.rfile.read(longueur)
+
+    def vider(self):
+        """Après un refus : jette le corps non lu. Fermer avant ferait perdre la réponse au visiteur."""
+        self.close_connection = True
+        try:
+            reste = 0 if self.corps_lu else min(int(self.headers.get("Content-Length", "0")), RESTE_MAX)
+            fin = monotonic() + RESTE_DUREE
+            while reste > 0 and (attente := fin - monotonic()) > 0:
+                self.connection.settimeout(attente)
+                morceau = self.rfile.read1(min(reste, 8_192))
+                if not morceau:
+                    break
+                reste -= len(morceau)
+        except (OSError, ValueError):
+            pass  # visiteur parti ou trop lent : la réponse est déjà envoyée
 
     def do_GET(self):
         s = self.server
@@ -115,8 +133,8 @@ class Requete(BaseHTTPRequestHandler):
             else:
                 raise Refus(404, "route")
         except Refus as e:
-            self.close_connection = True
             self.repondre(e.code, {"raison": e.raison})
+            self.vider()
 
     def avis(self):
         s, ip = self.server, self.adresse()
@@ -181,12 +199,12 @@ class Requete(BaseHTTPRequestHandler):
                 raise Refus(429, "cadence")
             mail = lire_message(corps, s.expediteur, s.destinataire)
         except Refus as e:
-            self.close_connection = True
             titre, texte = {
                 413: ("Message trop long", "Le message doit rester sous 4 000 caractères."),
                 429: ("Trop de tentatives", "Réessayez dans quelques minutes."),
             }.get(e.code, ("Envoi refusé", "Réessayez depuis le formulaire."))
-            return dire(e.code, titre, texte)
+            dire(e.code, titre, texte)
+            return self.vider()
         except MessageInvalide:
             return dire(400, "Champs à vérifier", "Vérifiez le sujet, le message et l'adresse de réponse.")
         try:

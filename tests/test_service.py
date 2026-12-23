@@ -4,6 +4,7 @@ import io
 import json
 import os
 import smtplib
+import socket
 import tempfile
 import threading
 import time
@@ -30,13 +31,16 @@ class Lent(Simule):
     def __init__(self):
         super().__init__()
         self.en_cours = self.maximum = 0
-        self.verrou = threading.Lock()
+        self.verrou, self.huit = threading.Lock(), threading.Event()
 
     def appeler(self, d):
         with self.verrou:
             self.en_cours += 1
             self.maximum = max(self.maximum, self.en_cours)
-        time.sleep(0.2)
+            if self.en_cours == 8:
+                self.huit.set()
+        self.huit.wait(5)  # huit ensemble, même sur une machine chargée
+        time.sleep(0.2)  # laisse à un neuvième le temps d'entrer
         with self.verrou:
             self.en_cours -= 1
         return super().appeler(d)
@@ -106,6 +110,28 @@ class Service(unittest.TestCase):
         self.assertEqual(self.appel("GET", "/api/autre")[0], 404)
         self.assertEqual(self.appel("POST", "/api/etat", "{}")[0], 404)
         self.assertEqual(self.appel("GET", "/api/etat", ip=None)[0], 400)
+
+    def refus_brut(self, chemin, corps, delai):
+        """Envoie les en-têtes, puis le corps après `delai` secondes (jamais si None) ; rend la réponse entière."""
+        with socket.create_connection(("127.0.0.1", self.serveur.server_port), timeout=6) as s:
+            s.sendall((f"POST {chemin} HTTP/1.1\r\nHost: x\r\nX-MotMiroir-IP: 192.0.2.1\r\nOrigin: https://ailleurs.test\r\n"
+                       f"Content-Type: application/json\r\nContent-Length: {len(corps)}\r\n\r\n").encode())
+            if delai is not None:
+                time.sleep(delai)
+                s.sendall(corps)
+                time.sleep(0.2)
+            return b"".join(iter(lambda: s.recv(4096), b""))
+
+    def test_refus_sans_couper_la_connexion(self):
+        # Le corps arrive après le refus : la réponse doit tout de même parvenir au visiteur.
+        for chemin in ("/api/avis", "/contact/envoyer"):
+            with self.subTest(chemin):
+                self.assertIn(b" 403 ", self.refus_brut(chemin, b"a" * 20_000, 0.2).split(b"\r\n")[0])
+
+    def test_refus_sans_attendre_un_corps_absent(self):
+        debut = time.monotonic()
+        self.assertIn(b" 403 ", self.refus_brut("/api/avis", b"a" * 20_000, None))
+        self.assertLess(time.monotonic() - debut, 3)
 
     def proposition(self, **plus):
         phrase = next(iter(charger_phrases()["phrases"]))
