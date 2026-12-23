@@ -13,18 +13,20 @@ def lire(**champs):
 class Contact(unittest.TestCase):
     def test_message_simple(self):
         m = lire()
-        self.assertEqual(m["Subject"], "MotMiroir · Contact général")
+        self.assertEqual(m["Subject"], "Le pèse-mots · Contact général")
+        self.assertEqual(m["From"].addresses[0].display_name, "Le pèse-mots")
+        self.assertTrue(m.as_bytes().isascii())  # l'accent passe par un relais ordinaire
         self.assertEqual((str(m["To"]), m["From"].addresses[0].addr_spec), (A, DE))
         self.assertNotIn("Reply-To", m)
         self.assertEqual(m.get_content().strip(), "Bonjour")
 
     def test_sujet_et_reponse(self):
         m = lire(sujet="Données personnelles", email="visiteur@example.test", site="")
-        self.assertEqual(m["Subject"], "MotMiroir · Données personnelles")
+        self.assertEqual(m["Subject"], "Le pèse-mots · Données personnelles")
         self.assertEqual(str(m["Reply-To"]), "visiteur@example.test")
 
     def test_espaces_insecables(self):
-        self.assertEqual(lire(sujet="Une question\u00a0?\u202f!")["Subject"], "MotMiroir · Une question ? !")
+        self.assertEqual(lire(sujet="Une question\u00a0?\u202f!")["Subject"], "Le pèse-mots · Une question ? !")
 
     def test_refus(self):
         for nom, champs in {

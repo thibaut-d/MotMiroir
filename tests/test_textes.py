@@ -67,6 +67,11 @@ class Textes(unittest.TestCase):
         self.assertIn('href="contact.html"', INDEX)
         self.assertIn('href="methode.html"', INDEX)
 
+    def test_ancien_nom_absent(self):
+        # Les noms internes (window.MotMiroir…, MOTMIROIR_…) restent, dans les scripts seulement.
+        for page in (RACINE / "app").glob("*.html"):
+            self.assertNotIn("motmiroir", re.sub(r"<script[^>]*>.*?</script>", "", page.read_text(encoding="utf-8"), flags=re.S).lower(), page.name)
+
     def test_licence_et_effacement_annonces(self):
         avant = CONTRIBUER[:CONTRIBUER.index('id="envoyer"')]
         self.assertIn("CC BY 4.0", avant)

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MotMiroir : un petit modèle d'abord, un LLM en second recours</title>
+<title>Le pèse-mots : peser ses mots avant de les envoyer</title>
 <meta name="description" content="Relisez un message délicat. Un petit modèle travaille dans votre navigateur ; un LLM n'intervient que si vous le demandez.">
 <link rel="stylesheet" href="style.css">
 <script src="grille.js" defer></script>
@@ -23,12 +23,13 @@
 <body>
 <main>
   <header class="barre">
-    <strong class="marque">MotMiroir</strong>
+    <strong class="marque">Le pèse-mots</strong>
     <nav class="onglets" aria-label="Pages"><a href="#relire" data-onglet="relire" aria-current="page">Relire</a><a href="#comprendre" data-onglet="comprendre">Comprendre</a><a href="contribuer.html">Contribuer</a></nav>
   </header>
 
   <section id="v-relire" class="vue">
     <h1 tabindex="-1">Ce message va‑t‑il bien passer ?</h1>
+    <p class="sous-titre">Peser ses mots avant de les envoyer.</p>
     <button type="button" id="saisie" class="saisie">Écrivez votre message…</button>
     <h2>Ou essayez avec un exemple</h2>
     <ul id="exemples" class="fils"></ul>
@@ -94,6 +95,7 @@
 
   <section id="v-comprendre" class="vue" hidden>
     <h1 tabindex="-1">Un modèle qui pèse les mots</h1>
+    <p class="sous-titre">Jusqu'où peut aller un tout petit modèle, directement dans votre navigateur ?</p>
     <p>Le petit modèle ne comprend pas votre phrase. Il y cherche des indices, donne un poids à chacun, puis fait une addition. C'est ce qui le rend rapide, gratuit et facile à expliquer.</p>
 
     <figure class="schema">
@@ -183,7 +185,7 @@
   </section>
 
   <footer>
-    <p>MotMiroir est un projet de <a href="https://www.linkedin.com/in/thibautdeveraux" rel="author">Thibaut Deveraux</a>, ingénieur en IA. Voir aussi <a href="https://seedwy.com">Seedwy</a>.</p>
+    <p>Le pèse-mots est une expérience de <a href="https://www.linkedin.com/in/thibautdeveraux" rel="author">Thibaut Deveraux</a>, ingénieur en IA. Voir aussi <a href="https://seedwy.com">Seedwy</a>.</p>
     <p><a href="regles.html">Règles</a> <a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
   </footer>
 </main>

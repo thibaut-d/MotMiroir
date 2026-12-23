@@ -220,7 +220,7 @@ class Service(unittest.TestCase):
         code, page = self.contact(sujet="Essai")
         self.assertEqual(code, 200)
         self.assertIn("Votre message a été transmis", page)
-        self.assertEqual(self.recus[0]["Subject"], "MotMiroir · Essai")
+        self.assertEqual(self.recus[0]["Subject"], "Le pèse-mots · Essai")
         self.assertEqual(self.contact(site="x")[0], 400)
         self.assertEqual(self.contact(message="")[0], 400)
         self.assertEqual(self.contact()[0], 429)

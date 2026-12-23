@@ -14,7 +14,7 @@ BANDEAU_AVIS = '<p class="bandeau">Version d\'essai privée. Vos avis sont simul
 REMPLACEMENTS = [
     ("Version de développement\u00a0: les réponses du LLM sont simulées.",
      "Sauf pour les exemples non modifiés, les réponses du LLM sont simulées."),
-    ("en second recours</title>\n", "en second recours</title>\n" + '<meta name="claude:search" content="Version d\'essai de MotMiroir, un outil pour relire '
+    ("avant de les envoyer</title>\n", "avant de les envoyer</title>\n" + '<meta name="claude:search" content="Version d\'essai du pèse-mots, un outil pour relire '
      "un message délicat en français. On écrit un message, un petit modèle colore les phrases qui peuvent mal passer et "
      'donne un conseil ; l\'avis du LLM est enregistré pour les exemples, simulé sinon. Présentation de messagerie, avec exemples, mini-cours sur le modèle, règles d\'annotation et relecture de la base.">\n'),
     ('<script src="grille.js" defer></script>', '<script src="essai.js"></script>\n<script src="grille.js" defer></script>'),
