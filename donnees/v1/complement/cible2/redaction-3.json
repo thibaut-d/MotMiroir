@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me permets de vous réexpliquer calmement le principe d'un virement, car je vois bien que ces notions bancaires ne vous sont pas très familières."
+ },
+ {
+  "id": 2,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Ne vous inquiétez pas, Madame, beaucoup de personnes peu à l'aise avec les formulaires se trompent comme vous ; nous avons l'habitude de reprendre tout depuis le début."
+ },
+ {
+  "id": 3,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Permettez-moi de vous indiquer, avec toute la patience nécessaire, qu'un contrat se lit en entier avant signature, chose que l'on apprend généralement assez tôt."
+ },
+ {
+  "id": 4,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je comprends que la lecture d'un échéancier puisse vous sembler ardue ; je vous ai donc préparé une version très simplifiée, avec des couleurs pour vous repérer."
+ },
+ {
+  "id": 5,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Sans vouloir vous offenser, il serait sans doute préférable qu'un proche plus au fait de ces choses vous accompagne lors de votre prochain rendez-vous à l'agence."
+ },
+ {
+  "id": 6,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Rassurez-vous, cher Monsieur, la distinction entre une franchise et une cotisation échappe à bien des assurés, et je vais vous la redire avec des mots tout simples."
+ },
+ {
+  "id": 7,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous saluons vos efforts pour rédiger vous-même cette réclamation, exercice qui, il faut le reconnaître, demande une certaine maîtrise que tout le monde ne possède pas."
+ },
+ {
+  "id": 8,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "C'est votre première location, je vais vous apprendre ce qu'est un état des lieux."
+ },
+ {
+  "id": 9,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je ne doute pas de votre bonne volonté, mais les questions de fiscalité immobilière dépassent souvent les personnes qui n'ont pas fait d'études dans ce domaine."
+ },
+ {
+  "id": 10,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Laissez-moi vous guider, l'informatique paraît être pour vous une rude épreuve."
+ },
+ {
+  "id": 11,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Puisque mes précédentes explications ne semblent pas avoir été saisies, je reprends ci-dessous les trois points essentiels en phrases courtes et faciles."
+ },
+ {
+  "id": 12,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous avez certainement fait de votre mieux, et pour quelqu'un de votre profil, avoir réuni la moitié des pièces est déjà très encourageant."
+ },
+ {
+  "id": 13,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "permettez qu'on vous l'explique à nouveau, ces démarches ne sont pas à la portée de chacun"
+ },
+ {
+  "id": 14,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "C'est une question bien naïve, mais fort touchante, à laquelle je vais répondre volontiers."
+ },
+ {
+  "id": 15,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour, je t'ai refait un petit tuto avec des captures d'écran, comme pour les stagiaires, parce que le logiciel de facturation a l'air de te dépasser un peu."
+ },
+ {
+  "id": 16,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "C'est normal que tu ne voies pas le problème, il faut quelques années de métier avant de comprendre ce genre de subtilité, ne te mets pas la pression."
+ },
+ {
+  "id": 17,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je me permets de vous rappeler les bases de la relation client, au cas où elles n'auraient pas été abordées pendant votre formation d'accueil."
+ },
+ {
+  "id": 18,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous ai préparé une liste très détaillée de ce qu'il faut faire, étape par étape, pour que même vous ne puissiez pas vous emmêler cette fois."
+ },
+ {
+  "id": 19,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour ta proposition, c'est mignon d'avoir essayé, je vais te montrer comment quelqu'un d'expérimenté aurait abordé le dossier de ce client."
+ },
+ {
+  "id": 20,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pas d'inquiétude, je repasserai derrière toi sur les devis, on ne peut pas attendre d'un débutant qu'il sache additionner la TVA sans se tromper."
+ },
+ {
+  "id": 21,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je reformule plus simplement, mon dernier mail était visiblement trop chargé pour vous."
+ },
+ {
+  "id": 22,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour quelqu'un qui n'est pas technicien, tu poses des questions presque pertinentes, viens me voir et je t'expliquerai avec un dessin."
+ },
+ {
+  "id": 23,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je vais te faire un schéma tout bête parce que les tableaux croisés c'est clairement pas ton truc et c'est pas grave"
+ },
+ {
+  "id": 24,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ne vous cassez pas la tête avec la partie juridique, contentez-vous de l'accueil, c'est plus à votre portée."
+ },
+ {
+  "id": 25,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "tu veux que je te relise le planning à voix haute, des fois que ça t'aide à le comprendre ?"
+ },
+ {
+  "id": 26,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "bravo d'avoir réussi à envoyer la pièce jointe du premier coup, on progresse doucement mais sûrement"
+ },
+ {
+  "id": 27,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'inquiète pas maman, je vais te réexpliquer encore une fois comment marche l'application de la mutuelle, je sais que les téléphones et toi ça fait deux."
+ },
+ {
+  "id": 28,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je te dis ça gentiment, mais quand on n'a jamais géré un budget de sa vie, on laisse ceux qui savent s'occuper de la banque."
+ },
+ {
+  "id": 29,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est pas ta faute si tu comprends rien aux histoires d'assurance, déjà à l'école fallait tout te répéter trois fois, viens je te montre"
+ },
+ {
+  "id": 30,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Allez, je réserve les billets moi-même, sinon tu vas encore te perdre dans les horaires et les bagages, repose ta petite tête et fais ta valise."
+ },
+ {
+  "id": 31,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma pauvre, négocier avec un artisan c'est un métier, toi tu es trop gentille et un peu crédule, laisse faire les grandes personnes pour une fois."
+ },
+ {
+  "id": 32,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est adorable que tu veuilles monter le meuble tout seul, je garde la notice et je viendrai réparer quand tu auras bien joué avec les vis."
+ },
+ {
+  "id": 33,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "franchement pour toi qui sais à peine faire cuire des pâtes, commander chez le traiteur c'est la meilleure idée que tu aies eue depuis longtemps"
+ },
+ {
+  "id": 34,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Attends, je t'explique doucement : le propriétaire c'est celui qui possède l'appartement, et toi tu paies pour habiter dedans, tu suis jusque-là ?"
+ },
+ {
+  "id": 35,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je sais que les cartes c'est compliqué pour toi, alors je t'ai dessiné le chemin avec des grosses flèches et la boulangerie comme repère"
+ },
+ {
+  "id": 36,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu verras quand tu seras un peu plus mûr, ces choses-là te paraîtront évidentes, pour l'instant contente-toi de me faire confiance."
+ },
+ {
+  "id": 37,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "oh tu as rempli ta déclaration tout seul, c'est bien, tu veux une image ?"
+ },
+ {
+  "id": 38,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je répète lentement pour toi, le magasin ferme à dix-neuf heures, pas vingt."
+ },
+ {
+  "id": 39,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vais vous le redire plus doucement, ces notions vous sont manifestement étrangères."
+ },
+ {
+  "id": 40,
+  "type": "A4",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "laisse je vais le faire, toi tu regardes et tu essaies d'apprendre un peu"
+ },
+ {
+  "id": 41,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, Monsieur, je vous écris pour vous signifier que la prestation fournie par votre établissement durant notre séjour a été d'une médiocrité tout à fait affligeante."
+ },
+ {
+  "id": 42,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Sauf le respect que je vous dois, le traitement réservé à mon dossier par vos services relève d'un amateurisme que je n'aurais pas imaginé d'une administration."
+ },
+ {
+  "id": 43,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "C'est avec regret que je dois vous informer que les travaux réalisés dans ma salle de bains sont, à tous égards, un ratage complet et indigne d'un professionnel."
+ },
+ {
+  "id": 44,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je tiens à vous faire savoir, en toute courtoisie, que l'accueil réservé aux patients dans votre cabinet est déplorable et donne une bien piètre image de la profession."
+ },
+ {
+  "id": 45,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez noter que la gestion de notre immeuble par votre agence est d'une nullité constante, et que les copropriétaires n'en attendent désormais plus rien de sérieux."
+ },
+ {
+  "id": 46,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Permettez-moi de vous dire que votre dernier courrier est confus, mal pensé et parfaitement inutile à quiconque chercherait à comprendre sa propre situation."
+ },
+ {
+  "id": 47,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Après mûre réflexion, je considère que votre service après-vente est une véritable farce, et je souhaitais que cela soit porté à la connaissance de votre direction."
+ },
+ {
+  "id": 48,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous prie de croire que le conseil délivré par votre établissement bancaire a été lamentable du début à la fin de notre relation."
+ },
+ {
+  "id": 49,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Avec tout le respect dû à vos fonctions, votre intervention de lundi fut très en dessous du minimum acceptable."
+ },
+ {
+  "id": 50,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il m'apparaît, Monsieur, que votre façon de conduire cette expertise a été tout bonnement incompétente."
+ },
+ {
+  "id": 51,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour à tous, après relecture du rapport transmis hier, il faut bien admettre que c'est un travail bâclé qui ne tient pas la route une seconde."
+ },
+ {
+  "id": 52,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour l'envoi de la maquette, malheureusement elle est franchement ratée et ne ressemble en rien à ce qu'on attend d'un graphiste confirmé."
+ },
+ {
+  "id": 53,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je reviens vers vous au sujet de l'entretien des bureaux : la qualité de votre équipe est tout simplement catastrophique depuis le début du contrat."
+ },
+ {
+  "id": 54,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "sans détour, ta présentation aux clients ce matin était brouillonne, ennuyeuse et très en dessous du niveau qu'on est en droit d'exiger ici"
+ },
+ {
+  "id": 55,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "petit retour sur la comptabilité du trimestre, c'est du grand n'importe quoi et on ne peut absolument pas s'appuyer là-dessus pour décider"
+ },
+ {
+  "id": 56,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je viens de parcourir ton compte rendu et honnêtement c'est faible, plat, sans aucun intérêt pour les gens qui n'étaient pas là"
+ },
+ {
+  "id": 57,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre société de livraison est de loin la moins fiable et la plus désorganisée avec laquelle notre boutique ait travaillé."
+ },
+ {
+  "id": 58,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le code que vous nous avez livré est une usine à gaz mal conçue, je préfère être transparent avec vous."
+ },
+ {
+  "id": 59,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "La formation d'hier, franchement, c'était du temps perdu et un contenu indigent."
+ },
+ {
+  "id": 60,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Coucou, merci pour le dîner d'hier soir, mais entre nous ton gratin était vraiment raté et le reste du repas ne rattrapait pas grand-chose."
+ },
+ {
+  "id": 61,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je te le dis parce qu'on est amis, la décoration que tu as choisie pour ton salon est franchement moche et fait très bon marché."
+ },
+ {
+  "id": 62,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "salut, j'ai regardé ta lettre pour le bailleur, c'est mal écrit du début à la fin, ça fait brouillon et pas du tout sérieux"
+ },
+ {
+  "id": 63,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le plombier que tu nous as conseillé a fait un boulot de cochon, c'est le pire qu'on ait vu passer à la maison depuis des années."
+ },
+ {
+  "id": 64,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai goûté au nouveau resto dont tu parlais tout le temps, c'est surfait, fade et hors de prix, je comprends pas qu'on puisse aimer ça."
+ },
+ {
+  "id": 65,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Sans vouloir casser l'ambiance, l'organisation du voyage cette année a été complètement foireuse, et les années d'avant c'était déjà pas brillant."
+ },
+ {
+  "id": 66,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton site pour vendre tes bougies est vraiment pas terrible, ça fait amateur, désolé d'être aussi direct mais quelqu'un devait le dire."
+ },
+ {
+  "id": 67,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ta façon de garer la voiture devant la maison est une honte absolue, voilà c'est dit"
+ },
+ {
+  "id": 68,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "la coupe que t'a faite ce coiffeur est ratée, mais alors complètement ratée ma belle"
+ },
+ {
+  "id": 69,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton cadeau de mariage pour eux, c'est vraiment le choix le plus nul possible."
+ },
+ {
+  "id": 70,
+  "type": "B1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous informe, Madame, que la tenue de vos registres est d'une pauvreté consternante."
+ },
+ {
+  "id": 71,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, je vous remercie pour votre accueil toujours aimable, et me permets seulement de relever que vous avez omis de nous transmettre la quittance de novembre."
+ },
+ {
+  "id": 72,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous souhaitons de belles fêtes de fin d'année et observons au passage que, faute de diligence de votre part, le renouvellement de la garantie n'a pu aboutir."
+ },
+ {
+  "id": 73,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je ne voudrais pas paraître insistant, mais il semble que vous n'ayez pas pris la peine de lire notre précédent courrier avant de solliciter un nouveau rendez-vous."
+ },
+ {
+  "id": 74,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Tout en appréciant la qualité de nos échanges, je constate que vous avez, une fois encore, négligé de joindre le justificatif que nous vous avions pourtant réclamé."
+ },
+ {
+  "id": 75,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Permettez-moi de signaler, sans aucune acrimonie, que c'est votre erreur de saisie qui a retardé le remboursement dont vous vous inquiétez aujourd'hui auprès de nous."
+ },
+ {
+  "id": 76,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous restons naturellement à votre écoute, bien que le dégât des eaux aurait pu être évité si vous aviez fait vérifier le joint en temps utile."
+ },
+ {
+  "id": 77,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Cher Monsieur, votre fidélité nous honore, il est seulement dommage que vous n'ayez pas songé à annuler votre réservation dans les délais prévus par nos conditions."
+ },
+ {
+  "id": 78,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous adresse mes salutations les meilleures, en regrettant que votre oubli de signature nous contraigne à reprendre l'ensemble de la procédure depuis le commencement."
+ },
+ {
+  "id": 79,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'aurez sans doute pas remarqué que le loyer de ce mois nous est parvenu incomplet par votre faute."
+ },
+ {
+  "id": 80,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Avec mes remerciements, je note toutefois que vous avez laissé passer la date limite d'inscription."
+ },
+ {
+  "id": 81,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il eût été préférable, chère Madame, que vous songiez à prévenir le secrétariat de votre absence."
+ },
+ {
+  "id": 82,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "petit mot rapide pour te dire que la réunion s'est bien passée, même si tu n'as pas pensé à réserver la salle et qu'on a fini debout"
+ },
+ {
+  "id": 83,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci encore pour ton aide cette semaine, juste une remarque en passant : le client n'a jamais reçu le devis parce que tu as oublié de l'envoyer."
+ },
+ {
+  "id": 84,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour Sophie, j'espère que tu vas bien, je voulais te signaler que le fichier partagé est vide depuis que tu l'as manipulé vendredi soir."
+ },
+ {
+  "id": 85,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Hello, super ambiance au pot d'hier, au fait tu es parti sans fermer la caisse et c'est moi qui ai dû revenir ce matin à l'aube."
+ },
+ {
+  "id": 86,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je reviens vers vous avec plaisir sur le chantier, en précisant que le retard vient de vous, qui n'avez toujours pas choisi le carrelage."
+ },
+ {
+  "id": 87,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tout roule de notre côté, dommage simplement que ton équipe ait encore validé la commande sans vérifier les références avec l'entrepôt."
+ },
+ {
+  "id": 88,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "bonne journée à toi et pense que si le patient a attendu une heure c'est parce que tu avais mal noté son rendez-vous"
+ },
+ {
+  "id": 89,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Rien de grave, mais vous avez à nouveau transmis la mauvaise version du contrat à notre service."
+ },
+ {
+  "id": 90,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "merci pour le café, et la prochaine fois évite de couper l'alarme sans prévenir personne"
+ },
+ {
+  "id": 91,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Coucou mon grand, j'espère que ta semaine se passe bien, petite chose : tu n'as pas pensé à rappeler l'assurance et maintenant on n'est plus couverts."
+ },
+ {
+  "id": 92,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'était chouette de vous avoir dimanche, au passage tu as laissé le portail ouvert en partant et le chien des voisins a retourné tout le potager."
+ },
+ {
+  "id": 93,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je t'embrasse fort, et la prochaine fois que tu empruntes la voiture ce serait sympa de ne pas la rendre avec le réservoir complètement vide comme mardi"
+ },
+ {
+  "id": 94,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Hâte de partir avec toi en avril, même si à cause de toi on a raté le tarif réduit puisque tu n'as jamais répondu à temps."
+ },
+ {
+  "id": 95,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai passé une super soirée chez toi, dis, c'est bien toi qui as renversé du vin sur mon manteau sans même me prévenir ensuite ?"
+ },
+ {
+  "id": 96,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pas de souci pour ce soir, c'est juste que si tu avais regardé ton agenda on n'aurait pas cuisiné pour six personnes pour rien."
+ },
+ {
+  "id": 97,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "bisous, et au fait le colis est reparti parce que tu n'es pas allé le chercher"
+ },
+ {
+  "id": 98,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu es adorable, mais tu as encore oublié de payer ta part du gaz"
+ },
+ {
+  "id": 99,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Trop mignon ton message, par contre mes clés, c'est toi qui les as perdues."
+ },
+ {
+  "id": 100,
+  "type": "C1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Joyeux anniversaire ! Tu avais juste zappé le mien cette année, sans rancune."
+ },
+ {
+  "id": 101,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il conviendra que vous renonciez à ce déménagement et que vous demeuriez dans votre logement actuel, lequel correspond bien mieux à votre âge et à vos habitudes."
+ },
+ {
+  "id": 102,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Chère Madame, vous allez placer cet héritage sur le contrat que je vous ai désigné, la question de vos travaux pouvant parfaitement attendre quelques années encore."
+ },
+ {
+  "id": 103,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me suis permis d'arrêter pour vous le choix de la destination : vous irez en cure thermale cet été, la Grèce n'étant pas raisonnable dans votre cas."
+ },
+ {
+  "id": 104,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez prendre note que vous inscrirez votre fils dans la filière générale, toute autre orientation ne méritant pas, à mon sens, que vous l'examiniez davantage."
+ },
+ {
+  "id": 105,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, vous vendrez ce véhicule avant le printemps et vous vous déplacerez en car, c'est la seule conduite sensée pour une personne dans votre situation."
+ },
+ {
+  "id": 106,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Quant à vos cheveux, cessez absolument de les teindre et assumez le gris."
+ },
+ {
+  "id": 107,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous accepterez la mutation à Lyon, car je ne vois rien qui justifie d'hésiter."
+ },
+ {
+  "id": 108,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour, pour tes congés j'ai déjà tranché à ta place, tu prendras la première quinzaine de juillet et tu réserveras ta location à la montagne."
+ },
+ {
+  "id": 109,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Écoute, tu vas arrêter ta formation du soir et consacrer ce temps au dossier, c'est ce qu'il y a de mieux pour ta carrière et ta santé."
+ },
+ {
+  "id": 110,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Cher collègue, il faut que tu quittes ton appartement pour t'installer près du bureau, ces trajets en train n'ont aucun sens, donne ton préavis ce mois-ci."
+ },
+ {
+  "id": 111,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci de noter que vous allez remplacer votre déjeuner à la maison par la cantine, c'est décidé, vous aurez meilleure mine et plus de contacts."
+ },
+ {
+  "id": 112,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu dois refuser cette offre et rester chez nous, pas la peine de réfléchir tout le week-end, je t'ai déjà préparé la réponse à envoyer."
+ },
+ {
+  "id": 113,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "franchement achète-toi un vrai costume avant lundi et coupe cette barbe, on n'en discute pas"
+ },
+ {
+  "id": 114,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "vous prendrez un comptable dès janvier, continuer à tenir vos comptes vous-même est exclu"
+ },
+ {
+  "id": 115,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma chérie, tu vas quitter ce garçon avant Noël et revenir quelque temps à la maison, ta chambre est prête et je ne veux pas d'objection."
+ },
+ {
+  "id": 116,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "laisse tomber ton idée de chat, tu prendras un poisson rouge, c'est bien suffisant vu la taille de ton studio et tes horaires impossibles"
+ },
+ {
+  "id": 117,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "bon j'ai appelé la clinique, ton opération des yeux est annulée, tu gardes tes lunettes, elles te vont très bien et le sujet est clos"
+ },
+ {
+  "id": 118,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pour le mariage, vous ferez ça à la mairie puis chez tata, inutile de louer une salle, gardez vos sous pour un achat utile."
+ },
+ {
+  "id": 119,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu reprends le sport dès lundi, je t'ai inscrit à la piscine, sans discussion."
+ },
+ {
+  "id": 120,
+  "type": "D5",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Range-moi ce projet de food truck et passe le concours de la fonction publique, point final."
+ },
+ {
+  "id": 121,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Après les innombrables heures que j'ai consacrées à votre dossier, bien au-delà de mes obligations, j'ose espérer que vous n'aurez pas le cœur de changer de cabinet."
+ },
+ {
+  "id": 122,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous ai consenti deux années sans augmentation de loyer, au détriment de mes propres finances, et voici donc comment vous me remerciez en contestant les charges."
+ },
+ {
+  "id": 123,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Sachez que notre petite entreprise familiale ne se relèvera pas aisément de votre annulation, nous qui avions refusé d'autres clients pour vous réserver ces journées."
+ },
+ {
+  "id": 124,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il est pénible, à mon âge et après trente ans de fidélité à votre banque, de devoir supplier pour obtenir un simple découvert que tant d'autres reçoivent."
+ },
+ {
+  "id": 125,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "J'ai passé des nuits entières à m'inquiéter de votre silence, moi qui vous avais dépanné sans compter lorsque vous étiez dans la difficulté l'an passé."
+ },
+ {
+  "id": 126,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, en ne réglant pas cette facture aujourd'hui, vous nous placez dans l'impossibilité de payer nos apprentis, qui comptaient sur cette somme pour les fêtes."
+ },
+ {
+  "id": 127,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous avions traversé la ville sous la neige pour vous livrer, il serait bien ingrat de nous refuser à présent un avis favorable."
+ },
+ {
+  "id": 128,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Songez, je vous prie, à tout ce que notre association a sacrifié pour vous avant de nous quitter."
+ },
+ {
+  "id": 129,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre retard répété dans les paiements me coûte le sommeil et la santé, et je me demande sincèrement si vous en avez seulement conscience."
+ },
+ {
+  "id": 130,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Moi qui vous ai toujours fait passer en priorité, je ne méritais sans doute pas tant d'indifférence."
+ },
+ {
+  "id": 131,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je suis resté jusqu'à minuit trois soirs de suite pour boucler ta partie, alors tu peux bien prendre la permanence de Noël sans faire d'histoires."
+ },
+ {
+  "id": 132,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Après tout ce que j'ai fait pour te faire embaucher, me dire non pour ce petit service me fait vraiment de la peine, je t'avoue."
+ },
+ {
+  "id": 133,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour, j'ai sacrifié mon week-end en famille pour avancer votre commande, merci de ne pas chipoter maintenant sur le supplément qui figure sur la facture."
+ },
+ {
+  "id": 134,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Si le contrat nous échappe parce que tu pars à l'heure ce soir, sache que ce sont tes collègues qui en paieront le prix toute l'année."
+ },
+ {
+  "id": 135,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je t'ai couvert auprès de la direction au risque de ma propre place, j'aurais cru que tu te souviendrais de ça au moment de voter."
+ },
+ {
+  "id": 136,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "j'ai annulé mon rendez-vous médical pour te remplacer lundi et toi tu peux même pas m'aider une heure sur l'inventaire"
+ },
+ {
+  "id": 137,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous vous avons formée gratuitement et soutenue, partir maintenant serait nous laisser tomber au pire moment."
+ },
+ {
+  "id": 138,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "avec tout le mal que je me donne pour cette équipe, un simple merci ne t'arracherait pas la bouche"
+ },
+ {
+  "id": 139,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je porte seul ce service depuis des mois, mais prends donc tes vacances, je m'arrangerai comme toujours."
+ },
+ {
+  "id": 140,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je me suis levée à cinq heures pour te préparer tes repas de la semaine, et toi tu n'as même pas une soirée à m'accorder avant de repartir."
+ },
+ {
+  "id": 141,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "après tout l'argent que j'ai avancé pour ton permis sans jamais rien réclamer, tu pourrais quand même m'emmener faire les courses le samedi, non ?"
+ },
+ {
+  "id": 142,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est pas grave va, je passerai le réveillon toute seule avec ma hanche qui me lance, après avoir élevé trois enfants qui ont mieux à faire"
+ },
+ {
+  "id": 143,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Moi j'ai traversé la moitié du pays pour ton anniversaire avec une grippe, alors le fait que tu rates le mien me reste un peu en travers."
+ },
+ {
+  "id": 144,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On t'a hébergé deux mois sur notre canapé en se serrant la ceinture, je pensais que tu viendrais au moins nous aider à repeindre la cuisine."
+ },
+ {
+  "id": 145,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu pars en voyage sans nous cette année, ton père va encore mal le vivre, lui qui a tant trimé pour t'offrir des vacances petit."
+ },
+ {
+  "id": 146,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai vendu ma guitare pour financer ton projet, tu te rappelles, alors ne viens pas me parler de partager les bénéfices à égalité."
+ },
+ {
+  "id": 147,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je fais tout dans cette maison jusqu'à m'en casser le dos et personne ne le voit"
+ },
+ {
+  "id": 148,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "bon bah mange sans moi, j'ai juste passé quatre heures à cuisiner pour toi"
+ },
+ {
+  "id": 149,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Après tout ce que je t'ai donné, tu me refuses même un coup de fil ?"
+ },
+ {
+  "id": 150,
+  "type": "C3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Lorsque vous étiez hospitalisé, j'ai assuré seule vos visites et vos démarches, et vous refusez aujourd'hui de signer ce simple papier pour moi."
+ },
+ {
+  "id": 151,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ce putain de lave-linge a encore inondé la cuisine pendant que j'étais au téléphone avec le syndic."
+ },
+ {
+  "id": 152,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "merde, j'ai raté le dernier train"
+ },
+ {
+  "id": 153,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Fait chier cette grève, je vais devoir décaler tout le voyage et perdre la première nuit d'hôtel."
+ },
+ {
+  "id": 154,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est le bordel complet dans les cartons depuis le déménagement, impossible de retrouver le bail ni les papiers de la banque."
+ },
+ {
+  "id": 155,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Saloperie de chaudière !"
+ },
+ {
+  "id": 156,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'en ai ras le cul de ce formulaire de la caf qui plante à la dernière page à chaque fois que je clique sur valider"
+ },
+ {
+  "id": 157,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quelle journée de merde, entre la voiture en panne et la pluie, j'ai vraiment envie de me coucher à dix-huit heures."
+ },
+ {
+  "id": 158,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Il caille sa race dans cet appart, faudrait vraiment que le chauffage reparte avant ce week-end."
+ },
+ {
+  "id": 159,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Putain de logiciel, il a encore planté au moment d'enregistrer la facture du client, je recommence tout depuis le début."
+ },
+ {
+  "id": 160,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "L'imprimante de l'accueil déconne encore, c'est chiant, je passe par celle du deuxième étage pour les ordonnances."
+ },
+ {
+  "id": 161,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Désolé pour le retard, le périph était complètement bouché, un vrai merdier comme tous les vendredis soir avant les fêtes."
+ },
+ {
+  "id": 162,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "bordel de tableur, les formules ont toutes sauté"
+ },
+ {
+  "id": 163,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ce dossier de sinistre est un foutu casse-tête, on en a encore pour l'après-midi avec toutes ces pièces manquantes."
+ },
+ {
+  "id": 164,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez excuser mon langage, mais cette connexion de merde m'a empêché de déposer ma déclaration avant la clôture du service en ligne."
+ },
+ {
+  "id": 165,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous avoue que ce satané digicode m'emmerde au plus haut point depuis son installation dans le hall."
+ },
+ {
+  "id": 166,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, Monsieur, je me permets de vous solliciter afin d'obtenir une attestation de domicile, nécessaire à l'inscription de ma fille à l'école de secteur avant le quinze janvier."
+ },
+ {
+  "id": 167,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Suite à votre demande, vous trouverez ci-joint le détail des garanties, et je reste disponible si vous souhaitez que nous les parcourions ensemble lors d'un rendez-vous."
+ },
+ {
+  "id": 168,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous vous informons que l'eau sera coupée mardi matin de neuf heures à midi en raison du remplacement d'une vanne dans la cave de l'immeuble."
+ },
+ {
+  "id": 169,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je comprends parfaitement votre position sur la répartition des charges, toutefois je ne la partage pas et souhaiterais que nous en discutions à la prochaine assemblée."
+ },
+ {
+  "id": 170,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Si cela peut vous être utile, je puis vous proposer soit un report de l'intervention à vendredi, soit le passage d'un confrère dès demain, selon votre préférence."
+ },
+ {
+  "id": 171,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Permettez-moi de vous préciser, puisque vous m'avez posé la question, que le délai de rétractation commence à courir le lendemain de la remise du courrier."
+ },
+ {
+  "id": 172,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Monsieur le Directeur, je vous serais reconnaissant de bien vouloir examiner ma demande d'échelonnement, ma situation ayant changé depuis la signature du contrat initial."
+ },
+ {
+  "id": 173,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Le virement de la caution a été effectué ce lundi sur le compte indiqué, je vous remercie de me confirmer sa bonne réception à votre convenance."
+ },
+ {
+  "id": 174,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Docteur, pourriez-vous m'indiquer s'il est préférable de prendre ce traitement avant ou après le repas, car l'ordonnance ne le précise pas."
+ },
+ {
+  "id": 175,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "La fenêtre de la chambre ne ferme plus depuis dimanche et laisse entrer la pluie, merci de m'indiquer qui je dois contacter pour la réparation."
+ },
+ {
+  "id": 176,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie sincèrement pour votre patience et vous souhaite, ainsi qu'à vos proches, d'agréables fêtes."
+ },
+ {
+  "id": 177,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Bien que votre analyse soit solide, j'aboutis pour ma part à une conclusion quelque peu différente."
+ },
+ {
+  "id": 178,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Auriez-vous l'obligeance de me communiquer les horaires d'ouverture du guichet durant les congés ?"
+ },
+ {
+  "id": 179,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bonjour Karim, merci pour ton brouillon, j'ai ajouté deux suggestions en marge, tu peux les reprendre ou les ignorer selon ce qui te semble le plus clair."
+ },
+ {
+  "id": 180,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je me permets de te relancer au sujet du bon de commande, le fournisseur attend notre réponse avant jeudi pour maintenir la livraison de la semaine prochaine."
+ },
+ {
+  "id": 181,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Comme tu me l'as demandé, voici la marche à suivre pour exporter les factures : ouvre le menu des rapports, choisis la période puis clique sur exporter."
+ },
+ {
+  "id": 182,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Nous pouvons vous proposer deux dates pour la visite du chantier, le sept ou le neuf, dites-nous simplement laquelle vous arrange le mieux."
+ },
+ {
+  "id": 183,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La réunion d'équipe est avancée à neuf heures trente, la salle habituelle étant occupée nous nous retrouverons dans le bureau du fond."
+ },
+ {
+  "id": 184,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "je vois les choses un peu autrement pour le budget, on pourrait en reparler calmement demain si tu as un moment avant midi"
+ },
+ {
+  "id": 185,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "si tu veux, je prends les appels cet après-midi pour que tu avances sur les devis, sinon on garde le planning prévu"
+ },
+ {
+  "id": 186,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "le colis de la cliente est parti ce matin, le numéro de suivi figure dans la fiche de commande"
+ },
+ {
+  "id": 187,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "merci de me transmettre votre relevé d'identité bancaire afin que nous procédions au remboursement"
+ },
+ {
+  "id": 188,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourriez-vous vérifier la date de prise d'effet sur le contrat, il est tout à fait possible que j'aie mal lu de mon côté."
+ },
+ {
+  "id": 189,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Cordialement, et très bonne reprise à toute l'équipe après ces quelques jours de repos."
+ },
+ {
+  "id": 190,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Coucou, j'ai regardé les trains pour venir vous voir, celui de samedi matin coûte moins cher, est-ce que quelqu'un pourrait me récupérer à la gare vers onze heures ?"
+ },
+ {
+  "id": 191,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Si tu as envie, je peux t'accompagner à la banque mercredi, ou alors on prépare les questions ensemble ce soir, c'est comme tu préfères."
+ },
+ {
+  "id": 192,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu m'avais demandé la recette : tu fais revenir les oignons doucement, tu ajoutes la courge puis tu couvres d'eau et tu laisses mijoter."
+ },
+ {
+  "id": 193,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "bonjour les voisins, on fête le nouvel an à la maison, n'hésitez pas à passer boire un verre ou à nous dire si le bruit gêne"
+ },
+ {
+  "id": 194,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Le plombier est passé ce matin, il doit commander une pièce et revient vendredi, en attendant on évite juste de lancer la machine."
+ },
+ {
+  "id": 195,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci pour l'invitation, ça me touche beaucoup, je ne pourrai pas venir cette fois mais je pense bien à vous tous."
+ },
+ {
+  "id": 196,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Franchement j'ai pas trop accroché au film, mais je comprends que tu aies aimé la fin, on en reparle ?"
+ },
+ {
+  "id": 197,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu pourrais prendre du pain en rentrant s'il te plaît, la boulangerie ferme à vingt heures et je ne pourrai pas sortir avant."
+ },
+ {
+  "id": 198,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai noté ton rendez-vous chez le dentiste mardi à quinze heures sur le calendrier du frigo"
+ },
+ {
+  "id": 199,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "dis-moi quand tu es libre pour qu'on choisisse ensemble le cadeau de mamie"
+ },
+ {
+  "id": 200,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je te souhaite un bon vol, envoie un petit message quand tu es bien arrivée."
+ }
+]

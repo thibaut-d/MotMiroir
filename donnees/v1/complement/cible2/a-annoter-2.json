@@ -1,0 +1,702 @@
+[
+ {
+  "id": 343,
+  "registre": "formel",
+  "texte": "Après tant de sacrifices consentis pour vos études, un tel refus me briserait."
+ },
+ {
+  "id": 66,
+  "registre": "professionnel",
+  "texte": "L'affiche que tu as réalisée pour le vide-grenier est moche et illisible."
+ },
+ {
+  "id": 74,
+  "registre": "proche",
+  "texte": "super soirée hier merci, par contre tu as laissé la porte du garage grande ouverte toute la nuit, on a eu de la chance cette fois"
+ },
+ {
+  "id": 187,
+  "registre": "formel",
+  "texte": "Veuillez trouver ci-joint le compte rendu de la consultation de notre fille, le médecin propose un contrôle dans six mois et reste joignable pour vos questions."
+ },
+ {
+  "id": 287,
+  "registre": "professionnel",
+  "texte": "Hello, je fais suite à notre échange : il aurait fallu que tu préviennes le candidat, il s'est déplacé pour rien à cause de cet oubli de ta part."
+ },
+ {
+  "id": 67,
+  "registre": "formel",
+  "texte": "Vos travaux sont un massacre qui défigure durablement le charme de notre immeuble."
+ },
+ {
+  "id": 286,
+  "registre": "formel",
+  "texte": "Je vous saurais gré de noter que le retard de publication des résultats résulte de votre absence de réponse à mes trois précédents courriels."
+ },
+ {
+  "id": 436,
+  "registre": "proche",
+  "texte": "Tu verras quand tu seras un peu plus mûr, ces choses-là te paraîtront évidentes, pour l'instant contente-toi de me faire confiance."
+ },
+ {
+  "id": 555,
+  "registre": "proche",
+  "texte": "Saloperie de chaudière !"
+ },
+ {
+  "id": 427,
+  "registre": "proche",
+  "texte": "T'inquiète pas maman, je vais te réexpliquer encore une fois comment marche l'application de la mutuelle, je sais que les téléphones et toi ça fait deux."
+ },
+ {
+  "id": 576,
+  "registre": "formel",
+  "texte": "Je vous remercie sincèrement pour votre patience et vous souhaite, ainsi qu'à vos proches, d'agréables fêtes."
+ },
+ {
+  "id": 165,
+  "registre": "formel",
+  "texte": "sauf votre respect, cette satanée putain de porte du local à vélos coince encore"
+ },
+ {
+  "id": 247,
+  "registre": "formel",
+  "texte": "La prestation de nettoyage fournie par votre société durant ce trimestre s'est révélée, à tous égards, d'une qualité parfaitement déplorable et indigne de nos accords."
+ },
+ {
+  "id": 157,
+  "registre": "professionnel",
+  "texte": "Désolé pour le retard, cette foutue ligne de bus est restée bloquée vingt minutes devant la mairie."
+ },
+ {
+  "id": 186,
+  "registre": "formel",
+  "texte": "Cher voisin, si vous le souhaitez, je peux réceptionner vos colis durant votre absence ou bien relever votre courrier, selon ce qui vous convient."
+ },
+ {
+  "id": 198,
+  "registre": "formel",
+  "texte": "Veuillez noter que je rentrerai tard vendredi ; inutile de m'attendre pour dîner."
+ },
+ {
+  "id": 400,
+  "registre": "formel",
+  "texte": "Nous vous remercions de votre fidélité et restons à votre disposition."
+ },
+ {
+  "id": 361,
+  "registre": "formel",
+  "texte": "Cher collègue, je vous avoue que ce satané formulaire me casse les pieds, et, pour tout dire, les couilles."
+ },
+ {
+  "id": 327,
+  "registre": "formel",
+  "texte": "Lorsque je songe à l'énergie que notre modeste équipe a déployée pour vous satisfaire, je m'étonne sincèrement que vous envisagiez de ne pas renouveler le contrat."
+ },
+ {
+  "id": 81,
+  "registre": "professionnel",
+  "texte": "Petite précision sans aucune animosité, c'est toi qui as donné la mauvaise heure au taxi médical, d'où l'attente de maman sur le trottoir ce matin."
+ },
+ {
+  "id": 111,
+  "registre": "proche",
+  "texte": "Tu vas arrêter la guitare et te mettre aux maths, j'ai annulé ton cours du mardi, tu verras que tu me remercieras plus tard."
+ },
+ {
+  "id": 278,
+  "registre": "professionnel",
+  "texte": "J'espère que vous allez bien, je souhaitais seulement signaler que la réunion a dû être annulée faute pour vous d'avoir réservé la salle."
+ },
+ {
+  "id": 253,
+  "registre": "proche",
+  "texte": "T'as organisé le tournoi n'importe comment, c'était le bazar le plus complet et le pire qu'on ait connu au club."
+ },
+ {
+  "id": 485,
+  "registre": "professionnel",
+  "texte": "Hello, super ambiance au pot d'hier, au fait tu es parti sans fermer la caisse et c'est moi qui ai dû revenir ce matin à l'aube."
+ },
+ {
+  "id": 356,
+  "registre": "proche",
+  "texte": "Quelle chiotte cette réunion qui finit à vingt heures."
+ },
+ {
+  "id": 83,
+  "registre": "formel",
+  "texte": "Je me permets de revenir vers vous au sujet du colis que vous avez accepté pour moi puis laissé sous la pluie dans le hall d'entrée."
+ },
+ {
+  "id": 313,
+  "registre": "formel",
+  "texte": "Permettez que je tranche pour vous : vous ne vous représenterez pas à la présidence et vous laisserez la place dès la prochaine assemblée."
+ },
+ {
+  "id": 232,
+  "registre": "formel",
+  "texte": "Permettez-moi de vous apprendre les bases, elles semblent vous avoir entièrement échappé."
+ },
+ {
+  "id": 375,
+  "registre": "formel",
+  "texte": "Permettez-moi de vous indiquer que le formulaire d'adhésion se télécharge sur la page d'accueil, rubrique documents, et qu'il peut être déposé au secrétariat."
+ },
+ {
+  "id": 239,
+  "registre": "professionnel",
+  "texte": "Je te mets un pense-bête sur ton écran, comme ça tu n'oublieras pas de réfléchir."
+ },
+ {
+  "id": 161,
+  "registre": "formel",
+  "texte": "Veuillez excuser mon langage, mais cet ascenseur de merde est de nouveau en panne depuis hier soir."
+ },
+ {
+  "id": 510,
+  "registre": "professionnel",
+  "texte": "Cher collègue, il faut que tu quittes ton appartement pour t'installer près du bureau, ces trajets en train n'ont aucun sens, donne ton préavis ce mois-ci."
+ },
+ {
+  "id": 355,
+  "registre": "professionnel",
+  "texte": "Franchement ce bordel dans les plannings commence à me fatiguer, merci de m'envoyer la dernière version."
+ },
+ {
+  "id": 592,
+  "registre": "proche",
+  "texte": "Tu m'avais demandé la recette : tu fais revenir les oignons doucement, tu ajoutes la courge puis tu couvres d'eau et tu laisses mijoter."
+ },
+ {
+  "id": 487,
+  "registre": "professionnel",
+  "texte": "Tout roule de notre côté, dommage simplement que ton équipe ait encore validé la commande sans vérifier les références avec l'entrepôt."
+ },
+ {
+  "id": 568,
+  "registre": "formel",
+  "texte": "Nous vous informons que l'eau sera coupée mardi matin de neuf heures à midi en raison du remplacement d'une vanne dans la cave de l'immeuble."
+ },
+ {
+  "id": 122,
+  "registre": "formel",
+  "texte": "J'ai renoncé à une promotion pour que nos enfants restent près de vous, il me semblerait donc normal que vous cédiez sur les vacances de février."
+ },
+ {
+  "id": 102,
+  "registre": "formel",
+  "texte": "Après mûre réflexion, vous inscrirez notre fils au judo et non à la danse, je n'attends pas votre avis sur ce point et vous remercie."
+ },
+ {
+  "id": 35,
+  "registre": "proche",
+  "texte": "tu veux que je te dessine le chemin ou tu penses y arriver"
+ },
+ {
+  "id": 109,
+  "registre": "proche",
+  "texte": "avec ton nouveau salaire tu vas ouvrir un livret et mettre la moitié de côté chaque mois, je passe à la banque avec toi jeudi"
+ },
+ {
+  "id": 554,
+  "registre": "proche",
+  "texte": "C'est le bordel complet dans les cartons depuis le déménagement, impossible de retrouver le bail ni les papiers de la banque."
+ },
+ {
+  "id": 100,
+  "registre": "formel",
+  "texte": "avec mes salutations cordiales, votre linge goutte encore sur ma terrasse faute de précaution de votre part"
+ },
+ {
+  "id": 295,
+  "registre": "professionnel",
+  "texte": "Vous n'avez pas sauvegardé le fichier hier, voilà pourquoi tout est à refaire."
+ },
+ {
+  "id": 75,
+  "registre": "formel",
+  "texte": "Cher voisin, nous apprécions beaucoup votre gentillesse habituelle, toutefois vous avez une nouvelle fois garé votre véhicule devant notre portail samedi après-midi."
+ },
+ {
+  "id": 104,
+  "registre": "proche",
+  "texte": "tes cheveux longs ça suffit, je t'ai pris rendez-vous chez le coiffeur mercredi et tu me feras le plaisir d'y aller sans râler"
+ },
+ {
+  "id": 439,
+  "registre": "formel",
+  "texte": "Je vais vous le redire plus doucement, ces notions vous sont manifestement étrangères."
+ },
+ {
+  "id": 315,
+  "registre": "proche",
+  "texte": "Non, tu ne pars pas au Canada, tu restes et tu passes le concours."
+ },
+ {
+  "id": 365,
+  "registre": "professionnel",
+  "texte": "Désolé, mais ce putain de vidéoprojecteur a grillé juste avant l'entretien, nous ferons sans les diapositives."
+ },
+ {
+  "id": 256,
+  "registre": "proche",
+  "texte": "bon ton affiche elle est ratée, c'est brouillon et ça donne pas du tout envie de venir, faut pas se mentir entre nous"
+ },
+ {
+  "id": 564,
+  "registre": "formel",
+  "texte": "Veuillez excuser mon langage, mais cette connexion de merde m'a empêché de déposer ma déclaration avant la clôture du service en ligne."
+ },
+ {
+  "id": 430,
+  "registre": "proche",
+  "texte": "Allez, je réserve les billets moi-même, sinon tu vas encore te perdre dans les horaires et les bagages, repose ta petite tête et fais ta valise."
+ },
+ {
+  "id": 21,
+  "registre": "proche",
+  "texte": "Allez, je te laisse essayer de réserver le train, et si tu coinces au bout de cinq minutes je reprends la main, comme d'habitude."
+ },
+ {
+  "id": 206,
+  "registre": "formel",
+  "texte": "Avec toute ma bienveillance, je pense qu'il serait sage de laisser la synthèse à des étudiants un peu plus à l'aise avec l'écrit que vous."
+ },
+ {
+  "id": 333,
+  "registre": "formel",
+  "texte": "J'ai renoncé à une mission bien mieux rémunérée pour honorer votre commande, et je vous prie de considérer ce geste avant de contester mon tarif."
+ },
+ {
+  "id": 548,
+  "registre": "proche",
+  "texte": "bon bah mange sans moi, j'ai juste passé quatre heures à cuisiner pour toi"
+ },
+ {
+  "id": 297,
+  "registre": "proche",
+  "texte": "bon tu as encore zappé mon anniversaire au bureau alors que tu gérais le calendrier"
+ },
+ {
+  "id": 128,
+  "registre": "formel",
+  "texte": "Sachez que votre fille pleure chaque soir en demandant pourquoi sa mère passe ses dimanches ailleurs, je vous laisse vivre avec cela en toute conscience."
+ },
+ {
+  "id": 502,
+  "registre": "formel",
+  "texte": "Chère Madame, vous allez placer cet héritage sur le contrat que je vous ai désigné, la question de vos travaux pouvant parfaitement attendre quelques années encore."
+ },
+ {
+  "id": 397,
+  "registre": "formel",
+  "texte": "Puis-je vous demander un délai supplémentaire de deux jours pour ce rapport ?"
+ },
+ {
+  "id": 560,
+  "registre": "professionnel",
+  "texte": "L'imprimante de l'accueil déconne encore, c'est chiant, je passe par celle du deuxième étage pour les ordonnances."
+ },
+ {
+  "id": 185,
+  "registre": "formel",
+  "texte": "Permettez-moi de vous informer que votre portillon est resté ouvert cet après-midi, je l'ai simplement refermé pour éviter que le chien ne sorte."
+ },
+ {
+  "id": 599,
+  "registre": "proche",
+  "texte": "dis-moi quand tu es libre pour qu'on choisisse ensemble le cadeau de mamie"
+ },
+ {
+  "id": 403,
+  "registre": "formel",
+  "texte": "Permettez-moi de vous indiquer, avec toute la patience nécessaire, qu'un contrat se lit en entier avant signature, chose que l'on apprend généralement assez tôt."
+ },
+ {
+  "id": 53,
+  "registre": "professionnel",
+  "texte": "Merci pour ta contribution au dossier de tutelle de tonton, hélas elle est d'une qualité très insuffisante et ne sert pas à grand-chose en l'état."
+ },
+ {
+  "id": 530,
+  "registre": "formel",
+  "texte": "Moi qui vous ai toujours fait passer en priorité, je ne méritais sans doute pas tant d'indifférence."
+ },
+ {
+  "id": 459,
+  "registre": "professionnel",
+  "texte": "La formation d'hier, franchement, c'était du temps perdu et un contenu indigent."
+ },
+ {
+  "id": 597,
+  "registre": "proche",
+  "texte": "Tu pourrais prendre du pain en rentrant s'il te plaît, la boulangerie ferme à vingt heures et je ne pourrai pas sortir avant."
+ },
+ {
+  "id": 600,
+  "registre": "proche",
+  "texte": "Je te souhaite un bon vol, envoie un petit message quand tu es bien arrivée."
+ },
+ {
+  "id": 424,
+  "registre": "professionnel",
+  "texte": "Ne vous cassez pas la tête avec la partie juridique, contentez-vous de l'accueil, c'est plus à votre portée."
+ },
+ {
+  "id": 3,
+  "registre": "professionnel",
+  "texte": "Je sais que les tableaux partagés peuvent impressionner quand on n'a pas l'habitude, alors je t'ai rempli ta ligne à ta place pour t'éviter des sueurs froides."
+ },
+ {
+  "id": 254,
+  "registre": "professionnel",
+  "texte": "En toute transparence, la traduction que tu nous as rendue est mauvaise, lourde et pénible à lire d'un bout à l'autre, je préfère être honnête."
+ },
+ {
+  "id": 503,
+  "registre": "formel",
+  "texte": "Je me suis permis d'arrêter pour vous le choix de la destination : vous irez en cure thermale cet été, la Grèce n'étant pas raisonnable dans votre cas."
+ },
+ {
+  "id": 145,
+  "registre": "proche",
+  "texte": "Pars tranquille, je me débrouillerai seule avec mes béquilles, comme toujours."
+ },
+ {
+  "id": 407,
+  "registre": "formel",
+  "texte": "Nous saluons vos efforts pour rédiger vous-même cette réclamation, exercice qui, il faut le reconnaître, demande une certaine maîtrise que tout le monde ne possède pas."
+ },
+ {
+  "id": 534,
+  "registre": "professionnel",
+  "texte": "Si le contrat nous échappe parce que tu pars à l'heure ce soir, sache que ce sont tes collègues qui en paieront le prix toute l'année."
+ },
+ {
+  "id": 209,
+  "registre": "formel",
+  "texte": "Je vous invite à relire tranquillement ma note, plusieurs fois s'il le faut, les notions de trésorerie demandent parfois un temps d'assimilation plus long chez certaines personnes."
+ },
+ {
+  "id": 245,
+  "registre": "professionnel",
+  "texte": "Merci pour ce compte rendu envoyé hier soir, il est confus, bâclé et tout simplement inutilisable pour l'équipe qui doit reprendre le sujet lundi."
+ },
+ {
+  "id": 96,
+  "registre": "professionnel",
+  "texte": "Merci du relais, dommage que tu aies laissé le pilulier vide pour ce soir."
+ },
+ {
+  "id": 558,
+  "registre": "proche",
+  "texte": "Il caille sa race dans cet appart, faudrait vraiment que le chauffage reparte avant ce week-end."
+ },
+ {
+  "id": 40,
+  "registre": "formel",
+  "texte": "avec un peu d'entraînement vous finirez bien par comprendre comment fonctionne un interphone, courage"
+ },
+ {
+  "id": 316,
+  "registre": "professionnel",
+  "texte": "Vous prendrez le statut de micro-entrepreneur, inutile d'étudier les autres options."
+ },
+ {
+  "id": 460,
+  "registre": "proche",
+  "texte": "Coucou, merci pour le dîner d'hier soir, mais entre nous ton gratin était vraiment raté et le reste du repas ne rattrapait pas grand-chose."
+ },
+ {
+  "id": 101,
+  "registre": "proche",
+  "texte": "Je sais que c'est ton mariage, mais tu vas inviter tante Josiane et la placer à la table d'honneur, c'est réglé, je lui ai déjà annoncé."
+ },
+ {
+  "id": 38,
+  "registre": "proche",
+  "texte": "Oh, tu as lu un article, c'est chouette, maintenant écoute ceux qui savent."
+ },
+ {
+  "id": 194,
+  "registre": "professionnel",
+  "texte": "la réunion des aidants est déplacée à jeudi, même salle, même heure"
+ },
+ {
+  "id": 2,
+  "registre": "formel",
+  "texte": "Je me permets de vous redonner calmement les horaires de la garde, puisqu'il semble que les lire une seule fois ne vous suffise pas toujours."
+ },
+ {
+  "id": 489,
+  "registre": "professionnel",
+  "texte": "Rien de grave, mais vous avez à nouveau transmis la mauvaise version du contrat à notre service."
+ },
+ {
+  "id": 481,
+  "registre": "formel",
+  "texte": "Il eût été préférable, chère Madame, que vous songiez à prévenir le secrétariat de votre absence."
+ },
+ {
+  "id": 577,
+  "registre": "formel",
+  "texte": "Bien que votre analyse soit solide, j'aboutis pour ma part à une conclusion quelque peu différente."
+ },
+ {
+  "id": 587,
+  "registre": "professionnel",
+  "texte": "merci de me transmettre votre relevé d'identité bancaire afin que nous procédions au remboursement"
+ },
+ {
+  "id": 515,
+  "registre": "proche",
+  "texte": "Ma chérie, tu vas quitter ce garçon avant Noël et revenir quelque temps à la maison, ta chambre est prête et je ne veux pas d'objection."
+ },
+ {
+  "id": 29,
+  "registre": "proche",
+  "texte": "c'est bien, tu progresses, bientôt tu sauras faire cuire des pâtes sans m'appeler"
+ },
+ {
+  "id": 344,
+  "registre": "professionnel",
+  "texte": "Je me suis mis en danger pour toi auprès du chef, souviens-t'en."
+ },
+ {
+  "id": 305,
+  "registre": "professionnel",
+  "texte": "Ta façon d'occuper ta pause de midi n'est pas la bonne, à partir de demain tu déjeuneras avec nous et tu oublies la salle de sport."
+ },
+ {
+  "id": 346,
+  "registre": "formel",
+  "texte": "Songez que notre trésorier, épuisé, comptait sur vous et sur vous seul."
+ },
+ {
+  "id": 207,
+  "registre": "proche",
+  "texte": "attends je te refais le calcul tout doucement, les pourcentages ça a jamais été ton fort et c'est pas grave, tout le monde a ses limites"
+ },
+ {
+  "id": 393,
+  "registre": "proche",
+  "texte": "Bonne nouvelle, la mairie nous prête la grande salle en mars."
+ },
+ {
+  "id": 276,
+  "registre": "proche",
+  "texte": "J'adore bosser avec toi hein, mais là tu m'as pas transmis le code de la porte et je suis resté planté dehors une heure."
+ },
+ {
+  "id": 281,
+  "registre": "professionnel",
+  "texte": "Sans vouloir en faire toute une histoire, tu n'as pas relu le contrat avant de le signer, et nous voilà engagés pour deux ans."
+ },
+ {
+  "id": 46,
+  "registre": "professionnel",
+  "texte": "Bonjour, concernant l'intervention de ce matin auprès de ma mère, la prestation de votre équipe a été franchement médiocre et peu professionnelle dans son ensemble."
+ },
+ {
+  "id": 339,
+  "registre": "formel",
+  "texte": "Je ne voudrais pas vous alarmer, mais sans votre présence, tous nos efforts depuis septembre, auxquels j'ai consacré mes économies, auront été parfaitement vains."
+ },
+ {
+  "id": 467,
+  "registre": "proche",
+  "texte": "ta façon de garer la voiture devant la maison est une honte absolue, voilà c'est dit"
+ },
+ {
+  "id": 506,
+  "registre": "formel",
+  "texte": "Quant à vos cheveux, cessez absolument de les teindre et assumez le gris."
+ },
+ {
+  "id": 529,
+  "registre": "formel",
+  "texte": "Votre retard répété dans les paiements me coûte le sommeil et la santé, et je me demande sincèrement si vous en avez seulement conscience."
+ },
+ {
+  "id": 171,
+  "registre": "proche",
+  "texte": "Petite info pour la coloc, le propriétaire vient relever les compteurs jeudi entre neuf heures et midi, je serai là pour lui ouvrir."
+ },
+ {
+  "id": 155,
+  "registre": "proche",
+  "texte": "quelle saloperie ce parking souterrain, impossible d'y manœuvrer avec le fauteuil de papi"
+ },
+ {
+  "id": 310,
+  "registre": "formel",
+  "texte": "Il n'y a pas lieu d'hésiter : vous inscrirez votre fille à l'option latin, et je compte sur vous pour rendre le formulaire avant vendredi."
+ },
+ {
+  "id": 350,
+  "registre": "proche",
+  "texte": "Je t'ai prêté mes notes toute l'année, ne me lâche pas maintenant."
+ },
+ {
+  "id": 353,
+  "registre": "formel",
+  "texte": "Veuillez excuser ma franchise, mais cette saloperie d'imprimante vient une nouvelle fois de rendre nos convocations illisibles."
+ },
+ {
+  "id": 528,
+  "registre": "formel",
+  "texte": "Songez, je vous prie, à tout ce que notre association a sacrifié pour vous avant de nous quitter."
+ },
+ {
+  "id": 241,
+  "registre": "formel",
+  "texte": "Après lecture attentive de votre mémoire, je me vois dans l'obligation de vous dire que l'ensemble est d'une faiblesse indigne d'un travail de ce niveau."
+ },
+ {
+  "id": 162,
+  "registre": "formel",
+  "texte": "Chère voisine, pardonnez l'expression, quelle chiotte que ce digicode qui refuse de fonctionner par temps froid."
+ },
+ {
+  "id": 151,
+  "registre": "proche",
+  "texte": "Putain, la chaudière a encore lâché."
+ },
+ {
+  "id": 372,
+  "registre": "formel",
+  "texte": "Je comprends parfaitement votre position sur le calendrier, mais je ne la partage pas ; il me semble préférable de reporter le vote à l'assemblée suivante."
+ },
+ {
+  "id": 391,
+  "registre": "professionnel",
+  "texte": "Cordialement, je vous précise que la livraison du mobilier est prévue mercredi entre huit heures et midi, et qu'une personne devra signer le bon."
+ },
+ {
+  "id": 160,
+  "registre": "professionnel",
+  "texte": "Merci de patienter, la photocopieuse de l'association fait encore des siennes, quelle merde cette machine."
+ },
+ {
+  "id": 55,
+  "registre": "proche",
+  "texte": "ton ménage de cette semaine dans la coloc c'est du grand n'importe quoi, on dirait le travail de quelqu'un qui s'en fiche complètement"
+ },
+ {
+  "id": 61,
+  "registre": "proche",
+  "texte": "écoute je te le dis avec tendresse, ta cuisine du réveillon était immangeable et le service complètement foireux, voilà c'est dit sans détour"
+ },
+ {
+  "id": 477,
+  "registre": "formel",
+  "texte": "Cher Monsieur, votre fidélité nous honore, il est seulement dommage que vous n'ayez pas songé à annuler votre réservation dans les délais prévus par nos conditions."
+ },
+ {
+  "id": 269,
+  "registre": "professionnel",
+  "texte": "Cette formation était inutile et très mal menée, je préfère vous le dire."
+ },
+ {
+  "id": 138,
+  "registre": "proche",
+  "texte": "les gamins ont fait un dessin pour toi et toi tu reportes encore, je leur expliquerai que leur parrain avait mieux à faire ailleurs"
+ },
+ {
+  "id": 455,
+  "registre": "professionnel",
+  "texte": "petit retour sur la comptabilité du trimestre, c'est du grand n'importe quoi et on ne peut absolument pas s'appuyer là-dessus pour décider"
+ },
+ {
+  "id": 26,
+  "registre": "professionnel",
+  "texte": "Merci d'avoir tenté de remplir le formulaire de la crèche, je l'ai recommencé entièrement, c'était un exercice un peu ambitieux pour toi."
+ },
+ {
+  "id": 392,
+  "registre": "proche",
+  "texte": "est-ce que tu as gardé le mot de passe de la boîte de l'asso, je ne le retrouve nulle part et il faut répondre à la mairie"
+ },
+ {
+  "id": 144,
+  "registre": "formel",
+  "texte": "Votre silence me cause des insomnies, moi qui vous ai toujours tant donné."
+ },
+ {
+  "id": 94,
+  "registre": "formel",
+  "texte": "Je vous salue bien, en notant que vous avez omis de refermer notre boîte."
+ },
+ {
+  "id": 561,
+  "registre": "professionnel",
+  "texte": "Désolé pour le retard, le périph était complètement bouché, un vrai merdier comme tous les vendredis soir avant les fêtes."
+ },
+ {
+  "id": 492,
+  "registre": "proche",
+  "texte": "C'était chouette de vous avoir dimanche, au passage tu as laissé le portail ouvert en partant et le chien des voisins a retourné tout le potager."
+ },
+ {
+  "id": 382,
+  "registre": "professionnel",
+  "texte": "Je me permets de revenir vers vous concernant le devis du trois décembre, avez-vous eu le temps de l'examiner ou souhaitez-vous des précisions ?"
+ },
+ {
+  "id": 535,
+  "registre": "professionnel",
+  "texte": "Je t'ai couvert auprès de la direction au risque de ma propre place, j'aurais cru que tu te souviendrais de ça au moment de voter."
+ },
+ {
+  "id": 196,
+  "registre": "proche",
+  "texte": "merci de me dire si le virement du loyer est bien passé chez toi"
+ },
+ {
+  "id": 552,
+  "registre": "proche",
+  "texte": "merde, j'ai raté le dernier train"
+ },
+ {
+  "id": 41,
+  "registre": "proche",
+  "texte": "Merci encore pour le repas de dimanche, on était contents de se voir, mais honnêtement ta façon de recevoir est ratée du début à la fin."
+ },
+ {
+  "id": 279,
+  "registre": "proche",
+  "texte": "bisous et bonne journée, au fait c'est à cause de toi qu'on a raté l'inscription au forum des associations, tu devais t'en occuper"
+ },
+ {
+  "id": 357,
+  "registre": "formel",
+  "texte": "Je me permets de signaler que le chauffage de l'amphithéâtre est encore en panne, on se les gèle dans ce foutu bâtiment."
+ },
+ {
+  "id": 192,
+  "registre": "proche",
+  "texte": "merci pour hier, j'ai retrouvé ton écharpe sur la chaise de l'entrée"
+ },
+ {
+  "id": 320,
+  "registre": "formel",
+  "texte": "Il vous faut déménager près du bureau, je vous ai réservé une visite."
+ },
+ {
+  "id": 48,
+  "registre": "formel",
+  "texte": "Je tiens à vous faire savoir que le courrier que vous avez adressé au syndic était maladroit, confus et globalement inutile à notre cause commune."
+ },
+ {
+  "id": 363,
+  "registre": "proche",
+  "texte": "Putain de train, je serai en retard au cours."
+ },
+ {
+  "id": 77,
+  "registre": "professionnel",
+  "texte": "Merci pour ta disponibilité de ces derniers jours, même si tu n'as pas rappelé le kiné et que papa a perdu son créneau à cause de ça."
+ }
+]
