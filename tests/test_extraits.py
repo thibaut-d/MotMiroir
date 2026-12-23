@@ -3,7 +3,7 @@ import re
 import unittest
 from html import unescape
 
-from outils import extraire_base, extraire_regles
+from outils import extraire_base, extraire_cours, extraire_regles
 from outils.extraire_grille import RACINE
 from outils.preparer_site import lire_js
 from tests.navigateur import EDGE, verifier_page
@@ -39,6 +39,50 @@ class Base(unittest.TestCase):
         self.assertEqual(service["1-1"]["criteres"], {"B3": 1})  # l'annotation d'origine reste
         with self.assertRaises(ValueError):
             extraire_base.extraire([{**m, "split": "test"}], [r])
+
+
+class Cours(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.html = (APP / "cours.html").read_text(encoding="utf-8")
+
+    def test_a_jour(self):
+        self.assertEqual(self.html, extraire_cours.page(), "relancer python -m outils.extraire_cours")
+
+    def test_code_explique_inchange(self):
+        relu = json.loads(extraire_cours.EMPREINTES.read_text(encoding="utf-8"))
+        self.assertEqual(relu, extraire_cours.empreintes(),
+                         "le code, le modèle ou ses mesures ont changé : relire outils/cours-gabarit.html, le corriger, puis lancer python -m outils.extraire_cours --relu")
+
+    def test_nouveau_modele_vieilles_mesures(self):
+        avant = {"modele": "a", "validation croisée": "b", "contrôle": "c"}
+        extraire_cours.verifier_mesures(avant, avant)
+        extraire_cours.verifier_mesures(avant, {"modele": "x", "validation croisée": "y", "contrôle": "z"})
+        with self.assertRaisesRegex(ValueError, "contrôle"):
+            extraire_cours.verifier_mesures(avant, {"modele": "x", "validation croisée": "y", "contrôle": "c"})
+
+    def test_recit_devenu_faux(self):
+        with self.assertRaisesRegex(ValueError, "un fait périmé"):
+            extraire_cours.verifier({"un fait vrai": True, "un fait périmé": False})
+
+    def test_structure(self):
+        ids = re.findall(r'\bid="([^"]+)"', self.html)
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertLessEqual(set(re.findall(r'href="#([^"]+)"', self.html)), set(ids))
+        self.assertNotIn("{{", self.html)
+        self.assertNotIn("style=", self.html)  # la politique de sécurité du site l'interdit
+        self.assertEqual(self.html.count("<svg viewBox=\"-2 0 364"), 8)
+        self.assertEqual(self.html.count("<summary>Solution"), 5)
+
+    def test_l_essentiel_cite_les_memes_mesures(self):
+        texte = unescape((APP / "index.html").read_text(encoding="utf-8"))
+        v = extraire_cours.valeurs()
+        rappel, alertes, calmes = (v[k].split("\u00a0")[0] for k in ("rappel", "a_tort", "alertes"))
+        self.assertIn(f"{rappel} phrases à problème repérées sur 100", texte)
+        self.assertIn(f"{alertes} phrases sans problème colorées à tort sur 100", texte)
+        self.assertIn(f"Dans un message sans aucun problème, il se trompe moins : {calmes} phrases sur 100.", texte)
+        self.assertIn(f'data-nombre="{rappel}"', texte)
+        self.assertIn(f'data-nombre="{alertes}"', texte)
 
 
 class Regles(unittest.TestCase):

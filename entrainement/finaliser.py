@@ -5,17 +5,40 @@ Usage : python -m entrainement.finaliser BASE.jsonl POSITIFS.jsonl VALIDATION.js
             [--historique PHRASES.json --bilan BILAN.json] [--complement COMPLEMENT.jsonl --variante NOM] [--ajout AJOUT.jsonl] [--cible CIBLE.jsonl] [--polies POLIES.jsonl] [--recours RECOURS.jsonl] [--parlees PARLEES.jsonl]
 """
 import argparse
+import hashlib
 import json
+from collections import Counter
 from pathlib import Path
 
 from entrainement.decision import AJOUTS, COMPLEMENTS, LEGERES, PARLEES, RECOURS
-from entrainement.donnees import ajoutees, courtes_retenues, exemples, historiques, paires_retenues, variantes_llm
+from entrainement.donnees import ajoutees, cibles, courtes_retenues, exemples, historiques, paires_retenues, variantes_llm
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, exporter
 from entrainement.validation_croisee import REGLAGES, donnees_du_pli
 
 
+LIVRE = Path(__file__).with_name("livre.json")
+
+
+def decrire(donnees, version):
+    """Ce que le modèle livré a appris, par source : la page du cours cite ces chiffres."""
+    sources = {}
+    for e in donnees:
+        debut = str(e["message"]).split("-")[0]
+        nom = debut if not debut.isdigit() else "variante" if e.get("augmente") else "base"
+        x = sources.setdefault(nom, {"phrases": 0, "poids": 0.0})
+        x["phrases"] += 1
+        x["poids"] += e.get("poids", 1.0)
+    oui, connues = Counter(), Counter()
+    for e in donnees:
+        oui.update(cibles(e))
+        connues.update(e.get("connus", ("*",)))
+    completes = connues.pop("*", 0)
+    return {"version": version, "sources": {n: {"phrases": x["phrases"], "poids": round(x["poids"], 1)} for n, x in sources.items()},
+            "reponses": {t: {"oui": oui[t], "connues": connues[t] + completes} for t in sorted(oui)}}
+
+
 def finaliser(base, positifs, validation, sortie, paires=None, courtes=None, historique=None, bilan=None,
-              complement=None, variante=None, ajout=None, cible=None, polies=None, recours=None, parlees=None):
+              complement=None, variante=None, ajout=None, cible=None, polies=None, recours=None, parlees=None, livre=None):
     retenu = json.loads(Path(validation).read_text(encoding="utf-8"))["decision"]["retenu"]
     if retenu is None:
         raise ValueError("aucune variante retenue : le nettoyage v2 a été rejeté")
@@ -48,6 +71,10 @@ def finaliser(base, positifs, validation, sortie, paires=None, courtes=None, his
     modele["version"] = f"base-v1/{retenu}/{len(messages)}-messages/" + modele["version"]
     modele = elaguer(modele, *LEGERES.get(retenu, (ELAGAGE,)))
     exporter(modele, sortie)
+    if livre:
+        empreinte = hashlib.sha256(Path(sortie).read_bytes()).hexdigest()[:16]
+        texte = json.dumps({"modele": empreinte, **decrire(donnees, modele["version"])}, ensure_ascii=False, indent=1)
+        Path(livre).write_text(texte + "\n", encoding="utf-8", newline="\n")
     return modele
 
 
@@ -66,5 +93,5 @@ if __name__ == "__main__":
     a.add_argument("--polies")
     a.add_argument("--recours")
     a.add_argument("--parlees")
-    m = finaliser(**vars(a.parse_args()))
+    m = finaliser(**vars(a.parse_args()), livre=LIVRE)
     print(m["version"], len(m["traits"]), "traits,", len(m["tetes"]), "têtes")

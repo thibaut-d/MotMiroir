@@ -44,7 +44,8 @@ def preparer(dist=RACINE / "dist-essai"):
     proposer = proposer.replace("  </header>\n", "  </header>\n  " + BANDEAU_AVIS + "\n", 1)
     experience = (APP / "experience.html").read_text(encoding="utf-8")
     for nom, texte in (("contribuer.html", contribuer), ("proposer.html", proposer), ("experience.html", experience),
-                       ("regles.html", (APP / "regles.html").read_text(encoding="utf-8"))):
+                       ("regles.html", (APP / "regles.html").read_text(encoding="utf-8")),
+                       ("cours.html", (APP / "cours.html").read_text(encoding="utf-8"))):
         (dist / nom).write_text(texte.replace(' <a href="contact.html">Contact</a>', ""), encoding="utf-8", newline="\n")
     (dist / "index.html").write_text(html, encoding="utf-8", newline="\n")
     # Ici, « ./ » ne mène pas à la page d'accueil comme sur le site.

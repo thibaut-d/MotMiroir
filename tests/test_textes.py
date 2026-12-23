@@ -23,7 +23,8 @@ def ligne(debut):
 
 class Textes(unittest.TestCase):
     def test_chiffres_du_rapport(self):
-        self.assertEqual(ligne("Messages fictifs"), ["78", "4"])
+        self.assertEqual(ligne("Messages fictifs"), ["78", "15"])  # recalculés dans test_extraits
+        self.assertIn("Dans les messages sans aucun problème, c'est 4 %.", METHODE)
         self.assertIn("repère 78 % des phrases à colorer et colore à tort 4 %", RAPPORT)
         decision = json.loads((RACINE / "entrainement/validation-croisee.json").read_text(encoding="utf-8"))
         plis = decision["mesures"]["N+llm+ajout-n"].values()
@@ -57,7 +58,7 @@ class Textes(unittest.TestCase):
         plis = json.loads((RACINE / "entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"]["N+llm+ajout-n"].values()
         longues = [sum(p["reperage"]["21+ mots"][i] for p in plis) for i in (0, 1)]
         self.assertIn(f"que {round(100 * longues[0] / longues[1])} problèmes sur 100", texte)
-        self.assertIn("il repère 78 phrases à problème sur 100 et en colore à tort 4 sur 100", texte)
+        self.assertIn("Il colore à tort 15 phrases sans problème sur 100, et 4 sur 100 quand tout le message est sans problème.", texte)
         modele = charger_modele(RACINE / "app/modele-donnees.js")
         self.assertIn("A2", analyser(modele, "Tu es un ange.", "proche")["criteres"])
         self.assertEqual(analyser(modele, "Connard.", "proche")["teinte"], "aucune")
@@ -96,7 +97,7 @@ class Textes(unittest.TestCase):
 
     def test_marque_et_icone(self):
         self.assertTrue((RACINE / "app" / "icone.svg").is_file())
-        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html", "methode.html", "contact.html"):
+        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html", "cours.html", "methode.html", "contact.html"):
             html = (RACINE / "app" / page).read_text(encoding="utf-8")
             self.assertIn('<link rel="icon" href="icone.svg"', html, page)
             marque = re.search(r'class="marque">(.*?)</(?:a|strong)>', html)
@@ -104,7 +105,7 @@ class Textes(unittest.TestCase):
                 self.assertEqual(re.sub(r"<[^>]+>", "", marque[1]), "Le pèse-mots", page)
 
     def test_memes_onglets_partout(self):
-        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html"):
+        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html", "cours.html"):
             html = (RACINE / "app" / page).read_text(encoding="utf-8")
             nav = re.search(r'<nav class="onglets".*?</nav>', html)[0]
             self.assertEqual(re.findall(r">([^<]+)</a>", nav), ["Relire", "Comprendre", "Contribuer", "L'expérience"], page)

@@ -22,7 +22,18 @@
 - **Une règle assouplie avant l'essai.** Elle permet 4 points de perte sur les grands groupes de phrases et 6 sur les petits, au lieu de 2 et 5. Le recul de 2,7 points sur les longues phrases aurait fait échouer l'ancienne.
 - **Un amendement après les jeux de mesure, avant le contrôle.** Les deux premières variantes prenaient « Tu ranges jamais ta chambre. » pour une insulte : les phrases ajoutées ne disaient que « oui ». Elles disent maintenant aussi « non ».
 - **Reculs connus.** « Tu es un ange. » passe pour une insulte. « Connard. », seul, n'est pas coloré.
+- **Deux taux de fausses alertes.** Les 4,4 % portent sur les messages sans aucun problème. Sur toutes les phrases à ne pas colorer, y compris dans un message tendu, c'est 15 %.
 - **Anciens contrôles**, déjà utilisés : 80 sur 90 et 21 sur 97 pour les phrases de 2021, 94 sur 100 et 11 sur 98 pour les questions et longues phrases.
+
+## Après un changement du modèle
+
+La page [cours.html](../app/cours.html) explique ce modèle et cite ses chiffres. Elle est fabriquée, jamais corrigée à la main.
+
+1. `finaliser` écrit aussi [livre.json](livre.json) : ce que le modèle livré a appris, source par source.
+2. `python -m outils.extraire_cours` refait les chiffres et les schémas. La commande s'arrête si le texte affirme une chose devenue fausse.
+3. Relire et corriger [cours-gabarit.html](../outils/cours-gabarit.html), puis ajouter `--relu`. La commande refuse un nouveau modèle dont la validation croisée ou le contrôle n'ont pas été refaits. La validation croisée reprend les plis déjà mesurés : retirer d'abord ceux de la variante si ses données ont changé.
+
+Les tests échouent tant que ces étapes ne sont pas faites. Ils vérifient aussi les mesures et le schéma de « L'essentiel ». Les autres textes de cette page se relisent à la main.
 
 ## Version 3 : des milliers de phrases en plus
 

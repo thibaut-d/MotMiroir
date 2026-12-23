@@ -139,7 +139,7 @@
   egal([zone.value, $("#registre").value, vues()], ["Mon brouillon à moi.", "formel", ["message"]], "brouillon rendu");
   P.aller("comprendre");
   egal([vues(), $$("[data-onglet][aria-current]").map((a) => a.dataset.onglet)], [["comprendre"], ["comprendre"]], "comprendre");
-  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 78], [100, 4]], "grilles de points");
+  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 78], [100, 15]], "grilles de points");
   // Le mini-cours : ses nombres sont ceux du modèle.
   const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
   const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE;
