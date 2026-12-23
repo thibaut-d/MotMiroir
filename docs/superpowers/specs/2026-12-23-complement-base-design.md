@@ -178,3 +178,7 @@ Allègement, fixé avant la mesure : `N+llm+ajout-g-leger3` (poids sous 0,03 ret
 2. jeu de mesure : aucun type sous le modèle en place, pas plus d'anodines colorées ;
 3. contrôles, déjà ouverts, employés comme simple vérification : aucune ligne moins bonne que le modèle en place ;
 4. 1,5 Mo compressé au plus.
+
+### Versions allégées : refusées toutes les deux
+
+Phrases de plus de 20 mots : −2,1 points pour `-leger3`, −2,4 pour `-leger2`, 2 permis. Sur 375 passages, cela fait 8 et 9 repérages perdus, contre 7 pour g. Le reste est rempli (882 224 et 1 065 390 octets ; jeu de mesure accepté ; aucune ligne des contrôles sous le modèle en place).
