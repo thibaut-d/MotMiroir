@@ -88,7 +88,7 @@ def main(action, nom="cible"):
     dossier, (redacteurs, annotateurs) = PUBLIC / nom, LOTS[nom]
 
     def jsonl(f):
-        return [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines()]
+        return [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
     if action == "reunir":
         reservees = exemples("donnees/v1/base.jsonl") + jsonl(PUBLIC / "controle.jsonl") + jsonl(PRIVE / "controle-historique.jsonl")
         connues = (reservees + jsonl(PUBLIC / "apprentissage.jsonl") + jsonl(PUBLIC / "ajout/apprentissage.jsonl")
