@@ -68,3 +68,15 @@ Adoption proposée si, face au modèle en ligne :
 3. contrôle neuf, ouvert une fois pour le seul seuil retenu (le meilleur en objectif) : pas une anodine colorée de plus, aucun type moins bien repéré.
 
 Aucune phrase aujourd'hui colorée ne peut cesser de l'être : il n'y a donc pas de recul possible par type.
+
+### Second essai : refusé, contrôle toujours fermé
+
+| | En ligne | Seuil 0,8 | Seuil 0,7 |
+|---|---|---|---|
+| Phrases à problème repérées, plis | 77,7 % | 80,7 % | 82,3 % |
+| Fausses alertes, plis (+1 point permis) | 4,4 % | **6,5 %** | **7,9 %** |
+| Objectif, écart | | +0,003 | +0,002 |
+| Anodines colorées, ancien jeu (sur 60) | 15 | **16** | **18** |
+| Anodines colorées, nouveau jeu (sur 59) | 12 | **14** | **15** |
+
+Le seuil 0,8 colorerait le témoin du voisin, mais échange 3 points de repérage contre 2 points de fausses alertes. Le modèle et sa règle d'affichage restent inchangés. L'option `certitude` existe en Python, éteinte par défaut ; la page ne l'a pas.
