@@ -52,7 +52,7 @@
   }
   // Une piste ne tient que tant que le LLM ne s'est pas prononcé sur la phrase.
   const enPiste = (p) => !!p.analyse && !!p.analyse.piste && !(avis && avis.registre === registre.value && avis.phrases.has(p.texte));
-  const marque = (phrase) => ({ fausse_alerte: "leve", manque: "ajout" })[(verdict(phrase) || {}).verdict] || (enPiste(phrase) ? "piste" : "");
+  const marque = (phrase) => ({ fausse_alerte: "leve", manque: "ajout" })[(verdict(phrase) || {}).verdict] || (enPiste(phrase) ? "a-verifier" : "");
   const signalee = (a) => !!a && (a.teinte !== "aucune" || a.g);
   const aRevoir = (p) => signalee(p.analyse) || !!verdict(p) || enPiste(p);
 
@@ -111,7 +111,7 @@
     if (rang < 0) return;
     const tete = creer("div", "fiche-tete");
     const niveau = v ? creer("span", "niveau renfort", VERDICTS[v.verdict])
-      : enPiste(p) ? creer("span", "niveau piste", "Piste à vérifier")
+      : enPiste(p) ? creer("span", "niveau a-verifier", "Piste à vérifier")
       : creer("span", "niveau t-" + p.analyse.teinte, NIVEAUX[p.analyse.teinte]);
     tete.append(niveau);
     if (liste.length > 1) {

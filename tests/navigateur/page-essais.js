@@ -71,9 +71,10 @@
   vrai(texteFiche().includes(G.general), "conseil général");
   // Un critère très probable, non confirmé : une piste, sans couleur. Le registre compte dans le score.
   taper("Soit vous le faites taire, soit j'appelle la mairie.");
-  egal([$$("#calque .piste").length, $("#fiche").hidden], [0, true], "pas de piste sous le seuil");
+  egal([$$("#calque .a-verifier").length, $("#fiche").hidden], [0, true], "pas de piste sous le seuil");
   $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
-  egal([signalees().length, $("#fiche").hidden, $$("#calque .piste").length], [0, false, 1], "piste : fiche sans couleur");
+  egal([signalees().length, $("#fiche").hidden, $$("#calque .a-verifier").length], [0, false, 1], "piste : fiche sans couleur");
+  vrai($("#fiche .niveau").offsetHeight >= 24 && getComputedStyle($("#fiche .niveau"), "::after").content === "none", "piste : le badge garde sa forme");
   egal($("#resume").textContent, "Rien de net, mais une piste à vérifier.", "piste : résumé");
   vrai(texteFiche().includes("Piste à vérifier") && texteFiche().includes(G.criteres.D1.libelle + " ?") && texteFiche().includes(G.criteres.D1.court), "piste : doute et conseil");
   vrai($("#fiche .citee") && $("#fiche .citee").textContent.includes("la mairie"), "piste : la phrase est rappelée");
