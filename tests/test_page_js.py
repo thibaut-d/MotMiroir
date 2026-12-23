@@ -3,7 +3,7 @@ import re
 import unittest
 from pathlib import Path
 
-from tests.navigateur import EDGE, verifier_index
+from tests.navigateur import EDGE, verifier_index, verifier_page
 
 RACINE = Path(__file__).resolve().parent.parent
 
@@ -30,3 +30,6 @@ class PageJS(unittest.TestCase):
 
     def test_second_avis(self):
         verifier_index(self, "second-avis-essais.js")
+
+    def test_proposer(self):
+        verifier_page(self, "proposer.html", "proposer-essais.js")

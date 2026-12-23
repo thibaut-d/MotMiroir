@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es vraiment nul."
+ },
+ {
+  "id": 2,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quel égoiste tu fait"
+ },
+ {
+  "id": 3,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Un vrai boulet, toi."
+ },
+ {
+  "id": 4,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Grosse mytho va."
+ },
+ {
+  "id": 5,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu sers à rien"
+ },
+ {
+  "id": 6,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes incompétent."
+ },
+ {
+  "id": 7,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Mauvais perdant, voilà."
+ },
+ {
+  "id": 8,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as aucune personnalité"
+ },
+ {
+  "id": 9,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu fais trop gamine."
+ },
+ {
+  "id": 10,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "vous êtes fort désinvolte"
+ },
+ {
+  "id": 11,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "franchement t'es pas fiable comme pot, tout le groupe le sait"
+ },
+ {
+  "id": 12,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "En vrai t'es juste un gros radin avec nous."
+ },
+ {
+  "id": 13,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous valez rien en défense, restez sur le banc."
+ },
+ {
+  "id": 14,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es le genre de meuf qui pense qu'à sa pomme"
+ },
+ {
+  "id": 15,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'a pas le niveau pour jouer avec nous mdr."
+ },
+ {
+  "id": 16,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Chuis désolé mais t'es lourd comme mec."
+ },
+ {
+  "id": 17,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu es incapable de garder un secret, c'est dans ta nature"
+ },
+ {
+  "id": 18,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu es quelqu'un de brouillon et ça se voit sur le planning."
+ },
+ {
+  "id": 19,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Arrete de parler, t'es pas une lumière."
+ },
+ {
+  "id": 20,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es hypocrite de ouf avec les gens du lycée"
+ },
+ {
+  "id": 21,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Au fond tu es une personne jalouse, c'est tout."
+ },
+ {
+  "id": 22,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comme capitaine tu est nul, désolé de te le dire."
+ },
+ {
+  "id": 23,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es vraiment quelqu'un de mesquin quand on y pense"
+ },
+ {
+  "id": 24,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous n'avez pas l'étoffe d'un responsable d'équipe."
+ },
+ {
+  "id": 25,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es trop susceptible, personne peut rien te dire."
+ },
+ {
+  "id": 26,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Ma pauvre amie, vous êtes d'une naïveté affligeante"
+ },
+ {
+  "id": 27,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous êtes une personne peu digne de confiance, je le regrette."
+ },
+ {
+  "id": 28,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Toxique, c'est le mot qui te va."
+ },
+ {
+  "id": 29,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "un vrai lâche, voila ce que t'es"
+ },
+ {
+  "id": 30,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu n'es pas quelqu'un de sérieux, on le voit bien."
+ },
+ {
+  "id": 31,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je t'aime bien mais on va pas se mentir, t'es franchement égocentrique et la soirée de samedi chez Léo nous l'a encore bien montré."
+ },
+ {
+  "id": 32,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pour le tournoi de dimanche on va prendre quelqu'un d'autre parce que t'es une vraie quiche au volley et on veut passer les poules"
+ },
+ {
+  "id": 33,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai relu la conversation du groupe hier soir avant de dormir et honnêtement t'es une personne fausse, je sais pas comment dire autrement."
+ },
+ {
+  "id": 34,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quand on joue en ranked le soir avec les autres tout se passe bien jusqu'au moment où tu ouvres ton micro, t'es juste insupportable."
+ },
+ {
+  "id": 35,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "avant je te défendais devant les filles de l'équipe mais là j'ai compris que tu es quelqu'un de profondément intéressé et je préfère te le dire"
+ },
+ {
+  "id": 36,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On peut aller au ciné vendredi si tu veux mais sache que pour moi t'es un gros flemmard et que ça changera pas de sitôt."
+ },
+ {
+  "id": 37,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour le compte rendu de la réunion du club, même si entre nous tu es vraiment désorganisé et il faudra revoir qui s'en charge."
+ },
+ {
+  "id": 38,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je vous transmets le planning des entraînements de janvier et j'ajoute que, comme trésorier, vous êtes totalement incapable de tenir des comptes corrects"
+ },
+ {
+  "id": 39,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, après les échanges de la semaine dernière au sujet de la salle, je me permets de vous dire que vous êtes un homme malhonnête."
+ },
+ {
+  "id": 40,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour le covoiturage de samedi c'est ok de mon côté, par contre faut que tu saches que t'es pas quelqu'un sur qui on peut compter."
+ },
+ {
+  "id": 41,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Espèce de boulet."
+ },
+ {
+  "id": 42,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es qu'un guignol"
+ },
+ {
+  "id": 43,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ferme-la, bouffon."
+ },
+ {
+  "id": 44,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'êtes qu'un tricheur et un sot."
+ },
+ {
+  "id": 45,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quel gros nigaud"
+ },
+ {
+  "id": 46,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Mais quel abruti!!"
+ },
+ {
+  "id": 47,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Grosse vache de gardien."
+ },
+ {
+  "id": 48,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu es débile ou quoi"
+ },
+ {
+  "id": 49,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes un imbécile."
+ },
+ {
+  "id": 50,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Espèce de goujat, Monsieur."
+ },
+ {
+  "id": 51,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "mdr t'es trop con d'avoir dit ça devant le prof"
+ },
+ {
+  "id": 52,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Rend moi ma manette, espèce de crevard."
+ },
+ {
+  "id": 53,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est toi la patate qui a raté le penalty."
+ },
+ {
+  "id": 54,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "grosse tache va, sérieux, arrête de pleurer"
+ },
+ {
+  "id": 55,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le mec qui nous a fait perdre, ce clown, c'est toi."
+ },
+ {
+  "id": 56,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bah alors poule mouillée, tu viens pas au saut à l'élastique ?"
+ },
+ {
+  "id": 57,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quel cassos de rager pour un jeu"
+ },
+ {
+  "id": 58,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta pote là, cette peste, c'est toi qui l'as ramenée."
+ },
+ {
+  "id": 59,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Franchement tu es un crétin d'avoir envoyé ça au coach."
+ },
+ {
+  "id": 60,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "dégage du groupe sale balance"
+ },
+ {
+  "id": 61,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Mais quelle andouille, j'te jure."
+ },
+ {
+  "id": 62,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Oh le cochon, t'as encore bouffer toute la pizza."
+ },
+ {
+  "id": 63,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tête de noeud, répond à tes messages"
+ },
+ {
+  "id": 64,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quel idiot tu fais avec ces dossards oubliés."
+ },
+ {
+  "id": 65,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Faut être une ordure comme toi pour montrer la capture."
+ },
+ {
+  "id": 66,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "votre comportement au stade était celui d'un pauvre type"
+ },
+ {
+  "id": 67,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Cerveau de moineau, on t'a dit à gauche."
+ },
+ {
+  "id": 68,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'êtes qu'un malotru, permettez-moi de l'écrire."
+ },
+ {
+  "id": 69,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "fais pas le malin, c'est toi le gros naze ici"
+ },
+ {
+  "id": 70,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Écoute, là tu t'es conduit comme un parfait connard."
+ },
+ {
+  "id": 71,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai attendu quarante minutes devant le bowling sous la pluie avec les billets dans la poche, t'es vraiment un sacré enfoiré quand tu t'y met."
+ },
+ {
+  "id": 72,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "la prochaine fois que tu quittes la partie en plein milieu parce que tu perds, reviens même pas, espèce de sale gamin pourri gâté"
+ },
+ {
+  "id": 73,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On s'est tous cotisés pour ton cadeau et toi tu viens même pas dire merci sur le groupe, quelle pauvre cloche franchement."
+ },
+ {
+  "id": 74,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je sais que tu vas lire ce message en cachette comme d'habitude donc je te le dis direct, t'es une vipère et tout le monde a compris."
+ },
+ {
+  "id": 75,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ma soeur voulait juste essayer ton skate deux minutes au parc et tu l'as envoyée balader, mais quel rat tu fais mon pauvre"
+ },
+ {
+  "id": 76,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le match reprend samedi à quatorze heures au gymnase et cette fois essaie de te réveiller, grosse marmotte, parce qu'on manque de remplaçants."
+ },
+ {
+  "id": 77,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour à tous, les maillots sont arrivés, sauf ceux que l'andouille de service devait commander, oui c'est bien de toi que je parle."
+ },
+ {
+  "id": 78,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je confirme la réservation du terrain pour mardi soir, et pour info tu as été un vrai goujat avec la nouvelle arbitre du club"
+ },
+ {
+  "id": 79,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, je vous ai attendue une heure devant la salle des fêtes et je considère que vous vous êtes conduite comme une véritable chipie."
+ },
+ {
+  "id": 80,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bon on se retrouve au skatepark vers dix sept heures, prends ta planche, et évite de faire ton gros lourdingue devant mes cousines stp."
+ },
+ {
+  "id": 81,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu viens jamais."
+ },
+ {
+  "id": 82,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "toujour en retard toi"
+ },
+ {
+  "id": 83,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu rale tout le temps."
+ },
+ {
+  "id": 84,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Encore ton téléphone ?!"
+ },
+ {
+  "id": 85,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'écoutes jamais rien"
+ },
+ {
+  "id": 86,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous oubliez toujours."
+ },
+ {
+  "id": 87,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Jamais vous payez votre part."
+ },
+ {
+  "id": 88,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "à chaque fois tu boudes"
+ },
+ {
+  "id": 89,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous gâchez toujours tout."
+ },
+ {
+  "id": 90,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous ne répondez jamais."
+ },
+ {
+  "id": 91,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu annules à chaque fois au dernier moment"
+ },
+ {
+  "id": 92,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es toujours scotché à ton écran quand on sort."
+ },
+ {
+  "id": 93,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu me passe jamais le ballon sur le terrain."
+ },
+ {
+  "id": 94,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "sur le groupe tu réponds jamais quand c'est moi"
+ },
+ {
+  "id": 95,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Encore une fois tu ramènes tout à toi."
+ },
+ {
+  "id": 96,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu fais rien pour l'équipe à part critiquer."
+ },
+ {
+  "id": 97,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu laisses tout le temps tes affaires dans les vestiaires"
+ },
+ {
+  "id": 98,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as jamais un euro quand on va au kebab."
+ },
+ {
+  "id": 99,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu envoies toujours les infos la veille au soir."
+ },
+ {
+  "id": 100,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "à chaque réunion tu coupes la parole aux autres"
+ },
+ {
+  "id": 101,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu prends jamais de nouvelles sauf quand t'as besoin."
+ },
+ {
+  "id": 102,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est toujours pareil avec toi, on attend."
+ },
+ {
+  "id": 103,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "encore parti sans dire au revoir, bravo"
+ },
+ {
+  "id": 104,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous ne rangez jamais le matériel après la séance."
+ },
+ {
+  "id": 105,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous choisissez tout le temps les horaires sans demander."
+ },
+ {
+  "id": 106,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as encore lâché la partie en plein raid"
+ },
+ {
+  "id": 107,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu n'as jamais les clés quand il faut ouvrir."
+ },
+ {
+  "id": 108,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "À chaque fois que je parle tu soupires."
+ },
+ {
+  "id": 109,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous arrivez systématiquement après tout le monde, encore ce soir"
+ },
+ {
+  "id": 110,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu postes toujours des trucs genants sur moi."
+ },
+ {
+  "id": 111,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On avait dis qu'on se faisait une soirée tranquille entre nous trois mais comme d'hab tu ramènes toujours ton copain sans prévenir personne."
+ },
+ {
+  "id": 112,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai gardé deux places pour le concert de samedi mais si tu veux mon avis tu confirmes jamais rien avant la dernière minute et c'est pénible"
+ },
+ {
+  "id": 113,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Franchement le foot du jeudi c'était sympa au début, sauf que tu t'énerves à chaque fois qu'on perd et ça plombe l'ambiance."
+ },
+ {
+  "id": 114,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quand on monte une équipe pour le tournoi en ligne du weekend tu dis oui à tout le monde et après tu te connectes jamais à l'heure."
+ },
+ {
+  "id": 115,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je t'ai raconté ma dispute avec mes parents pendant tout le trajet en bus et toi tu regardais tes vidéos, tu m'écoutes jamais en fait"
+ },
+ {
+  "id": 116,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "La rando de dimanche était chouette et les photos sont sur le drive, dommage que tu te sois plaint tout le long comme à chaque sortie."
+ },
+ {
+  "id": 117,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le bureau de l'association se réunit lundi à dix neuf heures, merci de lire l'ordre du jour avant parce que tu le fais jamais."
+ },
+ {
+  "id": 118,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "j'ai mis à jour le tableau des permanences de la buvette pour le mois prochain, sachant que tu oublies toujours ton créneau et qu'on compense"
+ },
+ {
+  "id": 119,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous rappelons que la cotisation est attendue avant la fin du mois, et nous constatons qu'une fois encore vous ne l'avez pas réglée."
+ },
+ {
+  "id": 120,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bon anniversaire en retard ma belle, on fête ça quand tu veux, même si toi tu penses jamais au mien et que ça me vexe un peu."
+ },
+ {
+  "id": 121,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Fait chier ce match."
+ },
+ {
+  "id": 122,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "oh la flemme, merde"
+ },
+ {
+  "id": 123,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Lâchez-moi la grappe."
+ },
+ {
+  "id": 124,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Putain mais stop."
+ },
+ {
+  "id": 125,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Allez vous faire voir"
+ },
+ {
+  "id": 126,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'en ai raz le cul."
+ },
+ {
+  "id": 127,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "C'est quoi ce bordel ?"
+ },
+ {
+  "id": 128,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "casse-toi de mon serveur"
+ },
+ {
+  "id": 129,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu me fais chier avec tes histoires de classement."
+ },
+ {
+  "id": 130,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bon sang arrête de spammer le groupe stp."
+ },
+ {
+  "id": 131,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "mais lâche moi les baskets deux minutes"
+ },
+ {
+  "id": 132,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'men fous de ton score, vraiment rien à battre."
+ },
+ {
+  "id": 133,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Putain t'aurai pu prévenir pour ce soir."
+ },
+ {
+  "id": 134,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "j'en ai plein le dos de ce planning à la con"
+ },
+ {
+  "id": 135,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Va voir ailleurs si j'y suis."
+ },
+ {
+  "id": 136,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est bon tu me saoules, je coupe."
+ },
+ {
+  "id": 137,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "merde à la fin, on avait dit vingt heures"
+ },
+ {
+  "id": 138,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Fiche moi la paix avec cette sortie."
+ },
+ {
+  "id": 139,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Sérieux ça commence à bien faire ces conneries."
+ },
+ {
+  "id": 140,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous prie d'aller vous faire voir avec vos reproches"
+ },
+ {
+  "id": 141,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Rien à cirer de tes excuses, vraiment."
+ },
+ {
+  "id": 142,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bordel de merde le wifi et toi avec vos coupures."
+ },
+ {
+  "id": 143,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "vous commencez à me courir avec ce tournoi"
+ },
+ {
+  "id": 144,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu sais quoi, démerde-toi pour rentrer samedi soir parce que moi j'en ai marre de faire le taxi et ça me gonfle sévère."
+ },
+ {
+  "id": 145,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai relancé trois fois pour les places de l'accrobranche et personne répont alors allez tous vous faire foutre, je réserve juste pour moi."
+ },
+ {
+  "id": 146,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "on a perdu la finale au tirs au but, j'ai les jambes en compote et franchement là tout de suite tes conseils tu peux te les garder, ça m'emmerde"
+ },
+ {
+  "id": 147,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je voulais passer une soirée pépère à jouer avec les potes mais putain avec ton micro qui grésille et tes remarques j'ai juste envie de tout couper."
+ },
+ {
+  "id": 148,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "La sortie patinoire est maintenue mercredi à quatorze heures, et pour le reste de la discussion d'hier soir, franchement, va te faire cuire un oeuf."
+ },
+ {
+  "id": 149,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je vous envoie la feuille de match comme convenu avant ce soir, mais alors vos remarques sur mon arbitrage vous pouvez vous les carrer où je pense"
+ },
+ {
+  "id": 150,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Concernant votre dernier message au sujet de la réservation du court, sachez que cette affaire m'emmerde profondément et que je n'y donnerai pas suite."
+ },
+ {
+  "id": 151,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Putain trop bien !!"
+ },
+ {
+  "id": 152,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "jamais deux sans trois"
+ },
+ {
+  "id": 153,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Toujours partan pour un foot."
+ },
+ {
+  "id": 154,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Rien à signaler ici."
+ },
+ {
+  "id": 155,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'inquiète ma puce"
+ },
+ {
+  "id": 156,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Chuis trop nul au bowling."
+ },
+ {
+  "id": 157,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ce wifi est pourri."
+ },
+ {
+  "id": 158,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "merde alors, t'as gagné ?!"
+ },
+ {
+  "id": 159,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Coucou mon petit chat."
+ },
+ {
+  "id": 160,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Encore bravo pour samedi."
+ },
+ {
+  "id": 161,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "aucun souci pour moi"
+ },
+ {
+  "id": 162,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Toujours à votre disposition."
+ },
+ {
+  "id": 163,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai jamais vu un match aussi fou de ma vie."
+ },
+ {
+  "id": 164,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'es toujours ok pour le ciné ce soir ?"
+ },
+ {
+  "id": 165,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La manette est nulle, le bouton reste coincé."
+ },
+ {
+  "id": 166,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Oh la vache le but qu'il a mis à la fin."
+ },
+ {
+  "id": 167,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'sais pas jouer à ce jeu, chuis une quiche"
+ },
+ {
+  "id": 168,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ya rien a manger chez moi on sort ?"
+ },
+ {
+  "id": 169,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu veut encore une part de gâteau ma grande ?"
+ },
+ {
+  "id": 170,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "allez mon loulou, dernière ligne droite pour le brevet"
+ },
+ {
+  "id": 171,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On s'ennuie jamais avec toi en soirée."
+ },
+ {
+  "id": 172,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le vidéoprojecteur du club ne marche toujours pas."
+ },
+ {
+  "id": 173,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je comprends rien à ces règles, c'est le bazar"
+ },
+ {
+  "id": 174,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci, vous êtes toujours d'une grande aide."
+ },
+ {
+  "id": 175,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La vache, j'ai cru qu'on allais rater le bus."
+ },
+ {
+  "id": 176,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'en fais pas, personne t'en veut pour le penalty"
+ },
+ {
+  "id": 177,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "N'oubliez rien, le départ est à huit heures."
+ },
+ {
+  "id": 178,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Mdr je suis vraiment bête, j'avais mal lut."
+ },
+ {
+  "id": 179,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "ce serveur est débile, il lag tout le temps"
+ },
+ {
+  "id": 180,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "N'avez-vous jamais goûté leurs crêpes ? Il faut y aller."
+ },
+ {
+  "id": 181,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je n'ai jamais reçu le lien, tu peux le renvoyer ?"
+ },
+ {
+  "id": 182,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous ne manquerons jamais de vous remercier pour votre accueil"
+ },
+ {
+  "id": 183,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Viens quand tu veux petite tête, la porte est ouverte."
+ },
+ {
+  "id": 184,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Oh punaise c'est toi sur la photo de classe."
+ },
+ {
+  "id": 185,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "rien ne presse pour le règlement de la sortie"
+ },
+ {
+  "id": 186,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Bisous ma biche, repose ta cheville."
+ },
+ {
+  "id": 187,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Vous ne nous dérangez jamais, venez quand il vous plaira."
+ },
+ {
+  "id": 188,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "franchement depuis que tu viens aux entraînements on rigole tout le temps et même le coach a l'air content, faut surtout que tu continues comme ça"
+ },
+ {
+  "id": 189,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Putain j'ai enfin passé le boss du niveau douze après trois semaines d'essais, j'ai crié tellement fort que ma mère est montée voir."
+ },
+ {
+  "id": 190,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Si jamais t'as un empêchement pour samedi c'est pas grave du tout, on décalera le bowling à la semaine d'après avec les autres."
+ },
+ {
+  "id": 191,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "mon vélo est vraiment une épave, la chaine saute a chaque fois que je monte la côte du collège et je finis toujours à pied"
+ },
+ {
+  "id": 192,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis toujours le dernier à comprendre les blagues du groupe, hier j'ai mis dix minutes avant de capter celle sur le prof de sport."
+ },
+ {
+  "id": 193,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Coucou les filles, on se retrouve devant la piscine à quatorze heures, pensez au bonnet parce que sans ça ils laissent jamais entrer personne."
+ },
+ {
+  "id": 194,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "ton petit frère est un vrai singe, il a grimpé tout en haut du mur d'escalade avant qu'on ait fini de mettre nos chaussons"
+ },
+ {
+  "id": 195,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Y a jamais personne sur ce serveur le mardi matin, du coup on peu tester la nouvelle carte tranquilles sans se faire sortir en deux secondes."
+ },
+ {
+  "id": 196,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bonjour à tous, rien de grave à signaler après la réunion, la salle reste disponible le jeudi soir et les inscriptions sont toujours ouvertes."
+ },
+ {
+  "id": 197,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "merci pour votre patience, je n'ai pas encore la réponse de la mairie pour le gymnase mais je vous tiens au courant dès que possible"
+ },
+ {
+  "id": 198,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Petite info pour le tournoi de samedi, le terrain du fond est complètement fichu avec la pluie donc on jouera sur les deux autres."
+ },
+ {
+  "id": 199,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, soyez assurée que nous n'avons jamais eu à nous plaindre de la conduite de votre fils lors des sorties organisées par le club."
+ },
+ {
+  "id": 200,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "chuis pas contre une soirée jeux chez toi vendredi, j'ramène les chips et le vieux plateau, même si je perds toujours à ce truc"
+ }
+]

@@ -10,11 +10,11 @@ from outils.preparer_site import APP, ECARTES, RACINE
 BANDEAU = ('<p class="bandeau">Version d\'essai privée. Le petit modèle est le vrai. Pour les cinq exemples, l\'avis du '
            "LLM est une vraie réponse enregistrée ; pour vos propres messages, il est simulé. Le contact est désactivé et "
            "rien de ce que vous écrivez n'est envoyé.</p>")
-BANDEAU_AVIS = '<p class="bandeau">Version d\'essai privée. Vos avis sont simulés : rien n\'est envoyé ni enregistré.</p>'
+BANDEAU_AVIS = '<p class="bandeau">Version d\'essai privée. Vos envois sont simulés : rien n\'est envoyé ni enregistré.</p>'
 REMPLACEMENTS = [
     ("Version de développement\u00a0: les réponses du LLM sont simulées.",
      "Sauf pour les exemples non modifiés, les réponses du LLM sont simulées."),
-    ("en second recours</title>\n", "en second recours</title>\n" + '<meta name="claude:search" content="Version d\'essai de MotMiroir, un outil pour relire '
+    ("avant de les envoyer</title>\n", "avant de les envoyer</title>\n" + '<meta name="claude:search" content="Version d\'essai du pèse-mots, un outil pour relire '
      "un message délicat en français. On écrit un message, un petit modèle colore les phrases qui peuvent mal passer et "
      'donne un conseil ; l\'avis du LLM est enregistré pour les exemples, simulé sinon. Présentation de messagerie, avec exemples, mini-cours sur le modèle, règles d\'annotation et relecture de la base.">\n'),
     ('<script src="grille.js" defer></script>', '<script src="essai.js"></script>\n<script src="grille.js" defer></script>'),
@@ -39,7 +39,13 @@ def preparer(dist=RACINE / "dist-essai"):
     contribuer = (APP / "contribuer.html").read_text(encoding="utf-8")
     contribuer = contribuer.replace('<script src="grille.js" defer></script>', '<script src="essai.js"></script>\n<script src="grille.js" defer></script>', 1)
     contribuer = contribuer.replace("  </header>\n", "  </header>\n  " + BANDEAU_AVIS + "\n", 1)
-    for nom, texte in (("contribuer.html", contribuer), ("regles.html", (APP / "regles.html").read_text(encoding="utf-8"))):
+    proposer = (APP / "proposer.html").read_text(encoding="utf-8")
+    proposer = proposer.replace('<script src="proposer.js" defer></script>', '<script src="essai.js"></script>\n<script src="proposer.js" defer></script>', 1)
+    proposer = proposer.replace("  </header>\n", "  </header>\n  " + BANDEAU_AVIS + "\n", 1)
+    experience = (APP / "experience.html").read_text(encoding="utf-8")
+    for nom, texte in (("contribuer.html", contribuer), ("proposer.html", proposer), ("experience.html", experience),
+                       ("regles.html", (APP / "regles.html").read_text(encoding="utf-8")),
+                       ("cours.html", (APP / "cours.html").read_text(encoding="utf-8"))):
         (dist / nom).write_text(texte.replace(' <a href="contact.html">Contact</a>', ""), encoding="utf-8", newline="\n")
     (dist / "index.html").write_text(html, encoding="utf-8", newline="\n")
     # Ici, « ./ » ne mène pas à la page d'accueil comme sur le site.

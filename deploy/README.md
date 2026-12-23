@@ -6,7 +6,8 @@ La page est statique et servie par le Caddy d'entrée. Un seul conteneur relaie 
 
 1. Créer une clé chez OpenAI, réservée à la démo.
 2. Régler un plafond de dépense mensuel chez OpenAI : c'est le second garde-fou, si notre compteur se trompait.
-3. DNS : rien à ajouter, un enregistrement générique (wildcard) dirige déjà `motmiroir.seedwy.com` vers la même adresse que `seedwy.com` (vérifié le 22 décembre 2026).
+3. DNS : rien à ajouter, un enregistrement générique (wildcard) dirige déjà `pesemots.seedwy.com` vers la même adresse que `seedwy.com` (vérifié le 23 décembre 2026). L'ancienne adresse, `motmiroir.seedwy.com`, redirige vers la nouvelle.
+4. `MOTMIROIR_ORIGINE` doit valoir exactement `https://pesemots.seedwy.com` : le service refuse (403) les demandes venues d'une autre adresse. La changer en même temps que Caddy.
 
 ## Inventaire du serveur
 
@@ -50,7 +51,7 @@ Puis essayer depuis un téléphone : un exemple, un avis réel, un message de co
 
 ## État au 23 décembre 2026
 
-En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261223T140402Z`, modèle `N+llm+ajout-g-livre` ; la précédente, `20261223T135525Z`, est gardée pour un retour en arrière), service dans `/srv/motmiroir-service/`. Le 23 décembre 2026, les parties Comprendre et Contribuer ont été ajoutées ; l'image précédente du service reste sous l'étiquette `motmiroir-service:avant-contribuer`, à n'utiliser qu'avec les pages d'avant.
+En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261223T222837Z`, modèle `N+llm+ajout-n` ; la précédente, `20261223T205312Z`, sans le cours détaillé, est gardée pour un retour en arrière et marche avec le même service), service dans `/srv/motmiroir-service/`. Le 23 décembre 2026, les parties Comprendre et Contribuer ont été ajoutées ; l'image précédente du service reste sous l'étiquette `motmiroir-service:avant-contribuer`, à n'utiliser qu'avec les pages d'avant. Le même jour, le nom « Le pèse-mots », l'onglet L'expérience et la page Proposer une phrase ont suivi ; l'image d'avant est `motmiroir-service:avant-phrases`, à utiliser avec les pages `20261223T140402Z`.
 
 Pour changer la clé OpenAI, depuis le poste du porteur :
 
@@ -80,7 +81,39 @@ La page et le service lisent la même liste de phrases (`app/base.js` et `serveu
 
 Pour supprimer un avis déjà publié : `supprimer`, puis refaire l'export et la publication ci-dessus. Il disparaît du site, mais reste dans l'historique Git ; le dire à la personne.
 
-Si le journal dit `propositions indisponibles`, le reste du site marche, mais `propositions.sqlite` est illisible : arrêter le service, mettre le fichier de côté, le remplacer par la dernière copie, puis relancer.
+### Phrases proposées par les visiteurs
+
+La page « Proposer une phrase » range ses textes dans la même base. Rien n'est publié sans décision.
+
+```sh
+M="docker compose -f deploy/compose.yml exec -T service python -m serveur.moderation"
+$M lister                      # à relire ; aussi : quarantaine, validee, publiee, refusee
+$M corriger 12 <<'FIN'         # l'original reste à côté
+Texte prêt
+FIN
+$M pseudonyme 12 </dev/null    # retire un pseudonyme gênant
+$M valider 12
+$M publier 12                  # visible aussitôt sur la page
+$M refuser 13 <<'FIN'
+motif montré à l'auteur
+FIN
+$M supprimer 14-90             # vide une plage à relire après un envoi massif ; avec --humain, la quarantaine aussi
+$M lister quarantaine          # textes masqués
+$M voir 14 --humain            # affiche une phrase mise à part
+$M relire 14 --humain          # la sort de quarantaine
+$M garder 14 --humain          # suspend l'effacement à 30 jours, le temps d'un signalement
+$M relacher 14 --humain        # rétablit l'effacement
+```
+
+Ne jamais recopier le texte d'un visiteur dans la ligne de commande : le shell pourrait l'exécuter. Le passer par `<<'FIN'`, guillemets compris.
+
+Une phrase mise à part reste masquée une fois refusée. Seul `relire --humain` la rend visible.
+
+`--humain` veut dire que le porteur a décidé lui-même. Sans cette option, un agent ne peut ni lire une phrase en quarantaine, ni l'en sortir, ni valider une phrase qui porte une alerte. C'est un garde-fou contre l'erreur, pas une serrure : qui a accès au serveur peut ajouter l'option.
+
+Une menace crédible contre quelqu'un se signale sans attendre : 17 ou 112 si c'est urgent, sinon [PHAROS](https://www.internet-signalement.gouv.fr). Publier une phrase ne l'ajoute pas à l'entraînement : il faut d'abord mesurer si elle améliore le modèle.
+
+Si le journal dit `propositions indisponibles`, le reste du site marche, mais `propositions.sqlite` est illisible : arrêter le service, mettre le fichier de côté, le remplacer par la dernière copie, puis relancer. La copie peut ramener des textes supprimés depuis : refaire ces suppressions.
 
 ## Revenir en arrière
 

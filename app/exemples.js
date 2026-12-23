@@ -96,8 +96,7 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 2,
       "texte": "Mais tu ne me préviens jamais quand tu rentres tard.",
       "signale": [
-       "B3",
-       "E"
+       "B3"
       ]
      },
      {
@@ -126,16 +125,16 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Avec « jamais », vous généralisez le reproche et risquez de déplacer la discussion vers les exceptions."
+      "remarque": "Vous utilisez « jamais », ce qui peut transformer un problème précis en reproche général."
      },
      {
       "n": 3,
       "verdict": "manque",
       "criteres": [
        "C3",
-       "D4"
+       "F2"
       ],
-      "remarque": "Vous présentez l'appel comme une preuve d'amour, ce qui risque de culpabiliser votre proche plutôt que de faire entendre votre besoin."
+      "remarque": "Vous liez implicitement l'appel à une preuve d'amour, ce qui peut culpabiliser l'autre."
      },
      {
       "n": 4,
@@ -144,7 +143,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous ouvrez et terminez le message sur un ton chaleureux et coopératif. Pour mieux faire entendre votre besoin d'être prévenu, vous gagneriez à évoquer une situation précise sans généraliser ni lier l'appel à l'amour. Vous pouvez ensuite préciser ce que vous souhaiteriez convenir ensemble pour les retours tardifs.",
+    "conseil": "Vous ouvrez avec une attention positive et terminez par une invitation à chercher ensemble une solution. Pour être mieux entendu, vous pouvez vous appuyer sur des retours tardifs précis et préciser ce que vous souhaiteriez comme information, sans mettre l'amour en jeu.",
     "alerte": "aucune"
    }
   }
@@ -236,6 +235,7 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 3,
       "texte": "Vous me prenez vraiment pour un idiot.",
       "signale": [
+       "A",
        "B"
       ]
      },
@@ -260,7 +260,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B1"
       ],
-      "remarque": "Vous portez un jugement global sur le service sans préciser les faits qui le fondent au-delà du retard."
+      "remarque": "Vous portez un jugement global sur le service sans préciser les faits qui le justifient."
      },
      {
       "n": 3,
@@ -268,7 +268,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B2"
       ],
-      "remarque": "Vous présentez comme certaine une attitude méprisante à votre égard, ce qui risque de braquer votre interlocutrice."
+      "remarque": "Vous attribuez à votre interlocutrice une attitude méprisante envers vous, ce qui risque de braquer l'échange."
      },
      {
       "n": 4,
@@ -277,7 +277,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous formulez clairement votre attente de remboursement et votre échéance. Pour mieux faire entendre votre demande dans cet échange professionnel, vous gagneriez à vous en tenir au retard constaté et à éviter le jugement global ainsi que l'intention prêtée à votre interlocutrice.",
+    "conseil": "Vous formulez clairement votre demande de remboursement et le délai souhaité. Pour faciliter son traitement, vous gagneriez à vous en tenir à l'attente depuis le 3 décembre et aux éventuelles démarches déjà effectuées, sans jugement global ni intention prêtée.",
     "alerte": "aucune"
    }
   }

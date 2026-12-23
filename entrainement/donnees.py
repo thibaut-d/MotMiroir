@@ -81,18 +81,54 @@ def historiques(phrases, bilan):
     return sortie
 
 
+TOUTES = frozenset({"rouge", *CRITERES, *("fam:" + f for f in "ABCDEFGH")})
+RARE = 0.05  # un critère noté dans 5 % des phrases vérifiées d'un type, ou moins, en est tenu pour absent
+
+
+def etiquettes_completes(chemin, lignes):
+    """{id: {"cibles", "connus"}} d'après les annotations à l'aveugle rangées à côté du fichier.
+
+    Une phrase vérifiée a toutes ses réponses. Pour les autres, un critère que les annotateurs n'ont
+    presque jamais noté dans leur type vaut « non » : sans cela, il n'apprend que des « oui »."""
+    notes = {a["id"]: set(a["criteres"]) for f in sorted(Path(chemin).parent.glob("annotations-?.json"))
+             for a in json.loads(f.read_text(encoding="utf-8"))}
+    par_type = {}
+    for l in lignes:
+        if l.get("verifiee"):
+            par_type.setdefault(l["type"], []).append(notes[l["id"]])
+    absents = {t: {c for c in CRITERES if sum(c in x for x in n) <= RARE * len(n)} for t, n in par_type.items()}
+    sortie = {}
+    for l in lignes:
+        if l.get("verifiee"):
+            c = {x for x in notes[l["id"]] if x in CRITERES}
+            c |= {"fam:" + x[0] for x in c}
+            sortie[l["id"]] = {"cibles": c | ({"rouge"} if l["groupe"] == "blessante" else set()), "connus": set(TOUTES)}
+        elif l.get("type") in absents:
+            non = absents[l["type"]]
+            non = non | {"fam:" + f for f in "ABCDEFGH" if all(c in non for c in CRITERES if c[0] == f)}
+            sortie[l["id"]] = {"non": non}
+    return sortie
+
+
 def ajoutees(chemin, nom="ajout"):
     """Phrases ajoutées, aux étiquettes partielles : leur statut, et le critère visé s'il est sûr."""
     sortie = []
-    for l in map(json.loads, Path(chemin).read_text(encoding="utf-8").splitlines()):
+    lignes = [json.loads(l) for l in Path(chemin).read_text(encoding="utf-8").splitlines()]
+    completes = etiquettes_completes(chemin, lignes) if nom in ("recours", "parlee") else {}
+    for l in lignes:
         if l["rejets"]:
             continue
         positives = {"rouge"} if l["groupe"] == "blessante" else set()
         if l.get("critere"):
             positives |= {l["critere"], "fam:" + l["critere"][0]}
+        # Une anodine de français parlé dit non à tous les critères : ses mots voisins servent de contre-exemples.
+        connus = set(TOUTES) if nom == "parlee" and not positives else positives | {"rouge"}
         sortie.append({"texte": l["texte"], "registre": l["registre"], "message": f"{nom}-{l['id']}", "index": 0, "cible": "",
                        "criteres": {}, "atouts": {}, "augmente": True, "type": l.get("type"),
-                       "cibles": positives, "connus": positives | {"rouge"}})
+                       "cibles": positives, "connus": connus})
+        complet = completes.get(l["id"])
+        if complet:
+            sortie[-1]["complet"] = complet if "cibles" in complet else {"cibles": positives, "connus": connus | (complet["non"] - positives)}
     return sortie
 
 

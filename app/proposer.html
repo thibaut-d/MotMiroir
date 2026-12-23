@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposer une phrase – Le pèse-mots</title>
+<meta name="description" content="Proposez une phrase ou un message que le pèse-mots devrait connaître, et suivez sa relecture.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="proposer.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="barre">
+    <a href="./" class="marque">Le pèse<span class="cache">-</span><svg viewBox="0 0 22 24" aria-hidden="true"><path d="M2 12.5L20 9.5"/><path d="M11 13.5l4 6.5H7z"/></svg>mots</a>
+    <nav class="onglets" aria-label="Pages"><a href="./">Relire</a><a href="./#comprendre">Comprendre</a><a href="contribuer.html" aria-current="page">Contribuer</a><a href="experience.html">L'expérience</a></nav>
+  </header>
+
+  <div class="vue">
+    <nav class="sous-onglets" aria-label="Contribuer"><a href="contribuer.html">Relire une phrase</a><a href="proposer.html" aria-current="page">Proposer une phrase</a></nav>
+    <h1>Proposer une phrase</h1>
+    <p>Le petit modèle se trompe sur une phrase ? Un message vous a blessé, ou paraît dur sans l'être ? Proposez-le : il pourra servir d'exemple.</p>
+    <noscript><p>Cette page a besoin de JavaScript.</p></noscript>
+
+    <form id="proposer" class="fiche formulaire" novalidate>
+      <div>
+        <label for="texte">La phrase ou le message</label>
+        <textarea id="texte" rows="4" maxlength="1500" autocomplete="off" aria-describedby="consignes"></textarea>
+      </div>
+      <p id="consignes" class="note">Changez les noms et retirez les coordonnées. Un propos haineux ou une menace grave est puni par la loi, même s'il n'est pas public : décrivez-le plutôt que de le recopier.</p>
+      <fieldset class="choix">
+        <legend>Selon vous, cette phrase…</legend>
+        <label><input type="radio" name="ressenti" value="blesse"><span>peut blesser</span></label>
+        <label><input type="radio" name="ressenti" value="passe"><span>passe bien</span></label>
+        <label><input type="radio" name="ressenti" value="incertain"><span>je ne sais pas</span></label>
+      </fieldset>
+      <div>
+        <label for="registre">Écrite à qui ?</label>
+        <select id="registre" autocomplete="off">
+          <option value="non_precise" selected>sans préciser</option>
+          <option value="proche">un proche</option>
+          <option value="professionnel">au travail</option>
+          <option value="formel">message formel</option>
+        </select>
+      </div>
+      <div>
+        <label for="situation">Dans quelle situation ? (facultatif)</label>
+        <input type="text" id="situation" maxlength="300" autocomplete="off">
+      </div>
+      <div>
+        <label for="pseudonyme">Pseudonyme (facultatif)</label>
+        <input type="text" id="pseudonyme" maxlength="40" autocomplete="off">
+      </div>
+      <div hidden><input id="site" name="site" tabindex="-1" autocomplete="off" aria-label="Laisser vide"></div>
+      <p class="note">Rien n'est public avant une relecture. Si votre phrase est retenue, elle paraît, parfois corrigée, avec votre pseudonyme, sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
+      <p id="erreur" class="erreur" role="alert" hidden></p>
+      <button type="submit" id="envoyer" class="bouton large">Envoyer ma proposition</button>
+    </form>
+    <p id="etat" class="fort" role="status" tabindex="-1"></p>
+
+    <section id="miennes" class="vue" aria-labelledby="titre-miennes" hidden>
+      <h2 id="titre-miennes">Mes propositions</h2>
+      <p id="etat-miennes" class="note" role="status" tabindex="-1"></p>
+      <ul id="liste-miennes" class="propositions"></ul>
+      <div class="fiche">
+        <p>Pas de compte : ce lien secret permet de retrouver et de supprimer vos propositions depuis un autre appareil. Ne le partagez pas.</p>
+        <input type="text" id="lien" readonly aria-label="Lien secret de suivi">
+        <div class="passage">
+          <button type="button" id="copier" class="bouton second">Copier le lien</button>
+          <button type="button" id="oublier" class="bouton second">Oublier sur cet appareil</button>
+        </div>
+        <p id="copie" class="note" role="status"></p>
+      </div>
+    </section>
+
+    <h2>Ce qui se passe ensuite</h2>
+    <ol class="parcours">
+      <li><strong>Envoyée.</strong> Un tri automatique essaie de mettre à part les propos haineux et les menaces graves.</li>
+      <li><strong>En modération.</strong> Une personne, ou une IA sous son contrôle, relit la phrase et la corrige si besoin.</li>
+      <li><strong>Validée.</strong> Le texte est prêt. Vous voyez les corrections.</li>
+      <li><strong>Publiée.</strong> La phrase apparaît sur cette page. Le modèle ne l'apprend pas pour autant : il faut d'abord mesurer si elle l'améliore.</li>
+    </ol>
+    <p class="note">Une phrase mise à part n'est pas publiée tant qu'une personne ne l'a pas relue. Son texte est effacé au bout de 30 jours, puis de nos copies de secours dans les sept jours, sauf s'il doit être signalé aux autorités.</p>
+
+    <section id="publiees" class="vue" aria-labelledby="titre-publiees" hidden>
+      <h2 id="titre-publiees">Phrases proposées par des visiteurs</h2>
+      <ul id="liste-publiees" class="propositions"></ul>
+    </section>
+  </div>
+
+  <footer>
+    <p>En cas de danger pour quelqu'un, appelez le 17 ou le 112. Pour un contenu illégal vu en ligne : <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">PHAROS</a>. En cas d'idées suicidaires : le 3114, jour et nuit.</p>
+    <p><a href="regles.html">Règles</a> <a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
+  </footer>
+</main>
+</body>
+</html>

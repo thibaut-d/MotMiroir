@@ -55,6 +55,8 @@ def _texte(valeur, maximum, lignes):
     _exiger(isinstance(valeur, str), "texte")
     saut = "\n" if lignes else " "
     valeur = valeur.replace("\r\n", "\n").translate({**SENS, 0x2028: saut, 0x2029: saut}).strip()
+    if not lignes:
+        valeur = valeur.replace("\t", " ")
     _exiger(len(valeur) <= maximum, "longueur")
     permis = "\n\t" if lignes else ""
     _exiger(not any((ord(c) < 32 and c not in permis) or 127 <= ord(c) <= 159 or 0xD800 <= ord(c) <= 0xDFFF
@@ -101,11 +103,14 @@ def _date(moment):
     return moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-class Propositions:
+class Base:
+    """Une table du fichier SQLite, une transaction par opération."""
+    TABLE = ""
+
     def __init__(self, chemin, maintenant=lambda: datetime.now(timezone.utc)):
         self.chemin, self.maintenant = Path(chemin), maintenant
         with self._transaction() as b:
-            b.execute(TABLE)
+            b.execute(self.TABLE)
 
     @contextmanager
     def _transaction(self):
@@ -119,6 +124,10 @@ class Propositions:
                 b.execute("ROLLBACK")
                 raise
             b.execute("COMMIT")
+
+
+class Propositions(Base):
+    TABLE = TABLE
 
     def ajouter(self, p):
         """Numéro de la proposition. La même clé, renvoyée après une panne, ne crée pas de doublon."""

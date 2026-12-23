@@ -34,9 +34,9 @@ def lire_message(corps, expediteur, destinataire):
     _exiger(len(sujet) <= SUJET_MAX and sujet.isprintable(), "sujet")
     _exiger(1 <= len(texte) <= MESSAGE_MAX, "message")
     mail = EmailMessage()
-    mail["From"] = Address(display_name="MotMiroir", addr_spec=expediteur)
+    mail["From"] = Address(display_name="Le pèse-mots", addr_spec=expediteur)
     mail["To"] = Address(addr_spec=destinataire)
-    mail["Subject"] = f"MotMiroir · {sujet}"
+    mail["Subject"] = f"Le pèse-mots · {sujet}"
     mail["Date"] = formatdate()
     mail["Message-ID"] = make_msgid(domain=expediteur.rpartition("@")[2])
     reponse = champs.get("email")
@@ -59,7 +59,7 @@ def page(titre, texte):
     return (
         '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
-        f'<title>{escape(titre)} – MotMiroir</title><link rel="stylesheet" href="/style.css"></head>'
+        f'<title>{escape(titre)} – Le pèse-mots</title><link rel="icon" href="/icone.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"></head>'
         f'<body><main><h1>{escape(titre)}</h1><p>{escape(texte)}</p>'
         '<p><a href="/contact.html">Retour au formulaire</a></p></main></body></html>'
     ).encode()

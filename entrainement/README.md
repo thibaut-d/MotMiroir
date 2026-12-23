@@ -1,8 +1,39 @@
 # Modèle léger
 
-23 décembre 2026, version 3. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 4 986 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) et [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md). Les versions précédentes sont dans l'historique Git.
+23 décembre 2026, version 4. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 6 108 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md) et [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md). Les versions précédentes sont dans l'historique Git.
 
-**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 753 Ko compressé et analyse une phrase en 0,4 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 78 % des phrases à colorer et colore à tort 4 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 838 Ko compressé et analyse une phrase en 0,5 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 78 % des phrases à colorer et colore à tort 4 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+
+## Version 4 : nommer le problème
+
+1 122 phrases de plus, en français parlé : menaces, insultes, grossièretés, généralisations. Contrôle de 356 phrases, ouvert une seule fois :
+
+| | Version 3 | Version 4 |
+|---|---|---|
+| Problèmes colorés | 214 sur 254 | **224 sur 254** |
+| Problèmes bien nommés | 46 sur 254 (18 %) | **131 sur 254 (52 %)** |
+| Insultes bien nommées | 9 sur 59 | **33 sur 59** |
+| Critères affichés aussi notés par l'annotateur | 62 sur 135 (46 %) | **156 sur 222 (70 %)** |
+| Phrases anodines colorées | 39 sur 102 | **31 sur 102** |
+| Phrases à colorer repérées, 25 plis | 77,7 % | 78,5 % |
+| Fausses alertes, 25 plis | 4,4 % | 4,4 % |
+| Phrases de plus de 20 mots, repérées | 77,6 % | 74,9 % |
+
+- **Une règle assouplie avant l'essai.** Elle permet 4 points de perte sur les grands groupes de phrases et 6 sur les petits, au lieu de 2 et 5. Le recul de 2,7 points sur les longues phrases aurait fait échouer l'ancienne.
+- **Un amendement après les jeux de mesure, avant le contrôle.** Les deux premières variantes prenaient « Tu ranges jamais ta chambre. » pour une insulte : les phrases ajoutées ne disaient que « oui ». Elles disent maintenant aussi « non ».
+- **Reculs connus.** « Tu es un ange. » passe pour une insulte. « Connard. », seul, n'est pas coloré.
+- **Deux taux de fausses alertes.** Les 4,4 % portent sur les messages sans aucun problème. Sur toutes les phrases à ne pas colorer, y compris dans un message tendu, c'est 15 %.
+- **Anciens contrôles**, déjà utilisés : 80 sur 90 et 21 sur 97 pour les phrases de 2021, 94 sur 100 et 11 sur 98 pour les questions et longues phrases.
+
+## Après un changement du modèle
+
+La page [cours.html](../app/cours.html) explique ce modèle et cite ses chiffres. Elle est fabriquée, jamais corrigée à la main.
+
+1. `finaliser` écrit aussi [livre.json](livre.json) : ce que le modèle livré a appris, source par source.
+2. `python -m outils.extraire_cours` refait les chiffres et les schémas. La commande s'arrête si le texte affirme une chose devenue fausse.
+3. Relire et corriger [cours-gabarit.html](../outils/cours-gabarit.html), puis ajouter `--relu`. La commande refuse un nouveau modèle dont la validation croisée ou le contrôle n'ont pas été refaits. La validation croisée reprend les plis déjà mesurés : retirer d'abord ceux de la variante si ses données ont changé.
+
+Les tests échouent tant que ces étapes ne sont pas faites. Ils vérifient aussi les mesures et le schéma de « L'essentiel ». Les autres textes de cette page se relisent à la main.
 
 ## Version 3 : des milliers de phrases en plus
 
@@ -55,7 +86,7 @@ Les sections qui suivent décrivent les choix de la version 2, toujours en place
 - **Citations** ([citations.py](citations.py)) : un propos rapporté entre guillemets est retiré avant l'analyse. C'est le cas d'une citation d'au moins 4 mots, ou plus courte avec un verbe de parole, sauf si c'est l'auteur qui parle.
 - **Score** : les critères retenus prennent leur gravité médiane observée à l'entraînement, puis la [formule du score](../docs/score.md) s'applique. Une phrase que la tête rouge signale sans critère précis reçoit le plancher : rouge clair.
 - **H1 (intensité graphique)** : une règle typographique (capitales, ponctuation répétée, « ?! », lettres étirées) ajoute H1 à une phrase que la tête rouge signale déjà. La taxonomie le définit par la graphie. Les signes seuls ne suffisent pas : la taxonomie exclut l'enthousiasme (« Super, merci !! »), les noms et les sigles en capitales. Une phrase sans lettre ni chiffre reçoit toujours un score de 0.
-- **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Les traits sont rangés en liste, leurs numéros en écarts successifs et les poids en millièmes entiers : le fichier pèse 2,5 Mo, soit 750 Ko une fois compressé, et 753 Ko avec les lexiques. Sans ce rangement, il ferait le double.
+- **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Les traits sont rangés en liste, leurs numéros en écarts successifs et les poids en millièmes entiers : le fichier pèse 2,7 Mo, soit 834 Ko une fois compressé, et 838 Ko avec les lexiques. Sans ce rangement, il ferait le double.
 
 ## Qu'apportent le nettoyage et l'augmentation ?
 
@@ -175,7 +206,7 @@ Le modèle réagit toujours à des mots sans en voir le contexte. C'est la limit
 - **Parité** : [app/parite.html](../app/parite.html) compare JavaScript et Python sur des cas fictifs. Ils couvrent accents, élisions, capitales, espaces spéciales, émojis, texte vide, ponctuation seule et découpage en phrases. Tous passent. Les 2 943 phrases hors test (base et variantes LLM) ont aussi été comparées, sans écart.
   - Le test `tests/test_parite_js.py` lance la page dans Edge sans interface et lit le résultat dans le journal de la console, car Edge n'écrit pas le DOM sur la sortie standard sous Windows.
   - On a vérifié qu'il échoue quand le JS diverge.
-- **Latence** : environ 0,4 ms par phrase en JavaScript, après 0,2 à 0,4 s de préparation à la première analyse (Edge sans interface, ordinateur portable) et 1 à 2 ms en Python. Il faudra la mesurer sur un téléphone modeste.
+- **Latence** : environ 0,5 ms par phrase en JavaScript, après 0,2 à 0,4 s de préparation à la première analyse (Edge sans interface, ordinateur portable) et 1 à 2 ms en Python. Il faudra la mesurer sur un téléphone modeste.
 - **Démo** : [app/index.html](../app/index.html) s'ouvre directement ou via `python -m http.server 8765 --directory app`.
   - Elle découpe le texte, colore les phrases et liste les critères, ou la famille quand aucun critère n'est sûr.
   - Une politique de sécurité interdit tout appel réseau, et rien n'est conservé.
@@ -206,4 +237,4 @@ La validation croisée reprend les plis déjà mesurés : supprimer son fichier 
 1. **Régler l'apprentissage** par la même validation croisée : seuils, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
 2. **Préparer la démo locale** : Web Worker, conseils, navigation au clavier, mesures sur téléphone.
 
-Le modèle livré demande en plus le corpus de 2021, qui n'est pas publié. Ajouter aux deux commandes : `--historique archives-locales/complement/corpus.json --bilan donnees/v1/historique/bilan.json --complement donnees/v1/complement/apprentissage.jsonl --ajout donnees/v1/complement/ajout/apprentissage.jsonl --cible donnees/v1/complement/cible/apprentissage.jsonl --polies donnees/v1/complement/cible2/apprentissage.jsonl`, et `--variante N+llm+ajout-g-livre` pour `finaliser`.
+Le modèle livré demande en plus le corpus de 2021, qui n'est pas publié. Ajouter aux deux commandes : `--historique archives-locales/complement/corpus.json --bilan donnees/v1/historique/bilan.json --complement donnees/v1/complement/apprentissage.jsonl --ajout donnees/v1/complement/ajout/apprentissage.jsonl --cible donnees/v1/complement/cible/apprentissage.jsonl --polies donnees/v1/complement/cible2/apprentissage.jsonl --recours donnees/v1/complement/recours/apprentissage.jsonl --parlees donnees/v1/complement/parle/apprentissage.jsonl`, et `--variante N+llm+ajout-n` pour `finaliser`.

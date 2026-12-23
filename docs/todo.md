@@ -36,10 +36,10 @@ Une recherche web rapide n'a trouvé aucun projet du même nom. Les marques n'on
 
 ### Adresse
 
-- [ ] `deploy/motmiroir.caddy` : servir `pesemots.seedwy.com` et rediriger `motmiroir.seedwy.com` vers la nouvelle adresse.
-- [ ] `MOTMIROIR_ORIGINE` : mettre la nouvelle adresse dans `deploy/motmiroir.env` sur le serveur, au même moment que Caddy. Le service refuse (erreur 403) les requêtes venant d’une autre adresse.
-- [ ] `deploy/README.md` : adresse et étapes. Le DNS générique devrait suffire, à vérifier.
-- [ ] Mettre en ligne, avec l'accord du porteur, puis tester la page, le second avis, le formulaire et la redirection.
+- [x] `deploy/motmiroir.caddy` : servir `pesemots.seedwy.com` et rediriger `motmiroir.seedwy.com` vers la nouvelle adresse.
+- [x] `MOTMIROIR_ORIGINE` : mettre la nouvelle adresse dans `deploy/motmiroir.env` sur le serveur, au même moment que Caddy. Le service refuse (erreur 403) les requêtes venant d’une autre adresse.
+- [x] `deploy/README.md` : adresse et étapes. Le DNS générique devrait suffire, à vérifier.
+- [x] Mettre en ligne (23 décembre 2026) : page, service et redirection testés. Reste à essayer un vrai second avis et un vrai message de contact.
 - [ ] Publier le post LinkedIn seulement après cette mise en ligne.
 
 ### À laisser tel quel

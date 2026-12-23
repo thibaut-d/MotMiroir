@@ -23,14 +23,19 @@ LEGERES = {"N+llm+ajout-g-leger3": (0.03, 2), "N+llm+ajout-g-leger2": (0.02, 2),
 # Menaces et grossièretés, comparées au modèle en ligne ; élaguées comme lui avant la mesure.
 EN_LIGNE = "N+llm+ajout-g-livre"
 RECOURS = {"N+llm+ajout-i": (0.5, 1), "N+llm+ajout-j": (0.5, 1.5)}  # corpus, ajout
-SANS_SINCERES = ("N+llm+ajout-d", *CIBLES, *POLIES, *RECOURS)
+# Français parlé, en plus des précédentes : nommer le problème, pas seulement le repérer.
+PARLEES = {"N+llm+ajout-k": (0.5, 1), "N+llm+ajout-l": (0.5, 1.5),  # corpus, ajout
+           "N+llm+ajout-m": (0.5, 1), "N+llm+ajout-n": (0.5, 1.5)}
+AVEC_ABSENTS = ("N+llm+ajout-m", "N+llm+ajout-n")  # les phrases ajoutées disent aussi « non »
+SANS_SINCERES = ("N+llm+ajout-d", *CIBLES, *POLIES, *RECOURS, *PARLEES)
+PERTE_NOMMER = (-0.04, -0.06)  # grands groupes, petits groupes
 PERTE_GRAND_TYPE, PASSAGES_GRAND = -0.02, 200  # 40 phrases, vues chacune dans 5 plis
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
                 ("N+llm+citations", "N+llm+confirmation"),
                 ("N+llm+courtes", "N+llm+citations"), ("N+llm+historique", "N+llm+citations"),
                 *((v, "N+llm+citations") for v in (*COMPLEMENTS, *AJOUTS, *LEGERES)),
-                *((v, EN_LIGNE) for v in RECOURS))
+                *((v, EN_LIGNE) for v in (*RECOURS, *PARLEES)))
 CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "rouge_precision", "rouge_rappel",
         "familles_f1_macro")
 
@@ -64,11 +69,11 @@ def pertes(mesures, variante, reference):
     return sortie
 
 
-def sans_perte(mesures, variante, reference="N+llm+citations"):
-    """Condition 3 durcie : 2 points au plus sur les groupes d'au moins 40 phrases, 5 sur les plus petits."""
+def sans_perte(mesures, variante, reference="N+llm+citations", permises=(PERTE_GRAND_TYPE, PERTE_PAR_TYPE)):
+    """Pertes permises sur les groupes d'au moins 40 phrases, puis sur les plus petits : 2 et 5 points par défaut."""
     def passages(g):
         return sum(m["reperage"].get(g, (0, 0))[1] for m in mesures[reference])
-    return all(x >= (PERTE_GRAND_TYPE if passages(g) >= PASSAGES_GRAND else PERTE_PAR_TYPE) - 1e-9
+    return all(x >= permises[passages(g) < PASSAGES_GRAND] - 1e-9
                for g, x in pertes(mesures, variante, reference).items())
 
 
@@ -93,6 +98,48 @@ def choisir_recours(mesures):
                 "pertes": {g: round(x, 3) for g, x in pertes(mesures, v, EN_LIGNE).items()},
                 "pertes_version_2": {g: round(x, 3) for g, x in pertes(mesures, v, "N+llm+citations").items()}}
             for v in RECOURS if v in mesures}
+
+
+def verdict_nommer(reference, variante):
+    """Une variante nomme-t-elle mieux, sans moins repérer ni plus accuser ? Décomptes : [colorées, nommées, total]
+    par type, et « affiches » : [critères affichés que l'annotateur a notés, critères affichés]."""
+    types = [t for t in reference if t not in ("anodine", "affiches", "accuse")]
+
+    def total(n, i):
+        return sum(n[t][i] for t in types)
+    return {"nommees": (total(variante, 1) - total(reference, 1)) / total(reference, 2) >= 0.20 - 1e-9,
+            "colorees": total(variante, 0) >= total(reference, 0) - 2,
+            "anodines": variante["anodine"][0] <= reference["anodine"][0] + 1}
+
+
+def verdict_justesse(reference, variante):
+    """La part des critères affichés que l'annotateur a aussi notés ne perd pas plus de 5 points."""
+    def part(n):
+        return n["affiches"][0] / max(1, n["affiches"][1])
+    return part(variante) >= part(reference) - 0.05 - 1e-9
+
+
+def verdict_accuse(reference, variante):
+    """Insulte et jugement sur la personne : la part affichée à tort ne fait pas plus que doubler."""
+    def part(n):
+        return n["accuse"][0] / max(1, n["accuse"][1])
+    return part(variante) <= 2 * part(reference) + 1e-9
+
+
+def verdict_ancien(reference, variante):
+    """Ancien jeu : au plus 4 phrases à problème colorées en moins, au plus 1 anodine en plus."""
+    def total(n):
+        return sum(n[t][0] for t in n if t != "anodine")
+    return total(variante) >= total(reference) - 4 and variante["anodine"][0] <= reference["anodine"][0] + 1
+
+
+def choisir_parlees(mesures):
+    """Conditions 1 et 2 de la règle « nommer le problème », face au modèle en ligne."""
+    return {v: {"objectif": ecart(mesures, v, EN_LIGNE, "objectif")[0] >= GARDE_FOU,
+                "fausses_alertes": ecart(mesures, v, EN_LIGNE, "fausses_alertes")[0] <= ALERTES_COURTES,
+                "types": sans_perte(mesures, v, EN_LIGNE, PERTE_NOMMER),
+                "pertes": {g: round(x, 3) for g, x in pertes(mesures, v, EN_LIGNE).items()}}
+            for v in PARLEES if v in mesures}
 
 
 def choisir_complement(mesures, reference="N+llm+citations", variantes=COMPLEMENTS):
@@ -151,4 +198,6 @@ def decider(mesures):
                              for v in groupe}
     if EN_LIGNE in mesures and any(v in mesures for v in RECOURS):
         decision["recours"] = choisir_recours(mesures)
+    if EN_LIGNE in mesures and any(v in mesures for v in PARLEES):
+        decision["parlees"] = choisir_parlees(mesures)
     return decision

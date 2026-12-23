@@ -65,13 +65,14 @@
 
   revenir(); exemple("couple");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Tu es un amour.");
+  taper("Tu es un ange.");
   vrai([G.familles.A, ...Object.keys(G.criteres).filter((c) => c[0] === "A").map((c) => G.criteres[c])].some((x) => texteFiche().includes(x.court)), "famille seule : son conseil");
   taper("Tu mens.");
   vrai(texteFiche().includes(G.general), "conseil général");
   // Un critère très probable, non confirmé : une piste, sans couleur. Le registre compte dans le score.
-  taper("Soit vous le faites taire, soit j'appelle la mairie.");
+  taper("Dégage.");
   egal([$$("#calque .a-verifier").length, $("#fiche").hidden], [0, true], "pas de piste sous le seuil");
+  taper("Soit vous le faites taire, soit j'appelle la mairie.");
   $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
   egal([signalees().length, $("#fiche").hidden, $$("#calque .a-verifier").length], [0, false, 1], "piste : fiche sans couleur");
   vrai($("#fiche .niveau").offsetHeight >= 24 && getComputedStyle($("#fiche .niveau"), "::after").content === "none", "piste : le badge garde sa forme");
@@ -81,10 +82,10 @@
   taper("Tu mens. Soit vous le faites taire, soit j'appelle la mairie.");
   egal($("#resume").textContent, "1 phrase à revoir sur 2, et une piste à vérifier.", "piste et phrase signalée");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Tu fais chier...");
+  taper("Ta gueule.");
   vrai(texteFiche().includes(G.familles.H.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
   vrai(!$("#fiche .citee"), "une seule phrase signalée : pas de rappel");
-  taper("Tu mens. Tu fais chier...");
+  taper("Tu mens. Ta gueule.");
   vrai($("#fiche .citee") && $("#fiche .citee").textContent.length > 5, "plusieurs phrases signalées : la phrase choisie est rappelée");
   taper("On se voit dimanche chez maman.");
   egal([signalees().length, $("#fiche").hidden], [0, true], "rien de signalé");
@@ -138,7 +139,7 @@
   egal([zone.value, $("#registre").value, vues()], ["Mon brouillon à moi.", "formel", ["message"]], "brouillon rendu");
   P.aller("comprendre");
   egal([vues(), $$("[data-onglet][aria-current]").map((a) => a.dataset.onglet)], [["comprendre"], ["comprendre"]], "comprendre");
-  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 78], [100, 4]], "grilles de points");
+  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 78], [100, 15]], "grilles de points");
   // Le mini-cours : ses nombres sont ceux du modèle.
   const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
   const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE;

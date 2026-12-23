@@ -15,6 +15,7 @@ from urllib.parse import urlencode
 
 from serveur.compteur import Compteur
 from serveur.fournisseurs import Simule, clients
+from serveur.phrases import Phrases
 from serveur.propositions import Propositions, charger_phrases
 from serveur.service import creer_serveur, lire_reglages, ouvrir_propositions
 
@@ -65,7 +66,8 @@ class Service(unittest.TestCase):
         self.compteur = Compteur(self.dossier / "b.sqlite", b"s", {"simule": 0}, quota)
         self.serveur = creer_serveur(0, self.compteur, fournisseurs, envoyer or self.recus.append, ORIGINE,
                                      "de@example.test", "a@example.test", hote="127.0.0.1",
-                                     propositions=Propositions(self.dossier / "propositions.sqlite"))
+                                     propositions=Propositions(self.dossier / "propositions.sqlite"),
+                                     phrases_proposees=Phrases(self.dossier / "propositions.sqlite"))
         threading.Thread(target=self.serveur.serve_forever, daemon=True).start()
 
     def arreter(self):
@@ -152,6 +154,40 @@ class Service(unittest.TestCase):
         self.assertEqual([p["remarque"][:3] for p in self.serveur.propositions.lister()], [TEMOIN[:3], "ééé"])
         self.assertNotIn(b"192.0.2.1", (self.dossier / "propositions.sqlite").read_bytes())
         self.assertNotIn(TEMOIN, journal.getvalue())
+
+    def test_phrases(self):
+        code = "c" * 32
+        def poster(chemin, corps, **plus):
+            return self.appel("POST", chemin, json.dumps(corps, ensure_ascii=False).encode(), **plus)  # comme un navigateur
+        def phrase(**plus):
+            return {"cle": "a" * 32, "suivi": code, "texte": TEMOIN, "registre": "proche", "situation": "", "ressenti": "blesse",
+                    "pseudonyme": "", "site": "", **plus}
+        with contextlib.redirect_stderr(io.StringIO()) as journal:
+            self.assertEqual(poster("/api/phrase", phrase()), (200, {"numero": 1, "statut": "a_relire"}))
+            self.assertEqual(poster("/api/phrase", phrase()), (200, {"numero": 1, "statut": "a_relire"}))
+            self.assertEqual(poster("/api/phrase", phrase(cle="b" * 32, texte="je vais te tuer " + TEMOIN))[1]["statut"], "quarantaine")
+            self.assertEqual(poster("/api/phrase", phrase(texte="")), (400, {"raison": "phrase"}))
+            self.assertEqual(poster("/api/phrase", phrase(), origine="https://ailleurs.test")[0], 403)
+            self.assertEqual(poster("/api/phrase", phrase(cle="d" * 32, texte="😀" * 1500))[0], 200)
+            suivies = poster("/api/suivi", {"suivi": code})[1]["phrases"]
+            self.assertEqual([(p["numero"], p["statut"]) for p in suivies], [(3, "a_relire"), (2, "quarantaine"), (1, "a_relire")])
+            self.assertEqual(poster("/api/suivi", {"suivi": "d" * 32}), (200, {"phrases": []}))
+            self.assertEqual(poster("/api/suivi", {"suivi": "x"})[0], 400)
+            self.assertEqual(self.appel("GET", "/api/phrases"), (200, {"phrases": []}))
+            self.assertEqual(poster("/api/suivi/effacer", {"suivi": "d" * 32, "numero": 1}), (404, {"raison": "inconnue"}))
+            self.assertEqual(poster("/api/suivi/effacer", {"suivi": code, "numero": 1}), (200, {"numero": 1}))
+            for _ in range(120):  # des envois illisibles n'épuisent pas la limite commune
+                self.assertEqual(poster("/api/phrase", {})[0], 400)
+            self.serveur.limite_jour.max_adresse = 1
+            self.assertEqual(poster("/api/phrase", phrase(cle="e" * 32)), (429, {"raison": "jour"}))
+            self.assertEqual(poster("/api/phrase", phrase(cle="e" * 32), ip="192.0.2.9")[0], 200)
+            with mock.patch("serveur.phrases.PAR_JOUR", 1):
+                self.assertEqual(poster("/api/phrase", phrase(cle="f" * 32), ip="192.0.2.8"), (503, {"raison": "pleine"}))
+            self.serveur.phrases_proposees.chemin = self.dossier
+            self.assertEqual(poster("/api/suivi", {"suivi": code}), (503, {"raison": "panne"}))
+            self.assertEqual(self.appel("GET", "/api/phrases")[0], 503)
+        self.assertNotIn(TEMOIN, journal.getvalue())
+        self.assertNotIn(code, journal.getvalue())
 
     def test_proposition_en_panne(self):
         self.serveur.propositions.chemin = self.dossier  # un dossier n'est pas une base
@@ -246,7 +282,7 @@ class Service(unittest.TestCase):
         code, page = self.contact(sujet="Essai")
         self.assertEqual(code, 200)
         self.assertIn("Votre message a été transmis", page)
-        self.assertEqual(self.recus[0]["Subject"], "MotMiroir · Essai")
+        self.assertEqual(self.recus[0]["Subject"], "Le pèse-mots · Essai")
         self.assertEqual(self.contact(site="x")[0], 400)
         self.assertEqual(self.contact(message="")[0], 400)
         self.assertEqual(self.contact()[0], 429)
