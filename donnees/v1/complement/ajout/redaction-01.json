@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu comptes faire la vaisselle un jour ou tu attends que les assiettes se lavent toutes seules ?"
+ },
+ {
+  "id": 2,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi c'est toujours moi qui dois penser à tout dans cette maison"
+ },
+ {
+  "id": 3,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es sérieux, tu as encore oublié de sortir les poubelles ?"
+ },
+ {
+  "id": 4,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as vraiment cru que j'allais ranger derrière toi comme d'hab ?"
+ },
+ {
+  "id": 5,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Qu'est-ce que tu as fait de ta journée pour que le linge soit encore sur le canapé ce soir ?"
+ },
+ {
+  "id": 6,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Combien de fois il faudra que je te le répète ?"
+ },
+ {
+  "id": 7,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu trouves ça normal de me laisser gérer le déménagement toute seule pendant que tu passes ton temps chez ton frère ?"
+ },
+ {
+  "id": 8,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "franchement, qui d'autre que moi pense à racheter du papier toilette"
+ },
+ {
+  "id": 9,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu m'écoutes quand je parle ou je parle pour les murs ?"
+ },
+ {
+  "id": 10,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah donc maintenant c'est de ma faute si on n'a pas pu partir en vacances ?"
+ },
+ {
+  "id": 11,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Et ton fameux projet de voyage, tu vas vraiment le planifier un jour ou on en reste aux belles promesses comme d'habitude ?"
+ },
+ {
+  "id": 12,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi tu réponds jamais quand je t'écris"
+ },
+ {
+  "id": 13,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu pensais que je ne verrais pas la facture de ce restaurant avec tes collègues ?"
+ },
+ {
+  "id": 14,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "est-ce que tu as seulement remarqué que j'ai tout repeint tout seul ce week-end"
+ },
+ {
+  "id": 15,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Qui t'a demandé de réorganiser la cuisine sans m'en parler ?"
+ },
+ {
+  "id": 16,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux qu'on se sépare, c'est ça ? Dis-le clairement au lieu de faire la tête depuis une semaine entière."
+ },
+ {
+  "id": 17,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as vu l'état de la salle de bain ? Tu vis dans la même maison que moi, non ?"
+ },
+ {
+  "id": 18,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi tu fais toujours cette tête dès que je parle de mes parents ?"
+ },
+ {
+  "id": 19,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu crois vraiment que ton avis compte plus que le mien pour l'appartement qu'on va acheter ensemble"
+ },
+ {
+  "id": 20,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'était si compliqué de m'envoyer un petit message pour dire que tu rentrais tard ?"
+ },
+ {
+  "id": 21,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Combien de temps tu comptes encore m'ignorer comme ça ?"
+ },
+ {
+  "id": 22,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as pensé à quelqu'un d'autre que toi en réservant ce week-end ?"
+ },
+ {
+  "id": 23,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as bien profité de ta soirée pendant que je finissais seule tous les cartons ?"
+ },
+ {
+  "id": 24,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "mais enfin, quand est-ce que tu vas grandir"
+ },
+ {
+  "id": 25,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu avais promis de m'aider à monter l'étagère, tu te souviens ou ta mémoire est sélective ?"
+ },
+ {
+  "id": 26,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi est-ce que tout doit toujours tourner autour de tes envies ?"
+ },
+ {
+  "id": 27,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Et c'est moi qui exagère, bien sûr ?"
+ },
+ {
+  "id": 28,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Peux-tu m'expliquer pourquoi ma proposition de répartition des tâches n'a pas été discutée avant que tu la refuses ?"
+ },
+ {
+  "id": 29,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "avez-vous réellement lu le plan que je vous ai envoyé pour le partage des dépenses, ou l'avez-vous simplement ignoré"
+ },
+ {
+  "id": 30,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comment se fait-il que tu aies signé le devis sans me consulter, alors que nous avions convenu de décider ensemble ?"
+ },
+ {
+  "id": 31,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu as pris connaissance du planning de la semaine, ou dois-je à nouveau tout te résumer ?"
+ },
+ {
+  "id": 32,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce que tu envisages de respecter un jour les délais que nous avons fixés pour les travaux ?"
+ },
+ {
+  "id": 33,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avec ton emploi du temps, est-il réaliste de croire que tu t'occuperas de ce dossier ?"
+ },
+ {
+  "id": 34,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je note que le loyer est encore en retard : faut-il comprendre que ce n'est pas ta priorité"
+ },
+ {
+  "id": 35,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui d'autre que toi aurait pu oublier le rendez-vous chez le notaire ?"
+ },
+ {
+  "id": 36,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quelle part de la décision m'as-tu réellement laissée, au final ?"
+ },
+ {
+  "id": 37,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourrais-tu m'indiquer à quel moment tu comptais m'informer de ce changement de projet ?"
+ },
+ {
+  "id": 38,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu as vraiment l'intention de présenter ce budget comme équilibré alors que tu as caché tes achats ?"
+ },
+ {
+  "id": 39,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "as-tu une explication à ce nouveau retard, ou est-ce encore un détail sans importance pour toi"
+ },
+ {
+  "id": 40,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce vraiment si difficile de communiquer tes déplacements avant qu'ils soient confirmés ?"
+ },
+ {
+  "id": 41,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Sur quelle base as-tu décidé que mon avis n'était pas nécessaire pour le choix du logement ?"
+ },
+ {
+  "id": 42,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je me demande si tu as seulement ouvert le dossier de la séparation que je t'ai transmis."
+ },
+ {
+  "id": 43,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tes engagements de la semaine dernière, tu les as simplement oubliés ou tu les juges négociables ?"
+ },
+ {
+  "id": 44,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "peux tu me dire pourquoi je dois tout valider deux fois avec toi"
+ },
+ {
+  "id": 45,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "dois-je comprendre que le partage équitable des charges ne s'applique qu'à moi"
+ },
+ {
+  "id": 46,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'expliquer pourquoi vous n'avez pas jugé utile de m'associer à cette décision ?"
+ },
+ {
+  "id": 47,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous imaginez sincèrement que cette répartition des frais puisse être jugée équitable ?"
+ },
+ {
+  "id": 48,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Est-il raisonnable, selon vous, de me demander une telle chose après tout ce que j'ai assumé seule depuis des années ?"
+ },
+ {
+  "id": 49,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Auriez-vous l'obligeance de m'indiquer pourquoi vous persistez à ignorer ma demande ?"
+ },
+ {
+  "id": 50,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "comptez-vous un jour assumer vos responsabilités dans cette maison"
+ },
+ {
+  "id": 51,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Me permettrez-vous de vous rappeler que cette dépense devait être discutée à deux ?"
+ },
+ {
+  "id": 52,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Faut-il que j'aille jusqu'à le formaliser par écrit pour que vous en teniez compte ?"
+ },
+ {
+  "id": 53,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pensiez-vous réellement que je ne remarquerais pas votre absence à la réunion de famille ?"
+ },
+ {
+  "id": 54,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Seriez-vous disposé à reconnaître, ne serait-ce qu'une fois, que cet échec est en partie le vôtre ?"
+ },
+ {
+  "id": 55,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "est-ce là votre manière de respecter l'accord que nous avons conclu devant le médiateur"
+ },
+ {
+  "id": 56,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Souhaitez-vous que je répète une quatrième fois ce que vous avez déjà parfaitement entendu ?"
+ },
+ {
+  "id": 57,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Quelle importance accordez-vous, au juste, à la parole que vous m'avez donnée ?"
+ },
+ {
+  "id": 58,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Oserais-je vous demander à quoi ont servi nos années de vie commune, si c'est pour en arriver là ?"
+ },
+ {
+  "id": 59,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'avez donc rien retenu de nos discussions sur le partage des tâches ?"
+ },
+ {
+  "id": 60,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "ai-je été suffisamment claire pour que vous cessiez enfin de faire comme si de rien n'était"
+ },
+ {
+  "id": 61,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu veux qu'on se retrouve à 19 h devant le cinéma ou plutôt à la maison"
+ },
+ {
+  "id": 62,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "pourquoi tu ne viens pas voir l'appartement avec moi samedi, tu as un empêchement"
+ },
+ {
+  "id": 63,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu as encore des cartons à vider dans le garage ou je peux le ranger"
+ },
+ {
+  "id": 64,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on mange chez tes parents dimanche ou on reste tous les deux ?"
+ },
+ {
+  "id": 65,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu es sérieux pour le chat, tu veux vraiment qu'on en adopte un"
+ },
+ {
+  "id": 66,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu peux passer prendre le pain en rentrant ?"
+ },
+ {
+  "id": 67,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Il reste du café ?"
+ },
+ {
+  "id": 68,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu préfères qu'on fasse les courses ensemble ou que je m'en occupe cette semaine ?"
+ },
+ {
+  "id": 69,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on a toujours le même mot de passe pour la box internet ou tu l'as changé"
+ },
+ {
+  "id": 70,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Peux-tu me confirmer le montant du virement pour le loyer de janvier ?"
+ },
+ {
+  "id": 71,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "À quelle heure doit-on rendre les clés de l'ancien appartement ?"
+ },
+ {
+  "id": 72,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Souhaites-tu que je réserve le déménageur pour le 14 ou pour le 21 ?"
+ },
+ {
+  "id": 73,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourquoi avons-nous choisi de répartir le budget en trois enveloppes, déjà ? Je voudrais retrouver la logique pour l'expliquer à la banquière."
+ },
+ {
+  "id": 74,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "est-ce que tu as déjà prévenu le propriétaire de notre départ"
+ },
+ {
+  "id": 75,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "As-tu jamais reçu l'attestation d'assurance que nous avons demandée ?"
+ },
+ {
+  "id": 76,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous me dire si le rendez-vous avec le notaire est toujours fixé à dix heures ?"
+ },
+ {
+  "id": 77,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Serait-il possible de convenir d'une date pour récupérer mes affaires ?"
+ },
+ {
+  "id": 78,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Voulez-vous que je vous envoie le détail des frais avant la fin de la semaine ?"
+ },
+ {
+  "id": 79,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "auriez-vous encore besoin de la clé du garage ce week-end"
+ },
+ {
+  "id": 80,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Est-il convenable que nous nous voyions mardi plutôt que lundi pour signer ?"
+ },
+ {
+  "id": 81,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai bien noté que tu étais fatigué en rentrant, mais honnêtement tu es toujours fatigué quand il s'agit de faire le ménage, et jamais quand il s'agit de sortir avec tes amis."
+ },
+ {
+  "id": 82,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je veux bien qu'on partage les courses comme prévu, mais si tu continues à oublier la moitié de la liste, je ne ferai plus rien pour toi et tu te débrouilleras tout seul."
+ },
+ {
+  "id": 83,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On a passé une super soirée chez Camille, merci pour ça, mais tu m'as encore humiliée devant tout le monde avec ta blague sur mon gâteau raté, et tu l'as fait exprès, avoue-le."
+ },
+ {
+  "id": 84,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu ne m'aides pas à ranger l'appartement avant l'arrivée de mes parents samedi, tu pourras dormir sur le canapé toute la semaine, et ce n'est pas une blague."
+ },
+ {
+  "id": 85,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je t'ai attendu une heure devant le restaurant sans nouvelles, comme d'habitude, parce que pour toi mon temps ne vaut visiblement rien du tout et ça ne changera jamais"
+ },
+ {
+  "id": 86,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu dis que tu veux une maison à nous deux, mais tu n'as pas fait une seule visite, donc arrête de dire « on » quand c'est moi qui fais tout."
+ },
+ {
+  "id": 87,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Hier j'ai préparé le dîner, lavé le sol et plié tout le linge, et toi tu es resté sur ton téléphone ; avoue que tu ne vaux pas mieux qu'un colocataire paresseux."
+ },
+ {
+  "id": 88,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'en ai marre que ta mère commente notre appartement à chaque visite, et si tu ne lui dis rien cette fois, c'est que tu préfères qu'elle m'humilie plutôt que de la contrarier."
+ },
+ {
+  "id": 89,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai passé mon dimanche a nettoyer ta part de la cuisine encore une fois alors si tu veux que ça continue dis le moi, sinon tu te bouges parce que j'en peux plus"
+ },
+ {
+  "id": 90,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On avait dit qu'on partirait à Lisbonne en mai, j'ai déjà posé mes congés, alors si tu changes d'avis pour la énième fois, ne compte plus jamais sur moi pour organiser quoi que ce soit."
+ },
+ {
+  "id": 91,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je comprends que tu aies eu une longue semaine, mais ça ne te donne pas le droit de me parler comme à une employée, et franchement tu parles comme ça à tout le monde"
+ },
+ {
+  "id": 92,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Depuis qu'on vit ensemble tu n'as pas été capable de ranger une seule fois tes chaussettes, alors ne viens pas me dire que tu fais des efforts, ça fait rire."
+ },
+ {
+  "id": 93,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je te laisse dix minutes pour décider si on s'installe à Lyon ou pas, après ça je pars toute seule et tu pourras expliquer à tout le monde pourquoi on a rompu."
+ },
+ {
+  "id": 94,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Notre budget voyage est serré, d'accord, mais te voir dépenser deux cents euros en jeux pendant que je compte chaque ticket de caisse, c'est vraiment égoïste de ta part."
+ },
+ {
+  "id": 95,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quand on a emménagé tu m'avais promis qu'on ferait le ménage à deux, et six mois plus tard je n'ai toujours vu personne d'autre que moi avec une éponge, bravo pour ta parole."
+ },
+ {
+  "id": 96,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "on se sépare, très bien, mais ne compte pas sur moi pour te rendre le canapé, puisque c'est moi qui l'ai payé et que tu n'as jamais rien apporté à cette maison"
+ },
+ {
+  "id": 97,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ce n'est pas que je ne veuille pas aller chez tes parents, c'est que chaque fois tu me laisses seul avec ton père pendant que tu disparais, et tu sais très bien que c'est lâche."
+ },
+ {
+  "id": 98,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu continues à décider de nos vacances sans mon avis, je te préviens que cette année tu partiras sans moi, et je ne reviendrai pas te chercher."
+ },
+ {
+  "id": 99,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tout le monde dit que tu es adorable, mais personne ne vit avec toi, et ceux qui vivent avec toi savent que tu es incapable de penser à quelqu'un d'autre qu'à toi-même."
+ },
+ {
+  "id": 100,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je t'ai demandé trois fois de passer la serpillière et tu fais toujours semblant de ne pas entendre, c est mal poli et ça montre que tu te fiche de moi."
+ },
+ {
+  "id": 101,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis fatiguée de porter seule la charge mentale de la maison, et si tu n'en prends pas ta part d'ici la fin du mois, tu ne pourras t'en prendre qu'à toi quand je serai partie."
+ },
+ {
+  "id": 102,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ton projet d'ouvrir un café ensemble me plaît, vraiment, mais tu n'as jamais fait un seul calcul sérieux, et franchement tu rêves toujours à haute voix au lieu de travailler"
+ },
+ {
+  "id": 103,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je me suis occupé du déménagement, des cartons, du camion et de la caution pendant que tu faisais ta sieste, donc la prochaine fois que tu dis que tu as tout fait, souviens-toi que c'est faux."
+ },
+ {
+  "id": 104,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma sœur m'a dit que tu avais rendu le salon invivable pendant mon absence, et c'est typique de toi : dès que je pars, tout s'écroule et c'est toujours à moi de réparer."
+ },
+ {
+  "id": 105,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je te rappelle que nous avions convenu de partager les frais du déménagement à parts égales, et que tu n'as toujours pas réglé ta moitié, ce qui me laisse penser que tu comptes sur moi pour tout assumer."
+ },
+ {
+  "id": 106,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "J'ai établi un tableau de répartition des tâches ménagères pour que chacun s'y retrouve, mais vu que tu ne le consultes jamais, il est clair que mon travail ne mérite pas ton attention."
+ },
+ {
+  "id": 107,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "après relecture de notre budget commun, je constate que tes dépenses personnelles dépassent largement les miennes ; si cela continue, je demanderai une séparation des comptes, avec ou sans ton accord"
+ },
+ {
+  "id": 108,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir finalement répondu à mon message, même si trois jours de silence te qualifient parfaitement pour le titre de partenaire le moins fiable que j'aie connu."
+ },
+ {
+  "id": 109,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je comprends que ton poste soit exigeant, mais cela ne justifie pas que tu me laisses gérer seule les démarches administratives du logement, et je ne continuerai pas à le faire bien longtemps."
+ },
+ {
+  "id": 110,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour la dernière réunion avec l'agent immobilier, tu es arrivé en retard sans prévenir, ce qui nous a fait perdre la visite, et ce genre d'inconséquence est typique de toute ta façon de fonctionner."
+ },
+ {
+  "id": 111,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Si tu ne confirmes pas ta participation à l'achat avant vendredi, je considérerai que tu te désengages et j'entamerai seule les démarches ; ne viens pas ensuite me reprocher ta propre inaction."
+ },
+ {
+  "id": 112,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je souhaite organiser les vacances de façon plus équilibrée, mais il faut reconnaître que tu as toujours choisi les destinations qui t'arrangent, sans la moindre considération pour mes envies ou mes contraintes"
+ },
+ {
+  "id": 113,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Concernant la garde du chat après notre séparation, je te prie de ne pas tenter de m'imposer ta décision comme tu le fais pour tout, sinon je saisirai un médiateur et tu verras ce que ça coûte."
+ },
+ {
+  "id": 114,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les factures d'électricité sont à ton nom, et tu as laissé passer deux relances ; tu es tout simplement incapable de gérer le quotidien d'un foyer et c'est moi qui en subis les conséquences."
+ },
+ {
+  "id": 115,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons discuté de la répartition des courses, et je trouve que tu fais le minimum chaque fois, ce qui montre que ce projet de vie commune ne compte pas vraiment pour toi."
+ },
+ {
+  "id": 116,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Il est regrettable que tu aies pris la décision de changer d'appartement sans me consulter, et j'ajoute que ce comportement unilatéral risque de te coûter notre relation si tu continues."
+ },
+ {
+  "id": 117,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "je t'ai transmis le calendrier des travaux il y a quinze jours, et tu n'as pas répondu ; ton manque d'intérêt est flagrant, et il sera pris en compte dans ma décision pour la suite"
+ },
+ {
+  "id": 118,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Notre contrat de location arrive à échéance, et tant que tu n'auras pas pris position, je me verrai contrainte de chercher un logement seule, ce que tu regretteras sûrement un jour."
+ },
+ {
+  "id": 119,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je t'invite à relire notre accord sur le partage des tâches : tu n'as respecté aucun des points, alors ne me fais pas la leçon sur l'effort et la bonne volonté."
+ },
+ {
+  "id": 120,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Après vérification des relevés, je constate que tu as utilisé notre compte joint pour des achats personnels non discutés, ce qui est un abus de confiance dont tu devrais avoir honte."
+ },
+ {
+  "id": 121,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous informe que, faute de réponse de votre part avant la fin du mois, je me verrai dans l'obligation de quitter le domicile commun, et vous porterez seul la responsabilité de cette situation."
+ },
+ {
+  "id": 122,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "vous avez, une fois de plus, pris une décision qui engage notre foyer sans m'en informer, ce qui prouve que votre respect pour moi est inexistant et que cela ne saurait durer davantage"
+ },
+ {
+  "id": 123,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je tiens à vous faire savoir que votre manière de gérer nos finances est irresponsable, et que si cela devait se reproduire, j'en informerais vos parents ainsi que votre employeur."
+ },
+ {
+  "id": 124,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Permettez-moi de vous rappeler que la vie commune suppose un minimum de considération, qualité dont vous avez toujours été dépourvu, comme le reconnaissent d'ailleurs la plupart de vos proches."
+ },
+ {
+  "id": 125,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous avions fixé ensemble les modalités du partage de la maison, mais vous les avez ignorées, ce qui confirme que votre parole ne vaut rien et que je ne vous ferai plus confiance."
+ },
+ {
+  "id": 126,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je souhaiterais que vous cessiez de me traiter comme si j'étais votre domestique, faute de quoi je vous demanderai de quitter les lieux, et je ne reviendrai pas sur ma décision."
+ },
+ {
+  "id": 127,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "il me semble que vous n'avez pas apprécié mon investissement dans ce projet, car vous n'avez eu, en deux ans, que des remarques désobligeantes, et vous m'avez fait sentir coupable de tout"
+ },
+ {
+  "id": 128,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Conformément à ce dont nous sommes convenus, vous deviez récupérer vos affaires avant dimanche ; si ce n'est pas fait, je les jetterai sans prévenir, et vous n'aurez que vous-même à blâmer."
+ },
+ {
+  "id": 129,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre attitude lors du dîner d'hier était d'une grossièreté rare, et j'espère que vous mesurez la honte que vous avez fait peser sur moi devant mes collègues."
+ },
+ {
+  "id": 130,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me permets de vous signaler que votre désintérêt manifeste pour nos projets communs me paraît révélateur d'un manque d'engagement que je ne tolérerai pas plus longtemps."
+ },
+ {
+  "id": 131,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Sachez que, si vous persistez à ne pas participer aux tâches ménagères, je serai contrainte d'en informer votre famille, afin qu'elle sache quel homme vous êtes devenu."
+ },
+ {
+  "id": 132,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "après dix ans de vie commune, vous trouvez normal de me laisser seule gérer la fin de notre histoire, ce qui en dit long sur votre manque de cœur et de courage"
+ },
+ {
+  "id": 133,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "J'aimerais que vous compreniez que, par votre faute, j'ai renoncé à mes projets de voyage, et que vous me devez des excuses que vous ne ferez jamais, puisque vous n'en êtes pas capable."
+ },
+ {
+  "id": 134,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ce soir je suis un peu à bout après la journée, alors est-ce qu'on pourrait commander des pizzas et remettre le ménage à demain matin, quand j'aurai les idées plus claires ?"
+ },
+ {
+  "id": 135,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'aimerais qu'on réfléchisse ensemble à la répartition des tâches, parce que je me sens parfois débordé par la cuisine et le linge, et je pense qu'on peut trouver un équilibre."
+ },
+ {
+  "id": 136,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Hier on a visité un petit appartement près du canal, avec un balcon et deux chambres, et j'ai tout de suite pensé qu'il nous plairait, on pourrait y retourner samedi."
+ },
+ {
+  "id": 137,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je suis triste que ce soit fini mais je comprends ta décision, on a fait de belles choses ensemble et je préfère qu'on reste en bons termes pour la suite"
+ },
+ {
+  "id": 138,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je ne me sens pas à l'aise de partir en vacances avec toute ta famille cet été, mais je serais ravie de passer quelques jours rien que tous les deux avant"
+ },
+ {
+  "id": 139,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu peux garder le canapé, je n'y tiens pas vraiment ; par contre j'aimerais récupérer la bibliothèque et les cadres, et on peut s'arranger pour le camion un week-end."
+ },
+ {
+  "id": 140,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai pris rendez-vous avec le plombier jeudi à neuf heures, donc si tu es à la maison pour lui ouvrir ce serait super, sinon je poserai une demi-journée, pas de souci."
+ },
+ {
+  "id": 141,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Quand tu rentres tard sans prévenir, je m'inquiète et je finis par me sentir seule, alors j'aimerais qu'on trouve un moyen simple de s'envoyer un petit message."
+ },
+ {
+  "id": 142,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pour notre projet de potager, j'ai commandé les graines et deux bacs en bois, et je me disais qu'on pourrait les installer ensemble dimanche si le temps reste correct."
+ },
+ {
+  "id": 143,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai besoin de passer un peu de temps seul ce week-end, ce n'est pas contre toi, c'est juste que je me ressource mieux quand je lis tranquillement chez ma sœur"
+ },
+ {
+  "id": 144,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On a mis trois ans à trouver notre rythme dans cette maison, et je crois qu'on a encore des choses à ajuster, mais je suis content de la direction qu'on prend."
+ },
+ {
+  "id": 145,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je préférerais qu'on évite de parler d'argent pendant le repas, j'ai du mal à rester calme, mais je suis tout à fait d'accord pour qu'on en discute demain après le café."
+ },
+ {
+  "id": 146,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je propose que nous établissions un budget commun pour les six prochains mois, avec une part pour les charges fixes, une pour l'épargne et une pour les loisirs de chacun, qu'en penses-tu ?"
+ },
+ {
+  "id": 147,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai mis à jour le calendrier partagé avec nos rendez-vous de la semaine, merci de vérifier les créneaux qui te concernent et de me dire s'il y a un conflit à régler."
+ },
+ {
+  "id": 148,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "pour le déménagement, j'ai contacté trois entreprises et reçu deux devis ; je te les transmets ce soir afin que nous puissions choisir ensemble avant la fin de la semaine prochaine"
+ },
+ {
+  "id": 149,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je ne suis pas d'accord sur le choix de la banlieue, car le trajet allongerait ma journée de deux heures, mais je suis prête à regarder d'autres options plus proches du centre."
+ },
+ {
+  "id": 150,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Après réflexion, je préfère que nous passions par un médiateur pour la séparation, afin que chacun puisse exprimer ses besoins calmement, et je pense que cela nous aidera à rester respectueux."
+ },
+ {
+  "id": 151,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Voici le récapitulatif des dépenses du mois : loyer, courses, assurance, électricité ; il reste environ trois cents euros que je propose de mettre de côté pour le voyage."
+ },
+ {
+  "id": 152,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai bien reçu ton message au sujet de la garde du chat, et je comprends ton attachement ; je suggère que nous alternions une semaine sur deux, au moins pour commencer."
+ },
+ {
+  "id": 153,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "je ressens bcp de stress en ce moment avec le travail et les travaux, donc j'aimerais qu'on se réserve une heure par semaine pour faire le point calmement ensemble"
+ },
+ {
+  "id": 154,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous serais reconnaissante de bien vouloir me communiquer vos disponibilités pour la semaine prochaine, afin que nous puissions fixer ensemble la date de la remise des clés et de l'état des lieux."
+ },
+ {
+  "id": 155,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous avons convenu que vous récupéreriez vos affaires samedi matin ; je serai présent pour vous ouvrir et je vous remettrai, comme prévu, la clé du garage ainsi que le courrier arrivé à votre nom."
+ },
+ {
+  "id": 156,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je regrette que nos chemins se séparent, mais je tiens à vous remercier pour les années passées ensemble, et je souhaite que nous puissions régler les questions pratiques dans un esprit apaisé."
+ },
+ {
+  "id": 157,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous écris afin de vous informer que j'ai choisi de rester dans l'appartement jusqu'à la fin du bail, et je vous propose de fixer ensemble la part de loyer qui vous reviendra."
+ },
+ {
+  "id": 158,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "pardonnez-moi, mais je ne peux accepter que la répartition des meubles soit décidée sans mon concours ; j'aimerais que nous reprenions la liste ensemble pièce par pièce, dès que vous serez disponible"
+ },
+ {
+  "id": 159,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Il me semble préférable de reporter notre décision concernant l'achat de la maison, car je ne me sens pas encore prête, mais je reste ouverte à la discussion dès la rentrée."
+ },
+ {
+  "id": 160,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Vous trouverez ci-joint le projet de convention fixant la répartition de nos biens ; n'hésitez pas à me signaler tout point qui ne vous conviendrait pas, afin que nous l'ajustions ensemble."
+ },
+ {
+  "id": 161,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Wow, quel talent, tu as réussi à ranger la cuisine en la rendant encore plus en désordre qu'avant."
+ },
+ {
+  "id": 162,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci mille fois d'avoir pensé à mon anniversaire, trois jours après et avec une carte de la station-service."
+ },
+ {
+  "id": 163,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Oh super, tu fais la vaisselle ? Il va neiger en juillet."
+ },
+ {
+  "id": 164,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "évidemment que tu n'as pas le temps de m'aider, la sieste du dimanche est un engagement tellement important"
+ },
+ {
+  "id": 165,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "bravo champion, encore une soirée où on ne s'est pas dit un mot, c est vraiment l'amour fou"
+ },
+ {
+  "id": 166,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es incroyable, toujours le premier à trouver une excuse quand il y a des cartons à porter."
+ },
+ {
+  "id": 167,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est adorable de ta part de me laisser tout organiser, comme ça tu pourras râler sur le résultat."
+ },
+ {
+  "id": 168,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci pour ce week-end romantique, j'ai rarement autant apprécié de te regarder jouer sur ta console."
+ },
+ {
+  "id": 169,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah oui, bien sûr, c'est toujours moi qui n'ai rien compris, tu es tellement parfait."
+ },
+ {
+  "id": 170,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quelle délicatesse de m'annoncer ton départ par message, j'apprécie vraiment l'effort"
+ },
+ {
+  "id": 171,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "félicitations pour ta ponctualité légendaire, on t'attend depuis une heure mais bon c'est notre tradition"
+ },
+ {
+  "id": 172,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Heureusement que tu es là pour m'expliquer comment charger un lave-vaisselle, je vivais dans l'ignorance."
+ },
+ {
+  "id": 173,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour votre investissement exemplaire dans la gestion de la maison ; on voit bien que vous avez déployé toute votre énergie, quelque part entre le canapé et le frigo."
+ },
+ {
+  "id": 174,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Félicitations pour ce nouveau budget : vous avez réussi à dépenser davantage tout en économisant moins, une belle prouesse de gestion."
+ },
+ {
+  "id": 175,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "J'apprécie énormément que tu répondes à mes messages dans un délai aussi raisonnable : une semaine, c'est presque de la réactivité."
+ },
+ {
+  "id": 176,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "quelle vision stratégique, annuler le voyage la veille du départ, personne n'aurait osé"
+ },
+ {
+  "id": 177,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Excellent travail sur le planning du ménage : pour une fois, ma part était identique à la tienne, à savoir tout."
+ },
+ {
+  "id": 178,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je suis impressionnée par ta capacité à t'impliquer dans ce projet à deux, surtout quand il s'agit de signer en bas de la page."
+ },
+ {
+  "id": 179,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir pris la peine de me consulter avant de décider de tout, c'est un geste que je n'oublierai pas."
+ },
+ {
+  "id": 180,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bravo pour cette communication irréprochable, deux mots par jour, c'est un record pour notre couple."
+ },
+ {
+  "id": 181,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "je vous remercie de votre grande délicatesse : annoncer la rupture devant mes parents, voilà qui témoigne d'un sens remarquable de l'opportunité"
+ },
+ {
+  "id": 182,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Permettez-moi de saluer votre constance : vous avez, une fois encore, oublié notre rendez-vous, et rien ne vous distingue autant que cette fidélité à vos habitudes."
+ },
+ {
+  "id": 183,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre générosité me touche profondément ; offrir une plante en plastique pour nos dix ans de vie commune est une idée d'une rare originalité."
+ },
+ {
+  "id": 184,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous êtes décidément d'une aide précieuse dans cette maison, puisque votre simple présence suffit à tout compliquer."
+ },
+ {
+  "id": 185,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Quel bonheur de constater que vous accordez autant d'importance à mes opinions, que vous écoutez avec un enthousiasme à peine dissimulé."
+ },
+ {
+  "id": 186,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "merci infiniment pour cette soirée inoubliable, passée à contempler votre dos depuis le canapé pendant que vous répondiez à vos courriels"
+ },
+ {
+  "id": 187,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous félicite pour cette décision unilatérale : il fallait un certain courage pour vendre la voiture sans me le dire."
+ },
+ {
+  "id": 188,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Bravo mon cœur, tu as réussi ton permis du premier coup, je suis tellement fière de toi !"
+ },
+ {
+  "id": 189,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir pris le temps de tout ranger pendant que je travaillais, ça m'a vraiment fait du bien en rentrant."
+ },
+ {
+  "id": 190,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu es toujours là quand j'en ai besoin, et je ne te le dis pas assez : merci pour tout"
+ },
+ {
+  "id": 191,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "félicitations pour ta promotion, tu l'as vraiment méritée après tout ce travail !"
+ },
+ {
+  "id": 192,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir préparé ce dîner, c'était délicieux et la surprise m'a beaucoup touché."
+ },
+ {
+  "id": 193,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu es la personne la plus attentionnée que je connaisse, merci d'avoir été là cette semaine."
+ },
+ {
+  "id": 194,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bravo pour la présentation de notre projet de rénovation, ton dossier était impeccable et la banque a été convaincue."
+ },
+ {
+  "id": 195,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir géré seul la paperasse du déménagement ; ça m'a enlevé un énorme poids, et je te suis très reconnaissante."
+ },
+ {
+  "id": 196,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "félicitations pour le travail accompli sur le jardin, il est magnifique et j'apprécie vraiment ton investissement"
+ },
+ {
+  "id": 197,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je te remercie d'avoir toujours été honnête avec moi pendant cette période difficile, cela compte beaucoup."
+ },
+ {
+  "id": 198,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie sincèrement d'avoir pris en charge les démarches de la vente, votre aide m'a été précieuse."
+ },
+ {
+  "id": 199,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Toutes mes félicitations pour votre emménagement ; je vous souhaite beaucoup de bonheur dans votre nouvelle maison."
+ },
+ {
+  "id": 200,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je tenais à vous remercier d'avoir toujours été respectueux durant notre séparation, c'est très apprécié."
+ }
+]

@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu comptes ramasser un jour les crottes de ton chien devant mon portail ?"
+ },
+ {
+  "id": 2,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi faut-il toujours que ta musique soit à fond le dimanche matin ?"
+ },
+ {
+  "id": 3,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as vraiment cru que personne n'entendrait ta perceuse à 7h du mat"
+ },
+ {
+  "id": 4,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "sérieux tu te gares encore devant mon garage"
+ },
+ {
+  "id": 5,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu te rends compte que ta haie mange la moitié de mon jardin ?"
+ },
+ {
+  "id": 6,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est quoi ton problème avec le local à vélos, tu peux pas fermer la porte ?"
+ },
+ {
+  "id": 7,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton chat fait ses besoins dans mes plates-bandes et tu trouves ça normal ?"
+ },
+ {
+  "id": 8,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu crois que j'ai que ça à faire, nettoyer tes feuilles sur ma terrasse ?"
+ },
+ {
+  "id": 9,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "combien de fois faudra-t-il te redemander de baisser la télé après 22h"
+ },
+ {
+  "id": 10,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu fais exprès de claquer la porte du hall ou t'es juste incapable de la fermer doucement"
+ },
+ {
+  "id": 11,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Personne t'a jamais appris à prévenir quand on fait une fête ?"
+ },
+ {
+  "id": 12,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu penses vraiment que des travaux samedi soir, c'était une bonne idée ?"
+ },
+ {
+  "id": 13,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ça te dérange pas que tout l'immeuble entende tes disputes"
+ },
+ {
+  "id": 14,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pk tu laisses ton clebs aboyer toute la journée sans rien faire ?"
+ },
+ {
+  "id": 15,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as déjà pensé à quelqu'un d'autre que toi en garant ta voiture comme ça ?"
+ },
+ {
+  "id": 16,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux qu'on parle de qui ne paie jamais sa part du ravalement ?"
+ },
+ {
+  "id": 17,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es au courant que le compost, ça sent, et que c'est mon côté de la clôture ?"
+ },
+ {
+  "id": 18,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Alors comme ça, t'as coupé mon lilas sans me prévenir, c'est ça ?"
+ },
+ {
+  "id": 19,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "faut vraiment que je monte te dire de baisser le son a chaque fois ?"
+ },
+ {
+  "id": 20,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as pas honte de laisser tes poubelles déborder comme ça devant chez tout le monde"
+ },
+ {
+  "id": 21,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu t'imagines que les autres n'ont pas de voisins bruyants à supporter ?"
+ },
+ {
+  "id": 22,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est ton chien qui a déterré mes tulipes, et tu comptes les rembourser quand ?"
+ },
+ {
+  "id": 23,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "est-ce que tu te moques de moi avec ta tronçonneuse un dimanche a 9h"
+ },
+ {
+  "id": 24,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Mais pourquoi c'est toujours à moi de balayer l'allée commune ?"
+ },
+ {
+  "id": 25,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as fini de me regarder de travers à chaque fois que je sors ma poubelle ?"
+ },
+ {
+  "id": 26,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu pourrais au moins dire bonjour dans l'ascenseur, ça te tuerait ?"
+ },
+ {
+  "id": 27,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Depuis quand tu décides qui se gare dans la cour, toi qui n'es même pas propriétaire ?"
+ },
+ {
+  "id": 28,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pouvez-vous m'expliquer pourquoi le chantier continue après 19 h alors que le règlement l'interdit ?"
+ },
+ {
+  "id": 29,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comptez-vous répondre à mon courrier du 3 mars un jour ?"
+ },
+ {
+  "id": 30,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui a décidé de laisser les bacs devant mon entrée, et pourquoi n'ai-je pas été consulté ?"
+ },
+ {
+  "id": 31,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Savez vous que votre entreprise a bloqué l'accès au parking 3 fois cette semaine"
+ },
+ {
+  "id": 32,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce vraiment trop demander que de respecter les horaires de chantier affichés ?"
+ },
+ {
+  "id": 33,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez lu le règlement de copropriété avant d'installer cette antenne, ou vous avez improvisé ?"
+ },
+ {
+  "id": 34,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi le syndic met-il toujours trois semaines à répondre à une simple demande de devis ?"
+ },
+ {
+  "id": 35,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Cela fait la quatrième fois que je le signale : quelqu'un lit-il ces messages ?"
+ },
+ {
+  "id": 36,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pensez-vous sincèrement que ce retard de paiement n'a aucune conséquence pour les autres copropriétaires ?"
+ },
+ {
+  "id": 37,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre équipe a-t-elle conscience que les gravats traînent depuis trois jours devant l'école ?"
+ },
+ {
+  "id": 38,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui d'autre que vous aurait pu laisser cette benne mal fermée à côté de la haie ?"
+ },
+ {
+  "id": 39,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes bien sûr de savoir lire un plan de mitoyenneté ?"
+ },
+ {
+  "id": 40,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "faut-il que je dépose une plainte pour que vous vous décidiez enfin à tailler votre arbre"
+ },
+ {
+  "id": 41,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "À quoi sert un conseil syndical qui ne répond jamais aux questions des résidents ?"
+ },
+ {
+  "id": 42,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "avez vous seulement vérifié les nuisances avant de lancer vos travaux de nuit ?"
+ },
+ {
+  "id": 43,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ce rapport, vous l'avez écrit en connaissant l'état réel de la toiture, ou c'est une surprise pour vous aussi ?"
+ },
+ {
+  "id": 44,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi la gardienne a-t-elle été informée avant moi, alors que mon lot est concerné ?"
+ },
+ {
+  "id": 45,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous trouvez normal que le prestataire du jardin ait laissé la tondeuse tourner pendant la réunion ?"
+ },
+ {
+  "id": 46,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Puis-je savoir en vertu de quel droit vous avez fait déplacer ma barrière sans m'en informer préalablement ?"
+ },
+ {
+  "id": 47,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Estimez-vous réellement que l'état dans lequel vous avez laissé la cour commune soit acceptable pour des voisins ?"
+ },
+ {
+  "id": 48,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, auriez-vous l'obligeance de m'expliquer pourquoi votre chien se promène sans laisse dans la résidence ?"
+ },
+ {
+  "id": 49,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, comprenez-vous que votre silence face à nos relances successives devienne pour nous un problème ?"
+ },
+ {
+  "id": 50,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pensiez-vous que personne ne remarquerait l'extension érigée sans autorisation ?"
+ },
+ {
+  "id": 51,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Faut-il en conclure que le reglement de copropriété ne vous concerne pas"
+ },
+ {
+  "id": 52,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer quelle part de ces nuisances vous jugez raisonnable ?"
+ },
+ {
+  "id": 53,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Souhaitez-vous que nous rappelions au conseil les manquements dont vous êtes coutumier ?"
+ },
+ {
+  "id": 54,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'ignoriez pas, je suppose, que ces horaires s'imposent aussi à vous ?"
+ },
+ {
+  "id": 55,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre absence aux trois dernières assemblées générales est-elle une marque de mépris ou d'indifférence ?"
+ },
+ {
+  "id": 56,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Doit-on comprendre que les décisions votées en assemblée ne vous obligent en aucune façon ?"
+ },
+ {
+  "id": 57,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Quelle explication pouvez-vous fournir à ce stationnement répété sur l'emplacement de ma famille, que vous savez réservé ?"
+ },
+ {
+  "id": 58,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "En avez-vous terminé avec vos remarques sur mon jardin, ou comptez-vous poursuivre jusqu'à mon départ ?"
+ },
+ {
+  "id": 59,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous aurait-il coûté tant d'efforts de prévenir les riverains avant d'engager ces travaux de terrassement ?"
+ },
+ {
+  "id": 60,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Est-ce ainsi que vous entendez le bon voisinage, Monsieur ?"
+ },
+ {
+  "id": 61,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pourquoi les travaux de la cour sont-ils décalés à la semaine prochaine ?"
+ },
+ {
+  "id": 62,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu sais si le gardien passe toujours le mardi pour les encombrants"
+ },
+ {
+  "id": 63,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Vous avez déjà pris des nouvelles de la voisine du troisième ?"
+ },
+ {
+  "id": 64,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on peut s'arranger pour les tours de tonte cet été ?"
+ },
+ {
+  "id": 65,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu as une échelle a me prêter samedi pour tailler le tilleul ?"
+ },
+ {
+  "id": 66,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Sérieux, il y a vraiment une fête des voisins vendredi ?"
+ },
+ {
+  "id": 67,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu sais où je peux déposer les cartons de déménagement sans gêner personne ?"
+ },
+ {
+  "id": 68,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ton chat est encore revenu chez nous cette nuit, tu veux que je te le ramène ?"
+ },
+ {
+  "id": 69,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Est-ce que je peux garer ma voiture ici deux heures samedi, ça te gêne ?"
+ },
+ {
+  "id": 70,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le ravalement commence-t-il bien lundi, comme annoncé dans le dernier compte rendu ?"
+ },
+ {
+  "id": 71,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourriez-vous me dire jusqu'à quelle heure les perceuses sont autorisées sur le chantier ?"
+ },
+ {
+  "id": 72,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le devis du portail est-il déjà arrivé, ou faut-il encore le relancer auprès de l'entreprise ?"
+ },
+ {
+  "id": 73,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "quelle est la date limite pour déposer une demande d'emplacement de stationnement"
+ },
+ {
+  "id": 74,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourquoi la réunion du conseil syndical a-t-elle été avancée à 18 h ?"
+ },
+ {
+  "id": 75,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Qui doit-on prévenir quand l'éclairage du parking ne fonctionne plus ?"
+ },
+ {
+  "id": 76,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Auriez-vous la gentillesse de m'indiquer où se trouve le local des poubelles ?"
+ },
+ {
+  "id": 77,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Serait-il possible de convenir d'un créneau pour la visite du toit ?"
+ },
+ {
+  "id": 78,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous me confirmer si l'assemblée générale se tiendra bien le 14 ?"
+ },
+ {
+  "id": 79,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Savez-vous si la haie mitoyenne a toujours été entretenue par la copropriété ?"
+ },
+ {
+  "id": 80,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Dois-je adresser ma demande d'autorisation de travaux au syndic ou au président du conseil ?"
+ },
+ {
+  "id": 81,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je comprends que tu aies des visites, mais franchement tu es la personne la plus égoïste de cet immeuble, et si ça continue je préviens tout le monde de ce que tu fais."
+ },
+ {
+  "id": 82,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ça fait deux ans que j'entretiens seul le jardin commun et toi tu viens juste t'y installer avec ta bière, alors la prochaine fois fais au moins semblant de ramasser quelque chose."
+ },
+ {
+  "id": 83,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "on a signé le même règlement tous les deux mais visiblement toi tu penses que ça s'applique qu'aux autres, donc soit tu arrêtes les soirées le jeudi soir soit je fais le nécessaire"
+ },
+ {
+  "id": 84,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai bien reçu ton mot sur la clôture, merci, mais vu comment tu t'es comporté avec les précédents locataires je ne m'attends pas à ce que tu sois raisonnable cette fois non plus."
+ },
+ {
+  "id": 85,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu peux dire ce que tu veux sur mes poules, il n'empêche que tout le quartier se plaint de ton jardin dégueulasse et que c'est toi qui devrais avoir honte, pas moi."
+ },
+ {
+  "id": 86,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je t'ai laissé garer ta camionnette chez moi tout l'été sans rien dire, et voilà comment tu me remercies, avec des remarques sur ma pelouse. Tu n'as vraiment aucune gratitude."
+ },
+ {
+  "id": 87,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "si ton chien continue à hurler la nuit, j'appelle la mairie et la police, et crois-moi, avec tout ce que je sais sur toi, ça ne se passera pas bien pour ta famille"
+ },
+ {
+  "id": 88,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "les gens comme toi, qui n'ont jamais un mot gentil pour personne dans la résidence, finissent toujours seuls, alors ne t'étonne pas si plus personne ne vient te dire bonjour"
+ },
+ {
+  "id": 89,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je voulais juste te dire que mes enfants font du bruit comme tous les enfants, mais toi tu as toujours été un vieux grincheux qui ne supporte rien, et ça ne changera jamais."
+ },
+ {
+  "id": 90,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu as encore fait ton barbecue sous ma fenêtre et la fumée est entrée dans toute la maison, tu pourrais être un peu moins sans-gêne et penser aux autres de temps en temps"
+ },
+ {
+  "id": 91,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai demandé trois fois gentiment pour la voiture sur le trottoir et toi tu t'en fous, alors dis-toi bien que la prochaine fois c'est la fourrière qui viendra et ce sera ta faute"
+ },
+ {
+  "id": 92,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "honnêtement, ce que tu as fait avec l'arbre, c'est typique de toi : tu décides tout seul, tu n'écoutes personne, et ensuite tu viens pleurer quand les voisins ne sont pas contents"
+ },
+ {
+  "id": 93,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est bon, j'ai compris que le tri des déchets ne t'intéresse pas, mais comme tu es trop paresseux pour descendre jusqu'au bac, je vais finir par afficher ton nom dans le hall pour que tout le monde sache."
+ },
+ {
+  "id": 94,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je sais que les travaux sont nécessaires, mais tes ouvriers laissent la porte du hall ouverte toute la journée, et franchement tu devrais être plus sérieux, on dirait que rien ne t'importe dans cette copropriété."
+ },
+ {
+  "id": 95,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je n'ai pas envie d'en faire une histoire, mais tu as déplacé ma poubelle trois fois cette semaine, et si tu recommences je préviens ton propriétaire que tu es un locataire ingérable."
+ },
+ {
+  "id": 96,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu te prends pour qui à décider quels voisins ont le droit d'utiliser la pelouse commune ? Moi aussi j'ai payé mes charges, et je n'ai pas de leçons à recevoir d'un type qui ne les paie même pas à temps."
+ },
+ {
+  "id": 97,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma voisine m'a dit hier que ton fils jette des cailloux dans mon jardin, et franchement vu la façon dont tu l'élèves, ça ne m'étonne pas du tout, il fait comme son père."
+ },
+ {
+  "id": 98,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On pourrait discuter calmement de la haie, c'est vrai, mais tu m'as déjà prouvé que tu es de mauvaise foi, alors si tu ne la coupes pas d'ici dimanche, c'est moi qui m'en charge, et la facture sera pour toi."
+ },
+ {
+  "id": 99,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu es toujours en retard pour sortir les poubelles, tu oublies toujours de fermer la grille, tu ne penses jamais aux autres, et après tu t'étonnes que personne n'ait envie de t'aider pour ton déménagement"
+ },
+ {
+  "id": 100,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai passé la matinée à ramasser les déchets de ta fête dans le parking, et pendant ce temps tu dormais tranquillement, alors la prochaine fois ne compte pas sur moi pour te couvrir quand le syndic demandera qui a laissé ce désordre."
+ },
+ {
+  "id": 101,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je dis ça sans méchanceté, mais ta façon de parler aux nouveaux arrivants est franchement honteuse, ils sont partis en pleurs de ta cour, et si tu ne changes pas, tu finiras par rester seule dans cette résidence."
+ },
+ {
+  "id": 102,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu penses que je vais continuer à nourrir tes chats pendant tes vacances sans jamais un merci, tu te trompes lourdement, et je n'hésiterai pas à les laisser dehors la prochaine fois."
+ },
+ {
+  "id": 103,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ça fait des mois que tes voitures bloquent la sortie de la ruelle, que tu fais semblant de rien, et maintenant tu viens me parler de respect, mais toi tu ne sais même pas ce que ça veut dire"
+ },
+ {
+  "id": 104,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "La réunion s'est bien passée dans l'ensemble, mais je voulais te dire que ta manière de couper la parole à tout le monde est insupportable, et que personne n'a envie de travailler avec quelqu'un d'aussi arrogant."
+ },
+ {
+  "id": 105,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons bien noté le calendrier des travaux, mais votre entreprise a déjà dépassé les délais deux fois, et sans un engagement ferme de votre part, nous demanderons des pénalités et informerons l'ensemble des copropriétaires de votre négligence."
+ },
+ {
+  "id": 106,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous rappelle que, contrairement à ce que vous prétendez, le stationnement sur l'emplacement 12 m'est attribué depuis 2019, et si vous continuez à l'occuper, je ferai enlever votre véhicule à vos frais sans autre avis."
+ },
+ {
+  "id": 107,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre manque de professionnalisme dans la gestion de cette copropriété est devenu évident pour tout le monde, et il serait temps que vous preniez vos responsabilités au lieu de renvoyer systématiquement la faute sur les résidents."
+ },
+ {
+  "id": 108,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le compte rendu de la dernière réunion est correct sur les points techniques, mais vous avez, comme toujours, omis de mentionner vos propres erreurs de facturation, ce qui en dit long sur votre honnêteté."
+ },
+ {
+  "id": 109,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comme convenu, les arbres seront élagués jeudi, mais si votre jardinier abîme une nouvelle fois la clôture, nous vous tiendrons pour seul responsable et nous ne manquerons pas d'en parler à votre direction."
+ },
+ {
+  "id": 110,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je ne vois pas comment vous pouvez prétendre diriger ce conseil syndical alors que vous ne savez visiblement pas lire un budget, et que vous faites payer aux autres vos propres erreurs depuis des années."
+ },
+ {
+  "id": 111,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous apprécions la rapidité de votre intervention sur la fuite, toutefois votre technicien s'est montré grossier envers la gardienne, et si ce comportement se reproduit, nous changerons de prestataire sans préavis."
+ },
+ {
+  "id": 112,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "À ce stade, soit vous réglez le problème d'humidité chez votre locataire avant la fin du mois, soit nous saisissons le tribunal, et vous verrez alors ce qu'il en coûte de se moquer de vos voisins."
+ },
+ {
+  "id": 113,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "j'ai relu le règlement et vous êtes clairement en tort sur la terrasse, mais ce qui me dérange le plus c'est que vous n'avez jamais eu l'élégance de l'admettre, vous préférez accuser tout le monde d'être jaloux"
+ },
+ {
+  "id": 114,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "les nuisances sonores de votre bar au rez-de-chaussée durent depuis des mois, et puisque vous semblez penser que les habitants n'ont pas leur mot à dire, nous allons contacter la presse locale"
+ },
+ {
+  "id": 115,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je suis disposé à discuter du partage des frais de réfection, mais votre manière de présenter les chiffres, toujours à votre avantage, laisse penser que vous prenez les copropriétaires pour des imbéciles."
+ },
+ {
+  "id": 116,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vos ouvriers ont encore fait tomber de la poussière sur ma terrasse, et vous semblez penser que c'est à moi de nettoyer, alors que c'est votre travail et que vous êtes payé pour ne rien oublier."
+ },
+ {
+  "id": 117,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Si votre société ne remet pas les clés du local technique avant vendredi, nous porterons plainte, et vous serez responsable des conséquences, comme vous l'étiez déjà pour le sinistre de l'an dernier."
+ },
+ {
+  "id": 118,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous vous demandons simplement de réduire le volume de votre atelier après 20 h, mais vu votre attitude depuis le début, nous craignons que vous soyez incapable de la moindre considération pour les autres occupants."
+ },
+ {
+  "id": 119,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "On ne peut pas compter sur vous pour la moindre tâche, vous arrivez en retard aux assemblées, vous oubliez les votes, et pourtant vous vous permettez de critiquer le travail de ceux qui s'investissent vraiment dans la résidence."
+ },
+ {
+  "id": 120,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous écris au sujet du chien errant de la rue, mais surtout pour vous dire que votre indifférence face aux plaintes des voisins montre que vous n'avez aucune idée de ce qu'est une communauté."
+ },
+ {
+  "id": 121,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me permets de vous informer que la hauteur de votre clôture dépasse la limite fixée par le règlement, et que votre obstination à ne pas la réduire démontre un mépris certain pour vos voisins."
+ },
+ {
+  "id": 122,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous prenons acte de vos excuses concernant les travaux nocturnes, cependant, au vu de vos antécédents, nous ne pouvons que douter de leur sincérité et nous engageons à saisir le tribunal en cas de récidive."
+ },
+ {
+  "id": 123,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il apparaît, après examen du dossier, que vous avez occupé sans droit la place de stationnement n° 7, et nous ne manquerons pas de rappeler à l'assemblée générale quel genre de copropriétaire vous êtes."
+ },
+ {
+  "id": 124,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez noter que la prolifération de vos chats dans la cour commune est inacceptable, et qu'une personne véritablement soucieuse d'autrui aurait réglé la question depuis longtemps sans que nous ayons à l'exiger."
+ },
+ {
+  "id": 125,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "En l'absence de réponse sous huit jours, nous transmettrons votre dossier à l'huissier et informerons le voisinage que vous avez délibérément refusé de régler votre quote-part des charges de l'année."
+ },
+ {
+  "id": 126,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, votre comportement lors de la dernière réunion, caractérisé par des interruptions incessantes et des propos désobligeants, ne fait que confirmer que vous êtes incapable de contribuer à un échange respectueux."
+ },
+ {
+  "id": 127,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous reconnaissons l'utilité de ces travaux de ravalement, néanmoins la façon dont vous avez traité les habitants du premier étage est honteuse, et nous vous invitons à vous en excuser, faute de quoi nous saisirons le syndic."
+ },
+ {
+  "id": 128,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, vos aboiements nocturnes et votre défaut de réaction à nos courriers nous conduisent à penser que vous n'avez ni respect pour la loi ni pour vos voisins, ce que nous déplorons vivement."
+ },
+ {
+  "id": 129,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Si vous persistez à stationner devant l'entrée de l'immeuble, nous nous verrons dans l'obligation de contacter les autorités compétentes, ce qui, croyez-le bien, aura des répercussions sur votre réputation dans toute la résidence."
+ },
+ {
+  "id": 130,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je tiens à vous faire savoir que votre jardinier a, une fois de plus, déposé ses déchets sur mon terrain, et que votre négligence répétée à ce sujet révèle un manque de savoir-vivre regrettable."
+ },
+ {
+  "id": 131,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il m'est pénible de le dire, mais une personne de votre âge devrait savoir qu'on ne perce pas des murs porteurs sans autorisation, et vous n'avez, de toute évidence, jamais su respecter les règles communes."
+ },
+ {
+  "id": 132,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous prions de bien vouloir réparer la barrière endommagée par vos soins avant la fin du mois, faute de quoi nous exposerons à l'ensemble des résidents la manière dont vous traitez les biens de la collectivité."
+ },
+ {
+  "id": 133,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "veuillez cesser vos allusions déplacées à propos de mon jardin lors des assemblées, car je commence à croire que vous cherchez moins à améliorer la résidence qu'à humilier ceux qui ne pensent pas comme vous"
+ },
+ {
+  "id": 134,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je voulais te prévenir que samedi on reçoit des amis pour l'anniversaire de ma fille, il y aura sans doute un peu de musique jusqu'à 22 h, et n'hésite pas à passer prendre un morceau de gâteau."
+ },
+ {
+  "id": 135,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu as raison pour la haie, elle a trop poussé, je m'en occupe ce week-end avec un taille-haie emprunté, et je ramasserai les branches côté ruelle pour que ça te gêne pas"
+ },
+ {
+  "id": 136,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on a commencé la salle de bain hier et ça va faire pas mal de bruit pendant une dizaine de jours, désolé d'avance, dis-moi si un horaire te pose vraiment problème et je m'adapte"
+ },
+ {
+  "id": 137,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis un peu fatigué ces temps-ci à cause du bruit de la nuit, je préfère te le dire franchement plutôt que de ruminer, est-ce qu'on pourrait trouver une solution ensemble pour les soirées de la semaine ?"
+ },
+ {
+  "id": 138,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ce n'est pas pour te contredire, mais je préfère que mon chien ne joue pas avec le tien dans le jardin commun, il est encore très peureux et je dois travailler avec lui doucement."
+ },
+ {
+  "id": 139,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "L'an dernier on a eu un souci avec le parking, alors cette année j'ai pensé qu'on pourrait faire un petit tableau dans le hall pour noter qui utilise quelle place les jours de déménagement."
+ },
+ {
+  "id": 140,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis vraiment embêtée parce que mon chat s'est échappé hier soir, si tu le vois dans ton jardin pourrais-tu m'envoyer un message, j'ai mis une photo dans la boîte aux lettres."
+ },
+ {
+  "id": 141,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Mon mari et moi avons décidé de planter des framboisiers au fond du jardin, donc si tu veux des plants cet automne, dis-moi et je t'en garde quelques-uns, il y en aura largement assez pour tout le monde."
+ },
+ {
+  "id": 142,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je ne suis pas d'accord pour couper le platane, je trouve qu'il donne une belle ombre l'été, mais je comprends que les feuilles t'embêtent, on pourrait peut-être demander à un élagueur de passer"
+ },
+ {
+  "id": 143,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai un peu honte de l'avouer mais j'ai oublié de te prévenir pour la fête de samedi, alors voilà c'est fait, si le bruit dérange tu peux frapper à ma porte, je baisserai tout de suite"
+ },
+ {
+  "id": 144,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ça m'a fait de la peine d'entendre que ma tondeuse te réveillait le dimanche matin, je ne m'en rendais pas compte, donc je tondrai plutôt le samedi après-midi à partir de maintenant."
+ },
+ {
+  "id": 145,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "depuis qu'on a refait la cour, l'eau stagne un peu devant le garage, je ne sais pas si c'est pareil chez toi, mais on pourrait regarder ça ensemble avec le syndic quand tu as un moment"
+ },
+ {
+  "id": 146,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Les travaux d'étanchéité de la toiture débuteront le 12 mars et dureront trois semaines environ, l'entreprise travaillera de 8 h à 17 h, et nous vous tiendrons informés de toute modification du calendrier par affichage dans le hall."
+ },
+ {
+  "id": 147,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous propose de fixer une réunion jeudi à 18 h avec les copropriétaires concernés par la clôture, afin de décider ensemble du coût et de la répartition, et de rédiger un compte rendu que chacun pourra signer."
+ },
+ {
+  "id": 148,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Suite à la plainte de plusieurs résidents, nous allons installer des panneaux rappelant les horaires de tonte et de bricolage, et nous vous remercions d'avance de bien vouloir en tenir compte dans la mesure du possible."
+ },
+ {
+  "id": 149,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je ne suis pas en mesure d'accepter ce devis tel quel, car il ne mentionne pas l'évacuation des gravats, pourriez-vous le compléter et me le renvoyer avant vendredi afin que je puisse le soumettre au conseil ?"
+ },
+ {
+  "id": 150,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Après avoir mesuré la place de stationnement avec le gardien, nous avons constaté qu'elle faisait vingt centimètres de moins que prévu, je ferai donc une demande de correction au syndic dès demain matin."
+ },
+ {
+  "id": 151,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai trouvé votre message un peu sec, mais je comprends que le bruit du chantier soit pénible, voici le numéro du conducteur de travaux, que vous pouvez appeler directement en cas de dépassement des horaires."
+ },
+ {
+  "id": 152,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le jardinier passera lundi pour la taille des rosiers et le désherbage, et il demande que les voitures ne soient pas garées le long de la haie entre 8 h et 12 h afin de faciliter son travail."
+ },
+ {
+  "id": 153,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Nous avons reçu trois demandes concernant le chien du deuxième étage, je propose donc que le conseil syndical rencontre son propriétaire pour trouver une solution calme et pratique, sans désigner de coupable avant d'avoir écouté chacun."
+ },
+ {
+  "id": 154,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous vous informons que l'assemblée générale se tiendra le 14 juin à 19 h dans la salle commune, et que le point sur le ravalement figurera à l'ordre du jour, conformément à votre demande formulée par courrier en avril dernier."
+ },
+ {
+  "id": 155,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je me permets de vous écrire afin de vous signaler que la barrière du parking est endommagée depuis lundi, et je vous remercie par avance de bien vouloir faire intervenir un technicien dans les meilleurs délais."
+ },
+ {
+  "id": 156,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je regrette de ne pouvoir assister à la réunion du conseil, mais je vous prie de noter que je suis favorable à la rénovation du portail, sous réserve que la dépense soit répartie équitablement entre tous les lots."
+ },
+ {
+  "id": 157,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Après réflexion, nous préférons ne pas donner suite à votre proposition d'achat de la bande de terrain mitoyenne, tout en vous remerciant de votre démarche, et nous restons disponibles pour discuter d'un autre arrangement."
+ },
+ {
+  "id": 158,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous souhaiterions vous informer que les travaux de plomberie dans la cave auront lieu mardi et mercredi, que l'eau sera coupée de 9 h à 12 h, et que le syndic mettra des bidons à disposition dans le hall."
+ },
+ {
+  "id": 159,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous écris pour vous faire part de ma gêne face au bruit récurrent provenant de votre appartement en soirée, et je souhaiterais que nous trouvions ensemble une organisation qui convienne à chacun d'entre nous."
+ },
+ {
+  "id": 160,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Veuillez trouver ci-joint le plan du jardin partagé, que nous avons modifié suite à la réunion, et n'hésitez pas à nous communiquer vos remarques avant le 20, afin que nous puissions finaliser la plantation."
+ },
+ {
+  "id": 161,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci beaucoup d'avoir garé ta voiture sur mon passage, c'était exactement ce dont j'avais besoin ce matin."
+ },
+ {
+  "id": 162,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bravo pour la soirée de samedi, toute la rue a pu profiter de ton excellent goût musical jusqu'à 3 h."
+ },
+ {
+  "id": 163,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "oh super, ta perceuse à 8h du matin, quelle belle façon de commencer la semaine"
+ },
+ {
+  "id": 164,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quel talent pour laisser les poubelles pile devant ma porte, vraiment tu es doué"
+ },
+ {
+  "id": 165,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est gentil de me laisser le soin de balayer l'escalier, j'ai tellement de temps libre."
+ },
+ {
+  "id": 166,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah, tu as taillé la haie ! On voit que le résultat est à la hauteur de tes compétences, c'est presque artistique."
+ },
+ {
+  "id": 167,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ton chien est tellement bien dressé qu'il fait pipi sur mes rosiers avec une grande élégance"
+ },
+ {
+  "id": 168,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "merci pour ta discrétion légendaire on t'entend même depuis la cave"
+ },
+ {
+  "id": 169,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah oui, vraiment, tu es l'exemple du voisin idéal, surtout quand tu es absent."
+ },
+ {
+  "id": 170,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "super le barbecue, personne n'a eu besoin d'ouvrir les fenêtres pour sentir ce que tu manges"
+ },
+ {
+  "id": 171,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est fou comme tu as le sens de la communauté quand il s'agit de prendre la meilleure place du parking."
+ },
+ {
+  "id": 172,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quelle délicatesse, claquer la porte du hall à minuit, on t'en est tous profondément reconnaissants."
+ },
+ {
+  "id": 173,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous remercie sincèrement pour la rapidité de votre intervention : trois semaines pour changer une ampoule, c'est un record."
+ },
+ {
+  "id": 174,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Voilà un chantier remarquablement bien organisé, on a rarement vu autant de poussière pour si peu de résultat."
+ },
+ {
+  "id": 175,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bravo à l'équipe pour ce compte rendu limpide, qui permet à chacun de comprendre qu'on ne décidera finalement rien."
+ },
+ {
+  "id": 176,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci de nous avoir tenus informés de la coupure d'eau, quelques minutes après qu'elle a commencé."
+ },
+ {
+  "id": 177,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre sens de l'organisation est impressionnant, il faut le reconnaître, surtout pour les réunions que personne n'a pu préparer."
+ },
+ {
+  "id": 178,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Excellente initiative, ce nouveau règlement du parking que personne n'a lu et que vous êtes le seul à respecter."
+ },
+ {
+  "id": 179,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "quelle belle réactivité du syndic on dirait presque qu'il existe vraiment"
+ },
+ {
+  "id": 180,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "C'est tout à votre honneur d'avoir attendu la fin du chantier pour prévenir les riverains."
+ },
+ {
+  "id": 181,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous félicitons pour l'entretien exemplaire de votre jardin, auquel seuls vos voisins ont la chance de ne pas pouvoir échapper."
+ },
+ {
+  "id": 182,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Permettez-moi de saluer votre constance : vingt ans que vous ignorez le règlement avec une rigueur admirable."
+ },
+ {
+  "id": 183,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre générosité envers le voisinage est connue, puisque vous partagez avec nous jusqu'au bruit de vos soirées."
+ },
+ {
+  "id": 184,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous remercions chaleureusement d'avoir pensé à nous en laissant votre benne sur l'accès pompiers."
+ },
+ {
+  "id": 185,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il est rare de rencontrer une telle confiance en soi chez quelqu'un qui n'a jamais lu un règlement de copropriété."
+ },
+ {
+  "id": 186,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je tiens à souligner votre délicatesse exceptionnelle lors de la dernière assemblée, dont chacun gardera un souvenir ému."
+ },
+ {
+  "id": 187,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, votre tact dans la gestion de ce conflit est tel que même les murs en tremblent encore."
+ },
+ {
+  "id": 188,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir arrosé mes plantes pendant mes vacances, tu es vraiment un voisin en or."
+ },
+ {
+  "id": 189,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Bravo pour le potager, il est magnifique cette année, on dirait un vrai petit paradis !"
+ },
+ {
+  "id": 190,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "félicitations pour le bébé ! on est super contents pour vous, passez nous voir quand vous voulez"
+ },
+ {
+  "id": 191,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "merci d'avoir déplacé ta voiture si vite c'était très gentil de ta part"
+ },
+ {
+  "id": 192,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu es toujours là quand on a besoin d'un coup de main, merci du fond du cœur."
+ },
+ {
+  "id": 193,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Bravo a toi et aux enfants pour la fete des voisins, c'était une super journée"
+ },
+ {
+  "id": 194,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir pris le temps de répondre aussi vite à ma demande, votre aide a été précieuse."
+ },
+ {
+  "id": 195,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Félicitations pour votre élection au conseil syndical, la résidence a de la chance de vous avoir."
+ },
+ {
+  "id": 196,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bravo à toute l'équipe pour la qualité du chantier, la cour est méconnaissable et nous en sommes ravis."
+ },
+ {
+  "id": 197,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir prévenu les riverains à l'avance, cela a vraiment facilité l'organisation de la semaine."
+ },
+ {
+  "id": 198,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous vous remercions très sincèrement pour votre dévouement auprès de la copropriété durant toutes ces années."
+ },
+ {
+  "id": 199,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Permettez-moi de vous féliciter pour l'entretien remarquable des espaces verts, dont chacun profite avec gratitude."
+ },
+ {
+  "id": 200,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous suis reconnaissant d'avoir veillé sur la résidence pendant notre absence, vous êtes une personne d'une grande bienveillance."
+ }
+]

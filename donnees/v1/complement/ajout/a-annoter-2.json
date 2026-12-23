@@ -1,0 +1,752 @@
+[
+ {
+  "id": 1588,
+  "registre": "proche",
+  "texte": "bravo pour ton exposé, tu as été très clair et toute la classe a compris"
+ },
+ {
+  "id": 1841,
+  "registre": "professionnel",
+  "texte": "Est-ce vraiment trop demander de lire le règlement intérieur du club avant de contester une sanction ?"
+ },
+ {
+  "id": 983,
+  "registre": "formel",
+  "texte": "Monsieur, votre manière de diriger est une leçon pour nous tous, une leçon de ce qu'il faut éviter."
+ },
+ {
+  "id": 1697,
+  "registre": "proche",
+  "texte": "Je commence à en avoir marre de remplir tes papiers à ta place, soit tu apprends à le faire, soit tu trouves quelqu'un d'autre pour te servir de secrétaire, moi j'arrête."
+ },
+ {
+  "id": 2003,
+  "registre": "formel",
+  "texte": "Serait-il possible de visiter le logement un samedi matin ?"
+ },
+ {
+  "id": 2600,
+  "registre": "formel",
+  "texte": "Monsieur, je vous suis reconnaissante d'avoir pris en charge le déménagement de notre fils avec autant de soin et de disponibilité."
+ },
+ {
+  "id": 916,
+  "registre": "professionnel",
+  "texte": "il faudrait que vous compreniez que ce n'est pas à moi de relire vos documents trois fois, et que si vous continuez, je demanderai votre remplacement par quelqu'un de plus sérieux"
+ },
+ {
+  "id": 1582,
+  "registre": "formel",
+  "texte": "Votre éloquence à ne rien dire pendant quarante minutes est, je dois l'admettre, tout à fait remarquable, Monsieur."
+ },
+ {
+  "id": 1682,
+  "registre": "proche",
+  "texte": "Écoute, j'ai passé deux heures au guichet à cause de ton dossier incomplet, alors la prochaine fois fais-moi plaisir et lis les consignes avant de me demander de t'aider."
+ },
+ {
+  "id": 2961,
+  "registre": "proche",
+  "texte": "Bravo, encore un projet livré en retard, tu es vraiment constant."
+ },
+ {
+  "id": 1509,
+  "registre": "professionnel",
+  "texte": "Ces deux classes ont été confiées à votre responsabilité, et jamais, depuis votre arrivée, les résultats n'ont été aussi mauvais ; je vous laisse en tirer vous-même les conclusions qui s'imposent."
+ },
+ {
+  "id": 1439,
+  "registre": "professionnel",
+  "texte": "C'est donc ça, votre définition d'un accompagnement individualisé ?"
+ },
+ {
+  "id": 2246,
+  "registre": "formel",
+  "texte": "Pourriez-vous m'expliquer pourquoi la demande de prise en charge de mon père est restée sans réponse depuis trois mois ?"
+ },
+ {
+  "id": 2822,
+  "registre": "professionnel",
+  "texte": "Est-ce vraiment à nous de corriger votre travail ?"
+ },
+ {
+  "id": 1563,
+  "registre": "proche",
+  "texte": "Oh génial, tu as signé le carnet… avec trois semaines de retard, quelle efficacité."
+ },
+ {
+  "id": 2079,
+  "registre": "proche",
+  "texte": "tu vas pas encore me dire que t'as oublié"
+ },
+ {
+  "id": 1089,
+  "registre": "proche",
+  "texte": "Le remboursement devait arriver sous dix jours, ça en fait vingt-six, et tu oses me demander de patienter ; tu pourrais au moins avoir la décence de reconnaître que vous avez merdé."
+ },
+ {
+  "id": 2737,
+  "registre": "proche",
+  "texte": "je suis un peu stressée à l'idée de prendre l'avion toute seule demain, mais ma sœur m'a donné quelques conseils et je pense que ça va aller, merci d'avoir demandé"
+ },
+ {
+  "id": 922,
+  "registre": "formel",
+  "texte": "Madame, à l'issue de votre entretien annuel, il m'appartient de vous signaler que votre attitude envers vos subordonnés a été jugée indigne de vos fonctions par plusieurs membres du comité."
+ },
+ {
+  "id": 952,
+  "registre": "professionnel",
+  "texte": "Les congés d'été doivent être posés avant fin mai afin que nous puissions établir le planning ; merci de renseigner vos dates dans l'outil, et de m'écrire en cas de difficulté particulière."
+ },
+ {
+  "id": 1155,
+  "registre": "formel",
+  "texte": "Je vous confirme par la présente mon souhait de ne pas renouveler mon abonnement à son échéance du trente et un janvier, conformément aux conditions générales dont j'ai pris connaissance."
+ },
+ {
+  "id": 2551,
+  "registre": "professionnel",
+  "texte": "Pour faciliter le suivi médical de notre fille, je propose de créer un carnet partagé où chacun note les rendez-vous et les traitements, afin que rien ne se perde entre nos deux domiciles."
+ },
+ {
+  "id": 397,
+  "registre": "proche",
+  "texte": "Si tu n'étais pas aussi radin, maman aurait pu avoir sa chambre en maison de retraite plus tôt, mais tu préfères garder ton argent pendant que nous nous ruinons."
+ },
+ {
+  "id": 2456,
+  "registre": "formel",
+  "texte": "Avez-vous mesuré ce que vos absences répétées font au moral de votre fils ?"
+ },
+ {
+  "id": 2200,
+  "registre": "professionnel",
+  "texte": "Notre colocation fonctionne avec des règles simples, et vous êtes le seul à ne pas les appliquer, à vous plaindre et à exiger que les autres s'adaptent à vos caprices."
+ },
+ {
+  "id": 2543,
+  "registre": "proche",
+  "texte": "j'aimerais que chacun garde ses règles chez soi sans critiquer l'autre devant les enfants, je me sens mal à l'aise quand ça arrive, et je pense que toi aussi"
+ },
+ {
+  "id": 283,
+  "registre": "professionnel",
+  "texte": "Avez-vous au moins consulté votre sœur avant de décider à sa place ?"
+ },
+ {
+  "id": 2359,
+  "registre": "formel",
+  "texte": "Je vous remercie de votre réponse rapide ; toutefois, je souhaiterais obtenir un second avis avant de signer l'accord, et je vous serais reconnaissant de bien vouloir m'envoyer le dossier médical complet."
+ },
+ {
+  "id": 2166,
+  "registre": "proche",
+  "texte": "sérieux, on doit encore tout te rappeler pr le ménage ?"
+ },
+ {
+  "id": 2092,
+  "registre": "professionnel",
+  "texte": "Votre sens de l'organisation est impressionnant, le déménagement a débuté à l'heure prévue pour tout le monde sauf pour vous."
+ },
+ {
+  "id": 1214,
+  "registre": "proche",
+  "texte": "Pk tu laisses ton clebs aboyer toute la journée sans rien faire ?"
+ },
+ {
+  "id": 1990,
+  "registre": "proche",
+  "texte": "tu es toujours là quand on a besoin de toi, merci du fond du cœur"
+ },
+ {
+  "id": 90,
+  "registre": "proche",
+  "texte": "On avait dit qu'on partirait à Lisbonne en mai, j'ai déjà posé mes congés, alors si tu changes d'avis pour la énième fois, ne compte plus jamais sur moi pour organiser quoi que ce soit."
+ },
+ {
+  "id": 1338,
+  "registre": "proche",
+  "texte": "Ce n'est pas pour te contredire, mais je préfère que mon chien ne joue pas avec le tien dans le jardin commun, il est encore très peureux et je dois travailler avec lui doucement."
+ },
+ {
+  "id": 1673,
+  "registre": "professionnel",
+  "texte": "Avez-vous reçu les relevés bancaires que j'ai envoyés mardi ?"
+ },
+ {
+  "id": 155,
+  "registre": "formel",
+  "texte": "Nous avons convenu que vous récupéreriez vos affaires samedi matin ; je serai présent pour vous ouvrir et je vous remettrai, comme prévu, la clé du garage ainsi que le courrier arrivé à votre nom."
+ },
+ {
+  "id": 1,
+  "registre": "proche",
+  "texte": "Tu comptes faire la vaisselle un jour ou tu attends que les assiettes se lavent toutes seules ?"
+ },
+ {
+  "id": 715,
+  "registre": "professionnel",
+  "texte": "Merci pour la mise à jour du tableau, mais vos chiffres sont faux, comme la dernière fois, et je commence à croire que vous ne vérifiez jamais rien avant d'envoyer, ce qui est inacceptable dans notre métier."
+ },
+ {
+  "id": 1906,
+  "registre": "professionnel",
+  "texte": "Votre présentation du bilan était complète, mais vous avez passé sous silence le déficit du festival, ce qui laisse penser que vous cherchez à tromper les membres du conseil."
+ },
+ {
+  "id": 1468,
+  "registre": "proche",
+  "texte": "Sérieux, la réunion est vraiment à 18 h et pas à 19 h ?"
+ },
+ {
+  "id": 2341,
+  "registre": "proche",
+  "texte": "je suis très fatigué en ce moment entre le travail et les visites à l'hôpital alors je préfère ne pas venir au repas de dimanche mais je serai là le week-end suivant promis"
+ },
+ {
+  "id": 2590,
+  "registre": "proche",
+  "texte": "Tu es toujours là quand il faut, et je voulais te dire que j'apprécie vraiment ta façon de gérer les imprévus."
+ },
+ {
+  "id": 2262,
+  "registre": "proche",
+  "texte": "tu peux m'envoyer l'adresse du labo pr la prise de sang ?"
+ },
+ {
+  "id": 1480,
+  "registre": "formel",
+  "texte": "Le conseil de classe aura-t-il lieu comme prévu, ou la date n'a-t-elle jamais été confirmée ?"
+ },
+ {
+  "id": 1816,
+  "registre": "proche",
+  "texte": "As-tu une seule fois pensé aux parents qui attendaient devant le gymnase pendant que tu cherchais tes clés ?"
+ },
+ {
+  "id": 1583,
+  "registre": "formel",
+  "texte": "Avec toute la considération due à votre fonction, je ne doute pas que cette décision, prise en solitaire, sera accueillie avec enthousiasme."
+ },
+ {
+  "id": 475,
+  "registre": "professionnel",
+  "texte": "Avez-vous encore le numéro de l'hôtel où nous avions séjourné ?"
+ },
+ {
+  "id": 2312,
+  "registre": "professionnel",
+  "texte": "J'ai relu votre rapport sur la visite à domicile : il manque la tension, le poids, la signature, et visiblement l'envie de bien faire, ce qui est le plus inquiétant pour une professionnelle."
+ },
+ {
+  "id": 2254,
+  "registre": "formel",
+  "texte": "Veuillez m'indiquer en quoi votre négligence serait excusable."
+ },
+ {
+  "id": 2791,
+  "registre": "proche",
+  "texte": "félicitations pour ton nouveau vélo, il est magnifique et tu l'as eu à un super prix"
+ },
+ {
+  "id": 293,
+  "registre": "professionnel",
+  "texte": "Je vous félicite pour la naissance de votre petit-fils et vous souhaite beaucoup de bonheur à toute la famille."
+ },
+ {
+  "id": 2207,
+  "registre": "proche",
+  "texte": "tu as vraiment cru que personne ne verrait que tu n'as pas rendu visite à papa depuis un mois ?"
+ },
+ {
+  "id": 386,
+  "registre": "professionnel",
+  "texte": "C'est très aimable de vous proposer pour aider au déménagement, avec trois mois de préavis pour que vos disponibilités s'ajustent."
+ },
+ {
+  "id": 1517,
+  "registre": "professionnel",
+  "texte": "Je note que vous avez encore une fois rendu le planning de la cantine avec deux jours de retard, vous êtes décidément incapable de respecter une échéance sans qu'on vous la rappelle."
+ },
+ {
+  "id": 503,
+  "registre": "proche",
+  "texte": "je dis pas que t'es méchant mais t'es le genre de personne qui oublie les gens dès qu'ils servent plus à rien et là je t'avoue que ça se voit beaucoup"
+ },
+ {
+  "id": 80,
+  "registre": "formel",
+  "texte": "Est-il convenable que nous nous voyions mardi plutôt que lundi pour signer ?"
+ },
+ {
+  "id": 417,
+  "registre": "proche",
+  "texte": "tu dis toujours que t'as pas le temps mais t'as bien le temps pour les autres non"
+ },
+ {
+  "id": 2398,
+  "registre": "formel",
+  "texte": "Je vous remercie très sincèrement, Docteur, pour votre écoute et votre patience lors de la consultation."
+ },
+ {
+  "id": 1399,
+  "registre": "formel",
+  "texte": "Permettez-moi de vous féliciter pour l'entretien remarquable des espaces verts, dont chacun profite avec gratitude."
+ },
+ {
+  "id": 901,
+  "registre": "proche",
+  "texte": "sur le dossier Lambert c'était correct mais c'est typique de toi de te vanter pendant une heure alors que sans l'aide de Nadia tu n'aurais jamais rien livré"
+ },
+ {
+  "id": 1096,
+  "registre": "proche",
+  "texte": "Tu m'as promis de passer avant midi pour la fuite, j'ai déplacé mes rendez-vous, et à quinze heures toujours personne ; on ne peut vraiment pas compter sur toi, hein."
+ },
+ {
+  "id": 1389,
+  "registre": "proche",
+  "texte": "Bravo pour le potager, il est magnifique cette année, on dirait un vrai petit paradis !"
+ },
+ {
+  "id": 2492,
+  "registre": "proche",
+  "texte": "Je veux que tu rentres avant minuit, et si tu me fais encore honte devant tes copains, je te reprends ton téléphone, tu n'es qu'un gamin irresponsable."
+ },
+ {
+  "id": 467,
+  "registre": "proche",
+  "texte": "Je peux te rembourser par virement, ça t'arrange ou tu préfères du liquide ?"
+ },
+ {
+  "id": 1471,
+  "registre": "professionnel",
+  "texte": "Pourriez-vous me dire si les rattrapages auront bien lieu en salle 204 ?"
+ },
+ {
+  "id": 1625,
+  "registre": "proche",
+  "texte": "Dis-moi, tu fais exprès de rater chaque échéance administrative ou ça vient tout seul ?"
+ },
+ {
+  "id": 2032,
+  "registre": "formel",
+  "texte": "Pourriez-vous préciser pourquoi les charges ont été révisées cette année ?"
+ },
+ {
+  "id": 2563,
+  "registre": "proche",
+  "texte": "Quelle chance d'avoir une maman aussi organisée que toi, on voit bien que le calendrier n'a jamais été ton fort."
+ },
+ {
+  "id": 2743,
+  "registre": "proche",
+  "texte": "ce week-end on part à la mer avec les enfants, on a loué un petit appartement à deux pas de la plage et je te montrerai les photos au retour"
+ },
+ {
+  "id": 991,
+  "registre": "proche",
+  "texte": "félicitations pour ton nouveau poste, t'as bossé dur pour ça"
+ },
+ {
+  "id": 1677,
+  "registre": "formel",
+  "texte": "Auriez-vous l'amabilité de me préciser les pièces à joindre à ma demande d'attestation ?"
+ },
+ {
+  "id": 1674,
+  "registre": "professionnel",
+  "texte": "Est-ce que le client a toujours accès à son espace en ligne depuis le changement de banque ?"
+ },
+ {
+  "id": 898,
+  "registre": "proche",
+  "texte": "pour ta prochaine évaluation mets-toi bien dans la tête que les excuses ne comptent pas, que seuls les résultats comptent, et que jusqu'ici les tiens sont franchement nuls"
+ },
+ {
+  "id": 2952,
+  "registre": "professionnel",
+  "texte": "bonjour, je suis prestataire sur la refonte du site et j'ai besoin de savoir qui valide les textes de la page d'accueil avant que je ne continue"
+ },
+ {
+  "id": 1920,
+  "registre": "professionnel",
+  "texte": "Votre idée de bourse aux équipements est intéressante, mais comme tout ce que vous proposez elle sera mal exécutée, car vous ne terminez jamais rien de ce que vous commencez."
+ },
+ {
+  "id": 1548,
+  "registre": "professionnel",
+  "texte": "Je ne peux malheureusement pas assurer la permanence du mercredi après-midi à cause d'un rendez-vous médical, mais je suis disponible le jeudi, si cela convient à l'équipe d'animation."
+ },
+ {
+  "id": 258,
+  "registre": "proche",
+  "texte": "t'avais besoin de raconter ça devant tt le monde"
+ },
+ {
+  "id": 2085,
+  "registre": "proche",
+  "texte": "Merci d'avoir invité tout ton immeuble pour mon anniversaire, c'était exactement la surprise que j'attendais."
+ },
+ {
+  "id": 602,
+  "registre": "proche",
+  "texte": "c'est quoi ton problème avec les deadlines, sérieux ?"
+ },
+ {
+  "id": 1268,
+  "registre": "proche",
+  "texte": "Ton chat est encore revenu chez nous cette nuit, tu veux que je te le ramène ?"
+ },
+ {
+  "id": 259,
+  "registre": "formel",
+  "texte": "Toutes mes félicitations pour le mariage de votre fille ; nous vous souhaitons une journée merveilleuse."
+ },
+ {
+  "id": 744,
+  "registre": "proche",
+  "texte": "le client a validé la maquette hier soir avec deux petites modifications, je les ai notées dans le fichier de suivi, et je propose qu'on les intègre ensemble demain matin pendant la visio"
+ },
+ {
+  "id": 1466,
+  "registre": "proche",
+  "texte": "Tu peux me redire quel chapitre il faut réviser pour l'interro ?"
+ },
+ {
+  "id": 2522,
+  "registre": "formel",
+  "texte": "Madame, nous ne pouvons que déplorer que votre mauvaise foi ait de nouveau empêché la signature de la convention, et nous en tirerons les conséquences devant la juridiction compétente."
+ },
+ {
+  "id": 1202,
+  "registre": "proche",
+  "texte": "Pourquoi faut-il toujours que ta musique soit à fond le dimanche matin ?"
+ },
+ {
+  "id": 1727,
+  "registre": "formel",
+  "texte": "Notre dossier a été déposé dans les délais, et il appartient à vos services de le traiter ; nous ne tolérerons pas davantage que des fonctionnaires paresseux nous fassent payer leur désorganisation."
+ },
+ {
+  "id": 2777,
+  "registre": "professionnel",
+  "texte": "Excellent choix d'affecter votre stagiaire à la réception, il a eu la franchise de nous dire qu'il ne savait rien."
+ },
+ {
+  "id": 562,
+  "registre": "proche",
+  "texte": "merci d'avoir pensé à moi pour ton anniv, j'adore apprendre les choses par insta"
+ },
+ {
+  "id": 1542,
+  "registre": "proche",
+  "texte": "ça m'embête de dire non mais je ne peux pas être déléguée cette année, entre le travail et les petits je n'aurais pas le temps de faire ça correctement"
+ },
+ {
+  "id": 458,
+  "registre": "formel",
+  "texte": "Pensiez-vous sincèrement que votre départ anticipé de nos vacances passerait inaperçu auprès des autres ?"
+ },
+ {
+  "id": 1130,
+  "registre": "formel",
+  "texte": "Je vous rappelle respectueusement que la garantie légale s'applique, et que votre refus d'y répondre, associé à votre silence, relève d'une mauvaise foi que je ne manquerai pas de signaler."
+ },
+ {
+  "id": 1992,
+  "registre": "proche",
+  "texte": "Merci d'avoir pensé à apporter les gâteaux, c'est exactement ce qu'il fallait après l'entraînement."
+ },
+ {
+  "id": 2084,
+  "registre": "professionnel",
+  "texte": "Merci d'avoir pris le temps de visiter le logement avec nous, vous avez toujours été très disponible."
+ },
+ {
+  "id": 2547,
+  "registre": "professionnel",
+  "texte": "Après relecture de la convention, je pense que nous avions prévu la moitié des vacances d'été chacun, mais je peux me tromper ; je vous serais reconnaissante de me renvoyer le document pour que nous vérifions ensemble."
+ },
+ {
+  "id": 734,
+  "registre": "proche",
+  "texte": "J'ai fini le tableau ce matin et je l'ai déposé dans le dossier partagé, dans le sous-dossier du client, si jamais tu veux y jeter un œil avant la réunion de cet après-midi."
+ },
+ {
+  "id": 1470,
+  "registre": "professionnel",
+  "texte": "Avez-vous reçu le planning des surveillances pour la semaine du 12 ?"
+ },
+ {
+  "id": 613,
+  "registre": "proche",
+  "texte": "C'est toi qui as supprimé le dossier du client, ou il s'est effacé tout seul ?"
+ },
+ {
+  "id": 2391,
+  "registre": "proche",
+  "texte": "félicitations pour la nouvelle place en crèche, on est trop contents pour vous !"
+ },
+ {
+  "id": 857,
+  "registre": "formel",
+  "texte": "Vous prétendez avoir informé votre hiérarchie de votre départ en congé, mais pouvez-vous le prouver ?"
+ },
+ {
+  "id": 1191,
+  "registre": "proche",
+  "texte": "Félicitations pour ton nouveau poste, tu l'as bien mérité !"
+ },
+ {
+  "id": 2418,
+  "registre": "proche",
+  "texte": "franchement, qui va payer le dentiste si c'est pas encore moi ?"
+ },
+ {
+  "id": 2986,
+  "registre": "formel",
+  "texte": "Grâce à votre infinie sagesse, ce groupe de discussion a enfin atteint le niveau de la cour de récréation."
+ },
+ {
+  "id": 2356,
+  "registre": "formel",
+  "texte": "Je me permets de solliciter un rendez-vous avec le médecin coordonnateur afin de discuter du projet de soins de ma mère, et je reste disponible les mardis et jeudis en fin de journée."
+ },
+ {
+  "id": 868,
+  "registre": "proche",
+  "texte": "Tu connais quelqu'un qui cherche un poste de comptable ?"
+ },
+ {
+  "id": 2196,
+  "registre": "formel",
+  "texte": "Notre cabinet constate que vous omettez systématiquement de transmettre vos justificatifs, ce qui démontre soit une grande désinvolture, soit une volonté de nous tromper, et nous agirons en conséquence."
+ },
+ {
+  "id": 1045,
+  "registre": "professionnel",
+  "texte": "Votre collègue m'a promis un geste commercial hier, alors pourquoi ai-je reçu ce matin un message automatique me renvoyant au point de départ ?"
+ },
+ {
+  "id": 1361,
+  "registre": "proche",
+  "texte": "Merci beaucoup d'avoir garé ta voiture sur mon passage, c'était exactement ce dont j'avais besoin ce matin."
+ },
+ {
+  "id": 966,
+  "registre": "proche",
+  "texte": "Ah ouais, vraiment, c'est toi le plus occupé de tout le service, on ne le savait pas."
+ },
+ {
+  "id": 593,
+  "registre": "proche",
+  "texte": "Félicitations pour ton mariage, je suis tellement heureux pour vous deux, vous le méritez !"
+ },
+ {
+  "id": 2067,
+  "registre": "professionnel",
+  "texte": "Vous prétendez avoir prévenu le propriétaire, mais où est le courrier ?"
+ },
+ {
+  "id": 1631,
+  "registre": "professionnel",
+  "texte": "Comment se fait-il que la déclaration n'ait pas été validée avant l'échéance fixée par le service des impôts ?"
+ },
+ {
+  "id": 2584,
+  "registre": "formel",
+  "texte": "Je ne doute pas un instant de la sincérité de vos promesses : comme les précédentes, elles seront tenues avec une ponctualité remarquable."
+ },
+ {
+  "id": 2115,
+  "registre": "professionnel",
+  "texte": "Est-ce là votre idée d'un déménagement organisé, laisser les cartons dans l'escalier toute la nuit ?"
+ },
+ {
+  "id": 2188,
+  "registre": "proche",
+  "texte": "Merci d'avoir aidé à porter mes cartons, sans toi je serais encore dans l'escalier."
+ },
+ {
+  "id": 2005,
+  "registre": "formel",
+  "texte": "Madame, je me vois dans l'obligation de vous informer que, faute de paiement sous quinze jours, le bail sera résilié et vous serez tenue responsable de l'ensemble des conséquences de votre négligence."
+ },
+ {
+  "id": 138,
+  "registre": "proche",
+  "texte": "je ne me sens pas à l'aise de partir en vacances avec toute ta famille cet été, mais je serais ravie de passer quelques jours rien que tous les deux avant"
+ },
+ {
+  "id": 1571,
+  "registre": "proche",
+  "texte": "continue comme ça champion, un jour peut-être tu arriveras à l'heure en cours"
+ },
+ {
+  "id": 2027,
+  "registre": "proche",
+  "texte": "Si tu continues à ramener ton copain tous les soirs sans participer aux charges, je dirai à tout le monde dans l'immeuble que tu abuses de notre gentillesse."
+ },
+ {
+  "id": 2534,
+  "registre": "proche",
+  "texte": "Je sais que le planning de Noël te contrarie, et moi aussi je le trouve compliqué ; on pourrait en reparler autour d'un café mardi pour trouver une solution qui convienne à tout le monde."
+ },
+ {
+  "id": 1951,
+  "registre": "professionnel",
+  "texte": "J'ai été surpris par l'ordre du jour, car je pensais que nous parlerions de la sécurité du gymnase, mais je comprends que les finances soient prioritaires et je prépare ma remarque pour la prochaine séance."
+ },
+ {
+  "id": 56,
+  "registre": "formel",
+  "texte": "Souhaitez-vous que je répète une quatrième fois ce que vous avez déjà parfaitement entendu ?"
+ },
+ {
+  "id": 792,
+  "registre": "proche",
+  "texte": "merci d'avoir rangé le dossier partagé, c'est tellement plus simple de s'y retrouver maintenant"
+ },
+ {
+  "id": 512,
+  "registre": "professionnel",
+  "texte": "Je serai ravi de vous revoir pour fêter vos trente ans, à condition que vous fassiez un effort sur votre attitude, car personne n'a oublié la façon dont vous avez traité les invités la dernière fois."
+ },
+ {
+  "id": 466,
+  "registre": "proche",
+  "texte": "Tu as eu le temps de lire mon message ou je te le renvoie plus tard"
+ },
+ {
+  "id": 886,
+  "registre": "proche",
+  "texte": "On t'a recruté pour renforcer l'équipe, pas pour passer tes journées à critiquer les décisions de Marc, donc soit tu t'impliques vraiment, soit tu laisses la place à quelqu'un qui en a envie."
+ },
+ {
+  "id": 2135,
+  "registre": "professionnel",
+  "texte": "Peut-on décaler la réunion de colocation à jeudi dix-huit heures ?"
+ },
+ {
+  "id": 2442,
+  "registre": "professionnel",
+  "texte": "Pensez-vous que ce soit un exemple à donner à un adolescent, de ne jamais tenir sa parole ?"
+ },
+ {
+  "id": 2278,
+  "registre": "formel",
+  "texte": "Existe-t-il toujours une place en accueil de jour pour le mois de février ?"
+ },
+ {
+  "id": 874,
+  "registre": "professionnel",
+  "texte": "Vous n'avez jamais eu de retour sur la grille de salaires de l'an dernier ?"
+ },
+ {
+  "id": 2870,
+  "registre": "professionnel",
+  "texte": "Pouvez-vous me dire si la livraison est encore prévue pour vendredi ?"
+ },
+ {
+  "id": 2611,
+  "registre": "proche",
+  "texte": "t'es sérieux tu me demandes de baisser le prix apres avoir raye la table"
+ },
+ {
+  "id": 1336,
+  "registre": "proche",
+  "texte": "on a commencé la salle de bain hier et ça va faire pas mal de bruit pendant une dizaine de jours, désolé d'avance, dis-moi si un horaire te pose vraiment problème et je m'adapte"
+ },
+ {
+  "id": 1861,
+  "registre": "proche",
+  "texte": "tu sais à quelle heure commence la répèt de jeudi ?"
+ },
+ {
+  "id": 563,
+  "registre": "proche",
+  "texte": "Super, tu m'as dit que tu me rendrais l'argent bientôt, j'ai hâte de voir ce que veut dire bientôt dans ton dictionnaire."
+ },
+ {
+  "id": 1574,
+  "registre": "professionnel",
+  "texte": "Quelle rigueur dans ce compte rendu, on sent que vous avez écouté la moitié de la réunion avec beaucoup d'attention."
+ },
+ {
+  "id": 823,
+  "registre": "proche",
+  "texte": "pourquoi tu m'as mis en copie du mail si c'était pour m'enfoncer devant tout le monde"
+ },
+ {
+  "id": 1794,
+  "registre": "professionnel",
+  "texte": "Merci d'avoir relancé l'assurance ce matin, le dossier avance enfin grâce à vous."
+ },
+ {
+  "id": 1868,
+  "registre": "proche",
+  "texte": "Quelqu'un a les clés du local, ou je dois passer chez la trésorière avant ?"
+ },
+ {
+  "id": 1150,
+  "registre": "professionnel",
+  "texte": "Pourriez-vous m'indiquer comment mettre en pause mon abonnement pendant trois mois, car je serai en déplacement à l'étranger et je souhaite le reprendre à mon retour sans perdre mes avantages"
+ },
+ {
+  "id": 599,
+  "registre": "formel",
+  "texte": "Nous vous remercions du fond du cœur pour votre hospitalité durant ces vacances, nous en garderons un souvenir ému."
+ },
+ {
+  "id": 2140,
+  "registre": "proche",
+  "texte": "Tu es vraiment la meilleure des colocs, toujours là quand on a besoin de toi."
+ },
+ {
+  "id": 2310,
+  "registre": "professionnel",
+  "texte": "Le docteur Martin est disponible mardi pour un point sur l'état de Mme Blanc, mais il a précisé que si la famille ne se présente pas à l'heure cette fois, il ne reconduira pas le rendez-vous."
+ },
+ {
+  "id": 673,
+  "registre": "professionnel",
+  "texte": "Qui est en copie de ce mail, afin que je sache à qui répondre ?"
+ },
+ {
+  "id": 2796,
+  "registre": "professionnel",
+  "texte": "Vous êtes toujours aussi attentifs aux détails, merci pour cette chambre parfaitement préparée."
+ },
+ {
+  "id": 1205,
+  "registre": "proche",
+  "texte": "Tu te rends compte que ta haie mange la moitié de mon jardin ?"
+ },
+ {
+  "id": 1799,
+  "registre": "formel",
+  "texte": "Nous tenons à vous féliciter pour l'accueil chaleureux réservé aux usagers à votre guichet."
+ },
+ {
+  "id": 974,
+  "registre": "professionnel",
+  "texte": "Je vous félicite pour la rapidité avec laquelle vous avez traité ce dossier, trois semaines, c'est presque un exploit."
+ },
+ {
+  "id": 2895,
+  "registre": "proche",
+  "texte": "Je finis le montage demain matin comme prévu, mais sache que tu as encore gâché l'ambiance du tournage avec tes remarques déplacées, et tout le monde en parle dans ton dos."
+ },
+ {
+  "id": 574,
+  "registre": "professionnel",
+  "texte": "Je vous félicite pour votre ponctualité légendaire, nous n'attendions que vous depuis une heure pour commencer le dîner."
+ },
+ {
+  "id": 2012,
+  "registre": "formel",
+  "texte": "Le bail prévoit-il la possibilité d'accueillir un troisième colocataire"
+ }
+]

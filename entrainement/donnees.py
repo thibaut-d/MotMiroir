@@ -81,6 +81,14 @@ def historiques(phrases, bilan):
     return sortie
 
 
+def ajoutees(chemin):
+    """Phrases ajoutées, dont seul le statut est connu : elles n'instruisent que la tête « rouge »."""
+    lignes = [json.loads(l) for l in Path(chemin).read_text(encoding="utf-8").splitlines()]
+    return [{"texte": l["texte"], "registre": l["registre"], "message": f"ajout-{l['id']}", "index": 0, "cible": "",
+             "criteres": {}, "atouts": {}, "augmente": True, "connus": {"rouge"},
+             "cibles": {"rouge"} if l["groupe"] == "blessante" else set()} for l in lignes if not l["rejets"]]
+
+
 def equilibrer(historique):
     """Ajoute `part` : les questions anodines pèsent en tout autant que les questions à problème, et de
     même pour les phrases de plus de 20 mots. Une phrase des deux sortes prend la plus petite part."""

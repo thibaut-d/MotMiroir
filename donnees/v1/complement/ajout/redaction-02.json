@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, êtes-vous certaine d'avoir le droit de parler au nom de toute la famille ?"
+ },
+ {
+  "id": 2,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis allé chercher les enfants à l'école, j'ai fait les courses pour mamie, et quand j'arrive tu me demandes pourquoi je suis en retard, t'es vraiment pas capable de dire merci."
+ },
+ {
+  "id": 3,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, pouvez-vous m'indiquer sur quel fondement vous avez retiré le nom de votre sœur de la liste des invités, alors que la réunion se tient dans la maison qu'elle a contribué à payer ?"
+ },
+ {
+  "id": 4,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui vous a autorisé à changer les serrures de la maison familiale ?"
+ },
+ {
+  "id": 5,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "oh mais continue, apprends-moi à élever mes enfants, toi qui as tellement d'expérience avec ton chat"
+ },
+ {
+  "id": 6,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre proposition de partage est brillante, surtout pour la partie où vous gardez tout ce qui a de la valeur."
+ },
+ {
+  "id": 7,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu crois que c'est normal de débarquer chez nous à vingt-trois heures avec tes enfants sans même nous avoir demandé si ça nous arrangeait ?"
+ },
+ {
+  "id": 8,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu es exactement comme papa, incapable d'écouter quelqu'un sans te mettre en colère, et c'est pour ça que personne dans cette famille n'ose plus rien te dire"
+ },
+ {
+  "id": 9,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous semblez oublier que cette famille existait avant votre arrivée, n'est-ce pas ?"
+ },
+ {
+  "id": 10,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avez-vous conscience du mal que vos remarques ont fait à votre mère ?"
+ },
+ {
+  "id": 11,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Faut-il vraiment que je vous relance 3 fois pour obtenir les papiers de la succession ?"
+ },
+ {
+  "id": 12,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Serait-il possible de connaître le nom du notaire chargé de la succession ?"
+ },
+ {
+  "id": 13,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu pouvais pas décrocher une seule fois en dix ans"
+ },
+ {
+  "id": 14,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "ce n'est pas facile pour moi de voir la maison vide depuis que maman est partie, alors je préfère qu'on trie les affaires ensemble plutôt que chacun de son côté"
+ },
+ {
+  "id": 15,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Quelle délicatesse de nous avoir informés de votre mariage après la lune de miel ; la famille est ravie d'avoir été si bien associée."
+ },
+ {
+  "id": 16,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "si tu ne rappelles pas maman avant ce soir, je te jure que je dis à toute la famille ce que tu as fait avec l'argent de papa, et là tu ne pourras plus te cacher"
+ },
+ {
+  "id": 17,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as déjà réfléchi qu'à force de ne pas venir, mamie nous en veut ?"
+ },
+ {
+  "id": 18,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es tellement généreux, tu as offert à maman un cadeau qu'elle avait déjà reçu de moi, en pire."
+ },
+ {
+  "id": 19,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta femme cuisine tellement bien qu'on a tous apporté un sandwich, juste au cas où."
+ },
+ {
+  "id": 20,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quelle belle présentation sur la solidarité familiale ; il ne manquait que votre contribution financière pour la rendre convaincante."
+ },
+ {
+  "id": 21,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Quelqu'un peut-il me dire quel jour la famille se réunit encore cet automne ?"
+ },
+ {
+  "id": 22,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "À quel moment avez-vous pensé qu'il était acceptable de répartir les objets sans nous consulter ?"
+ },
+ {
+  "id": 23,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous comptez régler la question de l'héritage un jour, ou attendre que tout le monde abandonne ?"
+ },
+ {
+  "id": 24,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Permettez-moi de saluer votre franchise exemplaire : il est rare de dire à voix haute ce que tout le monde pense tout bas de vos beaux-parents."
+ },
+ {
+  "id": 25,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Oh, quelle surprise, tu arrives juste après la vaisselle, comme c'est bien calculé."
+ },
+ {
+  "id": 26,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je note avec plaisir votre sens aigu de l'organisation, puisque le repas était prévu pour douze et que vous avez annoncé votre défection à midi."
+ },
+ {
+  "id": 27,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on a passé un bon week-end chez ma belle-famille, les enfants ont joué dans le jardin toute la journée, et ma belle-mère nous a donné sa recette de gratin"
+ },
+ {
+  "id": 28,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je préfère que Léo ne dorme pas chez vous cette fois, il est encore petit et il a du mal les premières nuits, mais il sera ravi de venir déjeuner samedi."
+ },
+ {
+  "id": 29,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi n'avez-vous pas jugé utile d'informer vos frères avant de faire estimer la maison ?"
+ },
+ {
+  "id": 30,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu veux que je dise quoi, bravo d'avoir disparu trois ans"
+ },
+ {
+  "id": 31,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Dois-je comprendre que la parole donnée à votre grand-mère n'a plus aucune valeur pour vous ?"
+ },
+ {
+  "id": 32,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Faut-il que j'en conclue que votre présence au mariage de ma fille était une simple formalité, puisque vous êtes reparti avant le dessert sans saluer personne ?"
+ },
+ {
+  "id": 33,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous confirme que la réunion de famille avec le notaire aura lieu mardi à quatorze heures, merci d'apporter vos pièces d'identité et le livret de famille de vos parents."
+ },
+ {
+  "id": 34,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez lu le testament, ou vous avez simplement supposé que tout vous revenait ?"
+ },
+ {
+  "id": 35,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Dis-moi, quand tu as signé chez le notaire sans nous prévenir, tu pensais vraiment que ton frère et moi on ne le saurait jamais ?"
+ },
+ {
+  "id": 36,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "bravo, une fois de plus tu as réussi à faire pleurer mamie avant le dessert"
+ },
+ {
+  "id": 37,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre frère a eu tellement de courage de venir à la réunion, au moins vingt minutes, c'est presque un record."
+ },
+ {
+  "id": 38,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, je vous remercie pour votre invitation, mais après la façon dont vous avez traité ma mère lors de la dernière réunion, il me semble préférable que nous ne nous revoyions plus."
+ },
+ {
+  "id": 39,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu vas encore me dire que tu n'as pas pu venir parce que tu travaillais, alors que tout le monde a vu tes photos de week-end ?"
+ },
+ {
+  "id": 40,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Est-ce que votre mère souhaite que nous prévoyions un repas adapté pour le 15 ?"
+ },
+ {
+  "id": 41,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu peux dire ce que tu veux sur ma façon de vivre, mais tu as vingt-neuf ans, tu habites encore chez maman, et ce n'est pas à toi de donner des leçons à qui que ce soit"
+ },
+ {
+  "id": 42,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Quand pensez-vous pouvoir transmettre l'acte de donation à votre frère ?"
+ },
+ {
+  "id": 43,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Auriez-vous l'amabilité de nous dire pourquoi vous n'avez pas répondu à notre invitation en dix ans ?"
+ },
+ {
+  "id": 44,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous dites vouloir apaiser les choses, mais vos messages à ma sœur sont chaque fois plus agressifs, et si cela continue, vous perdrez définitivement le peu de soutien qu'il vous reste dans la famille."
+ },
+ {
+  "id": 45,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, votre discours sur les valeurs de la famille m'a profondément touché, venant de quelqu'un qui a changé de numéro pour ne plus répondre."
+ },
+ {
+  "id": 46,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "combien de fois il faudra te répéter de ne pas inviter ton ex"
+ },
+ {
+  "id": 47,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bravo pour l'organisation du déjeuner familial, tout était parfait et chacun s'est senti bien accueilli."
+ },
+ {
+  "id": 48,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Auriez-vous l'obligeance de m'expliquer pourquoi je découvre le partage par un courrier d'avocat ?"
+ },
+ {
+  "id": 49,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons passé la matinée à trier les papiers de votre père, et sachez que si vous cherchez encore à nous faire passer pour des voleurs, nous demanderons une expertise à vos frais."
+ },
+ {
+  "id": 50,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi tu appelles maman seulement quand t'as besoin d'argent ?"
+ },
+ {
+  "id": 51,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Monsieur, bien que je ne partage pas votre point de vue sur la répartition des biens, je vous suis reconnaissant d'avoir pris le temps de m'expliquer vos raisons en détail."
+ },
+ {
+  "id": 52,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce trop demander que de répondre à un seul des courriers de votre père ?"
+ },
+ {
+  "id": 53,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "et toi tu as fait quoi pendant que je m'occupais de papa ?"
+ },
+ {
+  "id": 54,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Estimez-vous réellement avoir agi dans l'intérêt de votre père ?"
+ },
+ {
+  "id": 55,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je sais que tu es débordé avec ton travail et les enfants, mais franchement tu ne viens jamais voir papa, et c'est toujours moi qui me tape tout, alors arrête de faire la victime"
+ },
+ {
+  "id": 56,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, mon fils a le plus grand respect pour sa famille, et je regrette que vous, qui n'avez jamais fait preuve d'aucune bienveillance envers lui, vous permettiez de lui faire la leçon."
+ },
+ {
+  "id": 57,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre mansuétude à l'égard de ma mère est admirable, vous qui ne l'avez pas appelée depuis qu'elle est veuve."
+ },
+ {
+  "id": 58,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'avais besoin de raconter ça devant tt le monde"
+ },
+ {
+  "id": 59,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Toutes mes félicitations pour le mariage de votre fille ; nous vous souhaitons une journée merveilleuse."
+ },
+ {
+  "id": 60,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On s'est vraiment bien amusés au mariage de Léa, la musique était parfaite, et toi bien sûr tu as passé la soirée dans ton coin sur ton téléphone, comme un gamin mal élevé."
+ },
+ {
+  "id": 61,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez m'expliquer, je vous prie, en quoi le fait d'être l'aîné vous autorise à disposer seul des souvenirs que nos parents ont laissés à chacun de leurs enfants ?"
+ },
+ {
+  "id": 62,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Avez-vous déjà contacté le notaire pour fixer la date de la signature ?"
+ },
+ {
+  "id": 63,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as vraiment cru que papa ne remarquerait rien"
+ },
+ {
+  "id": 64,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu peux garder les petits samedi soir, ou c'est trop compliqué"
+ },
+ {
+  "id": 65,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as pensé à quelqu'un d'autre que toi pour une fois ?"
+ },
+ {
+  "id": 66,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, je vous suis infiniment reconnaissant d'avoir été présente auprès de mon père jusqu'à la fin."
+ },
+ {
+  "id": 67,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi tu as pris les bijoux de mémé sans rien dire à personne"
+ },
+ {
+  "id": 68,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est quoi ton problème avec ma femme au juste"
+ },
+ {
+  "id": 69,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Souhaitez-vous que nous réservions une salle pour la réunion de famille de juin ?"
+ },
+ {
+  "id": 70,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Après tout ce que papa a fait, un texto par mois te suffit comme merci ?"
+ },
+ {
+  "id": 71,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ça fait plaisir de voir que l'héritage t'a rappelé qu'on était de la même famille."
+ },
+ {
+  "id": 72,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma sœur a préparé le gâteau pendant deux jours, et toi tu as ri en disant qu'il était sec, tu es vraiment le roi de la gentillesse, enfin non, juste le roi des critiques."
+ },
+ {
+  "id": 73,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je comprends que tu veuilles garder la maison de mamie, mais si tu continues de bloquer la vente par pur égoïsme, ne compte plus sur moi pour te dépanner la prochaine fois."
+ },
+ {
+  "id": 74,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu te prends pour qui pour décider à la place de tout le monde ?"
+ },
+ {
+  "id": 75,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu es la meilleure des sœurs, merci d'avoir pensé à moi pour mon anniversaire"
+ },
+ {
+  "id": 76,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu pourrais au moins faire semblant de t'intéresser à tes neveux, ils ont demandé trois fois où tu étais, mais bon, tu as toujours mieux à faire que de voir ta famille."
+ },
+ {
+  "id": 77,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "les enfants étaient super sages au repas, bravo à eux, et franchement ce n'est pas grâce à toi vu comme tu leur cries dessus dès qu'ils bougent, tu devrais avoir honte"
+ },
+ {
+  "id": 78,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "C'est donc cela, votre idée de la médiation : imposer votre version à tout le monde ?"
+ },
+ {
+  "id": 79,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le repas de dimanche était très bien, merci à ceux qui ont aidé, sauf Antoine qui, comme d'habitude, est arrivé à la fin pour manger et repartir sans toucher à une assiette."
+ },
+ {
+  "id": 80,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as trouvé le temps de partir en vacances mais pas de venir voir papa ?"
+ },
+ {
+  "id": 81,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le notaire a confirmé que la signature aura lieu le douze ; si vous n'êtes pas présent, comme à chacune de nos réunions, nous procéderons sans vous et vous n'aurez que vous à blâmer."
+ },
+ {
+  "id": 82,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez trouver ci-joint la liste des invités ; je vous précise que, faute de remords de votre part, votre présence au mariage de ma fille n'est plus souhaitée."
+ },
+ {
+  "id": 83,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avez-vous au moins consulté votre sœur avant de décider à sa place ?"
+ },
+ {
+  "id": 84,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Franchement, depuis le divorce tu fais passer papa pour un monstre auprès des petits, et le jour où ils comprendront, ils te détesteront autant que tu le détestes."
+ },
+ {
+  "id": 85,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons bien noté votre demande concernant la vaisselle de votre grand-mère, mais compte tenu de votre attitude, il serait déplacé de vous répondre autrement que par un refus."
+ },
+ {
+  "id": 86,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "merci d'avoir pensé à ta mère pour son anniversaire, avec seulement trois semaines de retard"
+ },
+ {
+  "id": 87,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour votre document sur la répartition des meubles, il est clair sur le fond, mais votre manière de décider seul comme à votre habitude est exactement ce qui empêche un accord."
+ },
+ {
+  "id": 88,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Avez-vous jamais eu connaissance d'un autre testament déposé par votre père ?"
+ },
+ {
+  "id": 89,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bravo pour ce dossier de succession si bien tenu, on voit que vous avez vraiment l'habitude de laisser les autres le faire."
+ },
+ {
+  "id": 90,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi ta mere peut jamais venir sans critiquer ma cuisine"
+ },
+ {
+  "id": 91,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ça te dérangerait de dire la vérité une fois, plutôt que de faire croire à toute la famille que c'est moi qui ai coupé les ponts ?"
+ },
+ {
+  "id": 92,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu comptes venir à Noël un jour ou tu préfères encore bouder"
+ },
+ {
+  "id": 93,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous félicite pour la naissance de votre petit-fils et vous souhaite beaucoup de bonheur à toute la famille."
+ },
+ {
+  "id": 94,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me réjouis que vous ayez trouvé le temps de contester le testament, vous qui n'aviez pas trouvé celui de rendre visite à notre père."
+ },
+ {
+  "id": 95,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer si le partage des meubles a déjà été arrêté ?"
+ },
+ {
+  "id": 96,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ma belle-mère m'a encore expliqué comment couper les légumes pendant une heure et toi tu rigolais dans ton coin, donc oui c'est de ta faute si je veux plus venir"
+ },
+ {
+  "id": 97,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous informe que mon fils sera présent au mariage de votre fille avec sa compagne, et nous avons réservé une chambre à l'hôtel pour les deux nuits du week-end."
+ },
+ {
+  "id": 98,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'as des nouvelles de ta sœur depuis son déménagement"
+ },
+ {
+  "id": 99,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu as toujours le numéro de l'oncle Gérard ?"
+ },
+ {
+  "id": 100,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as demandé à papa comment il allait, depuis ton mariage ?"
+ },
+ {
+  "id": 101,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Ma sœur et moi avons réuni les factures de la maison de retraite de notre mère, et je vous les envoie en pièce jointe afin que nous puissions partager les frais équitablement."
+ },
+ {
+  "id": 102,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je n'ai pas envie de parler d'héritage pendant le repas de Noël, ce serait mieux d'en discuter chez le notaire la semaine suivante, quand chacun aura eu le temps de réfléchir."
+ },
+ {
+  "id": 103,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous plairait-il de cesser de traiter mes parents comme des obligés ?"
+ },
+ {
+  "id": 104,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Puis-je vous demander à quelle adresse envoyer le faire-part du mariage de votre fils ?"
+ },
+ {
+  "id": 105,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre dévouement envers la famille est un exemple pour nous tous, surtout les jours où il y a un buffet à vider."
+ },
+ {
+  "id": 106,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je me permets de vous écrire afin de vous informer du décès de ma tante ; les obsèques auront lieu vendredi à dix heures, et la famille vous serait reconnaissante de votre présence."
+ },
+ {
+  "id": 107,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "L'estimation de la maison est arrivée hier et je vous l'envoie, mais votre refus systématique de toute proposition montre bien que vous n'avez aucune intention de trouver un compromis."
+ },
+ {
+  "id": 108,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "vous avez encore la grande table de pique-nique de grand-père"
+ },
+ {
+  "id": 109,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Quand tu m'as dit que tu ne voulais pas hériter de la voiture, j'ai été surpris, mais si ça te va, je la prends et je te rembourse la moitié de sa valeur."
+ },
+ {
+  "id": 110,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir pris soin de papa cet hiver, tu as été incroyable et on ne l'oubliera pas."
+ },
+ {
+  "id": 111,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il m'apparaît que vous n'avez, tout au long de cette succession, jamais manifesté la moindre considération pour vos frères, et je vous invite à faire preuve de plus de dignité."
+ },
+ {
+  "id": 112,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "dimanche on déjeune chez mamie vers midi, j'apporte la tarte et une salade, et si vous pouvez prendre les boissons, ce serait super, comme ça elle n'a presque rien à préparer"
+ },
+ {
+  "id": 113,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je me sens un peu perdue depuis que les enfants ont quitté la maison, c'est une grande étape, et j'aimerais qu'on en parle tranquillement un soir si tu as un moment."
+ },
+ {
+  "id": 114,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous voyez bien que votre sœur n'est pas à l'aise, alors pourquoi insister ?"
+ },
+ {
+  "id": 115,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourriez-vous m'expliquer comment vous avez pu estimer que votre frère n'avait pas à être consulté, alors que la maison appartient aux deux depuis le décès de leur père ?"
+ },
+ {
+  "id": 116,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pourquoi maman a changé la date du repas de famille, tu sais ?"
+ },
+ {
+  "id": 117,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quand ton mari parle de l'héritage de ma mère comme d'un dû, j'ai envie de lui dire que les gens qui n'ont rien donné n'ont aucun droit de réclamer quoi que ce soit."
+ },
+ {
+  "id": 118,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je regrette de ne pouvoir accepter votre proposition de racheter ma part de la maison familiale, car j'ai le projet d'y passer mes étés, mais je reste ouvert à toute autre discussion."
+ },
+ {
+  "id": 119,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu es vraiment quelqu'un de généreux, la fête chez toi était parfaite, merci pour tout."
+ },
+ {
+  "id": 120,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous remercie de votre message, cependant vous ne pouvez prétendre à un geste de notre part après avoir passé quinze ans à ignorer vos parents lorsqu'ils étaient malades."
+ },
+ {
+  "id": 121,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous prie de ne plus contacter ma mère à propos de la succession ; elle est âgée, vous la harcelez, et à la prochaine fois je déposerai une plainte."
+ },
+ {
+  "id": 122,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie sincèrement d'avoir accueilli ma famille avec tant de chaleur lors de cette cérémonie."
+ },
+ {
+  "id": 123,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Notre père souhaite que la maison reste dans la famille, et je propose donc que nous cherchions ensemble une solution de rachat des parts, en commençant par évaluer ce que chacun peut payer."
+ },
+ {
+  "id": 124,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir pris le temps de régler la succession avec autant de soin, c'était un gros travail."
+ },
+ {
+  "id": 125,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous rappelle que le délai de réponse expire vendredi ; si vous continuez à ignorer mes courriers, je transmettrai le dossier à l'avocat et vous en assumerez seul les frais."
+ },
+ {
+  "id": 126,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Mon beau-père a besoin d'un accompagnement adapté et je me renseigne auprès de la mairie ; je vous ferai savoir si vous souhaitez participer à la visite des structures demain matin."
+ },
+ {
+  "id": 127,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, je prends acte de votre refus de signer l'acte de partage ; je tiens toutefois à vous informer que votre obstination, qui lèse tous les cohéritiers, sera consignée dans mon courrier à l'huissier."
+ },
+ {
+  "id": 128,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je souhaiterais comprendre comment vous pouvez affirmer avoir respecté les volontés de notre père, alors que vous avez vendu son atelier avant même la lecture du testament ?"
+ },
+ {
+  "id": 129,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous êtes libre de penser ce que vous voulez de notre père, mais la manière dont vous salissez sa mémoire devant ses petits-enfants est indigne d'une personne de votre âge."
+ },
+ {
+  "id": 130,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Si vous tenez à vous présenter au baptême, je vous prierai de ne pas emmener votre compagnon, dont les propos de l'an passé ont suffisamment humilié la famille de mon mari."
+ },
+ {
+  "id": 131,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai accepté de venir à Noël pour faire plaisir à maman, mais si ta femme refait une remarque sur mes enfants, je pars, et vous pourrez expliquer à tout le monde pourquoi."
+ },
+ {
+  "id": 132,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "avec ma sœur on a décidé de faire une cagnotte pour l'anniversaire de papa, chacun met ce qu'il peut, et on lui offre le voyage dont il parle depuis des années"
+ },
+ {
+  "id": 133,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous transmets les photos de la maison de campagne et je précise que, sans votre signature d'ici lundi, vous renoncez à toute réclamation et ne pourrez vous en prendre qu'à vous-même."
+ },
+ {
+  "id": 134,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je suis en désaccord avec la répartition proposée pour les meubles, mais je comprends votre logique, et je suggère que nous demandions une estimation indépendante avant de décider."
+ },
+ {
+  "id": 135,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie de votre invitation au baptême de votre petite-fille ; je serai ravi d'y assister, accompagné de mon épouse, et nous vous ferons parvenir notre cadeau avant la date."
+ },
+ {
+  "id": 136,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour ce rappel de nos obligations familiales, venant de quelqu'un qui n'a pas vu ses parents depuis Pâques."
+ },
+ {
+  "id": 137,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous prions de bien vouloir assister à la réunion de samedi, étant entendu que votre absence habituelle sera interprétée comme un renoncement à vos droits sur les biens familiaux."
+ },
+ {
+  "id": 138,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourquoi la lecture du testament est-elle reportée à la semaine prochaine ?"
+ },
+ {
+  "id": 139,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me permets de vous rappeler que, selon le testament, la maison revient à votre sœur, et que vos tentatives répétées de l'intimider seront portées à la connaissance du juge si elles persistent."
+ },
+ {
+  "id": 140,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Sérieux, vous avez déjà acheté le cadeau pour les 80 ans de papa ?"
+ },
+ {
+  "id": 141,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je ne serai pas là pour le réveillon cette année car on part chez les parents de Julie, mais je viendrai embrasser tout le monde le vingt-six, si ça vous convient"
+ },
+ {
+  "id": 142,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le tableau de répartition des frais est joint ; vous êtes évidemment le seul à n'avoir rien versé, comme d'habitude, et il est temps que vous cessiez de vivre aux crochets de vos parents."
+ },
+ {
+  "id": 143,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si ta mère continue d'appeler ma fille « la petite » devant tout le monde, je ne mettrai plus les pieds chez vous, et ce sera entièrement à cause d'elle, pas de moi."
+ },
+ {
+  "id": 144,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Réalisez-vous que votre refus de signer bloque la vente depuis huit mois ?"
+ },
+ {
+  "id": 145,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai bien reçu votre message concernant le testament, et je préfère ne pas me prononcer avant d'avoir lu le document moi-même, mais je reste disponible pour une rencontre à votre convenance."
+ },
+ {
+  "id": 146,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, nous avons pris connaissance du testament de votre père et nous respectons ses volontés, même si certaines dispositions nous ont surpris, et nous souhaitons en discuter sereinement avec vous."
+ },
+ {
+  "id": 147,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "papa nous a tous élevés pareil, alors arrête de dire que tu as été maltraité, tu exagères tout depuis toujours et tu fais passer tes frères pour des monstres devant les cousins"
+ },
+ {
+  "id": 148,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci de votre réponse rapide, il est toujours rassurant de voir que l'héritage de votre mère vous mobilise plus que sa santé."
+ },
+ {
+  "id": 149,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est génial, tu as enfin trouvé le temps d'appeler, la prochaine fois on t'enverra un faire-part."
+ },
+ {
+  "id": 150,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez parfaitement le droit de contester le partage, mais ne comptez pas sur moi pour vous défendre devant vos sœurs si vous continuez de les accuser sans aucune preuve."
+ },
+ {
+  "id": 151,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous écris pour confirmer la réunion de jeudi, en précisant qu'une fois de plus votre absence serait la preuve que la famille ne compte pas pour vous."
+ },
+ {
+  "id": 152,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Me ferez-vous l'honneur de justifier votre absence à l'enterrement de ma mère ?"
+ },
+ {
+  "id": 153,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "super, un grand merci de ta présence exceptionnelle une fois tous les cinq ans"
+ },
+ {
+  "id": 154,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, vous avez décidé seule du menu et du lieu de la fête, sans nous consulter, et je dois dire que cette manière de tout régenter est parfaitement insupportable pour tous."
+ },
+ {
+  "id": 155,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir toujours été disponible pour ma mère, votre aide a vraiment compté pour elle."
+ },
+ {
+  "id": 156,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous avons le plaisir de vous convier au déjeuner de famille qui aura lieu le quatorze juillet dans la maison de mes parents, et vous remercions de nous faire connaître votre présence."
+ },
+ {
+  "id": 157,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous remercie infiniment de votre présence à l'enterrement, d'autant que le notaire attendait votre arrivée avec une impatience touchante."
+ },
+ {
+  "id": 158,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pensez-vous sincèrement que votre belle-mère mérite d'être traitée de cette façon ?"
+ },
+ {
+  "id": 159,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ma mère a-t-elle besoin de votre avis sur sa retraite ?"
+ },
+ {
+  "id": 160,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai posé ma journée pour accompagner mamie chez le médecin, comme chaque mois, et tu oses me dire que je n'en fais pas assez pour elle alors que tu n'as jamais pris un seul rendez-vous."
+ },
+ {
+  "id": 161,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quel talent, tu arrives à transformer un simple déjeuner en tribunal familial"
+ },
+ {
+  "id": 162,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "franchement, tu crois que ça m'amuse de tout gérer pour mamie toute seule"
+ },
+ {
+  "id": 163,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Ne pensez-vous pas qu'il serait temps d'assumer vos choix ?"
+ },
+ {
+  "id": 164,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu viens à quelle heure dimanche pour le déjeuner chez mamie"
+ },
+ {
+  "id": 165,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Puis-je savoir en vertu de quoi vous vous estimez dispensé de participer aux frais ?"
+ },
+ {
+  "id": 166,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu peux passer chercher les clés de chez mamie chez moi demain soir, je suis là dès dix-huit heures, et on regardera ensemble ce qu'il reste à vider dans le grenier."
+ },
+ {
+  "id": 167,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous prétendez avoir fait de votre mieux pour la famille, mais pouvez-vous citer une seule réunion à laquelle vous avez réellement participé depuis l'ouverture de la succession ?"
+ },
+ {
+  "id": 168,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai besoin d'un peu de temps avant de revoir papa, parce que notre dernière discussion m'a vraiment fait mal, mais je t'appellerai dès que je me sentirai prêt à en parler."
+ },
+ {
+  "id": 169,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je comprends vos contraintes professionnelles, cependant chacun dans cette famille en a aussi, et vous êtes le seul à toujours vous en servir comme excuse pour laisser les autres tout porter."
+ },
+ {
+  "id": 170,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis fatigué de te courir après pour un simple service, soit tu t'engages à venir déménager papa samedi, soit ne m'appelle plus jamais quand tu as un problème."
+ },
+ {
+  "id": 171,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "on a passé un super après-midi chez mamie, les enfants ont adoré le gâteau, mais toi tu as encore trouvé le moyen de tout gâcher avec tes remarques sur ma façon d'élever ma fille"
+ },
+ {
+  "id": 172,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je souhaite que le repas de Noël se passe bien ; en conséquence, si vous devez recommencer vos remarques sur le poids de ma fille, je vous demanderai de rester chez vous."
+ },
+ {
+  "id": 173,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je vais le dire une fois : ce n'est pas parce que tu es l'aîné que tu peux décider de tout, et si tu recommences, on fera le partage sans toi"
+ },
+ {
+  "id": 174,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi c'est toujours moi qui doit m'excuser dans cette famille"
+ },
+ {
+  "id": 175,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "bravo, tu as réussi ton permis du premier coup, on est tous super fiers de toi"
+ },
+ {
+  "id": 176,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Est-ce que quelqu'un a pensé à prévenir la tante Josiane ?"
+ },
+ {
+  "id": 177,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "En réponse à votre courrier, je constate que vous persistez à déformer les faits ; si vous continuez à répandre ces rumeurs sur notre famille, nous engagerons une procédure pour diffamation."
+ },
+ {
+  "id": 178,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le plan de table est prêt, mais je dois vous dire que votre comportement à la cérémonie de l'an dernier a profondément blessé votre belle-sœur, et personne ne souhaite revivre cela."
+ },
+ {
+  "id": 179,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis désolé de t'avoir répondu sèchement hier, j'étais crevé et stressé par le travail, ça n'avait rien à voir avec toi, et je voulais te le dire avant dimanche."
+ },
+ {
+  "id": 180,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tout le monde sait que tu as toujours été le préféré de maman, alors ne viens pas pleurer maintenant que l'héritage est réparti et que ça ne te plaît pas"
+ },
+ {
+  "id": 181,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il est regrettable que, par votre manque d'éducation reconnu de tous, notre déjeuner dominical ait de nouveau tourné à la dispute ; je vous demande de vous excuser auprès de ma mère."
+ },
+ {
+  "id": 182,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je n'arrive pas à croire que tu aies invité ton ex à l'anniversaire de papa sans nous prévenir, c'est ça ta conception de la famille : faire souffrir tout le monde."
+ },
+ {
+  "id": 183,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah oui, bien sûr, c'est toujours papa qui a tort, tu es tellement équilibré."
+ },
+ {
+  "id": 184,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour l'organisation du déjeuner de dimanche, chacun apporte un plat ; seul votre frère, naturellement, ne fera rien, comme toujours, puisque la fainéantise semble être sa vraie spécialité."
+ },
+ {
+  "id": 185,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quand vous dites que vous vous êtes occupé de tout pour notre mère, parlez-vous des trois visites de l'an dernier ou de celles que ma sœur et moi avons faites chaque semaine ?"
+ },
+ {
+  "id": 186,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "C'est très aimable de vous proposer pour aider au déménagement, avec trois mois de préavis pour que vos disponibilités s'ajustent."
+ },
+ {
+  "id": 187,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Ne pouvant pas assister à la fête de samedi pour des raisons de santé, je vous prie de m'excuser auprès de la famille, et je passerai la semaine suivante avec un cadeau."
+ },
+ {
+  "id": 188,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es sérieux là, tu as encore oublié l'anniversaire de ta nièce ?"
+ },
+ {
+  "id": 189,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Félicitations pour le bébé, maman pleurait de joie au téléphone, on est tellement contents pour vous deux."
+ },
+ {
+  "id": 190,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Peut-on savoir ce qui vous donne le droit de juger l'éducation que j'ai donnée à mes enfants ?"
+ },
+ {
+  "id": 191,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous prie de bien vouloir excuser mon absence à la réunion de succession ; mon avocat me représentera et vous transmettra toutes les pièces nécessaires avant la fin du mois."
+ },
+ {
+  "id": 192,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on apporte les desserts ou c'est vous qui les prenez"
+ },
+ {
+  "id": 193,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Votre belle-famille sera-t-elle présente à la cérémonie de samedi ?"
+ },
+ {
+  "id": 194,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Félicitations pour ton nouveau poste, j'espère que ça te donnera enfin une excuse de plus pour ne pas venir."
+ },
+ {
+  "id": 195,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir gardé les enfants tout le week-end, tu es toujours là quand on a besoin."
+ },
+ {
+  "id": 196,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi avoir attendu que notre père ne puisse plus répondre pour sortir ce document ?"
+ },
+ {
+  "id": 197,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu n'étais pas aussi radin, maman aurait pu avoir sa chambre en maison de retraite plus tôt, mais tu préfères garder ton argent pendant que nous nous ruinons."
+ },
+ {
+  "id": 198,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Qu'est-ce que tu as encore trouvé à reprocher à Camille cette fois ?"
+ },
+ {
+  "id": 199,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu peux m'expliquer pourquoi tu as vidé la cave de maman pendant que j'étais à l'hôpital, sans même m'envoyer un message ?"
+ },
+ {
+  "id": 200,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu t'es regardé avant de me faire la morale sur le partage ?"
+ }
+]

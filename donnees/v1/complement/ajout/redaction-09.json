@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu as encore oublié denvoyer le dossier a la mairie cest ça"
+ },
+ {
+  "id": 2,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi t'as pas rappelé la banque comme je te l'avais demandé"
+ },
+ {
+  "id": 3,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu crois vraiment que le guichet va te servir en priorité parce que tu râles ?"
+ },
+ {
+  "id": 4,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "serieux t'as laissé traîner ta déclaration d'impots jusqu'au dernier jour"
+ },
+ {
+  "id": 5,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est quoi ton problème avec les papiers de l'assurance, tu les perds exprès ?"
+ },
+ {
+  "id": 6,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es incapable de remplir un formulaire sans que je repasse derrière toi ?"
+ },
+ {
+  "id": 7,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Combien de fois il faudra que je te répète de joindre le justificatif de domicile ?"
+ },
+ {
+  "id": 8,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as vu l'heure ? Le guichet ferme dans dix minutes et tu arrives maintenant ?"
+ },
+ {
+  "id": 9,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi c'est tjrs moi qui doit relancer l'assurance pendant que toi tu fais rien"
+ },
+ {
+  "id": 10,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu te rends compte que ton retard a bloqué notre dossier pendant deux mois, non ?"
+ },
+ {
+  "id": 11,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Qui t'a dit que tu pouvais signer le contrat sans m'en parler ?"
+ },
+ {
+  "id": 12,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu comptes faire quelque chose pour ce dossier en attente ou tu attends qu'il s'évapore tout seul ?"
+ },
+ {
+  "id": 13,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as vraiment cru que la banque n'allait pas remarquer ton découvert ?"
+ },
+ {
+  "id": 14,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "mais a quoi ça sert que je t'explique la procédure si tu ecoutes jamais"
+ },
+ {
+  "id": 15,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu pouvais pas lire la notice avant de remplir le chèque de travers ?"
+ },
+ {
+  "id": 16,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Alors comme ça, madame n'a pas le temps d'aller chercher un simple extrait d'acte ?"
+ },
+ {
+  "id": 17,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi tu fais toujours semblant de ne pas comprendre les courriers des impôts ?"
+ },
+ {
+  "id": 18,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'étais où quand il fallait prendre rendez-vous en mairie, franchement ?"
+ },
+ {
+  "id": 19,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu veux que je fasse la queue a ta place aussi tant qu'on y est"
+ },
+ {
+  "id": 20,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi tu m'as menti sur le remboursement de l'assurance ?"
+ },
+ {
+  "id": 21,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu sais lire, au moins ? C'est écrit en gras qu'il faut apporter l'original."
+ },
+ {
+  "id": 22,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as pas honte d'avoir attendu la mise en demeure pour payer ?"
+ },
+ {
+  "id": 23,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Même un enfant aurait compris le formulaire, qu'est-ce qui t'a échappé exactement ?"
+ },
+ {
+  "id": 24,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est toujours la même histoire avec toi : un papier manque et tout le monde doit attendre, non ?"
+ },
+ {
+  "id": 25,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Dis-moi, tu fais exprès de rater chaque échéance administrative ou ça vient tout seul ?"
+ },
+ {
+  "id": 26,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu t'imagines que la préfecture va faire une exception pour quelqu'un qui n'a jamais rien préparé ?"
+ },
+ {
+  "id": 27,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as encore égaré le courrier de l'assurance, hein ? Même celui-là ?"
+ },
+ {
+  "id": 28,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourriez-vous m'expliquer pourquoi le dossier du client est encore en attente alors que je vous l'avais confié il y a trois semaines ?"
+ },
+ {
+  "id": 29,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez bien lu la procédure interne avant de transmettre ce formulaire incomplet au service des assurances ?"
+ },
+ {
+  "id": 30,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce que quelqu'un dans cette équipe a pensé à vérifier la date limite de dépôt, ou faut-il que je m'en charge aussi ?"
+ },
+ {
+  "id": 31,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comment se fait-il que la déclaration n'ait pas été validée avant l'échéance fixée par le service des impôts ?"
+ },
+ {
+  "id": 32,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous n'avez pas jugé utile de me prévenir que la banque avait refusé le virement ?"
+ },
+ {
+  "id": 33,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui est responsable de ce retard de traitement, puisque personne ne semble l'avoir vu venir ?"
+ },
+ {
+  "id": 34,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avez-vous au moins relu le contrat avant de le faire signer au client ?"
+ },
+ {
+  "id": 35,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "à quoi servent nos points hebdo si les dossiers bloqués ne sont jamais signalés"
+ },
+ {
+  "id": 36,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi faut-il toujours que je relance le guichet unique à votre place ?"
+ },
+ {
+  "id": 37,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "pensez-vous sérieusement que le comité acceptera un dossier sans pièces justificatives"
+ },
+ {
+  "id": 38,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Combien de dossiers en souffrance faudra-t-il avant que vous revoyiez votre organisation ?"
+ },
+ {
+  "id": 39,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez une explication pour cette erreur de saisie, ou on fait comme si de rien n'était ?"
+ },
+ {
+  "id": 40,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce vraiment trop demander que de respecter le circuit de validation une seule fois ?"
+ },
+ {
+  "id": 41,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le sinistre a été déclaré avec dix jours de retard : c'était prévu au planning ?"
+ },
+ {
+  "id": 42,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous comptiez m'informer de l'absence de réponse de la mairie avant ou après la clôture du dossier ?"
+ },
+ {
+  "id": 43,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi les relevés bancaires n'ont-ils pas été joints, malgré trois rappels ?"
+ },
+ {
+  "id": 44,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre rapport est incomplet. Je suppose que vous n'aviez pas accès à la liste des pièces requises ?"
+ },
+ {
+  "id": 45,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quelle part de ce dossier avez-vous réellement traitée depuis lundi ?"
+ },
+ {
+  "id": 46,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Comment justifiez-vous qu'un dossier déposé en mars n'ait toujours reçu aucune réponse de vos services ?"
+ },
+ {
+  "id": 47,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pouvez-vous m'indiquer pour quelle raison vous n'avez pas jugé nécessaire de répondre à mes trois courriers recommandés ?"
+ },
+ {
+  "id": 48,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, auriez-vous l'obligeance de m'expliquer en quoi mon dossier serait moins important que celui de la personne qui m'a précédé ?"
+ },
+ {
+  "id": 49,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, vous semblez ignorer que le délai légal de réponse est largement dépassé, n'est-ce pas ?"
+ },
+ {
+  "id": 50,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Faut-il que je saisisse le médiateur pour obtenir enfin une réponse de votre établissement ?"
+ },
+ {
+  "id": 51,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre compagnie prétend-elle réellement que cette clause m'avait été communiquée ?"
+ },
+ {
+  "id": 52,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Êtes-vous conscient du préjudice que cause votre négligence à mon égard ?"
+ },
+ {
+  "id": 53,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Voudriez-vous bien me préciser qui, dans votre service, est chargé de ne jamais répondre aux demandes des administrés ?"
+ },
+ {
+  "id": 54,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Doit-on comprendre que l'avis d'imposition erroné ne sera jamais corrigé ?"
+ },
+ {
+  "id": 55,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Avez-vous la moindre intention de traiter ma réclamation avant la fin de l'année ?"
+ },
+ {
+  "id": 56,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Est-ce ainsi que votre établissement traite ses clients de longue date ?"
+ },
+ {
+  "id": 57,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "En quoi votre agent était-il fondé à refuser mon dossier sans en avoir lu les pièces ?"
+ },
+ {
+  "id": 58,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Dois-je en conclure que la banque considère mes réclamations comme négligeables ?"
+ },
+ {
+  "id": 59,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pourquoi m'avoir fait revenir à quatre reprises si aucun de vos employés ne détenait l'information ?"
+ },
+ {
+  "id": 60,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je m'étonne : est-il normal que personne ne sache où se trouve mon dossier depuis six mois ?"
+ },
+ {
+  "id": 61,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu sais à quelle heure ouvre le guichet de la mairie le samedi ?"
+ },
+ {
+  "id": 62,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'as le numéro de contrat d'assurance sous la main ?"
+ },
+ {
+  "id": 63,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pourquoi est-ce que la banque demande encore un justificatif de domicile, tu as vu ça ?"
+ },
+ {
+  "id": 64,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On part à quelle heure demain pour aller à la préfecture ?"
+ },
+ {
+  "id": 65,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu peux me dire si j'ai besoin de l'original ou si une copie suffit ?"
+ },
+ {
+  "id": 66,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Sérieux, ils acceptent les paiements par carte au guichet maintenant ?"
+ },
+ {
+  "id": 67,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu as toujours le mail de confirmation de ton rendez-vous aux impôts ?"
+ },
+ {
+  "id": 68,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "c'est bien toi qui as déposé le dossier hier"
+ },
+ {
+  "id": 69,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "quelqu'un a deja demandé l'extrait d'acte de naissance"
+ },
+ {
+  "id": 70,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pouvez-vous me confirmer que le dossier a bien été transmis au service des assurances ?"
+ },
+ {
+  "id": 71,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Quelle est la date limite pour déposer la demande de subvention auprès de la mairie ?"
+ },
+ {
+  "id": 72,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourquoi le dossier est-il encore en attente de validation, y a-t-il une pièce manquante ?"
+ },
+ {
+  "id": 73,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Avez-vous reçu les relevés bancaires que j'ai envoyés mardi ?"
+ },
+ {
+  "id": 74,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Est-ce que le client a toujours accès à son espace en ligne depuis le changement de banque ?"
+ },
+ {
+  "id": 75,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pouvons-nous caler un point mercredi pour revoir les dossiers en cours ?"
+ },
+ {
+  "id": 76,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer les horaires d'ouverture de votre guichet pendant les vacances scolaires ?"
+ },
+ {
+  "id": 77,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Auriez-vous l'amabilité de me préciser les pièces à joindre à ma demande d'attestation ?"
+ },
+ {
+  "id": 78,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je n'ai jamais reçu de réponse à mon premier courrier : pourrait-on vérifier qu'il vous est bien parvenu ?"
+ },
+ {
+  "id": 79,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Serait-il possible d'obtenir un accusé de réception pour mon dossier déposé ce matin ?"
+ },
+ {
+  "id": 80,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourquoi mon avis d'imposition mentionne-t-il deux adresses, pourriez-vous m'éclairer ?"
+ },
+ {
+  "id": 81,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis passé à la banque ce matin et la conseillère m'a dit que le virement était bloqué, mais bien sûr tu ne l'avais pas vérifié, comme d'habitude, tu laisses toujours tout aux autres."
+ },
+ {
+  "id": 82,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Écoute, j'ai passé deux heures au guichet à cause de ton dossier incomplet, alors la prochaine fois fais-moi plaisir et lis les consignes avant de me demander de t'aider."
+ },
+ {
+  "id": 83,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "on a rdv à la mairie à neuf heures donc si tu es encore en retard je pars sans toi et tu te débrouilleras avec tes papiers ça m'est complètement égal"
+ },
+ {
+  "id": 84,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Franchement, les gens comme toi qui ne répondent jamais aux courriers des impôts finissent toujours par se plaindre quand ils reçoivent une pénalité, et après c'est la faute des autres."
+ },
+ {
+  "id": 85,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai rempli le formulaire d'assurance hier soir, il manque juste ta signature, mais si tu continues à tout repousser je ne te couvrirai plus auprès du conseiller, c'est ton problème."
+ },
+ {
+  "id": 86,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tout le monde sait que tu ne lis jamais tes mails de la banque, du coup c'est normal qu'on te prélève des frais, faut pas venir pleurer ensuite"
+ },
+ {
+  "id": 87,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu ne rapportes pas les papiers de la préfecture avant vendredi, je dirai à tout le monde que c'est à cause de toi que le dossier a été refusé, et ce sera mérité."
+ },
+ {
+  "id": 88,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je t'ai deja expliqué trois fois comment marche la déclaration en ligne mais visiblement t'es trop têtu pour comprendre donc maintenant tu te débrouilles et tu m'appelles plus"
+ },
+ {
+  "id": 89,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le guichet était fermé quand je suis arrivé, ce qui n'aurait pas eu lieu si tu avais vérifié les horaires, mais bon, tu ne fais jamais attention à rien de ce qui compte pour la famille."
+ },
+ {
+  "id": 90,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma mère a attendu quarante minutes à la mairie pendant que tu faisais je ne sais quoi, tu devrais avoir honte de la laisser comme ça alors qu'elle t'a tant donné."
+ },
+ {
+  "id": 91,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai appelé l'assurance, ils ont besoin d'un nouveau devis avant lundi et si tu rates encore l'échéance, ne compte plus sur moi pour te dépanner, t'es vraiment un cas désespéré"
+ },
+ {
+  "id": 92,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu vas me dire que t'as oublié la photocopie de ta carte d'identité comme tu oublies tout le reste et moi je devrai encore perdre ma matinée à réparer ça"
+ },
+ {
+  "id": 93,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bon, voilà le courrier de la banque que tu cherchais depuis hier ; il était sous la pile du salon, là où tu laisses tout traîner comme un gamin irresponsable."
+ },
+ {
+  "id": 94,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si le dossier est encore bloqué ce soir, j'appelle directement ton patron pour lui raconter comment tu gères tes affaires, et on verra s'il te trouve toujours aussi sérieux."
+ },
+ {
+  "id": 95,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai fait la queue une heure pour récupérer ton attestation, merci de ne pas me dire que c'était trop long, parce que de nous deux, c'est clairement moi qui me donne du mal."
+ },
+ {
+  "id": 96,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Les impôts nous ont écrit parce que tu n'as pas déclaré ton changement d'adresse, alors que c'était vraiment simple ; on dirait que tu fais tout pour nous mettre dans l'embarras."
+ },
+ {
+  "id": 97,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je commence à en avoir marre de remplir tes papiers à ta place, soit tu apprends à le faire, soit tu trouves quelqu'un d'autre pour te servir de secrétaire, moi j'arrête."
+ },
+ {
+  "id": 98,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tt les mois c'est pareil tu oublies de payer la mutuelle et ensuite c'est moi qui appelle pour négocier, t'es jamais fichu de gérer un simple prélèvement"
+ },
+ {
+  "id": 99,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Elle a dit à la mairie que le dossier était complet, mais bien sûr elle n'a rien vérifié ; les gens de son genre ne savent faire que parler et laisser les autres réparer."
+ },
+ {
+  "id": 100,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "si tu ne me rends pas l'argent avant la fin du mois je vais voir ta banque pour leur expliquer quel genre de personne tu es vraiment et ils sauront à qui ils ont affaire"
+ },
+ {
+  "id": 101,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je passe au guichet cet après-midi pour retirer le colis, tu n'as qu'à m'attendre à la maison, de toute façon tu ne sers à rien quand il s'agit de démarches, tu l'as prouvé."
+ },
+ {
+  "id": 102,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Nos voisins ont réglé leur dossier d'assurance en une semaine, eux, mais toi évidemment il te faut des mois, c'est vraiment gênant d'avoir un frère aussi brouillon."
+ },
+ {
+  "id": 103,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai retrouvé le papier que tu cherchais dans ma boîte aux lettres, tu aurais pu le chercher toi-même au lieu de m'accuser de l'avoir perdu, mais tu préfères toujours blâmer les autres."
+ },
+ {
+  "id": 104,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "si tu pensais que la banque allait tout te pardonner parce que tu pleures au téléphone tu t'es trompé et honnêtement personne n'a pitié des gens qui se mettent eux-mêmes dans le pétrin"
+ },
+ {
+  "id": 105,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le dossier de remboursement est toujours bloqué chez l'assureur, et je rappelle que vous aviez promis de le finaliser vendredi dernier ; une telle légèreté ne pourra plus être tolérée dans cette équipe."
+ },
+ {
+  "id": 106,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour votre rapport sur les impôts locaux, qui contient plusieurs erreurs de calcul ; si cela se reproduit, je serai obligé d'en informer la direction et de vous retirer ces dossiers."
+ },
+ {
+  "id": 107,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les pièces justificatives de la banque ont bien été reçues ce matin, mais comme toujours votre service les envoie en retard et sans aucune rigueur, ce qui nous fait perdre un temps considérable."
+ },
+ {
+  "id": 108,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons validé les modalités du contrat avec la mairie, cependant il est évident que vous n'avez pas compris l'enjeu, et je ne vous laisserai plus conduire seul une réunion de cette importance."
+ },
+ {
+  "id": 109,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Il est inacceptable que le courrier du guichet soit encore trié à la main alors que j'avais demandé une solution ; vous ne prenez visiblement jamais mes demandes au sérieux."
+ },
+ {
+  "id": 110,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous rappelle que le délai de dépôt expire jeudi, et si la déclaration n'est pas prête à ce moment-là, vous assumerez seul les pénalités devant le comité et devant le client."
+ },
+ {
+  "id": 111,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "les chiffres du trimestre sont corrects dans l'ensemble mais votre manière de traiter les dossiers en attente est franchement bâclée et tout le monde dans l'équipe le remarque sans oser le dire"
+ },
+ {
+  "id": 112,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le client a appelé trois fois cette semaine à propos de son sinistre ; si vous continuez à ignorer ses messages, je transmets votre nom à la hiérarchie en précisant que ce n'est pas la première fois."
+ },
+ {
+  "id": 113,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "J'ai relu votre note sur la réforme du guichet unique, elle est confuse et pleine de généralités, ce qui est typique de vos livrables : beaucoup de mots, très peu de travail réel."
+ },
+ {
+  "id": 114,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous aviez la responsabilité de joindre l'attestation d'assurance au dossier, et vous l'avez oubliée ; sans correction avant midi, je considérerai cela comme une faute et j'agirai en conséquence."
+ },
+ {
+  "id": 115,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le prêt a été accordé après beaucoup d'efforts de ma part, alors que vous aviez presque fait échouer l'opération par votre désorganisation habituelle ; j'espère que vous mesurez votre chance."
+ },
+ {
+  "id": 116,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Cette demande d'autorisation devait partir lundi. Elle n'est toujours pas à la mairie, et je ne comprends pas comment quelqu'un d'aussi expérimenté peut se comporter comme un stagiaire."
+ },
+ {
+  "id": 117,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Si les relevés ne sont pas téléversés ds la soirée, le dossier sera refusé et je ferai savoir à tous les partenaires que le retard vient de votre bureau et de nulle part ailleurs."
+ },
+ {
+  "id": 118,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre équipe rend toujours les déclarations à la dernière minute, et personne chez vous ne semble capable d'anticiper ; c'est épuisant pour nous tous, et le client commence à le remarquer."
+ },
+ {
+  "id": 119,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les erreurs d'imputation comptable de ce mois sont de votre fait, et je ne vais pas les couvrir une fois de plus ; la prochaine fois, c'est un avertissement écrit qui sera versé à votre dossier."
+ },
+ {
+  "id": 120,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous ai laissé trois semaines pour clôturer le dossier d'assurance, c'était largement suffisant pour quelqu'un de compétent, donc soit vous ne l'êtes pas, soit vous ne vous en souciez pas."
+ },
+ {
+  "id": 121,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Malgré mes trois courriers recommandés, votre service persiste à ignorer ma réclamation ; je vous informe que, faute de réponse sous huit jours, je saisirai le tribunal et la presse locale sans autre avertissement."
+ },
+ {
+  "id": 122,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "J'ai bien reçu votre réponse du douze, laquelle témoigne d'une incompétence rare ; vos services ont une fois de plus perdu mon dossier, et je m'attends à ce que vous en répondiez devant votre hiérarchie."
+ },
+ {
+  "id": 123,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous remercie de l'accueil réservé à ma demande ; cependant, la désinvolture dont fait preuve votre administration est indigne d'un service public, et je ne manquerai pas de le faire savoir."
+ },
+ {
+  "id": 124,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre agent m'a affirmé que le dossier était complet, ce qui est faux ; si votre établissement continue de traiter ses clients avec un tel mépris, je clôturerai mes comptes et le ferai savoir autour de moi."
+ },
+ {
+  "id": 125,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je constate avec regret que la compagnie d'assurance, comme à son habitude, préfère esquiver ses obligations plutôt que d'indemniser ses assurés ; vous porterez la responsabilité de ce que ce silence entraînera."
+ },
+ {
+  "id": 126,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Conformément à l'article cité dans votre courrier, la décision est contestable ; toutefois, étant donné la médiocrité de votre argumentation, il est probable que vous n'avez même pas pris la peine de le lire."
+ },
+ {
+  "id": 127,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Notre dossier a été déposé dans les délais, et il appartient à vos services de le traiter ; nous ne tolérerons pas davantage que des fonctionnaires paresseux nous fassent payer leur désorganisation."
+ },
+ {
+  "id": 128,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur le directeur, je vous écris une dernière fois avant d'engager une procédure ; votre refus répété de me recevoir prouve que vous n'avez ni le courage ni la compétence d'assumer vos décisions."
+ },
+ {
+  "id": 129,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il est regrettable que la banque ait cru bon de prélever des frais injustifiés sur mon compte ; si vous ne les remboursez pas immédiatement, vous vous exposerez à des suites que vous regretterez amèrement."
+ },
+ {
+  "id": 130,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "L'attestation demandée n'a toujours pas été délivrée ; je rappelle que les administrés ne sont pas vos subordonnés, et que votre indolence habituelle n'a pas à retomber sur ceux qui respectent les règles."
+ },
+ {
+  "id": 131,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je note que votre réponse ne traite aucun des points soulevés, comme c'est le cas de toutes vos réponses ; peut-être serait-il temps d'embaucher quelqu'un qui sache lire avant d'écrire à un usager."
+ },
+ {
+  "id": 132,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous voudrez bien traiter ce dossier sans délai ; à défaut, je me verrai contraint de signaler votre comportement à l'autorité de contrôle, avec copie de l'ensemble de nos échanges et de vos promesses non tenues."
+ },
+ {
+  "id": 133,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Après quatre mois d'attente, je prends acte de ce que votre service a décidé de se moquer des usagers ; ceux qui nous laissent ainsi sans nouvelles n'ont aucune légitimité à exiger notre patience."
+ },
+ {
+  "id": 134,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je passe à la mairie demain matin pour déposer le dossier de la cantine, donc si tu veux que j'emporte ton formulaire de changement d'adresse, laisse-le sur la table de l'entrée avant que je parte."
+ },
+ {
+  "id": 135,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Hier à la banque, j'ai attendu presque une heure, mais la conseillère a été très aimable et elle a fini par régler mon problème de carte, du coup je ne regrette pas d'y être allé."
+ },
+ {
+  "id": 136,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis pas daccord avec toi sur le choix de l'assurance, je trouve la franchise trop élevée, mais je comprends tes arguments et on peut en reparler ce soir calmement si tu veux."
+ },
+ {
+  "id": 137,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Franchement, j'ai un peu paniqué en voyant le courrier des impôts, j'ai cru à une erreur, puis j'ai vu que c'était juste un rappel de date, donc tout va bien et je suis soulagé."
+ },
+ {
+  "id": 138,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on se retrouve devant la préfecture à huit heures et demie, j'ai déjà imprimé tous les papiers, il me manque juste ta pièce d'identité, tu peux me l'envoyer en photo avant ce soir"
+ },
+ {
+  "id": 139,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai besoin d'un peu de temps pour finir mon dossier de demande d'aide, je préfère le rendre complet jeudi plutôt qu'incomplet demain, est-ce que ça te va si on décale d'un jour ?"
+ },
+ {
+  "id": 140,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Le guichet a changé d'horaires depuis le mois dernier, ils ouvrent maintenant à neuf heures et ferment à quinze heures le vendredi, je te le dis pour que tu ne te déplaces pas pour rien."
+ },
+ {
+  "id": 141,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je me sens un peu dépassé par toute la paperasse du déménagement, je sais pas par où commencer, alors si tu as dix minutes ce week-end, j'aimerais qu'on fasse le tri ensemble"
+ },
+ {
+  "id": 142,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai appelé l'assurance ce matin, on m'a promis une réponse sous cinq jours ouvrés et un numéro de dossier, je l'ai noté sur le frigo comme ça on le retrouve tous les deux facilement."
+ },
+ {
+  "id": 143,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je préfère qu'on ne se partage pas les démarches de cette façon, parce que je me retrouve souvent avec la partie la plus longue ; on pourrait peut-être alterner chaque mois, qu'est-ce que tu en penses ?"
+ },
+ {
+  "id": 144,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "après deux semaines sans nouvelles j'ai fini par écrire un mail poli à la mairie pour demander où en était mon dossier et ils m'ont répondu dans l'heure que tout était en cours de traitement"
+ },
+ {
+  "id": 145,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "si tu as le temps cette semaine, peux-tu m'aider à relire ma déclaration de revenus avant que je la valide ? je ne suis pas sûr d'avoir rempli la bonne case pour les frais de garde"
+ },
+ {
+  "id": 146,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le dossier du client est complet depuis ce matin, je l'ai transmis à l'assurance avec les relevés et l'attestation, et je vous mets en copie du mail pour que vous puissiez suivre la réponse."
+ },
+ {
+  "id": 147,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je souhaiterais décaler notre point de jeudi à vendredi, car j'attends encore le retour de la banque sur le virement, et je préfère vous présenter une situation claire plutôt que des hypothèses."
+ },
+ {
+  "id": 148,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Après analyse, je ne partage pas votre avis sur la priorisation des dossiers en attente, mais je comprends votre contrainte de délai ; pouvons-nous en discuter lors de la réunion de demain matin ?"
+ },
+ {
+  "id": 149,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai pris du retard sur la déclaration de TVA à cause d'une panne informatique, et je vous propose de la déposer lundi matin avec un justificatif de l'incident pour éviter toute pénalité."
+ },
+ {
+  "id": 150,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pour le guichet unique, nous avons recensé quarante demandes ce mois-ci, dont douze restent en suspens faute de pièces ; je prépare un courrier type pour relancer les usagers concernés dès demain."
+ },
+ {
+  "id": 151,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous remercie pour vos remarques sur le contrat d'assurance, je les ai intégrées dans la nouvelle version, et je vous invite à la relire avant l'envoi au client prévu en fin de semaine."
+ },
+ {
+  "id": 152,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je dois vous avouer que cette série de démarches me demande plus de temps que prévu ; serait-il possible de m'accorder une demi-journée de plus afin de ne rien omettre dans le dossier ?"
+ },
+ {
+  "id": 153,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La mairie nous a confirmé par téléphone que notre autorisation serait délivrée sous quinze jours, je vous tiendrai informé dès réception du document et j'en profiterai pour mettre à jour le tableau de suivi."
+ },
+ {
+  "id": 154,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, Monsieur, je vous écris pour signaler un changement d'adresse intervenu le premier du mois, et vous prie de bien vouloir mettre à jour mon dossier ainsi que l'ensemble des courriers à venir."
+ },
+ {
+  "id": 155,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous prie de trouver ci-joint les justificatifs demandés dans votre courrier du quatre, et reste à votre disposition si d'autres pièces vous étaient nécessaires pour poursuivre l'instruction de ma demande."
+ },
+ {
+  "id": 156,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Suite à notre entretien téléphonique de ce jour, je confirme mon souhait de résilier le contrat d'assurance à son échéance annuelle, et vous remercie de m'en accuser réception par retour de courrier."
+ },
+ {
+  "id": 157,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je me permets de vous contacter, car mon avis d'imposition comporte à mon sens une erreur sur le nombre de parts, et je souhaiterais savoir quelle démarche engager pour obtenir une rectification dans les meilleurs délais."
+ },
+ {
+  "id": 158,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous avons bien reçu votre dossier le trois mars ; il est en cours d'instruction, et vous serez informé de la décision par courrier dans un délai estimé à six semaines, sauf pièce complémentaire."
+ },
+ {
+  "id": 159,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je tiens à vous faire part de mon désaccord avec la décision rendue, que je trouve insuffisamment motivée, et je vous serais reconnaissant de me communiquer les voies de recours ainsi que les délais applicables."
+ },
+ {
+  "id": 160,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Étant dans l'impossibilité de me déplacer en raison d'un problème de santé, je vous serais obligé de bien vouloir m'autoriser à transmettre mon dossier par voie postale plutôt qu'au guichet de votre agence."
+ },
+ {
+  "id": 161,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bravo, encore un dossier perdu, tu progresses vraiment dans l'art de ne rien faire."
+ },
+ {
+  "id": 162,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "merci d'avoir attendu la dernière minute pour la banque, j'adore courir partout à ta place"
+ },
+ {
+  "id": 163,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Oh, quelle organisation, tu as seulement oublié la moitié des papiers, rien de grave."
+ },
+ {
+  "id": 164,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "génial, la mairie est fermée, on dirait que tu as encore tout planifié à la perfection"
+ },
+ {
+  "id": 165,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "quel talent, remplir un formulaire de travers trois fois de suite, faut le faire"
+ },
+ {
+  "id": 166,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Super idée de signer sans lire, j'ai hâte de voir l'assurance nous rembourser avec ce contrat."
+ },
+ {
+  "id": 167,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu es vraiment une star des démarches administratives, surtout pour les rater toutes"
+ },
+ {
+  "id": 168,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Heureusement que t'es là, sans toi on ne saurait jamais comment perdre un recommandé."
+ },
+ {
+  "id": 169,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ah oui c'est sûr que le guichet ferme tôt pour t'embêter, toi seul, personnellement"
+ },
+ {
+  "id": 170,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Félicitations, tu as réussi à faire payer des pénalités sur une déclaration de deux lignes."
+ },
+ {
+  "id": 171,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "oh merci de m'avoir prévenu hier soir que le rendez-vous était ce matin, très prévenant"
+ },
+ {
+  "id": 172,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est fou comme tu t'y connais en paperasse, c'est presque comme si tu ne l'avais jamais ouverte."
+ },
+ {
+  "id": 173,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour ce rapport très détaillé, on voit bien que les relevés bancaires ne vous ont pas dérangé."
+ },
+ {
+  "id": 174,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Excellent travail sur le dossier d'assurance : trois pièces manquantes et une date erronée, du grand art."
+ },
+ {
+  "id": 175,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je salue votre rapidité : deux mois pour répondre à une simple demande, c'est digne d'un record."
+ },
+ {
+  "id": 176,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quelle belle démonstration d'anticipation que de déposer la déclaration le jour de la clôture."
+ },
+ {
+  "id": 177,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez, comme toujours, su faire preuve d'une grande rigueur en oubliant la signature du client."
+ },
+ {
+  "id": 178,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "c'est très courageux de votre part de laisser les dossiers en attente se régler tout seuls"
+ },
+ {
+  "id": 179,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir mis la mairie en copie de votre mail agressif ; cela va grandement faciliter la suite."
+ },
+ {
+  "id": 180,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre planning est impressionnant : il parvient à placer chaque échéance juste après la date limite."
+ },
+ {
+  "id": 181,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous remercie vivement de votre diligence : trois relances m'ont suffi pour obtenir un accusé de réception."
+ },
+ {
+  "id": 182,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre administration, dans sa grande sagesse, a jugé que mon dossier méritait six mois de réflexion."
+ },
+ {
+  "id": 183,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Permettez-moi de saluer l'efficacité remarquable de vos guichets, qui ferment précisément à l'heure où l'on arrive."
+ },
+ {
+  "id": 184,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Quelle clarté que ce courrier de vingt pages pour m'annoncer que je dois retourner au premier guichet."
+ },
+ {
+  "id": 185,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je ne doute pas que votre compagnie, si prompte à encaisser, soit tout aussi ardente à indemniser."
+ },
+ {
+  "id": 186,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre réponse, d'une précision admirable, me confirme que ma question n'a pas été lue."
+ },
+ {
+  "id": 187,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Merci infiniment pour cette attente de quarante minutes, elle m'a laissé tout le loisir d'admirer vos affiches."
+ },
+ {
+  "id": 188,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Bravo, tu as réussi à boucler ton dossier de mairie en une seule journée, je suis vraiment impressionné !"
+ },
+ {
+  "id": 189,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "merci d'avoir fait la queue à ma place à la banque, tu m'as sauvé la matinée"
+ },
+ {
+  "id": 190,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu es toujours là quand il faut s'occuper des papiers de l'assurance, merci, vraiment."
+ },
+ {
+  "id": 191,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "félicitations pour ton nouvel appart, et merci d'avoir géré tous les papiers sans râler"
+ },
+ {
+  "id": 192,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Génial, tu as eu ton remboursement des impôts ! Je suis content pour toi."
+ },
+ {
+  "id": 193,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "merci d'avoir pensé à moi pour la procuration, ça me touche beaucoup"
+ },
+ {
+  "id": 194,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir relancé l'assurance ce matin, le dossier avance enfin grâce à vous."
+ },
+ {
+  "id": 195,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bravo à toute l'équipe pour la clôture des dossiers en attente, le résultat est excellent."
+ },
+ {
+  "id": 196,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Vous avez été très clair avec le client lors de l'appel à la banque, merci d'avoir pris ce temps."
+ },
+ {
+  "id": 197,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Félicitations pour votre promotion au service des impôts, elle est largement méritée."
+ },
+ {
+  "id": 198,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie sincèrement pour la rapidité avec laquelle votre service a traité ma demande."
+ },
+ {
+  "id": 199,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous tenons à vous féliciter pour l'accueil chaleureux réservé aux usagers à votre guichet."
+ },
+ {
+  "id": 200,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, merci d'avoir pris le temps d'expliquer chaque pièce du dossier avec autant de patience."
+ }
+]

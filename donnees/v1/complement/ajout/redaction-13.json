@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as encore oublié son sac de foot chez toi, c'est si dur de relire la liste que je t'envoie chaque dimanche soir avant l'échange ?"
+ },
+ {
+  "id": 2,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi tu laisses toujours Léa faire ses devoirs seule chez toi ?"
+ },
+ {
+  "id": 3,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as vraiment cru que j'allais payer la moitié de ton canapé avec la pension ?"
+ },
+ {
+  "id": 4,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu te rends compte que Noé ne t'appelle plus parce que tu ne décroches jamais ?"
+ },
+ {
+  "id": 5,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah donc la garde alternée, c'est seulement quand ça t'arrange ?"
+ },
+ {
+  "id": 6,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi tu l'as laissé sortir un mardi soir alors qu'on avait dit non ?"
+ },
+ {
+  "id": 7,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu crois qu'ils ne remarquent pas que tu parles mal de moi ?"
+ },
+ {
+  "id": 8,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as vu l'état de sa chambre quand il revient de chez toi, ou tu t'en fiches complètement ?"
+ },
+ {
+  "id": 9,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi c'est toujours moi qui dois courir après toi pour la pension ?"
+ },
+ {
+  "id": 10,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu comptes un jour me prévenir avant de changer de week-end, ou on continue à improviser comme ça pendant des années en espérant que je m'adapte ?"
+ },
+ {
+  "id": 11,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu peux pas juste lire mes messages avant de repondre n'importe quoi ?"
+ },
+ {
+  "id": 12,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Sérieux, t'es incapable de ramener un ado à l'heure, même une seule fois ?"
+ },
+ {
+  "id": 13,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu t'es regardé quand tu parles à ta fille de ses notes, alors que tu n'as jamais ouvert un livre de classe avec elle depuis la séparation ?"
+ },
+ {
+  "id": 14,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "et c'est moi qui suis rigide, alors que tu cèdes dès que Tom râle ?"
+ },
+ {
+  "id": 15,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux qu'on fasse comment si tu ne respectes jamais les horaires ?"
+ },
+ {
+  "id": 16,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quel genre de père laisse son fils de quatorze ans seul tout le week-end ?"
+ },
+ {
+  "id": 17,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu n'as pas honte de lui promettre un téléphone sans m'en parler ?"
+ },
+ {
+  "id": 18,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "franchement, qui va payer le dentiste si c'est pas encore moi ?"
+ },
+ {
+  "id": 19,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pk tu réponds jamais quand c'est pour les enfants ??"
+ },
+ {
+  "id": 20,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as besoin de tout lui offrir pour qu'il t'aime plus que moi ?"
+ },
+ {
+  "id": 21,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ça t'amuse de me laisser gérer seule les rendez-vous chez l'orthodontiste depuis trois ans ?"
+ },
+ {
+  "id": 22,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as une idée de ce que ça fait de tout expliquer deux fois, à toi puis à Inès, parce que tu ne lui transmets rien ?"
+ },
+ {
+  "id": 23,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est quoi ton problème avec le couvre-feu, exactement ?"
+ },
+ {
+  "id": 24,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux que je dise à ta fille pourquoi tu es toujours en retard ?"
+ },
+ {
+  "id": 25,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu l'as laissé regarder des séries jusqu'à minuit, bravo, et je suis censée faire quoi demain matin pour le réveiller ?"
+ },
+ {
+  "id": 26,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "depuis quand c'est à moi de justifier chaque euro de la pension ?"
+ },
+ {
+  "id": 27,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es sérieux ou tu fais exprès d'oublier le rendez-vous chez le pédiatre ?"
+ },
+ {
+  "id": 28,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pouvez-vous m'expliquer pourquoi le calendrier de garde n'a pas été respecté pour la troisième fois ce trimestre, alors que vous l'aviez validé ?"
+ },
+ {
+  "id": 29,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comptez-vous réellement continuer à ignorer les demandes de la médiatrice familiale ?"
+ },
+ {
+  "id": 30,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avez-vous au moins lu la convention avant de la contester devant les enfants ?"
+ },
+ {
+  "id": 31,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous trouvez normal d'annoncer un changement de planning la veille ?"
+ },
+ {
+  "id": 32,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi faut-il toujours relancer trois fois pour obtenir un simple justificatif de frais scolaires ?"
+ },
+ {
+  "id": 33,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce trop demander que vous respectiez les horaires de passage fixés ensemble il y a six mois ?"
+ },
+ {
+  "id": 34,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous ne pensez pas que votre fils mérite mieux qu'un parent qui annule une semaine sur deux ?"
+ },
+ {
+  "id": 35,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui vous a autorisé à inscrire notre fille à cette activité sans mon accord, et sur quelle base ?"
+ },
+ {
+  "id": 36,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous estimez sincèrement que votre contribution mensuelle reflète vos revenus actuels ?"
+ },
+ {
+  "id": 37,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comment l'éducateur vous prendrait-il au sérieux si vous ne venez jamais ?"
+ },
+ {
+  "id": 38,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez bien conscience que vos retards répétés désorganisent aussi mon planning de travail, ou cela ne vous concerne pas ?"
+ },
+ {
+  "id": 39,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi m'avoir transmis le dossier médical incomplet, si ce n'est pour me mettre en difficulté devant le pédiatre ?"
+ },
+ {
+  "id": 40,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "À quoi sert un calendrier partagé si vous le modifiez sans jamais me notifier ?"
+ },
+ {
+  "id": 41,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous ai envoyé trois relances sur les frais de cantine ; faut-il vraiment passer par mon avocat pour obtenir une réponse ?"
+ },
+ {
+  "id": 42,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pensez-vous que ce soit un exemple à donner à un adolescent, de ne jamais tenir sa parole ?"
+ },
+ {
+  "id": 43,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous trouvez acceptable que votre fille apprenne votre déménagement par la directrice ?"
+ },
+ {
+  "id": 44,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "est-ce que vous lisez mes mails ou j'appelle votre bureau ?"
+ },
+ {
+  "id": 45,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi ne pas admettre que vous ne voulez pas d'eux le mercredi ?"
+ },
+ {
+  "id": 46,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, estimez-vous raisonnable de réclamer une révision de la pension alors que vous avez refusé de produire vos justificatifs de revenus ?"
+ },
+ {
+  "id": 47,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, cesserez-vous un jour de contester chacune de mes décisions éducatives ?"
+ },
+ {
+  "id": 48,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous semblez ignorer les termes du jugement, ou bien les connaissez-vous et choisissez-vous de ne pas les appliquer ?"
+ },
+ {
+  "id": 49,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Croyez-vous, Madame, que le juge aux affaires familiales se satisfera d'excuses aussi peu crédibles ?"
+ },
+ {
+  "id": 50,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, de quel droit changez-vous notre fils d'école sans m'avertir ?"
+ },
+ {
+  "id": 51,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous prétendez agir dans l'intérêt de l'enfant, mais l'avez-vous seulement interrogé sur ses souhaits ?"
+ },
+ {
+  "id": 52,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Qu'attendez-vous exactement pour régulariser les arriérés de pension dus depuis le mois de mars ?"
+ },
+ {
+  "id": 53,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, vous imaginez sans doute que votre silence nous dispensera de régler la question de la résidence ?"
+ },
+ {
+  "id": 54,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Comment prétendre protéger notre fille du conflit en lui récitant mes torts ?"
+ },
+ {
+  "id": 55,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, vous avez signé cette convention : faut-il vous rappeler ce que signer signifie ?"
+ },
+ {
+  "id": 56,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Avez-vous mesuré ce que vos absences répétées font au moral de votre fils ?"
+ },
+ {
+  "id": 57,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Êtes-vous réellement en situation de faire la leçon à quiconque sur la ponctualité ?"
+ },
+ {
+  "id": 58,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je m'interroge : votre mémoire est-elle si sélective, ou feignez-vous de ne plus vous souvenir de notre accord sur les vacances ?"
+ },
+ {
+  "id": 59,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, pensez-vous honnêtement que ce comportement soit digne d'une personne qui prétend défendre les intérêts de ses enfants ?"
+ },
+ {
+  "id": 60,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, faudra-t-il une audience pour obtenir de vous le bon sens ?"
+ },
+ {
+  "id": 61,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu peux déposer Lucas au judo jeudi, ou je m'en occupe ?"
+ },
+ {
+  "id": 62,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pourquoi on ne passerait pas l'échange au dimanche soir, ça éviterait les bouchons du vendredi ?"
+ },
+ {
+  "id": 63,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Est-ce que Sam a encore son manteau d'hiver chez toi ou il est resté chez moi ?"
+ },
+ {
+  "id": 64,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On fait quoi pour les vacances de février, tu les prends en entier ou une semaine chacun ?"
+ },
+ {
+  "id": 65,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu sais si elle a déjà son billet pour la sortie scolaire ?"
+ },
+ {
+  "id": 66,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu as toujours le numéro de la pédiatre, ou je te le renvoie ?"
+ },
+ {
+  "id": 67,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Sérieux, tu veux bien que j'emmène Hugo voir sa grand-mère samedi ?"
+ },
+ {
+  "id": 68,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Quelle heure te convient pour récupérer les enfants vendredi ?"
+ },
+ {
+  "id": 69,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'as jamais vu ses lunettes de rechange chez toi ? je les trouve plus"
+ },
+ {
+  "id": 70,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pouvez-vous me confirmer l'heure de l'échange de samedi prochain ?"
+ },
+ {
+  "id": 71,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Avez-vous déjà réglé la facture de la cantine, ou dois-je m'en charger ce mois-ci ?"
+ },
+ {
+  "id": 72,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Souhaitez-vous que l'on partage les frais de la sortie de classe à parts égales ?"
+ },
+ {
+  "id": 73,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourquoi ne pas fixer un point mensuel de dix minutes pour caler les week-ends ?"
+ },
+ {
+  "id": 74,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Est-ce que le virement de la pension arrive toujours le cinq du mois, pour que je prévoie mon budget ?"
+ },
+ {
+  "id": 75,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "L'école a encore deux adresses dans son dossier : souhaitez-vous que j'appelle le secrétariat pour la corriger ?"
+ },
+ {
+  "id": 76,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer à quelle date le juge a fixé la prochaine audience ?"
+ },
+ {
+  "id": 77,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, auriez-vous la possibilité de me transmettre l'attestation de la mutuelle de notre fils ?"
+ },
+ {
+  "id": 78,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Souhaitez-vous que nous convenions d'un autre créneau pour la remise de l'enfant ?"
+ },
+ {
+  "id": 79,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Monsieur, avez-vous reçu le courrier de l'établissement concernant l'orientation de notre fille ?"
+ },
+ {
+  "id": 80,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Seriez-vous disponible mardi pour rencontrer ensemble le professeur principal ?"
+ },
+ {
+  "id": 81,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je viens de rentrer du boulot et j'ai trouvé la cuisine dans un état pas possible, tu laisses vraiment tout traîner, tu n'as jamais respecté personne dans cette maison."
+ },
+ {
+  "id": 82,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je veux bien que tu voies les enfants un week-end sur deux, mais ne compte pas sur moi pour te couvrir encore longtemps, si tu continues à les décevoir c'est toi qui expliqueras pourquoi."
+ },
+ {
+  "id": 83,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le dîner est à vingt heures chez moi et le téléphone reste dans l'entrée, mais bien sûr tu t'en fiches, comme d'habitude tu n'écoutes rien de ce qu'on te dit."
+ },
+ {
+  "id": 84,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On avait prévu que tu récupères Manon à dix-huit heures, et comme toujours tu es en retard, donc ne viens pas me dire que tu es un père présent."
+ },
+ {
+  "id": 85,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai posé mon vendredi pour l'emmener chez le dentiste et toi tu n'as même pas répondu au message, tu es vraiment un parent minable"
+ },
+ {
+  "id": 86,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu continues à changer les dates à la dernière minute, je préviens ton fils que c'est ta faute s'il ne te voit plus, et je ne mentirai pas."
+ },
+ {
+  "id": 87,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta mère et moi avons décidé que ce serait une semaine sur deux, alors cesse de faire ta victime auprès de tes copains, tout le monde sait que tu exagères toujours."
+ },
+ {
+  "id": 88,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je t'ai déjà dit mille fois de ranger tes affaires avant de partir chez ton père, mais tu es tellement égoïste que tu ne penses qu'à toi."
+ },
+ {
+  "id": 89,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Honnêtement, depuis le divorce tu ne t'occupes de tes enfants que quand ça te fait bien voir, le reste du temps ce sont les autres qui paient."
+ },
+ {
+  "id": 90,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pension pas versée encore ce mois ci, c'est bien toi, toujours les mêmes excuses, si ça continue je préviens ton employeur"
+ },
+ {
+  "id": 91,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai fait de mon mieux pour qu'on s'entende, mais tu refuses tout dialogue, tu as toujours voulu avoir le dernier mot, et ce sont les enfants qui trinquent."
+ },
+ {
+  "id": 92,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je veux que tu rentres avant minuit, et si tu me fais encore honte devant tes copains, je te reprends ton téléphone, tu n'es qu'un gamin irresponsable."
+ },
+ {
+  "id": 93,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On ne se parlera plus tant que tu n'auras pas présenté des excuses, mais sache que si les enfants me demandent pourquoi, je leur dirai tout ce que tu as fait."
+ },
+ {
+  "id": 94,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as eu ta chance de t'occuper correctement d'eux le week-end dernier et tu l'as gâchée, comme tout ce que tu entreprends depuis dix ans."
+ },
+ {
+  "id": 95,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Mon avocat dit qu'on peut s'arranger à l'amiable, mais franchement avec quelqu'un d'aussi mauvais que toi je préfère qu'un juge te remette à ta place."
+ },
+ {
+  "id": 96,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci pour l'organisation du week-end, même si tu aurais pu prévenir plus tôt, comme à ton habitude, et ne me dis pas que tu n'avais pas mon numéro, tu mens mal."
+ },
+ {
+  "id": 97,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai lu ton message, tu veux la garde complète parce que t'as une nouvelle copine, tu es pathétique, les enfants ne sont pas un cadeau a offrir"
+ },
+ {
+  "id": 98,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tout le monde galère après une séparation, mais toi tu en rajoutes, tu te plains sans arrêt alors que c'est toi qui as voulu partir."
+ },
+ {
+  "id": 99,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je te dépose les enfants à dix-neuf heures et je n'ai pas envie de discuter, mais sache que tes histoires de fatigue ne m'intéressent pas, tu n'as qu'à mieux t'organiser, comme tout le monde."
+ },
+ {
+  "id": 100,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton frère ne fait jamais de bêtises, lui, il rentre à l'heure et il range sa chambre, alors que toi tu es toujours la honte de la famille."
+ },
+ {
+  "id": 101,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'accepte que tu gardes les enfants à Noël mais si tu les ramènes malades comme l'an dernier tu pourras dire adieu à tes week-ends, tu m'entends"
+ },
+ {
+  "id": 102,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je sais que tu travailles tard, mais ce n'est pas une excuse, un vrai père trouverait le temps, et on sait tous les deux que tu ne le cherches pas."
+ },
+ {
+  "id": 103,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton père m'a promis de payer le lycée et je viens de découvrir qu'il n'a rien versé, c'est typique de lui, il disparaît dès qu'on parle d'argent."
+ },
+ {
+  "id": 104,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je ne te force pas à choisir entre nous, mais si tu préfères encore aller chez lui où il te laisse faire n'importe quoi, ne viens pas pleurer quand ça tournera mal."
+ },
+ {
+  "id": 105,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Suite à notre échange de mardi, je constate que le planning des vacances n'a toujours pas été validé de votre côté, ce qui démontre une fois de plus votre manque de considération pour l'organisation des enfants."
+ },
+ {
+  "id": 106,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous rappelle que la pension est due le premier du mois, et que si ce retard se reproduit je saisirai l'organisme de recouvrement, sans autre avertissement de ma part."
+ },
+ {
+  "id": 107,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre fils m'a expliqué qu'il avait dormi seul trois nuits la semaine dernière ; je ne vous juge pas, mais un tel désintérêt ne peut plus durer sans conséquences pour vous."
+ },
+ {
+  "id": 108,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour la remise des clés de l'appartement, j'attends un retour avant vendredi ; vous avez malheureusement l'habitude de laisser les dossiers traîner, et je n'ai pas vocation à tout porter seul."
+ },
+ {
+  "id": 109,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons convenu d'un changement d'école en juin, et vous revenez maintenant sur votre parole : c'est un comportement immature qui ne facilite en rien le quotidien d'un adolescent."
+ },
+ {
+  "id": 110,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci de me transmettre le bulletin de votre fille avant lundi, faute de quoi je considérerai que vous ne souhaitez pas participer à son suivi scolaire, comme d'habitude."
+ },
+ {
+  "id": 111,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je me permets de vous informer que votre attitude lors du dernier échange a été signalée à la médiatrice, et que nous verrons bien qui, de nous deux, passe pour le parent défaillant."
+ },
+ {
+  "id": 112,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Concernant le week-end des quinze et seize, je vous préviens que si vous annulez encore, je demanderai une modification de la résidence habituelle, et vous savez que vous n'avez aucun argument."
+ },
+ {
+  "id": 113,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le calendrier est partagé pour que chacun puisse s'y référer, ce que vous semblez ne jamais faire, preuve que l'avenir des enfants passe après vos préoccupations personnelles."
+ },
+ {
+  "id": 114,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je transmets ci-joint les factures de l'orthodontiste. Quant à vos remarques sur mon budget, elles viennent d'une personne qui n'a pas versé sa part depuis six mois, donc gardez-les."
+ },
+ {
+  "id": 115,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "D'après mes notes, vous avez déjà refusé quatre propositions de rendez-vous en médiation ; il devient difficile de croire que vous voulez réellement le bien de vos enfants."
+ },
+ {
+  "id": 116,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je ne pourrai pas récupérer Camille avant dix-neuf heures ; je vous demande de ne pas en profiter pour monter les enfants contre moi comme vous l'avez fait lors des dernières vacances."
+ },
+ {
+  "id": 117,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour limiter les conflits, je propose que chaque décision de santé soit validée par écrit, étant donné que vous prenez régulièrement des initiatives irresponsables sans m'en informer."
+ },
+ {
+  "id": 118,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "le dossier de cantine est incomplet depuis septembre, je vous le redis une dernière fois, ensuite je ferai le nécessaire et vous le regretterez"
+ },
+ {
+  "id": 119,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous ai accordé un échange supplémentaire en décembre par courtoisie, mais vous en avez profité pour ramener les enfants en retard, vous n'aurez plus aucune souplesse de ma part."
+ },
+ {
+  "id": 120,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Concernant les règles de la maison : écrans éteints à vingt-deux heures et chambre rangée le dimanche. Vous n'êtes manifestement pas capable de les faire respecter, donc je m'en occuperai seule."
+ },
+ {
+  "id": 121,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous prie de bien vouloir régler les arriérés de pension avant la fin du mois ; à défaut, je me verrais contrainte de saisir le tribunal et d'exposer au juge l'ensemble de vos manquements."
+ },
+ {
+  "id": 122,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, nous ne pouvons que déplorer que votre mauvaise foi ait de nouveau empêché la signature de la convention, et nous en tirerons les conséquences devant la juridiction compétente."
+ },
+ {
+  "id": 123,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez noter que votre refus persistant de communiquer sur la scolarité de notre fils vous expose à une procédure, et que vos prétendues occupations ne sauraient justifier votre négligence."
+ },
+ {
+  "id": 124,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je constate avec regret que, malgré les engagements pris devant la médiatrice, vous continuez à vous comporter en parent absent, ce que j'aurai l'occasion de rappeler lors de l'audience."
+ },
+ {
+  "id": 125,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, je vous remercie de votre courrier, mais je ne puis tolérer plus longtemps vos insinuations sur mes capacités éducatives, venant d'une personne qui n'a jamais assisté à une réunion parents-professeurs."
+ },
+ {
+  "id": 126,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il m'est difficile de croire à votre sincérité lorsque vous évoquez l'intérêt de l'enfant, alors que vos actes démontrent de façon constante que votre confort personnel passe avant tout le reste."
+ },
+ {
+  "id": 127,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous informons que, sans règlement de votre part sous huit jours, nous transmettrons votre dossier à un huissier, et vous porterez seul la responsabilité des frais qui en résulteront."
+ },
+ {
+  "id": 128,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je tiens à vous faire savoir que vos retards à répétition ont été consignés ; ils attestent à mes yeux d'une indifférence totale à l'égard de votre fille et de son équilibre."
+ },
+ {
+  "id": 129,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, je vous saurais gré d'informer votre fils que ses absences ne sont pas de ma responsabilité, mais bien de la vôtre, tant votre autorité parentale est inexistante."
+ },
+ {
+  "id": 130,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez agréer mes salutations, non sans vous rappeler qu'une personne aussi peu fiable que vous n'est pas en position de me donner des leçons sur l'éducation de nos enfants."
+ },
+ {
+  "id": 131,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Par la présente, je vous demande de cesser de dénigrer ma famille devant les enfants, faute de quoi je solliciterai des mesures qui vous priveraient d'une partie de votre droit de visite."
+ },
+ {
+  "id": 132,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je prends acte de votre proposition de calendrier ; je regrette toutefois que, comme toujours, vous n'ayez tenu compte d'aucune de mes contraintes professionnelles, ce qui illustre votre égoïsme."
+ },
+ {
+  "id": 133,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous sommes au regret de constater que vous persistez à ignorer les demandes de l'établissement et que, par votre inertie, vous compromettez l'avenir scolaire d'un adolescent qui n'a rien demandé."
+ },
+ {
+  "id": 134,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je sais que le planning de Noël te contrarie, et moi aussi je le trouve compliqué ; on pourrait en reparler autour d'un café mardi pour trouver une solution qui convienne à tout le monde."
+ },
+ {
+  "id": 135,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ce week-end Zoé a dormi chez ses grands-parents parce que j'avais un déplacement, elle a adoré, elle t'a préparé un dessin et te le donnera dimanche quand tu viendras la chercher."
+ },
+ {
+  "id": 136,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je préfère que le téléphone reste dans l'entrée après vingt-et-une heures, c'est une règle chez moi, et j'aimerais qu'on l'applique aussi chez toi, mais je comprends si tu fais autrement."
+ },
+ {
+  "id": 137,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je me sens un peu dépassée en ce moment avec la rentrée et les horaires de l'école, donc si tu peux prendre les mercredis ça me soulagerait beaucoup"
+ },
+ {
+  "id": 138,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On a bien discuté hier avec Thomas, il voudrait garder son créneau de basket le jeudi, du coup je te propose qu'on échange le jeudi soir contre le vendredi."
+ },
+ {
+  "id": 139,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je ne suis pas d'accord avec l'idée de lui laisser un scooter à quatorze ans, mais je respecte que tu y réfléchisses, on peut en parler avec lui pour connaître son avis."
+ },
+ {
+  "id": 140,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Le pédiatre a dit que Mathis devait prendre son sirop matin et soir pendant une semaine, je te mets l'ordonnance dans son sac avec la boîte, n'hésite pas à m'appeler si besoin."
+ },
+ {
+  "id": 141,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai de la peine de ne pas l'avoir à la maison pour son anniversaire, mais je préfère qu'il fête ça chez toi avec ses cousins, on fera un goûter ensemble le lendemain."
+ },
+ {
+  "id": 142,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci de ta patience pour le virement de la pension, j'ai eu un souci avec ma banque, mais c'est réglé depuis ce matin et tu devrais voir passer l'argent d'ici demain."
+ },
+ {
+  "id": 143,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'aimerais que chacun garde ses règles chez soi sans critiquer l'autre devant les enfants, je me sens mal à l'aise quand ça arrive, et je pense que toi aussi"
+ },
+ {
+  "id": 144,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Chez moi, les devoirs se font avant les jeux vidéo, et le dimanche soir on prépare les affaires pour la semaine ; si tu peux faire pareil de ton côté, ce serait très simple pour lui."
+ },
+ {
+  "id": 145,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je viens de finir ma journée un peu tard, du coup je serai chez toi vers dix-neuf heures trente plutôt que dix-neuf heures, je te le dis dès que je l'ai su."
+ },
+ {
+  "id": 146,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous confirme que l'échange du vendredi se fera à dix-huit heures devant l'école, et que Clara aura son sac de piscine ; n'hésitez pas à me signaler un changement avant jeudi midi."
+ },
+ {
+  "id": 147,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Après relecture de la convention, je pense que nous avions prévu la moitié des vacances d'été chacun, mais je peux me tromper ; je vous serais reconnaissante de me renvoyer le document pour que nous vérifions ensemble."
+ },
+ {
+  "id": 148,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je suis contrarié par la manière dont la dernière réunion s'est déroulée, et j'aimerais que nous convenions d'un ordre du jour avant la prochaine pour que chacun puisse s'exprimer calmement."
+ },
+ {
+  "id": 149,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Voici le récapitulatif des frais avancés ce trimestre : lunettes, cantine et cours de guitare ; si vous le souhaitez, nous pouvons partager la somme par moitié et fixer un échéancier."
+ },
+ {
+  "id": 150,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je comprends votre souhait de changer de week-end, mais je ne peux pas accepter à si bref délai, car j'ai déjà organisé une sortie avec les enfants ; je vous propose le week-end suivant."
+ },
+ {
+  "id": 151,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pour faciliter le suivi médical de notre fille, je propose de créer un carnet partagé où chacun note les rendez-vous et les traitements, afin que rien ne se perde entre nos deux domiciles."
+ },
+ {
+  "id": 152,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Notre fils m'a dit qu'il se sentait tiraillé entre nos deux maisons ; je pense qu'il serait utile que nous lui parlions ensemble, avec la psychologue, pour l'aider à exprimer ce qu'il ressent."
+ },
+ {
+  "id": 153,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je serai absent du dix au dix-sept mars pour mon travail ; je vous prie de bien vouloir garder les enfants cette semaine-là, et je prendrai la semaine suivante en compensation."
+ },
+ {
+  "id": 154,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous informe que, conformément au jugement, les enfants passeront la première semaine des vacances de printemps chez vous, et que je les déposerai à votre domicile le samedi à dix heures."
+ },
+ {
+  "id": 155,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, je vous écris pour vous faire part de mon désaccord sur le choix du collège, que je trouve trop éloigné, et pour vous proposer que nous visitions ensemble deux autres établissements."
+ },
+ {
+  "id": 156,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie de bien vouloir m'adresser les justificatifs des frais de scolarité avant la fin du mois, afin que je puisse effectuer le virement correspondant à ma part dans les meilleurs délais."
+ },
+ {
+  "id": 157,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je tiens à vous exprimer mon inquiétude concernant les résultats de notre fille ; je souhaiterais que nous convenions d'une démarche commune pour l'encourager sans la mettre sous pression."
+ },
+ {
+  "id": 158,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Suite à notre entretien avec la médiatrice, je vous confirme que je suis disposé à modifier le calendrier des week-ends, à condition que l'alternance reste équilibrée entre nos deux foyers."
+ },
+ {
+  "id": 159,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous prie de trouver ci-joint l'attestation d'assurance scolaire, ainsi que le règlement intérieur du club de natation, que je vous remercie de signer et de renvoyer avant le début du mois prochain."
+ },
+ {
+  "id": 160,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je comprends que cette période de transition soit difficile pour vous comme pour moi, et je vous propose de nous en tenir à des échanges écrits courts, afin de préserver la sérénité des enfants."
+ },
+ {
+  "id": 161,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci d'être arrivé avec une heure de retard, comme ça les enfants ont pu apprendre la patience, c'est génial."
+ },
+ {
+  "id": 162,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Oh bravo, encore un week-end annulé, tu es vraiment le père de l'année."
+ },
+ {
+  "id": 163,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quelle chance d'avoir une maman aussi organisée que toi, on voit bien que le calendrier n'a jamais été ton fort."
+ },
+ {
+  "id": 164,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Super, tu as encore oublié son doudou, il va adorer dormir sans lui, c'est un vrai plaisir de gérer ça."
+ },
+ {
+  "id": 165,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Wow, un cadeau à deux cents euros pour son anniversaire, ça doit être sympa d'être le parent fun de la famille."
+ },
+ {
+  "id": 166,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "merci hein, grâce à toi il me croit méchante maintenant, vraiment, continue comme ça"
+ },
+ {
+  "id": 167,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah oui, bien sûr, c'est toi qui connais le mieux notre fille, vu que tu la vois deux jours par mois."
+ },
+ {
+  "id": 168,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quel talent d'arriver juste à temps pour le gâteau et de disparaître avant la vaisselle."
+ },
+ {
+  "id": 169,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est adorable de ta part de m'envoyer la pension en retard, je commençais à m'ennuyer"
+ },
+ {
+  "id": 170,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu as raison, les règles c'est pour les autres, toi tu fais ce que tu veux, c'est tellement mature"
+ },
+ {
+  "id": 171,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Félicitations pour le nouveau téléphone offert à ton fils, ça va beaucoup aider à ce qu'il écoute ses règles à la maison, bien vu."
+ },
+ {
+  "id": 172,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis impressionnée par ta capacité à toujours trouver une excuse plus créative que la précédente."
+ },
+ {
+  "id": 173,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour cette réponse très complète, elle m'a vraiment éclairé sur votre engagement auprès de vos enfants."
+ },
+ {
+  "id": 174,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre flexibilité sur les horaires est remarquable ; il est rare de voir quelqu'un changer d'avis si souvent sans jamais prévenir."
+ },
+ {
+  "id": 175,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quelle belle preuve d'implication que de lire enfin le carnet de correspondance, avec seulement trois mois de retard."
+ },
+ {
+  "id": 176,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je salue votre sens de l'organisation : annuler la veille au soir pour la quatrième fois, c'est presque une méthode."
+ },
+ {
+  "id": 177,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Heureusement que vous êtes là pour nous rappeler ce qu'est un parent responsable, nous étions si perdus sans vos conseils."
+ },
+ {
+  "id": 178,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir pris le temps de répondre à mon mail, j'avais presque perdu l'espoir après deux semaines d'attente."
+ },
+ {
+  "id": 179,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "vous avez toujours des idées formidables pour dépenser mon argent, c'est une qualité rare"
+ },
+ {
+  "id": 180,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je constate avec admiration que le calendrier partagé n'est consulté que lorsqu'il sert vos intérêts."
+ },
+ {
+  "id": 181,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous remercie vivement de me rappeler mes devoirs de parent, vous qui n'avez pas ouvert un cahier depuis septembre."
+ },
+ {
+  "id": 182,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, votre générosité envers la pension alimentaire est telle que je me demande comment j'ai pu m'en sortir sans elle."
+ },
+ {
+  "id": 183,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre dévouement envers vos enfants est exemplaire, surtout les jours où ils sont chez moi."
+ },
+ {
+  "id": 184,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je ne doute pas un instant de la sincérité de vos promesses : comme les précédentes, elles seront tenues avec une ponctualité remarquable."
+ },
+ {
+  "id": 185,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, votre présence à la réunion de l'école nous honore, quelle surprise, après trois années d'absence."
+ },
+ {
+  "id": 186,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous avez fait là un excellent travail de médiation, au point que ma fille ne souhaite plus vous voir : toutes mes félicitations."
+ },
+ {
+  "id": 187,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il est touchant de vous voir vous soucier des horaires de coucher d'un adolescent que vous n'avez pas hébergé depuis mars."
+ },
+ {
+  "id": 188,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Bravo pour ton nouveau poste, tu l'as bien mérité, et les enfants sont super fiers de toi !"
+ },
+ {
+  "id": 189,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir gardé Lola ce week-end alors que tu avais un planning chargé, c'est vraiment précieux pour moi."
+ },
+ {
+  "id": 190,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu es toujours là quand il faut, et je voulais te dire que j'apprécie vraiment ta façon de gérer les imprévus."
+ },
+ {
+  "id": 191,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "merci d'avoir pensé à lui apporter son sac de sport, tu m'as sauvé la matinée"
+ },
+ {
+  "id": 192,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Félicitations pour la réussite de Hugo à son brevet, on peut être fiers de lui, et de nous aussi un peu !"
+ },
+ {
+  "id": 193,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis contente que tu aies pris le temps d'écouter Inès hier soir, elle s'est sentie comprise, c'est grâce à toi."
+ },
+ {
+  "id": 194,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir répondu aussi vite à ma demande de changement, cela me facilite beaucoup l'organisation de la semaine."
+ },
+ {
+  "id": 195,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bravo pour la manière dont vous avez accompagné votre fils pendant ses examens, il m'a dit à quel point votre soutien comptait."
+ },
+ {
+  "id": 196,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous remercie sincèrement d'avoir proposé de partager les frais d'orthodontie, c'est une vraie aide et je le souligne volontiers."
+ },
+ {
+  "id": 197,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "vous avez toujours été ponctuel cette année, merci, ça change tout pour les enfants"
+ },
+ {
+  "id": 198,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je tiens à vous remercier chaleureusement pour votre courtoisie lors de la réunion, elle a permis d'apaiser les enfants."
+ },
+ {
+  "id": 199,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, permettez-moi de vous féliciter pour l'excellent travail accompli avec votre fille ; ses résultats en témoignent."
+ },
+ {
+  "id": 200,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Monsieur, je vous suis reconnaissante d'avoir pris en charge le déménagement de notre fils avec autant de soin et de disponibilité."
+ }
+]

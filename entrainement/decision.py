@@ -12,11 +12,12 @@ PERTE_DE_RAPPEL = -0.10
 ALERTES_COURTES = 0.01
 PERTE_PAR_TYPE, PASSAGES_MIN = -0.05, 100  # 20 phrases, vues chacune dans 5 plis
 COMPLEMENTS = ("N+llm+complement", "N+llm+complement-equilibre")
+AJOUTS = {"N+llm+ajout-a": (0.1, 0.5), "N+llm+ajout-b": (0.1, 1), "N+llm+ajout-c": (0.5, 1)}  # corpus, ajout
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
                 ("N+llm+citations", "N+llm+confirmation"),
                 ("N+llm+courtes", "N+llm+citations"), ("N+llm+historique", "N+llm+citations"),
-                *((v, "N+llm+citations") for v in COMPLEMENTS))
+                *((v, "N+llm+citations") for v in (*COMPLEMENTS, *AJOUTS)))
 CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "rouge_precision", "rouge_rappel",
         "familles_f1_macro")
 
@@ -50,15 +51,15 @@ def pertes(mesures, variante, reference):
     return sortie
 
 
-def choisir_complement(mesures, reference="N+llm+citations"):
+def choisir_complement(mesures, reference="N+llm+citations", variantes=COMPLEMENTS):
     """Conditions 1 à 3 de la règle « complément », puis la variante au meilleur objectif."""
     sortie = {}
-    for v in COMPLEMENTS:
+    for v in variantes:
         p = pertes(mesures, v, reference)
         sortie[v] = {"objectif": ecart(mesures, v, reference, "objectif")[0] >= GARDE_FOU,
                      "fausses_alertes": ecart(mesures, v, reference, "fausses_alertes")[0] <= ALERTES_COURTES,
                      "types": all(x >= PERTE_PAR_TYPE for x in p.values()), "pertes": {g: round(x, 3) for g, x in p.items()}}
-    admises = [v for v in COMPLEMENTS if all(sortie[v][c] for c in ("objectif", "fausses_alertes", "types"))]
+    admises = [v for v in variantes if all(sortie[v][c] for c in ("objectif", "fausses_alertes", "types"))]
     sortie["retenue"] = max(admises, key=lambda v: statistics.mean(m["objectif"] for m in mesures[v]), default=None)
     return sortie
 
@@ -95,4 +96,6 @@ def decider(mesures):
     decision = {"gardes": gardes, "retenu": retenu, "ecarts": ecarts}
     if all(v in mesures for v in COMPLEMENTS):
         decision["complement"] = choisir_complement(mesures)
+    if all(v in mesures for v in AJOUTS):
+        decision["ajout"] = choisir_complement(mesures, variantes=tuple(AJOUTS))
     return decision

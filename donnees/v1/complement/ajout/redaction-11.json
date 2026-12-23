@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu penses à quelqu'un d'autre que toi des fois"
+ },
+ {
+  "id": 2,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Suite à la réunion de colocation de mardi, nous avons décidé de répartir les charges à parts égales et de mettre en place un tableau partagé pour suivre les paiements de chacun."
+ },
+ {
+  "id": 3,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Serait-il possible de visiter le logement un samedi matin ?"
+ },
+ {
+  "id": 4,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "on est tous crevés après ce déménagement mais toi tu t'assois sur le canapé et tu regardes les autres porter les cartons, ton égoïsme dépasse tout ce que j'ai vu"
+ },
+ {
+  "id": 5,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, je me vois dans l'obligation de vous informer que, faute de paiement sous quinze jours, le bail sera résilié et vous serez tenue responsable de l'ensemble des conséquences de votre négligence."
+ },
+ {
+  "id": 6,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous informe que, faute de règlement sous huit jours, je transmettrai le dossier à mon avocat, et vous supporterez seul l'ensemble des frais de procédure et de relogement qui en découleront."
+ },
+ {
+  "id": 7,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Sérieux, le propriétaire a accepté de baisser le loyer ?"
+ },
+ {
+  "id": 8,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous écris pour vous confirmer que le loyer de ce mois a bien été viré hier soir, et je vous joins la preuve de paiement, ainsi que la quittance à signer de votre côté."
+ },
+ {
+  "id": 9,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "franchement qui voudrait vivre avec qq1 d'aussi désordonné que toi"
+ },
+ {
+  "id": 10,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ce n'est pas la première fois que tu oublies de payer l'électricité et à ce rythme on va finir dans le noir à cause de ton irresponsabilité chronique"
+ },
+ {
+  "id": 11,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avez-vous seulement lu le règlement intérieur avant de signer le bail ?"
+ },
+ {
+  "id": 12,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Le bail prévoit-il la possibilité d'accueillir un troisième colocataire"
+ },
+ {
+  "id": 13,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "si t'étais un minimum respectueux tu aurais prévenu qu'il y aurait quinze personnes ce soir, mais non, toi tu fais ce que tu veux et nous on subit, c'est tjrs pareil"
+ },
+ {
+  "id": 14,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer pour quelle raison vous n'avez toujours pas respecté les termes du contrat de location ?"
+ },
+ {
+  "id": 15,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avez-vous une explication pour les trois semaines de retard sur les travaux promis au printemps dernier dans la cuisine ?"
+ },
+ {
+  "id": 16,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce vraiment trop vous demander de remplir l'état des lieux sans que je doive vous relancer trois fois ?"
+ },
+ {
+  "id": 17,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Suite à notre dernière réunion, il apparaît que vous n'avez effectué aucune des tâches ménagères qui vous incombaient, ce qui est inacceptable pour une personne censée être adulte."
+ },
+ {
+  "id": 18,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vos qualités de gestionnaire sont indéniables, cher propriétaire, surtout pour ce qui est de ne jamais rembourser un dépôt de garantie."
+ },
+ {
+  "id": 19,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous croyez que les voisins ne remarquent pas que vous sous-louez sans autorisation ?"
+ },
+ {
+  "id": 20,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es vraiment quelqu'un de précieux dans cette coloc, surtout quand on cherche quelqu'un qui disparaît dès qu'il faut payer."
+ },
+ {
+  "id": 21,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "wow bravo tu as réussi à laver une seule assiette en trois jours, quel exploit"
+ },
+ {
+  "id": 22,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je regrette de devoir vous signaler que votre comportement lors du déménagement, bruyant, désordonné et irrespectueux, vous disqualifie pour toute recommandation auprès de mes confrères propriétaires."
+ },
+ {
+  "id": 23,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Samedi on déménage le canapé et les cartons, alors si tu peux être là vers neuf heures ce serait super, je prépare du café et des viennoiseries pour tout le monde."
+ },
+ {
+  "id": 24,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, je vous prie de considérer que votre dernier courrier est une insulte à mon intelligence, et que je ne répondrai plus à vos accusations tant que vous ne vous serez pas excusée."
+ },
+ {
+  "id": 25,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quelle belle initiative d'avoir changé de colocataire sans m'en parler, j'adore apprendre les nouveautés par les voisins."
+ },
+ {
+  "id": 26,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "bravo pour ton nouvel appart il est magnifique et tu le mérites vraiment"
+ },
+ {
+  "id": 27,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu continues à ramener ton copain tous les soirs sans participer aux charges, je dirai à tout le monde dans l'immeuble que tu abuses de notre gentillesse."
+ },
+ {
+  "id": 28,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "pouvez-vous me confirmer la date de l'état des lieux de sortie svp"
+ },
+ {
+  "id": 29,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons examiné votre demande de réparation, mais vu le peu de soin que vous apportez habituellement à l'appartement, nous considérons que les dégâts sont de votre fait et vous seront facturés."
+ },
+ {
+  "id": 30,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est très gentil d'avoir déplacé mes affaires sans demander, je me sens tellement respecté dans ma propre chambre."
+ },
+ {
+  "id": 31,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Qui passe chercher le canapé chez le voisin demain matin ?"
+ },
+ {
+  "id": 32,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous préciser pourquoi les charges ont été révisées cette année ?"
+ },
+ {
+  "id": 33,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Nous avons bien reçu votre demande de visite, et nous pouvons vous proposer jeudi à dix-sept heures ou samedi à dix heures, merci de nous indiquer le créneau qui vous convient le mieux."
+ },
+ {
+  "id": 34,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'aurais bien voulu t'inviter pour mon anniversaire, mais après ce que tu as fait de la cuisine l'autre soir, tu es un sale type sans éducation et personne n'a envie de t'avoir."
+ },
+ {
+  "id": 35,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, n'est-il pas regrettable que le loyer soit réglé avec un tel retard chaque mois ?"
+ },
+ {
+  "id": 36,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Quel est le montant exact des charges pour le trimestre"
+ },
+ {
+  "id": 37,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi le dépôt de garantie n'a-t-il toujours pas été restitué alors que les clés sont rendues depuis deux mois ?"
+ },
+ {
+  "id": 38,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "merci pour cette réunion très productive, nous avons parlé une heure de votre emploi du temps et pas une minute du ménage"
+ },
+ {
+  "id": 39,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je me sens un peu débordé en ce moment avec le travail, donc j'aimerais qu'on revoie ensemble le planning du ménage pour que ce soit plus équitable pour nous quatre"
+ },
+ {
+  "id": 40,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Le propriétaire passe mardi à dix heures pour regarder la chaudière, donc je serai là, mais si quelqu'un d'autre est à la maison, ce serait bien qu'il garde la porte ouverte."
+ },
+ {
+  "id": 41,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Les gens comme toi qui vivent en colocation sans jamais penser aux autres devraient louer un studio et laisser les adultes vivre tranquillement entre eux, sérieux."
+ },
+ {
+  "id": 42,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comme vous l'avez constaté, la cuisine est dans un état déplorable depuis votre dernier repas entre amis, et je pense que vous n'avez jamais appris à respecter les espaces partagés svp."
+ },
+ {
+  "id": 43,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu crois que le ménage se fait tout seul quand tu es absent, ou que quelqu'un d'autre s'en occupe pour toi, comme toujours ?"
+ },
+ {
+  "id": 44,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "quelqu'un a vu où est passée la clé de la cave"
+ },
+ {
+  "id": 45,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Les colocs d'avant, eux, savaient au moins vivre avec les autres, alors que toi tu débarques et tu mets le bazar partout, on regrette déjà de t'avoir pris."
+ },
+ {
+  "id": 46,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous écris pour la quatrième fois au sujet de l'humidité dans la chambre, et votre silence prouve que vous vous moquez complètement de la santé de vos locataires."
+ },
+ {
+  "id": 47,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Honnêtement le loyer de ta chambre devrait être plus cher vu l'espace que tu prends dans le salon, mais bon, tu n'as jamais été du genre à partager quoi que ce soit."
+ },
+ {
+  "id": 48,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Dois-je comprendre que vous refusez de participer aux frais de remise en état du logement ?"
+ },
+ {
+  "id": 49,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Comme il est agréable de vivre avec une personne aussi attentive aux autres, au point d'oublier chaque mois de contribuer aux charges communes."
+ },
+ {
+  "id": 50,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pensez-vous sincèrement que votre colocataire doit assumer seul le nettoyage des parties communes ?"
+ },
+ {
+  "id": 51,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous avons bien reçu votre lettre, et nous vous répondons que vos réclamations sont infondées, que vous avez toujours été de mauvaise foi et que vous serez bientôt poursuivi."
+ },
+ {
+  "id": 52,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux qu'on t'applaudisse parce que t'as enfin rincé une assiette ?"
+ },
+ {
+  "id": 53,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comment se fait-il que vous soyez encore en retard sur le virement du loyer ce mois ci"
+ },
+ {
+  "id": 54,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je me permets de vous faire part de mon désaccord concernant la retenue sur la caution, car l'état des lieux d'entrée mentionnait déjà ces marques, et je joins le document correspondant."
+ },
+ {
+  "id": 55,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Est-ce par négligence ou par commodité que les clés n'ont pas été restituées à la date convenue ?"
+ },
+ {
+  "id": 56,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je salue votre remarquable constance dans l'art de promettre des travaux que personne n'a jamais vus."
+ },
+ {
+  "id": 57,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, je vous remercie sincèrement pour votre accueil chaleureux et pour la qualité du logement."
+ },
+ {
+  "id": 58,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as vu, pour une fois tu as sorti la poubelle ! Il faudra penser à te décerner une médaille."
+ },
+ {
+  "id": 59,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre manière de gérer les charges de cette colocation montre que vous ne comprenez rien à la vie en communauté, et je vous suggère de chercher un logement individuel dès maintenant."
+ },
+ {
+  "id": 60,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bien sûr, continue à laisser tes cartons dans l'entrée, personne n'a besoin de passer par là, c'est juste la porte."
+ },
+ {
+  "id": 61,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on est combien à dormir ici ce we"
+ },
+ {
+  "id": 62,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, votre bienveillance à l'égard des locataires est touchante, notamment lorsque vous augmentez le loyer au moment même où le chauffage tombe en panne."
+ },
+ {
+  "id": 63,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On a tous fait un effort pour ranger avant l'arrivée de ma mère, sauf toi bien sûr, comme d'habitude, parce que toi tu penses que tout te revient sans jamais rien donner en échange."
+ },
+ {
+  "id": 64,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu as encore besoin du carton à vélo pour le déménagement ?"
+ },
+ {
+  "id": 65,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "merci d'avoir gardé mon colis hier, tu me sauves la vie"
+ },
+ {
+  "id": 66,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tout le monde ici a rangé ses affaires dans les cartons à temps sauf toi, et je n'aurai aucune pitié si le camion repart sans ton bazar, ce sera entièrement ta faute."
+ },
+ {
+  "id": 67,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous prétendez avoir prévenu le propriétaire, mais où est le courrier ?"
+ },
+ {
+  "id": 68,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Il est regrettable que, malgré les consignes envoyées trois fois, vous continuiez d'ignorer les horaires de passage du ménage, ce qui prouve votre désintérêt pour les autres résidents."
+ },
+ {
+  "id": 69,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je préférerais qu'on évite les invités en semaine après vingt-deux heures, parce que je me lève tôt, mais le week-end vous faites ce que vous voulez, ça ne me gêne pas."
+ },
+ {
+  "id": 70,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui, selon vous, doit réparer la porte que vous avez forcée ?"
+ },
+ {
+  "id": 71,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez m'excuser, mais êtes-vous réellement incapable de respecter un simple calendrier de ménage ?"
+ },
+ {
+  "id": 72,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Le déménagement s'est bien passé dans l'ensemble, mais ton frère qui a cassé la table sans s'excuser et toi qui n'as rien dit, c'est typique de ta famille, aucun respect pour les affaires des autres."
+ },
+ {
+  "id": 73,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est quoi ton problème avec les règles de la coloc"
+ },
+ {
+  "id": 74,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Qui t'a dit que tu pouvais inviter tes potes sans me prévenir ?"
+ },
+ {
+  "id": 75,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis désolé de te dire ça devant tout le monde, mais tes cheveux dans la douche, tes chaussettes sales partout et ton air supérieur, ça suffit, tu me dégoûtes."
+ },
+ {
+  "id": 76,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "ce soir je rentre tard du boulot donc je pourrai pas cuisiner mais demain je m'occupe du repas pour tout le monde et je ferai aussi la vaisselle, promis"
+ },
+ {
+  "id": 77,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je note que vous avez déménagé vos meubles sans prévenir le gardien, ce qui a causé des dégâts dans l'escalier, et je pense que vous le faites exprès pour nous nuire."
+ },
+ {
+  "id": 78,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, quelle délicate attention que d'avoir prévenu de votre visite avec dix minutes d'avance, nous espérions justement une surprise."
+ },
+ {
+  "id": 79,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu vas pas encore me dire que t'as oublié"
+ },
+ {
+  "id": 80,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ça fait trois semaines que tu dois ta part du loyer, tu t'en fous ?"
+ },
+ {
+  "id": 81,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Faut-il vraiment que je vous rappelle la clause sur le bruit à chaque réunion ?"
+ },
+ {
+  "id": 82,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre générosité nous touche, surtout lorsque vous nous laissez toute la vaisselle d'une soirée à laquelle nous n'étions pas invités."
+ },
+ {
+  "id": 83,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Heureusement que vous êtes là pour nous rappeler les règles, vous qui n'en respectez aucune"
+ },
+ {
+  "id": 84,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci d'avoir pris le temps de visiter le logement avec nous, vous avez toujours été très disponible."
+ },
+ {
+  "id": 85,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci d'avoir invité tout ton immeuble pour mon anniversaire, c'était exactement la surprise que j'attendais."
+ },
+ {
+  "id": 86,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Notre bail arrive à échéance en septembre, et nous aimerions savoir si vous envisagez de le renouveler aux mêmes conditions, ou si une révision du loyer est prévue pour l'an prochain."
+ },
+ {
+  "id": 87,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Conformément à l'article cinq du règlement, je vous demande de cesser immédiatement les nuisances nocturnes, faute de quoi je ferai savoir à toute la copropriété que vous êtes un mauvais voisin."
+ },
+ {
+  "id": 88,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi tu t'es pas manifesté quand il fallait signer le bail, comme d'habitude ?"
+ },
+ {
+  "id": 89,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Peut-on savoir en vertu de quoi vous avez cru pouvoir modifier la serrure sans mon accord ?"
+ },
+ {
+  "id": 90,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu ne règles pas ta part du loyer avant vendredi, j'en parle directement au propriétaire et tu te débrouilleras avec lui, je ne couvrirai plus tes retards."
+ },
+ {
+  "id": 91,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous remercions de votre candidature, toutefois votre dossier laisse penser que vous n'êtes pas capable de tenir un engagement, et nous préférons ne pas prendre ce risque avec vous."
+ },
+ {
+  "id": 92,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre sens de l'organisation est impressionnant, le déménagement a débuté à l'heure prévue pour tout le monde sauf pour vous."
+ },
+ {
+  "id": 93,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je te laisse jusqu'à demain pour libérer la chambre, sinon j'appelle la police et je mets tes affaires sur le trottoir, tu as eu largement le temps de comprendre."
+ },
+ {
+  "id": 94,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai du mal à travailler quand la télé est forte dans le salon, alors je voudrais qu'on convienne d'un casque après dix-neuf heures, ou que je m'installe dans ma chambre, dis-moi ce qui t'arrange."
+ },
+ {
+  "id": 95,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, vous avez exigé ce déménagement en urgence, et c'est maintenant à nous d'en supporter les frais ?"
+ },
+ {
+  "id": 96,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Toutes mes félicitations pour cet état des lieux si minutieux, qui a relevé la moindre rayure sauf celles que vous avez faites vous-même."
+ },
+ {
+  "id": 97,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je ne suis pas d'accord avec la répartition proposée pour la facture d'électricité, car j'étais en déplacement tout le mois, mais je suis ouvert à discuter d'un compromis qui conviendrait à tous."
+ },
+ {
+  "id": 98,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "franchement tu me dois deux mois de courses communes et tu fais comme si de rien n'était, alors soit tu paies cette semaine soit tu trouves une autre coloc, à toi de voir"
+ },
+ {
+  "id": 99,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi tu me regardes comme ça, c'est moi qui ai tout cassé peut-être ?"
+ },
+ {
+  "id": 100,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu viens toujours à la pendaison de crémaillère samedi ?"
+ },
+ {
+  "id": 101,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Monsieur, je me permets de vous solliciter au sujet de la révision annuelle du loyer, et je vous serais reconnaissant de bien vouloir m'envoyer le détail du calcul appliqué cette année."
+ },
+ {
+  "id": 102,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pour les courses communes, je propose qu'on mette vingt euros chacun dans une cagnotte chaque semaine, et la personne qui va au magasin garde les tickets pour qu'on puisse vérifier ensemble."
+ },
+ {
+  "id": 103,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "En tant que propriétaire, je constate que vous profitez de ma patience depuis des mois, et sachez que je ne tolérerai plus aucun retard sans entamer la procédure d'expulsion."
+ },
+ {
+  "id": 104,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Combien de fois faudra-t-il te dire de baisser la musique après vingt-deux heures ?"
+ },
+ {
+  "id": 105,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il est de notoriété publique parmi les locataires que vous ne payez jamais vos charges à temps, et je ne saurais cautionner plus longtemps une conduite aussi peu honorable"
+ },
+ {
+  "id": 106,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous n'avez pas jugé utile de prévenir l'agence avant de faire entrer quelqu'un d'autre dans l'appartement ?"
+ },
+ {
+  "id": 107,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Par la présente, je vous notifie mon intention de quitter le logement à l'issue du préavis légal de trois mois, et je reste à votre disposition pour fixer la date de l'état des lieux."
+ },
+ {
+  "id": 108,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci de votre réactivité exemplaire, cela ne fait que trois mois que j'attends la réparation du chauffage."
+ },
+ {
+  "id": 109,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma chambre est ma chambre, alors la prochaine fois que tu y mets les pieds sans frapper, je change la serrure et tu seras bien content de voir que je ne plaisante pas."
+ },
+ {
+  "id": 110,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "N'est-il pas de votre devoir de signaler les fuites avant qu'elles n'abîment le plafond du voisin ?"
+ },
+ {
+  "id": 111,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous félicite pour votre ponctualité remarquable, un virement avec vingt jours de retard, c'est presque un record"
+ },
+ {
+  "id": 112,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "pourquoi faut-il toujours vous relancer pour la quittance de loyer"
+ },
+ {
+  "id": 113,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comptez-vous régler l'arriéré avant la fin du trimestre ou dois-je saisir le conciliateur ?"
+ },
+ {
+  "id": 114,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu m'expliques pourquoi tes cartons de déménagement bloquent encore tout le salon depuis un mois ?"
+ },
+ {
+  "id": 115,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce là votre idée d'un déménagement organisé, laisser les cartons dans l'escalier toute la nuit ?"
+ },
+ {
+  "id": 116,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes conscient que votre retard met toute la colocation en difficulté ?"
+ },
+ {
+  "id": 117,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai dit gentiment trois fois que le bruit après minuit me réveillait, et si tu recommences ce soir je mets tes enceintes dans le couloir, c'est ma dernière mise en garde."
+ },
+ {
+  "id": 118,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as promis de peindre le mur du salon avant la fin du mois, mais comme pour tout le reste tu as lâché l'affaire, tu n'es vraiment pas quelqu'un de fiable."
+ },
+ {
+  "id": 119,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "À quoi ça sert un planning si personne ne le respecte ?"
+ },
+ {
+  "id": 120,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Monsieur, nous vous sommes très reconnaissants d'avoir accepté de prolonger le bail à des conditions aussi avantageuses."
+ },
+ {
+  "id": 121,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Avez-vous déjà contacté l'assurance pour le dégât des eaux ?"
+ },
+ {
+  "id": 122,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quelle chance on a de t'avoir, personne d'autre ne sait laisser des cheveux partout avec autant de talent."
+ },
+ {
+  "id": 123,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Messieurs, il a été porté à ma connaissance que vous organisez des soirées sans l'autorisation du propriétaire, comme si les règles ne s'appliquaient pas à vous, ce qui est d'une arrogance remarquable."
+ },
+ {
+  "id": 124,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous avons pris connaissance de votre courrier avec attention, et nous regrettons le désagrément causé, c'est pourquoi nous vous proposons de réparer la fenêtre au plus tard mercredi prochain."
+ },
+ {
+  "id": 125,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ça fait six mois qu'on partage cet appartement et tu n'as pas une seule fois sorti la poubelle sans qu'on te le demande, tu es incapable d'agir par toi-même."
+ },
+ {
+  "id": 126,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "génial, la salle de bain est encore inondée, tu as dû vouloir nous offrir une piscine"
+ },
+ {
+  "id": 127,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu sais pourquoi le chauffe-eau fait ce bruit depuis ce matin ?"
+ },
+ {
+  "id": 128,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es sérieux là, t'as pris mon yaourt et tu me demandes même pas ?"
+ },
+ {
+  "id": 129,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Seriez-vous en mesure de nous expliquer comment un locataire si soigneux a pu laisser une telle saleté ?"
+ },
+ {
+  "id": 130,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Puis-je savoir à quel titre vous convoquez les autres colocataires sans m'en informer ?"
+ },
+ {
+  "id": 131,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi c'est toujours moi qui sors les poubelles dans cette coloc ?"
+ },
+ {
+  "id": 132,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu crois que je vais payer ta facture d'internet en plus de la mienne ?"
+ },
+ {
+  "id": 133,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Quand j'ai vu la cuisine en rentrant, j'ai été vraiment déçue, parce que j'avais passé la matinée à tout ranger, mais je préfère t'en parler calmement plutôt que de m'énerver."
+ },
+ {
+  "id": 134,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je ne voulais pas faire de scène devant ta sœur, mais ça me fatigue de voir que tu laisses systématiquement tes assiettes sales comme si on était tous tes domestiques."
+ },
+ {
+  "id": 135,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Peut-on décaler la réunion de colocation à jeudi dix-huit heures ?"
+ },
+ {
+  "id": 136,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous remercie vivement pour votre discrétion, chère voisine, nous avons tous pu profiter de vos conversations téléphoniques jusqu'à une heure avancée."
+ },
+ {
+  "id": 137,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai gardé ton colis trois jours, passé une heure à le monter au cinquième sans ascenseur et tu n'as même pas dit merci, tu te comportes comme si tout t'était dû"
+ },
+ {
+  "id": 138,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pouvez-vous m'expliquer pourquoi le préavis n'a pas été transmis dans les délais, comme prévu au contrat ?"
+ },
+ {
+  "id": 139,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On t'a mis où dans la répartition du ménage, nulle part apparemment ?"
+ },
+ {
+  "id": 140,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu es vraiment la meilleure des colocs, toujours là quand on a besoin de toi."
+ },
+ {
+  "id": 141,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le propriétaire a-t-il encore besoin d'une copie de mon avis d'imposition ?"
+ },
+ {
+  "id": 142,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Félicitations pour ta promotion, on va fêter ça ce soir dans le salon !"
+ },
+ {
+  "id": 143,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Comment justifiez-vous une telle augmentation de loyer alors que l'immeuble n'a connu aucun travaux depuis dix ans ?"
+ },
+ {
+  "id": 144,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je comprends que tu as eu une semaine chargée au boulot mais franchement tu es la seule personne ici qui ne fait jamais rien et ça commence vraiment à me fatiguer"
+ },
+ {
+  "id": 145,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'as un tournevis à me prêter pour monter l'étagère"
+ },
+ {
+  "id": 146,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bravo à toute l'équipe pour l'organisation de ce déménagement, tout s'est passé sans accroc."
+ },
+ {
+  "id": 147,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je ne suis pas très à l'aise avec l'idée de partager ma brosse à dents électrique, même en cas d'urgence, alors je te demande de ne pas la prendre, merci de ta compréhension."
+ },
+ {
+  "id": 148,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je tiens à vous rappeler que le contrat vous oblige à régler le loyer avant le cinq du mois, et que vos retards répétés témoignent d'un manque total de sérieux de votre part."
+ },
+ {
+  "id": 149,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Est-ce que le préavis commence à la réception du courrier ou à son envoi ?"
+ },
+ {
+  "id": 150,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci de ne plus utiliser la machine à laver à des heures indues, sinon je me verrai contraint de vous signaler à l'agence, ce qui compliquera sérieusement le renouvellement de votre bail."
+ },
+ {
+  "id": 151,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu peux pas faire attention un peu, on vit pas dans un hôtel ici ?"
+ },
+ {
+  "id": 152,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as encore laissé ta vaisselle dans l'évier, tu le fais exprès ?"
+ },
+ {
+  "id": 153,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez noter que toute nouvelle dégradation du mobilier sera imputée à votre seule personne, et qu'il n'est pas envisageable de continuer à tolérer votre incapacité à vous conduire en adulte responsable."
+ },
+ {
+  "id": 154,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer à quelle adresse je dois envoyer la lettre de résiliation ?"
+ },
+ {
+  "id": 155,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Estimez-vous normal, Monsieur, que vos invités occupent le palier chaque vendredi soir ?"
+ },
+ {
+  "id": 156,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous suggère fermement de quitter le logement avant la fin du mois, car votre présence nuit à l'harmonie de la colocation, et personne ici n'a envie de supporter vos caprices plus longtemps."
+ },
+ {
+  "id": 157,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous semblez ignorer que le préavis court depuis le premier du mois, n'est-ce pas ?"
+ },
+ {
+  "id": 158,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai constaté une tache d'humidité au plafond de ma chambre, je vous envoie des photos par courriel, et je souhaiterais qu'un artisan vienne évaluer les dégâts dans les prochains jours si possible."
+ },
+ {
+  "id": 159,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vos excuses ne changent rien au fait que vous avez perdu les clés deux fois, et si cela se reproduit, je demanderai à ce que vous quittiez les lieux sans préavis"
+ },
+ {
+  "id": 160,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai passé tout mon dimanche à nettoyer la salle de bain pendant que tu dormais, alors la prochaine fois que tu me fais la morale sur mon organisation, tu t'abstiens."
+ },
+ {
+  "id": 161,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Lors de la visite, j'ai remarqué le désordre d'une personne qui ne respecte ni le logement ni ceux qui le lui ont confié, et je trouve cela honteux de votre part."
+ },
+ {
+  "id": 162,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "mais pourquoi tu laisses toujours la lumière du couloir allumée"
+ },
+ {
+  "id": 163,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, je vous remercie d'avoir pris le temps de me répondre, et je vous confirme que je souhaite visiter l'appartement dès que possible, idéalement en fin de semaine prochaine."
+ },
+ {
+  "id": 164,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On fait quoi pour le ménage cette semaine, on tourne ?"
+ },
+ {
+  "id": 165,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous remercie d'avoir réglé cette fuite aussi vite, c'est très apprécié par toute la colocation."
+ },
+ {
+  "id": 166,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "sérieux, on doit encore tout te rappeler pr le ménage ?"
+ },
+ {
+  "id": 167,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as bientôt fini de squatter la salle de bain pendant une heure chaque matin ?"
+ },
+ {
+  "id": 168,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu comptes un jour faire ta part ou on continue à bosser pour deux"
+ },
+ {
+  "id": 169,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai remarqué que le robinet de la cuisine fuit depuis hier, je préviens le propriétaire ce soir, mais si l'un de vous connaît un plombier de confiance, dites-le moi."
+ },
+ {
+  "id": 170,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est trop te demander de passer un coup d'éponge dans la douche"
+ },
+ {
+  "id": 171,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous souhaiterions vous remercier pour votre accueil lors de notre emménagement, et nous espérons pouvoir entretenir des relations cordiales avec vous et l'ensemble des voisins de l'immeuble."
+ },
+ {
+  "id": 172,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quelle part de ce désordre estimez-vous ne pas devoir ranger vous-même ?"
+ },
+ {
+  "id": 173,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Prends ton temps pour le loyer, hein, on est tellement riches qu'on peut avancer ta part sans broncher."
+ },
+ {
+  "id": 174,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "merci d'avoir fait les courses pour tout le monde cette semaine, ça m'a énormément aidé"
+ },
+ {
+  "id": 175,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ah oui évidemment c'est toi qui as toujours raison, nous on n'a qu'à subir ton génie"
+ },
+ {
+  "id": 176,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Félicitations pour l'achat de votre appartement, cela fait plaisir de voir un bel aboutissement."
+ },
+ {
+  "id": 177,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pour la caution, j'ai fait l'état des lieux seul pendant que tu étais parti, donc si tu contestes quoi que ce soit, tu perdras tout, la caution et mon amitié par la même occasion."
+ },
+ {
+  "id": 178,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous informe que je quitterai le logement le trente du mois, après avoir effectué le ménage complet et remis les clés en main propre, comme convenu lors de notre dernier échange."
+ },
+ {
+  "id": 179,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ça te dérange pas de vivre dans la crasse pendant que les autres nettoient"
+ },
+ {
+  "id": 180,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Oh super, encore de la musique à fond à deux heures du matin, c'est exactement ce dont j'avais besoin."
+ },
+ {
+  "id": 181,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je suis ravi de constater que votre propriétaire se soucie autant de notre confort, il n'a répondu qu'à un message sur douze."
+ },
+ {
+  "id": 182,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On a trouvé un nouvel appartement avec trois chambres, un balcon et un loyer plus bas, donc on vous annonce que nous partons à la fin du mois prochain, merci pour tout."
+ },
+ {
+  "id": 183,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu as vraiment cru que je ne verrais pas la tache de gras sur le plan de travail que tu as laissée là depuis hier soir sans rien dire ?"
+ },
+ {
+  "id": 184,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "À quel moment avez-vous décidé que les charges ne vous concernaient plus ?"
+ },
+ {
+  "id": 185,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, avez-vous jamais reçu le chèque de caution que j'ai posté la semaine dernière ?"
+ },
+ {
+  "id": 186,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les travaux de la salle de bain sont terminés, mais je dois noter que votre manque d'organisation les a retardés de trois semaines et que les autres locataires en ont souffert à cause de vous."
+ },
+ {
+  "id": 187,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as déjà payé ta caution toi, ou tu comptes attendre que je l'avance ?"
+ },
+ {
+  "id": 188,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir aidé à porter mes cartons, sans toi je serais encore dans l'escalier."
+ },
+ {
+  "id": 189,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous prie de bien vouloir excuser mon retard de paiement de ce mois, il est dû à une erreur bancaire, et je régularise la situation aujourd'hui même par virement instantané."
+ },
+ {
+  "id": 190,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "merci infiniment d'avoir fini mon lait, j'adore commencer mes journées sans petit-déjeuner"
+ },
+ {
+  "id": 191,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, nous avons constaté à plusieurs reprises que vous n'entretenez pas les parties communes, et il serait fâcheux que l'on doive en conclure que vous méprisez vos voisins."
+ },
+ {
+  "id": 192,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me permets de vous rappeler, avec toute la politesse qui m'est due, que vous n'avez ni le droit ni l'éducation nécessaire pour dicter votre loi dans cet appartement qui n'est pas le vôtre."
+ },
+ {
+  "id": 193,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, comptez-vous un jour entretenir le logement comme le prévoit le bail ?"
+ },
+ {
+  "id": 194,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Auriez-vous l'obligeance de justifier votre absence à l'assemblée des locataires, la quatrième consécutive ?"
+ },
+ {
+  "id": 195,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pour le déménagement de vendredi, j'ai réservé un camion de vingt mètres cubes, et il me faudrait quatre personnes pour les meubles, donc merci de me dire qui est disponible avant mercredi."
+ },
+ {
+  "id": 196,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Notre cabinet constate que vous omettez systématiquement de transmettre vos justificatifs, ce qui démontre soit une grande désinvolture, soit une volonté de nous tromper, et nous agirons en conséquence."
+ },
+ {
+  "id": 197,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Tous mes vœux de bonheur dans votre nouvelle maison, et merci d'avoir toujours été un voisin si bienveillant."
+ },
+ {
+  "id": 198,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je me permets de vous signaler que votre retard de paiement, vos invités bruyants et votre mauvaise foi font de vous le pire colocataire que j'aie eu en dix ans de gestion."
+ },
+ {
+  "id": 199,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on a perdu beaucoup de temps avec les démarches du déménagement mais finalement tout est réglé, les cartons sont dans le camion et je pense qu'on pourra dormir dans le nouvel appart ce soir"
+ },
+ {
+  "id": 200,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Notre colocation fonctionne avec des règles simples, et vous êtes le seul à ne pas les appliquer, à vous plaindre et à exiger que les autres s'adaptent à vos caprices."
+ }
+]

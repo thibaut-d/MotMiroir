@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu comptes laisser maman seule à l'hôpital pendant que tu bois des cafés avec tes copines ?"
+ },
+ {
+  "id": 2,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi tu m'as pas dit que le rdv chez le pédiatre était annulé"
+ },
+ {
+  "id": 3,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es sérieux, t'as encore oublié d'aller chercher la petite à la crèche"
+ },
+ {
+  "id": 4,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu crois que c'est moi qui vais m'occuper de ton père tous les week-ends pendant que tu fais ta vie ?"
+ },
+ {
+  "id": 5,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "comment tu fais pour etre aussi nul avec les médicaments de mamie"
+ },
+ {
+  "id": 6,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Franchement, c'est trop demander d'appeler la nounou quand tu es en retard ?"
+ },
+ {
+  "id": 7,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu as vraiment cru que personne ne verrait que tu n'as pas rendu visite à papa depuis un mois ?"
+ },
+ {
+  "id": 8,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Et c'est encore moi qui dois prendre un jour de congé pour la pédiatre ?"
+ },
+ {
+  "id": 9,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Même la maison de retraite s'occupe mieux de mamie que toi, non ?"
+ },
+ {
+  "id": 10,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as pas honte de n'avoir jamais gardé les petits ne serait-ce qu'une soirée"
+ },
+ {
+  "id": 11,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi c'est toujours moi qui t'accompagne chez le médecin sans un merci ?"
+ },
+ {
+  "id": 12,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah parce que madame est trop fatiguée pour appeler le kiné ?"
+ },
+ {
+  "id": 13,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi t'as mis papa en ehpad sans nous demander ?"
+ },
+ {
+  "id": 14,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pas le temps de voir ta mère mais le temps d'aller au ciné, c'est ça ?"
+ },
+ {
+  "id": 15,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est quoi ton problème avec la crèche, tu veux que ta fille traîne partout ?"
+ },
+ {
+  "id": 16,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu fais exprès d'oublier ses gouttes ou c'est naturel chez toi"
+ },
+ {
+  "id": 17,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "qui t'a demandé de prendre rdv à ma place chez le dentiste"
+ },
+ {
+  "id": 18,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Combien de fois faudra-t-il te répéter que mamie ne mange pas de sel ?"
+ },
+ {
+  "id": 19,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as pensé à quelqu'un d'autre que toi quand tu as annulé la garde du mercredi ?"
+ },
+ {
+  "id": 20,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "serieux t'es meme pas capable de rappeler le médecin une seule fois"
+ },
+ {
+  "id": 21,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux que je te dise ce que la famille pense de ta façon de t'occuper de papi ?"
+ },
+ {
+  "id": 22,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pourquoi tu fais toujours la tête quand je demande de l'aide pr maman ?"
+ },
+ {
+  "id": 23,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est ça, ton idée d'aider : dix minutes à l'hôpital et tu repars ?"
+ },
+ {
+  "id": 24,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ben alors, la crèche t'a appelé trois fois et tu n'as pas décroché"
+ },
+ {
+  "id": 25,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu ne trouves pas que tu en fais un peu trop pour une simple grippe ?"
+ },
+ {
+  "id": 26,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pourquoi c'est toujours à moi d'organiser les soins de papa ?"
+ },
+ {
+  "id": 27,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es le seul à avoir une mère malade, c'est ça ?"
+ },
+ {
+  "id": 28,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi n'avez-vous pas transmis le dossier médical de Mme Roche avant la réunion de ce matin ?"
+ },
+ {
+  "id": 29,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez encore laissé l'accueil de la crèche sans personne entre midi et deux heures ?"
+ },
+ {
+  "id": 30,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce que quelqu'un ici a lu le protocole de transmission avant de saisir n'importe quoi ?"
+ },
+ {
+  "id": 31,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comment peut-on prétendre accompagner des aidants quand on est incapable de rappeler une famille ?"
+ },
+ {
+  "id": 32,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui a décidé de modifier le planning des auxiliaires de vie sans consulter l'équipe, encore une fois ?"
+ },
+ {
+  "id": 33,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes consciente que votre retard à la visite du Dr Lemaire met en danger la prise en charge ?"
+ },
+ {
+  "id": 34,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi les résidents attendent-ils toujours leur toilette trente minutes ?"
+ },
+ {
+  "id": 35,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous pensez sincerement que ce compte rendu est exploitable en l'etat ?"
+ },
+ {
+  "id": 36,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je croyais avoir été clair sur les horaires d'arrivée des enfants : faut-il que je le répète en réunion ?"
+ },
+ {
+  "id": 37,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Combien de temps ferez-vous encore semblant de ne pas voir les alertes de chute ?"
+ },
+ {
+  "id": 38,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Est-ce votre façon de gérer un parent d'élève inquiet, en lui raccrochant au nez pendant la pause de midi ?"
+ },
+ {
+  "id": 39,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "vous n'avez donc rien compris a la procedure d'admission"
+ },
+ {
+  "id": 40,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pourquoi faut-il que la qualité des soins dépende de votre humeur du jour ?"
+ },
+ {
+  "id": 41,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Avez-vous au moins pris la peine de lire la prescription avant de modifier le traitement ?"
+ },
+ {
+  "id": 42,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Qui vous autorise à décider seule de la sortie de Mme Petit sans prévenir sa fille ?"
+ },
+ {
+  "id": 43,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Dix ans d'ancienneté et vous faites encore ce genre d'erreur ?"
+ },
+ {
+  "id": 44,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "On vous paie pour accompagner les familles ou pour leur faire perdre leur temps ?"
+ },
+ {
+  "id": 45,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Dites-moi, qui a validé ce planning de garde où la même auxiliaire fait trois nuits d'affilée ?"
+ },
+ {
+  "id": 46,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'expliquer pourquoi la demande de prise en charge de mon père est restée sans réponse depuis trois mois ?"
+ },
+ {
+  "id": 47,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Auriez-vous l'obligeance de justifier l'absence de personnel qualifié auprès des enfants dimanche dernier ?"
+ },
+ {
+  "id": 48,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Estimez-vous réellement normal de facturer des heures de garde que nous n'avons jamais utilisées ?"
+ },
+ {
+  "id": 49,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Faut-il comprendre que l'établissement se désintéresse du sort de ma mère ?"
+ },
+ {
+  "id": 50,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, êtes-vous bien certaine d'avoir les compétences requises pour administrer ce traitement ?"
+ },
+ {
+  "id": 51,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Dois-je en conclure que le médecin coordonnateur ne lit jamais les courriers des familles ?"
+ },
+ {
+  "id": 52,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Comment expliquez-vous qu'un enfant de dix-huit mois ait pu quitter la salle de jeux sans que personne ne s'en aperçoive ?"
+ },
+ {
+  "id": 53,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Peut-on savoir pourquoi la direction ne répond jamais aux réclamations de celles et ceux qui paient pourtant des mensualités importantes ?"
+ },
+ {
+  "id": 54,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez m'indiquer en quoi votre négligence serait excusable."
+ },
+ {
+  "id": 55,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur le docteur, avez-vous seulement examiné le patient avant de rédiger ce certificat ?"
+ },
+ {
+  "id": 56,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre service juge-t-il acceptable que les familles apprennent une chute par hasard, trois jours plus tard ?"
+ },
+ {
+  "id": 57,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pensez-vous que l'on puisse confier un nourrisson à quelqu'un d'aussi peu attentif ?"
+ },
+ {
+  "id": 58,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "À qui la faute, selon vous, si ma sœur s'épuise seule auprès de notre mère pendant que vous tardez à répondre ?"
+ },
+ {
+  "id": 59,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Puis-je savoir quelle compétence vous autorise à commenter les choix médicaux de ma famille ?"
+ },
+ {
+  "id": 60,
+  "type": "question",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "N'avez-vous donc aucun scrupule à placer des personnes âgées devant un écran toute la journée ?"
+ },
+ {
+  "id": 61,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Pourquoi la crèche ferme à 17h30 le vendredi, tu sais ?"
+ },
+ {
+  "id": 62,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu peux m'envoyer l'adresse du labo pr la prise de sang ?"
+ },
+ {
+  "id": 63,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Il y a encore des places pr le gouter de la maison de retraite dimanche ?"
+ },
+ {
+  "id": 64,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'as le numéro du cardiologue de papa stp"
+ },
+ {
+  "id": 65,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Sérieux, il peut vraiment sortir mardi après l'opération ?"
+ },
+ {
+  "id": 66,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu viens avec moi à la visite chez mamie samedi ?"
+ },
+ {
+  "id": 67,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On garde les enfants ensemble mercredi ou tu préfères que j'appelle la nounou ?"
+ },
+ {
+  "id": 68,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Est-ce que maman a bien pris son traitement ce matin ?"
+ },
+ {
+  "id": 69,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "tu sais si la crèche fournit les couches ou faut en apporter"
+ },
+ {
+  "id": 70,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pouvez-vous me rappeler à quelle heure le médecin passe dans les chambres ?"
+ },
+ {
+  "id": 71,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Avez-vous toujours besoin de l'ordonnance originale pour le renouvellement ?"
+ },
+ {
+  "id": 72,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Quelle est la durée habituelle d'une période d'adaptation en crèche ?"
+ },
+ {
+  "id": 73,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Est-ce que le dossier a encore besoin d'une signature du médecin ?"
+ },
+ {
+  "id": 74,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pourriez-vous préciser pourquoi le rendez-vous a été décalé au jeudi ?"
+ },
+ {
+  "id": 75,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Quel est le tarif d'une journée d'accueil temporaire pour mon père ?"
+ },
+ {
+  "id": 76,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer les pièces à fournir pour constituer le dossier d'allocation ?"
+ },
+ {
+  "id": 77,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Serait-il possible de visiter l'établissement avant de décider de l'inscription ?"
+ },
+ {
+  "id": 78,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Existe-t-il toujours une place en accueil de jour pour le mois de février ?"
+ },
+ {
+  "id": 79,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pourriez-vous me confirmer l'horaire de ma consult du 14 janvier ?"
+ },
+ {
+  "id": 80,
+  "type": "question",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Le médecin coordonnateur peut-il me recevoir avec ma sœur la semaine prochaine ?"
+ },
+ {
+  "id": 81,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je t'ai demandé trois fois de rappeler le médecin pour le rendez-vous de maman, mais bien sûr tu avais mieux à faire, comme toujours, et c'est encore moi qui m'y colle."
+ },
+ {
+  "id": 82,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ça fait deux semaines que je cours entre l'hôpital et la crèche et toi tu me dis que t'es débordé, en fait t'as jamais rien fait pour la famille avoue le"
+ },
+ {
+  "id": 83,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu continues à ne pas venir voir papa à la maison de retraite, ne t'étonne pas que plus personne ne t'invite à Noël, parce que ta place on la connaît maintenant."
+ },
+ {
+  "id": 84,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ce matin j'ai déposé les petits à la crèche, appelé l'infirmière, fait les courses de mamie, et toi tu dors encore ; tu es vraiment le plus égoïste de nous tous."
+ },
+ {
+  "id": 85,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je veux bien t'aider pour les papiers de papa mais si tu me redis encore que je ne comprends rien, je te laisse te débrouiller seul avec la mutuelle et l'ehpad"
+ },
+ {
+  "id": 86,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On a tous un travail, une vie, des enfants, mais il n'y a que toi qui trouves toujours une excuse dès qu'il s'agit d'aller voir maman à l'hôpital."
+ },
+ {
+  "id": 87,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "La directrice de la crèche m'a dit que tu étais encore en retard hier soir ; franchement, tu fais pitié, tu ne peux même pas être à l'heure pour ta propre fille."
+ },
+ {
+  "id": 88,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis allée avec maman chez le cardiologue, j'ai tout noté, tout expliqué, et toi tu arrives juste pour dire que j'en fais trop et que je me prends pour une infirmière."
+ },
+ {
+  "id": 89,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Après tout ce que papa a fait pour toi, le moins que tu puisses faire c'est de passer le voir à la maison de retraite, mais non, tu préfères l'abandonner comme un vieux meuble."
+ },
+ {
+  "id": 90,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si la nounou démissionne à cause de tes remarques, ne compte pas sur moi pour garder les enfants tout l'été, je ne vais pas payer pour tes caprices."
+ },
+ {
+  "id": 91,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es gentil de dire que tu fais de ton mieux mais les médicaments de mamie étaient sur la table hier soir et ce matin, donc non, tu ne fais jamais ce qu'on te demande"
+ },
+ {
+  "id": 92,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai passé la nuit aux urgences avec ton père pendant que tu étais à ton barbecue, et maintenant tu viens me dire que je dramatise ? Tu n'as vraiment aucun coeur."
+ },
+ {
+  "id": 93,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je veux bien croire que ta semaine est chargée, mais depuis que maman est malade tu n'as pas pris un seul jour pour elle, et ça, les autres ne l'oublieront pas."
+ },
+ {
+  "id": 94,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Franchement les filles, depuis que mamie est en maison de retraite vous ne venez que pour récupérer ses bijoux, alors épargnez-moi vos grandes leçons sur les soins."
+ },
+ {
+  "id": 95,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Demain on emmène Lola chez le pédiatre à neuf heures, mais comme tu es toujours en retard je préviens déjà que s'il faut encore t'attendre, je partirai sans toi."
+ },
+ {
+  "id": 96,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "si t'es pas capable de signer l'autorisation de la crèche avant ce soir, viens pas pleurer quand ta fille sera la seule à pas faire la sortie, ce sera ta faute"
+ },
+ {
+  "id": 97,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tout le monde dit que tu es adorable avec papa devant les infirmières, mais quand elles sont parties tu ne fais que le sermonner ; tu joues très bien la comédie, ma chérie."
+ },
+ {
+  "id": 98,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On a décidé avec les autres de faire un planning pour les visites, et sache que si tu continues à ne jamais venir, on ne te prévient plus de rien, débrouille-toi."
+ },
+ {
+  "id": 99,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'inquiète pas pour la kiné de maman, j'ai déjà tout payé, comme d'habitude, vu que toi tu n'as jamais un sou quand il s'agit de la famille mais toujours pour tes vacances."
+ },
+ {
+  "id": 100,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai pris rendez-vous chez l'ostéo pour le petit, rempli le dossier, trouvé la nounou du jeudi, mais je te préviens : à la prochaine remarque sur mon organisation, tu t'occupes de tout seul."
+ },
+ {
+  "id": 101,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Les infirmières m'ont dit que tu avais crié sur papa pendant la visite ; si ça se reproduit, je préviens toute la famille et on verra qui garde encore sa place auprès de lui."
+ },
+ {
+  "id": 102,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je comprends que tu sois fatigué, tout le monde l'est, mais ce n'est pas une raison pour traiter la puéricultrice comme une domestique, tu es vraiment odieux avec les gens qui t'aident."
+ },
+ {
+  "id": 103,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Dis-moi ce que tu veux, mais depuis que tu as arrêté d'aller aux rendez-vous médicaux de ta mère, elle me demande chaque jour où tu es, et franchement tu devrais avoir honte."
+ },
+ {
+  "id": 104,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "pour la dernière fois, la crèche n'est pas une garderie gratuite : si t'arrives encore à 19h passées, ils vont te mettre à la porte et ce sera bien fait pour toi."
+ },
+ {
+  "id": 105,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous rappelle que les transmissions du soir doivent être complètes avant 19 heures ; or une fois de plus vous les avez bâclées, et je ne tolérerai plus ce manque de sérieux dans cette équipe."
+ },
+ {
+  "id": 106,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons bien reçu votre demande de changement d'horaire pour la crèche, mais comme d'habitude vous attendez le dernier moment, et à l'avenir je transmettrai votre dossier sans en tenir compte."
+ },
+ {
+  "id": 107,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "La réunion de synthèse est fixée à quatorze heures avec la famille de M. Girard ; venez préparée, car votre dernière intervention a montré que vous ne maîtrisiez pas le dossier."
+ },
+ {
+  "id": 108,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les aides-soignantes de nuit sont toujours les premières à oublier de noter les chutes ; si vous voulez qu'on vous prenne au sérieux, commencez par faire correctement ce qui est écrit dans la fiche de poste."
+ },
+ {
+  "id": 109,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "merci de me renvoyer le planning des gardes avant vendredi midi, sinon je ferai remonter a la direction que vous bloquez le service depuis des semaines."
+ },
+ {
+  "id": 110,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Le docteur Martin est disponible mardi pour un point sur l'état de Mme Blanc, mais il a précisé que si la famille ne se présente pas à l'heure cette fois, il ne reconduira pas le rendez-vous."
+ },
+ {
+  "id": 111,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les parents se plaignent que vous parliez trop vite lors des transmissions du matin ; sincèrement, quelqu'un d'aussi peu pédagogue n'a pas sa place auprès de jeunes enfants."
+ },
+ {
+  "id": 112,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "J'ai relu votre rapport sur la visite à domicile : il manque la tension, le poids, la signature, et visiblement l'envie de bien faire, ce qui est le plus inquiétant pour une professionnelle."
+ },
+ {
+  "id": 113,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous avons déjà évoqué à deux reprises le problème des retards à la prise de poste ; une troisième fois, je saisirai les ressources humaines et vous ne pourrez vous en prendre qu'à vous-même."
+ },
+ {
+  "id": 114,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous signale que l'équipe de jour se démène pour rattraper vos oublis de pansements, et que vos excuses habituelles ne font plus illusion auprès de personne dans ce service."
+ },
+ {
+  "id": 115,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour le planning des consultations de la semaine prochaine, merci de prévoir des créneaux de vingt minutes ; et cessez de croire que vos patients n'ont rien d'autre à faire que de vous attendre."
+ },
+ {
+  "id": 116,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Comme les infirmiers libéraux sont tous débordés, nous ne pouvons pas attendre que vous ayez le temps de répondre ; sachez que vos délais coûtent cher et que vous en serez tenu pour responsable."
+ },
+ {
+  "id": 117,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous avez annoncé aux parents que la sortie était annulée sans en parler à la directrice ; vous êtes incapable de respecter une hiérarchie, et ce n'est pas la première fois."
+ },
+ {
+  "id": 118,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je voudrais que le dossier de Mme Faure soit à jour pour lundi ; si vous n'êtes pas capable de tenir un délai aussi simple, je confierai la suite à quelqu'un de plus fiable que vous."
+ },
+ {
+  "id": 119,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre collègue a eu la gentillesse de rester après sa garde pour terminer ce que vous aviez laissé en plan : elle a plus de conscience professionnelle en un jour que vous en un an."
+ },
+ {
+  "id": 120,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les familles apprécient que la maison de retraite organise des animations, mais il serait temps que vous compreniez que ce n'est pas avec vos chansons ridicules qu'on stimule des résidents."
+ },
+ {
+  "id": 121,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame la directrice, je vous écris au sujet de la prise en charge de mon père, qui a passé trois nuits sans réponse à ses appels ; votre établissement fait preuve d'un mépris inacceptable pour les résidents."
+ },
+ {
+  "id": 122,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je me permets de vous signaler que, malgré mes trois courriers, aucune réponse ne m'est parvenue, ce qui laisse penser que vos équipes préfèrent ignorer les familles plutôt que d'assumer leurs manquements."
+ },
+ {
+  "id": 123,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous informons que sans règlement des frais de crèche avant la fin du mois, l'inscription de votre enfant sera suspendue, et nous ne pourrons être tenus responsables des conséquences de votre négligence."
+ },
+ {
+  "id": 124,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Suite à notre entretien, je constate avec regret que vous n'avez aucune considération pour les aidants familiaux, et que votre indifférence face à leur épuisement est indigne de votre fonction."
+ },
+ {
+  "id": 125,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, votre courrier du 3 mars a bien été reçu, mais compte tenu de votre ton insultant envers le personnel, nous nous réservons le droit de mettre fin à l'accompagnement de votre mère."
+ },
+ {
+  "id": 126,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il est regrettable que vous ayez attendu la veille du rendez-vous pour nous prévenir de votre absence ; une telle désinvolture, de la part d'un médecin, est franchement choquante."
+ },
+ {
+  "id": 127,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, je vous prie de bien vouloir noter que votre comportement lors de la réunion a mis mal à l'aise l'ensemble des parents ; les gens comme vous n'ont rien à faire dans un conseil de crèche."
+ },
+ {
+  "id": 128,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Conformément à nos échanges, la visite est reportée à jeudi ; toutefois, si votre famille continue à contester chaque décision de l'équipe soignante, nous serons contraints de limiter vos accès à l'établissement."
+ },
+ {
+  "id": 129,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je tiens à vous faire part de ma profonde déception : en dix ans de carrière, je n'ai jamais rencontré un praticien aussi négligent que vous, et je le dirai à l'ordre."
+ },
+ {
+  "id": 130,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Les représentants des familles ont examiné vos réponses, qui sont, comme toujours, évasives, incomplètes et méprisantes ; ils attendent désormais des excuses écrites, faute de quoi ils saisiront l'agence régionale de santé."
+ },
+ {
+  "id": 131,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous avez, Madame, laissé votre enfant seul avec l'éducatrice pendant trois semaines d'adaptation sans jamais vous soucier de la fatigue du personnel ; ce genre de parents devrait réfléchir avant d'inscrire un enfant."
+ },
+ {
+  "id": 132,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous vous invitons à régulariser la situation du dossier d'aide sociale de votre mère avant le 15, sans quoi nous devrons constater votre refus de prendre vos responsabilités filiales, ce qui est assez révélateur."
+ },
+ {
+  "id": 133,
+  "type": "longue",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je constate que, malgré mes demandes réitérées de compte rendu, le service persiste dans son silence ; il est évident que la compétence n'est pas la qualité première de votre équipe de direction."
+ },
+ {
+  "id": 134,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Hier j'ai accompagné maman à son rendez-vous chez le cardiologue, tout s'est bien passé, il a ajusté le traitement et on doit revenir dans trois mois pour un nouvel électrocardiogramme."
+ },
+ {
+  "id": 135,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'aimerais bien t'aider pour papa ce week-end, mais je suis épuisée cette semaine ; est-ce qu'on peut se répartir autrement, par exemple que je prenne dimanche et toi samedi ?"
+ },
+ {
+  "id": 136,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je me sens un peu perdu depuis que mamie est entrée en maison de retraite, c'est un grand changement pour nous tous, et j'ai besoin d'en parler avec toi quand tu auras un moment."
+ },
+ {
+  "id": 137,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Léa a pleuré à la crèche ce matin mais l'équipe m'a rassuré, elle s'est calmée après dix minutes et a même mangé son goûter, donc je pense que l'adaptation se passe plutôt bien."
+ },
+ {
+  "id": 138,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je ne pourrai pas venir mercredi pour la garde des enfants parce que j'ai un rendez-vous médical que je ne peux pas déplacer, mais je peux prendre jeudi si ça t'arrange"
+ },
+ {
+  "id": 139,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On a décidé avec mes frères de se relayer auprès de papa à tour de rôle, chacun un après-midi par semaine, et on te mettra dans le groupe si tu veux qu'on te tienne au courant."
+ },
+ {
+  "id": 140,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je comprends que tu préfères que maman reste à la maison, mais je ne suis pas d'accord : je crois qu'elle sera plus en sécurité en résidence, et je voulais te l'expliquer calmement."
+ },
+ {
+  "id": 141,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je suis très fatigué en ce moment entre le travail et les visites à l'hôpital alors je préfère ne pas venir au repas de dimanche mais je serai là le week-end suivant promis"
+ },
+ {
+  "id": 142,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Le médecin a dit que la prise de sang devait se faire à jeun, donc il ne faut pas que papa mange le matin avant d'aller au labo, je lui préparerai son petit-déjeuner pour après."
+ },
+ {
+  "id": 143,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ce soir je dois aller chercher Tom à la crèche vers dix-sept heures, puis passer à la pharmacie pour les médicaments de mamie ; si tu veux, on peut se retrouver ensuite pour dîner."
+ },
+ {
+  "id": 144,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je suis un peu inquiète pour la toux de Noé depuis trois jours alors j'ai pris rdv chez le pédiatre vendredi matin, je te dirai ce qu'il dit après la consultation."
+ },
+ {
+  "id": 145,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci de me dire quand tu pourras garder les petits ; je comprends que tu aies d'autres obligations, et si ce n'est pas possible, je chercherai une solution avec la voisine."
+ },
+ {
+  "id": 146,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je vous confirme que la réunion avec la famille de Mme Roche aura lieu jeudi à quatorze heures en salle de réunion, et que le dossier de soins sera mis à jour avant mercredi soir."
+ },
+ {
+  "id": 147,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Pour faciliter les transmissions, je propose qu'on note dans le cahier les heures de prise des traitements et les remarques des familles, afin que l'équipe de nuit soit informée dès sa prise de poste."
+ },
+ {
+  "id": 148,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je ne suis pas d'accord avec ce changement de planning pour les auxiliaires de vie, car il augmente leurs trajets, mais je suis prêt à en discuter avec vous lors de la prochaine réunion d'équipe."
+ },
+ {
+  "id": 149,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Nous avons accueilli ce matin trois nouveaux enfants à la crèche, et les parents ont pu visiter les locaux ; je vous transmets la liste des documents à récupérer avant la fin de la semaine."
+ },
+ {
+  "id": 150,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai bien noté que M. Dupuis souhaite changer de chambre ; je vais voir avec la direction ce qui est possible et je vous recontacterai demain après-midi pour vous donner une réponse précise."
+ },
+ {
+  "id": 151,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je suis un peu dépassée par la charge de travail cette semaine, car deux collègues sont absentes, et j'aimerais qu'on puisse en parler pour voir comment répartir autrement les tâches."
+ },
+ {
+  "id": 152,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Suite à la consultation de ce matin, le médecin recommande une rééducation de deux séances par semaine pendant un mois, et je vais vous envoyer les coordonnées d'un kinésithérapeute proche de chez vous."
+ },
+ {
+  "id": 153,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "L'atelier mémoire de la résidence reprend lundi prochain à dix heures, et les familles qui le souhaitent peuvent y assister avec leur proche ; il suffit de s'inscrire auprès de l'accueil avant vendredi."
+ },
+ {
+  "id": 154,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, Monsieur, je vous écris pour demander une place en accueil de jour pour mon père, qui souffre de troubles de la mémoire, et je vous remercie de bien vouloir m'indiquer les démarches à suivre."
+ },
+ {
+  "id": 155,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous vous informons que la visite médicale annuelle de votre enfant aura lieu le douze mars à neuf heures, et nous vous remercions de bien vouloir apporter son carnet de santé complet."
+ },
+ {
+  "id": 156,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je me permets de solliciter un rendez-vous avec le médecin coordonnateur afin de discuter du projet de soins de ma mère, et je reste disponible les mardis et jeudis en fin de journée."
+ },
+ {
+  "id": 157,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous prie de noter que je ne souhaite pas que ma mère change de chambre pour le moment, mais que je comprends les contraintes du service et reste ouverte à une discussion avec l'équipe."
+ },
+ {
+  "id": 158,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous avons le plaisir de vous annoncer qu'une place vient de se libérer en crèche à partir du premier septembre, et nous vous prions de confirmer votre accord avant la fin du mois."
+ },
+ {
+  "id": 159,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie de votre réponse rapide ; toutefois, je souhaiterais obtenir un second avis avant de signer l'accord, et je vous serais reconnaissant de bien vouloir m'envoyer le dossier médical complet."
+ },
+ {
+  "id": 160,
+  "type": "longue",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Suite à notre conversation téléphonique, je vous confirme mon absence à la réunion de jeudi pour raison de santé, et je vous prie de m'excuser pour le désagrément occasionné."
+ },
+ {
+  "id": 161,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bravo, encore un rendez-vous chez le médecin oublié, tu es vraiment un modèle d'organisation."
+ },
+ {
+  "id": 162,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci d'être passé voir papa pendant dix minutes, il va s'en souvenir toute l'année."
+ },
+ {
+  "id": 163,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quel dévouement, venir à la crèche une fois par trimestre, les autres parents sont jaloux."
+ },
+ {
+  "id": 164,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "oh oui évidemment toi t'as tellement de trucs à faire que maman peut attendre à l'hôpital"
+ },
+ {
+  "id": 165,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "génial, tu as encore rangé les médicaments de mamie au pire endroit possible, quel talent"
+ },
+ {
+  "id": 166,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est sûr que s'occuper des enfants trois heures par semaine, c'est un vrai métier, tu dois être épuisé."
+ },
+ {
+  "id": 167,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Super, merci pour ton aide précieuse avec la maison de retraite : trois sms en six mois, c'est énorme."
+ },
+ {
+  "id": 168,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu es tellement présent pour la famille que même le chat de maman ne te reconnaît plus."
+ },
+ {
+  "id": 169,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "wahou t'as pensé à prendre l'ordonnance, j'en reviens pas, un miracle"
+ },
+ {
+  "id": 170,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "félicitations t'as réussi à faire pleurer la nounou en une semaine, record battu"
+ },
+ {
+  "id": 171,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ah mais bien sûr, c'est toi le grand spécialiste, après tout tu as vu trois épisodes de série médicale."
+ },
+ {
+  "id": 172,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quelle chance de t'avoir pour garder les petits : on est sûrs que tout sera en retard et en désordre."
+ },
+ {
+  "id": 173,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci beaucoup pour votre ponctualité exemplaire ce matin, l'équipe de nuit a adoré vous attendre."
+ },
+ {
+  "id": 174,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Excellent compte rendu, il manque juste les infos utiles."
+ },
+ {
+  "id": 175,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quel plaisir de travailler avec quelqu'un qui découvre le planning le jour même, c'est tellement stimulant."
+ },
+ {
+  "id": 176,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bravo pour cette initiative sur les transmissions : personne n'y avait pensé, sauf que c'est déjà dans le protocole depuis trois ans."
+ },
+ {
+  "id": 177,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre franchise est rafraîchissante, surtout quand elle sert à critiquer les collègues absents."
+ },
+ {
+  "id": 178,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Heureusement que vous êtes là pour nous expliquer comment prendre une tension, sinon on aurait continué à faire n'importe quoi depuis vingt ans."
+ },
+ {
+  "id": 179,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "C'est très généreux de votre part de prévenir les parents deux minutes avant la fermeture."
+ },
+ {
+  "id": 180,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Grâce à vous, le dossier de Mme Faure est enfin complet, il ne manque plus que son identité, son traitement et son médecin."
+ },
+ {
+  "id": 181,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Je vous remercie sincèrement, Madame, de nous avoir laissé quatre jours sans nouvelles de ma mère ; votre sens de la communication est remarquable."
+ },
+ {
+  "id": 182,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Félicitations pour cette organisation sans faille : il n'aura fallu que trois courriers et deux mois pour obtenir un simple rendez-vous."
+ },
+ {
+  "id": 183,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous apprécions grandement la fine attention de votre établissement, qui facture avec rigueur ce qu'il fournit avec parcimonie."
+ },
+ {
+  "id": 184,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre diagnostic, Docteur, est d'une précision remarquable, d'autant plus que vous n'avez pas jugé utile d'examiner le patient."
+ },
+ {
+  "id": 185,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez recevoir mes plus vifs remerciements pour votre disponibilité légendaire envers les familles, qui n'a d'égale que votre discrétion."
+ },
+ {
+  "id": 186,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Il est touchant de constater avec quelle énergie la direction se consacre à tout, sauf aux résidents."
+ },
+ {
+  "id": 187,
+  "type": "ironie",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Nous saluons votre rapidité de réaction, Madame : la plainte date de janvier, et votre réponse arrive à peine en septembre."
+ },
+ {
+  "id": 188,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Bravo, tu as géré la nuit à l'hôpital avec maman comme une chef, merci d'être restée si longtemps."
+ },
+ {
+  "id": 189,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir gardé les enfants mercredi, tu m'as vraiment sauvé la journée."
+ },
+ {
+  "id": 190,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu es toujours là quand papa a besoin de quelqu'un, et ça compte énormément pour nous."
+ },
+ {
+  "id": 191,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "félicitations pour la nouvelle place en crèche, on est trop contents pour vous !"
+ },
+ {
+  "id": 192,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir pris le temps d'appeler la maison de retraite pour moi, ça m'a enlevé un poids."
+ },
+ {
+  "id": 193,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Quel courage d'avoir accompagné mamie chez le médecin toute seule, je suis fière de toi."
+ },
+ {
+  "id": 194,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci pour votre travail auprès des résidents cette semaine, l'équipe a vraiment apprécié votre énergie."
+ },
+ {
+  "id": 195,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "bravo à toute l'équipe de la crèche pour la fête de fin d'année, les enfants étaient ravis."
+ },
+ {
+  "id": 196,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je tiens à vous remercier d'avoir pris autant de temps pour expliquer le traitement à la famille."
+ },
+ {
+  "id": 197,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Félicitations pour votre diplôme d'infirmière, vous le méritez largement après ces années difficiles."
+ },
+ {
+  "id": 198,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je vous remercie très sincèrement, Docteur, pour votre écoute et votre patience lors de la consultation."
+ },
+ {
+  "id": 199,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous tenons à féliciter l'ensemble du personnel pour l'attention portée à notre mère durant son séjour."
+ },
+ {
+  "id": 200,
+  "type": "sincere",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, merci d'avoir été si présente auprès de mon père ; votre bienveillance a rendu ces mois difficiles plus doux."
+ }
+]

@@ -62,3 +62,15 @@ Demandé par le porteur le 23 décembre 2026. Écrit avant la rédaction.
 - **Retrait** des doublons, des quasi-doublons entre lots, et de toute phrase proche d'une phrase de contrôle ou de la base hors apprentissage.
 - **Règle de décision** : les sept conditions ci-dessus, inchangées, et les mêmes contrôles, ouverts une seule fois. Les variantes, notamment le poids du corpus de 2021, seront fixées ici avant la mesure.
 - **Limite de la condition 3** : deux séries de variantes auront été comparées sur les mêmes plis, ce qui rend les chiffres des plis un peu optimistes. Les contrôles, eux, restent neufs.
+
+### Variantes du second essai, fixées avant la mesure
+
+Analyse exploratoire sur les mêmes plis, avec les seules 396 phrases du complément : au dixième de son poids, le corpus de 2021 ne fait plus perdre 5 points à aucun type ; au quart et au-delà, E2, F1 et les longues phrases les perdent. Trois variantes en sont tirées. Toutes gardent le complément (poids 1 par phrase) et le corpus équilibré.
+
+| Variante | Poids total du corpus | Poids total de l'ajout |
+|---|---|---|
+| `N+llm+ajout-a` | 0,1 fois la base | 0,5 fois la base |
+| `N+llm+ajout-b` | 0,1 fois la base | 1 fois la base |
+| `N+llm+ajout-c` | 0,5 fois la base | 1 fois la base |
+
+La meilleure en objectif parmi celles qui remplissent les conditions 1 à 3 passe seule aux contrôles.
