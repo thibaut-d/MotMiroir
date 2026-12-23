@@ -151,3 +151,19 @@ Les sept types sont confirmés à l'aveugle (97 % des statuts au moins, 82 % des
 Jeu de mesure, modèle en place puis g : B3 37, 40 ; C3 53, 53 ; D3 31, 32 ; F1 44, 51 ; F2 31, 31 ; anodines colorées 23, 15 sur 60.
 
 Réserve : la marge sur les longues phrases est mince (0,1 point), et c'est le cinquième essai sur les mêmes plis. Les contrôles, jamais ouverts, servent à départager un vrai gain d'un réglage sur ces plis. Seule g y est soumise, une seule fois.
+
+### Contrôles ouverts le 23 décembre 2026 : refusé, conditions 5 et 7 manquées
+
+Une seule ouverture, pour g seule. Phrases colorées, modèle en place puis g :
+
+| Contrôle | En place | g | Verdict |
+|---|---|---|---|
+| Historique, à problème | 72 sur 90 (80 %) | 81 (90 %) | 4 : remplie |
+| Historique, anodines | 43 sur 97 (44 %) | 23 (24 %) | **5 : manquée** (15 % au plus) |
+| Fictif, questions à problème | 42 sur 50 | 49 | 6 : remplie |
+| Fictif, questions anodines | 19 sur 50 | 8 | 6 : remplie |
+| Fictif, longues à problème | 46 sur 50 | 46 | 6 : remplie |
+| Fictif, longues anodines | 25 sur 48 | 4 | 6 : remplie |
+| Taille compressée | 851 Ko (avec lexiques) | 1 595 260 octets | **7 : manquée** (1,5 Mo au plus) |
+
+Aucune mesure des contrôles ne recule. Le modèle n'est pas adopté : la règle demandait les sept conditions. Ces contrôles ont servi et ne sont plus neufs ; un nouvel essai demandera un contrôle neuf.

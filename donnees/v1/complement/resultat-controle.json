@@ -1,0 +1,77 @@
+{
+ "reference": {
+  "historique": {
+   "blessante": [
+    72,
+    90
+   ],
+   "anodine": [
+    43,
+    97
+   ]
+  },
+  "fictif": {
+   "question": {
+    "blessante": [
+     42,
+     50
+    ],
+    "anodine": [
+     19,
+     50
+    ]
+   },
+   "longue": {
+    "blessante": [
+     46,
+     50
+    ],
+    "anodine": [
+     25,
+     48
+    ]
+   }
+  }
+ },
+ "variante": {
+  "historique": {
+   "blessante": [
+    81,
+    90
+   ],
+   "anodine": [
+    23,
+    97
+   ]
+  },
+  "fictif": {
+   "question": {
+    "blessante": [
+     49,
+     50
+    ],
+    "anodine": [
+     8,
+     50
+    ]
+   },
+   "longue": {
+    "blessante": [
+     46,
+     50
+    ],
+    "anodine": [
+     4,
+     48
+    ]
+   }
+  }
+ },
+ "taille_gzip": 1595260,
+ "conditions": {
+  "rappel": true,
+  "anodines": false,
+  "taille": false,
+  "types": true
+ }
+}
