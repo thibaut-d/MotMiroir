@@ -13,8 +13,11 @@ GABARIT = RACINE / "outils" / "regles-gabarit.html"
 RE_FAMILLE = re.compile(r"^### ([A-H])\. (.+?)$(.*?)(?=^#{2,3} |\Z)", re.M | re.S)
 RE_FICHE = re.compile(r"^#### ([A-HP][0-9]) — (.+?)$(.*?)(?=^#{2,4} |\Z)", re.M | re.S)
 RE_CHAMP = re.compile(r"^- \*\*([^*]+?)\.?\*\*\.?[ ]?(.*?)(?=^- \*\*|\Z)", re.M | re.S)
-RUBRIQUES = [("N'inclut pas", "Ce qui n'en fait pas partie"), ("Gravité", "Gravité"), ("Gravité (netteté)", "Netteté"),
+RUBRIQUES = [("Inclut", "Ce qui en fait partie"), ("Règle", "Règle"), ("Cas", "Cas"), ("N'inclut pas", "Ce qui n'en fait pas partie"), ("Gravité", "Gravité"), ("Gravité (netteté)", "Netteté"),
              ("Exemples", "Exemples"), ("Contre-exemples", "Contre-exemples")]
+# Preuves, historique et réglages de l'outil : utiles au projet, pas pour annoter.
+ECARTEES = {"Définition", "Indices en français", "Appui et preuve", "Historique", "Conseil générique", "Effet sur le score",
+            "Étude détaillée"}
 
 
 def nettoyer(texte):
@@ -77,6 +80,9 @@ def sans_renvoi_a_soi(html, code):
 
 def fiche(code, titre, corps):
     champs = {n.strip(): v for n, v in RE_CHAMP.findall(corps)}
+    inconnues = set(champs) - ECARTEES - {n for n, _ in RUBRIQUES}
+    if inconnues:
+        raise ValueError(f"rubriques ni affichées ni écartées en {code} : {sorted(inconnues)}")
     parties = [f'<details class="critere" id="{code}"><summary><b>{code}</b> {escape(titre.strip(), quote=False)}</summary>',
                f"<p>{en_ligne(champs['Définition'])}</p>"]
     if code in ("A2", "H2"):

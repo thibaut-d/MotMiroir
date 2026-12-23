@@ -9,6 +9,7 @@ from outils.preparer_site import lire_js
 from tests.navigateur import EDGE, verifier_page
 
 APP = RACINE / "app"
+NOTES = {"criteres": {"B3": 1}, "atouts": {}}
 
 
 class Base(unittest.TestCase):
@@ -23,9 +24,15 @@ class Base(unittest.TestCase):
         self.assertFalse(geles & {m["id"] for m in base["messages"]})
         self.assertNotIn('"split"', (APP / "base.js").read_text(encoding="utf-8"))
 
+    def test_ecarts(self):
+        p = {"a_relire": False, "annotations": {"a": NOTES, "b": {**NOTES, "criteres": {"B3": 2}}}}
+        self.assertEqual(extraire_base.ecart(p), "gravite")
+        self.assertEqual(extraire_base.ecart({**p, "a_relire": True}), "codes")
+        self.assertEqual(extraire_base.ecart({**p, "annotations": {"a": NOTES, "b": NOTES}}), "")
+
     def test_relectures(self):
         m = {"id": 1, "split": "entrainement", "registre": "proche", "situation": "", "phrases": [
-            {"texte": "a", "a_relire": False, "consensus": {"criteres": {"B3": 1}, "atouts": {}}}]}
+            {"texte": "a", "a_relire": False, "annotations": {"a": NOTES, "b": NOTES}, "consensus": {"criteres": {"B3": 1}, "atouts": {}}}]}
         r = {"version": "v1", "phrase": "1-1", "avis": "accord", "apres": {}, "remarque": "", "pseudonyme": "Zoé"}
         page, service = extraire_base.extraire([m], [r])
         self.assertEqual(page[0]["phrases"][0]["relectures"][0]["pseudonyme"], "Zoé")
@@ -49,6 +56,11 @@ class Regles(unittest.TestCase):
         ids = re.findall(r'id="([^"]+)"', self.html)
         self.assertEqual(len(ids), len(set(ids)))
         self.assertLessEqual(set(re.findall(r'href="#([^"]+)"', self.html)), set(ids))
+
+    def test_consignes_gardees(self):
+        self.assertEqual(self.html.count("<h4>Ce qui en fait partie</h4>"), 39)
+        with self.assertRaises(ValueError):
+            extraire_regles.fiche("B3", "x", "- **Définition.** a\n- **Nouvelle rubrique.** b\n")
 
     def test_sans_notes_internes(self):
         texte = unescape(re.sub(r"<[^>]+>", "", self.html))

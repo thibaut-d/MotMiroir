@@ -26,7 +26,7 @@
       <select id="filtre" autocomplete="off">
         <option value="divergent" selected>où les deux IA divergent</option>
         <option value="toutes">toutes</option>
-        <option value="rien">sans problème repéré</option>
+        <option value="rien">sans problème retenu</option>
       </select>
     </label>
 
@@ -36,6 +36,7 @@
       <div id="bulle" class="bulle"></div>
       <div class="fiche">
         <div id="actuel"></div>
+        <p id="envoye" class="fort" hidden></p>
         <form id="avis" class="formulaire">
           <fieldset class="choix">
             <legend>Votre avis</legend>
@@ -66,6 +67,7 @@
       </div>
     </section>
     <p id="etat" class="note" role="status"></p>
+    <button type="button" id="revoir" class="bouton second" hidden>Revoir les phrases passées</button>
   </div>
 
   <footer>

@@ -6,8 +6,9 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest import mock
 
-from serveur.propositions import (REMARQUE_MAX, SAUVEGARDES, PropositionInvalide, Propositions, charger_phrases,
+from serveur.propositions import (REMARQUE_MAX, SAUVEGARDES, BasePleine, PropositionInvalide, Propositions, charger_phrases,
                                   lire_proposition)
 from serveur.relecture import main
 
@@ -32,6 +33,12 @@ class Lecture(unittest.TestCase):
         self.assertEqual((p["remarque"], p["texte"]), ("<b>Oui</b>\nmais", "Tu es toujours en retard."))
         self.assertEqual(lire_proposition(corps(), BASE)["apres"], p["avant"])
         self.assertEqual(lire_proposition(autre(criteres={}), BASE)["apres"], {"criteres": {}, "atouts": {}})
+
+    def test_caracteres_invisibles(self):
+        p = lire_proposition(corps(remarque="a\u2028b\u202ec 👩\u200d👧", pseudonyme="Z\u2029o\u202e"), BASE)
+        self.assertEqual((p["remarque"], p["pseudonyme"]), ("a\nbc 👩\u200d👧", "Z o"))
+        with self.assertRaises(PropositionInvalide):
+            lire_proposition(corps(avis="remarque", remarque="\u200b\u202e"), BASE)
 
     def test_refus(self):
         for motif, c in {
@@ -106,6 +113,20 @@ class Stockage(unittest.TestCase):
         copie = sorted(self.dossier.glob("propositions-*.sqlite"))[-1]
         with closing(sqlite3.connect(copie)) as b:
             self.assertEqual(b.execute("SELECT COUNT(*) FROM propositions").fetchone()[0], 2)
+
+    def test_envoi_massif(self):
+        with mock.patch("serveur.propositions.PAR_JOUR", 3):
+            for n in range(3):
+                self.ajouter(n)
+            self.assertRaises(BasePleine, self.ajouter, 3)
+            self.assertEqual(self.ajouter(0), 1)  # un renvoi passe toujours
+            self.jour += timedelta(days=1, seconds=1)
+            self.ajouter(3)
+        self.s.decider(2, "acceptee")
+        env = {"MOTMIROIR_BASE": str(self.dossier / "motmiroir.sqlite")}
+        self.assertEqual(main(["supprimer", "1-3"], env), (0, "2 supprimée(s)\n"))
+        self.assertEqual([p["id"] for p in self.s.lister()], [4])
+        self.assertEqual(len(self.s.exporter()), 1)
 
     def test_commandes(self):
         env = {"MOTMIROIR_BASE": str(self.dossier / "motmiroir.sqlite")}

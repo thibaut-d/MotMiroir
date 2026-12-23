@@ -15,7 +15,7 @@ from urllib.parse import urlencode
 from serveur.compteur import Compteur
 from serveur.fournisseurs import Simule, clients
 from serveur.propositions import Propositions, charger_phrases
-from serveur.service import creer_serveur, lire_reglages
+from serveur.service import creer_serveur, lire_reglages, ouvrir_propositions
 
 ORIGINE = "https://motmiroir.example.test"
 TEMOIN = "phrase-temoin-7431"
@@ -116,13 +116,13 @@ class Service(unittest.TestCase):
         def envoyer(corps, **plus):
             return self.appel("POST", "/api/proposition", corps, **plus)
         with contextlib.redirect_stderr(io.StringIO()) as journal:
-            self.assertEqual(envoyer(self.proposition())[0], 204)
-            self.assertEqual(envoyer(self.proposition())[0], 204)  # renvoi
+            self.assertEqual(envoyer(self.proposition()), (200, {"numero": 1}))
+            self.assertEqual(envoyer(self.proposition()), (200, {"numero": 1}))  # renvoi
             self.assertEqual(envoyer(self.proposition(version="v0")), (409, {"raison": "version"}))
             self.assertEqual(envoyer(self.proposition(phrase="0-1")), (400, {"raison": "proposition"}))
             self.assertEqual(envoyer("a" * 8_193)[0], 413)
             self.assertEqual(envoyer(self.proposition(), origine="https://ailleurs.test")[0], 403)
-            self.assertEqual(envoyer(self.proposition(remarque="é" * 1000, cle="b" * 32))[0], 204)
+            self.assertEqual(envoyer(self.proposition(remarque="é" * 1000, cle="b" * 32))[0], 200)
         self.assertEqual([p["remarque"][:3] for p in self.serveur.propositions.lister()], [TEMOIN[:3], "ééé"])
         self.assertNotIn(b"192.0.2.1", (self.dossier / "propositions.sqlite").read_bytes())
         self.assertNotIn(TEMOIN, journal.getvalue())
@@ -132,6 +132,15 @@ class Service(unittest.TestCase):
         with contextlib.redirect_stderr(io.StringIO()) as journal:
             self.assertEqual(self.appel("POST", "/api/proposition", self.proposition()), (503, {"raison": "panne"}))
         self.assertNotIn(TEMOIN, journal.getvalue())
+
+    def test_propositions_illisibles(self):
+        abimee = self.dossier / "abimee.sqlite"
+        abimee.write_bytes(b"pas une base" * 100)
+        with contextlib.redirect_stderr(io.StringIO()) as journal:
+            self.serveur.propositions = ouvrir_propositions(abimee)
+            self.assertIsNone(self.serveur.propositions)
+            self.assertEqual(self.appel("POST", "/api/proposition", self.proposition()), (503, {"raison": "panne"}))
+        self.assertIn("propositions indisponibles", journal.getvalue())
 
     def test_demande_maximale_acceptee(self):
         self.assertEqual(self.avis(demande("😀" * 1500))[0], 200)

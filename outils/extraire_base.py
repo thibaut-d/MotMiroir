@@ -13,7 +13,15 @@ VERSION = "v1"
 
 
 def lignes(chemin):
-    return [json.loads(x) for x in chemin.read_text(encoding="utf-8").splitlines() if x.strip()] if chemin.exists() else []
+    return [json.loads(x) for x in chemin.read_text(encoding="utf-8").split("\n") if x.strip()] if chemin.exists() else []
+
+
+def ecart(p):
+    """« codes » si les deux IA n'ont pas vu les mêmes critères, « gravite » si seul le niveau change, sinon rien."""
+    if p["a_relire"]:
+        return "codes"
+    a, b = ({k: x[k] for k in ("criteres", "atouts")} for x in p["annotations"].values())
+    return "" if a == b else "gravite"
 
 
 def extraire(messages, relectures=()):
@@ -29,7 +37,7 @@ def extraire(messages, relectures=()):
         for n, p in enumerate(m["phrases"], 1):
             cle, notes = f"{m['id']}-{n}", {k: p["consensus"][k] for k in ("criteres", "atouts")}
             service[cle] = {"texte": p["texte"], **notes}
-            phrases.append({"texte": p["texte"], **notes, "divergent": p["a_relire"],
+            phrases.append({"texte": p["texte"], **notes, "ecart": ecart(p),
                             **({"relectures": relues[cle]} if cle in relues else {})})
         page.append({"id": m["id"], "registre": m["registre"], "situation": m["situation"], "phrases": phrases})
     inconnues = set(relues) - set(service)

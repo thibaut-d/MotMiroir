@@ -65,6 +65,7 @@ R="docker compose -f deploy/compose.yml exec -T service python -m serveur.relect
 $R lister
 $R accepter 12
 $R refuser 13 "motif facultatif"
+$R supprimer 14-90     # vide une plage en attente, après un envoi massif
 $R supprimer 14        # spam ou demande d'effacement ; les copies l'oublient en sept jours
 $R exporter            # les propositions acceptées, une par ligne
 ```
@@ -74,6 +75,10 @@ Une décision ne se change pas. Une remarque et un pseudonyme acceptés devienne
 Pour les publier : mettre la sortie de `exporter` dans `donnees/v1/relectures.jsonl`, puis lancer `python -m outils.extraire_base` et `python -m outils.preparer_site`. L'annotation d'origine reste, la relecture s'affiche à côté.
 
 La page et le service lisent la même liste de phrases (`app/base.js` et `serveur/phrases.json`) : les mettre en ligne ensemble, service d'abord.
+
+Pour supprimer un avis déjà publié : `supprimer`, puis refaire l'export et la publication ci-dessus. Il disparaît du site, mais reste dans l'historique Git ; le dire à la personne.
+
+Si le journal dit `propositions indisponibles`, le reste du site marche, mais `propositions.sqlite` est illisible : arrêter le service, mettre le fichier de côté, le remplacer par la dernière copie, puis relancer.
 
 ## Revenir en arrière
 

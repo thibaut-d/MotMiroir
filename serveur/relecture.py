@@ -1,9 +1,11 @@
 """Décider des propositions reçues, dans le conteneur, jamais par le web.
 
 Usage : python -m serveur.relecture lister | accepter <n> | refuser <n> [motif] | supprimer <n> | exporter
+        python -m serveur.relecture supprimer <n>-<m>   (seulement celles en attente)
 """
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -36,6 +38,10 @@ def main(arguments, env):
             return 0, "".join(json.dumps(p, ensure_ascii=False) + "\n" for p in s.exporter())
         attente = s.lister()
         return 0, "\n\n".join([f"{len(attente)} en attente", *map(decrire, attente)]) + "\n"
+    plage = re.fullmatch(r"([0-9]{1,17})-([0-9]{1,17})", reste[0]) if commande == "supprimer" and len(reste) == 1 else None
+    if plage:
+        n = Propositions(chemin(env)).supprimer_attente(int(plage[1]), int(plage[2]))
+        return 0, f"{n} supprimée(s)\n"
     if commande in ("accepter", "refuser", "supprimer") and reste and reste[0].isdecimal() and len(reste[0]) < 18:
         numero, motif, s = int(reste[0]), " ".join(reste[1:]), Propositions(chemin(env))
         fait = s.supprimer(numero) if commande == "supprimer" else \

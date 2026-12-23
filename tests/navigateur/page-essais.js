@@ -125,7 +125,7 @@
   // Le mini-cours : ses nombres sont ceux du modèle.
   const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
   const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE;
-  for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un amour.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
+  for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un ange.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
     for (const tete of ["rouge", "B3", "fam:A"]) {
       const c = MM.contributions(MO, t, "proche", tete), somme = c.indices.reduce((x, [, w]) => x + w, c.depart);
       vrai(Math.abs(1 / (1 + Math.exp(-somme)) - MM.probabilites(MO, t, "proche")[tete]) < 1e-9, "contributions " + tete + " : " + t);
@@ -141,7 +141,7 @@
   $$("#cours-choix button")[1].click();
   vrai($("#cours-jauge").value < 50 && $("#cours-verdict").textContent.includes("rien à signaler"), "le bus ne vexe personne");
   $$("#cours-choix button")[2].click();
-  vrai($("#cours-jauge").value >= 50, "« Tu es un amour » inquiète le modèle");
+  vrai($("#cours-jauge").value >= 50, "« Tu es un ange » inquiète le modèle");
   P.aller("coulisses");
   egal(vues(), ["comprendre"], "l'ancienne adresse marche encore");
   P.aller("ecrire");

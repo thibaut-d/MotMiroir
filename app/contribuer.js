@@ -29,8 +29,8 @@
     [phrases[i], phrases[j]] = [phrases[j], phrases[i]];
   }
 
-  const brouillons = new Map(), faites = new Set();
-  let liste = [], courante = null, envoi = false;
+  const brouillons = new Map(), faites = new Map();
+  let liste = [], courante = null, envoi = false, dernier = 0;
 
   const brouillon = (p) => {
     if (!brouillons.has(p.cle)) {
@@ -63,7 +63,10 @@
   function rendreActuel() {
     const bloc = $("actuel"), p = courante;
     bloc.replaceChildren(creer("h3", "", "Classement actuel"), listeNotes({ ...p.criteres, ...p.atouts }));
-    if (p.divergent) bloc.append(creer("p", "note", "Les deux IA n'ont pas donné la même réponse. On n'a gardé que leurs points communs."));
+    if (p.ecart) {
+      bloc.append(creer("p", "note", p.ecart === "codes" ? "Les deux IA n'ont pas donné la même réponse. On n'a gardé que leurs points communs."
+        : "Les deux IA n'ont pas choisi la même gravité. On a gardé la plus basse."));
+    }
     for (const r of p.relectures || []) {
       const x = creer("div", "relecture");
       x.append(creer("strong", "", "Relecture retenue" + (r.pseudonyme ? ", par " + r.pseudonyme : "")));
@@ -128,9 +131,17 @@
     dire("");
     $("phrase").hidden = !p;
     if (!p) {
-      $("etat").textContent = "Vous avez tout relu dans cette liste. Merci ! Choisissez-en une autre.";
+      const passees = liste.filter((x) => !faites.has(x.cle)).length;
+      $("etat").textContent = passees ? "Fin de la liste. " + (passees > 1 ? passees + " phrases passées." : "1 phrase passée.")
+        : "Vous avez tout relu dans cette liste. Merci ! Choisissez-en une autre.";
+      $("revoir").hidden = !passees;
+      (passees ? $("revoir") : $("filtre")).focus();
       return;
     }
+    $("revoir").hidden = true;
+    $("avis").hidden = faites.has(p.cle);
+    $("envoye").hidden = !faites.has(p.cle);
+    $("envoye").textContent = faites.has(p.cle) ? "Avis n° " + faites.get(p.cle) + " envoyé. Gardez ce numéro si vous voulez le faire supprimer." : "";
     const m = p.message;
     $("situation").textContent = [m.situation, REGISTRES[m.registre] && "(" + REGISTRES[m.registre] + ")"].filter(Boolean).join(" ");
     $("bulle").replaceChildren();
@@ -147,10 +158,11 @@
     rendreActuel();
     rendreClassement();
     rendreAvis();
-    const n = faites.size, rang = liste.indexOf(p);
+    const rang = liste.indexOf(p);
     $("precedente").disabled = rang === 0;
     $("suivante").textContent = faites.has(p.cle) ? "Suivante" : "Passer";
-    $("etat").textContent = n ? (n > 1 ? n + " avis envoyés. Merci !" : "1 avis envoyé. Merci !") : "";
+    const n = faites.size;
+    $("etat").textContent = n ? (n > 1 ? n + " avis envoyés. Merci !" : "1 avis envoyé. Merci !") + " Dernier numéro : " + dernier + "." : "";
     history.replaceState(null, "", "#" + p.cle);
     if (deplacer) {
       $("titre-phrase").focus({ preventScroll: true });
@@ -160,8 +172,17 @@
 
   function filtrer() {
     const f = $("filtre").value;
-    liste = phrases.filter((p) => !faites.has(p.cle) && (f === "toutes" || (f === "divergent" && p.divergent)
+    liste = phrases.filter((p) => !faites.has(p.cle) && (f === "toutes" || (f === "divergent" && p.ecart)
       || (f === "rien" && !Object.keys(p.criteres).length) || Object.keys(p.criteres).some((c) => c[0] === f)));
+  }
+
+  // Pendant l'envoi, rien ne bouge : une phrase quittée ou un texte repris ne saurait plus s'il est parti.
+  function bloquer(oui) {
+    envoi = oui;
+    $("phrase").inert = oui;
+    $("filtre").disabled = oui;
+    $("envoyer").textContent = oui ? "Envoi…" : "Envoyer mon avis";
+    if (oui) $("etat").textContent = "Envoi en cours…";
   }
 
   function avancer(pas) {
@@ -199,29 +220,29 @@
       return dire("Ce classement est le même que l'actuel. Changez un critère ou choisissez « D'accord ».");
     }
     if (b.avis === "remarque" && !b.remarque.trim()) return dire("Écrivez votre remarque avant d'envoyer.");
-    envoi = true;
     dire("");
-    $("envoyer").disabled = true;
-    $("envoyer").textContent = "Envoi…";
-    let raison = "";
+    bloquer(true);
+    let raison = "", numero = 0;
     try {
       const r = await fetch("/api/proposition", {
         method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corps(p, b)),
+        signal: AbortSignal.timeout(20000),
       });
-      if (!r.ok) raison = (await r.json().catch(() => ({}))).raison || "panne";
+      const reponse = await r.json().catch(() => ({}));
+      if (r.ok) numero = reponse.numero; else raison = reponse.raison || "panne";
     } catch (_) {
       raison = "panne";
     }
-    envoi = false;
-    $("envoyer").disabled = false;
-    $("envoyer").textContent = "Envoyer mon avis";
+    bloquer(false);
     if (raison) {
-      if (courante === p) dire(REFUS[raison] || "L'envoi a échoué. Votre avis est toujours là : réessayez dans un moment.");
+      $("etat").textContent = "";
+      $("envoyer").focus();
+      dire(REFUS[raison] || "L'envoi a échoué. Votre avis est toujours là : réessayez dans un moment.");
       return;
     }
-    faites.add(p.cle);
+    faites.set(p.cle, dernier = numero);
     brouillons.delete(p.cle);
-    if (courante === p) avancer(1);
+    avancer(1);
   }
 
   for (const [f, v] of Object.entries(G.familles)) {
@@ -229,7 +250,9 @@
     o.value = f;
     $("filtre").append(o);
   }
-  $("filtre").addEventListener("change", () => { filtrer(); position = 0; montrer(liste[0] || null); });
+  const recommencer = (deplacer) => { filtrer(); position = 0; montrer(liste[0] || null, deplacer); };
+  $("filtre").addEventListener("change", () => recommencer(false));
+  $("revoir").addEventListener("click", () => recommencer(true));
   for (const r of document.querySelectorAll("[name=avis]")) {
     r.addEventListener("change", () => { brouillon(courante).avis = r.value; dire(""); rendreAvis(); });
   }
@@ -242,6 +265,7 @@
   montrer(parCle.get(location.hash.slice(1)) || liste[0]);
   global.addEventListener("hashchange", () => {
     const p = parCle.get(location.hash.slice(1));
-    if (p && p !== courante) montrer(p);
+    if (envoi) history.replaceState(null, "", "#" + courante.cle);
+    else if (p && p !== courante) montrer(p);
   });
 })(window);

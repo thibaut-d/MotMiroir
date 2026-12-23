@@ -8,7 +8,7 @@
   const envoyer = async () => { $("#envoyer").click(); await attendre(50); };
   const phrase = () => { const [m, n] = cle().split("-"); return window.MOTMIROIR_BASE.messages.find((x) => x.id === Number(m)).phrases[n - 1]; };
 
-  vrai(phrase().divergent, "les divergences d'abord");
+  vrai(phrase().ecart, "les divergences d'abord");
   egal($("#bulle [aria-pressed=true]").textContent, phrase().texte, "phrase mise en avant dans son message");
   egal($("#suite").hidden, true, "rien à remplir avant de choisir");
 
@@ -25,13 +25,18 @@
   vrai(cle() !== premiere && $("#remarque").value === "", "phrase suivante, champ vide");
   $("#precedente").click();
   egal([cle(), $("#remarque").value], [premiere, "<img src=x> à revoir"], "brouillon retrouvé");
-  REPONSES["/api/proposition"] = async () => { await attendre(30); return [204, null]; };
+  REPONSES["/api/proposition"] = async () => { await attendre(30); return [200, { numero: 41 }]; };
   $("#envoyer").click(); $("#envoyer").click(); $("#avis").requestSubmit();
+  egal([$("#phrase").inert, $("#filtre").disabled], [true, true], "rien ne bouge pendant l'envoi");
+  location.hash = "#1-1";
   await attendre(120);
   egal(envoyes().length, 2, "un double clic n'envoie qu'une fois");
   egal(envoyes()[0].cle, envoyes()[1].cle, "même clé au renvoi");
   egal([envoyes()[1].phrase, envoyes()[1].avis, envoyes()[1].criteres], [premiere, "remarque", {}], "contenu");
   vrai(cle() !== premiere && $("#etat").textContent.includes("1 avis envoyé"), "on passe à la suivante");
+  $("#precedente").click();
+  egal([cle(), $("#avis").hidden, $("#envoye").textContent.includes("n° 41")], [premiere, true, true], "déjà envoyé : pas de second envoi");
+  $("#suivante").click();
 
   // Autre classement : part de l'actuel, et l'identique est refusé.
   $("#filtre").value = "B"; $("#filtre").dispatchEvent(new Event("change"));
@@ -66,5 +71,10 @@
 
   $("#filtre").value = "rien"; $("#filtre").dispatchEvent(new Event("change"));
   egal([Object.keys(phrase().criteres).length, $("#precedente").disabled], [0, true], "sans problème repéré");
+  for (let i = 0; i < 5000 && !$("#phrase").hidden; i++) $("#suivante").click();
+  vrai(/^Fin de la liste\. \d+ phrases passées\.$/.test($("#etat").textContent), "phrases passées annoncées");
+  egal(document.activeElement.id, "revoir", "focus sur un bouton visible");
+  $("#revoir").click();
+  egal([$("#phrase").hidden, $("#revoir").hidden], [false, true], "on revoit les phrases passées");
   finir();
 })();

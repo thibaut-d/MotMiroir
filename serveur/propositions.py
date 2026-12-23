@@ -5,6 +5,7 @@ et une décision ne se change pas : l'historique doit rester lisible.
 """
 import json
 import sqlite3
+import unicodedata
 from contextlib import closing, contextmanager
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -16,7 +17,9 @@ ATOUTS = tuple(f"P{n}" for n in range(1, 8))
 AVIS = ("accord", "autre", "remarque")
 STATUTS = ("en_attente", "acceptee", "refusee")
 CHAMPS = {"cle", "version", "phrase", "avis", "criteres", "atouts", "remarque", "pseudonyme", "site"}
-REMARQUE_MAX, PSEUDONYME_MAX, MAXIMUM = 1000, 40, 10_000
+REMARQUE_MAX, PSEUDONYME_MAX, MAXIMUM, PAR_JOUR = 1000, 40, 10_000, 1_000
+# Caractères qui retournent le sens de lecture : invisibles, ils feraient lire autre chose que le texte reçu.
+SENS = dict.fromkeys([0x061C, 0x200E, 0x200F, *range(0x202A, 0x202F), *range(0x2066, 0x206A)])
 CONSERVATION = timedelta(days=365)
 SAUVEGARDES = 7
 
@@ -50,12 +53,14 @@ def _exiger(condition, message):
 
 def _texte(valeur, maximum, lignes):
     _exiger(isinstance(valeur, str), "texte")
-    valeur = valeur.replace("\r\n", "\n").strip()
+    saut = "\n" if lignes else " "
+    valeur = valeur.replace("\r\n", "\n").translate({**SENS, 0x2028: saut, 0x2029: saut}).strip()
     _exiger(len(valeur) <= maximum, "longueur")
     permis = "\n\t" if lignes else ""
     _exiger(not any((ord(c) < 32 and c not in permis) or 127 <= ord(c) <= 159 or 0xD800 <= ord(c) <= 0xDFFF
                     for c in valeur), "caractère")
-    return valeur
+    # Des caractères invisibles seuls ne font pas un texte.
+    return valeur if any(unicodedata.category(c)[0] in "LNPS" for c in valeur) else ""
 
 
 def _notes(valeur, codes):
@@ -123,6 +128,9 @@ class Propositions:
                 return deja["id"]
             if b.execute("SELECT COUNT(*) FROM propositions WHERE statut='en_attente'").fetchone()[0] >= MAXIMUM:
                 raise BasePleine
+            hier = _date(self.maintenant() - timedelta(days=1))
+            if b.execute("SELECT COUNT(*) FROM propositions WHERE recue_le>?", (hier,)).fetchone()[0] >= PAR_JOUR:
+                raise BasePleine
             return b.execute(
                 "INSERT INTO propositions (cle, version, phrase, texte, avant, avis, apres, remarque, pseudonyme, recue_le) "
                 "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
@@ -146,6 +154,11 @@ class Propositions:
         """Pour un spam ou une demande d'effacement ; les copies quotidiennes l'oublient en sept jours."""
         with self._transaction() as b:
             return b.execute("DELETE FROM propositions WHERE id=?", (numero,)).rowcount == 1
+
+    def supprimer_attente(self, debut, fin):
+        """Vide une plage de propositions en attente, après un envoi massif ; les décisions restent."""
+        with self._transaction() as b:
+            return b.execute("DELETE FROM propositions WHERE id BETWEEN ? AND ? AND statut='en_attente'", (debut, fin)).rowcount
 
     def exporter(self):
         """Ce qui devient public : les propositions acceptées, sans clé ni motif."""

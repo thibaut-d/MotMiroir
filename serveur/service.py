@@ -161,11 +161,13 @@ class Requete(BaseHTTPRequestHandler):
         if not s.limite_proposition.accepte(ip):
             raise Refus(429, "cadence")
         try:
-            s.propositions.ajouter(proposition)
+            if s.propositions is None:
+                raise sqlite3.Error
+            numero = s.propositions.ajouter(proposition)
         except (BasePleine, sqlite3.Error) as e:
             print(f"proposition : {type(e).__name__}", file=sys.stderr, flush=True)
             raise Refus(503, "panne") from None
-        self.repondre(204)
+        self.repondre(200, {"numero": numero})
 
     def contact(self):
         s = self.server
@@ -208,7 +210,7 @@ def creer_serveur(port, compteur, fournisseurs, envoyer, origine, expediteur, de
     s.compteur, s.fournisseurs, s.envoyer, s.origine = compteur, fournisseurs, envoyer, origine
     s.expediteur, s.destinataire = expediteur, destinataire
     s.limite_avis, s.limite_compte, s.limite_contact = Limite(10, 300), Limite(60, 3000), Limite(3, 30)
-    s.limite_proposition = Limite(60, 600)
+    s.limite_proposition = Limite(30, 300)
     s.propositions, s.phrases = propositions, charger_phrases()
     s.places = BoundedSemaphore(SIMULTANES)
     return s
@@ -250,11 +252,20 @@ def entretenir_sans_fin(*taches):
         entretenir(*taches)
 
 
+def ouvrir_propositions(chemin):
+    """Une base de propositions illisible ne doit pas priver le site de son second avis ni du contact."""
+    try:
+        return Propositions(chemin)
+    except sqlite3.Error as e:
+        print(f"propositions indisponibles : {type(e).__name__}", file=sys.stderr, flush=True)
+        return None
+
+
 def main():
     r = lire_reglages(os.environ)
     compteur = Compteur(r["base"], r["secret"], {**r["budgets"], "simule": 0}, r["quota"])
-    propositions = Propositions(chemin_propositions({"MOTMIROIR_BASE": r["base"]}))
-    taches = compteur.purger, propositions.entretenir
+    propositions = ouvrir_propositions(chemin_propositions({"MOTMIROIR_BASE": r["base"]}))
+    taches = (compteur.purger, *([propositions.entretenir] if propositions else []))
     entretenir(*taches)
     Thread(target=entretenir_sans_fin, args=taches, daemon=True).start()
     if r["simule"]:
