@@ -60,3 +60,20 @@ Remarques du porteur : un dictionnaire limité aux mots courants ne sert pas, pu
 **Seuil** de la tête générale, choisi sur les 25 plis parmi 0,30 à 0,60 par pas de 0,05 : le plus bas dont les fausses alertes moyennes ne dépassent pas celles du modèle en ligne ; à défaut, la variante est refusée.
 
 **Règle** : au seuil choisi, conditions 1 à 4 ci-dessus. Parmi les variantes qui les remplissent, la meilleure en objectif passe une seule fois le contrôle neuf (condition 5). Condition 6 remplacée : le modèle seul reste sous 1,5 Mo, et le dictionnaire serait chargé ensuite, sans bloquer la page ; ce second téléchargement demande l'accord du porteur. Si rien ne passe, le modèle en ligne reste.
+
+### Résultat du second essai : trois variantes refusées, contrôle toujours fermé
+
+| | En ligne | X1, 48 nombres | X2, 300 nombres | X3, 10 000 paires |
+|---|---|---|---|---|
+| Seuil choisi sur les plis | 0,50 | 0,50 | 0,55 | 0,55 |
+| Problèmes repérés, plis | 77,7 % | 80,8 % | 79,9 % | 79,8 % |
+| Fausses alertes, plis | 4,4 % | 4,2 % | 3,6 % | 3,7 % |
+| Objectif, écart [90 %] | | +0,012 [0,000 ; +0,023] | +0,015 [+0,002 ; +0,028] | +0,014 [+0,002 ; +0,026] |
+| Problèmes sur 379, deux jeux | 331 | **313** | **304** | **303** |
+| Anodines colorées sur 119 | 27 | 21 | 18 | 18 |
+
+Conditions 1 à 3 remplies par les trois, condition 4 manquée par les trois. Le dictionnaire complet ne fait guère mieux que celui de 25 000 mots (V2 : 80,5 %, 4,4 %), les vecteurs entiers guère mieux que les réduits.
+
+**Lecture après coup, sans valeur de décision.** Sur les deux jeux, à nombre comparable d'anodines colorées, vecteurs et modèle en ligne se valent : 342 problèmes pour 27 anodines (X2 à 0,35), 344 pour 28 (en ligne à 0,45). Le gain des plis ne s'y retrouve pas. Ces phrases contiennent peu de mots inconnus (5 à 6 %) et sont écrites par des LLM : elles ne disent pas ce que vaudrait le dictionnaire sur de vrais messages.
+
+Pendant la mesure, le comptage des deux jeux reconstruisait le modèle à chaque phrase ; corrigé pour la vitesse seulement, les plis déjà enregistrés ont été repris.

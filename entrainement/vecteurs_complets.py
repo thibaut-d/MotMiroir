@@ -132,10 +132,11 @@ def pli(variante, numero):
     modele, traits_de, evaluation = apprendre(variante, numero)
     sortie = {}
     for s in SEUILS:
-        m = evaluer(au_seuil(modele, s), evaluation, traits_de)
+        regle = au_seuil(modele, s)
+        m = evaluer(regle, evaluation, traits_de)
         sortie[str(s)] = {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2, "fausses_alertes": m["fausses_alertes_sans_probleme"],
                           "rouge_rappel": m["rouge_rappel"], "rouge_precision": m["rouge_precision"], "familles_f1_macro": m["familles_f1_macro"],
-                          "reperage": reperage(au_seuil(modele, s), evaluation, traits_de)}
+                          "reperage": reperage(regle, evaluation, traits_de)}
     return sortie
 
 
@@ -145,10 +146,11 @@ def compter(variante, jeux, seuils=SEUILS):
     for nom, chemin in jeux.items():
         lignes = [l for l in map(json.loads, Path(chemin).read_text(encoding="utf-8").splitlines()) if not l["rejets"]]
         for s in seuils:
+            regle = au_seuil(modele, s)  # une fois par seuil : l'inférence met ce modèle en cache
             n = sortie.setdefault(str(s), {}).setdefault(nom, {})
             for l in lignes:
                 c = n.setdefault(l["type"], [0, 0])
-                c[0] += analyser(au_seuil(modele, s), l["texte"], "non_precise", traits_de)["teinte"] != "aucune"
+                c[0] += analyser(regle, l["texte"], "non_precise", traits_de)["teinte"] != "aucune"
                 c[1] += 1
     return sortie
 
