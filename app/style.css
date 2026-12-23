@@ -111,6 +111,7 @@ select { max-width: 100%; min-height: 2.75rem; padding: 0 0.5rem; background: va
 .bilan li { background: var(--renfort); color: var(--sur-couleur); border-radius: 99px; padding: 0.3rem 0.8rem; font-size: 0.9rem; font-weight: 600; }
 
 .fiche { background: var(--feuille); border-radius: 1rem; padding: 1rem; display: grid; gap: 1rem; }
+.citee { color: var(--doux); font-size: 0.9rem; border-left: 3px solid var(--trait); padding-left: 0.7rem; }
 .fiche-tete { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 2.75rem; }
 .niveau { border-radius: 99px; padding: 0.3rem 0.8rem; font-size: 0.9rem; font-weight: 700; color: var(--sur-couleur); background: var(--clair); }
 .niveau.t-moyen { background: var(--moyen); } .niveau.t-soutenu { background: var(--soutenu); } .niveau.renfort { background: var(--renfort); }
@@ -128,6 +129,8 @@ select { max-width: 100%; min-height: 2.75rem; padding: 0 0.5rem; background: va
 .erreur { font-weight: 600; }
 #reponse:empty { display: none; }
 #reponse { display: grid; gap: 0.75rem; }
+.conseil { background: var(--feuille); border-radius: 1rem; border-top: 0.4rem solid var(--renfort); padding: 1rem; }
+.conseil p { margin-top: 0.4rem; }
 .pli { background: var(--feuille); border-radius: 1rem; padding: 0 1rem; }
 .pli[open] { padding-bottom: 1rem; }
 .pli > summary { min-height: 3rem; padding: 0.75rem 0; font-weight: 600; cursor: pointer; }
