@@ -126,3 +126,12 @@ Tous les types sont confirmés à l'aveugle (98 % des statuts au moins, 85 % des
 Jeu de mesure, phrases repérées, modèle en place puis e puis f : B3 37, 40, 40 sur 40 ; C3 53, **52, 52** sur 59 ; D3 31, 32, 32 sur 40 ; F1 44, 52, 53 sur 60 ; F2 31, 31, 31 sur 38 ; anodines colorées 23, 15, 13 sur 60.
 
 Condition 3 manquée par les longues phrases et par une phrase C3.
+
+## Cinquième essai : longues phrases polies
+
+Écrit avant la rédaction. Sur une passe des plis, les deux modèles repèrent 55 longues phrases à problème sur 75. Les quatre perdues sont longues et polies : condescendance, conseil imposé, jugement ou reproche discret noyé dans une phrase courtoise.
+
+- **Données** : trois rédacteurs, 200 phrases chacun. Par lot : condescendance (A4) 40, évaluation (B1) 30, reproche discret (C1) 30, conseil imposé (D5) 20, culpabilisation (C3) 30, grossièreté sans cible (H2) 15, anodines longues et courtoises 35. [Consignes](../../../donnees/v1/complement/cible2/consignes.md).
+- **Tri et étiquettes** : comme au quatrième essai, 40 phrases vérifiées par type (toutes si le type en compte moins de 40).
+- **Variantes** : e et f plus ces phrases, `N+llm+ajout-g` (poids total de l'ajout : 1 fois la base) et `N+llm+ajout-h` (1,5 fois).
+- **Règle** : celle du quatrième essai, inchangée, avec le même jeu de mesure. Il a déjà servi une fois : seuls des décomptes en ont été lus. Les contrôles restent fermés.
