@@ -135,3 +135,19 @@ Condition 3 manquée par les longues phrases et par une phrase C3.
 - **Tri et étiquettes** : comme au quatrième essai, 40 phrases vérifiées par type (toutes si le type en compte moins de 40).
 - **Variantes** : e et f plus ces phrases, `N+llm+ajout-g` (poids total de l'ajout : 1 fois la base) et `N+llm+ajout-h` (1,5 fois).
 - **Règle** : celle du quatrième essai, inchangée, avec le même jeu de mesure. Il a déjà servi une fois : seuls des décomptes en ont été lus. Les contrôles restent fermés.
+
+### Résultat sur les plis : la variante g est retenue pour les contrôles
+
+Les sept types sont confirmés à l'aveugle (97 % des statuts au moins, 82 % des critères au moins). 597 phrases retenues sur 600.
+
+| | Variante g | Variante h |
+|---|---|---|
+| Objectif | +0,043 [+0,022 ; +0,064] | +0,040 |
+| Fausses alertes | −3,5 points [−5,8 ; −1,2] | −3,6 points |
+| 21 mots et plus (2 points permis) | −1,9 | **−2,1** |
+| Pire groupe de 20 à 39 phrases (5 permis) | −0,8 (E2) | −1,6 (E2) |
+| Jeu de mesure | accepté | **refusé** (C3 : 52 contre 53) |
+
+Jeu de mesure, modèle en place puis g : B3 37, 40 ; C3 53, 53 ; D3 31, 32 ; F1 44, 51 ; F2 31, 31 ; anodines colorées 23, 15 sur 60.
+
+Réserve : la marge sur les longues phrases est mince (0,1 point), et c'est le cinquième essai sur les mêmes plis. Les contrôles, jamais ouverts, servent à départager un vrai gain d'un réglage sur ces plis. Seule g y est soumise, une seule fois.
