@@ -48,3 +48,15 @@ Si tout est rempli, l'adoption est proposée au porteur. Sinon le modèle en lig
 V2 remplit les conditions 1 à 3 et échoue à la 4 : elle repère 22 phrases à problème de moins sur les deux jeux, pour 6 anodines colorées de moins. V3 ne change presque rien.
 
 **Analyse faite après coup, sans valeur de décision.** Aire sous la courbe de la tête générale, qui ne dépend pas du seuil, sur les deux jeux réunis : 0,888 en ligne, 0,894 pour V1, 0,896 pour V2 (écart de V2 : −0,001 à +0,016). Au même nombre d'anodines colorées (27), V2 repérerait 338 phrases contre 341. Les vecteurs ne trient donc pas moins bien ; ils déplacent le point de réglage vers la prudence sur ces jeux.
+
+## Second essai : dictionnaire complet, vecteurs entiers, seuil réglé
+
+Remarques du porteur : un dictionnaire limité aux mots courants ne sert pas, puisque ces mots pourraient être dans la base ; et réduire les vecteurs est-il utile ? Vérifié avant l'essai : parmi les mots inconnus du sac de mots dans les deux jeux, 25 000 mots en couvrent 60 à 62 %, les 133 976 formes distinctes 90 %. Un entraînement à 300 nombres prend 63 s contre 48 s.
+
+**Livraison.** Le modèle n'ayant qu'une couche, la contribution d'un mot aux 48 têtes se calcule d'avance : 48 nombres par mot, quelle que soit la longueur du vecteur. Arrondis à 4 bits, environ 3,2 Mo pour toutes les formes, plus la liste des mots (0,6 Mo). Les mesures utilisent ces contributions arrondies.
+
+**Variantes** (moyenne, norme typique 3, 133 976 formes) : X1, 48 nombres ; X2, 300 nombres ; X3, comme X2 avec les 10 000 paires de mots les plus utiles (somme des carrés des poids × fréquence, sur l'apprentissage du pli), puis réapprentissage. Un essai rapide sur 10 plis avait montré que 10 000 paires suffisent sans vecteurs. Seul le pli 0 de X1 et X2, sans arrondi, a été vu avant d'écrire cette règle.
+
+**Seuil** de la tête générale, choisi sur les 25 plis parmi 0,30 à 0,60 par pas de 0,05 : le plus bas dont les fausses alertes moyennes ne dépassent pas celles du modèle en ligne ; à défaut, la variante est refusée.
+
+**Règle** : au seuil choisi, conditions 1 à 4 ci-dessus. Parmi les variantes qui les remplissent, la meilleure en objectif passe une seule fois le contrôle neuf (condition 5). Condition 6 remplacée : le modèle seul reste sous 1,5 Mo, et le dictionnaire serait chargé ensuite, sans bloquer la page ; ce second téléchargement demande l'accord du porteur. Si rien ne passe, le modèle en ligne reste.
