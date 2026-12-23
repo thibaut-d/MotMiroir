@@ -53,7 +53,7 @@ def main(action, nom="vocabulaire"):
             reservees += [l for j in JEUX["vocabulaire"] for l in _jsonl(PUBLIC / f"vocabulaire/{j}.jsonl")]
             reservees += _jsonl(PUBLIC / "parle/mesure-brute.jsonl")
             connues += reservees + [p for d in ("recours", "parle", "vocabulaire") for p in _jsonl(PUBLIC / d / "apprentissage.jsonl")]
-        lots = [_lire(dossier / f"redaction-{k + 1:02d}.json") for k in range(redacteurs)]
+        lots = [_lire(dossier / f"redaction-{k + 1:0{len(str(redacteurs))}d}.json") for k in range(redacteurs)]
         lignes, jeux = reunir(lots, [{**p, "jeu": j} for j in JEUX[nom] for p in _lire(dossier / f"redaction-{j}.json")], reservees, connues)
         toutes = [{c: v for c, v in l.items() if c != "verifiee"} | {"jeu": l.get("jeu", "apprentissage")} for l in lignes + jeux]
         _ecrire(dossier / "phrases.jsonl", toutes, lignes=True)
