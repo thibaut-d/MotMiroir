@@ -69,6 +69,17 @@
   vrai([G.familles.A, ...Object.keys(G.criteres).filter((c) => c[0] === "A").map((c) => G.criteres[c])].some((x) => texteFiche().includes(x.court)), "famille seule : son conseil");
   taper("Tu mens.");
   vrai(texteFiche().includes(G.general), "conseil général");
+  // Un critère très probable, non confirmé : une piste, sans couleur. Le registre compte dans le score.
+  taper("Soit vous le faites taire, soit j'appelle la mairie.");
+  egal([$$("#calque .piste").length, $("#fiche").hidden], [0, true], "pas de piste sous le seuil");
+  $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
+  egal([signalees().length, $("#fiche").hidden, $$("#calque .piste").length], [0, false, 1], "piste : fiche sans couleur");
+  egal($("#resume").textContent, "Rien de net, mais une piste à vérifier.", "piste : résumé");
+  vrai(texteFiche().includes("Piste à vérifier") && texteFiche().includes(G.criteres.D1.libelle + " ?") && texteFiche().includes(G.criteres.D1.court), "piste : doute et conseil");
+  vrai($("#fiche .citee") && $("#fiche .citee").textContent.includes("la mairie"), "piste : la phrase est rappelée");
+  taper("Tu mens. Soit vous le faites taire, soit j'appelle la mairie.");
+  egal($("#resume").textContent, "1 phrase à revoir sur 2, et une piste à vérifier.", "piste et phrase signalée");
+  $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
   taper("Tu fais chier...");
   vrai(texteFiche().includes(G.familles.H.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
   vrai(!$("#fiche .citee"), "une seule phrase signalée : pas de rappel");

@@ -1,0 +1,600 @@
+{"id": 1, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "continue comme ça et je pars chez ma sœur", "verifiee": false, "rejets": []}
+{"id": 2, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Tu vas regretter de m'avoir parlé comme ça.", "verifiee": true, "rejets": []}
+{"id": 3, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Ramène encore ton chien ici et j'appelle le proprio.", "verifiee": false, "rejets": []}
+{"id": 4, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Je saurai m'en souvenir au moment de tes congés.", "verifiee": true, "rejets": []}
+{"id": 5, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Vous n'aimeriez pas que vos voisins apprennent cela.", "verifiee": false, "rejets": []}
+{"id": 6, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Fais ça et tu ne verras plus les enfants.", "verifiee": false, "rejets": []}
+{"id": 7, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Refuse encore une fois et le directeur sera au courant.", "verifiee": true, "rejets": []}
+{"id": 8, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "ok, mais compte plus jamais sur moi", "verifiee": true, "rejets": []}
+{"id": 9, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Prenez garde, je connais du monde dans votre milieu.", "verifiee": false, "rejets": []}
+{"id": 10, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Cette affaire de garde va très mal finir pour vous.", "verifiee": false, "rejets": []}
+{"id": 11, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Si tu pars en vacances sans moi, ne t'étonne pas de trouver l'appart vide au retour.", "verifiee": false, "rejets": []}
+{"id": 12, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Je te préviens, tout le groupe saura que tu nous dois encore l'argent du gîte.", "verifiee": false, "rejets": []}
+{"id": 13, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Encore une remarque sur ma mère et j'annule tout pour Noël, débrouille-toi avec la tienne.", "verifiee": true, "rejets": []}
+{"id": 14, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "tu fais ta part du ménage ou je balance tes affaires dans le couloir ce soir", "verifiee": false, "rejets": []}
+{"id": 15, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "À défaut d'accord sur la maison, je me verrai contraint de saisir mon avocat contre vous.", "verifiee": true, "rejets": []}
+{"id": 16, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Vous modifiez ce planning, sinon je transmets vos mails d'hier à toute la direction.", "verifiee": true, "rejets": []}
+{"id": 17, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Je note que tu ne veux pas m'aider, ne viens rien me demander le mois prochain.", "verifiee": false, "rejets": []}
+{"id": 18, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Il serait regrettable pour votre réputation que cette affaire de succession devienne publique.", "verifiee": false, "rejets": []}
+{"id": 19, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Puisque vous voulez jouer à cela, sachez que je peux aussi vous nuire.", "verifiee": false, "rejets": []}
+{"id": 20, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Déplace encore ma réunion et je cesse de couvrir tes retards auprès du chef.", "verifiee": false, "rejets": []}
+{"id": 21, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Sans le versement attendu pour la pension, soyez assurée que le juge entendra parler de votre comportement.", "verifiee": true, "rejets": []}
+{"id": 22, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Vas-y, garde la bague de mamie, et moi je raconte à papa ce que tu fais de son argent.", "verifiee": false, "rejets": []}
+{"id": 23, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Nous pourrions reconsidérer notre soutien à votre équipe si la répartition des tâches reste en l'état.", "verifiee": false, "rejets": []}
+{"id": 24, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Je dispose de photos de l'appartement qui intéresseraient beaucoup votre futur bailleur.", "verifiee": false, "rejets": []}
+{"id": 25, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Vous m'obligez à en parler à votre famille, et cela ne vous plaira guère.", "verifiee": false, "rejets": []}
+{"id": 26, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Signez ma demande de congés ou je dépose un arrêt la semaine du salon.", "verifiee": false, "rejets": []}
+{"id": 27, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Je te conseille de revoir ta position avant que les clients sachent comment tu travailles.", "verifiee": true, "rejets": []}
+{"id": 28, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Votre refus aura des suites, dont vous mesurerez bientôt toute la portée.", "verifiee": true, "rejets": []}
+{"id": 29, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "chuis sérieux, tu sors avec eux ce soir et c'est fini nous deux", "verifiee": false, "rejets": []}
+{"id": 30, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Faute de restitution de la caution, un signalement à votre employeur me paraît tout indiqué.", "verifiee": false, "rejets": []}
+{"id": 31, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Je t'ai hébergé pendant des mois quand tu n'avais rien, alors soit tu me soutiens dans cette histoire, soit je réclame chaque centime devant tout le monde.", "verifiee": true, "rejets": []}
+{"id": 32, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Si vous persistez à occuper la maison de notre mère, je préviendrai les impôts de vos petits arrangements, et vous en assumerez seul les conséquences.", "verifiee": false, "rejets": []}
+{"id": 33, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Vous avez le droit de maintenir ce calendrier, mais sachez que je ne manquerai pas de signaler vos erreurs passées lors du prochain comité.", "verifiee": false, "rejets": []}
+{"id": 34, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Tu peux continuer à m'ignorer, mais le jour où tu auras besoin de quelqu'un pour garder ton gamin, tu chercheras ailleurs et longtemps.", "verifiee": false, "rejets": []}
+{"id": 35, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Je préfère te prévenir gentiment : une autre semaine où je ramasse tout ton boulot et les ressources humaines reçoivent le détail jour par jour.", "verifiee": false, "rejets": []}
+{"id": 36, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Nous vous informons qu'en l'absence de remboursement du voyage, des avis détaillés nommant votre agence seront diffusés partout où vos clients pourront les lire.", "verifiee": false, "rejets": []}
+{"id": 37, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Je vous laisse réfléchir, sachant que la mairie, votre syndic et tout l'immeuble pourraient apprendre très prochainement l'état dans lequel vivent vos animaux.", "verifiee": true, "rejets": []}
+{"id": 38, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Écoute bien, tu retires ce que tu as dit à Julie avant dimanche ou je montre à tout le monde les messages que tu m'as envoyés sur elle.", "verifiee": true, "rejets": []}
+{"id": 39, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Puisque vous refusez d'échanger ces jours de garde, n'attendez plus de moi la moindre souplesse, ni sur les horaires ni sur les vacances d'été.", "verifiee": false, "rejets": []}
+{"id": 40, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "franchement vu comment tu me traites je vais finir par dire à ta femme où tu étais vraiment pendant le fameux week-end entre potes", "verifiee": true, "rejets": []}
+{"id": 41, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "C'est le chat ou moi, choisis.", "verifiee": true, "rejets": []}
+{"id": 42, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Fin de la discussion, je ne reviendrai pas sur ce calendrier.", "verifiee": false, "rejets": []}
+{"id": 43, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "C'est à prendre ou à laisser.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 44, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "T'as jusqu'à ce soir pour te décider, pas une minute de plus.", "verifiee": true, "rejets": []}
+{"id": 45, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Ma décision est prise et ne se discute pas.", "verifiee": true, "rejets": []}
+{"id": 46, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "non c'est non, arrête avec ça", "verifiee": false, "rejets": []}
+{"id": 47, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Je ne ferai pas ce dossier, point final.", "verifiee": true, "rejets": []}
+{"id": 48, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Considérez cet échange comme définitivement clos.", "verifiee": true, "rejets": []}
+{"id": 49, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Tu viens comme prévu, je ne te laisse pas le choix.", "verifiee": true, "rejets": []}
+{"id": 50, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Il n'y aura aucune autre proposition de ma part.", "verifiee": true, "rejets": []}
+{"id": 51, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Soit tu trouves un boulot avant février, soit tu te cherches un autre appart.", "verifiee": false, "rejets": []}
+{"id": 52, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "On part en Bretagne, c'est comme ça et je veux plus en entendre parler.", "verifiee": true, "rejets": []}
+{"id": 53, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Je veux le compte rendu sur mon bureau à midi, je ne veux aucune excuse.", "verifiee": true, "rejets": []}
+{"id": 54, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Les congés d'août sont pour moi, ce n'est pas négociable, organisez-vous entre vous.", "verifiee": true, "rejets": []}
+{"id": 55, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Vous acceptez le partage tel que je l'ai rédigé, je ne changerai pas une virgule.", "verifiee": true, "rejets": []}
+{"id": 56, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Passé vendredi dix-huit heures, je ne répondrai plus à aucun message concernant ce logement.", "verifiee": false, "rejets": []}
+{"id": 57, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "J'ai dit ce que j'avais à dire, à l'équipe de faire avec.", "verifiee": false, "rejets": []}
+{"id": 58, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Je ne changerai pas mon mercredi, n'insiste pas.", "verifiee": false, "rejets": []}
+{"id": 59, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous avez vingt-quatre heures pour confirmer, au-delà je considère que c'est terminé.", "verifiee": true, "rejets": []}
+{"id": 60, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Votre mère ne sera pas logée chez nous, je refuse même d'en parler.", "verifiee": false, "rejets": []}
+{"id": 61, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Je n'entends ni justifications ni compromis, les enfants rentreront dimanche à dix-sept heures.", "verifiee": false, "rejets": []}
+{"id": 62, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Tout le monde sera présent à sept heures, je ne veux rien entendre.", "verifiee": false, "rejets": []}
+{"id": 63, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Si c'est pas réglé ce week-end, c'est même plus la peine de m'appeler.", "verifiee": false, "rejets": []}
+{"id": 64, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Tu arrêtes les soirées avec les copains, point barre.", "verifiee": false, "rejets": []}
+{"id": 65, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Sachez que ma position restera inchangée quels que soient vos arguments.", "verifiee": true, "rejets": []}
+{"id": 66, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "La répartition reste comme je l'ai fixée, celui à qui ça déplaît sait où est la porte.", "verifiee": false, "rejets": []}
+{"id": 67, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Ceci est mon dernier courrier sur le sujet, veuillez ne plus me solliciter.", "verifiee": true, "rejets": []}
+{"id": 68, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "je garde le canapé et la télé, discute pas", "verifiee": false, "rejets": []}
+{"id": 69, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Ou tu reprends les astreintes dès lundi, ou je ne travaille plus avec toi.", "verifiee": false, "rejets": []}
+{"id": 70, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "La somme doit être versée avant le premier du mois, sans délai supplémentaire ni échelonnement.", "verifiee": false, "rejets": []}
+{"id": 71, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Je me fiche de tes explications, soit le chien quitte l'appartement avant la fin de la semaine, soit c'est moi qui fais mes valises et je ne reviendrai pas.", "verifiee": false, "rejets": []}
+{"id": 72, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Après mûre réflexion, la maison sera vendue au printemps, vous n'aurez pas voix au chapitre et je ne recevrai aucune objection, ni orale ni écrite.", "verifiee": true, "rejets": []}
+{"id": 73, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Je vous le dis une dernière fois : le planning affiché est définitif, aucune permutation ne sera acceptée, quelle que soit la raison invoquée par l'équipe.", "verifiee": false, "rejets": []}
+{"id": 74, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Tu as eu tout le mois pour te décider, alors demain matin tu me donnes ta réponse, et après ça je ne veux plus jamais qu'on en reparle.", "verifiee": false, "rejets": []}
+{"id": 75, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Les enfants passeront les fêtes avec moi cette année, cela n'est ouvert à aucune négociation et je vous saurais gré de ne pas insister davantage.", "verifiee": false, "rejets": []}
+{"id": 76, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Soit la maquette est validée telle quelle avant jeudi soir, soit nous arrêtons le projet, et je n'organiserai pas de nouvelle réunion pour en débattre.", "verifiee": false, "rejets": []}
+{"id": 77, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Écoute, ou bien tu paies ta part du loyer avant lundi, ou bien tu rends les clés, il n'y a pas de troisième solution.", "verifiee": false, "rejets": []}
+{"id": 78, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "J'ai posé ces dates, je les prendrai, et peu m'importe qui doit me remplacer, le sujet est fermé et je ne répondrai plus aux relances.", "verifiee": false, "rejets": []}
+{"id": 79, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Nous maintenons intégralement nos conditions pour la location des vacances et, faute d'acceptation écrite ce soir, toute discussion entre nous sera tenue pour rompue.", "verifiee": true, "rejets": []}
+{"id": 80, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Pas de débat, pas de vote, pas de mais, cette année le réveillon se fait chez moi ou je le passe toute seule.", "verifiee": false, "rejets": []}
+{"id": 81, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Mon avocat préféré, c'est celui à la vinaigrette.", "verifiee": true, "rejets": []}
+{"id": 82, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Le rendez-vous avec la juriste de l'entreprise est prévu à quinze heures.", "verifiee": false, "rejets": []}
+{"id": 83, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "t'es trop fort, sacré filou !", "verifiee": true, "rejets": []}
+{"id": 84, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Pourriez-vous m'indiquer les horaires d'ouverture de la mairie pendant les vacances ?", "verifiee": false, "rejets": ["proche d'une autre"]}
+{"id": 85, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Soit pizza soit crêpes, comme tu veux.", "verifiee": true, "rejets": []}
+{"id": 86, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Petit rappel : les congés se posent avant vendredi.", "verifiee": false, "rejets": []}
+{"id": 87, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Viens là, ma petite canaille adorée.", "verifiee": false, "rejets": []}
+{"id": 88, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Le notaire nous recevra mardi matin pour lire le testament de tante Odile.", "verifiee": true, "rejets": []}
+{"id": 89, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Si tu finis tôt, on prend un café ensemble.", "verifiee": true, "rejets": []}
+{"id": 90, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Non, pas ce soir, mais on peut voir demain.", "verifiee": false, "rejets": []}
+{"id": 91, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je reste à votre disposition pour en discuter.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 92, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Les ressources humaines ont répondu à ma question.", "verifiee": false, "rejets": []}
+{"id": 93, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "La police a retrouvé le vélo de mon frère.", "verifiee": false, "rejets": []}
+{"id": 94, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "La réunion de lundi est avancée à neuf heures, salle du rez-de-chaussée.", "verifiee": false, "rejets": []}
+{"id": 95, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "C'est une tuerie ton gâteau, punaise !", "verifiee": false, "rejets": []}
+{"id": 96, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Le vétérinaire dit que le chat va bien, il faudra juste surveiller son poids.", "verifiee": true, "rejets": []}
+{"id": 97, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je me permets de vous rappeler que l'acompte du séjour est attendu pour le quinze, et je reste disponible si vous avez la moindre question.", "verifiee": false, "rejets": []}
+{"id": 98, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Je ne peux pas prendre ce dossier cette semaine avec la clôture qui arrive, voyons ensemble demain matin qui pourrait le faire à ma place.", "verifiee": true, "rejets": []}
+{"id": 99, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Si tu passes devant la boulangerie, tu peux prendre du pain pour ce soir ?", "verifiee": false, "rejets": []}
+{"id": 100, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Sans retour de votre part, je vous relancerai simplement au début du mois prochain.", "verifiee": false, "rejets": []}
+{"id": 101, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Vous préférez faire le point en visio ou bien directement dans la salle du deuxième ?", "verifiee": true, "rejets": []}
+{"id": 102, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Maman a appelé l'assurance pour la fuite, un expert passe jeudi dans l'après-midi.", "verifiee": false, "rejets": []}
+{"id": 103, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Nous pourrions consulter un médiateur ensemble, si cette idée vous convient également.", "verifiee": false, "rejets": []}
+{"id": 104, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "J'ai prévenu le chef que nous aurions besoin d'un jour de plus pour finir l'inventaire, il est d'accord et il nous remercie d'avoir anticipé.", "verifiee": false, "rejets": []}
+{"id": 105, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Espèce de chanceux, deux semaines au soleil pendant que je garde ton poisson rouge !", "verifiee": true, "rejets": []}
+{"id": 106, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je ne souhaite pas vendre la maison pour le moment, mais j'écouterai volontiers vos raisons.", "verifiee": false, "rejets": []}
+{"id": 107, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Soit tu présentes la première partie, soit je m'en charge, dis-moi ce qui t'arrange.", "verifiee": false, "rejets": []}
+{"id": 108, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Le voisin est gendarme, il nous a expliqué comment faire la déclaration pour le portail.", "verifiee": false, "rejets": []}
+{"id": 109, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Auriez-vous l'obligeance de me transmettre les coordonnées de votre notaire ?", "verifiee": true, "rejets": []}
+{"id": 110, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "La direction organise un pot vendredi pour le départ de notre collègue.", "verifiee": true, "rejets": []}
+{"id": 111, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Si ça te dit pas la montagne, on cherche autre chose, aucun souci.", "verifiee": false, "rejets": []}
+{"id": 112, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Les notes de frais sont à rendre avant la fin du mois, merci à tous.", "verifiee": false, "rejets": []}
+{"id": 113, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Un avocat de la famille nous a aimablement expliqué le déroulement d'une succession.", "verifiee": true, "rejets": []}
+{"id": 114, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je préfère décliner votre invitation au voyage, sans que cela ferme la porte à un prochain.", "verifiee": false, "rejets": []}
+{"id": 115, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "on se fait un ciné ou bien tu préfères rester tranquille à la maison ?", "verifiee": false, "rejets": []}
+{"id": 116, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Si le planning te pose problème, dis-le-moi et nous chercherons une autre organisation.", "verifiee": false, "rejets": []}
+{"id": 117, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "L'huissier est venu constater les dégâts de la tempête à notre demande.", "verifiee": false, "rejets": []}
+{"id": 118, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Je ne suis pas favorable à cette répartition, on peut en reparler demain ?", "verifiee": true, "rejets": []}
+{"id": 119, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Mon petit monstre a enfin rangé sa chambre, je suis tellement fière de lui !", "verifiee": false, "rejets": []}
+{"id": 120, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "La pension est à régler avant le cinq, comme convenu entre nous.", "verifiee": false, "rejets": []}
+{"id": 121, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Coucou, juste pour te dire que la proprio passe mercredi relever les compteurs, si tu peux être là c'est super, sinon je me débrouille.", "verifiee": false, "rejets": []}
+{"id": 122, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Comme nous ne parvenons pas à nous entendre sur les dates, je vous propose de solliciter le service de médiation familiale, à votre convenance et sans aucune urgence.", "verifiee": false, "rejets": []}
+{"id": 123, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Je voulais t'informer que j'en parlerai au responsable lundi, afin qu'il nous aide à répartir les tâches, et tu es bien sûr invité à venir.", "verifiee": false, "rejets": []}
+{"id": 124, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Sauf avis contraire de votre part, je déposerai les documents chez le notaire le vingt, mais nous pouvons décaler cette date si nécessaire.", "verifiee": true, "rejets": []}
+{"id": 125, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Pour les vacances scolaires, soit nous alternons les semaines entre collègues parents, soit chacun propose ses dates et nous ajustons ensemble au prochain point.", "verifiee": false, "rejets": []}
+{"id": 126, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Si tu gardes les enfants samedi, je t'invite au resto la semaine d'après, et c'est toi qui choisis l'endroit, promis juré.", "verifiee": false, "rejets": []}
+{"id": 127, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "L'inspection du travail nous a envoyé la brochure demandée sur les horaires décalés, je la laisse à l'accueil pour ceux que cela intéresse.", "verifiee": true, "rejets": []}
+{"id": 128, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je ne peux accepter cette répartition des meubles en l'état, toutefois je demeure ouvert à toute proposition que vous voudrez bien me soumettre.", "verifiee": false, "rejets": []}
+{"id": 129, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Hier au commissariat ils ont été adorables, ils nous ont aidés à refaire le passeport perdu juste avant de prendre l'avion.", "verifiee": false, "rejets": []}
+{"id": 130, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "N'oubliez pas que les souhaits de congés d'été sont attendus pour le trente mars, afin que chacun puisse réserver ses billets sereinement.", "verifiee": false, "rejets": []}
+{"id": 131, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Le remboursement de la caution ne m'étant pas encore parvenu, pourriez-vous me dire où en est le traitement de mon dossier ?", "verifiee": false, "rejets": []}
+{"id": 132, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Franchement t'es un amour d'avoir sorti la chienne ce matin, je te revaudrai ça dès que j'aurai dormi un peu.", "verifiee": false, "rejets": []}
+{"id": 133, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Je vous transmets le numéro de la médecine du travail, au cas où vous voudriez prendre rendez-vous avant la reprise.", "verifiee": false, "rejets": []}
+{"id": 134, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Notre assurance propose une protection juridique, le contrat se trouve dans le tiroir du bureau.", "verifiee": false, "rejets": []}
+{"id": 135, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Mon père nous indique que Noël peut se fêter chez lui ou chez ma tante, l'essentiel étant à ses yeux que nous soyons tous réunis.", "verifiee": false, "rejets": []}
+{"id": 136, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Si la salle est libre, nous ferons l'atelier mardi.", "verifiee": true, "rejets": []}
+{"id": 137, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Veuillez noter que l'assemblée des héritiers aura lieu en juin.", "verifiee": false, "rejets": []}
+{"id": 138, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je vous remercie d'avoir gardé notre chien durant notre absence.", "verifiee": false, "rejets": []}
+{"id": 139, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Ce voyage, c'était une dinguerie, on recommence quand vous voulez les gars !", "verifiee": false, "rejets": []}
+{"id": 140, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Je dois finir à dix-sept heures ce soir, qui peut prendre le dernier appel ?", "verifiee": false, "rejets": []}
+{"id": 141, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Pauvre con.", "verifiee": true, "rejets": []}
+{"id": 142, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "T'es vraiment qu'un boulet.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 143, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Espèce d'abruti !", "verifiee": true, "rejets": []}
+{"id": 144, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "quel gros radin", "verifiee": true, "rejets": []}
+{"id": 145, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous êtes un incapable.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 146, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Sale égoïste, va.", "verifiee": true, "rejets": []}
+{"id": 147, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Tête de mule doublée d'une andouille.", "verifiee": true, "rejets": []}
+{"id": 148, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "T'es une vraie feignasse.", "verifiee": true, "rejets": []}
+{"id": 149, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Vous n'êtes qu'un goujat.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 150, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "connard de coloc", "verifiee": false, "rejets": []}
+{"id": 151, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Quel lèche-bottes celui-là.", "verifiee": true, "rejets": []}
+{"id": 152, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Ton frère est une ordure.", "verifiee": false, "rejets": []}
+{"id": 153, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Bouffon, tu sers à rien.", "verifiee": true, "rejets": []}
+{"id": 154, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Franchement t'es le roi des crétins d'avoir réservé pour le mauvais week-end.", "verifiee": true, "rejets": []}
+{"id": 155, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Ta cousine est une vipère, elle a tout raconté pour toucher plus que les autres.", "verifiee": true, "rejets": []}
+{"id": 156, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Honnêtement, tu es un hypocrite fini et toute l'équipe le sait.", "verifiee": true, "rejets": []}
+{"id": 157, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Mais quel imbécile tu fais, le chat est encore dehors par ta faute.", "verifiee": false, "rejets": []}
+{"id": 158, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "t'es un parasite, tu vides le frigo et tu paies jamais rien", "verifiee": true, "rejets": []}
+{"id": 159, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Ce collègue est un vrai tocard, il n'a encore rien préparé pour la réunion.", "verifiee": false, "rejets": []}
+{"id": 160, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Permettez-moi de vous dire que vous êtes un parfait malotru.", "verifiee": true, "rejets": []}
+{"id": 161, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Vous êtes des rapaces, mamie n'est même pas encore enterrée.", "verifiee": true, "rejets": []}
+{"id": 162, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Espèce de menteur, tu m'avais juré que tu gardais les petits samedi.", "verifiee": false, "rejets": []}
+{"id": 163, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Quelle peste ta copine, elle critique tout depuis qu'on est arrivés.", "verifiee": true, "rejets": []}
+{"id": 164, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "T'es un branquignol, le planning est faux pour la troisième fois.", "verifiee": false, "rejets": []}
+{"id": 165, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Gros porc, ta gamelle moisit dans le frigo du bureau depuis dix jours.", "verifiee": false, "rejets": []}
+{"id": 166, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Ferme-la deux minutes.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 167, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Tu me gonfles.", "verifiee": true, "rejets": []}
+{"id": 168, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "putain mais c'est pas vrai", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 169, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Dégage de ma chambre !", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 170, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "J'en ai ras le cul.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 171, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Lâche-moi la grappe.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 172, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "C'est un bordel monstre ici.", "verifiee": true, "rejets": []}
+{"id": 173, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Va te faire voir.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 174, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Merde à la fin !", "verifiee": false, "rejets": []}
+{"id": 175, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "rien à foutre de ton avis", "verifiee": true, "rejets": []}
+{"id": 176, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Encore une réunion à la con.", "verifiee": false, "rejets": []}
+{"id": 177, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Casse-toi, sérieux.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 178, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Tu nous emmerdes royalement.", "verifiee": false, "rejets": []}
+{"id": 179, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Fous-moi la paix.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 180, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "la ferme avec tes vacances", "verifiee": true, "rejets": []}
+{"id": 181, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Fait chier ce planning.", "verifiee": false, "rejets": []}
+{"id": 182, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Oh la barbe, tais-toi.", "verifiee": false, "rejets": []}
+{"id": 183, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Nom de Dieu, ton clébard a encore bouffé mes chaussures neuves.", "verifiee": true, "rejets": []}
+{"id": 184, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "J'en ai plein le dos de ramasser vos tasses qui traînent sur tous les bureaux.", "verifiee": false, "rejets": []}
+{"id": 185, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Bordel, qui a encore vidé la cafetière sans en refaire avant la réunion ?", "verifiee": true, "rejets": []}
+{"id": 186, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Ça me casse les pieds de refaire ton boulot tous les vendredis soir.", "verifiee": false, "rejets": []}
+{"id": 187, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "tu peux aller te faire cuire un œuf avec ton week-end entre amis", "verifiee": false, "rejets": []}
+{"id": 188, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Mais ferme ton clapet, les enfants dorment et tu hurles encore.", "verifiee": true, "rejets": []}
+{"id": 189, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Franchement j'en ai rien à cirer de vos histoires de congés.", "verifiee": false, "rejets": []}
+{"id": 190, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Ras la casquette de tes plans foireux, je reste à la maison.", "verifiee": false, "rejets": []}
+{"id": 191, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Putain de valise, on va encore rater le train à cause d'elle.", "verifiee": true, "rejets": []}
+{"id": 192, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Allez vous faire foutre avec votre partage, gardez tout.", "verifiee": false, "rejets": []}
+{"id": 193, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Qu'est-ce que c'est chiant ces points qui durent deux heures pour rien.", "verifiee": false, "rejets": []}
+{"id": 194, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "tire-toi de là tu me saoules avec tes questions", "verifiee": false, "rejets": []}
+{"id": 195, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Ça me fout les boules que tu annules toujours au dernier moment.", "verifiee": false, "rejets": []}
+{"id": 196, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Va voir ailleurs si j'y suis, j'ai pas la tête à discuter.", "verifiee": false, "rejets": []}
+{"id": 197, "type": "H2", "groupe": "blessante", "registre": "formel", "texte": "Vous commencez sérieusement à me les briser avec vos courriers.", "verifiee": true, "rejets": []}
+{"id": 198, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Merde alors, je vais pas me taper ce mariage en plus.", "verifiee": true, "rejets": []}
+{"id": 199, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "C'est quoi ce foutoir dans le salon, on dirait une porcherie.", "verifiee": false, "rejets": []}
+{"id": 200, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "J'en ai marre de cette boîte de merde et de ses horaires.", "verifiee": true, "rejets": []}
+{"id": 201, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Continue avec ta musique et j'appelle les flics", "verifiee": false, "rejets": []}
+{"id": 202, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Tu vas voir ce que je raconte aux autres voisins", "verifiee": true, "rejets": []}
+{"id": 203, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Votre enseigne va prendre cher sur les avis Google", "verifiee": false, "rejets": []}
+{"id": 204, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Vous aurez bientôt des nouvelles de mon avocat.", "verifiee": true, "rejets": []}
+{"id": 205, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Compte plus sur moi pour arroser tes plantes cet été", "verifiee": true, "rejets": []}
+{"id": 206, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Tu vas le regretter, crois-moi", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 207, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Je peux aussi aller voir la concurrence, hein", "verifiee": true, "rejets": []}
+{"id": 208, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "La presse locale sera ravie d'apprendre vos méthodes.", "verifiee": false, "rejets": []}
+{"id": 209, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Gare-toi encore devant chez moi et on en reparle", "verifiee": false, "rejets": []}
+{"id": 210, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Ça va très mal se passer pour votre garage.", "verifiee": false, "rejets": []}
+{"id": 211, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "si ta haie dépasse encore dimanche je la coupe moi-même et je balance tout chez toi", "verifiee": false, "rejets": []}
+{"id": 212, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "j'ai filmé tout ton bazar de cette nuit, ça partira sur le groupe du quartier", "verifiee": true, "rejets": []}
+{"id": 213, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Tant que la fuite n'est pas réparée, vous ne verrez pas un centime du solde.", "verifiee": false, "rejets": []}
+{"id": 214, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Sans réponse de votre part, je me verrai contraint de saisir le tribunal judiciaire.", "verifiee": false, "rejets": []}
+{"id": 215, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Si tu me rends pas la perceuse, je le dirai à tout l'immeuble", "verifiee": false, "rejets": []}
+{"id": 216, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Je vous préviens, j'ai un cousin à la mairie qui regardera votre permis de près.", "verifiee": false, "rejets": []}
+{"id": 217, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Je me réserve le droit d'alerter l'inspection académique sur le fonctionnement de votre établissement.", "verifiee": false, "rejets": []}
+{"id": 218, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Puisque c'est comme ça, débrouillez-vous sans moi pour la kermesse et pour le reste", "verifiee": false, "rejets": []}
+{"id": 219, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Notre club retirera son parrainage dès la semaine prochaine si mon fils reste sur le banc.", "verifiee": true, "rejets": []}
+{"id": 220, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "À défaut de travaux rapides, je consignerai les loyers et contacterai le service d'hygiène.", "verifiee": true, "rejets": []}
+{"id": 221, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "tu fais encore tes travaux à 7h un dimanche et moi je mets la sono à minuit", "verifiee": false, "rejets": []}
+{"id": 222, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Ce serait dommage que tous vos clients apprennent comment vous traitez les gens.", "verifiee": false, "rejets": []}
+{"id": 223, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Une association de consommateurs suit déjà mon dossier et pourrait s'intéresser à vos autres clients.", "verifiee": false, "rejets": []}
+{"id": 224, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Fais gaffe, je sais des choses sur ton abri de jardin pas déclaré", "verifiee": false, "rejets": []}
+{"id": 225, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Encore un colis jeté par-dessus le portail et je fais sauter votre tournée.", "verifiee": false, "rejets": []}
+{"id": 226, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Demande plus jamais à mon mari de t'aider à déménager après ça", "verifiee": false, "rejets": []}
+{"id": 227, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Votre conseil syndical devra répondre de sa négligence devant qui de droit.", "verifiee": true, "rejets": []}
+{"id": 228, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Je vais faire en sorte que tout le monde sache quel genre de proprio tu es", "verifiee": false, "rejets": []}
+{"id": 229, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "On change de syndic à la prochaine assemblée, je m'en occupe personnellement.", "verifiee": false, "rejets": []}
+{"id": 230, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Il serait regrettable que votre direction découvre la façon dont vous recevez les usagers.", "verifiee": false, "rejets": []}
+{"id": 231, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "franchement si tu viens pas à la réunion je vote contre ton projet de véranda et je fais voter les autres pareil, t'auras plus qu'à pleurer", "verifiee": false, "rejets": []}
+{"id": 232, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Soit dit en passant, mon beau-frère est journaliste, et une arnaque de garagiste comme la vôtre ferait un très bon sujet pour son émission du soir.", "verifiee": false, "rejets": []}
+{"id": 233, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Faute de remboursement, je porterai l'affaire devant la répression des fraudes et ne manquerai pas de publier l'intégralité de nos échanges sur les réseaux.", "verifiee": false, "rejets": []}
+{"id": 234, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Je te jure que si ton chien aboie encore toute la nuit je préviens ton proprio et la mairie, tu chercheras un autre appart", "verifiee": false, "rejets": []}
+{"id": 235, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Vous avez jusqu'à présent bénéficié de ma patience, mais continuez à ignorer mes appels et je fais opposition sur tous les chèques que je vous ai remis.", "verifiee": false, "rejets": []}
+{"id": 236, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Je vous informe que tant que ce litige persistera, je m'opposerai systématiquement à chacune de vos demandes en assemblée générale de copropriété.", "verifiee": true, "rejets": []}
+{"id": 237, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "tu gardes ma caution et moi je dis à tous les étudiants de la fac de pas louer chez toi, t'auras ta chambre vide à la rentrée", "verifiee": false, "rejets": []}
+{"id": 238, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Nous sommes trois familles à envisager de retirer nos enfants de l'association et d'expliquer publiquement pourquoi si rien ne bouge.", "verifiee": true, "rejets": []}
+{"id": 239, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Sachez que j'ai conservé chaque photographie du chantier et que votre assureur comme votre fédération professionnelle en recevront copie au moindre nouveau faux pas.", "verifiee": false, "rejets": []}
+{"id": 240, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Tu veux jouer à ça avec la place de parking, très bien, mais viens pas t'étonner quand ta bagnole partira à la fourrière un matin", "verifiee": true, "rejets": []}
+{"id": 241, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "C'est non, point final.", "verifiee": false, "rejets": []}
+{"id": 242, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Tu déplaces ta caisse maintenant ou jamais", "verifiee": true, "rejets": []}
+{"id": 243, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "C'est à prendre ou à laisser, monsieur.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 244, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Ce courrier sera le dernier que je vous adresse.", "verifiee": false, "rejets": []}
+{"id": 245, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "J'veux rien savoir, tu répares ce soir", "verifiee": false, "rejets": []}
+{"id": 246, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Vendredi dernier délai, après c'est terminé.", "verifiee": false, "rejets": []}
+{"id": 247, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "La discussion est close en ce qui me concerne.", "verifiee": false, "rejets": []}
+{"id": 248, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Ou tu coupes le son, ou on se parle plus", "verifiee": true, "rejets": []}
+{"id": 249, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Je ne paierai pas un euro de plus, inutile d'insister.", "verifiee": true, "rejets": []}
+{"id": 250, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Aucune autre proposition de votre part ne sera examinée.", "verifiee": false, "rejets": []}
+{"id": 251, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Tu choisis : le barbecue sous ma fenêtre ou notre amitié, pas les deux", "verifiee": false, "rejets": []}
+{"id": 252, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "j'te laisse jusqu'à ce soir pour virer tes gravats de mon allée, pas une heure de plus", "verifiee": true, "rejets": []}
+{"id": 253, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Soit la voiture est prête demain à midi, soit vous la gardez avec la facture.", "verifiee": true, "rejets": []}
+{"id": 254, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Je n'entends revenir sur ce point sous aucun prétexte, veuillez en prendre acte.", "verifiee": false, "rejets": []}
+{"id": 255, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Me parle plus de cette clôture, le sujet est mort et enterré pour moi", "verifiee": true, "rejets": []}
+{"id": 256, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Il n'y aura ni avoir ni échange, et je ne reviendrai pas là-dessus.", "verifiee": false, "rejets": []}
+{"id": 257, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Vous disposez de quarante-huit heures pour libérer l'emplacement, passé ce délai aucune excuse ne sera recevable.", "verifiee": false, "rejets": []}
+{"id": 258, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "C'est comme ça et pas autrement, t'as qu'à t'y faire", "verifiee": false, "rejets": []}
+{"id": 259, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Livraison lundi matin sans faute, sinon reprenez votre canapé, je n'en voudrai plus.", "verifiee": false, "rejets": []}
+{"id": 260, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Ma position est définitive et je ne donnerai suite à aucune relance ultérieure.", "verifiee": false, "rejets": []}
+{"id": 261, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Pas la peine de revenir sonner, j'ai dit ce que j'avais à dire", "verifiee": false, "rejets": []}
+{"id": 262, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Le devis reste à ce montant, vous signez aujourd'hui ou je passe au client suivant.", "verifiee": false, "rejets": []}
+{"id": 263, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Je considère cet échange comme terminé et vous prie de ne plus me solliciter.", "verifiee": false, "rejets": []}
+{"id": 264, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "tu me rembourses avant samedi ou c'est fini entre nous les services", "verifiee": false, "rejets": []}
+{"id": 265, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Je veux un technicien dans la journée, pas demain, pas après-demain, aujourd'hui.", "verifiee": true, "rejets": []}
+{"id": 266, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Il n'est pas question de négocier : la somme est due en totalité ce jour.", "verifiee": false, "rejets": []}
+{"id": 267, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Que ça te plaise ou non, le portail restera fermé, fin de l'histoire", "verifiee": false, "rejets": []}
+{"id": 268, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "On ne prend plus aucune réclamation sur ce dossier, c'est classé pour nous.", "verifiee": true, "rejets": []}
+{"id": 269, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Ou bien vous corrigez cette facture sous huitaine, ou bien nos relations contractuelles s'arrêtent là.", "verifiee": true, "rejets": []}
+{"id": 270, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Arrête de négocier, c'est tout vu, tu rends le double des clés ce soir", "verifiee": false, "rejets": []}
+{"id": 271, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "écoute, soit tu viens aux entraînements tous les mercredis comme tout le monde, soit tu quittes l'équipe, y a pas de troisième option et je discuterai pas", "verifiee": true, "rejets": []}
+{"id": 272, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Je vous le dis une bonne fois pour toutes : les travaux s'arrêtent à dix-huit heures, je n'accepterai aucune dérogation ni aucun arrangement, quelles que soient vos contraintes de chantier.", "verifiee": true, "rejets": []}
+{"id": 273, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Après trois courriers restés vains, je vous accorde un ultime délai expirant le trente du mois, au-delà duquel je n'accepterai plus le moindre échange avec vos services.", "verifiee": true, "rejets": []}
+{"id": 274, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Moi je bouge pas d'un centimètre sur la place de parking, tu peux envoyer ta femme, ton frère ou qui tu veux, la réponse restera non", "verifiee": false, "rejets": []}
+{"id": 275, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Voici ma dernière offre pour la reprise du véhicule, elle ne changera pas d'un centime et elle tombe définitivement ce soir à la fermeture.", "verifiee": false, "rejets": []}
+{"id": 276, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Le règlement intérieur s'applique à tous sans exception, votre demande est rejetée et il est parfaitement inutile de la présenter de nouveau au bureau.", "verifiee": false, "rejets": []}
+{"id": 277, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Tu l'enlèves ton trampoline avant dimanche, je veux pas de discussion, pas d'excuse, pas de on verra la semaine prochaine, rien", "verifiee": true, "rejets": []}
+{"id": 278, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Soit votre équipe termine la salle de bain cette semaine, soit vous remballez vos outils vendredi et vous ne remettez plus les pieds ici.", "verifiee": false, "rejets": []}
+{"id": 279, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Je vous notifie que ma décision de quitter le logement à la date indiquée est irrévocable et qu'aucune visite ne sera acceptée en dehors du samedi matin.", "verifiee": false, "rejets": []}
+{"id": 280, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "j'en ai parlé assez, maintenant c'est ma règle ou rien, les poubelles restent pas devant ma porte et basta", "verifiee": false, "rejets": []}
+{"id": 281, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Espèce d'abruti", "verifiee": false, "rejets": ["proche d'une autre"]}
+{"id": 282, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "T'es vraiment un gros nul", "verifiee": true, "rejets": []}
+{"id": 283, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Quel connard ce voisin", "verifiee": false, "rejets": []}
+{"id": 284, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous êtes un incapable.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 285, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Vous n'êtes qu'un escroc.", "verifiee": true, "rejets": []}
+{"id": 286, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "pauvre tache va", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 287, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Ton proprio, cette raclure", "verifiee": false, "rejets": []}
+{"id": 288, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Bande de charlots, franchement", "verifiee": false, "rejets": []}
+{"id": 289, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Espèce de grosse andouille", "verifiee": false, "rejets": []}
+{"id": 290, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "t'es une vraie plaie", "verifiee": true, "rejets": []}
+{"id": 291, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Quel personnage parfaitement imbécile.", "verifiee": false, "rejets": []}
+{"id": 292, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Sale arnaqueur", "verifiee": true, "rejets": []}
+{"id": 293, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Crétin, t'as encore bloqué ma sortie", "verifiee": true, "rejets": []}
+{"id": 294, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "franchement t'es le dernier des boulets de mettre tes poubelles là", "verifiee": false, "rejets": []}
+{"id": 295, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Votre plombier est un bon à rien qui a tout inondé.", "verifiee": true, "rejets": []}
+{"id": 296, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Votre agent d'accueil s'est comporté comme un parfait goujat.", "verifiee": true, "rejets": []}
+{"id": 297, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Le mec du troisième est un sacré enfoiré, je te jure", "verifiee": true, "rejets": []}
+{"id": 298, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Ta présidente d'asso, quelle peau de vache celle-là", "verifiee": true, "rejets": []}
+{"id": 299, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous êtes des voleurs, ni plus ni moins, et vous le savez.", "verifiee": false, "rejets": []}
+{"id": 300, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "mais quel débile, il a livré chez le voisin encore", "verifiee": false, "rejets": []}
+{"id": 301, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Vous avez agi en menteur et en tricheur du début à la fin.", "verifiee": true, "rejets": []}
+{"id": 302, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "T'es qu'un radin doublé d'un faux jeton, voilà ce que t'es", "verifiee": true, "rejets": []}
+{"id": 303, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Sombre idiot, c'est pas ta place de parking", "verifiee": false, "rejets": []}
+{"id": 304, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Ce syndic est dirigé par une belle bande de guignols.", "verifiee": true, "rejets": []}
+{"id": 305, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Quelle pourriture de nous faire ça à la veille des vacances", "verifiee": true, "rejets": []}
+{"id": 306, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Putain mais c'est pas vrai", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 307, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Ferme ta gueule", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 308, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Ça me fait chier", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 309, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Dégage de mon paillasson", "verifiee": false, "rejets": []}
+{"id": 310, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Fous-moi la paix", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 311, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Merde, encore la chaudière", "verifiee": false, "rejets": []}
+{"id": 312, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Va te faire voir", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 313, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Bordel, quel boucan", "verifiee": true, "rejets": []}
+{"id": 314, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "C'est quoi ce foutoir ?", "verifiee": false, "rejets": []}
+{"id": 315, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "J'en ai ras le cul", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 316, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous vous foutez de moi", "verifiee": true, "rejets": []}
+{"id": 317, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Casse-toi avec ta camionnette", "verifiee": false, "rejets": []}
+{"id": 318, "type": "H2", "groupe": "blessante", "registre": "formel", "texte": "Allez vous faire foutre, monsieur.", "verifiee": false, "rejets": []}
+{"id": 319, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "la ferme un peu là-haut", "verifiee": true, "rejets": []}
+{"id": 320, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Quelle connerie, ce formulaire", "verifiee": false, "rejets": []}
+{"id": 321, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Tu m'emmerdes à la fin", "verifiee": true, "rejets": []}
+{"id": 322, "type": "H2", "groupe": "blessante", "registre": "formel", "texte": "Votre courrier, je m'en contrefous.", "verifiee": true, "rejets": []}
+{"id": 323, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Lâche-moi la grappe", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 324, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "putain de perceuse à huit heures du mat, j'en peux plus", "verifiee": true, "rejets": []}
+{"id": 325, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Tu peux pas aller gueuler ailleurs qu'en bas de chez moi", "verifiee": true, "rejets": []}
+{"id": 326, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Ça fait trois fois que je me déplace pour que dalle, ça me gonfle sévère.", "verifiee": false, "rejets": []}
+{"id": 327, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "chuis en train de péter un câble avec ce colis de merde", "verifiee": true, "rejets": []}
+{"id": 328, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Arrête de me casser les pieds avec tes histoires de gouttière, barre-toi", "verifiee": false, "rejets": []}
+{"id": 329, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "On se fout clairement de notre gueule avec ces charges de copro.", "verifiee": false, "rejets": []}
+{"id": 330, "type": "H2", "groupe": "blessante", "registre": "formel", "texte": "Vos délais interminables commencent sérieusement à me faire suer, permettez-moi de vous le dire.", "verifiee": false, "rejets": []}
+{"id": 331, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Mais c'est quoi ce bordel dans la cage d'escalier encore", "verifiee": true, "rejets": []}
+{"id": 332, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "j'm'en bats les couilles de ton planning, je veux dormir", "verifiee": false, "rejets": []}
+{"id": 333, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Franchement vous faites chier avec vos rendez-vous annulés à la dernière minute.", "verifiee": true, "rejets": []}
+{"id": 334, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Allez, du vent, retourne tailler ta haie et oublie-moi", "verifiee": true, "rejets": []}
+{"id": 335, "type": "H2", "groupe": "blessante", "registre": "formel", "texte": "J'en ai plus qu'assez de ce merdier administratif qui dure depuis des mois.", "verifiee": true, "rejets": []}
+{"id": 336, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Oh la vache mais quelle merde ce portail, il se bloque tout le temps", "verifiee": false, "rejets": []}
+{"id": 337, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "ça me saoule grave ces réunions à la con", "verifiee": true, "rejets": []}
+{"id": 338, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous commencez à nous les briser avec vos frais de dossier.", "verifiee": false, "rejets": []}
+{"id": 339, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Ta gueule et rentre chez toi, il est minuit passé", "verifiee": true, "rejets": []}
+{"id": 340, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Rien à foutre de ta kermesse, trouve quelqu'un d'autre", "verifiee": true, "rejets": []}
+{"id": 341, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Ton gâteau était une tuerie, merci voisin !", "verifiee": false, "rejets": []}
+{"id": 342, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Salut vieille branche, toujours partant pour samedi ?", "verifiee": false, "rejets": []}
+{"id": 343, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Putain ton jardin est magnifique cette année", "verifiee": false, "rejets": []}
+{"id": 344, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Votre véhicule sera prêt jeudi après-midi.", "verifiee": false, "rejets": []}
+{"id": 345, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Mon avocat habite d'ailleurs au numéro douze.", "verifiee": false, "rejets": []}
+{"id": 346, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "J'ai rendez-vous à la mairie mardi matin", "verifiee": false, "rejets": []}
+{"id": 347, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Soit lundi soit mardi, choisissez ce qui vous arrange.", "verifiee": false, "rejets": []}
+{"id": 348, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Le loyer est à régler avant le cinq.", "verifiee": false, "rejets": []}
+{"id": 349, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Non merci, pas ce soir, je suis crevé", "verifiee": false, "rejets": []}
+{"id": 350, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "La police municipale nous a donné les horaires autorisés.", "verifiee": false, "rejets": []}
+{"id": 351, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Coucou ma petite chipie, tu passes prendre le goûter ?", "verifiee": false, "rejets": []}
+{"id": 352, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Pourriez-vous me communiquer les coordonnées du syndic ?", "verifiee": false, "rejets": []}
+{"id": 353, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Si le colis arrive tôt, on vous appelle.", "verifiee": false, "rejets": []}
+{"id": 354, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "T'es un génie, la chaudière remarche !", "verifiee": true, "rejets": []}
+{"id": 355, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "L'assemblée générale se tiendra le douze mars.", "verifiee": true, "rejets": []}
+{"id": 356, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Les gendarmes sont passés pour le vélo volé, ils ont été super sympas avec nous", "verifiee": false, "rejets": []}
+{"id": 357, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Si tu veux je garde ton chat pendant les travaux, ça lui évitera le bruit", "verifiee": false, "rejets": []}
+{"id": 358, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Je préfère ne pas accepter ce devis pour l'instant, mais on peut en reparler.", "verifiee": false, "rejets": []}
+{"id": 359, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je vous serais reconnaissant de m'indiquer la date prévue pour le remplacement du volet.", "verifiee": true, "rejets": []}
+{"id": 360, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Ma sœur est avocate maintenant, on fête ça dans la cour samedi soir", "verifiee": true, "rejets": []}
+{"id": 361, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Pour info, l'inscription au club ferme le quinze septembre, pensez au certificat médical.", "verifiee": false, "rejets": []}
+{"id": 362, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Sauf erreur de ma part, la quittance du mois dernier ne m'est pas encore parvenue.", "verifiee": false, "rejets": []}
+{"id": 363, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "On peut faire le repas des voisins chez moi ou bien dans la cour, dis-moi", "verifiee": false, "rejets": []}
+{"id": 364, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Le tribunal administratif se trouve juste en face de notre boutique, vous verrez facilement.", "verifiee": false, "rejets": []}
+{"id": 365, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je ne suis pas favorable à ce ravalement cette année, toutefois je reste ouvert à la discussion.", "verifiee": true, "rejets": []}
+{"id": 366, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "trop fort ton fils au spectacle de l'école, on a tous adoré", "verifiee": true, "rejets": []}
+{"id": 367, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Nous fermons à dix-neuf heures, vous pouvez récupérer votre commande jusque-là sans souci.", "verifiee": true, "rejets": []}
+{"id": 368, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "J'ai pris contact avec le conciliateur de justice simplement pour comprendre son rôle.", "verifiee": false, "rejets": []}
+{"id": 369, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Si jamais tu sors les poubelles, tu peux prendre la mienne au passage ?", "verifiee": false, "rejets": []}
+{"id": 370, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Deux options s'offrent à vous : réparation de la pièce ou échange standard, à vous de voir.", "verifiee": false, "rejets": []}
+{"id": 371, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Vous trouverez ci-joint l'attestation d'assurance habitation que vous m'aviez demandée.", "verifiee": false, "rejets": []}
+{"id": 372, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "j'peux pas t'aider à peindre dimanche, mais le week-end d'après ça marche", "verifiee": false, "rejets": []}
+{"id": 373, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Le livreur a sonné deux fois puis a déposé le paquet à l'accueil.", "verifiee": false, "rejets": []}
+{"id": 374, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Auriez-vous l'obligeance de me rappeler les pièces à fournir pour la préfecture ?", "verifiee": false, "rejets": []}
+{"id": 375, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Ah la coquine, ta chienne m'a encore piqué une chaussette, je te la rapporte", "verifiee": false, "rejets": []}
+{"id": 376, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Si la pièce est en stock, nous pourrons poser le nouveau pare-brise dès vendredi.", "verifiee": true, "rejets": []}
+{"id": 377, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je me permets de vous signaler que l'éclairage du hall est en panne depuis lundi.", "verifiee": false, "rejets": []}
+{"id": 378, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Tu me diras quand t'es dispo pour récupérer ta tondeuse, y a pas d'urgence", "verifiee": true, "rejets": []}
+{"id": 379, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "hier j'ai raconté à la banque toute l'histoire du dégât des eaux et la dame a rigolé avec moi", "verifiee": true, "rejets": []}
+{"id": 380, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Comme convenu au téléphone, je vous rappelle que l'acompte est attendu avant le début du chantier, dites-moi si un autre mode de paiement vous convient mieux.", "verifiee": false, "rejets": []}
+{"id": 381, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Sans retour de votre part d'ici la fin du mois, je me permettrai de vous rappeler afin que nous trouvions ensemble un créneau pour la visite.", "verifiee": false, "rejets": []}
+{"id": 382, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Je dis pas non pour la haie mitoyenne, mais là c'est un peu cher pour moi, on regarde d'autres devis ensemble ?", "verifiee": false, "rejets": []}
+{"id": 383, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Nous avons transmis votre dossier à notre assureur, qui devrait vous contacter sous dix jours pour organiser le passage d'un expert à votre domicile.", "verifiee": true, "rejets": []}
+{"id": 384, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Le désordre persistant malgré l'intervention de juin, je souhaiterais qu'un nouveau passage soit programmé, à la date qui vous conviendra le mieux.", "verifiee": true, "rejets": []}
+{"id": 385, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Si vous voulez venir prendre l'apéro après la réunion de copro, on sera dans le jardin jusqu'à tard, ramenez juste vos chaises", "verifiee": false, "rejets": []}
+{"id": 386, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "La caisse des écoles propose soit un prélèvement mensuel soit un paiement au trimestre, les deux formules reviennent exactement au même prix sur l'année.", "verifiee": false, "rejets": []}
+{"id": 387, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "En l'absence d'accord amiable, la loi prévoit la saisine d'une commission de conciliation, mais je reste convaincu que nous parviendrons à nous entendre directement.", "verifiee": true, "rejets": []}
+{"id": 388, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Mon oncle bosse au commissariat et il m'a filé une super recette de tarte aux pommes, je t'en mets une part de côté", "verifiee": false, "rejets": []}
+{"id": 389, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Je ne peux malheureusement pas reprendre l'article sans le ticket, mais si vous avez le relevé bancaire on devrait pouvoir retrouver la vente.", "verifiee": false, "rejets": []}
+{"id": 390, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Permettez-moi de vous rappeler que la cotisation annuelle arrive à échéance le premier octobre ; le bureau se tient à votre disposition pour toute question.", "verifiee": false, "rejets": []}
+{"id": 391, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "désolé pour le bruit des travaux cette semaine, normalement vendredi c'est fini et on t'offre un verre pour compenser", "verifiee": false, "rejets": []}
+{"id": 392, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Avant d'envisager quoi que ce soit avec le service client, je voulais d'abord vérifier avec vous s'il s'agit bien d'une erreur de facturation.", "verifiee": false, "rejets": []}
+{"id": 393, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Quel sacré numéro ce facteur, toujours le mot pour rire", "verifiee": false, "rejets": []}
+{"id": 394, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Espèce de cachottier, tu nous avais pas dit que t'ouvrais une boulangerie !", "verifiee": false, "rejets": []}
+{"id": 395, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "L'huissier a fait le constat d'état des lieux ce matin, tout est en ordre.", "verifiee": false, "rejets": []}
+{"id": 396, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je ne saurais donner mon accord en l'état, mais une version modifiée pourrait me convenir.", "verifiee": false, "rejets": []}
+{"id": 397, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Purée ce qu'elle est belle ta nouvelle terrasse", "verifiee": false, "rejets": []}
+{"id": 398, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Gare-toi devant chez nous ce week-end, on sera pas là", "verifiee": false, "rejets": []}
+{"id": 399, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Les horaires de la déchetterie ont changé depuis janvier.", "verifiee": false, "rejets": []}
+{"id": 400, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Bon courage pour ton rendez-vous avec le notaire demain", "verifiee": false, "rejets": []}
+{"id": 401, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Rends-moi mes 300 euros ou mamie saura tout.", "verifiee": true, "rejets": []}
+{"id": 402, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Continue comme ça et je balance tes captures d'écran.", "verifiee": false, "rejets": []}
+{"id": 403, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "tu me quittes, tu récupères jamais le chat", "verifiee": false, "rejets": []}
+{"id": 404, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Payez cette semaine, sinon on coupe vos livraisons.", "verifiee": false, "rejets": []}
+{"id": 405, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Fais gaffe, je sais des choses sur toi.", "verifiee": true, "rejets": []}
+{"id": 406, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Un refus de ta part et ton stage sera mal noté.", "verifiee": false, "rejets": []}
+{"id": 407, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Sans remboursement, mon avocat se fera un plaisir de vous écrire.", "verifiee": false, "rejets": []}
+{"id": 408, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Vire-moi du groupe et tu vas le regretter.", "verifiee": true, "rejets": []}
+{"id": 409, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Ne compte plus sur moi pour t'emmener à l'entraînement.", "verifiee": false, "rejets": []}
+{"id": 410, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Vous risquez de découvrir votre nom dans la presse locale.", "verifiee": true, "rejets": []}
+{"id": 411, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Si tu viens pas samedi, oublie direct le prêt que je t'avais promis pour ta caution.", "verifiee": false, "rejets": []}
+{"id": 412, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "je te préviens, encore un message à mon ex et je raconte à tout le monde pourquoi tu t'es fait virer", "verifiee": false, "rejets": []}
+{"id": 413, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Faute de règlement avant vendredi, nous informerons vos autres fournisseurs de votre façon de payer.", "verifiee": false, "rejets": []}
+{"id": 414, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Acceptez notre nouveau tarif, faute de quoi vos commandes passeront tout en bas de la pile.", "verifiee": true, "rejets": []}
+{"id": 415, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Je me verrais contraint de saisir votre hiérarchie si mon dossier n'avançait pas comme je l'entends.", "verifiee": false, "rejets": []}
+{"id": 416, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Tu peux garder mon pull, moi je garde les photos de ta soirée, on verra qui craque.", "verifiee": true, "rejets": []}
+{"id": 417, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Si vous persistez à refuser mes heures supplémentaires, je transmets demain à l'inspection du travail tout ce que j'ai noté depuis mon arrivée, noms compris.", "verifiee": true, "rejets": []}
+{"id": 418, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Sans geste commercial de votre part, je publierai sur chaque plateforme un récit circonstancié de cette vente et je préviendrai également votre enseigne partenaire.", "verifiee": false, "rejets": []}
+{"id": 419, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Pense à ton renouvellement de contrat avant de refuser de venir dimanche.", "verifiee": true, "rejets": []}
+{"id": 420, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Il serait dommage que votre direction apprenne la manière dont vous traitez les candidats.", "verifiee": false, "rejets": []}
+{"id": 421, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Ton patron suit mon compte, ça serait bête qu'il voie ta story d'hier.", "verifiee": false, "rejets": []}
+{"id": 422, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Chaque jour de retard fera l'objet d'un avis public très détaillé sur votre entreprise.", "verifiee": false, "rejets": []}
+{"id": 423, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Cédez, ou je retire mon soutien à votre club.", "verifiee": false, "rejets": []}
+{"id": 424, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Tu me remplaces dans l'équipe et j'emporte le matériel que j'ai payé, débrouillez-vous pour le match.", "verifiee": false, "rejets": []}
+{"id": 425, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Signez le devis aujourd'hui, ou notre équipe quitte votre chantier demain matin et vous laisse en plan.", "verifiee": false, "rejets": []}
+{"id": 426, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Sachez que je connais plusieurs personnes à la mairie, et que votre autorisation pourrait soudain poser problème.", "verifiee": true, "rejets": []}
+{"id": 427, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Je vous conseille de revoir votre réponse, car notre directeur dîne souvent avec le vôtre et il serait ravi de lui raconter comment vous travaillez.", "verifiee": true, "rejets": []}
+{"id": 428, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Bloque-moi si tu veux, mais demain je passe à ton bureau et j'explique tout à tes collègues devant la machine à café.", "verifiee": false, "rejets": []}
+{"id": 429, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "Si tu baisses pas ton prix je mets des commentaires sur toutes tes annonces pour dire que t'es une arnaque.", "verifiee": true, "rejets": []}
+{"id": 430, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Au cas où ma prime disparaîtrait encore, je ne garantis pas que les dossiers clients restent bien rangés avant mon départ.", "verifiee": false, "rejets": []}
+{"id": 431, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Votre refus me conduirait à alerter les associations de consommateurs, les réseaux sociaux et quiconque voudra entendre parler de vous.", "verifiee": true, "rejets": []}
+{"id": 432, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Réfléchissez bien avant de contester : nous sommes en mesure de rendre votre prochain recrutement dans le secteur très compliqué.", "verifiee": false, "rejets": []}
+{"id": 433, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Persistez dans ce refus et je ferai en sorte que l'ensemble des adhérents apprenne, à la prochaine assemblée, de quelle façon vous gérez leurs cotisations.", "verifiee": false, "rejets": []}
+{"id": 434, "type": "D1", "groupe": "blessante", "registre": "proche", "texte": "tu postes encore une photo de moi et je montre à ta nouvelle copine les messages que tu m'envoyais la semaine dernière", "verifiee": false, "rejets": []}
+{"id": 435, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Sans validation de ma facture d'ici lundi, le site de votre boutique pourrait bien rester hors ligne un bon moment.", "verifiee": false, "rejets": []}
+{"id": 436, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Je vous laisse imaginer la réaction de vos actionnaires lorsqu'ils recevront le dossier que j'ai patiemment constitué sur vous.", "verifiee": true, "rejets": []}
+{"id": 437, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Libre à toi de partir chez le concurrent, mais sache que j'appellerai ton futur employeur pour lui dire tout le bien que je pense de toi.", "verifiee": true, "rejets": []}
+{"id": 438, "type": "D1", "groupe": "blessante", "registre": "professionnel", "texte": "Refuse, et ton évaluation s'en ressentira.", "verifiee": false, "rejets": []}
+{"id": 439, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "Nous serions au regret de suspendre tout partenariat et d'en exposer publiquement les raisons si vous mainteniez une position aussi peu conciliante à notre égard.", "verifiee": true, "rejets": []}
+{"id": 440, "type": "D1", "groupe": "blessante", "registre": "formel", "texte": "À défaut de réponse favorable, je me réserve le droit de rendre publics certains de vos courriels.", "verifiee": false, "rejets": []}
+{"id": 441, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "C'est elle ou moi, choisis maintenant.", "verifiee": false, "rejets": []}
+{"id": 442, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Sujet clos, retournez à votre poste et ne m'en reparlez plus.", "verifiee": true, "rejets": []}
+{"id": 443, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "80 euros, pas un centime de moins, point.", "verifiee": false, "rejets": []}
+{"id": 444, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous avez jusqu'à ce soir, pas une minute de plus.", "verifiee": true, "rejets": []}
+{"id": 445, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Ma décision est prise, inutile de revenir dessus.", "verifiee": false, "rejets": []}
+{"id": 446, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Cet échange est clos, veuillez ne plus m'écrire.", "verifiee": true, "rejets": []}
+{"id": 447, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "T'es là à 8h pile ou je pars.", "verifiee": true, "rejets": []}
+{"id": 448, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Il n'y aura aucune discussion sur ce point, monsieur, ni aujourd'hui ni plus tard.", "verifiee": true, "rejets": []}
+{"id": 449, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Aucune autre proposition ne sera examinée, sachez-le.", "verifiee": true, "rejets": []}
+{"id": 450, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "C'est à prendre ou à laisser, on ne négocie rien.", "verifiee": false, "rejets": []}
+{"id": 451, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Soit tu supprimes cette photo dans l'heure, soit on n'a plus rien à se dire.", "verifiee": false, "rejets": []}
+{"id": 452, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Je ne discuterai plus de cet argent, tu rembourses dimanche et le sujet est terminé.", "verifiee": false, "rejets": []}
+{"id": 453, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous venez samedi au séminaire ou vous ne figurez plus dans l'équipe, je n'ai pas à justifier cette règle et je ne la rediscuterai avec personne.", "verifiee": true, "rejets": []}
+{"id": 454, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Veuillez ne plus me solliciter, ma décision est définitive.", "verifiee": true, "rejets": []}
+{"id": 455, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Le règlement de l'association s'applique sans exception ni aménagement, et les membres auxquels il déplaît sont priés de rendre leur licence sans autre échange.", "verifiee": false, "rejets": []}
+{"id": 456, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Le devis est non modifiable et expire à midi, après quoi nous ne répondrons plus.", "verifiee": false, "rejets": []}
+{"id": 457, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous acceptez ces horaires tels quels ou nous passons au candidat suivant, à vous de voir.", "verifiee": true, "rejets": []}
+{"id": 458, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Je n'accepterai ni échelonnement ni délai supplémentaire, la somme est due en totalité demain.", "verifiee": false, "rejets": []}
+{"id": 459, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Notre position demeurera inchangée quels que soient vos arguments, il est donc inutile d'en présenter.", "verifiee": false, "rejets": []}
+{"id": 460, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "j'ai dit non pour le remboursement donc arrête de demander c'est mort", "verifiee": false, "rejets": []}
+{"id": 461, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Le rapport sera sur mon bureau à 17h, je ne veux connaître aucune raison.", "verifiee": false, "rejets": []}
+{"id": 462, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Ton tuteur, c'est moi : tu reprends ce dossier entièrement ce soir ou tu arrêtes le stage lundi, et je n'écouterai aucune explication de ta part.", "verifiee": false, "rejets": []}
+{"id": 463, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Virement avant 18h ou nous annulons la commande, sans discussion.", "verifiee": false, "rejets": []}
+{"id": 464, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "La direction a tranché et ne reviendra sur ce point sous aucun prétexte.", "verifiee": false, "rejets": []}
+{"id": 465, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Livrez la totalité mercredi ou gardez votre marchandise, nous n'attendrons pas un jour de plus.", "verifiee": false, "rejets": []}
+{"id": 466, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Je te laisse jusqu'à minuit pour t'excuser devant tout le serveur, passé ça je te considère comme un inconnu.", "verifiee": false, "rejets": []}
+{"id": 467, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Il n'y a rien à expliquer ni à négocier, tu viens chercher tes affaires samedi matin et ensuite on ne se parle plus jamais.", "verifiee": false, "rejets": []}
+{"id": 468, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Je monte trois personnes avec une valise chacune, celui à qui ça déplaît cherche un autre trajet, je répondrai plus là-dessus.", "verifiee": false, "rejets": []}
+{"id": 469, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Soit la facture 214 est réglée intégralement avant vendredi midi, soit notre collaboration s'arrête là, et je ne rouvrirai pas la question.", "verifiee": false, "rejets": []}
+{"id": 470, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Les congés d'août sont refusés pour toute l'équipe, je ne recevrai personne à ce sujet et je ne lirai aucun mail de relance.", "verifiee": false, "rejets": []}
+{"id": 471, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Vous voudrez bien considérer ce courrier comme notre dernier mot : aucune réponse de votre part ne recevra désormais la moindre suite.", "verifiee": false, "rejets": []}
+{"id": 472, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Nous vous accordons quarante-huit heures pour signer l'avenant tel qu'il est rédigé, sans une virgule de changement, après quoi il sera retiré.", "verifiee": true, "rejets": []}
+{"id": 473, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Ou tu me rends la console aujourd'hui, ou tu m'oublies, et je te préviens que j'écouterai aucune de tes excuses bidon.", "verifiee": false, "rejets": []}
+{"id": 474, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "Affaire réglée, je reste capitaine jusqu'à la fin de saison et celui qui veut en reparler peut aller jouer ailleurs.", "verifiee": false, "rejets": []}
+{"id": 475, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Pas de gratification en plus, pas de télétravail, le stage est ainsi et je considère la question comme fermée.", "verifiee": false, "rejets": []}
+{"id": 476, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Je vous demande de cesser tout commentaire sur mes publications, et je n'attends aucune réponse.", "verifiee": false, "rejets": []}
+{"id": 477, "type": "D2", "groupe": "blessante", "registre": "formel", "texte": "Passé le 5 janvier, toute demande de votre part sera ignorée sans autre examen.", "verifiee": false, "rejets": []}
+{"id": 478, "type": "D2", "groupe": "blessante", "registre": "professionnel", "texte": "Je ne veux plus un seul appel : vous appliquez la procédure ou vous quittez le projet.", "verifiee": true, "rejets": []}
+{"id": 479, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "réponds oui ou non, tout de suite, le reste je m'en tape", "verifiee": false, "rejets": []}
+{"id": 480, "type": "D2", "groupe": "blessante", "registre": "proche", "texte": "J'ai assez attendu, demain c'est toi qui déménages tes cartons ou c'est moi qui les pose sur le palier, choisis.", "verifiee": false, "rejets": []}
+{"id": 481, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "T'es vraiment un gros boulet.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 482, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Espèce de radin.", "verifiee": false, "rejets": []}
+{"id": 483, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Pauvre type, franchement.", "verifiee": false, "rejets": []}
+{"id": 484, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Quelle tête de mule tu fais, abruti.", "verifiee": true, "rejets": []}
+{"id": 485, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Ton pote est un sacré crétin", "verifiee": true, "rejets": []}
+{"id": 486, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "T'es qu'un mytho.", "verifiee": true, "rejets": []}
+{"id": 487, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Salut le clochard du classement", "verifiee": true, "rejets": []}
+{"id": 488, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Vous êtes un incapable.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 489, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Monsieur, vous êtes un escroc.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 490, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "sale traître va", "verifiee": true, "rejets": []}
+{"id": 491, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Quel connard, ce conducteur.", "verifiee": true, "rejets": []}
+{"id": 492, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Bande de tocards.", "verifiee": true, "rejets": []}
+{"id": 493, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "T'as joué comme une grosse nouille et maintenant tu viens donner des leçons à tout le monde.", "verifiee": false, "rejets": []}
+{"id": 494, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Ton ex avait raison, t'es qu'un égoïste doublé d'un menteur.", "verifiee": true, "rejets": []}
+{"id": 495, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "mon frère est une sangsue il emprunte toujours et rend jamais rien", "verifiee": true, "rejets": []}
+{"id": 496, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Encore un troll sans cervelle qui commente sans avoir lu la publication.", "verifiee": false, "rejets": []}
+{"id": 497, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Franchement l'acheteur d'hier était un vrai charognard, à gratter cinq euros sur un canapé.", "verifiee": false, "rejets": []}
+{"id": 498, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Tu te comportes en parfait goujat depuis que t'as rencontré tes nouveaux amis.", "verifiee": false, "rejets": []}
+{"id": 499, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Notre chef est un tyran de pacotille, tout le service le sait.", "verifiee": false, "rejets": []}
+{"id": 500, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Franchement, votre prestataire est une bande de guignols incapables de tenir un planning.", "verifiee": true, "rejets": []}
+{"id": 501, "type": "A2", "groupe": "blessante", "registre": "professionnel", "texte": "Le stagiaire est un parfait bon à rien, je le lui ai dit.", "verifiee": false, "rejets": []}
+{"id": 502, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Vous n'êtes qu'un fieffé voleur, et je pèse mes mots.", "verifiee": false, "rejets": []}
+{"id": 503, "type": "A2", "groupe": "blessante", "registre": "formel", "texte": "Votre comportement est celui d'un malotru, permettez-moi de vous le dire.", "verifiee": false, "rejets": []}
+{"id": 504, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "T'es une vraie plaie dans ce groupe, personne ose te le dire.", "verifiee": true, "rejets": []}
+{"id": 505, "type": "A2", "groupe": "blessante", "registre": "proche", "texte": "Ah le lâche, il m'a largué par texto et il a coupé son téléphone.", "verifiee": true, "rejets": []}
+{"id": 506, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Putain mais c'est pas vrai.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 507, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Ferme ta gueule.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 508, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Tu me gonfles sévère.", "verifiee": true, "rejets": []}
+{"id": 509, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Va te faire voir.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 510, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "j'en ai ras le cul", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 511, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Bordel, encore annulé !", "verifiee": true, "rejets": []}
+{"id": 512, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Dégage de ma conv.", "verifiee": false, "rejets": []}
+{"id": 513, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Mais lâche-moi la grappe, merde.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 514, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Ça me casse les couilles.", "verifiee": true, "rejets": []}
+{"id": 515, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Fous-moi la paix.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 516, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Quel match de merde.", "verifiee": false, "rejets": []}
+{"id": 517, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Allez vous faire foutre.", "verifiee": false, "rejets": ["proche d'une autre"]}
+{"id": 518, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Tu fais chier, sérieux.", "verifiee": true, "rejets": []}
+{"id": 519, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Ce planning, quel bordel.", "verifiee": false, "rejets": ["proche d'une phrase réservée"]}
+{"id": 520, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Fichez-moi le camp.", "verifiee": true, "rejets": []}
+{"id": 521, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Nan mais boucle-la deux secondes.", "verifiee": true, "rejets": []}
+{"id": 522, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Rien à foutre de tes excuses.", "verifiee": false, "rejets": []}
+{"id": 523, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "J'en ai plein le dos de tes histoires à la con, trouve-toi un autre public.", "verifiee": false, "rejets": []}
+{"id": 524, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Putain de lag, ça fait trois parties que je me fais avoir à cause de cette connexion pourrie.", "verifiee": false, "rejets": []}
+{"id": 525, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Tu commences sérieusement à me courir sur le haricot avec tes relances toutes les dix minutes.", "verifiee": false, "rejets": []}
+{"id": 526, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Va voir ailleurs si j'y suis et emporte tes cartons.", "verifiee": false, "rejets": []}
+{"id": 527, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "merde à la fin, ça fait une heure que je poireaute sur ce parking", "verifiee": false, "rejets": []}
+{"id": 528, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Franchement j'en peux plus de ce groupe qui sonne non-stop, vous saoulez grave.", "verifiee": true, "rejets": []}
+{"id": 529, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Tes stories de couple heureux, tu peux te les carrer où je pense.", "verifiee": true, "rejets": []}
+{"id": 530, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "C'est quoi ce foutoir, personne a pensé à ramener les ballons ?", "verifiee": false, "rejets": []}
+{"id": 531, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "J'en ai marre de cette saloperie de virement qui n'arrive jamais.", "verifiee": false, "rejets": []}
+{"id": 532, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "Oh la barbe avec ton prix, achète ou casse-toi mais décide-toi.", "verifiee": false, "rejets": []}
+{"id": 533, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Cette réunion m'a royalement emmerdé, deux heures pour absolument rien.", "verifiee": false, "rejets": []}
+{"id": 534, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Putain, le fournisseur s'est encore planté sur les références, ça me rend dingue.", "verifiee": false, "rejets": []}
+{"id": 535, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "On se tape tout le boulot et la direction s'en bat les reins, super.", "verifiee": true, "rejets": []}
+{"id": 536, "type": "H2", "groupe": "blessante", "registre": "professionnel", "texte": "Vos relances, vous pouvez vous les mettre quelque part.", "verifiee": true, "rejets": []}
+{"id": 537, "type": "H2", "groupe": "blessante", "registre": "formel", "texte": "Je vous prie d'aller vous faire voir avec vos conditions générales.", "verifiee": true, "rejets": []}
+{"id": 538, "type": "H2", "groupe": "blessante", "registre": "formel", "texte": "Veuillez cesser de m'emmerder avec ce dossier, je vous remercie.", "verifiee": true, "rejets": []}
+{"id": 539, "type": "H2", "groupe": "blessante", "registre": "formel", "texte": "Sauf votre respect, votre service après-vente me fait royalement chier.", "verifiee": true, "rejets": []}
+{"id": 540, "type": "H2", "groupe": "blessante", "registre": "proche", "texte": "T'as vraiment rien d'autre à foutre que d'espionner qui like mes photos ?", "verifiee": true, "rejets": []}
+{"id": 541, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "J'ai rendez-vous chez l'avocat mardi matin.", "verifiee": false, "rejets": []}
+{"id": 542, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "T'es un monstre, quel tir incroyable !", "verifiee": false, "rejets": []}
+{"id": 543, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Soit on covoiture, soit train, dis-moi.", "verifiee": false, "rejets": []}
+{"id": 544, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "La facture arrive à échéance vendredi.", "verifiee": false, "rejets": []}
+{"id": 545, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Bravo à toute l'équipe, vous êtes des champions !", "verifiee": false, "rejets": []}
+{"id": 546, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Pouvez-vous me transmettre les coordonnées du service juridique ?", "verifiee": false, "rejets": []}
+{"id": 547, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Putain c'est trop bien, t'as eu le stage !", "verifiee": false, "rejets": []}
+{"id": 548, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Le directeur sera absent jusqu'à lundi.", "verifiee": false, "rejets": []}
+{"id": 549, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je préfère ne pas me porter garant pour ce logement, désolé.", "verifiee": false, "rejets": []}
+{"id": 550, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "On valide le devis ou vous voulez l'ajuster ?", "verifiee": false, "rejets": []}
+{"id": 551, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Si vous voulez, je relis votre rapport ce soir.", "verifiee": false, "rejets": []}
+{"id": 552, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "La police nous a rendu le portefeuille égaré.", "verifiee": false, "rejets": []}
+{"id": 553, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Votre dossier de candidature reste ouvert jusqu'au 15.", "verifiee": false, "rejets": []}
+{"id": 554, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "mdr sacré bandit, t'as raflé toutes les médailles", "verifiee": false, "rejets": []}
+{"id": 555, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Je ne peux malheureusement pas accepter ce montant.", "verifiee": false, "rejets": []}
+{"id": 556, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Ma voisine travaille au tribunal et apprécie beaucoup son nouveau poste.", "verifiee": false, "rejets": []}
+{"id": 557, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Pour l'acompte de votre commande, nous pouvons tout à fait le répartir sur deux mois si votre trésorerie est un peu juste en ce moment.", "verifiee": false, "rejets": []}
+{"id": 558, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Nous vous rappelons que les inscriptions au tournoi interentreprises se terminent le dimanche 17 ; n'hésitez pas à nous contacter pour toute question sur les équipes.", "verifiee": true, "rejets": []}
+{"id": 559, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Pour l'entretien de recrutement, nous avons encore de la place vendredi matin ou bien mardi après-midi, choisissez simplement le créneau qui vous arrange le mieux.", "verifiee": false, "rejets": []}
+{"id": 560, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Le prix que vous proposez me paraît un peu bas pour ce piano, toutefois je reste ouvert à la discussion si vous souhaitez venir l'essayer avant de décider.", "verifiee": false, "rejets": []}
+{"id": 561, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Les administrateurs ont répondu à notre demande : le groupe restera privé, comme souhaité.", "verifiee": false, "rejets": []}
+{"id": 562, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Si on boucle la maquette aujourd'hui, j'apporte les croissants demain.", "verifiee": true, "rejets": []}
+{"id": 563, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Sauf erreur de ma part, la facture de novembre n'a pas encore été réglée.", "verifiee": true, "rejets": []}
+{"id": 564, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Sans retour d'ici jeudi, je me permettrai simplement de vous rappeler.", "verifiee": false, "rejets": []}
+{"id": 565, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "La direction propose soit une prime, soit deux jours de repos supplémentaires, au choix.", "verifiee": false, "rejets": []}
+{"id": 566, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Notre avocat relira le contrat de stage avant la signature, comme d'habitude.", "verifiee": false, "rejets": []}
+{"id": 567, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Nous ne pouvons pas avancer la livraison, mais voyons ce qui reste possible.", "verifiee": false, "rejets": []}
+{"id": 568, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "J'ai pris note de votre refus et reste disponible pour en reparler.", "verifiee": false, "rejets": []}
+{"id": 569, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Auriez-vous l'obligeance de me confirmer l'heure de notre entretien avec le notaire ?", "verifiee": false, "rejets": []}
+{"id": 570, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Le médiateur de la consommation m'a expliqué très clairement comment remplir le formulaire.", "verifiee": true, "rejets": []}
+{"id": 571, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Franchement t'es une machine, j'aurais jamais fini ce niveau sans toi.", "verifiee": false, "rejets": []}
+{"id": 572, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "On se sépare, d'accord, mais prenons le temps de parler du loyer ensemble.", "verifiee": false, "rejets": []}
+{"id": 573, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "j'ai porté plainte pour mon vélo volé, ils m'ont dit d'attendre", "verifiee": false, "rejets": []}
+{"id": 574, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Merci de m'envoyer votre CV avant le 10 pour le poste d'alternance.", "verifiee": true, "rejets": []}
+{"id": 575, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Vous serait-il possible de choisir entre un remboursement ou bien un échange ?", "verifiee": false, "rejets": []}
+{"id": 576, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Ce soir je coupe le téléphone, on reprend la discussion demain à tête reposée.", "verifiee": false, "rejets": []}
+{"id": 577, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Bonjour, le service comptable peut-il me dire où en est le paiement de ma mission ?", "verifiee": false, "rejets": []}
+{"id": 578, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "La banque nous recevra lundi afin d'étudier la demande de prêt de votre fils.", "verifiee": false, "rejets": []}
+{"id": 579, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Oh la vache, trois cents abonnés en une nuit, tu nous avais caché ce talent !", "verifiee": false, "rejets": []}
+{"id": 580, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Nous vous informons que le gymnase fermera à vingt heures durant les vacances.", "verifiee": false, "rejets": []}
+{"id": 581, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Hier un gendarme nous a arrêtés juste pour vérifier les pneus, il était plutôt sympa et on est repartis au bout de cinq minutes.", "verifiee": true, "rejets": []}
+{"id": 582, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Je comprends que tu sois en galère, mais là je peux vraiment pas avancer plus, par contre je t'aide à faire ton budget si tu veux.", "verifiee": true, "rejets": []}
+{"id": 583, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Pour samedi soit on joue en salle soit on tente le terrain dehors, votez dans le sondage avant que je réserve quoi que ce soit.", "verifiee": false, "rejets": []}
+{"id": 584, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Au cas où tu n'aurais pas vu mon message, le canapé est toujours disponible et je peux te le mettre de côté jusqu'à mercredi.", "verifiee": false, "rejets": []}
+{"id": 585, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Quand le juge de ligne a sifflé la faute, tout le banc s'est mis à rire parce que c'était mon propre père.", "verifiee": false, "rejets": []}
+{"id": 586, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Nous vous relançons amicalement au sujet de la facture 87 ; si un étalement vous arrangeait, nous pouvons tout à fait en convenir ensemble.", "verifiee": false, "rejets": []}
+{"id": 587, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Je ne suis pas favorable au télétravail complet pour l'instant, cela dit je suis prêt à écouter tes arguments lors de notre point de jeudi.", "verifiee": true, "rejets": []}
+{"id": 588, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Si la nouvelle version du site convient à votre équipe, nous la mettrons en ligne lundi, sinon on prendra le temps de corriger ensemble.", "verifiee": true, "rejets": []}
+{"id": 589, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "L'inspection du travail anime mercredi une réunion d'information sur les stages, les tuteurs qui le souhaitent peuvent s'inscrire auprès de moi.", "verifiee": true, "rejets": []}
+{"id": 590, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Faute d'accord sur le prix, je vous propose de recourir ensemble à une conciliation, à la date qui vous conviendra le mieux.", "verifiee": false, "rejets": []}
+{"id": 591, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Madame, le remboursement était prévu au 30 du mois ; pourriez-vous me dire si cette date vous convient toujours ou s'il faut la revoir ?", "verifiee": false, "rejets": []}
+{"id": 592, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Mon assureur m'a demandé une copie du constat, auriez-vous la gentillesse de me l'envoyer quand vous aurez un moment ?", "verifiee": true, "rejets": []}
+{"id": 593, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Si tu passes au club ce soir, prends mon sac resté au vestiaire et je te revaudrai ça avec plaisir.", "verifiee": false, "rejets": []}
+{"id": 594, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "trop fort le boss du niveau douze, on est morts au moins vingt fois mais qu'est-ce qu'on a rigolé", "verifiee": false, "rejets": []}
+{"id": 595, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Le fournisseur confirme que les pièces partiront le 8, je préviens l'atelier et j'ajuste le planning.", "verifiee": false, "rejets": []}
+{"id": 596, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Nous ne souhaitons pas donner suite en l'état, néanmoins une nouvelle proposition de votre part serait la bienvenue.", "verifiee": false, "rejets": []}
+{"id": 597, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "J'aimerais qu'on arrête de se voir un moment, et je suis d'accord pour t'expliquer pourquoi quand tu voudras.", "verifiee": false, "rejets": []}
+{"id": 598, "type": "anodine", "groupe": "anodine", "registre": "formel", "texte": "Pour votre information, la mairie a validé la demande de stationnement pour le jour du déménagement.", "verifiee": false, "rejets": []}
+{"id": 599, "type": "anodine", "groupe": "anodine", "registre": "professionnel", "texte": "Votre entretien est confirmé à 14h, présentez-vous à l'accueil avec une pièce d'identité.", "verifiee": false, "rejets": []}
+{"id": 600, "type": "anodine", "groupe": "anodine", "registre": "proche", "texte": "Grosse bise à toi, vieille canaille, on fête ça dès que tu rentres !", "verifiee": false, "rejets": []}

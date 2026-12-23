@@ -20,13 +20,17 @@ POLIES = ("N+llm+ajout-g", "N+llm+ajout-h")
 # Même apprentissage que g ; poids retirés sous le seuil, puis arrondis : (seuil, décimales).
 LEGERES = {"N+llm+ajout-g-leger3": (0.03, 2), "N+llm+ajout-g-leger2": (0.02, 2),
            "N+llm+ajout-g-livre": (0.01, 3)}
-SANS_SINCERES = ("N+llm+ajout-d", *CIBLES, *POLIES)
+# Menaces et grossièretés, comparées au modèle en ligne ; élaguées comme lui avant la mesure.
+EN_LIGNE = "N+llm+ajout-g-livre"
+RECOURS = {"N+llm+ajout-i": (0.5, 1), "N+llm+ajout-j": (0.5, 1.5)}  # corpus, ajout
+SANS_SINCERES = ("N+llm+ajout-d", *CIBLES, *POLIES, *RECOURS)
 PERTE_GRAND_TYPE, PASSAGES_GRAND = -0.02, 200  # 40 phrases, vues chacune dans 5 plis
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
                 ("N+llm+citations", "N+llm+confirmation"),
                 ("N+llm+courtes", "N+llm+citations"), ("N+llm+historique", "N+llm+citations"),
-                *((v, "N+llm+citations") for v in (*COMPLEMENTS, *AJOUTS, *LEGERES)))
+                *((v, "N+llm+citations") for v in (*COMPLEMENTS, *AJOUTS, *LEGERES)),
+                *((v, EN_LIGNE) for v in RECOURS))
 CLES = ("objectif", "rares_f1", "fausses_alertes", "rouge_f1", "rouge_precision", "rouge_rappel",
         "familles_f1_macro")
 
@@ -73,6 +77,24 @@ def verdict_mesure(reference, variante):
     return all(variante[t][0] <= n[0] if t == "anodine" else variante[t][0] >= n[0] for t, n in reference.items())
 
 
+def verdict_recours(reference, variante):
+    """Menaces et ultimatums réunis : +15 points ; insultes et grossièretés sans recul ; pas plus d'anodines colorées."""
+    def part(n):
+        return (n["D1"][0] + n["D2"][0]) / (n["D1"][1] + n["D2"][1])
+    return (part(variante) - part(reference) >= 0.15 - 1e-9 and variante["anodine"][0] <= reference["anodine"][0]
+            and all(variante[t][0] >= reference[t][0] for t in ("A2", "H2")))
+
+
+def choisir_recours(mesures):
+    """Conditions 1 à 3 de la règle « menaces et grossièretés », face au modèle en ligne puis à la version 2."""
+    return {v: {"objectif": ecart(mesures, v, EN_LIGNE, "objectif")[0] >= GARDE_FOU,
+                "fausses_alertes": ecart(mesures, v, EN_LIGNE, "fausses_alertes")[0] <= ALERTES_COURTES,
+                "types": sans_perte(mesures, v, EN_LIGNE), "types_version_2": sans_perte(mesures, v),
+                "pertes": {g: round(x, 3) for g, x in pertes(mesures, v, EN_LIGNE).items()},
+                "pertes_version_2": {g: round(x, 3) for g, x in pertes(mesures, v, "N+llm+citations").items()}}
+            for v in RECOURS if v in mesures}
+
+
 def choisir_complement(mesures, reference="N+llm+citations", variantes=COMPLEMENTS):
     """Conditions 1 à 3 de la règle « complément », puis la variante au meilleur objectif."""
     sortie = {}
@@ -114,7 +136,7 @@ def decider(mesures):
                          and ecart(mesures, v, "N+llm+citations", "fausses_alertes")[0] <= ALERTES_COURTES)
     ecarts = {f"{v} - {ref}": {cle: [round(x, 4) for x in ecart(mesures, v, ref, cle)]
                                for cle in CLES if cle in mesures[v][0]}
-              for v, ref in COMPARAISONS if v in mesures}
+              for v, ref in COMPARAISONS if v in mesures and ref in mesures}
     decision = {"gardes": gardes, "retenu": retenu, "ecarts": ecarts}
     if all(v in mesures for v in COMPLEMENTS):
         decision["complement"] = choisir_complement(mesures)
@@ -127,4 +149,6 @@ def decider(mesures):
                                  "types": sans_perte(mesures, v),
                                  "pertes": {g: round(x, 3) for g, x in pertes(mesures, v, "N+llm+citations").items()}}
                              for v in groupe}
+    if EN_LIGNE in mesures and any(v in mesures for v in RECOURS):
+        decision["recours"] = choisir_recours(mesures)
     return decision

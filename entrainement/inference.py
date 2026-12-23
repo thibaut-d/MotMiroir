@@ -95,9 +95,10 @@ def _colore(nom):
     return famille != "" and famille in "ABCDEFH"
 
 
-def analyser(modele, texte, registre, traits_de=traits, confirmation=True, citations=True):
+def analyser(modele, texte, registre, traits_de=traits, confirmation=True, citations=True, certitude=None):
     """Critères, familles, score et teinte d'une phrase. Avec confirmation, rien n'est
     coloré si la tête rouge dit non ; la famille G et les atouts n'en dépendent pas.
+    Avec certitude, un critère coloré qui atteint ce score se passe de confirmation.
     Avec citations, les propos rapportés entre guillemets sont ignorés."""
     if citations:
         texte = sans_citations(texte)
@@ -106,6 +107,8 @@ def analyser(modele, texte, registre, traits_de=traits, confirmation=True, citat
                 "teinte": "aucune", "rouge": 0.0}
     p = probabilites(modele, texte, registre, traits_de)
     retenu = {n for n, v in p.items() if v >= modele["tetes"][n]["seuil"]}
+    if certitude is not None and any(_CRITERE.match(n) and _colore(n) and p[n] >= certitude for n in p):
+        retenu.add("rouge")
     if confirmation and "rouge" not in retenu:
         retenu = {n for n in retenu if not _colore(n)}
     signale = "rouge" in retenu or any(_CRITERE.match(c) and c[0] in "ABCDEF" for c in retenu)

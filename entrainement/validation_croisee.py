@@ -2,7 +2,7 @@
 
 Usage : python -m entrainement.validation_croisee BASE.jsonl POSITIFS.jsonl SORTIE.json \
             [--paires PAIRES.jsonl] [--courtes COURTES.jsonl] \
-            [--historique PHRASES.json --bilan BILAN.json] [--complement COMPLEMENT.jsonl] [--ajout AJOUT.jsonl] [--cible CIBLE.jsonl] [--polies POLIES.jsonl] \
+            [--historique PHRASES.json --bilan BILAN.json] [--complement COMPLEMENT.jsonl] [--ajout AJOUT.jsonl] [--cible CIBLE.jsonl] [--polies POLIES.jsonl] [--recours RECOURS.jsonl] \
             [--variantes R0,N] [--processus 4]
 
 Le test gelé n'est jamais lu. Une relance reprend les plis déjà mesurés.
@@ -21,20 +21,22 @@ from pathlib import Path
 
 from entrainement import pretraitement, pretraitement_v1
 from entrainement.augmentation import variantes_regles
-from entrainement.decision import AJOUTS, CIBLES, COMPLEMENTS, LEGERES, POLIES, SANS_SINCERES, decider
+from entrainement.decision import AJOUTS, CIBLES, COMPLEMENTS, LEGERES, POLIES, RECOURS, SANS_SINCERES, decider
 from entrainement.donnees import FAMILLES_ROUGES, ajoutees, cibles, courtes_retenues, equilibrer, exemples, historiques, paires_retenues, variantes_llm
-from entrainement.entrainer import ajuster, elaguer, evaluer
+from entrainement.entrainer import ELAGAGE, ajuster, elaguer, evaluer
 from entrainement.inference import analyser
 from outils.augmentation_llm import ECARTES, RARES
 
 VARIANTES = ("R0", "N", "N+regles", "N+llm", "N+tout", "N+llm+confirmation", "N+llm+citations", "N+llm+paires",
-             "N+llm+courtes", "N+llm+historique", *COMPLEMENTS, *AJOUTS, *LEGERES)
+             "N+llm+courtes", "N+llm+historique", *COMPLEMENTS, *AJOUTS, *LEGERES, *RECOURS)
 DEMANDENT = {"N+llm+paires": "paires", "N+llm+courtes": "courtes", "N+llm+historique": "historique",
              **dict.fromkeys(COMPLEMENTS, "complement"), **dict.fromkeys(AJOUTS, "ajout"), **dict.fromkeys(CIBLES, "cible"),
-             **dict.fromkeys((*POLIES, *LEGERES), "polies")}
+             **dict.fromkeys((*POLIES, *LEGERES), "polies"), **dict.fromkeys(RECOURS, "recours")}
 CONFIRMEES = ("N+llm+confirmation", "N+llm+citations", "N+llm+courtes", "N+llm+historique",
-              *COMPLEMENTS, *AJOUTS, *LEGERES)
-SANS_CITATIONS = ("N+llm+citations", "N+llm+courtes", "N+llm+historique", *COMPLEMENTS, *AJOUTS, *LEGERES)
+              *COMPLEMENTS, *AJOUTS, *LEGERES, *RECOURS)
+SANS_CITATIONS = ("N+llm+citations", "N+llm+courtes", "N+llm+historique", *COMPLEMENTS, *AJOUTS, *LEGERES, *RECOURS)
+AVEC_AJOUT = {**AJOUTS, **RECOURS}
+ELAGUEES = {**LEGERES, **dict.fromkeys(RECOURS, (ELAGAGE, 3))}  # mesurées telles que livrées
 CRITERES_RARES = frozenset(set(RARES) - ECARTES)
 REGLAGES = {"C": 0.3, "min_df": 2, "seuil_fixe": 0.5}
 
@@ -51,7 +53,7 @@ def plis(messages, k=5, repetitions=5, graine=2029):
     return sortie
 
 
-def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes=(), historique=(), complement=(), ajout=(), cible=(), polies=()):
+def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes=(), historique=(), complement=(), ajout=(), cible=(), polies=(), recours=()):
     """(originaux, données augmentées, évaluation). Seules les variantes des
     messages d'apprentissage sont utilisées."""
     if variante in LEGERES:
@@ -71,30 +73,34 @@ def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes
         if not courtes:
             raise ValueError("cette variante demande des phrases courtes")
         donnees += [{**c, "split": "entrainement"} for c in courtes]
-    if variante in COMPLEMENTS or variante in AJOUTS:
+    if variante in COMPLEMENTS or variante in AVEC_AJOUT:
         if not complement:
             raise ValueError("cette variante demande le complément")
         donnees += [{**c, "split": "entrainement"} for c in complement]
-    part_corpus, part_ajout = AJOUTS.get(variante, (1, 0))
+    part_corpus, part_ajout = AVEC_AJOUT.get(variante, (1, 0))
     if part_ajout:
         if not ajout:
             raise ValueError("cette variante demande l'ajout")
         if variante in SANS_SINCERES:
             ajout = [a for a in ajout if a.get("type") != "sincere"]
-        if variante in CIBLES or variante in POLIES:
+        if variante in CIBLES or variante in POLIES or variante in RECOURS:
             if not cible:
                 raise ValueError("cette variante demande l'enrichissement ciblé")
             ajout = [*ajout, *cible]
-        if variante in POLIES:
+        if variante in POLIES or variante in RECOURS:
             if not polies:
                 raise ValueError("cette variante demande les longues phrases polies")
             ajout = [*ajout, *polies]
+        if variante in RECOURS:
+            if not recours:
+                raise ValueError("cette variante demande les menaces et grossièretés")
+            ajout = [*ajout, *recours]
         poids = part_ajout * len(originaux) / len(ajout)
         donnees += [{**a, "split": "entrainement", "poids": poids} for a in ajout]
-    if variante == "N+llm+historique" or variante in COMPLEMENTS or variante in AJOUTS:
+    if variante == "N+llm+historique" or variante in COMPLEMENTS or variante in AVEC_AJOUT:
         if not historique:
             raise ValueError("cette variante demande le corpus historique")
-        if variante == "N+llm+complement-equilibre" or variante in AJOUTS:
+        if variante == "N+llm+complement-equilibre" or variante in AVEC_AJOUT:
             historique = equilibrer(historique)
         # Tout le corpus historique réuni pèse autant que les phrases de la base.
         poids = part_corpus * len(originaux) / sum(h.get("part", 1) for h in historique)
@@ -132,7 +138,7 @@ def reperage(modele, exs, traits_de, **affichage):
     return n
 
 
-def mesurer(base, positifs, paires, courtes, historique, complement, ajout, cible, polies, variante, numero):
+def mesurer(base, positifs, paires, courtes, historique, complement, ajout, cible, polies, recours, variante, numero):
     exs = [e for e in exemples(base) if e["split"] != "test"]
     apprentissage, _ = plis({e["message"] for e in exs})[numero]
     originaux, donnees, evaluation = donnees_du_pli(exs, apprentissage, variante,
@@ -143,12 +149,13 @@ def mesurer(base, positifs, paires, courtes, historique, complement, ajout, cibl
                                                    courtes_retenues(complement, "complement") if complement else (),
                                                    ajoutees(ajout) if ajout else (),
                                                    ajoutees(cible, "cible") if cible else (),
-                                                   ajoutees(polies, "polie") if polies else ())
+                                                   ajoutees(polies, "polie") if polies else (),
+                                                   ajoutees(recours, "recours") if recours else ())
     traits_de = (pretraitement_v1 if variante == "R0" else pretraitement).traits
     debut = time.perf_counter()
     modele, _ = ajuster(originaux, donnees, evaluation, graine=1, traits_de=traits_de, **REGLAGES)
-    if variante in LEGERES:
-        modele = elaguer(modele, *LEGERES[variante])
+    if variante in ELAGUEES:
+        modele = elaguer(modele, *ELAGUEES[variante])
     # Règles d'affichage, même modèle : la confirmation, puis les citations en plus.
     affichage = {"confirmation": variante in CONFIRMEES, "citations": variante in SANS_CITATIONS}
     m = evaluer(modele, evaluation, traits_de, **affichage)
@@ -182,6 +189,7 @@ def main(argv=None):
     a.add_argument("--ajout")
     a.add_argument("--cible")
     a.add_argument("--polies")
+    a.add_argument("--recours")
     a.add_argument("--variantes")
     a.add_argument("--processus", type=int, default=4)
     args = a.parse_args(argv)
@@ -190,7 +198,7 @@ def main(argv=None):
     historique = (args.historique, args.bilan) if args.historique else None
     # Une version légère n'est mesurée que sur demande.
     connues = [v for v in VARIANTES if v not in DEMANDENT or getattr(args, DEMANDENT[v])]
-    variantes = args.variantes.split(",") if args.variantes else [v for v in connues if v not in LEGERES]
+    variantes = args.variantes.split(",") if args.variantes else [v for v in connues if v not in ELAGUEES]
     if set(variantes) - set(connues):
         a.error(f"variantes connues : {', '.join(connues)}")
     rapport = {"reglages": REGLAGES, "mesures": {}}
@@ -204,12 +212,12 @@ def main(argv=None):
             faits = rapport["mesures"].setdefault(v, {})
             for n in range(25):
                 if str(n) not in faits:
-                    taches[executeur.submit(mesurer, args.base, args.positifs, args.paires, args.courtes, historique, args.complement, args.ajout, args.cible, args.polies, v, n)] = (v, n)
+                    taches[executeur.submit(mesurer, args.base, args.positifs, args.paires, args.courtes, historique, args.complement, args.ajout, args.cible, args.polies, args.recours, v, n)] = (v, n)
         for tache in as_completed(taches):
             v, n = taches[tache]
             rapport["mesures"][v][str(n)] = tache.result()
             _ecrire(args.sortie, rapport)
-    connues = [v for v in connues if v not in LEGERES or len(rapport["mesures"].get(v, {})) == 25]
+    connues = [v for v in connues if v not in ELAGUEES or len(rapport["mesures"].get(v, {})) == 25]
     if all(len(rapport["mesures"].get(v, {})) == 25 for v in connues):
         rapport["decision"] = decider({v: [rapport["mesures"][v][str(n)] for n in range(25)]
                                        for v in connues})

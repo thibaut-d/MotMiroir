@@ -95,6 +95,7 @@ button { cursor: pointer; }
 .ajout { background: var(--renfort); }
 .phrase.leve { background: none; color: inherit; text-decoration: underline dashed var(--renfort) 2px; text-underline-offset: 0.3em; }
 .g { text-decoration: underline dotted var(--clair) 3px; text-underline-offset: 0.3em; }
+.piste { text-decoration: underline dotted var(--sur-bulle) 2px; text-underline-offset: 0.3em; }
 .choisie { box-shadow: 0 0 0 3px var(--sur-bulle); }
 .registre { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.6rem; color: var(--doux); font-size: 0.9rem; }
 select { max-width: 100%; min-height: 2.75rem; padding: 0 0.5rem; background: var(--feuille); color: var(--encre); border: 1px solid var(--trait); border-radius: 0.7rem; }
@@ -115,6 +116,7 @@ select { max-width: 100%; min-height: 2.75rem; padding: 0 0.5rem; background: va
 .fiche-tete { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 2.75rem; }
 .niveau { border-radius: 99px; padding: 0.3rem 0.8rem; font-size: 0.9rem; font-weight: 700; color: var(--sur-couleur); background: var(--clair); }
 .niveau.t-moyen { background: var(--moyen); } .niveau.t-soutenu { background: var(--soutenu); } .niveau.renfort { background: var(--renfort); }
+.niveau.piste { background: none; color: var(--encre); border: 2px dotted var(--doux); text-decoration: none; }
 .pas { display: flex; align-items: center; gap: 0.25rem; color: var(--doux); font-size: 0.9rem; }
 .pas button { width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--accent); font-size: 1.5rem; line-height: 1; }
 .raison { display: grid; gap: 0.3rem; }
