@@ -182,3 +182,9 @@ Allègement, fixé avant la mesure : `N+llm+ajout-g-leger3` (poids sous 0,03 ret
 ### Versions allégées : refusées toutes les deux
 
 Phrases de plus de 20 mots : −2,1 points pour `-leger3`, −2,4 pour `-leger2`, 2 permis. Sur 375 passages, cela fait 8 et 9 repérages perdus, contre 7 pour g. Le reste est rempli (882 224 et 1 065 390 octets ; jeu de mesure accepté ; aucune ligne des contrôles sous le modèle en place).
+
+### g dans un format plus compact, sans changer un seul poids
+
+Écrit avant la mesure. Le fichier de g range chaque poids avec son numéro de trait. En séparant les numéros (écarts successifs) et les poids (entiers, en millièmes), il passe de 1 595 260 à environ 768 000 octets compressés. Les poids et donc les réponses sont identiques : ce n'est pas une nouvelle variante.
+
+Les plis ont mesuré g avant l'arrondi de l'export habituel (seuil 0,01, trois décimales). `N+llm+ajout-g-livre` mesure la version exacte à livrer. Adoption si elle remplit les quatre points ci-dessus, **limite de 2 points comprise**. Sinon, rien n'est adopté et la suite revient au porteur : aucun autre allègement ne sera essayé.

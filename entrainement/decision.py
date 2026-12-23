@@ -18,7 +18,8 @@ AJOUTS = {"N+llm+ajout-a": (0.1, 0.5), "N+llm+ajout-b": (0.1, 1), "N+llm+ajout-c
 CIBLES = ("N+llm+ajout-e", "N+llm+ajout-f")
 POLIES = ("N+llm+ajout-g", "N+llm+ajout-h")
 # Même apprentissage que g ; poids retirés sous le seuil, puis arrondis : (seuil, décimales).
-LEGERES = {"N+llm+ajout-g-leger3": (0.03, 2), "N+llm+ajout-g-leger2": (0.02, 2)}
+LEGERES = {"N+llm+ajout-g-leger3": (0.03, 2), "N+llm+ajout-g-leger2": (0.02, 2),
+           "N+llm+ajout-g-livre": (0.01, 3)}
 SANS_SINCERES = ("N+llm+ajout-d", *CIBLES, *POLIES)
 PERTE_GRAND_TYPE, PASSAGES_GRAND = -0.02, 200  # 40 phrases, vues chacune dans 5 plis
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
