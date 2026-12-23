@@ -1,8 +1,8 @@
 """Enrichissement du vocabulaire : réunion des lots, annotation à l'aveugle de toutes les phrases, puis tri.
 
 Usage :
-  python -m outils.vocabulaire reunir
-  python -m outils.vocabulaire trancher
+  python -m outils.vocabulaire reunir [vocabulaire | classes]
+  python -m outils.vocabulaire trancher [vocabulaire | classes]
 
 Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md. Aucune phrase n'est affichée.
 """
@@ -15,8 +15,9 @@ from entrainement.donnees import FAMILLES_ROUGES, exemples
 from outils.cible import reunir
 from outils.complement import PRIVE, PUBLIC, _ecrire, _lire
 
-DOSSIER, REDACTEURS, ANNOTATEURS, GRAINE = PUBLIC / "vocabulaire", 10, 8, 2041
-JEUX = ("mesure", "controle")
+GRAINE = 2041
+LOTS = {"vocabulaire": (10, 8), "classes": (4, 2)}  # rédacteurs, annotateurs
+JEUX = {"vocabulaire": ("mesure", "controle"), "classes": ()}  # écrits à part, jamais appris
 
 
 def _jsonl(f):
@@ -41,25 +42,30 @@ def trancher(lignes, annotations):
     return sortie
 
 
-def main(action):
+def main(action, nom="vocabulaire"):
+    dossier, (redacteurs, annotateurs) = PUBLIC / nom, LOTS[nom]
     if action == "reunir":
         reservees = (exemples("donnees/v1/base.jsonl") + _jsonl(PUBLIC / "controle.jsonl") + _jsonl(PRIVE / "controle-historique.jsonl")
                      + _jsonl(PUBLIC / "cible/mesure-brute.jsonl") + _jsonl(PUBLIC / "recours/mesure-brute.jsonl"))
         connues = reservees + _lire(PRIVE / "corpus.json") + [
             p for d in (".", "ajout", "cible", "cible2") for p in _jsonl(PUBLIC / d / "apprentissage.jsonl")]
-        lots = [_lire(DOSSIER / f"redaction-{k + 1:02d}.json") for k in range(REDACTEURS)]
-        lignes, jeux = reunir(lots, [{**p, "jeu": j} for j in JEUX for p in _lire(DOSSIER / f"redaction-{j}.json")], reservees, connues)
+        if nom == "classes":
+            reservees += [l for j in JEUX["vocabulaire"] for l in _jsonl(PUBLIC / f"vocabulaire/{j}.jsonl")]
+            reservees += _jsonl(PUBLIC / "parle/mesure-brute.jsonl")
+            connues += reservees + [p for d in ("recours", "parle", "vocabulaire") for p in _jsonl(PUBLIC / d / "apprentissage.jsonl")]
+        lots = [_lire(dossier / f"redaction-{k + 1:02d}.json") for k in range(redacteurs)]
+        lignes, jeux = reunir(lots, [{**p, "jeu": j} for j in JEUX[nom] for p in _lire(dossier / f"redaction-{j}.json")], reservees, connues)
         toutes = [{c: v for c, v in l.items() if c != "verifiee"} | {"jeu": l.get("jeu", "apprentissage")} for l in lignes + jeux]
-        _ecrire(DOSSIER / "phrases.jsonl", toutes, lignes=True)
+        _ecrire(dossier / "phrases.jsonl", toutes, lignes=True)
         s = [{c: l[c] for c in ("id", "registre", "texte")} for l in toutes if not l["rejets"]]
         random.Random(GRAINE).shuffle(s)
-        for k in range(ANNOTATEURS):
-            _ecrire(DOSSIER / f"a-annoter-{k + 1}.json", s[k::ANNOTATEURS])
+        for k in range(annotateurs):
+            _ecrire(dossier / f"a-annoter-{k + 1}.json", s[k::annotateurs])
         print("à annoter", len(s), Counter((l["jeu"], l["groupe"], *l["rejets"]) for l in toutes))
     elif action == "trancher":
-        finales = trancher(_jsonl(DOSSIER / "phrases.jsonl"), [a for k in range(ANNOTATEURS) for a in _lire(DOSSIER / f"annotations-{k + 1}.json")])
-        for j in ("apprentissage", *JEUX):
-            _ecrire(DOSSIER / f"{j}.jsonl", [l for l in finales if l["jeu"] == j], lignes=True)
+        finales = trancher(_jsonl(dossier / "phrases.jsonl"), [a for k in range(annotateurs) for a in _lire(dossier / f"annotations-{k + 1}.json")])
+        for j in ("apprentissage", *JEUX[nom]):
+            _ecrire(dossier / f"{j}.jsonl", [l for l in finales if l["jeu"] == j], lignes=True)
         print(Counter((l["jeu"], l["groupe"], *l["rejets"]) for l in finales))
         print("critères appris", sorted(Counter(c for l in finales if l["jeu"] == "apprentissage" and not l["rejets"] for c in l["criteres"]).items()))
     else:

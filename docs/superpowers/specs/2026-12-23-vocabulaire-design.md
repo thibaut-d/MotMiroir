@@ -99,3 +99,14 @@ Une phrase est « nommée » si un critère affiché est aussi noté par l'annot
 **Recul.** Sur l'ancien jeu, o colore surtout moins d'ironies (F1, 46 contre 51 sur 60), puis de culpabilisations (C3), de sous-entendus (F2) et de généralisations (B3), 2 de moins chacun.
 
 **Cause probable, non vérifiée.** Les phrases de vocabulaire contiennent peu de C3 (19), F2 (9), A4 (4) et H1 (2), et répondent « non » à ces critères partout ailleurs. Les consignes demandaient de varier les sortes de problèmes sans fixer de nombre par critère. L'ironie en compte pourtant 137 : son recul reste inexpliqué.
+
+## Troisième essai : enrichir aussi les classes qui ont perdu
+
+Demandé par le porteur le 24 décembre 2026. Écrit avant la rédaction des phrases.
+
+- **Données** (`donnees/v1/complement/classes/`) : quatre rédacteurs, 230 phrases chacun : F1 160, F2 140, C3 140, A4 100, B3 80, H1 60, anodines voisines 240. [Consignes](../../../donnees/v1/complement/classes/consignes.md). Les mots nouveaux du premier ajout y sont réemployés.
+- **Tri** : celui du vocabulaire. Tout est annoté à l'aveugle par un autre LLM ; statut contredit, doublon ou phrase proche d'une phrase réservée : écartée. Les réponses apprises sont celles de l'annotateur.
+- **Variantes** : `N+llm+ajout-n`, plus le vocabulaire, plus ces phrases. `N+llm+ajout-q` : chaque phrase ajoutée pèse comme aujourd'hui. `N+llm+ajout-r` : poids total de l'ajout inchangé, 1,5 fois la base.
+- **Règle** : celle du second essai, sans aucun changement, face à `N+llm+ajout-n`. Contrôle « vocabulaire », jamais ouvert, une fois.
+
+**Limite.** Les classes ont été choisies d'après l'ancien jeu et les plis : leurs progrès sur ces mesures seront un peu flatteurs. Le contrôle, lui, est neuf, mais n'a pas de décompte par classe.

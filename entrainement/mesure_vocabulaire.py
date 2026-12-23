@@ -4,7 +4,7 @@ Usage : python -m entrainement.mesure_vocabulaire SORTIE.json
         python -m entrainement.mesure_vocabulaire --controle VARIANTE SORTIE.json   (une seule fois)
         python -m entrainement.mesure_vocabulaire --exporter VARIANTE MODELE.js
 
-Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md, « Second essai ». Une relance reprend les plis déjà mesurés.
+Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md, « Troisième essai ». Une relance reprend les plis déjà mesurés.
 """
 import os
 
@@ -26,13 +26,13 @@ from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, repe
 
 N = mv.C + "vocabulaire/"
 EN_LIGNE, LIVRE = "N+llm+ajout-n", "app/modele-donnees.js"
-VARIANTES = {"o": 1.5 * (5712 + 2959) / 5712, "p": 1.5}  # poids total de l'ajout, rapporté à la base
+VARIANTES = {"q": None, "r": 1.5}  # poids total de l'ajout, rapporté à la base ; None : chaque phrase pèse comme aujourd'hui
 ANCIENS = ("ancien", "menaces", "parle")
-AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-")
+AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-")
 TETES = frozenset(n for n in libelles() if not n.startswith("P")) | {"rouge"}
 
 
-def vocabulaire(chemin):
+def vocabulaire(chemin, nom="vocabulaire"):
     """Phrases annotées en entier : toutes les têtes savent, sauf les atouts et les codes incertains."""
     sortie = []
     for l in map(json.loads, Path(chemin).read_text(encoding="utf-8").splitlines()):
@@ -42,7 +42,7 @@ def vocabulaire(chemin):
         if any(c[0] in FAMILLES_ROUGES for c in l["criteres"]):
             positives.add("rouge")
         doute = {x for c in l["incertain"] for x in (c, "fam:" + c[0])} - positives
-        sortie.append({"texte": l["texte"], "registre": l["registre"], "message": f"vocabulaire-{l['id']}", "index": 0, "cible": "",
+        sortie.append({"texte": l["texte"], "registre": l["registre"], "message": f"{nom}-{l['id']}", "index": 0, "cible": "",
                        "criteres": {}, "atouts": {}, "augmente": True, "cibles": positives, "connus": TETES - doute})
     return sortie
 
@@ -52,7 +52,7 @@ def apprendre(variante, numero=None):
     V1, C = mv.V1, mv.C
     exs = [e for e in exemples(V1 + "base.jsonl") if e["split"] != "test"]
     messages = {e["message"] for e in exs}
-    voc = [] if variante == "en ligne" else vocabulaire(N + "apprentissage.jsonl")
+    voc = [] if variante == "en ligne" else vocabulaire(N + "apprentissage.jsonl") + vocabulaire(C + "classes/apprentissage.jsonl", "classe")
     originaux, donnees, evaluation = donnees_du_pli(
         exs, messages if numero is None else plis(messages)[numero][0], EN_LIGNE,
         variantes_llm(V1 + "augmentation/positifs/positifs.jsonl"), numero or 0,
@@ -62,7 +62,8 @@ def apprendre(variante, numero=None):
         recours=ajoutees(C + "recours/apprentissage.jsonl", "recours"),
         parlees=ajoutees(C + "parle/apprentissage.jsonl", "parlee") + voc)
     # donnees_du_pli donne à l'ajout 1,5 fois la base, vocabulaire compris.
-    part = VARIANTES.get(variante, 1.5) / 1.5
+    n = sum(str(e["message"]).startswith(AJOUTS) for e in donnees)
+    part = (VARIANTES.get(variante, 1.5) or 1.5 * n / (n - len(voc))) / 1.5
     donnees = [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees]
     modele, _ = ajuster(originaux, donnees, evaluation or originaux[:1], graine=1, **REGLAGES)
     return elaguer(modele, ELAGAGE), evaluation
