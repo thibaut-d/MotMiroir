@@ -2,20 +2,20 @@
 les messages hors test gelé, avec les mêmes réglages.
 
 Usage : python -m entrainement.finaliser BASE.jsonl POSITIFS.jsonl VALIDATION.json SORTIE.js [--paires PAIRES.jsonl] [--courtes COURTES.jsonl]
-            [--historique PHRASES.json --bilan BILAN.json] [--complement COMPLEMENT.jsonl --variante NOM]
+            [--historique PHRASES.json --bilan BILAN.json] [--complement COMPLEMENT.jsonl --variante NOM] [--ajout AJOUT.jsonl] [--cible CIBLE.jsonl]
 """
 import argparse
 import json
 from pathlib import Path
 
-from entrainement.decision import COMPLEMENTS
-from entrainement.donnees import courtes_retenues, exemples, historiques, paires_retenues, variantes_llm
+from entrainement.decision import AJOUTS, COMPLEMENTS
+from entrainement.donnees import ajoutees, courtes_retenues, exemples, historiques, paires_retenues, variantes_llm
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, exporter
 from entrainement.validation_croisee import REGLAGES, donnees_du_pli
 
 
 def finaliser(base, positifs, validation, sortie, paires=None, courtes=None, historique=None, bilan=None,
-              complement=None, variante=None):
+              complement=None, variante=None, ajout=None, cible=None):
     retenu = json.loads(Path(validation).read_text(encoding="utf-8"))["decision"]["retenu"]
     if retenu is None:
         raise ValueError("aucune variante retenue : le nettoyage v2 a été rejeté")
@@ -28,7 +28,7 @@ def finaliser(base, positifs, validation, sortie, paires=None, courtes=None, his
             raise ValueError("le corpus historique a été mesuré avec N+llm seulement, et demande son bilan")
         retenu = "N+llm+historique"
     if complement:
-        if retenu != "N+llm+historique" or variante not in COMPLEMENTS:
+        if retenu != "N+llm+historique" or variante not in (*COMPLEMENTS, *AJOUTS):
             raise ValueError("le complément demande le corpus historique et le nom de sa variante")
         retenu = variante
     exs = [e for e in exemples(base) if e["split"] != "test"]
@@ -37,7 +37,9 @@ def finaliser(base, positifs, validation, sortie, paires=None, courtes=None, his
                                             paires_retenues(paires) if paires else (),
                                             courtes_retenues(courtes) if courtes else (),
                                             historiques(historique, bilan) if historique else (),
-                                            courtes_retenues(complement, "complement") if complement else ())
+                                            courtes_retenues(complement, "complement") if complement else (),
+                                            ajoutees(ajout) if ajout else (),
+                                            ajoutees(cible, "cible") if cible else ())
     # Seuils fixes : val ne sert qu'au contrôle des probabilités, une phrase suffit.
     modele, _ = ajuster(originaux, donnees, originaux[:1], graine=1, **REGLAGES)
     modele["version"] = f"base-v1/{retenu}/{len(messages)}-messages/" + modele["version"]
@@ -56,5 +58,7 @@ if __name__ == "__main__":
     a.add_argument("--bilan")
     a.add_argument("--complement")
     a.add_argument("--variante")
+    a.add_argument("--ajout")
+    a.add_argument("--cible")
     m = finaliser(**vars(a.parse_args()))
     print(m["version"], len(m["traits"]), "traits,", len(m["tetes"]), "têtes")

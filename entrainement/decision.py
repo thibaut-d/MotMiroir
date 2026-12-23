@@ -13,8 +13,10 @@ ALERTES_COURTES = 0.01
 PERTE_PAR_TYPE, PASSAGES_MIN = -0.05, 100  # 20 phrases, vues chacune dans 5 plis
 COMPLEMENTS = ("N+llm+complement", "N+llm+complement-equilibre")
 AJOUTS = {"N+llm+ajout-a": (0.1, 0.5), "N+llm+ajout-b": (0.1, 1), "N+llm+ajout-c": (0.5, 1),
-          "N+llm+ajout-d": (0.5, 1)}  # corpus, ajout
-SANS_SINCERES = ("N+llm+ajout-d",)
+          "N+llm+ajout-d": (0.5, 1), "N+llm+ajout-e": (0.5, 1), "N+llm+ajout-f": (0.5, 1.5)}  # corpus, ajout
+CIBLES = ("N+llm+ajout-e", "N+llm+ajout-f")
+SANS_SINCERES = ("N+llm+ajout-d", *CIBLES)
+PERTE_GRAND_TYPE, PASSAGES_GRAND = -0.02, 200  # 40 phrases, vues chacune dans 5 plis
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
                 ("N+llm+citations", "N+llm+confirmation"),
@@ -51,6 +53,19 @@ def pertes(mesures, variante, reference):
         if n >= PASSAGES_MIN:
             sortie[g] = (b - a) / n
     return sortie
+
+
+def sans_perte(mesures, variante, reference="N+llm+citations"):
+    """Condition 3 durcie : 2 points au plus sur les groupes d'au moins 40 phrases, 5 sur les plus petits."""
+    def passages(g):
+        return sum(m["reperage"].get(g, (0, 0))[1] for m in mesures[reference])
+    return all(x >= (PERTE_GRAND_TYPE if passages(g) >= PASSAGES_GRAND else PERTE_PAR_TYPE) - 1e-9
+               for g, x in pertes(mesures, variante, reference).items())
+
+
+def verdict_mesure(reference, variante):
+    """Jeu de mesure : aucun type moins bien repéré, et pas plus d'anodines colorées."""
+    return all(variante[t][0] <= n[0] if t == "anodine" else variante[t][0] >= n[0] for t, n in reference.items())
 
 
 def choisir_complement(mesures, reference="N+llm+citations", variantes=COMPLEMENTS):
@@ -100,4 +115,10 @@ def decider(mesures):
         decision["complement"] = choisir_complement(mesures)
     if all(v in mesures for v in AJOUTS):
         decision["ajout"] = choisir_complement(mesures, variantes=tuple(AJOUTS))
+    if all(v in mesures for v in CIBLES):
+        decision["cible"] = {v: {"objectif": ecart(mesures, v, "N+llm+citations", "objectif")[0] >= GARDE_FOU,
+                                 "fausses_alertes": ecart(mesures, v, "N+llm+citations", "fausses_alertes")[0] <= ALERTES_COURTES,
+                                 "types": sans_perte(mesures, v),
+                                 "pertes": {g: round(x, 3) for g, x in pertes(mesures, v, "N+llm+citations").items()}}
+                             for v in CIBLES}
     return decision
