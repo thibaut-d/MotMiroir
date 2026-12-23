@@ -15,7 +15,7 @@ from collections import Counter
 from pathlib import Path
 
 import numpy as np
-from scipy.sparse import csr_matrix
+from scipy.sparse import csr_matrix, hstack
 from sklearn.linear_model import LogisticRegression
 
 from entrainement.augmentation import augmenter
@@ -122,22 +122,25 @@ def _frequences(donnees, traits_de):
     return Counter(t for ensemble in par_source.values() for t in ensemble)
 
 
-def ajuster(originaux, donnees, val, C, min_df, graine, traits_de=traits, seuil_fixe=None):
+def ajuster(originaux, donnees, val, C, min_df, graine, traits_de=traits, seuil_fixe=None, dense_de=None):
     """Ajuste les têtes sur donnees (originaux et variantes). Le choix des têtes et
     les gravités ne dépendent que des phrases d'origine. seuil_fixe remplace le
-    réglage des seuils sur val."""
+    réglage des seuils sur val. dense_de(texte) ajoute à chaque phrase un vecteur de nombres."""
     df = _frequences(donnees, traits_de)
     vocab = sorted(t for t, n in df.items() if n >= min_df)
     index = {t: i for i, t in enumerate(vocab)}
     positifs = Counter(c for e in originaux for c in cibles(e))
     tetes_noms = sorted(n for n, k in positifs.items() if k >= MIN_POSITIFS)
     X, Xv = _matrice(donnees, index, traits_de), _matrice(val, index, traits_de)
+    if dense_de:
+        X, Xv = (hstack([M, csr_matrix(np.array([dense_de(e["texte"]) for e in exs]))], format="csr")
+                 for M, exs in ((X, donnees), (Xv, val)))
     cibles_lot = [cibles(e) for e in donnees]
     cibles_val = [cibles(e) for e in val]
     # Étiquettes partielles (corpus historique) : une tête ignore les phrases dont elle ne sait rien.
     partielles = any("connus" in e for e in donnees)
     masse = np.array([e.get("poids", 1.0) for e in donnees])
-    tetes, controle, utilises = {}, {}, set()
+    tetes, controle, utilises, denses = {}, {}, set(), {}
     for nom in tetes_noms:
         y = np.array([nom in c for c in cibles_lot], dtype=int)
         # alpha = 1/C : C est l'inverse de la régularisation L2 (scikit-learn ≥ 1.10).
@@ -150,7 +153,8 @@ def ajuster(originaux, donnees, val, C, min_df, graine, traits_de=traits, seuil_
             clf.fit(X, y)
         w = np.round(clf.coef_[0], 4)
         b = round(float(clf.intercept_[0]), 4)
-        nonnuls = [(int(j), float(w[j])) for j in np.nonzero(w)[0]]
+        nonnuls = [(int(j), float(w[j])) for j in np.nonzero(w[:len(vocab)])[0]]
+        denses[nom] = [float(x) for x in w[len(vocab):]]
         utilises.update(j for j, _ in nonnuls)
         z = Xv @ w + b
         p = 1 / (1 + np.exp(-z))
@@ -178,6 +182,8 @@ def ajuster(originaux, donnees, val, C, min_df, graine, traits_de=traits, seuil_
         "libelles": {k: v for k, v in tous_libelles.items()
                      if k in tetes or k in gravites},
     }
+    if dense_de:
+        modele.update(denses=denses, dense_de=dense_de)
     return modele, controle
 
 

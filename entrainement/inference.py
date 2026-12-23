@@ -86,6 +86,10 @@ def probabilites(modele, texte, registre, traits_de=traits):
     for i in actifs:
         for nom, w in inverse.get(i, ()):
             z[nom] += w
+    if "denses" in modele:  # essai sur les vecteurs de mots, voir entrainement/vecteurs.py
+        v = modele["dense_de"](texte)
+        for nom, w in modele["denses"].items():
+            z[nom] += sum(a * b for a, b in zip(v, w))
     return {nom: _sigmoide(v) for nom, v in z.items()}
 
 
