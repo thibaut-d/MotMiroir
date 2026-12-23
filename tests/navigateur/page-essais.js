@@ -69,6 +69,11 @@
   vrai([G.familles.A, ...Object.keys(G.criteres).filter((c) => c[0] === "A").map((c) => G.criteres[c])].some((x) => texteFiche().includes(x.court)), "famille seule : son conseil");
   taper("Tu mens.");
   vrai(texteFiche().includes(G.general), "conseil général");
+  taper("Tu fais chier...");
+  vrai(texteFiche().includes(G.familles.H.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
+  vrai(!$("#fiche .citee"), "une seule phrase signalée : pas de rappel");
+  taper("Tu mens. Tu fais chier...");
+  vrai($("#fiche .citee") && $("#fiche .citee").textContent.length > 5, "plusieurs phrases signalées : la phrase choisie est rappelée");
   taper("On se voit dimanche chez maman.");
   egal([signalees().length, $("#fiche").hidden], [0, true], "rien de signalé");
   vrai($("#resume").textContent.includes("Rien n'est signalé. Cela ne garantit pas que le message passera bien."), "sans garantie");

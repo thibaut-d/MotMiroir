@@ -9,6 +9,7 @@
   const RANG = { aucune: 0, clair: 1, moyen: 2, soutenu: 3 };
   const VERDICTS = { confirme: "Confirmé", fausse_alerte: "Fausse alerte", manque: "Ajouté par le LLM" };
   const PROCHE = 0.35; // une famille reconnue est précisée par son critère le plus probable au-dessus de ce score
+  const PISTE = 0.3; // sans raison retenue, la famille la plus probable au-dessus de ce score sert de piste
   const RAISONS_MAX = 3;
 
   function creer(balise, classe, texte) {
@@ -61,6 +62,10 @@
     }
     const raisons = codes.map((c) => ({ ...G.criteres[c], p: a.p[c] }));
     if (!raisons.length) raisons.push(...familles);
+    if (!raisons.length) {
+      const f = Object.keys(G.familles).filter((x) => x !== "G" && a.p["fam:" + x] >= PISTE).sort((x, y) => a.p["fam:" + y] - a.p["fam:" + x])[0];
+      if (f) raisons.push({ ...G.familles[f], p: a.p["fam:" + f] });
+    }
     if (!raisons.length) raisons.push({ libelle: "À relire", court: G.general, p: a.rouge });
     return raisons.sort((x, y) => (y.p ?? 0) - (x.p ?? 0)).slice(0, RAISONS_MAX);
   }
@@ -116,7 +121,7 @@
         bouton("1", "›", "Phrase signalée suivante"));
       tete.append(pas);
     }
-    fiche.append(tete, creer("p", "cache", p.texte));
+    fiche.append(tete, creer("p", liste.length > 1 ? "citee" : "cache", p.texte));
     if (v) {
       const noms = v.criteres.map((c) => G.criteres[c].libelle).join(", ");
       const bloc = creer("div", "raison");
