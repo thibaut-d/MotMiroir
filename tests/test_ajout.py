@@ -56,6 +56,10 @@ class Ajout(unittest.TestCase):
                 exs, {0}, "N+llm+ajout-d", {}, 0, historique=hist, complement=comp, ajout=aj + sincere)[1]), 0)
             ciblees = donnees_du_pli(exs, {0, 1}, "N+llm+ajout-f", {}, 0, historique=hist, complement=comp, ajout=aj + sincere,
                                      cible=[{**partiel, "message": "cible-1"}] * 2)[1]
+            polies = donnees_du_pli(exs, {0, 1}, "N+llm+ajout-g", {}, 0, historique=hist, complement=comp, ajout=aj,
+                                    cible=[{**partiel, "message": "cible-1"}], polies=[{**partiel, "message": "polie-1"}])[1]
+            self.assertAlmostEqual(sum(x["poids"] for x in polies if str(x["message"]).startswith(("ajout", "cible", "polie"))), 2)
+            self.assertEqual(sum(x["message"] == "polie-1" for x in polies), 1)
             self.assertAlmostEqual(sum(x["poids"] for x in ciblees if str(x["message"]).startswith(("ajout", "cible"))), 3)
             for nom, attendu in (("historique", h), ("ajout", a)):
                 self.assertAlmostEqual(sum(x["poids"] for x in d if str(x["message"]).startswith(nom)), attendu)

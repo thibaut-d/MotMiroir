@@ -13,9 +13,11 @@ ALERTES_COURTES = 0.01
 PERTE_PAR_TYPE, PASSAGES_MIN = -0.05, 100  # 20 phrases, vues chacune dans 5 plis
 COMPLEMENTS = ("N+llm+complement", "N+llm+complement-equilibre")
 AJOUTS = {"N+llm+ajout-a": (0.1, 0.5), "N+llm+ajout-b": (0.1, 1), "N+llm+ajout-c": (0.5, 1),
-          "N+llm+ajout-d": (0.5, 1), "N+llm+ajout-e": (0.5, 1), "N+llm+ajout-f": (0.5, 1.5)}  # corpus, ajout
+          "N+llm+ajout-d": (0.5, 1), "N+llm+ajout-e": (0.5, 1), "N+llm+ajout-f": (0.5, 1.5),
+          "N+llm+ajout-g": (0.5, 1), "N+llm+ajout-h": (0.5, 1.5)}  # corpus, ajout
 CIBLES = ("N+llm+ajout-e", "N+llm+ajout-f")
-SANS_SINCERES = ("N+llm+ajout-d", *CIBLES)
+POLIES = ("N+llm+ajout-g", "N+llm+ajout-h")
+SANS_SINCERES = ("N+llm+ajout-d", *CIBLES, *POLIES)
 PERTE_GRAND_TYPE, PASSAGES_GRAND = -0.02, 200  # 40 phrases, vues chacune dans 5 plis
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
@@ -115,10 +117,11 @@ def decider(mesures):
         decision["complement"] = choisir_complement(mesures)
     if all(v in mesures for v in AJOUTS):
         decision["ajout"] = choisir_complement(mesures, variantes=tuple(AJOUTS))
-    if all(v in mesures for v in CIBLES):
-        decision["cible"] = {v: {"objectif": ecart(mesures, v, "N+llm+citations", "objectif")[0] >= GARDE_FOU,
+    for nom, groupe in (("cible", CIBLES), ("polies", POLIES)):
+        if all(v in mesures for v in groupe):
+            decision[nom] = {v: {"objectif": ecart(mesures, v, "N+llm+citations", "objectif")[0] >= GARDE_FOU,
                                  "fausses_alertes": ecart(mesures, v, "N+llm+citations", "fausses_alertes")[0] <= ALERTES_COURTES,
                                  "types": sans_perte(mesures, v),
                                  "pertes": {g: round(x, 3) for g, x in pertes(mesures, v, "N+llm+citations").items()}}
-                             for v in CIBLES}
+                             for v in groupe}
     return decision

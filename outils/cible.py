@@ -1,10 +1,10 @@
 """Enrichissement ciblé : réunion des lots et du jeu de mesure, annotation à l'aveugle, puis tri.
 
 Usage :
-  python -m outils.cible reunir
-  python -m outils.cible trancher
+  python -m outils.cible reunir [cible | cible2]
+  python -m outils.cible trancher [cible | cible2]
 
-Règle : docs/superpowers/specs/2026-12-23-complement-base-design.md, « Quatrième essai ». Aucune phrase n'est affichée.
+Règle : docs/superpowers/specs/2026-12-23-complement-base-design.md, « Quatrième essai » et « Cinquième essai ». Aucune phrase n'est affichée.
 """
 import json
 import random
@@ -16,7 +16,8 @@ from outils.complement import PRIVE, PUBLIC, _ecrire, _lire
 from outils.corpus_historique import SEUIL_PROCHE
 from outils.phrases_courtes import forme
 
-DOSSIER, LOTS, GRAINE, PAR_TYPE, ANNOTATEURS = PUBLIC / "cible", 6, 2034, 40, 4
+GRAINE, PAR_TYPE = 2034, 40
+LOTS = {"cible": (6, 4), "cible2": (3, 2)}  # rédacteurs, annotateurs
 SEUIL_STATUT, SEUIL_CRITERE = 0.9, 0.6
 
 
@@ -25,7 +26,10 @@ def _mots(p):
 
 
 def _proche(m, autres):
-    return any(len(m & a) / len(m | a) >= SEUIL_PROCHE for a in autres if m | a)
+    # Deux ensembles de tailles trop différentes ne peuvent pas atteindre le seuil : on évite le calcul.
+    n = len(m)
+    return any(len(m & a) / len(m | a) >= SEUIL_PROCHE for a in autres
+               if n and min(n, len(a)) >= SEUIL_PROCHE * max(n, len(a)))
 
 
 def reunir(lots, mesure, reservees, connues, par_type=PAR_TYPE, graine=GRAINE):
@@ -80,31 +84,36 @@ def trancher(lignes, mesure, annotations):
     return finales, [{**l, "rejets": l["rejets"] or ([] if confirmee(l) else ["désaccord"])} for l in mesure], bilan
 
 
-def main(action):
+def main(action, nom="cible"):
+    dossier, (redacteurs, annotateurs) = PUBLIC / nom, LOTS[nom]
+
     def jsonl(f):
         return [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines()]
     if action == "reunir":
         reservees = exemples("donnees/v1/base.jsonl") + jsonl(PUBLIC / "controle.jsonl") + jsonl(PRIVE / "controle-historique.jsonl")
         connues = (reservees + jsonl(PUBLIC / "apprentissage.jsonl") + jsonl(PUBLIC / "ajout/apprentissage.jsonl")
                    + _lire(PRIVE / "corpus.json"))
-        lignes, mesure = reunir([_lire(DOSSIER / f"redaction-{k + 1}.json") for k in range(LOTS)],
-                                _lire(DOSSIER / "redaction-mesure.json"), reservees, connues)
-        _ecrire(DOSSIER / "phrases.jsonl", lignes, lignes=True)
-        _ecrire(DOSSIER / "mesure-brute.jsonl", mesure, lignes=True)
+        if nom == "cible2":
+            reservees += jsonl(PUBLIC / "cible/mesure-brute.jsonl")
+            connues += jsonl(PUBLIC / "cible/apprentissage.jsonl")
+        lignes, mesure = reunir([_lire(dossier / f"redaction-{k + 1}.json") for k in range(redacteurs)],
+                                _lire(dossier / "redaction-mesure.json") if nom == "cible" else [], reservees, connues)
+        _ecrire(dossier / "phrases.jsonl", lignes, lignes=True)
+        _ecrire(dossier / "mesure-brute.jsonl", mesure, lignes=True)
         s = [{c: l[c] for c in ("id", "registre", "texte")}
              for l in [l for l in lignes if l["verifiee"]] + [l for l in mesure if not l["rejets"]]]
         random.Random(GRAINE).shuffle(s)
-        for k in range(ANNOTATEURS):
-            _ecrire(DOSSIER / f"a-annoter-{k + 1}.json", s[k::ANNOTATEURS])
-        for nom, l in (("apprentissage", lignes), ("mesure", mesure)):
-            print(nom, len(l), Counter(x["type"] for x in l), "rejets", Counter(r for x in l for r in x["rejets"]))
+        for k in range(annotateurs):
+            _ecrire(dossier / f"a-annoter-{k + 1}.json", s[k::annotateurs])
+        for titre, l in (("apprentissage", lignes), ("mesure", mesure)):
+            print(titre, len(l), Counter(x["type"] for x in l), "rejets", Counter(r for x in l for r in x["rejets"]))
         print("à annoter", len(s))
     elif action == "trancher":
-        a, m, bilan = trancher(jsonl(DOSSIER / "phrases.jsonl"), jsonl(DOSSIER / "mesure-brute.jsonl"),
-                               [x for k in range(ANNOTATEURS) for x in _lire(DOSSIER / f"annotations-{k + 1}.json")])
-        _ecrire(DOSSIER / "apprentissage.jsonl", a, lignes=True)
-        _ecrire(DOSSIER / "mesure.jsonl", m, lignes=True)
-        _ecrire(DOSSIER / "bilan.json", bilan)
+        a, m, bilan = trancher(jsonl(dossier / "phrases.jsonl"), jsonl(dossier / "mesure-brute.jsonl"),
+                               [x for k in range(annotateurs) for x in _lire(dossier / f"annotations-{k + 1}.json")])
+        _ecrire(dossier / "apprentissage.jsonl", a, lignes=True)
+        _ecrire(dossier / "mesure.jsonl", m, lignes=True)
+        _ecrire(dossier / "bilan.json", bilan)
         for t, b in bilan.items():
             print(t, b)
         print("apprentissage", Counter(l["type"] for l in a if not l["rejets"]), "mesure", Counter(l["type"] for l in m if not l["rejets"]))
