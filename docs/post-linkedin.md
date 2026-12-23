@@ -6,6 +6,8 @@ Vérifié le 22 décembre 2026 sur 15 vrais appels à GPT-6.1 Sol : de 0,14 à 0
 
 **Chiffres mis à jour le 23 décembre 2026**, après la mise en ligne de la version 3 du modèle. Deux passages sont nouveaux et restent à relire par le porteur : la phrase sur les 24 %, et celle sur le corpus de 2021.
 
+**À reprendre avec la version 4 du modèle**, si elle est mise en ligne : 838 Ko au lieu de 753, 22 % au lieu de 24, et « Tu es un ange » au lieu de « Tu es un amour », qui ne l'inquiète plus. Le texte ci-dessous n'a pas été modifié.
+
 ---
 
 J'aime les LLM, mais je n'ai pas envie d'en appeler un à chaque phrase.

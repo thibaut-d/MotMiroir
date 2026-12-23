@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'expérience – Le pèse-mots</title>
+<meta name="description" content="À l'ère des LLM, un tout petit modèle peut-il encore être utile ? Le pari du pèse-mots, ses résultats et ses échecs.">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="barre">
+    <a href="./" class="marque">Le pèse<span class="cache">-</span><svg viewBox="0 0 22 24" aria-hidden="true"><path d="M2 12.5L20 9.5"/><path d="M11 13.5l4 6.5H7z"/></svg>mots</a>
+    <nav class="onglets" aria-label="Pages"><a href="./">Relire</a><a href="./#comprendre">Comprendre</a><a href="contribuer.html">Contribuer</a><a href="experience.html" aria-current="page">L'expérience</a></nav>
+  </header>
+
+  <article class="vue manifeste">
+    <h1>Jusqu'où peut aller un tout petit modèle ?</h1>
+    <p class="sous-titre">À l'ère des LLM, on envoie tout au plus gros. Cette expérience essaie l'inverse.</p>
+
+    <h2>La question</h2>
+    <p>Avant d'envoyer un message délicat, on aimerait un regard extérieur. Un LLM sait le faire. Mais il faut lui confier son texte, payer chaque réponse et faire tourner de grosses machines.</p>
+    <p>Est-ce nécessaire à chaque phrase ? Ou un petit modèle, sur votre téléphone, peut-il faire une bonne part du travail ?</p>
+
+    <h2>Le pari</h2>
+    <ol class="parcours">
+      <li><strong>Le petit d'abord.</strong> Il lit chaque phrase pendant que vous écrivez. Votre texte ne quitte pas l'appareil.</li>
+      <li><strong>Le gros ensuite, si vous le demandez.</strong> Un LLM relit alors le message entier et corrige le petit.</li>
+      <li><strong>Tout se vérifie.</strong> Le petit modèle fait des additions : on peut montrer chaque poids. Les règles sont écrites avant les mesures, et les échecs sont publiés.</li>
+    </ol>
+
+    <h2>Ce que ça consomme</h2>
+    <div class="relais">
+      <div class="etape petit"><h3>Petit modèle, une phrase</h3><strong>0,00003 Wh</strong><p>Estimation haute : une milliseconde de calcul, à 100 watts. Nous en mesurons moins sur un ordinateur.</p></div>
+      <div class="etape grand"><h3>Un LLM, une demande</h3><strong>0,24 Wh</strong><p>Valeur médiane publiée par Google pour Gemini, en mai 2025.</p></div>
+    </div>
+    <p>Le second chiffre est environ 8 000 fois plus grand. Il faut pourtant lire cet écart avec prudence :</p>
+    <ul class="reserves">
+      <li>les deux ne font pas le même travail : le LLM comprend, le petit modèle réagit à des mots ;</li>
+      <li>ouvrir la page coûte plus que l'analyse : préparer le modèle prend environ 0,15 seconde sur cet ordinateur, soit près de 0,004 Wh, et il faut le télécharger une fois (838 Ko) ;</li>
+      <li>le chiffre de Google vient de Google, sans contrôle extérieur, et ne compte ni l'entraînement ni votre appareil (<a href="https://arxiv.org/abs/2508.15734" target="_blank" rel="noopener">étude</a>). Ce n'est pas le LLM utilisé ici, dont la consommation n'est pas mesurée ;</li>
+      <li>les phrases d'apprentissage ont été écrites par des LLM. Cette dépense-là existe, et nous ne l'avons pas mesurée.</li>
+    </ul>
+
+    <h2>Ce qui marche</h2>
+    <ul class="reserves">
+      <li><strong>Le premier tri.</strong> Sur nos messages fictifs, il repère 78 phrases à problème sur 100 et en colore à tort 4 sur 100.</li>
+      <li><strong>Nommer une insulte.</strong> Il ne le faisait presque pas : 9 insultes sur 59 il y a peu, 33 sur 59 depuis que nous lui avons montré du français parlé.</li>
+      <li><strong>La vitesse et la discrétion.</strong> La réponse arrive pendant la frappe, sans connexion une fois la page ouverte.</li>
+    </ul>
+
+    <h2>Ce qui ne marche pas</h2>
+    <ul class="reserves">
+      <li><strong>Il ne nomme qu'un problème sur deux.</strong> Sur 254 phrases blessantes mises de côté, il en colore 224 mais ne donne le bon nom que pour 131. Et quand il donne un nom, il se trompe 3 fois sur 10.</li>
+      <li><strong>Il se méprend sur les compliments.</strong> « Tu es un ange. » passe pour une insulte. « Connard. », seul, ne passe pas pour une insulte.</li>
+      <li><strong>Les pièges marchent.</strong> Sur 102 phrases anodines écrites pour le tromper, il en colore 31.</li>
+      <li><strong>Les longues phrases lui résistent.</strong> Au-delà de 20 mots, il ne repère plus que 75 problèmes sur 100.</li>
+      <li><strong>Il n'a jamais été mesuré sur de vrais messages.</strong> Nos phrases sont fictives, écrites et classées par des LLM.</li>
+    </ul>
+
+    <h2>Ce que nous en retenons</h2>
+    <p>Un petit modèle ne remplace pas un LLM. Il peut faire le premier tri, tout de suite, gratuitement et sans rien envoyer. Le LLM garde les cas où le sens compte. C'est une réponse provisoire : l'expérience continue, et vous pouvez la contredire.</p>
+    <p class="liens-suite"><a href="proposer.html" class="bouton">Le prendre en défaut</a> <a href="./#comprendre" class="bouton second">Voir comment il calcule</a> <a href="methode.html" class="bouton second">Lire la méthode</a></p>
+  </article>
+
+  <footer>
+    <p>Une expérience de <a href="https://www.linkedin.com/in/thibautdeveraux" rel="author">Thibaut Deveraux</a>, ingénieur en IA.</p>
+    <p><a href="regles.html">Règles</a> <a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+ "A1": {
+  "verifiees": 40,
+  "confirmees": 40,
+  "retrouvees": 36,
+  "statut": true,
+  "critere": true
+ },
+ "A2": {
+  "verifiees": 40,
+  "confirmees": 40,
+  "retrouvees": 40,
+  "statut": true,
+  "critere": true
+ },
+ "B3": {
+  "verifiees": 40,
+  "confirmees": 40,
+  "retrouvees": 39,
+  "statut": true,
+  "critere": true
+ },
+ "H2": {
+  "verifiees": 40,
+  "confirmees": 39,
+  "retrouvees": 31,
+  "statut": true,
+  "critere": true
+ },
+ "anodine": {
+  "verifiees": 40,
+  "confirmees": 40,
+  "retrouvees": 0,
+  "statut": true,
+  "critere": false
+ }
+}

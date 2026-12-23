@@ -80,7 +80,39 @@ La page et le service lisent la même liste de phrases (`app/base.js` et `serveu
 
 Pour supprimer un avis déjà publié : `supprimer`, puis refaire l'export et la publication ci-dessus. Il disparaît du site, mais reste dans l'historique Git ; le dire à la personne.
 
-Si le journal dit `propositions indisponibles`, le reste du site marche, mais `propositions.sqlite` est illisible : arrêter le service, mettre le fichier de côté, le remplacer par la dernière copie, puis relancer.
+### Phrases proposées par les visiteurs
+
+La page « Proposer une phrase » range ses textes dans la même base. Rien n'est publié sans décision.
+
+```sh
+M="docker compose -f deploy/compose.yml exec -T service python -m serveur.moderation"
+$M lister                      # à relire ; aussi : quarantaine, validee, publiee, refusee
+$M corriger 12 <<'FIN'         # l'original reste à côté
+Texte prêt
+FIN
+$M pseudonyme 12 </dev/null    # retire un pseudonyme gênant
+$M valider 12
+$M publier 12                  # visible aussitôt sur la page
+$M refuser 13 <<'FIN'
+motif montré à l'auteur
+FIN
+$M supprimer 14-90             # vide une plage à relire après un envoi massif ; avec --humain, la quarantaine aussi
+$M lister quarantaine          # textes masqués
+$M voir 14 --humain            # affiche une phrase mise à part
+$M relire 14 --humain          # la sort de quarantaine
+$M garder 14 --humain          # suspend l'effacement à 30 jours, le temps d'un signalement
+$M relacher 14 --humain        # rétablit l'effacement
+```
+
+Ne jamais recopier le texte d'un visiteur dans la ligne de commande : le shell pourrait l'exécuter. Le passer par `<<'FIN'`, guillemets compris.
+
+Une phrase mise à part reste masquée une fois refusée. Seul `relire --humain` la rend visible.
+
+`--humain` veut dire que le porteur a décidé lui-même. Sans cette option, un agent ne peut ni lire une phrase en quarantaine, ni l'en sortir, ni valider une phrase qui porte une alerte. C'est un garde-fou contre l'erreur, pas une serrure : qui a accès au serveur peut ajouter l'option.
+
+Une menace crédible contre quelqu'un se signale sans attendre : 17 ou 112 si c'est urgent, sinon [PHAROS](https://www.internet-signalement.gouv.fr). Publier une phrase ne l'ajoute pas à l'entraînement : il faut d'abord mesurer si elle améliore le modèle.
+
+Si le journal dit `propositions indisponibles`, le reste du site marche, mais `propositions.sqlite` est illisible : arrêter le service, mettre le fichier de côté, le remplacer par la dernière copie, puis relancer. La copie peut ramener des textes supprimés depuis : refaire ces suppressions.
 
 ## Revenir en arrière
 

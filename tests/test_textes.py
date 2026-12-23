@@ -4,6 +4,8 @@ import unittest
 from html import unescape
 from pathlib import Path
 
+from entrainement.inference import analyser, charger_modele
+
 RACINE = Path(__file__).resolve().parent.parent
 INDEX = (RACINE / "app" / "index.html").read_text(encoding="utf-8").replace("\u00a0", " ")
 METHODE = (RACINE / "app" / "methode.html").read_text(encoding="utf-8").replace("\u00a0", " ")
@@ -24,21 +26,41 @@ class Textes(unittest.TestCase):
         self.assertEqual(ligne("Messages fictifs"), ["78", "4"])
         self.assertIn("repère 78 % des phrases à colorer et colore à tort 4 %", RAPPORT)
         decision = json.loads((RACINE / "entrainement/validation-croisee.json").read_text(encoding="utf-8"))
-        plis = decision["mesures"]["N+llm+ajout-g-livre"].values()
+        plis = decision["mesures"]["N+llm+ajout-n"].values()
         self.assertEqual([str(round(100 * sum(p[c] for p in plis) / 25)) for c in ("rouge_rappel", "fausses_alertes")], ["78", "4"])
-        c = json.loads((RACINE / "donnees/v1/complement/resultat-controle-livre.json").read_text(encoding="utf-8"))["variante"]
+        c = json.loads((RACINE / "donnees/v1/complement/resultat-controle-nommer.json").read_text(encoding="utf-8"))["variante"]
         def part(*n):
             return str(round(100 * sum(x[0] for x in n) / sum(x[1] for x in n)))
         self.assertEqual(ligne("187 phrases"), [part(c["historique"]["blessante"]), part(c["historique"]["anodine"])])
         q, l = c["fictif"]["question"], c["fictif"]["longue"]
         self.assertEqual(ligne("198 questions"), [part(q["blessante"], l["blessante"]), part(q["anodine"], l["anodine"])])
-        for texte in ("753 Ko", "0,4 ms", "de 0,26 à 0,35", "540 messages", "696", "4 986", "9 844", "48 "):
+        for texte in ("838 Ko", "0,5 ms", "de 0,26 à 0,35", "540 messages", "696", "6 108", "9 844", "48 "):
             self.assertIn(texte, METHODE)
             self.assertIn(texte.replace("de 0,26 à 0,35", "0,26"), RAPPORT)
         self.assertIn("| Fausses alertes | 13,3 % | **7,9 %** |", RAPPORT)
         self.assertIn("| Rappel rouge | 0,799 | 0,732 |", RAPPORT)
         self.assertEqual(re.findall(r'data-nombre="(\d+)"', INDEX), ligne("Messages fictifs"))
         self.assertEqual(re.findall(r"<figcaption>(\d+) ", INDEX), ligne("Messages fictifs"))
+
+    def test_chiffres_de_l_experience(self):
+        texte = re.sub(r"<[^>]+>", "", (RACINE / "app/experience.html").read_text(encoding="utf-8").replace("\u00a0", " "))
+        r = json.loads((RACINE / "donnees/v1/complement/parle/resultat-controle.json").read_text(encoding="utf-8"))
+        avant, n = r["reference"]["reunis"], r["modele-n"]["types"]["reunis"]
+        self.assertTrue(r["modele-n"]["accepte"])
+        types = [t for t in n if t not in ("anodine", "affiches", "accuse")]
+        colores, nommes, total = (sum(n[t][i] for t in types) for i in range(3))
+        self.assertIn(f"Sur {total} phrases blessantes mises de côté, il en colore {colores} mais ne donne le bon nom que pour {nommes}.", texte)
+        self.assertIn(f"{avant['A2'][1]} insultes sur {avant['A2'][2]} il y a peu, {n['A2'][1]} sur {n['A2'][2]} depuis", texte)
+        self.assertIn(f"Sur {n['anodine'][2]} phrases anodines écrites pour le tromper, il en colore {n['anodine'][0]}.", texte)
+        self.assertEqual(ligne(f"{total + n['anodine'][2]} phrases"), [str(round(100 * colores / total)), str(round(100 * n["anodine"][0] / n["anodine"][2]))])
+        self.assertEqual(round(10 * n["affiches"][0] / n["affiches"][1]), 7)
+        plis = json.loads((RACINE / "entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"]["N+llm+ajout-n"].values()
+        longues = [sum(p["reperage"]["21+ mots"][i] for p in plis) for i in (0, 1)]
+        self.assertIn(f"que {round(100 * longues[0] / longues[1])} problèmes sur 100", texte)
+        self.assertIn("il repère 78 phrases à problème sur 100 et en colore à tort 4 sur 100", texte)
+        modele = charger_modele(RACINE / "app/modele-donnees.js")
+        self.assertIn("A2", analyser(modele, "Tu es un ange.", "proche")["criteres"])
+        self.assertEqual(analyser(modele, "Connard.", "proche")["teinte"], "aucune")
 
     def test_fournisseur_nomme_pres_du_bouton(self):
         apres = INDEX[INDEX.index('id="demander"'):][:400]
@@ -74,12 +96,18 @@ class Textes(unittest.TestCase):
 
     def test_marque_et_icone(self):
         self.assertTrue((RACINE / "app" / "icone.svg").is_file())
-        for page in ("index.html", "contribuer.html", "regles.html", "methode.html", "contact.html"):
+        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html", "methode.html", "contact.html"):
             html = (RACINE / "app" / page).read_text(encoding="utf-8")
             self.assertIn('<link rel="icon" href="icone.svg"', html, page)
             marque = re.search(r'class="marque">(.*?)</(?:a|strong)>', html)
             if page not in ("methode.html", "contact.html"):  # ces deux pages n'ont pas de barre
                 self.assertEqual(re.sub(r"<[^>]+>", "", marque[1]), "Le pèse-mots", page)
+
+    def test_memes_onglets_partout(self):
+        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html"):
+            html = (RACINE / "app" / page).read_text(encoding="utf-8")
+            nav = re.search(r'<nav class="onglets".*?</nav>', html)[0]
+            self.assertEqual(re.findall(r">([^<]+)</a>", nav), ["Relire", "Comprendre", "Contribuer", "L'expérience"], page)
 
     def test_licence_et_effacement_annonces(self):
         avant = CONTRIBUER[:CONTRIBUER.index('id="envoyer"')]

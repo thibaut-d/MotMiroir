@@ -188,7 +188,10 @@ a.marque { color: inherit; font-weight: 700; text-decoration: none; }
 @media (max-width: 27rem) {
   .barre { flex-wrap: wrap; gap: 0.5rem; }
   .onglets { width: 100%; }
-  .onglets a { flex: 1; padding-inline: 0.3rem; text-align: center; }
+  .onglets a { flex: 1 0 auto; padding-inline: 0.35rem; font-size: 0.85rem; text-align: center; }
+}
+@media (max-width: 21.5rem) {
+  .onglets { display: grid; grid-template-columns: 1fr 1fr; border-radius: 1.4rem; }
 }
 
 /* Contribuer */
@@ -285,3 +288,19 @@ a.marque { color: inherit; font-weight: 700; text-decoration: none; }
 .jauge-cours progress::-moz-progress-bar { background: var(--pour); }
 .jauge-cours span { position: absolute; left: 50%; top: -0.2rem; height: 1.2rem; border-left: 2px solid var(--encre); padding: 1.05rem 0 0 0.4rem; color: var(--doux); font-size: 0.85rem; line-height: 1; white-space: nowrap; }
 .liens-suite { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+/* Proposer une phrase */
+.sous-onglets { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+.sous-onglets a { min-height: 2.75rem; padding: 0.65rem 0.5rem; border: 2px solid var(--trait); border-radius: 0.8rem; color: var(--encre); font-size: 0.95rem; font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none; }
+.sous-onglets a[aria-current] { border-color: var(--accent); }
+.propositions { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+.propositions li { background: var(--feuille); border-radius: 1rem; padding: 0.9rem 1rem; display: grid; gap: 0.5rem; justify-items: start; }
+.propositions .fiche-tete { width: 100%; }
+.propos { white-space: pre-line; overflow-wrap: anywhere; }
+.statut { border: 1px solid var(--doux); border-radius: 99px; padding: 0.2rem 0.75rem; font-size: 0.9rem; }
+.s-publiee, .s-validee { background: var(--accent); border-color: var(--accent); color: var(--sur-accent); }
+.lien { min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--accent); text-decoration: underline; }
+.parcours { margin: 0; padding-left: 1.4rem; display: grid; gap: 0.6rem; }
+#lien { width: 100%; min-height: 2.75rem; padding: 0.6rem 0.8rem; border: 1px solid var(--doux); border-radius: 0.7rem; background: var(--fond); font-size: 0.9rem; }
+#etat:focus, #etat-miennes:focus { outline: none; }
+.fort { font-weight: 700; }

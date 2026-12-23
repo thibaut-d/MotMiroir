@@ -8,6 +8,7 @@ from pathlib import Path
 
 from serveur.compteur import Compteur
 from serveur.fournisseurs import Simule
+from serveur.phrases import Phrases
 from serveur.propositions import Propositions
 from serveur.service import ENTETE_IP, Requete, creer_serveur
 
@@ -44,7 +45,8 @@ def main():
         print("http://localhost:8766", flush=True)
         creer_serveur(8766, compteur, [Simule()], lambda mail: None, "http://localhost:8766", "de@example.test",
                       "a@example.test", hote="127.0.0.1", requete=Locale,
-                      propositions=Propositions(Path(d) / "propositions.sqlite")).serve_forever()
+                      propositions=Propositions(Path(d) / "propositions.sqlite"),
+                      phrases_proposees=Phrases(Path(d) / "propositions.sqlite")).serve_forever()
 
 
 if __name__ == "__main__":

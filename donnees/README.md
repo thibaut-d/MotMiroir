@@ -49,6 +49,10 @@ Les consignes données aux rédacteurs et aux annotateurs sont résumées dans l
 
 Les propositions des visiteurs arrivent par la page Contribuer. Celles qui sont acceptées s'exportent dans `v1/relectures.jsonl` (voir [l'installation](../deploy/README.md)). `python -m outils.extraire_base` met alors la page à jour. Le test gelé n'est jamais montré.
 
+## Phrases proposées
+
+Les phrases envoyées depuis la page « Proposer une phrase » n'entrent pas dans ces fichiers. Une fois modérées, elles paraissent sur la page. Elles ne serviront à l'entraînement qu'après annotation et mesure, comme les autres.
+
 ## Licence
 
 Les messages de `v0` et `v1`, leurs annotations et les relectures sont sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) (décision du 23 décembre 2026). Le corpus de 2021 n'est ni publié ni couvert par cette licence.

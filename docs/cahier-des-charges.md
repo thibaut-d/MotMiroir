@@ -104,6 +104,8 @@ Les mainteneurs acceptent ou refusent chaque proposition, et la décision est tr
 - La base et les contributions sont sous licence CC BY 4.0.
 - Les contributeurs n’ont pas de compte. Le pseudonyme est facultatif.
 - Une proposition et son commentaire restent privés jusqu’à la décision du porteur.
+- Un visiteur peut aussi proposer une phrase ou un message ([conception](superpowers/specs/2026-12-23-nommer-experience-propositions-design.md)). Un tri automatique met en quarantaine les propos haineux et les menaces graves, qu’un humain relit. Un lien secret remplace le compte.
+- Toute contribution est tenue pour suspecte : elle ne modifie ni la base ni le modèle sans décision.
 
 **À décider.**
 - Le choix du ou des LLM d’annotation, et leur coût.

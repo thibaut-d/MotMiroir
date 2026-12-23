@@ -42,6 +42,21 @@ Celle en ligne, plus les 600 phrases « menaces et grossièretés », plus ce lo
 
 Si la règle échoue, le modèle en ligne reste, et le porteur est informé.
 
+### Amendement, écrit après les jeux de mesure et avant toute ouverture du contrôle
+
+k et l remplissent les conditions 3 à 6. Mais une phrase témoin du porteur, « Tu ranges jamais ta chambre. », y reçoit aussi « insulte ». Cause : les phrases ajoutées disent « oui » à leur critère et ne disent rien des autres. La tête « insulte » n'apprend donc que des « oui » en français familier. Or les annotateurs n'ont noté aucune insulte dans les 40 généralisations vérifiées.
+
+`N+llm+ajout-m` et `N+llm+ajout-n` remplacent k et l, retirées avant la fin de leurs plis. Mêmes données et mêmes poids, mais :
+
+- une phrase vérifiée apporte toutes ses réponses, telles que notées à l'aveugle ;
+- pour les autres, un critère noté dans 5 % au plus des phrases vérifiées de leur type vaut « non ».
+
+Règle inchangée, plus une condition, **3 bis** : sur les deux jeux de mesure réunis, une insulte ou un jugement sur la personne ne s'affiche à tort (non noté par l'annotateur) pas plus de deux fois plus souvent qu'avec le modèle en ligne, par critère affiché. Ces jeux ont maintenant servi à orienter une correction : seul le contrôle fait foi.
+
+### Résultat
+
+m et n remplissent les conditions 1 à 6, 3 bis comprise. n nomme le plus de problèmes sur les jeux de mesure (137 contre 134) : elle seule est passée au contrôle, une fois. Elle le réussit : 131 problèmes nommés sur 254 contre 46, 224 colorés contre 214, 31 anodines colorées sur 102 contre 39, 70 % des critères affichés justes contre 46 %. Insulte ou jugement affichés à tort : 12 sur 66 contre 8 sur 23. Poids : 854 270 octets compressés. **n est adoptée** ; le détail est dans [le rapport](../../../entrainement/README.md).
+
 ## 2. L'onglet « L'expérience »
 
 Page `experience.html`, quatrième onglet. Public : LinkedIn. Elle dit la question, le pari, ce qui marche, ce qui ne marche pas, puis comment vérifier soi-même.
@@ -56,12 +71,12 @@ Page `experience.html`, quatrième onglet. Public : LinkedIn. Elle dit la questi
 
 - **Compte facultatif** : mots de passe ou courriels à protéger, pour quelques contributeurs. Écarté.
 - **GitHub** : exige un compte et publie tout de suite. Écarté.
-- **Lien secret de suivi (retenu)** : un code tiré au hasard par le serveur, montré une fois, gardé dans le navigateur. Le serveur n'en garde que l'empreinte.
+- **Lien secret de suivi (retenu)** : un code tiré au hasard par le navigateur, qui le garde. Il est envoyé avec la proposition. Le serveur n'en garde que l'empreinte.
 
 ### Statuts
 
 ```text
-recue ──► a_relire ──► validee ──► publiee
+envoi, tri ──► a_relire ──► validee ──► publiee
       └─► quarantaine ──► a_relire | refusee
 a_relire ──► refusee | quarantaine
 ```

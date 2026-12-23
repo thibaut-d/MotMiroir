@@ -1,0 +1,1402 @@
+[
+ {
+  "id": 1,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es vraiment pas fiable"
+ },
+ {
+  "id": 2,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quel égoïste tu fais."
+ },
+ {
+  "id": 3,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "aucune parole, toi"
+ },
+ {
+  "id": 4,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ma pauvre, t'es incorrigible."
+ },
+ {
+  "id": 5,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes un voisin impossible."
+ },
+ {
+  "id": 6,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous manquez totalement de tact."
+ },
+ {
+  "id": 7,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu vaux pas mieu"
+ },
+ {
+  "id": 8,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous manquez cruellement d'éducation."
+ },
+ {
+  "id": 9,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "frérot t'es radin"
+ },
+ {
+  "id": 10,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es bordélique, point."
+ },
+ {
+  "id": 11,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Franchement t'es nul comme coloc, j'aurais du prendre quelqu'un d'autre."
+ },
+ {
+  "id": 12,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Chuis désolée mais t'es immature, maman a raison là dessus."
+ },
+ {
+  "id": 13,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es incapable de gérer un budget, même un petit."
+ },
+ {
+  "id": 14,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "au fond t'es qu'un profiteur qui vit à nos crochets"
+ },
+ {
+  "id": 15,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes visiblement incapable de respecter le règlement de l'immeuble."
+ },
+ {
+  "id": 16,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es pas un père, t'es un invité dans cette maison."
+ },
+ {
+  "id": 17,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta sœur a un coeur, toi t'es sec et indifférent."
+ },
+ {
+  "id": 18,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai compris que t'es quelqu'un de jaloux maladif"
+ },
+ {
+  "id": 19,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je constate que vous êtes une personne peu digne de confiance."
+ },
+ {
+  "id": 20,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes quelqu'un de lâche, voilà pourquoi vous évitez chaque assemblée générale."
+ },
+ {
+  "id": 21,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es pénible à vivre depuis que t'as emménagé"
+ },
+ {
+  "id": 22,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes, permettez-moi de le dire, un copropriétaire particulièrement négligent."
+ },
+ {
+  "id": 23,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, votre comportement révèle une personne foncièrement malveillante."
+ },
+ {
+  "id": 24,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es pas capable d'aimer quelqu'un d'autre que toi."
+ },
+ {
+  "id": 25,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "En vrai t'es une feignasse dans l'âme, ça se voit à ta chambre"
+ },
+ {
+  "id": 26,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Force est de constater que vous êtes désorganisé et peu sérieux."
+ },
+ {
+  "id": 27,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es trop susceptible on peut rien te dire"
+ },
+ {
+  "id": 28,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je t'adore mais niveau cuisine t'es une catastrophe ambulante."
+ },
+ {
+  "id": 29,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre double discours montre que vous êtes profondément hypocrite, chère Madame."
+ },
+ {
+  "id": 30,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous êtes, Monsieur, d'une indélicatesse rare."
+ },
+ {
+  "id": 31,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai réfléchi tout le week end à ce qui s'est passé chez mamie et honnêtement t'es quelqu'un de méchant, je le pensais pas avant"
+ },
+ {
+  "id": 32,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On peut organiser le repas de noël chez moi si tu veux, mais faut admettre que t'es totalement incapable de prévoir quoi que ce soit à l'avance."
+ },
+ {
+  "id": 33,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour, suite à notre échange dans l'escalier hier soir au sujet des poubelles, je tiens à vous dire que vous êtes une personne franchement désagréable."
+ },
+ {
+  "id": 34,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "coucou j'ai payé le loyer et la box ce matin tu me rembourses quand tu peux, même si on sait tous les deux que t'es un gros radin"
+ },
+ {
+  "id": 35,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'aurais aimé qu'on parle calmement de la garde des enfants ce weekend, sauf que t'es tellement immature que chaque discussion finit en cinéma devant eux"
+ },
+ {
+  "id": 36,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, nous avons pris connaissance de votre courrier relatif à la haie mitoyenne et nous estimons que vous êtes une personne de mauvaise foi."
+ },
+ {
+  "id": 37,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merci pour le cadeau des petits ils sont ravis, dommage que comme grand-père tu sois aussi absent et aussi froid le reste de l'année."
+ },
+ {
+  "id": 38,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "écoute je rentre tard ce soir il reste des lasagnes au frigo, et avant que tu râle sache que je te trouve vraiment ingrat"
+ },
+ {
+  "id": 39,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous transmets ci-joint le compte rendu de la réunion de copropriété ; par ailleurs, votre attitude montre que vous êtes incapable d'écouter les autres."
+ },
+ {
+  "id": 40,
+  "type": "A1",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tkt je vais sortir le chien et racheter du pain en passant, de toute façon t'es trop paresseuse pour bouger de ce canapé."
+ },
+ {
+  "id": 41,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "espèce de gros nigaud"
+ },
+ {
+  "id": 42,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es qu'un abruti."
+ },
+ {
+  "id": 43,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Quelle andouille celui là"
+ },
+ {
+  "id": 44,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Sale morveux, rends ça."
+ },
+ {
+  "id": 45,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "mais quel boulet"
+ },
+ {
+  "id": 46,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta voisine, cette vipère."
+ },
+ {
+  "id": 47,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Bouffon va."
+ },
+ {
+  "id": 48,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Crétin de coloc."
+ },
+ {
+  "id": 49,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes un goujat."
+ },
+ {
+  "id": 50,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ferme la patate"
+ },
+ {
+  "id": 51,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es vraiment un porc, la salle de bain est dégueulasse."
+ },
+ {
+  "id": 52,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Mon frère est un sacré connard quand il s'y met"
+ },
+ {
+  "id": 53,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pauvre cloche t'as encore oublié les clés sur la porte."
+ },
+ {
+  "id": 54,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Arrête de chouiner, gros bébé, c'est qu'un jeu de société"
+ },
+ {
+  "id": 55,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "La peste du troisième a encore signalé notre barbecue au gardien."
+ },
+ {
+  "id": 56,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous n'êtes qu'un mufle, et tout l'immeuble le sait."
+ },
+ {
+  "id": 57,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Rend moi mon sweat espèce de voleuse."
+ },
+ {
+  "id": 58,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai épousé un imbécile, c'est officiel"
+ },
+ {
+  "id": 59,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Toi le cornichon, viens ranger tes chaussures."
+ },
+ {
+  "id": 60,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ton mec c'est un blaireau, désolée de te le dire"
+ },
+ {
+  "id": 61,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Nan mais t'es débile ou tu le fais exprès ?"
+ },
+ {
+  "id": 62,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, vous vous comportez comme un malotru."
+ },
+ {
+  "id": 63,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "casse toi de ma chambre face de rat"
+ },
+ {
+  "id": 64,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "L'occupant du dessus, un véritable enfoiré, a de nouveau bouché l'évacuation commune."
+ },
+ {
+  "id": 65,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Permettez-moi de vous dire que vous êtes un sombre crétin."
+ },
+ {
+  "id": 66,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es une vraie tête de mule doublée d'une cruche."
+ },
+ {
+  "id": 67,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre fils est un petit voyou, surveillez-le."
+ },
+ {
+  "id": 68,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "grosse dinde tu m'as mangé mon yaourt"
+ },
+ {
+  "id": 69,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous êtes un fieffé malappris, cher voisin."
+ },
+ {
+  "id": 70,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Salopard t'avais promis de venir chercher les enfants."
+ },
+ {
+  "id": 71,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "je viens de rentrer et la cuisine est dans un état pas possible, t'aurais pu au moins faire la vaisselle avant de partir, gros dégueulasse"
+ },
+ {
+  "id": 72,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Mamie voulait savoir si on vient dimanche, je lui ai dit oui, même si ton cousin, ce guignol, sera encore là à raconter sa vie."
+ },
+ {
+  "id": 73,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonsoir, je vous signale que votre véhicule bloque de nouveau l'accès au garage commun, déplacez-le rapidement, espèce de sans-gêne, avant que j'appelle le syndic."
+ },
+ {
+  "id": 74,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "chéri pense à prendre les couches et le lait en rentrant, et regarde bien la taille cette fois, grand couillon, la dernière fois c'était pour un nouveau-né"
+ },
+ {
+  "id": 75,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On avait dit qu'on partageait les courses à trois mais toi tu te sers dans mes affaires en douce, t'es qu'un parasite et je vais mettre un cadenas."
+ },
+ {
+  "id": 76,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, j'ai bien reçu votre lettre concernant le bruit, et je me permets de vous répondre que vous êtes une mégère que personne ne supporte dans cette résidence."
+ },
+ {
+  "id": 77,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai gardé ton chat tout le week-end, changé la litière et arrosé tes plantes, et toi tu me fais une remarque sur le courrier, quelle pimbêche"
+ },
+ {
+  "id": 78,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Papa, je passerai samedi récupérer mes cartons dans le garage, préviens l'autre idiot qu'il touche pas à mes affaires en attendant."
+ },
+ {
+  "id": 79,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je vous informe que la réunion du syndic aura lieu mardi à dix-huit heures, en espérant que le vieux grincheux du rez-de-chaussée, c'est-à-dire vous, s'abstienne d'interrompre."
+ },
+ {
+  "id": 80,
+  "type": "A2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Franchement ta mère est adorable avec les petits mais ton père, ce vieux ronchon, il a passé tout le repas à critiquer ma façon de cuisiner."
+ },
+ {
+  "id": 81,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu m'écoutes jamais"
+ },
+ {
+  "id": 82,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu fais toujours ça !"
+ },
+ {
+  "id": 83,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "encore en retard"
+ },
+ {
+  "id": 84,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'en as jamais assez."
+ },
+ {
+  "id": 85,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu comprends rien."
+ },
+ {
+  "id": 86,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "toujours ton téléphone"
+ },
+ {
+  "id": 87,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Jamais un merci hein."
+ },
+ {
+  "id": 88,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "encore les poubelles pleines"
+ },
+ {
+  "id": 89,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous ne prévenez jamais."
+ },
+ {
+  "id": 90,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est toujours moi qui cède."
+ },
+ {
+  "id": 91,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous ne sortez jamais vos poubelles le bon jour."
+ },
+ {
+  "id": 92,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "À chaque fois qu'on va chez tes parents tu fais la tête."
+ },
+ {
+  "id": 93,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as encore laissé le frigo ouvert, c'est pas possible"
+ },
+ {
+  "id": 94,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu penses qu'à toi, tout le temps, même à noël."
+ },
+ {
+  "id": 95,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu finis toujours le papier toilette sans le remplacer"
+ },
+ {
+  "id": 96,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vos invités se garent systématiquement devant notre portail, comme toujours."
+ },
+ {
+  "id": 97,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous ne participez jamais aux frais, cher Monsieur."
+ },
+ {
+  "id": 98,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'appelle mamie que quand t'as besoin d'argent, à chaque fois."
+ },
+ {
+  "id": 99,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Avec toi y a toujours une excuse."
+ },
+ {
+  "id": 100,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu me coupes la parole tout le temps quand je parle aux enfants"
+ },
+ {
+  "id": 101,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous laissez encore vos cartons dans le hall malgré nos demandes."
+ },
+ {
+  "id": 102,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as rien fait pour mon anniversaire, comme d'hab"
+ },
+ {
+  "id": 103,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu veux toujours avoir le dernier mot avec ta soeur."
+ },
+ {
+  "id": 104,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous ne tenez jamais vos engagements envers la copropriété."
+ },
+ {
+  "id": 105,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "encore une soirée ou tu rentre à pas d'heure sans prévenir"
+ },
+ {
+  "id": 106,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Chaque fois que nous sollicitons une réponse, vous ignorez le message."
+ },
+ {
+  "id": 107,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu prends jamais mon parti devant ta mère."
+ },
+ {
+  "id": 108,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "On peut jamais compter sur toi pour aller chercher le petit."
+ },
+ {
+  "id": 109,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Monsieur, vos travaux débutent invariablement à l'aube, et ce à chaque fois."
+ },
+ {
+  "id": 110,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ta musique à fond, encore et toujours, les murs sont en carton je te rappelle"
+ },
+ {
+  "id": 111,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je voulais juste qu'on passe une soirée tranquille tous les deux mais toi tu ramènes toujours tes potes sans me demander mon avis avant."
+ },
+ {
+  "id": 112,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Pour les vacances de février je suis d'accord pour la montagne, par contre cette fois tu t'occupes de réserver, parce que tu fais jamais rien"
+ },
+ {
+  "id": 113,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour à tous, petit rappel pour la colocation : le ménage des parties communes se fait le dimanche, et certains ne participent absolument jamais, suivez mon regard."
+ },
+ {
+  "id": 114,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "J'ai fait les courses, lancé deux machines et récupéré ta fille à la danse pendant que toi comme toujours tu faisais la sieste sur le canapé."
+ },
+ {
+  "id": 115,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est sympa de proposer de cuisiner ce soir mais à chaque fois tu laisses la cuisine dans un état pas possible et c'est moi qui frotte après"
+ },
+ {
+  "id": 116,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, nous souhaitons entretenir de bonnes relations de voisinage, toutefois votre chien aboie continuellement la nuit et vous n'intervenez jamais pour le faire taire."
+ },
+ {
+  "id": 117,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Maman je t'aime fort et je viendrai dimanche, mais s'il te plait évite de commenter mon poids, tu fais ça tout le temps et ça me blesse."
+ },
+ {
+  "id": 118,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Je me permets de revenir vers vous au sujet de la fuite, car comme à chaque fois vous avez promis d'appeler un plombier et rien n'a bougé."
+ },
+ {
+  "id": 119,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "avant de partir au boulot je voulais te dire que la douche est encore bouchée par tes cheveux et que tu la nettoie jamais toi même"
+ },
+ {
+  "id": 120,
+  "type": "B3",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu dis que t'aide à la maison mais en vrai tu sors la poubelle une fois par mois et après t'attends des applaudissements à chaque fois."
+ },
+ {
+  "id": 121,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ça me fait chier"
+ },
+ {
+  "id": 122,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "fous moi la paix"
+ },
+ {
+  "id": 123,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Putain, lâche moi."
+ },
+ {
+  "id": 124,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Va te faire voir."
+ },
+ {
+  "id": 125,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'en ai ras le cul"
+ },
+ {
+  "id": 126,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Merde à la fin !"
+ },
+ {
+  "id": 127,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu m'emmerdes là."
+ },
+ {
+  "id": 128,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Veuillez me foutre la paix, Monsieur."
+ },
+ {
+  "id": 129,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "c'est bon, dégage avec ça, j'veux plus en parler"
+ },
+ {
+  "id": 130,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Putain mais la porte, ferme la derrière toi."
+ },
+ {
+  "id": 131,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'en ai plein le dos de ce bordel dans l'entrée"
+ },
+ {
+  "id": 132,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tes histoires de famille je m'en bats les steaks."
+ },
+ {
+  "id": 133,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre nouveau planning des parties communes, on s'en tape complètement."
+ },
+ {
+  "id": 134,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Franchement, vos histoires de stationnement, on s'en contrefout royalement."
+ },
+ {
+  "id": 135,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ça commence à bien faire, merde, il est deux heures du mat"
+ },
+ {
+  "id": 136,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Rien à foutre de ce que pense ta mère."
+ },
+ {
+  "id": 137,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Sincèrement, ce énième mail sur les vélos me gonfle prodigieusement."
+ },
+ {
+  "id": 138,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous commencez sérieusement à nous les briser avec cette haie."
+ },
+ {
+  "id": 139,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "oh la barbe avec ta télécommande, garde la"
+ },
+ {
+  "id": 140,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Avec tout le respect que je vous dois, allez vous faire voir."
+ },
+ {
+  "id": 141,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Lâche moi la grappe deux minutes je viens de rentrer."
+ },
+ {
+  "id": 142,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Chéri je t'ai dit que j'arrivais, arrête de m'envoyer des messages toutes les deux minutes, c'est bon, ça me casse les pieds à la fin, je conduis"
+ },
+ {
+  "id": 143,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "La machine a encore débordé, l'eau coule jusque dans le couloir, le proprio répond pas, j'ai pas dormi, putain de journée de merde sérieux."
+ },
+ {
+  "id": 144,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Bonjour, concernant le devis du ravalement que vous avez transmis hier aux copropriétaires, sachez que je commence à en avoir sacrément marre de payer pour ces conneries."
+ },
+ {
+  "id": 145,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "j'ai passé la matinée à monter le meuble de la petite avec une notice en chinois et il manque trois vis, font chier ces fabricants, vraiment"
+ },
+ {
+  "id": 146,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu peux dire à ton frère que la voiture je la prête plus, il la rend vide et sale, qu'il aille se faire foutre avec ses services."
+ },
+ {
+  "id": 147,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Madame, Monsieur, après quatre relances restées sans réponse au sujet de l'ascenseur, permettez-nous d'écrire que cette situation commence franchement à nous emmerder."
+ },
+ {
+  "id": 148,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "écoute je veux bien qu'on reparle du budget vacances mais pas maintenant, là j'ai la tête comme une pastèque et tu me saoules grave avec tes chiffres"
+ },
+ {
+  "id": 149,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Les enfants sont couchés, la vaisselle est faite, le chat est nourri, maintenant je prends un bain et le premier qui frappe à la porte peut aller se brosser."
+ },
+ {
+  "id": 150,
+  "type": "H2",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Merci pour votre message concernant les encombrants, mais entre nous j'en ai ras la casquette de ces rappels, occupez-vous donc de vos oignons."
+ },
+ {
+  "id": 151,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai rien mangé"
+ },
+ {
+  "id": 152,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "jamais deux sans trois"
+ },
+ {
+  "id": 153,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "T'es mon petit chat."
+ },
+ {
+  "id": 154,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Putain c'est trop bien !"
+ },
+ {
+  "id": 155,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "toujours partant pour dimanche"
+ },
+ {
+  "id": 156,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Rien ne presse bisous."
+ },
+ {
+  "id": 157,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Coucou ma puce"
+ },
+ {
+  "id": 158,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Chuis nulle en créneau."
+ },
+ {
+  "id": 159,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "merde, j'ai gagné"
+ },
+ {
+  "id": 160,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ce four est nul."
+ },
+ {
+  "id": 161,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Y a encore du gâteau."
+ },
+ {
+  "id": 162,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Vous n'avez rien oublié ?"
+ },
+ {
+  "id": 163,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "bonne nuit gros nounours"
+ },
+ {
+  "id": 164,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je t'oublierai jamais mamie."
+ },
+ {
+  "id": 165,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "T'inquiète, y a rien de grave avec la chaudière"
+ },
+ {
+  "id": 166,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on a toujours adoré venir chez vous à noël"
+ },
+ {
+  "id": 167,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Cette serrure est capricieuse, elle coince tout le temps, nous la signalons au gardien."
+ },
+ {
+  "id": 168,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'suis tellement bête, j'ai oublié mes clés chez toi."
+ },
+ {
+  "id": 169,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "oh la vache le bébé marche déjà !"
+ },
+ {
+  "id": 170,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Tu viens quand tu veux, la porte est jamais fermée."
+ },
+ {
+  "id": 171,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Nous restons toujours disponibles si vous avez besoin d'un coup de main."
+ },
+ {
+  "id": 172,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "mon canard, tu ramènes le pain stp"
+ },
+ {
+  "id": 173,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai jamais goûté une aussi bonne tarte, bravo."
+ },
+ {
+  "id": 174,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous n'avons jamais eu à nous plaindre de votre voisinage."
+ },
+ {
+  "id": 175,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "L'interphone marche jamais quand il pleut, le technicien passera lundi matin."
+ },
+ {
+  "id": 176,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Rien à signaler de notre côté, Madame, tout est en ordre."
+ },
+ {
+  "id": 177,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Encore merci pour les plantes, vous êtes vraiment très aimable."
+ },
+ {
+  "id": 178,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "putain la surprise, je m'y attendais pas du tout"
+ },
+ {
+  "id": 179,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "T'as rien à te reprocher, t'as fait au mieux."
+ },
+ {
+  "id": 180,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je ne manquerai pas de vous rapporter l'échelle samedi matin."
+ },
+ {
+  "id": 181,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ma mère m'appelle toujours à l'heure du repas, c'est son truc"
+ },
+ {
+  "id": 182,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "C'est moi la tête de linotte, j'avais noté mardi."
+ },
+ {
+  "id": 183,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Soyez assuré que rien ne sera déplacé sans votre accord."
+ },
+ {
+  "id": 184,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "ton frère est pas là ce soir, on dîne à deux ?"
+ },
+ {
+  "id": 185,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "encore un épisode et au lit promis"
+ },
+ {
+  "id": 186,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Nan t'es pas obligé de venir si t'es crevé."
+ },
+ {
+  "id": 187,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le local à vélos est de nouveau accessible à tous les résidents."
+ },
+ {
+  "id": 188,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Nous vous prions de croire que nous ne doutons jamais de votre bienveillance."
+ },
+ {
+  "id": 189,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai encore raté la sauce, cette casserole accroche à chaque fois et moi je regarde ailleurs, on commande des pizzas ce soir et on en parle plus"
+ },
+ {
+  "id": 190,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci d'avoir gardé les enfants hier, ils arrêtent pas de parler de la cabane et de tes crêpes, t'es vraiment une tata en or ma belle."
+ },
+ {
+  "id": 191,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Bonjour, je vous informe que l'eau sera coupée jeudi matin de neuf heures à midi, rien d'inquiétant, il s'agit simplement de l'entretien annuel des canalisations."
+ },
+ {
+  "id": 192,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "quand j'étais petit je rangeais jamais ma chambre non plus, alors je vais pas faire la leçon à la petite, on fera ça ensemble samedi"
+ },
+ {
+  "id": 193,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La vache il fait un froid de canard dans l'appart, j'ai mis deux pulls et les chaussettes de ski, tu rentres bientôt mon coeur ?"
+ },
+ {
+  "id": 194,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'sais pas si tu te souviens mais on s'était promis de jamais se coucher fâchés, et franchement je trouve qu'on s'en sort plutôt bien tous les deux"
+ },
+ {
+  "id": 195,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Suite à votre demande, nous confirmons que la fête des voisins aura lieu dans la cour ; chacun apporte ce qu'il veut, rien n'est obligatoire."
+ },
+ {
+  "id": 196,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Le chien a encore bouffé une pantoufle, ce petit monstre me regarde avec ses yeux tout ronds et j'arrive même pas à me fâcher."
+ },
+ {
+  "id": 197,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Madame, nous tenions à vous remercier chaleureusement, car vous avez toujours veillé sur notre maison pendant nos absences sans jamais rien demander en retour."
+ },
+ {
+  "id": 198,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "t'en fais pas pour le repas, je m'occupe de tout, t'auras juste à mettre les pieds sous la table et à dire que c'est délicieux même si c'est raté"
+ },
+ {
+  "id": 199,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Petit mot pour la coloc : la nouvelle machine à laver ne fait presque pas de bruit, on peut désormais la lancer le soir sans gêner personne."
+ },
+ {
+  "id": 200,
+  "type": "anodine",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Putain j'ai eu mon permis du premier coup, préviens papa et sors le champagne, je passe vous faire un bisou dans une heure."
+ }
+]
