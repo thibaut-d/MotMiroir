@@ -22,6 +22,6 @@ Ce qui m'a le plus servi : écrire ma règle de décision avant de mesurer. Plus
 
 Il a appris sur des textes fictifs, écrits et étiquetés par des LLM, et sur un corpus annoté en 2021. Il me reste à voir ce que cela donne dans la vraie vie.
 
-À essayer ici : https://motmiroir.seedwy.com
+À essayer ici : https://pesemots.seedwy.com
 
 Quelle phrase arrive à le piéger ?

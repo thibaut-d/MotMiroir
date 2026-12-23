@@ -1,5 +1,10 @@
-# Démo MotMiroir. À copier dans /srv/caddy-sites/ sur le serveur, puis valider et recharger Caddy.
+# Le pèse-mots. À copier dans /srv/caddy-sites/ sur le serveur, puis valider et recharger Caddy.
+# L'ancienne adresse redirige, chemin compris : les liens déjà partagés marchent encore.
 motmiroir.seedwy.com {
+	redir https://pesemots.seedwy.com{uri} permanent
+}
+
+pesemots.seedwy.com {
 	encode zstd gzip
 
 	header {

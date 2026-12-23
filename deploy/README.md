@@ -6,7 +6,8 @@ La page est statique et servie par le Caddy d'entrée. Un seul conteneur relaie 
 
 1. Créer une clé chez OpenAI, réservée à la démo.
 2. Régler un plafond de dépense mensuel chez OpenAI : c'est le second garde-fou, si notre compteur se trompait.
-3. DNS : rien à ajouter, un enregistrement générique (wildcard) dirige déjà `motmiroir.seedwy.com` vers la même adresse que `seedwy.com` (vérifié le 22 décembre 2026).
+3. DNS : rien à ajouter, un enregistrement générique (wildcard) dirige déjà `pesemots.seedwy.com` vers la même adresse que `seedwy.com` (vérifié le 23 décembre 2026). L'ancienne adresse, `motmiroir.seedwy.com`, redirige vers la nouvelle.
+4. `MOTMIROIR_ORIGINE` doit valoir exactement `https://pesemots.seedwy.com` : le service refuse (403) les demandes venues d'une autre adresse. La changer en même temps que Caddy.
 
 ## Inventaire du serveur
 
