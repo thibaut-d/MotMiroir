@@ -79,3 +79,23 @@ Une phrase est « nommée » si un critère affiché est aussi noté par l'annot
 7. 1,5 Mo compressé au plus.
 
 **Ce qui change dans la règle.** La condition 4 juge les jeux réunis, parce qu'ils sont trois et qu'une phrase d'écart sur un seul relève du hasard ; les variantes du premier essai, à −10 sur l'ancien jeu, l'auraient manquée aussi. Le nom du problème compte, puisque c'est ce qu'apporte le modèle en ligne. Le jeu « vocabulaire » a déjà servi une fois, en décomptes seulement ; seul le contrôle fait foi.
+
+### Résultat du second essai : o et p refusées, contrôle toujours fermé
+
+| | En ligne (n) | o | p |
+|---|---|---|---|
+| Mots gardés | 6 279 | 9 480 | 9 452 |
+| Objectif, écart sur les plis | | +0,005 | +0,005 |
+| Fausses alertes, écart sur les plis | | −0,9 point | −1,1 point |
+| Phrases à problème repérées, écart sur les plis | | −0,7 point | −0,9 point |
+| Condition 3, par type | | **manquée** (H1 −8,9, A4 −7,3, C3 −6,0) | **manquée** (H1 −8,1, C3 −8,0) |
+| Trois autres jeux : colorées et nommées sur 495, anodines colorées sur 166 | 438, 252, 44 | **426**, 252, 44 | **430**, **242**, 44 |
+| dont ancien jeu : colorées sur 237 | 206 | **196** | **197** |
+| Jeu « vocabulaire » : colorées et nommées sur 120, anodines colorées sur 79 | 111, 47, 19 | 114, **72**, 16 | 115, **70**, 19 |
+| Fichier compressé | 854 Ko | 1 140 Ko | non mesuré |
+
+**Gain.** Sur le jeu « vocabulaire », le problème est bien nommé 72 fois sur 120 au lieu de 47, sans anodine colorée de plus.
+
+**Recul.** Sur l'ancien jeu, o colore surtout moins d'ironies (F1, 46 contre 51 sur 60), puis de culpabilisations (C3), de sous-entendus (F2) et de généralisations (B3), 2 de moins chacun.
+
+**Cause probable, non vérifiée.** Les phrases de vocabulaire contiennent peu de C3 (19), F2 (9), A4 (4) et H1 (2), et répondent « non » à ces critères partout ailleurs. Les consignes demandaient de varier les sortes de problèmes sans fixer de nombre par critère. L'ironie en compte pourtant 137 : son recul reste inexpliqué.
