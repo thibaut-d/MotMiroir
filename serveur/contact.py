@@ -59,7 +59,7 @@ def page(titre, texte):
     return (
         '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
-        f'<title>{escape(titre)} – Le pèse-mots</title><link rel="stylesheet" href="/style.css"></head>'
+        f'<title>{escape(titre)} – Le pèse-mots</title><link rel="icon" href="/icone.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"></head>'
         f'<body><main><h1>{escape(titre)}</h1><p>{escape(texte)}</p>'
         '<p><a href="/contact.html">Retour au formulaire</a></p></main></body></html>'
     ).encode()

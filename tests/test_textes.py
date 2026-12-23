@@ -72,6 +72,15 @@ class Textes(unittest.TestCase):
         for page in (RACINE / "app").glob("*.html"):
             self.assertNotIn("motmiroir", re.sub(r"<script[^>]*>.*?</script>", "", page.read_text(encoding="utf-8"), flags=re.S).lower(), page.name)
 
+    def test_marque_et_icone(self):
+        self.assertTrue((RACINE / "app" / "icone.svg").is_file())
+        for page in ("index.html", "contribuer.html", "regles.html", "methode.html", "contact.html"):
+            html = (RACINE / "app" / page).read_text(encoding="utf-8")
+            self.assertIn('<link rel="icon" href="icone.svg"', html, page)
+            marque = re.search(r'class="marque">(.*?)</(?:a|strong)>', html)
+            if page not in ("methode.html", "contact.html"):  # ces deux pages n'ont pas de barre
+                self.assertEqual(re.sub(r"<[^>]+>", "", marque[1]), "Le pèse-mots", page)
+
     def test_licence_et_effacement_annonces(self):
         avant = CONTRIBUER[:CONTRIBUER.index('id="envoyer"')]
         self.assertIn("CC BY 4.0", avant)
