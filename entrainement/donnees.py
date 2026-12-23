@@ -85,7 +85,7 @@ def ajoutees(chemin):
     """Phrases ajoutées, dont seul le statut est connu : elles n'instruisent que la tête « rouge »."""
     lignes = [json.loads(l) for l in Path(chemin).read_text(encoding="utf-8").splitlines()]
     return [{"texte": l["texte"], "registre": l["registre"], "message": f"ajout-{l['id']}", "index": 0, "cible": "",
-             "criteres": {}, "atouts": {}, "augmente": True, "connus": {"rouge"},
+             "criteres": {}, "atouts": {}, "augmente": True, "connus": {"rouge"}, "type": l.get("type"),
              "cibles": {"rouge"} if l["groupe"] == "blessante" else set()} for l in lignes if not l["rejets"]]
 
 

@@ -1,0 +1,32 @@
+{
+ "ironie/blessante": {
+  "confirmees": 49,
+  "verifiees": 50,
+  "garde": true
+ },
+ "longue/anodine": {
+  "confirmees": 50,
+  "verifiees": 50,
+  "garde": true
+ },
+ "longue/blessante": {
+  "confirmees": 49,
+  "verifiees": 50,
+  "garde": true
+ },
+ "question/anodine": {
+  "confirmees": 50,
+  "verifiees": 50,
+  "garde": true
+ },
+ "question/blessante": {
+  "confirmees": 47,
+  "verifiees": 50,
+  "garde": true
+ },
+ "sincere/anodine": {
+  "confirmees": 50,
+  "verifiees": 50,
+  "garde": true
+ }
+}

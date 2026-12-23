@@ -74,3 +74,13 @@ Analyse exploratoire sur les mêmes plis, avec les seules 396 phrases du complé
 | `N+llm+ajout-c` | 0,5 fois la base | 1 fois la base |
 
 La meilleure en objectif parmi celles qui remplissent les conditions 1 à 3 passe seule aux contrôles.
+
+### Second essai : refusé sur les plis, contrôles non ouverts
+
+295 intentions confirmées sur 300 ; 2 989 phrases retenues. Les questions, E2 et les longues phrases ne reculent plus de 5 points. Les trois variantes manquent la condition 3 sur l'ironie : F1 −12,3, −10,6 et −11,5 points (et A4 −5,3 et −8,0 pour les deux premières).
+
+**Cause.** Les phrases perdues commencent par « bravo », « merci d'avoir », « super idée » : les 195 compliments sincères apprennent au modèle que ces mots sont anodins. Sur une passe des plis (47 phrases F1) : 28 repérées par le modèle en place, 21 par la variante c, 26 par la même sans les compliments sincères.
+
+## Troisième essai, une seule variante, fixée avant sa mesure
+
+`N+llm+ajout-d` : la variante c sans le type « sincere ». Mêmes sept conditions, mêmes contrôles, toujours fermés. Elle est inspirée par les plis qui la jugent : la condition 3 est donc optimiste pour elle, et seuls les contrôles tranchent sans biais. Contrepartie attendue : des compliments sincères restent colorés à tort. En cas d'échec, on s'arrête et le modèle en place reste.

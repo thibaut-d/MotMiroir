@@ -21,7 +21,7 @@ from pathlib import Path
 
 from entrainement import pretraitement, pretraitement_v1
 from entrainement.augmentation import variantes_regles
-from entrainement.decision import AJOUTS, COMPLEMENTS, decider
+from entrainement.decision import AJOUTS, COMPLEMENTS, SANS_SINCERES, decider
 from entrainement.donnees import FAMILLES_ROUGES, ajoutees, cibles, courtes_retenues, equilibrer, exemples, historiques, paires_retenues, variantes_llm
 from entrainement.entrainer import ajuster, evaluer
 from entrainement.inference import analyser
@@ -76,6 +76,8 @@ def donnees_du_pli(exs, apprentissage, variante, llm, graine, paires=(), courtes
     if part_ajout:
         if not ajout:
             raise ValueError("cette variante demande l'ajout")
+        if variante in SANS_SINCERES:
+            ajout = [a for a in ajout if a.get("type") != "sincere"]
         poids = part_ajout * len(originaux) / len(ajout)
         donnees += [{**a, "split": "entrainement", "poids": poids} for a in ajout]
     if variante == "N+llm+historique" or variante in COMPLEMENTS or variante in AJOUTS:

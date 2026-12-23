@@ -12,7 +12,9 @@ PERTE_DE_RAPPEL = -0.10
 ALERTES_COURTES = 0.01
 PERTE_PAR_TYPE, PASSAGES_MIN = -0.05, 100  # 20 phrases, vues chacune dans 5 plis
 COMPLEMENTS = ("N+llm+complement", "N+llm+complement-equilibre")
-AJOUTS = {"N+llm+ajout-a": (0.1, 0.5), "N+llm+ajout-b": (0.1, 1), "N+llm+ajout-c": (0.5, 1)}  # corpus, ajout
+AJOUTS = {"N+llm+ajout-a": (0.1, 0.5), "N+llm+ajout-b": (0.1, 1), "N+llm+ajout-c": (0.5, 1),
+          "N+llm+ajout-d": (0.5, 1)}  # corpus, ajout
+SANS_SINCERES = ("N+llm+ajout-d",)
 COMPARAISONS = (("N", "R0"), ("N+regles", "N"), ("N+llm", "N"), ("N+tout", "N"),
                 ("N+llm+paires", "N+llm"), ("N+llm+confirmation", "N+llm"),
                 ("N+llm+citations", "N+llm+confirmation"),

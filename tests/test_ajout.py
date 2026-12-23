@@ -51,6 +51,9 @@ class Ajout(unittest.TestCase):
         comp = [{**exs[0], "message": "complement-1", "augmente": True}]
         for v, h, a in (("a", .4, 2), ("b", .4, 4), ("c", 2, 4)):
             _, d, _ = donnees_du_pli(exs, {0, 1, 2, 3}, "N+llm+ajout-" + v, {}, 0, historique=hist, complement=comp, ajout=aj)
+            sincere = [{**partiel, "message": "ajout-9", "type": "sincere"}]
+            self.assertEqual(sum(x["message"] == "ajout-9" for x in donnees_du_pli(
+                exs, {0}, "N+llm+ajout-d", {}, 0, historique=hist, complement=comp, ajout=aj + sincere)[1]), 0)
             for nom, attendu in (("historique", h), ("ajout", a)):
                 self.assertAlmostEqual(sum(x["poids"] for x in d if str(x["message"]).startswith(nom)), attendu)
 
