@@ -84,3 +84,9 @@ La meilleure en objectif parmi celles qui remplissent les conditions 1 à 3 pass
 ## Troisième essai, une seule variante, fixée avant sa mesure
 
 `N+llm+ajout-d` : la variante c sans le type « sincere ». Mêmes sept conditions, mêmes contrôles, toujours fermés. Elle est inspirée par les plis qui la jugent : la condition 3 est donc optimiste pour elle, et seuls les contrôles tranchent sans biais. Contrepartie attendue : des compliments sincères restent colorés à tort. En cas d'échec, on s'arrête et le modèle en place reste.
+
+### Troisième essai : refusé sur les plis, contrôles non ouverts
+
+`N+llm+ajout-d` remplit les conditions 1 et 2 : objectif +0,031 [+0,015 ; +0,047], fausses alertes −3,4 points [−5,8 ; −0,9], soit 7,9 % → 4,5 %. Elle manque la condition 3 sur un seul groupe, C3 : −6,0 points pour 5 permis. C3 compte 20 phrases vues chacune cinq fois : l'écart est de 6 passages sur 100, un de trop. F1 est à −2,6, E2 à 0, les questions à +1,4, les phrases de 21 mots et plus à −1,3, celles de 6 mots au plus à +11,6.
+
+La règle s'applique : le modèle en place reste. Les contrôles restent fermés et neufs.
