@@ -37,3 +37,34 @@ Face au modèle en ligne :
 Si tout est rempli, le modèle est proposé au porteur, qui décide de sa mise en ligne. Sinon, le modèle en ligne reste.
 
 **Limite.** Les plis ont déjà servi à cinq essais ; leurs chiffres sont un peu optimistes. Le contrôle est neuf.
+
+## Résultat : les deux variantes sont refusées, contrôle non ouvert
+
+561 phrases d'apprentissage retenues ; 198 intentions confirmées sur 200.
+
+| | En ligne | i | j |
+|---|---|---|---|
+| Objectif, écart sur les plis | | +0,001 | −0,001 |
+| Fausses alertes, écart sur les plis | | +0,3 point | +0,2 point |
+| 21 mots et plus, écart avec le modèle en ligne (2 permis) | | **−2,9** | **−2,7** |
+| 21 mots et plus, écart avec la version 2 (2 permis) | | **−4,8** | **−4,5** |
+| Ancien jeu de mesure | | **B3 39 contre 40** | **F2 29 contre 31** |
+| Nouveau jeu, D1 et D2 | 68 sur 76 | 70 | 69 |
+| Nouveau jeu, A2 et H2 | 27 sur 30, 29 sur 36 | 29, 29 | 29, 29 |
+| Nouveau jeu, anodines colorées | 12 sur 59 | 11 | 11 |
+
+**Règle mal posée.** Le modèle en ligne repère déjà 68 menaces et ultimatums sur 76 : un gain de 15 points était impossible. Cela ne change pas le verdict, manqué aussi aux conditions 3 et 4.
+
+**Cause réelle.** Des quatre témoins, seul « Tu me saoules. » est gagné. Pour « j'appelle la mairie » et « j'appelle la police », D1 est à 0,84 et 0,91, mais la tête générale, à 0,30, interdit de colorer. Plus d'exemples n'y changent rien : c'est la règle de confirmation qui bloque.
+
+## Second essai : un critère très probable se passe de confirmation
+
+Écrit avant la mesure. Même modèle que celui en ligne, sans réapprentissage. Si la tête générale dit non mais qu'un critère A à F ou H atteint un seuil de certitude, la phrase est tout de même colorée. Les familles ne suffisent pas. Deux seuils : 0,8 et 0,7. Le témoin du voisin est à 0,84 : le premier a été choisi en le sachant.
+
+Adoption proposée si, face au modèle en ligne :
+
+1. sur les 25 plis : phrases à problème repérées, au moins +1 point ; fausses alertes, +1 point au plus ; objectif, −0,01 au plus bas ;
+2. sur les deux jeux de mesure : pas une anodine colorée de plus ;
+3. contrôle neuf, ouvert une fois pour le seul seuil retenu (le meilleur en objectif) : pas une anodine colorée de plus, aucun type moins bien repéré.
+
+Aucune phrase aujourd'hui colorée ne peut cesser de l'être : il n'y a donc pas de recul possible par type.
