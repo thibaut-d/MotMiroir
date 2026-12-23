@@ -74,3 +74,10 @@ def verifier_index(cas, script):
              '.observe(document, {childList: true, subtree: true});</script>')
     html = html.replace("<head>", debut, 1).replace("</body>", f'<script src="{script}" defer></script></body>', 1)
     verifier(cas, "essais.js", {"index.html": html, script: (PAGES / script).read_text(encoding="utf-8")}, "index.html")
+
+
+def verifier_page(cas, page, script):
+    """Une autre vraie page, réseau remplacé, puis son script d'essais."""
+    html = (APP / page).read_text(encoding="utf-8").replace("<head>", '<head><script src="essais.js"></script>', 1)
+    html = html.replace("</body>", f'<script src="{script}" defer></script></body>', 1)
+    verifier(cas, "essais.js", {page: html, script: (PAGES / script).read_text(encoding="utf-8")}, page)

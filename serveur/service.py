@@ -1,4 +1,4 @@
-"""Service de la démo, derrière Caddy : avis du LLM, état du quota et formulaire de contact.
+"""Service de la démo, derrière Caddy : avis du LLM, quota, contact et propositions sur la base.
 
 Aucun texte de visiteur ni aucune adresse IP n'est journalisé. L'adresse vient de l'en-tête
 X-MotMiroir-IP, que Caddy pose lui-même ; le service ne publie aucun port.
@@ -6,6 +6,7 @@ X-MotMiroir-IP, que Caddy pose lui-même ; le service ne publie aucun port.
 import json
 import os
 import smtplib
+import sqlite3
 import sys
 from collections import defaultdict, deque
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -16,6 +17,8 @@ from serveur.compteur import Compteur, budgets, reseau
 from serveur.consigne import DemandeInvalide, lire_demande
 from serveur.contact import MessageInvalide, lire_message, ouvrir_envoi, page
 from serveur.fournisseurs import DEMANDE_MAX, Indisponible, Simule, clients, donner_avis
+from serveur.propositions import BasePleine, PropositionInvalide, Propositions, charger_phrases, lire_proposition
+from serveur.relecture import chemin as chemin_propositions
 
 ENTETE_IP = "X-MotMiroir-IP"
 FENETRE = 600  # secondes
@@ -107,6 +110,8 @@ class Requete(BaseHTTPRequestHandler):
                 self.avis()
             elif self.path == "/api/compte":
                 self.compte()
+            elif self.path == "/api/proposition":
+                self.proposition()
             else:
                 raise Refus(404, "route")
         except Refus as e:
@@ -146,6 +151,22 @@ class Requete(BaseHTTPRequestHandler):
             self.server.compteur.compter(evenement)
         self.repondre(204)
 
+    def proposition(self):
+        s, ip = self.server, self.adresse()
+        corps = self.lire("application/json", 8_192)
+        try:
+            proposition = lire_proposition(corps, s.phrases)
+        except PropositionInvalide as e:
+            raise Refus(*((409, "version") if str(e) == "version" else (400, "proposition"))) from None
+        if not s.limite_proposition.accepte(ip):
+            raise Refus(429, "cadence")
+        try:
+            s.propositions.ajouter(proposition)
+        except (BasePleine, sqlite3.Error) as e:
+            print(f"proposition : {type(e).__name__}", file=sys.stderr, flush=True)
+            raise Refus(503, "panne") from None
+        self.repondre(204)
+
     def contact(self):
         s = self.server
 
@@ -182,11 +203,13 @@ class Serveur(ThreadingHTTPServer):
 
 
 def creer_serveur(port, compteur, fournisseurs, envoyer, origine, expediteur, destinataire, hote="0.0.0.0",
-                  requete=Requete):
+                  requete=Requete, propositions=None):
     s = Serveur((hote, port), requete)
     s.compteur, s.fournisseurs, s.envoyer, s.origine = compteur, fournisseurs, envoyer, origine
     s.expediteur, s.destinataire = expediteur, destinataire
     s.limite_avis, s.limite_compte, s.limite_contact = Limite(10, 300), Limite(60, 3000), Limite(3, 30)
+    s.limite_proposition = Limite(60, 600)
+    s.propositions, s.phrases = propositions, charger_phrases()
     s.places = BoundedSemaphore(SIMULTANES)
     return s
 
@@ -212,27 +235,35 @@ def lire_reglages(env):
     }
 
 
-def purger_sans_fin(compteur):
+def entretenir(*taches):
+    """Une tâche en panne n'empêche pas les autres."""
+    for tache in taches:
+        try:
+            tache()
+        except Exception as e:
+            print(f"entretien : {type(e).__name__}", file=sys.stderr, flush=True)
+
+
+def entretenir_sans_fin(*taches):
     while True:
         sleep(3600)
-        try:
-            compteur.purger()
-        except Exception as e:
-            print(f"purge : {type(e).__name__}", file=sys.stderr, flush=True)
+        entretenir(*taches)
 
 
 def main():
     r = lire_reglages(os.environ)
     compteur = Compteur(r["base"], r["secret"], {**r["budgets"], "simule": 0}, r["quota"])
-    compteur.purger()
-    Thread(target=purger_sans_fin, args=(compteur,), daemon=True).start()
+    propositions = Propositions(chemin_propositions({"MOTMIROIR_BASE": r["base"]}))
+    taches = compteur.purger, propositions.entretenir
+    entretenir(*taches)
+    Thread(target=entretenir_sans_fin, args=taches, daemon=True).start()
     if r["simule"]:
         fournisseurs, envoyer = [Simule()], lambda mail: None
     else:
         fournisseurs = clients(os.environ)
         envoyer = ouvrir_envoi(r["socket"], r["destinataire_reel"], r["expediteur"].rpartition("@")[2])
     creer_serveur(8080, compteur, fournisseurs, envoyer, r["origine"], r["expediteur"],
-                  r["destinataire"]).serve_forever()
+                  r["destinataire"], propositions=propositions).serve_forever()
 
 
 if __name__ == "__main__":

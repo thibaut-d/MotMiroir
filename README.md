@@ -15,7 +15,7 @@ MotMiroir aide à écrire en français dans des situations potentiellement diffi
 
 MotMiroir n’est pas une application de communication non violente (CNV). Le projet historique en partait. La refonte s’appuie sur plusieurs approches de la communication interpersonnelle et des compétences psychosociales, et remet en question le cadre initial là où les connaissances le justifient.
 
-**État du projet** — Refonte du projet historique. Ces parcours décrivent la cible. La [taxonomie des critères](docs/taxonomie.md) est rédigée et révisée une fois ; une [base de 600 messages](donnees/v1/README.md) est annotée par LLM et un [modèle léger](entrainement/README.md) tourne dans une démo locale. L’application Web, la relecture humaine collaborative et les conseils restent à développer. L’utilité des remarques, la consommation d’énergie et l’apport du LLM restent à mesurer.
+**État du projet** — Refonte du projet historique. Ces parcours décrivent la cible. La [taxonomie des critères](docs/taxonomie.md) est rédigée et révisée une fois ; une [base de 600 messages](donnees/v1/README.md) est annotée par LLM et un [modèle léger](entrainement/README.md) tourne dans une démo locale. Le site explique le modèle dans un mini-cours, montre les règles d’annotation et reçoit des propositions sur la base. L’utilité des remarques, la consommation d’énergie et l’apport du LLM restent à mesurer.
 
 ## À explorer
 

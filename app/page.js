@@ -192,10 +192,10 @@
     editeur.reinitialiser(texte.texte);
   }
 
-  // Vues : #relire, #ecrire, #exemple-<id>, #coulisses.
+  // Vues : #relire, #ecrire, #exemple-<id>, #comprendre (et #coulisses, son ancien nom).
   function router(premiere) {
     const ancre = location.hash.slice(1), x = EXEMPLES.find((e) => ancre === "exemple-" + e.id);
-    const demandee = x || ancre === "ecrire" ? ancre : ancre === "coulisses" ? ancre : "relire";
+    const demandee = x || ancre === "ecrire" ? ancre : ["comprendre", "coulisses"].includes(ancre) ? "comprendre" : "relire";
     if (demandee === vue) return;
     vue = demandee;
     garderBrouillon();
@@ -207,9 +207,9 @@
       for (const f of surExemple) f({ texte: zone.value });
     }
     const section = x || vue === "ecrire" ? "message" : vue;
-    for (const s of ["relire", "message", "coulisses"]) $("v-" + s).hidden = s !== section;
+    for (const s of ["relire", "message", "comprendre"]) $("v-" + s).hidden = s !== section;
     for (const o of document.querySelectorAll("[data-onglet]")) {
-      if ((section === "coulisses") === (o.dataset.onglet === "coulisses")) o.setAttribute("aria-current", "page");
+      if ((section === "comprendre") === (o.dataset.onglet === "comprendre")) o.setAttribute("aria-current", "page");
       else o.removeAttribute("aria-current");
     }
     $("saisie").textContent = brouillon ? brouillon.texte.trim().slice(0, 120) : "Écrivez votre message…";

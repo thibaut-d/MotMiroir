@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contribuer – MotMiroir</title>
+<meta name="description" content="Relisez une phrase de la base d'apprentissage de MotMiroir et dites si son classement vous paraît juste.">
+<link rel="stylesheet" href="style.css">
+<script src="grille.js" defer></script>
+<script src="base.js" defer></script>
+<script src="contribuer.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="barre">
+    <a href="./" class="marque">MotMiroir</a>
+    <nav class="onglets" aria-label="Pages"><a href="./">Relire</a><a href="./#comprendre">Comprendre</a><a href="contribuer.html" aria-current="page">Contribuer</a></nav>
+  </header>
+
+  <div class="vue">
+    <h1>Ce classement est‑il juste ?</h1>
+    <p>Des IA ont écrit et classé ces phrases. Le petit modèle apprend dessus. Dites-nous où elles se trompent. <a href="regles.html">Lire les règles</a></p>
+    <noscript><p>Cette page a besoin de JavaScript pour afficher les phrases.</p></noscript>
+
+    <label for="filtre" class="registre">Phrases à montrer
+      <select id="filtre" autocomplete="off">
+        <option value="divergent" selected>où les deux IA divergent</option>
+        <option value="toutes">toutes</option>
+        <option value="rien">sans problème repéré</option>
+      </select>
+    </label>
+
+    <section id="phrase" class="vue" aria-labelledby="titre-phrase" hidden>
+      <h2 id="titre-phrase" tabindex="-1" class="cache">Phrase à relire</h2>
+      <p id="situation" class="note"></p>
+      <div id="bulle" class="bulle"></div>
+      <div class="fiche">
+        <div id="actuel"></div>
+        <form id="avis" class="formulaire">
+          <fieldset class="choix">
+            <legend>Votre avis</legend>
+            <label><input type="radio" name="avis" value="accord"><span>D'accord</span></label>
+            <label><input type="radio" name="avis" value="autre"><span>Autre classement</span></label>
+            <label><input type="radio" name="avis" value="remarque"><span>Une remarque</span></label>
+          </fieldset>
+          <div id="suite" hidden>
+            <div id="classement" hidden></div>
+            <div>
+              <label for="remarque">Votre remarque <span id="remarque-aide">(facultative)</span></label>
+              <textarea id="remarque" rows="3" maxlength="1000" autocomplete="off"></textarea>
+            </div>
+            <div>
+              <label for="pseudonyme">Pseudonyme (facultatif)</label>
+              <input type="text" id="pseudonyme" maxlength="40" autocomplete="off">
+            </div>
+            <div hidden><input id="site" name="site" tabindex="-1" autocomplete="off" aria-label="Laisser vide"></div>
+            <p class="note">Votre avis est relu avant d'être publié. S'il est retenu, il rejoint la base avec votre remarque et votre pseudonyme, sous licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener">CC BY 4.0</a>. N'y mettez rien de personnel.</p>
+            <button type="submit" id="envoyer" class="bouton large">Envoyer mon avis</button>
+          </div>
+        </form>
+      </div>
+      <p id="erreur" class="erreur" role="alert" hidden></p>
+      <div class="passage">
+        <button type="button" id="precedente" class="bouton second">Précédente</button>
+        <button type="button" id="suivante" class="bouton second">Passer</button>
+      </div>
+    </section>
+    <p id="etat" class="note" role="status"></p>
+  </div>
+
+  <footer>
+    <p>La base contient 540 messages fictifs à relire. 60 autres restent cachés : ils servent à tester le modèle.</p>
+    <p><a href="regles.html">Règles</a> <a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -7,6 +7,8 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 INDEX = (RACINE / "app" / "index.html").read_text(encoding="utf-8").replace("\u00a0", " ")
 METHODE = (RACINE / "app" / "methode.html").read_text(encoding="utf-8").replace("\u00a0", " ")
+REGLES = (RACINE / "app" / "regles.html").read_text(encoding="utf-8")
+CONTRIBUER = (RACINE / "app" / "contribuer.html").read_text(encoding="utf-8")
 CONTACT = (RACINE / "app" / "contact.html").read_text(encoding="utf-8").replace("\u00a0", " ")
 RAPPORT = (RACINE / "entrainement" / "README.md").read_text(encoding="utf-8")
 ADRESSE = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
@@ -65,8 +67,14 @@ class Textes(unittest.TestCase):
         self.assertIn('href="contact.html"', INDEX)
         self.assertIn('href="methode.html"', INDEX)
 
+    def test_licence_et_effacement_annonces(self):
+        avant = CONTRIBUER[:CONTRIBUER.index('id="envoyer"')]
+        self.assertIn("CC BY 4.0", avant)
+        self.assertIn("relu avant d'être publié", avant)
+        self.assertIn("effacés au bout d'un an", METHODE)
+
     def test_aucun_script_ni_style_en_ligne(self):
-        for page in (INDEX, METHODE, CONTACT):
+        for page in (INDEX, METHODE, CONTACT, REGLES, CONTRIBUER):
             self.assertIsNone(re.search(r"<script(?![^>]*src=)|<style|\sstyle=|\son\w+=", page))
 
     def test_formulaire(self):
@@ -75,7 +83,7 @@ class Textes(unittest.TestCase):
         self.assertNotIn("<script", CONTACT)
 
     def test_fichiers_references_existent(self):
-        for page in (INDEX, METHODE, CONTACT):
+        for page in (INDEX, METHODE, CONTACT, REGLES, CONTRIBUER):
             for f in re.findall(r'(?:src|href)="([\w.-]+\.(?:js|css|html))"', page):
                 self.assertTrue((RACINE / "app" / f).exists(), f)
         self.assertNotIn("&amp;amp;", unescape(INDEX))

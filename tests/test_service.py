@@ -14,6 +14,7 @@ from urllib.parse import urlencode
 
 from serveur.compteur import Compteur
 from serveur.fournisseurs import Simule, clients
+from serveur.propositions import Propositions, charger_phrases
 from serveur.service import creer_serveur, lire_reglages
 
 ORIGINE = "https://motmiroir.example.test"
@@ -59,7 +60,8 @@ class Service(unittest.TestCase):
             self.arreter()
         self.compteur = Compteur(self.dossier / "b.sqlite", b"s", {"simule": 0}, quota)
         self.serveur = creer_serveur(0, self.compteur, fournisseurs, envoyer or self.recus.append, ORIGINE,
-                                     "de@example.test", "a@example.test", hote="127.0.0.1")
+                                     "de@example.test", "a@example.test", hote="127.0.0.1",
+                                     propositions=Propositions(self.dossier / "propositions.sqlite"))
         threading.Thread(target=self.serveur.serve_forever, daemon=True).start()
 
     def arreter(self):
@@ -104,6 +106,32 @@ class Service(unittest.TestCase):
         self.assertEqual(self.appel("GET", "/api/autre")[0], 404)
         self.assertEqual(self.appel("POST", "/api/etat", "{}")[0], 404)
         self.assertEqual(self.appel("GET", "/api/etat", ip=None)[0], 400)
+
+    def proposition(self, **plus):
+        phrase = next(iter(charger_phrases()["phrases"]))
+        return json.dumps({"cle": "a" * 32, "version": "v1", "phrase": phrase, "avis": "remarque", "criteres": {}, "atouts": {},
+                           "remarque": TEMOIN, "pseudonyme": "", "site": "", **plus})
+
+    def test_proposition(self):
+        def envoyer(corps, **plus):
+            return self.appel("POST", "/api/proposition", corps, **plus)
+        with contextlib.redirect_stderr(io.StringIO()) as journal:
+            self.assertEqual(envoyer(self.proposition())[0], 204)
+            self.assertEqual(envoyer(self.proposition())[0], 204)  # renvoi
+            self.assertEqual(envoyer(self.proposition(version="v0")), (409, {"raison": "version"}))
+            self.assertEqual(envoyer(self.proposition(phrase="0-1")), (400, {"raison": "proposition"}))
+            self.assertEqual(envoyer("a" * 8_193)[0], 413)
+            self.assertEqual(envoyer(self.proposition(), origine="https://ailleurs.test")[0], 403)
+            self.assertEqual(envoyer(self.proposition(remarque="é" * 1000, cle="b" * 32))[0], 204)
+        self.assertEqual([p["remarque"][:3] for p in self.serveur.propositions.lister()], [TEMOIN[:3], "ééé"])
+        self.assertNotIn(b"192.0.2.1", (self.dossier / "propositions.sqlite").read_bytes())
+        self.assertNotIn(TEMOIN, journal.getvalue())
+
+    def test_proposition_en_panne(self):
+        self.serveur.propositions.chemin = self.dossier  # un dossier n'est pas une base
+        with contextlib.redirect_stderr(io.StringIO()) as journal:
+            self.assertEqual(self.appel("POST", "/api/proposition", self.proposition()), (503, {"raison": "panne"}))
+        self.assertNotIn(TEMOIN, journal.getvalue())
 
     def test_demande_maximale_acceptee(self):
         self.assertEqual(self.avis(demande("😀" * 1500))[0], 200)

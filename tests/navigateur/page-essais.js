@@ -34,7 +34,7 @@
   // Au chargement : la liste des exemples, pas encore de message.
   const zone = $("#message"), P = window.MotMiroirPage, texteFiche = () => $("#fiche").textContent;
   const signalees = () => $$("#calque .phrase").filter((p) => /\bt-|\bg\b/.test(p.className));
-  const vues = () => ["relire", "message", "coulisses"].filter((v) => !$("#v-" + v).hidden);
+  const vues = () => ["relire", "message", "comprendre"].filter((v) => !$("#v-" + v).hidden);
   const exemple = (id) => $("#exemples [data-id=" + id + "]").click();
   const revenir = () => P.aller("relire");
   egal([vues(), zone.value, X.length, $$("#exemples button").length], [["relire"], "", 5, 5], "accueil");
@@ -119,9 +119,31 @@
   exemple("voisin"); revenir(); exemple("client"); revenir();
   $("#saisie").click();
   egal([zone.value, $("#registre").value, vues()], ["Mon brouillon à moi.", "formel", ["message"]], "brouillon rendu");
-  P.aller("coulisses");
-  egal([vues(), $$("[data-onglet][aria-current]").map((a) => a.dataset.onglet)], [["coulisses"], ["coulisses"]], "coulisses");
+  P.aller("comprendre");
+  egal([vues(), $$("[data-onglet][aria-current]").map((a) => a.dataset.onglet)], [["comprendre"], ["comprendre"]], "comprendre");
   egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 78], [100, 4]], "grilles de points");
+  // Le mini-cours : ses nombres sont ceux du modèle.
+  const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
+  const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE;
+  for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un amour.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
+    for (const tete of ["rouge", "B3", "fam:A"]) {
+      const c = MM.contributions(MO, t, "proche", tete), somme = c.indices.reduce((x, [, w]) => x + w, c.depart);
+      vrai(Math.abs(1 / (1 + Math.exp(-somme)) - MM.probabilites(MO, t, "proche")[tete]) < 1e-9, "contributions " + tete + " : " + t);
+    }
+    cours(t);
+    const attendu = Math.round(MM.probabilites(MO, MM.sansCitations(t), "non_precise").rouge * 100);
+    egal([$("#cours-jauge").value, $("#cours").hidden], [attendu, false], "jauge : " + t);
+  }
+  cours("😀 !!");
+  egal([$("#cours").hidden, $("#cours-vide").hidden], [true, false], "sans mot, pas de calcul");
+  cours("Tu es nul et tu ne fais jamais rien. ".repeat(5));
+  egal($$("#cours-poids .barre-poids").length, 8, "phrase longue : sept barres et le reste");
+  $$("#cours-choix button")[1].click();
+  vrai($("#cours-jauge").value < 50 && $("#cours-verdict").textContent.includes("rien à signaler"), "le bus ne vexe personne");
+  $$("#cours-choix button")[2].click();
+  vrai($("#cours-jauge").value >= 50, "« Tu es un amour » inquiète le modèle");
+  P.aller("coulisses");
+  egal(vues(), ["comprendre"], "l'ancienne adresse marche encore");
   P.aller("ecrire");
   egal(zone.value, "Mon brouillon à moi.", "un détour par les coulisses n'efface rien");
   taper("");

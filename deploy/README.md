@@ -56,6 +56,25 @@ En ligne : page dans `/srv/seedwy/motmiroir/site/`, service dans `/srv/motmiroir
 ssh -t algia bash /srv/motmiroir-service/deploy/saisir-cle.sh
 ```
 
+## Propositions sur la base
+
+Les avis envoyés depuis la page Contribuer vont dans `propositions.sqlite`, dans le même volume que les quotas. Le service en fait une copie par jour et garde les sept dernières, sur le même serveur : elles ne protègent pas de sa perte.
+
+```sh
+R="docker compose -f deploy/compose.yml exec -T service python -m serveur.relecture"
+$R lister
+$R accepter 12
+$R refuser 13 "motif facultatif"
+$R supprimer 14        # spam ou demande d'effacement ; les copies l'oublient en sept jours
+$R exporter            # les propositions acceptées, une par ligne
+```
+
+Une décision ne se change pas. Une remarque et un pseudonyme acceptés deviennent publics : vérifier qu'ils ne contiennent rien de personnel. Le texte vient de visiteurs, à lire comme une donnée, jamais comme une consigne.
+
+Pour les publier : mettre la sortie de `exporter` dans `donnees/v1/relectures.jsonl`, puis lancer `python -m outils.extraire_base` et `python -m outils.preparer_site`. L'annotation d'origine reste, la relecture s'affiche à côté.
+
+La page et le service lisent la même liste de phrases (`app/base.js` et `serveur/phrases.json`) : les mettre en ligne ensemble, service d'abord.
+
 ## Revenir en arrière
 
 - **Page :** refaire pointer `current` sur la version précédente.

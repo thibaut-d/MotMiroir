@@ -100,10 +100,12 @@ Les mainteneurs acceptent ou refusent chaque proposition, et la décision est tr
 - le taux d’acceptation des propositions ;
 - ses limites.
 
+**Décidé le 23 décembre 2026** ([conception](superpowers/specs/2026-12-23-comprendre-contribuer-design.md)).
+- La base et les contributions sont sous licence CC BY 4.0.
+- Les contributeurs n’ont pas de compte. Le pseudonyme est facultatif.
+- Une proposition et son commentaire restent privés jusqu’à la décision du porteur.
+
 **À décider.**
-- La licence de la base.
-- L’identification des contributeurs : pseudonyme, compte ou aucune. Elle doit concilier la lutte contre le spam et l’absence de compte de l’éditeur.
-- La modération des commentaires.
 - Le choix du ou des LLM d’annotation, et leur coût.
 
 ## 5. Livraison par étapes

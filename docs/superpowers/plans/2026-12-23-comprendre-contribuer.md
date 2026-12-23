@@ -23,9 +23,9 @@
 
 ## Tâches
 
-- [ ] **1. Propositions.** `serveur/propositions.py` : `lire_proposition(corps, base) -> dict`, classe `Propositions(chemin)` avec `ajouter`, `lister`, `decider(numero, statut, motif)`, `supprimer`, `exporter`, `entretenir`. `serveur/relecture.py` : commandes. Route `POST /api/proposition`. Tests : `tests/test_propositions.py`.
-- [ ] **2. Données.** `outils/extraire_base.py` écrit `app/base.js` et `serveur/phrases.json` ; `outils/extraire_regles.py` écrit `app/regles.html`. Tests : `tests/test_extraits.py` (fichiers à jour, aucun texte du test gelé, 32 critères et 7 atouts, aucun renvoi).
-- [ ] **3. Contribuer.** `app/contribuer.html`, `app/contribuer.js`. Essais : `tests/navigateur/contribuer-essais.js`.
-- [ ] **4. Comprendre.** `MotMiroir.contributions(modele, texte, registre, tete)` dans `app/modele.js`, `app/cours.js`, vue `#comprendre` (`#coulisses` y mène encore). Essai : la somme des contributions redonne la probabilité du modèle.
-- [ ] **5. Déploiement et documents.** `outils/servir_demo.py`, `outils/preparer_essai.py`, `deploy/README.md`, cahier des charges, README.
+- [x] **1. Propositions.** `serveur/propositions.py` : `lire_proposition(corps, base) -> dict`, classe `Propositions(chemin)` avec `ajouter`, `lister`, `decider(numero, statut, motif)`, `supprimer`, `exporter`, `entretenir`. `serveur/relecture.py` : commandes. Route `POST /api/proposition`. Tests : `tests/test_propositions.py`.
+- [x] **2. Données.** `outils/extraire_base.py` écrit `app/base.js` et `serveur/phrases.json` ; `outils/extraire_regles.py` écrit `app/regles.html`. Tests : `tests/test_extraits.py` (fichiers à jour, aucun texte du test gelé, 32 critères et 7 atouts, aucun renvoi).
+- [x] **3. Contribuer.** `app/contribuer.html`, `app/contribuer.js`. Essais : `tests/navigateur/contribuer-essais.js`.
+- [x] **4. Comprendre.** `MotMiroir.contributions(modele, texte, registre, tete)` dans `app/modele.js`, `app/cours.js`, vue `#comprendre` (`#coulisses` y mène encore). Essai : la somme des contributions redonne la probabilité du modèle.
+- [x] **5. Déploiement et documents.** `outils/servir_demo.py`, `outils/preparer_essai.py`, `deploy/README.md`, cahier des charges, README.
 - [ ] **6. Vérification.** Tous les tests, parcours au clavier, téléphone et ordinateur, clair et sombre, relecture indépendante.

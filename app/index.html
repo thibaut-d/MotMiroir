@@ -18,12 +18,13 @@
 <script src="consigne.js" defer></script>
 <script src="avis.js" defer></script>
 <script src="second-avis.js" defer></script>
+<script src="cours.js" defer></script>
 </head>
 <body>
 <main>
   <header class="barre">
     <strong class="marque">MotMiroir</strong>
-    <nav class="onglets" aria-label="Pages"><a href="#relire" data-onglet="relire" aria-current="page">Relire</a><a href="#coulisses" data-onglet="coulisses">Coulisses</a></nav>
+    <nav class="onglets" aria-label="Pages"><a href="#relire" data-onglet="relire" aria-current="page">Relire</a><a href="#comprendre" data-onglet="comprendre">Comprendre</a><a href="contribuer.html">Contribuer</a></nav>
   </header>
 
   <section id="v-relire" class="vue">
@@ -91,12 +92,82 @@
     <p id="compteur" class="note"></p>
   </section>
 
-  <section id="v-coulisses" class="vue" hidden>
-    <h1 tabindex="-1">Le petit modèle d'abord, le LLM en renfort</h1>
+  <section id="v-comprendre" class="vue" hidden>
+    <h1 tabindex="-1">Un modèle qui pèse les mots</h1>
+    <p>Le petit modèle ne comprend pas votre phrase. Il y cherche des indices, donne un poids à chacun, puis fait une addition. C'est ce qui le rend rapide, gratuit et facile à expliquer.</p>
+
+    <figure class="schema">
+      <svg viewBox="0 0 360 500" role="img" aria-labelledby="schema-titre schema-texte">
+        <title id="schema-titre">Schéma du petit modèle</title>
+        <desc id="schema-texte">La phrase est découpée en indices : mots, paires de mots et morceaux de mots. Chaque indice est relié à 48 questions par un poids positif ou négatif. Chaque question donne une probabilité. Si la question « pose problème ? » répond oui, la phrase est colorée et reçoit un conseil.</desc>
+        <text class="rang" x="0" y="14">1. Votre phrase</text>
+        <rect class="boite" x="0" y="24" width="360" height="44" rx="12"/>
+        <text x="180" y="51" text-anchor="middle">Tu arrives toujours en retard</text>
+        <path class="fil" d="M180 68v24"/>
+        <text class="rang" x="0" y="108">2. Des indices</text>
+        <g class="liens">
+          <path class="plus fort" d="M34 156L62 262"/><path class="plus" d="M34 156L180 262"/><path class="moins" d="M34 156L298 262"/>
+          <path class="moins" d="M124 156L62 262"/><path class="plus" d="M124 156L180 262"/><path class="moins" d="M124 156L298 262"/>
+          <path class="plus" d="M220 156L62 262"/><path class="plus fort" d="M220 156L180 262"/><path class="moins" d="M220 156L298 262"/>
+          <path class="plus" d="M317 156L62 262"/><path class="moins" d="M317 156L180 262"/><path class="moins fort" d="M317 156L298 262"/>
+        </g>
+        <rect class="indice" x="0" y="118" width="68" height="38" rx="19"/><text x="34" y="142" text-anchor="middle">tu</text>
+        <rect class="indice" x="78" y="118" width="92" height="38" rx="19"/><text x="124" y="142" text-anchor="middle">tu arrives</text>
+        <rect class="indice" x="180" y="118" width="80" height="38" rx="19"/><text x="220" y="142" text-anchor="middle">toujours</text>
+        <rect class="indice" x="274" y="118" width="86" height="38" rx="19"/><text x="317" y="142" text-anchor="middle">ret, eta…</text>
+        <text class="rang fond" x="0" y="214">3. Des poids</text>
+        <rect class="question" x="0" y="262" width="124" height="52" rx="12"/><text x="62" y="284" text-anchor="middle"><tspan>Pose</tspan><tspan x="62" dy="17">problème ?</tspan></text>
+        <rect class="question" x="130" y="262" width="104" height="52" rx="12"/><text x="182" y="284" text-anchor="middle"><tspan>Généra-</tspan><tspan x="182" dy="17">lisation ?</tspan></text>
+        <rect class="question" x="240" y="262" width="120" height="52" rx="12"/><text x="300" y="284" text-anchor="middle"><tspan>Menace ?</tspan><tspan x="300" dy="17">et 45 autres</tspan></text>
+        <text class="rang" x="0" y="342">4. 48 additions, 48 probabilités</text>
+        <path class="fil" d="M180 352v26"/>
+        <rect class="resultat" x="0" y="384" width="360" height="44" rx="12"/>
+        <text class="sur" x="180" y="411" text-anchor="middle">5. Une couleur et un conseil</text>
+        <path class="fil pointille" d="M180 428v24"/>
+        <rect class="renfort" x="0" y="455" width="360" height="40" rx="12"/>
+        <text class="sur" x="180" y="480" text-anchor="middle">Si vous le demandez : l'avis d'un LLM</text>
+      </svg>
+      <figcaption class="note">Exemple simplifié. Trait rouge plein : l'indice pousse vers « oui ». Trait bleu pointillé : vers « non ». Plus le trait est épais, plus l'indice compte.</figcaption>
+    </figure>
+
+    <h2>Le cours, sur une vraie phrase</h2>
+    <p>Tout ce qui suit est calculé par le modèle, dans votre navigateur. Changez de phrase et regardez ce qui bouge.</p>
+    <div class="essai">
+      <div id="cours-choix" class="choix-phrases" role="group" aria-label="Phrases proposées"></div>
+      <label for="cours-phrase">Ou écrivez la vôtre</label>
+      <input type="text" id="cours-phrase" maxlength="200" autocomplete="off">
+    </div>
+    <p id="cours-vide" class="note" role="status" hidden>Écrivez quelques mots pour lancer le calcul.</p>
+    <ol id="cours" class="cours">
+      <li><h3>Nettoyer</h3>
+        <p>Majuscules et accents disparaissent, mais il note à part les mots criés en capitales. Un prénom devient « prénom », une heure devient « heure » : le modèle n'a pas à les apprendre un par un.</p>
+        <p id="cours-mots" class="jetons"></p></li>
+      <li><h3>Découper en indices</h3>
+        <p>Il relève les mots, les paires de mots voisins et tous les groupes de trois lettres. On appelle cela un <strong>sac de mots</strong> : l'ordre de la phrase est presque perdu.</p>
+        <p id="cours-compte" class="fort"></p></li>
+      <li><h3>Peser chaque indice</h3>
+        <p>À la question « cette phrase pose-t-elle problème ? », chaque indice pousse vers oui (+) ou vers non (−). Ici, les morceaux d'un mot sont comptés avec lui.</p>
+        <div id="cours-poids" class="poids"></div>
+        <details class="pli"><summary>Voir tous les indices</summary><div class="tableau"><table><thead><tr><th scope="col">Indice</th><th scope="col">Poids</th></tr></thead><tbody id="cours-table"></tbody></table></div></details></li>
+      <li><h3>Additionner</h3>
+        <p>Le total devient une probabilité, entre 0 et 100 %. C'est une <strong>régression logistique</strong>, une méthode bien plus ancienne que ChatGPT.</p>
+        <p id="cours-somme" class="fort"></p>
+        <div class="jauge-cours"><progress id="cours-jauge" max="100" value="0" aria-label="Probabilité que la phrase pose problème"></progress><span aria-hidden="true">seuil : 50 %</span></div></li>
+      <li><h3>Répondre à 48 questions</h3>
+        <p>Il refait ce calcul pour chaque question : pose-t-elle problème, puis 8 familles, 32 critères et 7 atouts. Si la première répond non, il se tait, même quand un critère s'allume.</p>
+        <p id="cours-verdict" class="fort" role="status"></p></li>
+      <li><h3>Apprendre les poids</h3>
+        <p>Personne ne les a écrits. On montre au modèle des milliers de phrases déjà classées, puis un calcul cherche les poids qui redonnent le mieux ces réponses. Si les exemples se trompent, il apprend l'erreur.</p>
+        <p><a href="contribuer.html" class="bouton second">Corriger un exemple</a></p></li>
+    </ol>
+
+    <h2>Ce qu'il ne voit pas</h2>
+    <p>Essayez « Tu es un amour. » plus haut : le modèle s'inquiète, car dans ses exemples « tu es un… » précède souvent un reproche. Il connaît le poids des mots, pas leur sens. Un LLM lit la phrase entière dans son contexte, mais il coûte plus cher et reçoit votre texte.</p>
     <div class="relais">
       <div class="etape petit"><h2>Petit modèle</h2><strong>0 $</strong><p>À chaque phrase, dans votre navigateur. Il réagit aux mots.</p></div>
       <div class="etape grand"><h2>LLM</h2><strong>&lt; 1 centime</strong><p>À la demande, chez OpenAI. Il comprend le contexte.</p></div>
     </div>
+    <h2>Ce que ça donne</h2>
     <figure class="mesure"><figcaption>78 phrases à problème repérées sur 100</figcaption><div class="points" data-nombre="78" aria-hidden="true"></div></figure>
     <figure class="mesure"><figcaption>4 phrases anodines colorées à tort sur 100</figcaption><div class="points faux" data-nombre="4" aria-hidden="true"></div></figure>
     <p class="note">Mesuré sur des messages fictifs. Les phrases pièges font davantage d'erreurs.</p>
@@ -108,12 +179,12 @@
       <li class="non"><strong>Abandonnée</strong> Synonymes et fautes de frappe</li>
       <li class="non"><strong>Abandonnée</strong> Paires de phrases presque identiques</li>
     </ul>
-    <p><a href="methode.html" class="bouton second">Lire la méthode et les limites</a></p>
+    <p class="liens-suite"><a href="regles.html" class="bouton second">Voir les 32 critères</a> <a href="methode.html" class="bouton second">Lire la méthode et les limites</a></p>
   </section>
 
   <footer>
     <p>MotMiroir est un projet de <a href="https://www.linkedin.com/in/thibautdeveraux" rel="author">Thibaut Deveraux</a>, ingénieur en IA. Voir aussi <a href="https://seedwy.com">Seedwy</a>.</p>
-    <p><a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
+    <p><a href="regles.html">Règles</a> <a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
   </footer>
 </main>
 </body>

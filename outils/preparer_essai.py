@@ -35,6 +35,10 @@ def preparer(dist=RACINE / "dist-essai"):
     shutil.copy(Path(__file__).with_name("essai.js"), dist)
     methode = (APP / "methode.html").read_text(encoding="utf-8")
     (dist / "methode.html").write_text(methode.replace(' <a href="contact.html">Contact</a>', ""), encoding="utf-8", newline="\n")
+    contribuer = (APP / "contribuer.html").read_text(encoding="utf-8")
+    contribuer = contribuer.replace('<script src="grille.js" defer></script>', '<script src="essai.js"></script>\n<script src="grille.js" defer></script>', 1)
+    for nom, texte in (("contribuer.html", contribuer), ("regles.html", (APP / "regles.html").read_text(encoding="utf-8"))):
+        (dist / nom).write_text(texte.replace(' <a href="contact.html">Contact</a>', ""), encoding="utf-8", newline="\n")
     (dist / "index.html").write_text(html, encoding="utf-8", newline="\n")
     return dist
 

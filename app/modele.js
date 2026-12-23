@@ -258,6 +258,18 @@
     return p;
   }
 
+  // Le détail d'une réponse, pour le mini-cours : le départ, puis ce qu'ajoute ou retire chaque indice connu.
+  function contributions(modele, texte, registre, tete) {
+    const { index, inverse } = preparer(modele);
+    const tous = traits(texte, registre), connus = tous.filter((t) => index.has(t));
+    const indices = connus.map((t) => {
+      const poids = (inverse.get(index.get(t)) || []).find(([nom]) => nom === tete);
+      return [t, poids ? poids[1] : 0];
+    });
+    const depart = modele.tetes[tete].biais, somme = indices.reduce((s, [, w]) => s + w, depart);
+    return { depart, indices, inconnus: tous.length - connus.length, somme, p: sigmoide(somme) };
+  }
+
   function score(criteres, atouts, familleG) {
     const retenus = Object.entries(criteres).filter(([c]) => (c[0] === "G") === !!familleG);
     if (!retenus.length) return 0.0;
@@ -311,6 +323,6 @@
   }
 
   global.MotMiroir = {
-    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, traits, decouper, sansCitations, probabilites, score, teinte, analyser,
+    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, traits, decouper, sansCitations, probabilites, contributions, score, teinte, analyser,
   };
 })(typeof window !== "undefined" ? window : globalThis);
