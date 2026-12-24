@@ -4,6 +4,7 @@ Usage : python -m entrainement.mesure_vocabulaire SORTIE.json
         python -m entrainement.mesure_vocabulaire --controle VARIANTE SORTIE.json   (une seule fois)
         python -m entrainement.mesure_vocabulaire --calibrer SORTIE.json   (quatrième mesure, seuil calibré)
         python -m entrainement.mesure_vocabulaire --exporter VARIANTE MODELE.js
+        python -m entrainement.mesure_vocabulaire --diversite DOSSIER SORTIE.json   (s et t calibrées, exportées, plis comparés à q)
         python -m entrainement.mesure_vocabulaire --adopter   (q : modèle livré, livre.json et 25 mesures détaillées)
 
 Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md, « Troisième essai ». Une relance reprend les plis déjà mesurés.
@@ -174,6 +175,23 @@ def mesurer_calibrees(sortie):
     rendre_compte(r)
 
 
+def mesurer_diverses(dossier, sortie):
+    """Règle : docs/superpowers/specs/2026-12-24-diversite-design.md. Les plis informent ; la base de référence décide."""
+    with ProcessPoolExecutor(10) as e:
+        finals = {v: e.submit(apprendre, v) for v in DIVERSES}
+        c = calibrer_variantes(e, DIVERSES)
+        for v in DIVERSES:
+            exporter(au_seuil(finals[v].result()[0], c[v]["seuil"]), str(Path(dossier) / f"{v}.js"))
+    mesures = {v: [c[v]["plis"][str(n)] for n in range(25)] for v in DIVERSES}
+    stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"][ENRICHI]
+    mesures[ENRICHI] = [stockes[str(n)] for n in range(25)]
+    for v in DIVERSES:
+        c[v]["ecarts"] = {k: [round(x, 4) for x in ecart(mesures, v, ENRICHI, k)] for k in ("objectif", "fausses_alertes", "rouge_rappel", "rouge_precision", "familles_f1_macro")}
+        c[v]["pertes"] = {g: round(x, 3) for g, x in pertes(mesures, v, ENRICHI).items()}
+        print(v, c[v]["seuil"], c[v]["taux"], c[v]["ecarts"], sorted((x, g) for g, x in c[v]["pertes"].items())[:7])
+    mv.ecrire(sortie, c)
+
+
 def adopter(variante="q", sortie=LIVRE):
     """Livre la variante : seuil calibré, description de ce qu'elle a appris, et 25 mesures au seuil des autres plis."""
     from entrainement.finaliser import LIVRE as DESCRIPTION, decrire
@@ -204,6 +222,8 @@ def adopter(variante="q", sortie=LIVRE):
 def main(args):
     if args[0] == "--adopter":
         return adopter()
+    if args[0] == "--diversite":
+        return mesurer_diverses(*args[1:])
     if args[0] == "--calibrer":
         return mesurer_calibrees(args[1])
     if args[0] == "--exporter":
