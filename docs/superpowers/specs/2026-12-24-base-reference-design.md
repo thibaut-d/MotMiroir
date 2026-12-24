@@ -50,3 +50,23 @@ Un nouveau modèle remplace le modèle en ligne si :
 S'il y en a deux, la meilleure note l'emporte. Les anciens jeux et les plis ne décident plus ; ils restent affichés. Le contrôle « vocabulaire » reste fermé.
 
 **Limites.** Phrases écrites et annotées par des LLM : la base mesure la largeur, pas la ressemblance avec de vrais messages. Avec 40 phrases, seule une forte chute d'un critère se voit. Les proportions sont égales entre classes, pas réalistes.
+
+## Résultat : q et r acceptés, q retenu
+
+**Base finale.** 2 496 phrases rédigées, 55 désaccords écartés, 2 441 retenues : 1 096 à problème, 1 244 anodines, 101 effacées (famille G seule). 31 à 90 phrases par critère.
+
+**Couverture** (moyenne de cinq découpages en 200 groupes, figés sur les phrases existantes ; la première mesure n'était pas comparable d'un passage à l'autre et a été corrigée avant tout résultat de modèle) : 88,2 % sans le complément, 90,5 % avec, contre 76,2 % pour les anciens jeux et 99,7 % pour un tirage au hasard de même taille. À 860 phrases : 76,8 %, comme les anciens jeux. 6 188 mots distincts, 25,6 % absents de toutes les phrases existantes.
+
+| | En ligne | q | r |
+|---|---|---|---|
+| Repérées, sur 1 096 | 874 | 886 | 874 |
+| Bien nommées, sur 1 096 | 432 | 496 | 497 |
+| Anodines colorées, sur 1 244 | 304 | 253 | 256 |
+| Écart de note, points (95 %) | | +5,6 (3,6 à 7,7) | +4,2 (2,2 à 6,1) |
+| Écart d'anodines colorées, points | | −4,1 (−5,5 à −2,7) | −3,9 (−5,2 à −2,5) |
+| Critères en recul net | | aucun | aucun |
+| Ko compressés | 854 | 1 210 | 1 167 |
+
+Les quatre conditions sont remplies par q et r ; q a la meilleure note. H1 reste en baisse sans que l'écart dépasse le hasard (29, puis 26 et 27 sur 39).
+
+**À retenir.** Environ une anodine sur cinq reste colorée ici, contre 4,4 % hors pli : les phrases anodines de cette base sont plus variées, et la moitié ressemblent exprès à un problème. Le plafond du calibrage ne dit donc rien du taux sur des phrases vraiment nouvelles.
