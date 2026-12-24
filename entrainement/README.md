@@ -1,8 +1,32 @@
 # Modèle léger
 
-24 décembre 2026, version 6. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 12 853 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md), [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md), [vocabulaire et classes](../docs/superpowers/specs/2026-12-23-vocabulaire-design.md), [base de test de référence](../docs/superpowers/specs/2026-12-24-base-reference-design.md) et [diversité](../docs/superpowers/specs/2026-12-24-diversite-design.md). Les versions précédentes sont dans l'historique Git.
+24 décembre 2026, version 7. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 14 757 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md), [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md), [vocabulaire et classes](../docs/superpowers/specs/2026-12-23-vocabulaire-design.md), [base de test de référence](../docs/superpowers/specs/2026-12-24-base-reference-design.md), [diversité](../docs/superpowers/specs/2026-12-24-diversite-design.md) et [phrases longues](../docs/superpowers/specs/2026-12-24-phrases-longues-design.md). Les versions précédentes sont dans l'historique Git.
 
-**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 1,3 Mo compressé et analyse une phrase en 0,5 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 81 % des phrases à colorer et colore à tort 4 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 1,5 Mo compressé et analyse une phrase en 0,5 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 81 % des phrases à colorer et colore à tort 4 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+
+## Version 7 : des phrases longues
+
+1 904 phrases de plus, de 20 à 60 mots, dont 1 191 sans problème. La base de référence ne compte que 18 phrases de plus de 30 mots : un [second jeu](../donnees/v1/reference-longues/), jamais appris, mesure donc les phrases longues. Le seuil de couleur est calibré à 0,435.
+
+| | Version 6 | Version 7 |
+|---|---|---|
+| Phrases longues : problèmes colorés | 137 sur 228 (60 %) | **161 sur 228 (71 %)** |
+| Phrases longues : problèmes bien nommés | 83 sur 228 (36 %) | **100 sur 228 (44 %)** |
+| Phrases longues : anodines colorées | 37 sur 254 (15 %) | 40 sur 254 (16 %) |
+| Problèmes colorés, base de référence | 890 sur 1 096 | **907 sur 1 096** |
+| Problèmes bien nommés | 579 sur 1 096 (53 %) | **633 sur 1 096 (58 %)** |
+| Phrases anodines colorées | 213 sur 1 244 (17 %) | 217 sur 1 244 (17 %) |
+| Critères affichés retenus par l'annotation | 687 sur 1 687 (41 %) | 745 sur 1 708 (44 %) |
+| Mots connus | 10 197 | 10 819 |
+| Phrases à colorer repérées, 25 plis | 81,3 % | 81,5 % |
+| Fausses alertes, 25 plis | 4,3 % | 4,3 % |
+| Phrases de plus de 20 mots, repérées | 77,9 % | 84,0 % |
+
+- **Le gain peut être un peu flatteur.** Les phrases apprises et celles du second jeu suivent les mêmes consignes, sur d'autres sujets. La base de référence décide pour la troisième fois.
+- **Anciens contrôles, déjà utilisés, pour information.** Un peu plus de problèmes colorés : 426 sur 444, contre 423. Mais aussi plus d'anodines colorées : 43 sur 102 contre 37 pour le français parlé, 32 sur 97 contre 31 pour les phrases de 2021, 16 sur 98 contre 15 pour les questions et longues phrases.
+- **Baisses dans les plis, non confirmées par la base de référence :** menace (D1) −3,5 points et F2 −3,1.
+- **Poids :** la limite de 1,5 Mo est atteinte. Le prochain ajout demandera d'élaguer davantage.
+- **Livraison :** `python -m entrainement.mesure_vocabulaire --adopter`, puis `python -m entrainement.mesure_reference --livre`, qui écrit [mesure-livre.json](mesure-livre.json), cité par le site.
 
 ## Version 6 : des phrases ordinaires et variées
 
@@ -22,7 +46,6 @@
 - **Le gain peut être un peu flatteur.** Ces phrases et la base de référence ont été écrites avec la même méthode, et cette base décide pour la deuxième fois.
 - **Anciens contrôles, déjà utilisés, pour information.** Plus de problèmes colorés : 423 sur 444, contre 414. Mais aussi plus d'anodines colorées : 31 sur 97 contre 28 pour les phrases de 2021, 15 sur 98 contre 12 pour les questions et longues phrases, 37 sur 102 contre 36 pour le français parlé.
 - **Baisses dans les plis, non confirmées par la base de référence :** culpabilisation (C3) −5,0 points, intention prêtée (B2) −4,3, et les phrases de plus de 20 mots.
-- **Livraison :** `python -m entrainement.mesure_vocabulaire --adopter`, puis `python -m entrainement.mesure_reference --livre`, qui écrit [mesure-livre.json](mesure-livre.json), cité par le site.
 
 ## Version 5 : plus de vocabulaire, une vraie base de test
 
@@ -113,20 +136,20 @@ Les sections qui suivent décrivent les choix de la version 2, toujours en place
     - capitales : un mot de 5 lettres ou plus, un mot courant comme « TU » ou « PAS », ou deux mots de suite (les sigles comme RH ou CAF ne comptent pas) ;
     - ponctuation : « !! », « ?? », « ?! », « ? », « ... » ;
     - lettres étirées, guillemets.
-  - Environ 44 000 traits sont retenus.
+  - Environ 51 000 traits sont retenus.
 - **Têtes** : une régression logistique par sortie, pour un total de 48 têtes :
   - la tête « rouge » ;
   - les 8 familles ;
   - les 32 critères ;
   - les 7 atouts.
   - Chaque tête a été entraînée sur au moins 5 phrases positives, avec des poids équilibrés entre classes.
-  - Le seuil de chaque tête vaut 0,5, sauf celui de la tête « rouge », calibré à chaque entraînement (0,428 dans le modèle livré).
+  - Le seuil de chaque tête vaut 0,5, sauf celui de la tête « rouge », calibré à chaque entraînement (0,435 dans le modèle livré).
 - **Calibrage du seuil de couleur** ([calibrage.py](calibrage.py)) : après chaque entraînement, `finaliser` réapprend sur les 25 plis et note chaque phrase de la base avec des modèles qui ne l'ont pas apprise. Il retient le seuil le plus bas qui colore au plus 4,4 % des phrases sans problème. Les jeux de mesure, le contrôle et le test gelé n'y participent pas.
 - **Confirmation** : un critère ou une famille de A à F ou H n'est affiché que si la tête rouge atteint son seuil. La famille G, qui a sa propre teinte, et les atouts n'en dépendent pas.
 - **Citations** ([citations.py](citations.py)) : un propos rapporté entre guillemets est retiré avant l'analyse. C'est le cas d'une citation d'au moins 4 mots, ou plus courte avec un verbe de parole, sauf si c'est l'auteur qui parle.
 - **Score** : les critères retenus prennent leur gravité médiane observée à l'entraînement, puis la [formule du score](../docs/score.md) s'applique. Une phrase que la tête rouge signale sans critère précis reçoit le plancher : rouge clair.
 - **H1 (intensité graphique)** : une règle typographique (capitales, ponctuation répétée, « ?! », lettres étirées) ajoute H1 à une phrase que la tête rouge signale déjà. La taxonomie le définit par la graphie. Les signes seuls ne suffisent pas : la taxonomie exclut l'enthousiasme (« Super, merci !! »), les noms et les sigles en capitales. Une phrase sans lettre ni chiffre reçoit toujours un score de 0.
-- **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Les traits sont rangés en liste, leurs numéros en écarts successifs et les poids en millièmes entiers : le fichier pèse 4,5 Mo, soit 1 293 Ko une fois compressé, et 1 297 Ko avec les lexiques. Sans ce rangement, il ferait le double.
+- **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Les traits sont rangés en liste, leurs numéros en écarts successifs et les poids en millièmes entiers : le fichier pèse 5,1 Mo, soit 1 460 Ko une fois compressé, et 1 463 Ko avec les lexiques. Sans ce rangement, il ferait le double.
 
 ## Qu'apportent le nettoyage et l'augmentation ?
 

@@ -5,7 +5,7 @@ Usage : python -m entrainement.mesure_vocabulaire SORTIE.json
         python -m entrainement.mesure_vocabulaire --calibrer SORTIE.json   (quatrième mesure, seuil calibré)
         python -m entrainement.mesure_vocabulaire --exporter VARIANTE MODELE.js
         python -m entrainement.mesure_vocabulaire --diversite DOSSIER SORTIE.json   (s et t calibrées, exportées, plis comparés à q)
-        python -m entrainement.mesure_vocabulaire --adopter   (s : modèle livré, livre.json et 25 mesures détaillées)
+        python -m entrainement.mesure_vocabulaire --adopter   (u : modèle livré, livre.json et 25 mesures détaillées)
 
 Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md, « Troisième essai ». Une relance reprend les plis déjà mesurés.
 """
@@ -22,7 +22,7 @@ from pathlib import Path
 from entrainement import mesure_vecteurs as mv
 from entrainement import validation_croisee as vc
 from entrainement.calibrage import PLAFOND, au_seuil, noter, seuil_calibre, seuils_croises, taux
-from entrainement.decision import ALERTES_COURTES, ENRICHI, GARDE_FOU, PRECEDENT, ecart, pertes, sans_perte
+from entrainement.decision import ALERTES_COURTES, ENRICHI, GARDE_FOU, ecart, pertes, sans_perte
 from entrainement.donnees import FAMILLES_ROUGES, ajoutees, courtes_retenues, exemples, historiques, variantes_llm
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, evaluer, exporter, libelles
 from entrainement.inference import analyser, charger_modele
@@ -179,7 +179,7 @@ def mesurer_calibrees(sortie):
     rendre_compte(r)
 
 
-def mesurer_diverses(dossier, sortie, variantes=DIVERSES, precedent=PRECEDENT):
+def mesurer_diverses(dossier, sortie, variantes, precedent):
     """Règle : docs/superpowers/specs/2026-12-24-diversite-design.md, puis phrases-longues. Les plis informent ; les bases de test décident."""
     with ProcessPoolExecutor(10) as e:
         finals = {v: e.submit(apprendre, v) for v in variantes}
@@ -196,7 +196,7 @@ def mesurer_diverses(dossier, sortie, variantes=DIVERSES, precedent=PRECEDENT):
     mv.ecrire(sortie, c)
 
 
-def adopter(variante="s", sortie=LIVRE):
+def adopter(variante="u", sortie=LIVRE):
     """Livre la variante : seuil calibré, description de ce qu'elle a appris, et 25 mesures au seuil des autres plis."""
     from entrainement.finaliser import LIVRE as DESCRIPTION, decrire
     with ProcessPoolExecutor(10) as e:
@@ -227,9 +227,9 @@ def main(args):
     if args[0] == "--adopter":
         return adopter()
     if args[0] == "--diversite":
-        return mesurer_diverses(*args[1:])
+        return mesurer_diverses(*args[1:], DIVERSES, "N+llm+ajout-q")
     if args[0] == "--longues":
-        return mesurer_diverses(*args[1:], LONGUES, ENRICHI)
+        return mesurer_diverses(*args[1:], LONGUES, "N+llm+ajout-s")
     if args[0] == "--calibrer":
         return mesurer_calibrees(args[1])
     if args[0] == "--exporter":

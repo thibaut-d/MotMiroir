@@ -43,7 +43,7 @@ FAMILLES = {"m": "Mots", "b": "Paires de mots voisins", "c": "Groupes de trois l
 MATRICE = ("m:tu", "m:bus", "m:toujours", "b:tu_arrives", "b:en_retard", "c:ret", "m:merci", "t:?")
 CARTE = ("m:tu", "m:toujours", "m:jamais", "m:si", "m:merci", "m:espece", "t:maj", "t:?")
 QUESTIONS = (("rouge", "Problème"), ("A2", "Insulte"), ("B3", "Général."), ("D1", "Menace"), ("C1", "Reproche"))
-AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse")
+AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse", "longue")
 
 
 def empreinte(octets):
