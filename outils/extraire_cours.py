@@ -179,7 +179,7 @@ def fig_sigmoide(mo):
     for z in (-6, -3, 0, 3, 6):
         corps += texte(px(z), 229, nombre(z, 0) if z else "0", "rang")
     corps += texte(186, 34, "p = 1", "rang", "start") + texte(348, 248, "total z", "rang", "end")
-    for phrase, nom, dx, dy, ancre in ((A, "« Tu arrives… »", 10, 18, "start"), (B, "« Le bus arrive… »", -10, -10, "end")):
+    for phrase, nom, dx, dy, ancre in ((A, "« Tu arrives… »", 10, 18, "start"), (B, "« Le bus arrive… »", -10, -1, "end")):
         p = mo.p(phrase)
         z = math.log(p / (1 - p))
         corps += f'<circle class="{"point-oui" if p >= mo.seuil else "point-non"}" cx="{px(z):.1f}" cy="{py(p):.1f}" r="6"/>'
