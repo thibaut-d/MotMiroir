@@ -15,15 +15,15 @@
   <p>Envoyer chaque phrase à un LLM marcherait, mais il faudrait payer et transmettre le texte à chaque fois. Cette démo essaie une cascade : un modèle minuscule fait le premier tri sur l'appareil, et le LLM ne sert que pour les cas où l'on en a besoin.</p>
 
   <h2>Les données</h2>
-  <p>Le petit modèle a appris sur 540 messages fictifs, annotés phrase par phrase selon une grille de 32 critères : généralisation, menace, sous-entendu, etc. S'y ajoutent 696 variantes pour les cas rares et 6 108 phrases écrites pour corriger ses erreurs, comme les questions, l'ironie, les reproches polis ou le français parlé. Tout cela a été écrit par des LLM, qui ont aussi annoté les messages et vérifié les phrases ajoutées par échantillons.</p>
+  <p>Le petit modèle a appris sur 540 messages fictifs, annotés phrase par phrase selon une grille de 32 critères : généralisation, menace, sous-entendu, etc. S'y ajoutent 696 variantes pour les cas rares et 9 977 phrases écrites pour corriger ses erreurs, comme les questions, l'ironie, les reproches polis, le français parlé ou les mots qui lui manquaient. Tout cela a été écrit par des LLM, qui ont aussi annoté les messages et vérifié les phrases ajoutées par échantillons.</p>
   <p>Il apprend enfin sur 9 844 phrases d'un corpus annoté en 2021 pour une première version du projet. Ce corpus n'est pas publié.</p>
   <p>Pour reconnaître les prénoms, le modèle utilise une liste tirée du <a href="https://www.insee.fr/fr/statistiques/8595130?sommaire=8595113">Fichier des prénoms de l'INSEE</a> (naissances de 1900 à 2025), sous Licence Ouverte.</p>
 
   <h2>Le petit modèle</h2>
-  <p>C'est un sac de mots : il regarde quels mots, paires de mots et morceaux de mots sont présents, puis 48 régressions logistiques décident. Il pèse 838 Ko et répond en 0,5 ms environ, mesuré sur un ordinateur. Le même calcul existe en Python et en JavaScript, et un test vérifie que les deux donnent le même résultat. Le <a href="cours.html">cours détaillé</a> explique chaque étape.</p>
+  <p>C'est un sac de mots : il regarde quels mots, paires de mots et morceaux de mots sont présents, puis 48 régressions logistiques décident. Il pèse 1,2 Mo et répond en 0,5 ms environ, mesuré sur un ordinateur. Le même calcul existe en Python et en JavaScript, et un test vérifie que les deux donnent le même résultat. Le <a href="cours.html">cours détaillé</a> explique chaque étape.</p>
 
   <h2>Ce qui a marché, et ce qui n'a pas marché</h2>
-  <p>Chaque règle de décision a été écrite avant la mesure. Voici six idées essayées ; deux ont été abandonnées.</p>
+  <p>Chaque règle de décision a été écrite avant la mesure. Voici sept idées essayées ; deux ont été abandonnées.</p>
   <div class="tableau"><table>
     <thead><tr><th scope="col">Idée</th><th scope="col">Effet mesuré</th><th scope="col">Décision</th></tr></thead>
     <tbody>
@@ -31,6 +31,7 @@
       <tr><td>Ne colorer que si la question générale « cette phrase pose-t-elle problème ? » répond oui</td><td>fausses alertes : de 13 % à 8 % ; phrases repérées : de 80 % à 73 %</td><td>gardée</td></tr>
       <tr><td>Ajouter le corpus de 2021 et 4 986 phrases écrites pour corriger ses effets</td><td>fausses alertes : de 8 % à 4 % ; phrases repérées : de 73 % à 78 %</td><td>gardée au cinquième essai</td></tr>
       <tr><td>Ajouter 1 122 menaces, insultes et reproches en français parlé</td><td>problèmes bien nommés, sur des phrases mises de côté : de 18 % à 52 %</td><td>gardée après correction : les premiers essais prenaient des reproches pour des insultes</td></tr>
+      <tr><td>Ajouter 3 869 phrases pour élargir le vocabulaire et renforcer les critères en recul</td><td>sur 2 340 phrases jamais apprises : problèmes bien nommés, de 39 % à 45 % ; phrases sans problème colorées à tort, de 24 % à 20 %</td><td>gardée au quatrième essai, après avoir changé de base de test : la précédente était trop petite et mal équilibrée</td></tr>
       <tr><td>Fabriquer des variantes avec des synonymes et des fautes de frappe</td><td>aucun gain démontré</td><td>abandonnée</td></tr>
       <tr><td>Ajouter des paires de phrases presque identiques, l'une anodine, l'autre non</td><td>aucune baisse démontrée des fausses alertes</td><td>abandonnée</td></tr>
     </tbody>
@@ -40,16 +41,16 @@
   <div class="tableau"><table>
     <thead><tr><th scope="col">Mesuré sur</th><th scope="col">Phrases à problème repérées</th><th scope="col">Phrases sans problème colorées à tort</th></tr></thead>
     <tbody>
-      <tr><td>Messages fictifs, en validation croisée</td><td class="nombre">78 %</td><td class="nombre">15 %</td></tr>
-      <tr><td>187 phrases de 2021 mises de côté</td><td class="nombre">89 %</td><td class="nombre">22 %</td></tr>
-      <tr><td>198 questions et longues phrases fictives mises de côté</td><td class="nombre">94 %</td><td class="nombre">11 %</td></tr>
-      <tr><td>356 phrases fictives en français parlé mises de côté</td><td class="nombre">88 %</td><td class="nombre">30 %</td></tr>
+      <tr><td>Messages fictifs, en validation croisée</td><td class="nombre">81 %</td><td class="nombre">16 %</td></tr>
+      <tr><td>2 340 phrases fictives très variées, réparties entre les 32 critères</td><td class="nombre">81 %</td><td class="nombre">20 %</td></tr>
+      <tr><td>187 phrases de 2021 mises de côté</td><td class="nombre">90 %</td><td class="nombre">29 %</td></tr>
+      <tr><td>198 questions et longues phrases fictives mises de côté</td><td class="nombre">96 %</td><td class="nombre">12 %</td></tr>
+      <tr><td>356 phrases fictives en français parlé mises de côté</td><td class="nombre">93 %</td><td class="nombre">35 %</td></tr>
     </tbody>
   </table></div>
-  <p>Sur les messages fictifs, les 15 % portent sur toutes les phrases sans problème. Dans les messages sans aucun problème, c'est 4 %. C'est ce second chiffre que nous suivons d'un essai à l'autre, et que cite le tableau des idées.</p>
-  <p>Nous visions 15 % au plus de fausses alertes sur les phrases de 2021. Le modèle n'y arrive pas encore, mais il en colorait 44 % au départ. Nous l'avons donc gardé, en dérogeant à notre règle. Les phrases de 2021 et les 198 suivantes avaient déjà servi à mesurer le modèle précédent : elles ne sont plus neuves.</p>
-  <p>Repérer n'est pas nommer. Sur les phrases en français parlé, il donne le bon nom à un problème sur deux (52 %). Quand il affiche un nom, il est juste 7 fois sur 10.</p>
-  <p>Sur les phrases de plus de 20 mots, il repère moins de problèmes que le précédent : 75 % contre 78 %. Nous avons accepté ce recul pour qu'il nomme mieux.</p>
+  <p>Sur les messages fictifs, les 16 % portent sur toutes les phrases sans problème. Dans les messages sans aucun problème, c'est 5 %. C'est ce second chiffre que nous suivons d'un essai à l'autre, et que cite le tableau des idées.</p>
+  <p>Nous visions 15 % au plus de fausses alertes sur les phrases de 2021. Le modèle n'y arrive pas encore, mais il en colorait 44 % au départ. Nous l'avons donc gardé, en dérogeant à notre règle. Le modèle précédent faisait mieux sur ce point : 22 %, contre 29 % aujourd'hui. En échange, celui-ci repère et nomme plus de problèmes. Seules les 2 340 phrases variées ont servi à choisir entre les trois derniers modèles. Les trois lignes suivantes viennent d'anciens contrôles, déjà utilisés : elles sont données pour information.</p>
+  <p>Repérer n'est pas nommer. Sur les phrases variées, il donne au moins un bon nom à 45 % des problèmes. Parmi les noms qu'il affiche, un sur trois seulement est retenu dans l'annotation (35 %).</p>
   <p>Le modèle ne comprend pas les phrases. « Tu es un ange » ressemble pour lui à « Tu es un égoïste », et l'ironie lui échappe. L'outil suit une grille : il ne sait pas comment une personne précise recevra votre message.</p>
 
   <h2>Pourquoi il n'y a pas de match contre le LLM</h2>

@@ -39,7 +39,7 @@ class Finaliser(unittest.TestCase):
 
     def _finaliser(self, retenu):
         (self.d / "vc.json").write_text(json.dumps({"decision": {"retenu": retenu}}), encoding="utf-8")
-        finaliser(self.d / "base.jsonl", self.d / "positifs.jsonl", self.d / "vc.json", self.d / "m.js")
+        finaliser(self.d / "base.jsonl", self.d / "positifs.jsonl", self.d / "vc.json", self.d / "m.js", livre=self.d / "livre.json", processus=1)
         return charger_modele(self.d / "m.js")
 
     def test_ni_test_ni_ses_variantes(self):
@@ -55,6 +55,13 @@ class Finaliser(unittest.TestCase):
         self.assertEqual(m["pretraitement"], 2)
         self.assertIn("/N/", m["version"])
         self.assertIn("A2", analyser(m, "Tu es vraiment nul", "proche")["criteres"])
+
+    def test_seuil_calibre_a_chaque_entrainement(self):
+        m = self._finaliser("N")
+        c = json.loads((self.d / "livre.json").read_text(encoding="utf-8"))["calibrage"]
+        self.assertEqual(m["tetes"]["rouge"]["seuil"], c["seuil"])
+        self.assertLessEqual(c["fausses_alertes"], c["plafond"])
+        self.assertEqual({t["seuil"] for n, t in m["tetes"].items() if n != "rouge"}, {0.5})
 
     def test_aucune_variante_retenue(self):
         with self.assertRaisesRegex(ValueError, "retenu"):

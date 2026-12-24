@@ -47,6 +47,9 @@
     return ligne;
   }
 
+  const seuil = Math.round(M.tetes.rouge.seuil * 1000) / 10;
+  $("cours-seuil").textContent = "seuil : " + seuil.toLocaleString("fr-FR") + " %";
+
   function rendre(texte) {
     const phrase = MM.sansCitations(texte), mots = MM.mots(phrase), vide = !mots.length;
     $("cours-vide").hidden = !vide;

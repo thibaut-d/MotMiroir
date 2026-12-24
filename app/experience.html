@@ -38,24 +38,23 @@
     <p>Le second chiffre est environ 8 000 fois plus grand. Il faut pourtant lire cet écart avec prudence :</p>
     <ul class="reserves">
       <li>les deux ne font pas le même travail : le LLM comprend, le petit modèle réagit à des mots ;</li>
-      <li>ouvrir la page coûte plus que l'analyse : préparer le modèle prend environ 0,15 seconde sur cet ordinateur, soit près de 0,004 Wh, et il faut le télécharger une fois (838 Ko) ;</li>
+      <li>ouvrir la page coûte plus que l'analyse : préparer le modèle prend environ 0,15 seconde sur cet ordinateur, soit près de 0,004 Wh, et il faut le télécharger une fois (1,2 Mo) ;</li>
       <li>le chiffre de Google vient de Google, sans contrôle extérieur, et ne compte ni l'entraînement ni votre appareil (<a href="https://arxiv.org/abs/2508.15734" target="_blank" rel="noopener">étude</a>). Ce n'est pas le LLM utilisé ici, dont la consommation n'est pas mesurée ;</li>
       <li>les phrases d'apprentissage ont été écrites par des LLM. Cette dépense-là existe, et nous ne l'avons pas mesurée.</li>
     </ul>
 
     <h2>Ce qui marche</h2>
     <ul class="reserves">
-      <li><strong>Le premier tri.</strong> Sur nos messages fictifs, il repère 78 phrases à problème sur 100. Il colore à tort 15 phrases sans problème sur 100, et 4 sur 100 quand tout le message est sans problème.</li>
-      <li><strong>Nommer une insulte.</strong> Il ne le faisait presque pas : 9 insultes sur 59 il y a peu, 33 sur 59 depuis que nous lui avons montré du français parlé.</li>
+      <li><strong>Le premier tri.</strong> Sur nos messages fictifs, il repère 81 phrases à problème sur 100. Il colore à tort 16 phrases sans problème sur 100, et 5 sur 100 quand tout le message est sans problème.</li>
+      <li><strong>Nommer une insulte.</strong> Il ne le faisait presque pas : 9 insultes sur 59 il y a peu, 41 sur 59 depuis que nous lui avons montré du français parlé et plus de vocabulaire.</li>
       <li><strong>La vitesse et la discrétion.</strong> La réponse arrive pendant la frappe, sans connexion une fois la page ouverte.</li>
     </ul>
 
     <h2>Ce qui ne marche pas</h2>
     <ul class="reserves">
-      <li><strong>Il ne nomme qu'un problème sur deux.</strong> Sur 254 phrases blessantes mises de côté, il en colore 224 mais ne donne le bon nom que pour 131. Et quand il donne un nom, il se trompe 3 fois sur 10.</li>
-      <li><strong>Il se méprend sur les compliments.</strong> « Tu es un ange. » passe pour une insulte. « Connard. », seul, ne passe pas pour une insulte.</li>
-      <li><strong>Les pièges marchent.</strong> Sur 102 phrases anodines écrites pour le tromper, il en colore 31.</li>
-      <li><strong>Les longues phrases lui résistent.</strong> Au-delà de 20 mots, il ne repère plus que 75 problèmes sur 100.</li>
+      <li><strong>Il nomme moins d'un problème sur deux.</strong> Sur 1 096 phrases à problème jamais apprises, il en colore 886 mais ne donne un bon nom que pour 496. Et parmi les noms qu'il affiche, seul un sur trois est retenu dans nos annotations.</li>
+      <li><strong>Il se méprend sur les compliments.</strong> « Tu es un ange. » l'inquiète. « Connard. », écrit seul à un proche, ne l'inquiète pas.</li>
+      <li><strong>Il s'inquiète trop.</strong> Sur 1 244 phrases anodines aux sujets très variés, il en colore 253, soit une sur cinq.</li>
       <li><strong>Il n'a jamais été mesuré sur de vrais messages.</strong> Nos phrases sont fictives, écrites et classées par des LLM.</li>
     </ul>
 

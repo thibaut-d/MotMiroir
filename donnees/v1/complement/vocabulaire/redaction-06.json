@@ -1,0 +1,2102 @@
+[
+ {
+  "id": 1,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as vraiment pas de cervelle, bourrique, c'est pourtant pas faute d'avoir répété la même chose dix fois depuis ce matin."
+ },
+ {
+  "id": 2,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La bourrique avait plus de cervelle qu'on croit."
+ },
+ {
+  "id": 3,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ton accusation contre les stagiaires est abusive et minable, et tout le monde ici sait très bien que tu les accuses pour couvrir tes propres erreurs."
+ },
+ {
+  "id": 4,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Cette clause me paraît abusive, mais je ne formule aucune accusation : pouvons-nous la relire ensemble ?"
+ },
+ {
+  "id": 5,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu m'accuses alors que vous achetez n'importe quoi avec mon fric ??"
+ },
+ {
+  "id": 6,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "achetez des biscuits en rentrant, et si tu m'accuses d'avoir fini le paquet je plaide coupable"
+ },
+ {
+  "id": 7,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vos locaux ne sont même pas accessibles et vous osez afficher un logo handicap à l'entrée ? Quelle hypocrisie, c'est une honte."
+ },
+ {
+  "id": 8,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Pouvez-vous afficher à l'entrée quelles salles sont accessibles ?"
+ },
+ {
+  "id": 9,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Nous vous accordons quarante-huit heures, pas une de plus, sinon votre charge de travail accrue sera le cadet de vos soucis."
+ },
+ {
+  "id": 10,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Vu l'activité accrue de décembre et les absences dans l'équipe, nous vous accordons volontiers une semaine supplémentaire pour rendre le dossier, sans aucune pénalité."
+ },
+ {
+  "id": 11,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Avec ton attitude actuelle, personne t'accueille."
+ },
+ {
+  "id": 12,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "mamie nous accueille à son adresse actuelle"
+ },
+ {
+  "id": 13,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "personne t'accueille avec plaisir, bourrique"
+ },
+ {
+  "id": 14,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Mon dossier est-il admissible si j'adhère maintenant ?"
+ },
+ {
+  "id": 15,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vos services administratifs sont un ramassis d'incapables, et j'ai beau avoir été admis dans votre établissement, je regrette amèrement d'y avoir mis les pieds."
+ },
+ {
+  "id": 16,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Une fois admis au club, à qui faut-il envoyer les documents administratifs, et peut-on les déposer la semaine prochaine au secrétariat ?"
+ },
+ {
+  "id": 17,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "à cause de toi j'ai des agios qui affectent tout le mois, merci le boulet"
+ },
+ {
+  "id": 18,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "les agios affectent un peu mon budget, je vais passer voir la banque"
+ },
+ {
+  "id": 19,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Ton père aimait te voir et les tiens aimeraient que tu viennes, mais toi tu passes jamais : continue, et le jour où il sera plus là tu viendras pas pleurer."
+ },
+ {
+  "id": 20,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Papa aimait ce disque, les petits aimeraient l'écouter."
+ },
+ {
+  "id": 21,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Personne aimait t'avoir là, les autres aimeraient que tu la boucles, t'as compris ?"
+ },
+ {
+  "id": 22,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "les enfants aimeraient qu'on s'arrête à l'aire de jeux avant de rentrer, ça me paraît jouable"
+ },
+ {
+  "id": 23,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous alliez vraiment rendre ça ? N'importe qui l'aurait fait aisément, sauf vous, évidemment, qui mettez trois semaines pour recopier un tableau de dix lignes."
+ },
+ {
+  "id": 24,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Si vous alliez sur le portail ce soir, vous trouveriez aisément le formulaire."
+ },
+ {
+  "id": 25,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "au lieu de t'arrêter à chaque aire pour râler, apprends à partir à l'heure, boulet, et arrête d'amener ta mauvaise humeur partout"
+ },
+ {
+  "id": 26,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "peux-tu amener le ballon à l'aire ?"
+ },
+ {
+  "id": 27,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "les gens comme toi ajoutent toujours leur grain de sel et après ils veulent amener leur fraise partout, c'est d'un lourd"
+ },
+ {
+  "id": 28,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Les voisins ajoutent une clôture, ils vont amener des poteaux."
+ },
+ {
+  "id": 29,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Si tu avais prévenu en amont au lieu de jouer les héros, on n'aurait pas tout ce bazar, inconscient."
+ },
+ {
+  "id": 30,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Merci de me prévenir en amont si jamais je suis inconscient du travail que cette demande représente pour vous, que nous puissions revoir le calendrier ensemble."
+ },
+ {
+  "id": 31,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Arrête de faire l'anxieuse à l'apéritif, tu plombes tout le monde avec tes cinémas."
+ },
+ {
+  "id": 32,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "chuis un peu anxieuse, j'aimerais bien qu'on garde l'apéritif en petit comité ce soir"
+ },
+ {
+  "id": 33,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous savez lire ? Apprenez, une lecture approfondie vous aurait évité de nous faire perdre notre temps."
+ },
+ {
+  "id": 34,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Vous apprenez par ce courrier que votre demande fait l'objet d'une étude approfondie, sans frais pour vous, et que la réponse vous sera adressée avant la fin du mois."
+ },
+ {
+  "id": 35,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Évidemment que le chef approuve, tu passes l'après-midi à lui cirer les pompes, puis tu viens nous donner des leçons de mérite, lèche-bottes, tout le monde a vu."
+ },
+ {
+  "id": 36,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le comité approuve-t-il cet après-midi ?"
+ },
+ {
+  "id": 37,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "T'arrivais pas à te lever pour les neveux mais pour les arrêts au bar, là, y a du monde."
+ },
+ {
+  "id": 38,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'arrivais à la gare quand le chauffeur a annoncé des arrêts supprimés ; j'attends devant la librairie."
+ },
+ {
+  "id": 39,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tes plantes sont crevées, même arrosées t'es pas foutu de garder du basilic en vie."
+ },
+ {
+  "id": 40,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai arrosé le basilic, les tomates sont arrosées aussi, pars tranquille"
+ },
+ {
+  "id": 41,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "La direction t'a associée au projet ? Ton seul atout, c'est d'être la nièce du patron, et tout l'étage rigole déjà à l'idée de te voir t'effondrer."
+ },
+ {
+  "id": 42,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Votre maîtrise de l'allemand est un atout, c'est pourquoi vous serez associée à la relecture du contrat."
+ },
+ {
+  "id": 43,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vos attitudes méprisantes envers les parents sont indignes, et vos augmentations de tarifs relèvent carrément du racket."
+ },
+ {
+  "id": 44,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Le stage porte sur les attitudes face aux augmentations."
+ },
+ {
+  "id": 45,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Auparavant vous faisiez semblant ; maintenant c'est clair, pas plus autonomes que des gosses."
+ },
+ {
+  "id": 46,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Auparavant nous avions besoin d'aide à chaque fois ; maintenant nous sommes autonomes sur la paie, et c'est grâce au temps que tu as pris pour tout nous expliquer, merci."
+ },
+ {
+  "id": 47,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous parlez d'autonomie mais vous fliquez chaque pause : vos grands principes ne sont que du vent, et ça risque de s'avérer très coûteux pour vous."
+ },
+ {
+  "id": 48,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Avant le rendez-vous, l'évaluation de l'autonomie de ma mère pourrait s'avérer utile ; pourriez-vous me dire quels documents apporter et s'il faut venir avec son ordonnance ?"
+ },
+ {
+  "id": 49,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Les bagarres à la sortie c'est toujours ton fils, et ton aveuglement est flippant : ouvre les yeux avant que toute l'école lui tourne le dos et à toi aussi."
+ },
+ {
+  "id": 50,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La maîtresse dit qu'avec la nouvelle balle il n'y a plus de bagarres dans la cour, et qu'elle aimerait en acheter une seconde pour les plus petits."
+ },
+ {
+  "id": 51,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est toi qui as cassé la vitre avec ta balle, et ton aveuglement devant tes propres conneries me sidère."
+ },
+ {
+  "id": 52,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je reconnais mon aveuglement, la balle est bien partie de chez nous, je vais sonner chez le voisin."
+ },
+ {
+  "id": 53,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tes barbecues puent, ton basilic crève, et encore une fois je préviens le syndic, sans-gêne."
+ },
+ {
+  "id": 54,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "barbecues permis samedi, avec courgettes au basilic"
+ },
+ {
+  "id": 55,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous faites trimer les gens bénévolement pendant que vous vous augmentez : bienvenue chez les profiteurs."
+ },
+ {
+  "id": 56,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Bienvenue aux parents qui aident bénévolement !"
+ },
+ {
+  "id": 57,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es une bougie qui brillait moins que les autres."
+ },
+ {
+  "id": 58,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "la bougie brillait encore à notre retour"
+ },
+ {
+  "id": 59,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu dépasses toutes les bornes, et encore une remarque comme ça, je te traîne dans la boue devant les ressources humaines."
+ },
+ {
+  "id": 60,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Les bornes du parking sont pleines de boue après les travaux, alors pensez à essuyer la prise avant de recharger et à signaler tout câble abîmé à l'accueil."
+ },
+ {
+  "id": 61,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Jamais tes camions d'excuses ne bougent, hein ?"
+ },
+ {
+  "id": 62,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Les camions ne bougent pas avant neuf heures."
+ },
+ {
+  "id": 63,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ton poulet bouilli me reste sur l'estomac, tu cuisines avec les pieds ou quoi ?"
+ },
+ {
+  "id": 64,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "du poulet bouilli, c'est tout ce que mon estomac supporte ce soir"
+ },
+ {
+  "id": 65,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ton brief était incompréhensible, comme d'habitude, et maintenant tu viens me reprocher le résultat devant tout le meeting ?"
+ },
+ {
+  "id": 66,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le brief avant le meeting, c'est possible ?"
+ },
+ {
+  "id": 67,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Avec les bruits que tu fais la nuit, on devrait installer des caméras pour montrer au syndic quel voisin pourri et sans-gêne tu es, et vite."
+ },
+ {
+  "id": 68,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'entends des bruits dans le garage, la caméra a peut-être filmé quelque chose."
+ },
+ {
+  "id": 69,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Range tes caves avant de critiquer les miennes, donneur de leçons, ça me chagrine pas de te le dire."
+ },
+ {
+  "id": 70,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "ça me chagrine de voir les caves inondées, vérifie la nôtre quand tu descends"
+ },
+ {
+  "id": 71,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tes chances de trouver quelqu'un sont nulles, et en comparaison de ta sœur t'es une erreur sur pattes, regarde-toi donc une fois dans la glace"
+ },
+ {
+  "id": 72,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Sans comparaison avec l'an dernier, nos chances d'avoir le gîte sont bonnes, je confirme ce soir."
+ },
+ {
+  "id": 73,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "La salle n'est pas chauffée et le climat de votre école est glacial : vous n'avez aucune conscience, ni aucune excuse, et cela se saura."
+ },
+ {
+  "id": 74,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "La salle sera chauffée ; on parlera du climat scolaire."
+ },
+ {
+  "id": 75,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "On cherchera longtemps quelqu'un d'aussi nul que toi en choisissant au hasard."
+ },
+ {
+  "id": 76,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "En choisissant ce créneau, le technicien cherchera la fuite sans couper l'eau du bâtiment."
+ },
+ {
+  "id": 77,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous trouvez ça normal, cette réponse choquante ? J'ai mis vos noms ci-dessus, chacun saura quels incapables vous êtes."
+ },
+ {
+  "id": 78,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "La décision m'a paru choquante ; je vous expose ci-dessus, calmement, les raisons de mon désaccord."
+ },
+ {
+  "id": 79,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Comme indiqué ci-dessus, vous avez menti, et vos clients ne sont que la cible de vos arnaques."
+ },
+ {
+  "id": 80,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Vous trouverez ci-dessus le public cible."
+ },
+ {
+  "id": 81,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Même un classeur est mieux rangé que ta tête ; c'est un cliché, mais tu es tellement bordélique et fainéant qu'il te va comme un gant, pauvre type."
+ },
+ {
+  "id": 82,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai retrouvé un vieux cliché de papa dans le classeur bleu, tu le veux ?"
+ },
+ {
+  "id": 83,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tu peux garder tes clémentines et tes coussins, ta gentillesse de façade me donne envie de vomir"
+ },
+ {
+  "id": 84,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Il reste des clémentines sur la table pour ton goûter, et j'ai posé les coussins propres sur ton lit ; dis-moi si tu veux aussi la couverture bleue ce soir."
+ },
+ {
+  "id": 85,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vos méthodes, vos déclarations : compatibles avec rien."
+ },
+ {
+  "id": 86,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Ces déclarations sont compatibles avec notre annonce d'hier, je viens de vérifier."
+ },
+ {
+  "id": 87,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Menteur compulsif, tes déclarations valent rien."
+ },
+ {
+  "id": 88,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je suis compulsif avec mes déclarations, ça va ?"
+ },
+ {
+  "id": 89,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Pas de concessions avec des gens malhonnêtes, et votre ton condescendant n'y changera rien."
+ },
+ {
+  "id": 90,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Sans vouloir paraître condescendant, je pense que quelques concessions sur les délais aideraient tout le monde."
+ },
+ {
+  "id": 91,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Celui qui conduira après ta soirée devra te ramasser, t'as les cuisses en coton et le cerveau pareil."
+ },
+ {
+  "id": 92,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Au retour, qui conduira ? Mes cuisses me lancent depuis la randonnée."
+ },
+ {
+  "id": 93,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous et votre conseillère avez conjointement monté cette escroquerie, et nous vous ferons payer jusqu'au dernier centime, devant tous les parents s'il le faut."
+ },
+ {
+  "id": 94,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "À signer conjointement avec votre conseillère."
+ },
+ {
+  "id": 95,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta conseillère conjugale a jeté l'éponge ; tes rancunes, elles, sont bien conservées, bravo."
+ },
+ {
+  "id": 96,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ma conseillère a-t-elle bien reçu les copies que j'avais conservées ?"
+ },
+ {
+  "id": 97,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as rien fait des photos conservées de la maison construite par papa et maman, tu jettes tout, t'es vraiment sans cœur."
+ },
+ {
+  "id": 98,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Maman a conservé les plans : la maison fut construite par papi, et les lettres sont bien conservées."
+ },
+ {
+  "id": 99,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ta présentation est construite n'importe comment, pas étonnant que les clients contestent tout ce que tu fais."
+ },
+ {
+  "id": 100,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Plusieurs copropriétaires contestent le devis pour la cloison construite l'an dernier ; nous proposons d'en discuter calmement en assemblée, avec les deux artisans présents si possible."
+ },
+ {
+  "id": 101,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tes explications sont aussi crédibles que ton régime, grosse larve ; lève-toi donc de tes coussins au lieu d'inventer des histoires à dormir debout."
+ },
+ {
+  "id": 102,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "les deux housses de coussins sont crédibles en lin, je préfère la bleue"
+ },
+ {
+  "id": 103,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Je suis crispé rien qu'à l'idée de supporter ta voix, et moi qui croyais que tu pouvais te taire."
+ },
+ {
+  "id": 104,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "à table, je croyais avoir l'air crispé, désolé"
+ },
+ {
+  "id": 105,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Critiquée ? Curieusement, c'est toujours ta faute."
+ },
+ {
+  "id": 106,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Elle a été critiquée pour une erreur qui venait de moi, curieusement personne n'a vérifié ; je tiens à le dire."
+ },
+ {
+  "id": 107,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "vu la taille de tes cuisses, évite le short, tu nous épargneras le spectacle et les autres baigneurs te diront merci, crois-moi sur parole"
+ },
+ {
+  "id": 108,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "j'ai raté la cuisson du gratin, mes cuisses en seront soulagées"
+ },
+ {
+  "id": 109,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "La cuisson est ratée, évidemment : avec toi la cuisine entière court des dangers."
+ },
+ {
+  "id": 110,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "fais attention aux dangers de la cuisson au feu de bois près de la haie"
+ },
+ {
+  "id": 111,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Les dangers que vous faites courir aux enfants sont criminels, et vos déclarations rassurantes sont un tissu de mensonges."
+ },
+ {
+  "id": 112,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "La brochure jointe précise les dangers du monoxyde de carbone ainsi que les déclarations à effectuer en cas d'incident ; merci de la lire avant l'arrivée des enfants à la colonie."
+ },
+ {
+  "id": 113,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Déballe pas ta vie, décolle."
+ },
+ {
+  "id": 114,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "on déballe les cartons et l'avion décolle à l'aube, on veut bien un coup de main ce soir"
+ },
+ {
+  "id": 115,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tes décorations sont si moches que tu décourages tout le monde de revenir."
+ },
+ {
+  "id": 116,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "les décorations sont là-haut ; si tu te décourages devant les cartons, appelle-moi"
+ },
+ {
+  "id": 117,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "J'en déduis que tu n'as rien lu, comme toujours ; faudrait déjà que tu saches définir ton propre métier."
+ },
+ {
+  "id": 118,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Avant de définir le prix final, je déduis les frais de port puisque le colis est arrivé abîmé, et je vous envoie la nouvelle facture dès demain matin."
+ },
+ {
+  "id": 119,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "C'est fini, mes mots sont définitifs, pas la peine de te déguiser en victime."
+ },
+ {
+  "id": 120,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Comment comptez-vous vous déguiser ? Les costumes ne sont pas définitifs."
+ },
+ {
+  "id": 121,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "T'arrives même pas à démarrer une tondeuse, à quoi tu sers ? Même ton démenti cale."
+ },
+ {
+  "id": 122,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La voiture refuse de démarrer, et je maintiens : mon démenti d'hier était sincère, je n'ai rien touché."
+ },
+ {
+  "id": 123,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ça te dérangeait pas de prendre mon fric, maintenant tu rends tout avant vendredi ou je raconte à tes parents que tes soirées se déroulent au casino"
+ },
+ {
+  "id": 124,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "ça me dérangeait un peu qu'on fume pendant que les desserts se déroulent, merci d'être sortis"
+ },
+ {
+  "id": 125,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "tes desserts sont immangeables, les invités devaient avoir pitié pour en reprendre"
+ },
+ {
+  "id": 126,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "les desserts devaient arriver à midi, je passe les chercher"
+ },
+ {
+  "id": 127,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Quarante diapositives diffusées pour rien, bravo."
+ },
+ {
+  "id": 128,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Les diapositives seront diffusées vendredi."
+ },
+ {
+  "id": 129,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pas de réponses directes avec toi : pendant que je discutais, tu plantais tes petits coups de faux-cul."
+ },
+ {
+  "id": 130,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je discutais avec la comptable, et vos questions directes m'ont bien aidé à y voir clair."
+ },
+ {
+  "id": 131,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Toi, dominer quelque chose ? Va, disperse tes bêtises ailleurs."
+ },
+ {
+  "id": 132,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je me disperse un peu ces temps-ci ; j'aimerais apprendre à dominer autant de sujets que toi."
+ },
+ {
+  "id": 133,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Les gens qui disposent d'un peu de pouvoir, comme vous, l'ont toujours utilisé pour écraser les autres, et notre école est divisée à cause de vous."
+ },
+ {
+  "id": 134,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "La formation est divisée en trois demi-journées, les participants disposent d'un parking gratuit et pourront déjeuner sur place s'ils s'inscrivent avant le vendredi précédent."
+ },
+ {
+  "id": 135,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si ta mère te donnait pas tout, tu aurais moins besoin de dominer les gens pour exister, assisté."
+ },
+ {
+  "id": 136,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Le boulanger nous donnait toujours un croissant ; la famille était divisée sur le meilleur parfum, tu te rappelles ces samedis matin ?"
+ },
+ {
+  "id": 137,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Envoyez le duplicata sous trois jours ou nous transmettons votre dossier à l'huissier, et plus rien de durable ne vous protégera."
+ },
+ {
+  "id": 138,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Puis-je avoir un duplicata durable ?"
+ },
+ {
+  "id": 139,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "La seule chose durable chez toi c'est ta mauvaise foi, et pas étonnant qu'on t'ait écartée : personne ne supporte de travailler avec quelqu'un qui ment sans arrêt."
+ },
+ {
+  "id": 140,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La panne électrique est écartée après vérification du tableau ; nous cherchons donc avec le plombier une solution durable pour la pompe, et je vous tiens au courant jeudi."
+ },
+ {
+  "id": 141,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Les mecs comme toi échouent toujours et après ils pleurent que personne les a écoutés, et la femme que tu as jamais écoutée dit pareil."
+ },
+ {
+  "id": 142,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Si mes semis échouent encore, la voisine que j'ai écoutée me donnera des plants."
+ },
+ {
+  "id": 143,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tu m'as jamais écoutée, pas une fois, et tes écrits mielleux après coup me font vomir."
+ },
+ {
+  "id": 144,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Merci de m'avoir écoutée, et tes petits écrits glissés dans mon sac m'ont fait un bien fou."
+ },
+ {
+  "id": 145,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vos écrits ? Une écriture d'enfant."
+ },
+ {
+  "id": 146,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Les écrits sont préférés, même en écriture manuscrite."
+ },
+ {
+  "id": 147,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre éditeur est un escroc et vous êtes son complice, très éducatif pour nos enfants."
+ },
+ {
+  "id": 148,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "L'éditeur propose un tarif pour ce jeu éducatif, je vous transmets son offre."
+ },
+ {
+  "id": 149,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "La moitié du boulot effectuée en trois semaines ? Continue et tu vas éloigner nos derniers clients, champion."
+ },
+ {
+  "id": 150,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Intervention effectuée ; il reste à éloigner le câble."
+ },
+ {
+  "id": 151,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "arrête tes emails à minuit, tu cherches juste à nous embarrasser devant la direction pour te faire mousser, pauvre type, et tout le service l'a compris"
+ },
+ {
+  "id": 152,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Je ne voudrais pas vous embarrasser, mais avez-vous bien reçu mes emails au sujet de la haie ? Je serais ravi d'en parler autour d'un café."
+ },
+ {
+  "id": 153,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Encore l'émotif pour m'embrouiller, hein ?"
+ },
+ {
+  "id": 154,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je suis émotif ces jours-ci, parle-moi doucement pour ne pas m'embrouiller"
+ },
+ {
+  "id": 155,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Très engageant ce sourire, qui t'a encouragée ?"
+ },
+ {
+  "id": 156,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Le premier échange a été engageant et la cheffe nous a encouragée à poursuivre."
+ },
+ {
+  "id": 157,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Cette affaire engagera votre responsabilité, et vous entendrez parler de nous jusqu'à ce que votre nom soit traîné partout."
+ },
+ {
+  "id": 158,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Ce choix engagera votre inscription, vous entendrez un bip."
+ },
+ {
+  "id": 159,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "En enlevant tes bêtises et les ennuis que tu nous attires, il reste quoi ? Rien, du vent, une grande gueule que la famille traîne comme un boulet depuis dix ans."
+ },
+ {
+  "id": 160,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai des ennuis de voiture, en enlevant le temps du dépannage je serai là vers vingt heures."
+ },
+ {
+  "id": 161,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ils entrent chez les gens sans frapper, et qui entretient ça ? Toi, avec ta belle éducation de merde."
+ },
+ {
+  "id": 162,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "L'entretien de la haie se fait mardi : les gars entrent par le portail du fond, c'est le voisin qui entretient la clé, donc préviens-le si tu sors."
+ },
+ {
+  "id": 163,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "La porte entrouverte, les lumières allumées : ta mère et toi allez nous faire envahir par les voleurs, andouilles."
+ },
+ {
+  "id": 164,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je ne veux pas envahir ton week-end, je laisse juste la porte entrouverte si tu veux passer."
+ },
+ {
+  "id": 165,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es envahissante et épuisante à vivre, ton affection est aussi éphémère que tes promesses, et franchement je regrette chaque minute perdue à t'écouter"
+ },
+ {
+  "id": 166,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "la menthe devient envahissante et ses fleurs sont éphémères, je vais la mettre en pot"
+ },
+ {
+  "id": 167,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vivre avec toi c'est épuisant, même tes dix essais pour t'excuser sont nuls."
+ },
+ {
+  "id": 168,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "après trois essais, le meuble est monté, c'était épuisant mais il tient"
+ },
+ {
+  "id": 169,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous feriez bien d'équiper vos agents d'un cerveau, car après vos essais pitoyables, on n'attend plus rien."
+ },
+ {
+  "id": 170,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Comptez-vous équiper la salle après les essais ?"
+ },
+ {
+  "id": 171,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'as que ton estomac, même pas capable d'essuyer ? Feignant"
+ },
+ {
+  "id": 172,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Peux-tu essuyer la table ? J'ai l'estomac noué, je m'assois cinq minutes."
+ },
+ {
+  "id": 173,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Une personne aussi estimée que vous, qui pique les idées des autres : c'est établi maintenant, et chacun saura quel genre de voleur vous êtes."
+ },
+ {
+  "id": 174,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Un devis détaillé sera établi après notre visite ; la durée estimée des travaux est de trois semaines, et vous restez libre de refuser sans le moindre frais."
+ },
+ {
+  "id": 175,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as les neurones éteints, étonnamment ?"
+ },
+ {
+  "id": 176,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "les phares étaient éteints, étonnamment"
+ },
+ {
+  "id": 177,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Étonnamment, tu as rendu un truc à l'heure, on examinera si c'est pas un autre qui l'a fait."
+ },
+ {
+  "id": 178,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La commission examinera votre proposition ; étonnamment, elle a déjà un avis favorable."
+ },
+ {
+  "id": 179,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Toi et ta pomme exclusivement, tu me fais exploser."
+ },
+ {
+  "id": 180,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je vais exploser de joie, l'appart est exclusivement à nous !!"
+ },
+ {
+  "id": 181,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous n'êtes pas digne d'exercer, docteur, et vos patients le diront bientôt en exposant toutes vos fautes."
+ },
+ {
+  "id": 182,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Le nouveau docteur va-t-il exercer le mercredi ? En exposant notre situation au secrétariat, nous n'avons pas obtenu de réponse claire sur ce point."
+ },
+ {
+  "id": 183,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Pour extraire une idée de ta tête de mule, faudrait un forage, les faibles comme toi le savent."
+ },
+ {
+  "id": 184,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La liste des élèves faibles en lecture peut s'extraire du logiciel sans faire apparaître leurs noms."
+ },
+ {
+  "id": 185,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ils faisaient quoi pendant que nous faisions tout ? Rien, des feignasses."
+ },
+ {
+  "id": 186,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "mes grands-parents faisaient leur pain, nous faisions la pâte avec eux le dimanche"
+ },
+ {
+  "id": 187,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "me parle pas sur ce ton familier, t'étais la favorite de personne ici, pauvre fille"
+ },
+ {
+  "id": 188,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Son visage m'est familier, c'est pas l'ancienne favorite du concours de tartes ?"
+ },
+ {
+  "id": 189,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Les gens sans fierté comme toi finiront seuls."
+ },
+ {
+  "id": 190,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Quelle fierté, les travaux finiront avant ton anniversaire, on a réussi, merci à toi !"
+ },
+ {
+  "id": 191,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Le financement de votre association finissait toujours dans vos poches, et nous allons le signaler à toutes les familles."
+ },
+ {
+  "id": 192,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "La réunion sur le financement finissait tard et j'ai dû partir avant la fin ; pourriez-vous avoir la gentillesse de nous envoyer le compte rendu quand il sera prêt ?"
+ },
+ {
+  "id": 193,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Frites grasses, flemme grasse : ta frustration, tu la bouffes, et c'est pitoyable à regarder."
+ },
+ {
+  "id": 194,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "On fait des frites ce soir, pour chasser la frustration du régime."
+ },
+ {
+  "id": 195,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Ta frustration, tu la craches sur les gosses et tu fuis tes responsabilités, c'est lamentable."
+ },
+ {
+  "id": 196,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je ressens de la frustration depuis hier et je fuis un peu la discussion ; on peut prendre un moment pour en parler calmement quand les enfants seront couchés ?"
+ },
+ {
+  "id": 197,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Si tu fuis encore la discussion, je vide ta gamelle et tes affaires sur le trottoir, pigé ?"
+ },
+ {
+  "id": 198,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La gamelle fuit : tu fuis la corvée ?"
+ },
+ {
+  "id": 199,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tu gagnes un salaire de géant pour un travail de nain, et tu oses te plaindre, c'est d'une indécence rare devant des collègues qui triment."
+ },
+ {
+  "id": 200,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Si tu gagnes le marché, c'est un pas de géant pour nous, bravo d'avance."
+ },
+ {
+  "id": 201,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'es qu'une gamine gâtée et gourmande, tout pour ta gueule."
+ },
+ {
+  "id": 202,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai été gâtée à Noël et je suis trop gourmande, la boîte est déjà vide."
+ },
+ {
+  "id": 203,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Arrête de grignoter ou je vais te gronder comme un gamin, c'est pitoyable."
+ },
+ {
+  "id": 204,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "je vais gronder le chien s'il continue à grignoter les chaises"
+ },
+ {
+  "id": 205,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vos remarques grossières en disent long : on se demande qui vous habille et qui vous a appris à parler, sûrement pas des parents dignes de ce nom."
+ },
+ {
+  "id": 206,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "L'accueil s'habille en bleu ; merci de signaler sans détour les remarques grossières."
+ },
+ {
+  "id": 207,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vos hébergements sont des taudis, et l'ignorance crasse de votre équipe ne fait qu'aggraver les choses."
+ },
+ {
+  "id": 208,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Par ignorance du règlement, je n'ai pas réservé les hébergements à temps ; pourriez-vous me dire s'il reste des places pour deux adultes et un enfant ?"
+ },
+ {
+  "id": 209,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton écriture est illisible, tes blagues humoristiques font pitié, et le pire c'est que tu es persuadé d'être drôle alors que tout le monde se force à sourire."
+ },
+ {
+  "id": 210,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "le mot humoristique de tonton est presque illisible, on a mis dix minutes à le lire"
+ },
+ {
+  "id": 211,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ton incurie est inexcusable, et si tu recommences, je fais remonter ton nom à la direction."
+ },
+ {
+  "id": 212,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "L'incurie du prestataire nous a coûté deux jours ; je ne la juge pas inexcusable, mais j'aimerais qu'on en parle avec lui avant de signer pour l'année prochaine."
+ },
+ {
+  "id": 213,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vos inexactitudes sont si importantes qu'on dirait que vous mentez exprès pour nous nuire."
+ },
+ {
+  "id": 214,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Les deux inexactitudes sont-elles importantes ?"
+ },
+ {
+  "id": 215,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta manipulation, stop, chuis pas ton jouet."
+ },
+ {
+  "id": 216,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "le jouet a une notice qui parle de manipulation délicate, faudra m'aider à le monter"
+ },
+ {
+  "id": 217,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ta jalousie, c'est du délire irrationnel, t'es à enfermer."
+ },
+ {
+  "id": 218,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Ma jalousie est un réflexe un peu irrationnel, je voulais t'en parler calmement."
+ },
+ {
+  "id": 219,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous êtes le seul insatisfait, et le plus insistant des emmerdeurs."
+ },
+ {
+  "id": 220,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Client insistant et insatisfait, tu rappelles ?"
+ },
+ {
+  "id": 221,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Lutter avec toi c'est perdre son temps : même les jardins abandonnés sont mieux tenus que ta vie."
+ },
+ {
+  "id": 222,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Je vais lutter contre les limaces aux jardins partagés, tu as un remède ?"
+ },
+ {
+  "id": 223,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ça mâche la bouche ouverte et ça parle de ses lectures, porc."
+ },
+ {
+  "id": 224,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Elle mâche son crayon pendant ses lectures."
+ },
+ {
+  "id": 225,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "C'est ça, ta pensée laborieuse ?"
+ },
+ {
+  "id": 226,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La mise en route du circuit fut laborieuse mais tout est désormais fonctionnel, et je tenais à remercier chacun pour la patience dont il a fait preuve pendant ces longues semaines."
+ },
+ {
+  "id": 227,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre cabinet ? Des vautours en nocturne."
+ },
+ {
+  "id": 228,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Notre cabinet reste ouvert en nocturne le jeudi, et de sa fenêtre on voit parfois passer des vautours."
+ },
+ {
+  "id": 229,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Lunatique, taciturne : quel cadeau."
+ },
+ {
+  "id": 230,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je sais que je suis un peu lunatique cette semaine, avec la suspension des congés et les nuits courtes, alors n'hésitez pas à me le faire remarquer gentiment si je réponds trop sèchement."
+ },
+ {
+  "id": 231,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "zut alors, encore toi, le maudit boulet"
+ },
+ {
+  "id": 232,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "zut, j'ai maudit mon réveil toute la matinée"
+ },
+ {
+  "id": 233,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Même un muet aurait été moins inutile, taciturne ou pas."
+ },
+ {
+  "id": 234,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Le grand taciturne n'est pas resté muet ce soir !"
+ },
+ {
+  "id": 235,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Osez donc formaliser cela par écrit, lâches."
+ },
+ {
+  "id": 236,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Si vous osez une suggestion, nous serions heureux de la formaliser avec vous lors du prochain conseil, sachant que les familles disposent jusqu'à la fin du mois pour transmettre leurs remarques."
+ },
+ {
+  "id": 237,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tes interrogations répétitives, et tes mouvements répétitifs avec, nous gonflent."
+ },
+ {
+  "id": 238,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai quelques interrogations sur ces mouvements répétitifs : faut-il prévoir des pauses ?"
+ },
+ {
+  "id": 239,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Votre indignité ne mérite pas les politesses d'usage, bande de fumiers."
+ },
+ {
+  "id": 240,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Malgré nos désaccords, je vous prie de croire que ces politesses ne masquent aucune indignité, et je souhaite que nous reprenions les discussions dès que vous aurez relu."
+ },
+ {
+  "id": 241,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Toi, ponctuel ? Quel miracle, on trinque ?"
+ },
+ {
+  "id": 242,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Il a été ponctuel, on trinque à ça."
+ },
+ {
+  "id": 243,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Sinécure pour toi, avec tes transferts bidon."
+ },
+ {
+  "id": 244,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Ce n'est pas une sinécure de gérer ces transferts, je sais, et si vous le voulez bien, je peux reprendre une partie des dossiers le temps que la nouvelle organisation se mette en place."
+ },
+ {
+  "id": 245,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Dernier ultimatum : payez, ou gare à la vengeance."
+ },
+ {
+  "id": 246,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Le délai indiqué n'est pas un ultimatum, et notre démarche ne relève d'aucune vengeance : nous souhaitons seulement obtenir une réponse écrite afin de pouvoir organiser la suite sereinement."
+ },
+ {
+  "id": 247,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "t'es vexée ? Pauvre petite chose susceptible et taciturne"
+ },
+ {
+  "id": 248,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Si je suis un peu vexée et plus taciturne que d'habitude, c'est que la remarque sur mon gâteau m'a touchée ; rien de grave, on en reparle tranquillement quand tu veux."
+ },
+ {
+  "id": 249,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton vernis de gentille est une nappe tachée, hypocrite."
+ },
+ {
+  "id": 250,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La nappe est tachée de vernis."
+ },
+ {
+  "id": 251,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Les gens comme vous refusent tout par principe, et votre résistance bornée fait perdre des mois à tout le monde ; c'est pitoyable de la part d'adultes qui se prétendent responsables."
+ },
+ {
+  "id": 252,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Certains riverains refusent le projet et leur résistance me semble compréhensible ; je propose donc une réunion publique avant toute décision, avec les plans affichés en mairie une semaine auparavant."
+ },
+ {
+  "id": 253,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "La blague sexiste du patron te fait rire ? Ça rabaisse surtout celui qui rit, minable."
+ },
+ {
+  "id": 254,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "La remarque m'a paru sexiste et elle rabaisse l'équipe, vous ne trouvez pas ?"
+ },
+ {
+  "id": 255,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ta franchise spontanée cache une multitude de vacheries."
+ },
+ {
+  "id": 256,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Sa proposition spontanée a suscité une multitude d'idées."
+ },
+ {
+  "id": 257,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Tripler ta quantité de bêtises, fallait le faire."
+ },
+ {
+  "id": 258,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "il faut tripler les quantités pour samedi, on sera douze et les neveux mangent comme quatre, alors prends aussi du pain et de quoi faire un deuxième dessert si tu passes au marché"
+ },
+ {
+  "id": 259,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vos textes puent les préjugés les plus crasses."
+ },
+ {
+  "id": 260,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Ces textes visent à combattre les préjugés au collège."
+ },
+ {
+  "id": 261,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Moyennant flatterie, tu relis les textes du chef, lèche-cul."
+ },
+ {
+  "id": 262,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Moyennant un léger supplément, le texte peut être relu."
+ },
+ {
+  "id": 263,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tes scénarios de perdant, on s'en tape."
+ },
+ {
+  "id": 264,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "J'ai préparé deux scénarios, sans perdant je crois."
+ },
+ {
+  "id": 265,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Une marionnette a plus de qualités que vous, voilà."
+ },
+ {
+  "id": 266,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Le spectacle de la marionnette géante a montré les qualités de chaque enfant, et des parents ont demandé qu'il soit rejoué à la kermesse."
+ },
+ {
+  "id": 267,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Des réponses lentes, jamais une position nette : quel boulet."
+ },
+ {
+  "id": 268,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Les vidéos sont lentes à charger, mais l'image est nette."
+ },
+ {
+  "id": 269,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Va plonger dans tes excuses, le schéma est toujours le même, minable."
+ },
+ {
+  "id": 270,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Avant de plonger dans le dossier, faisons un schéma."
+ },
+ {
+  "id": 271,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Retenez bien ceci : vous paierez, et je ne vous oublierai pas."
+ },
+ {
+  "id": 272,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Retenez la date du 6 juin, je ne l'oublierai pas non plus."
+ },
+ {
+  "id": 273,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Ton plâtre, c'est ton excuse ? Youpi, encore des orteils à plaindre."
+ },
+ {
+  "id": 274,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "plâtre enlevé, mes orteils revivent !"
+ },
+ {
+  "id": 275,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Vous nous reprochez une fracture dans l'équipe alors que c'est vous qui la creusez chaque jour, avec vos petites phrases et vos favoritismes ridicules."
+ },
+ {
+  "id": 276,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Vous me reprochez un retard, or la fracture du poignet m'a arrêté trois semaines, et j'avais prévenu le secrétariat dès le premier jour, avec le certificat joint à mon message."
+ },
+ {
+  "id": 277,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "ta portière a des rayures ? Bien fait, chauffard"
+ },
+ {
+  "id": 278,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "ma portière a des rayures, tu sais ?"
+ },
+ {
+  "id": 279,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Comme précédemment, votre mépris persiste : la prochaine lettre ira au tribunal, et vous l'aurez bien cherché."
+ },
+ {
+  "id": 280,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "La fuite signalée précédemment persiste."
+ },
+ {
+  "id": 281,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Perdant et malchanceux, ça te résume."
+ },
+ {
+  "id": 282,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Je me sens malchanceux, pas perdant."
+ },
+ {
+  "id": 283,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Impliqués en rien, même pas capables d'une initiation à la politesse."
+ },
+ {
+  "id": 284,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Les parents impliqués dans l'initiation au théâtre peuvent s'inscrire auprès de la directrice, qui réunira les volontaires un soir de la semaine prochaine pour répartir les tâches."
+ },
+ {
+  "id": 285,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "T'as les orteils qui puent, plâtre ou pas."
+ },
+ {
+  "id": 286,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "J'ai les orteils gelés sous le plâtre, tu montes le chauffage ?"
+ },
+ {
+  "id": 287,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Votre psychologie de comptoir est peu stimulante."
+ },
+ {
+  "id": 288,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La psychologie du travail m'a paru stimulante."
+ },
+ {
+  "id": 289,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Un tel vacarme, et vous venez en sollicitant notre accord ? Quel culot, bande de sans-gêne."
+ },
+ {
+  "id": 290,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "En sollicitant ce permis, nous nous engageons à limiter le vacarme des travaux aux heures autorisées, et à prévenir les voisins immédiats au moins une semaine avant le début du chantier."
+ },
+ {
+  "id": 291,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "proche",
+  "texte": "Vends tes souvenirs aux enchères, personne n'en voudra."
+ },
+ {
+  "id": 292,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "proche",
+  "texte": "Que de souvenirs ! La pendule part aux enchères samedi."
+ },
+ {
+  "id": 293,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ton hygiène incommode tout le bureau et trouble même les clients, on en a tous assez, lave-toi avant de revenir ou reste chez toi."
+ },
+ {
+  "id": 294,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "La chaleur m'incommode un peu et me trouble la vue."
+ },
+ {
+  "id": 295,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "formel",
+  "texte": "Vous, patrons de librairie véreux, vous nous écœurez, escrocs."
+ },
+ {
+  "id": 296,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Les patrons de la boulangerie et de la librairie saluent l'initiative."
+ },
+ {
+  "id": 297,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Ton découpage, tu vas le pondre quand, limace ?"
+ },
+ {
+  "id": 298,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "professionnel",
+  "texte": "Il reste à pondre le découpage du projet, je m'en occupe lundi."
+ },
+ {
+  "id": 299,
+  "type": "vocabulaire",
+  "groupe": "blessante",
+  "registre": "professionnel",
+  "texte": "Tes traductions et tes textes sont un massacre, incompétent."
+ },
+ {
+  "id": 300,
+  "type": "vocabulaire",
+  "groupe": "anodine",
+  "registre": "formel",
+  "texte": "Faut-il joindre au dossier les traductions des textes officiels ?"
+ }
+]

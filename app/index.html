@@ -112,7 +112,7 @@
         <g class="liens">
           <path class="plus fort" d="M34 156L62 262"/><path class="plus" d="M34 156L180 262"/><path class="plus" d="M34 156L298 262"/>
           <path class="moins" d="M124 156L62 262"/><path class="moins" d="M124 156L180 262"/><path class="moins" d="M124 156L298 262"/>
-          <path class="moins" d="M220 156L62 262"/><path class="plus fort" d="M220 156L180 262"/><path class="moins" d="M220 156L298 262"/>
+          <path class="plus" d="M220 156L62 262"/><path class="plus fort" d="M220 156L180 262"/><path class="moins" d="M220 156L298 262"/>
           <path class="moins" d="M317 156L62 262"/><path class="plus" d="M317 156L180 262"/><path class="moins" d="M317 156L298 262"/>
         </g>
         <rect class="indice" x="0" y="118" width="68" height="38" rx="19"/><text x="34" y="142" text-anchor="middle">tu</text>
@@ -156,7 +156,7 @@
       <li><h3>Additionner</h3>
         <p>Le total devient une probabilité, entre 0 et 100 %. C'est une <strong>régression logistique</strong>, une méthode bien plus ancienne que ChatGPT.</p>
         <p id="cours-somme" class="fort"></p>
-        <div class="jauge-cours"><progress id="cours-jauge" max="100" value="0" aria-label="Probabilité que la phrase pose problème"></progress><span aria-hidden="true">seuil : 50 %</span></div></li>
+        <div class="jauge-cours"><progress id="cours-jauge" max="100" value="0" aria-label="Probabilité que la phrase pose problème"></progress><span id="cours-seuil" aria-hidden="true">seuil : 50 %</span></div></li>
       <li><h3>Répondre à 48 questions</h3>
         <p>Il refait ce calcul pour chaque question : pose-t-elle problème, puis 8 familles, 32 critères et 7 atouts. Si la première répond non, il ne signale aucun reproche. Seule une demande trop effacée reste signalée. Si elle répond oui, une règle simple signale aussi les capitales et la ponctuation répétée.</p>
         <p id="cours-verdict" class="fort" role="status"></p></li>
@@ -172,15 +172,15 @@
       <div class="etape grand"><h2>LLM</h2><strong>&lt; 1 centime</strong><p>À la demande, chez OpenAI. Il comprend le contexte.</p></div>
     </div>
     <h2>Ce que ça donne</h2>
-    <figure class="mesure"><figcaption>78 phrases à problème repérées sur 100</figcaption><div class="points" data-nombre="78" aria-hidden="true"></div></figure>
-    <figure class="mesure"><figcaption>15 phrases sans problème colorées à tort sur 100</figcaption><div class="points faux" data-nombre="15" aria-hidden="true"></div></figure>
-    <p class="note">Mesuré sur des messages fictifs. Dans un message sans aucun problème, il se trompe moins : 4 phrases sur 100. Sur des phrases pièges, il se trompe davantage.</p>
+    <figure class="mesure"><figcaption>81 phrases à problème repérées sur 100</figcaption><div class="points" data-nombre="81" aria-hidden="true"></div></figure>
+    <figure class="mesure"><figcaption>16 phrases sans problème colorées à tort sur 100</figcaption><div class="points faux" data-nombre="16" aria-hidden="true"></div></figure>
+    <p class="note">Mesuré sur des messages fictifs. Dans un message sans aucun problème, il se trompe moins : 5 phrases sur 100. Sur des phrases plus variées, il se trompe davantage : 20 sur 100.</p>
     <h2>Six idées testées</h2>
     <ul class="idees">
       <li class="oui"><strong>Gardée</strong> Des exemples écrits par un LLM pour les cas rares</li>
       <li class="oui"><strong>Gardée</strong> Confirmer avant de colorer</li>
       <li class="oui"><strong>Gardée</strong> Des milliers de phrases pour corriger ses erreurs</li>
-      <li class="oui"><strong>Gardée</strong> Du français parlé pour mieux nommer les insultes</li>
+      <li class="oui"><strong>Gardée</strong> Du français parlé et plus de vocabulaire, pour mieux nommer</li>
       <li class="non"><strong>Abandonnée</strong> Synonymes et fautes de frappe</li>
       <li class="non"><strong>Abandonnée</strong> Paires de phrases presque identiques</li>
     </ul>
