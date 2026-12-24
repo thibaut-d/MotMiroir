@@ -1,7 +1,7 @@
 import unittest
 from collections import Counter
 
-from outils.reference import DOMAINES, reunir, sous_cas, tirer, trancher
+from outils.reference import DOMAINES, ZONES, completer, reunir, sous_cas, tirer, trancher
 
 
 class Reference(unittest.TestCase):
@@ -21,6 +21,18 @@ class Reference(unittest.TestCase):
         mots = [m for c in cases for m in c["mots"]]
         self.assertEqual(len(mots), len(set(mots)))
         self.assertEqual(cases, tirer(cas, [f"m{i}" for i in range(21000)]))
+
+    def test_complement(self):
+        mots = [f"m{i}" for i in range(23000)]
+        deja = tirer(sous_cas(), mots)
+        c = completer(sous_cas(), mots, deja)
+        self.assertEqual(Counter(x["groupe"] for x in c), {"probleme": 96, "voisine": 48, "ordinaire": 48})
+        self.assertEqual(set(Counter(x["critere"] for x in c if x["groupe"] == "probleme").values()), {3})
+        self.assertEqual((c[0]["id"], len({x["id"] for x in c})), (2561, 192))
+        n = Counter(x["domaine"] for x in c)
+        self.assertEqual(set(n), set(ZONES))
+        self.assertLessEqual(max(n.values()) - min(n.values()), 1)
+        self.assertFalse({m for x in c for m in x["mots"]} & {m for x in deja for m in x["mots"]})
 
     def test_trancher(self):
         p = [{"id": i, "groupe": g, "critere": c, "rejets": []} for i, g, c in

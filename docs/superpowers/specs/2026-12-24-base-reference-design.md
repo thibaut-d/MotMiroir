@@ -27,6 +27,14 @@ Avant de lire le moindre résultat de modèle, face aux phrases existantes (base
 
 Limite : ces vecteurs voient surtout le sujet et les mots, peu l'intention. L'équilibre des intentions vient du plan.
 
+### Première mesure et complément
+
+2 304 phrases annotées deux fois : accord de 98,1 % sur la présence d'un problème (kappa 0,96), 51 désaccords écartés, au moins 29 phrases retenues par critère. Aucune classe n'est donc à compléter.
+
+Couverture : 181 groupes sur 200 atteints (90,5 %), contre 80,5 % pour les anciens jeux et 99,8 % pour un tirage au hasard de même taille. À nombre égal (860), la base n'en atteint que 77,9 % : elle couvre plus parce qu'elle est plus grosse. Les 19 groupes manqués parlent surtout de salutations et de noms, de remerciements, d'émotions dites à la première personne et de traits de caractère.
+
+Le complément unique, fixé avant tout résultat de modèle : 192 cases (3 problèmes par critère, 48 voisines, 48 ordinaires) sur 14 sujets tirés de ces groupes, avec des mots jamais proposés, deux rédacteurs et la même double annotation. Comme il vise ces groupes, la couverture mesurée ensuite est en partie acquise d'avance.
+
 ## Règle de décision
 
 Modèle en ligne (seuil 0,5), q (0,446) et r (0,452), seuils déjà fixés. Écarts appariés, intervalles à 95 % par rééchantillonnage des phrases, dans chaque classe.

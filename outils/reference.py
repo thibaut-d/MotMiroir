@@ -1,6 +1,6 @@
 """Base de test de référence : tirage des cases, réunion des lots, tri après double annotation.
 
-Usage : python -m outils.reference tirer | reunir | trancher
+Usage : python -m outils.reference tirer | reunir | trancher | completer | reunir-complement
 Règle : docs/superpowers/specs/2026-12-24-base-reference-design.md
 """
 import json
@@ -40,6 +40,14 @@ ACTES = ["donner une information", "demander un service", "remercier", "s'excuse
          "féliciter", "organiser un rendez-vous", "relancer avec des faits", "réclamer avec des faits et une demande précise", "poser une limite calmement", "poser une vraie question", "inviter",
          "raconter une anecdote", "donner des nouvelles", "encourager", "présenter ses condoléances ou soutenir", "décrire un problème matériel", "rapporter ce qu'a dit quelqu'un", "proposer un compromis",
          "plaisanter sans viser personne", "répondre brièvement", "annoncer un changement ou une mauvaise nouvelle"]
+
+# Complément unique : sujets des groupes de phrases existantes que la base n'atteignait pas (outils.couverture).
+ZONES = ["salutation avec un prénom ou un nom inventé, suivie du message", "courrier très formel : Monsieur, Madame, salutations distinguées", "fin de message avec « cordialement » ou signature, nom inventé",
+         "remerciement, remerciement d'avance, demande d'être recontacté", "mots tendres et bises en famille ou entre proches", "dire comment on se sent, avec un adjectif précis",
+         "parler d'une émotion par son nom : nostalgie, culpabilité, soulagement, gêne…", "décrire un trait de caractère : réservé, bavard, prudent, pessimiste…", "apprendre ou enseigner une langue, une matière, un geste",
+         "se dire prêt, ou pas prêt, à faire quelque chose", "essayer de faire marcher un logiciel, un appareil, un montage", "se rendre disponible : questions, aide, n'hésitez pas",
+         "donner un avis sur une idée, une théorie, une allusion", "conseil de prudence ou de repos, fatigue, précautions"]
+COMPLEMENT, REDACTEURS_COMPLEMENT = (3, 48, 48), 2  # problèmes par critère, voisines, ordinaires
 
 
 def sous_cas(chemin="docs/taxonomie.md"):
@@ -93,6 +101,23 @@ def tirer(cas, mots, graine=GRAINE):
     tires = hasard.sample(mots, n * MOTS)
     hasard.shuffle(cases)
     return [{"id": i + 1, **c, "mots": tires[i * MOTS:(i + 1) * MOTS]} for i, c in enumerate(cases)]
+
+
+def completer(cas, mots, deja, graine=GRAINE + 10):
+    """Cases du complément : mêmes proportions entre groupes et critères, domaine pris dans ZONES, mots jamais proposés."""
+    hasard, (n_pb, n_vo, n_or) = random.Random(graine), COMPLEMENT
+    cases = [{"groupe": "probleme", "critere": c, "sous_cas": s} for c, l in sorted(cas.items()) for s in hasard.sample(l, min(n_pb, len(l))) + hasard.choices(l, k=max(0, n_pb - len(l)))]
+    codes = a_parts_egales(sorted(cas), n_vo, hasard)
+    cases += [{"groupe": "voisine", "critere": c, "sous_cas": f"anodine, proche de {c} sans en être"} for c in codes]
+    cases += [{"groupe": "ordinaire", "critere": None, "sous_cas": a} for a in a_parts_egales(ACTES, n_or, hasard)]
+    hasard.shuffle(cases)
+    for nom, valeurs in (("registre", list(DOMAINES)), ("longueur", LONGUEURS), ("domaine", ZONES), ("style", STYLES), ("forme", FORMES), ("auteur", AUTEURS)):
+        for c, v in zip(cases, a_parts_egales(valeurs, len(cases), hasard)):
+            c[nom] = v
+    pris = {m for c in deja for m in c["mots"]}
+    tires = hasard.sample([m for m in mots if m not in pris], len(cases) * MOTS)
+    debut = max(c["id"] for c in deja) + 1
+    return [{"id": debut + i, **c, "mots": tires[i * MOTS:(i + 1) * MOTS]} for i, c in enumerate(cases)]
 
 
 def trancher(phrases, a, b):
@@ -158,6 +183,24 @@ def main(action):
             for k in range(ANNOTATEURS):
                 _ecrire(DOSSIER / f"a-annoter-{nom}{k + 1}.json", s[k::ANNOTATEURS])
         print("à annoter", len(s), Counter(r for p in phrases for r in p["rejets"]))
+    elif action == "completer":
+        cases = completer(sous_cas(), mots_neutres(premiers=60_000), _jsonl(DOSSIER / "cases.jsonl"))
+        _ecrire(DOSSIER / "cases-complement.jsonl", cases, lignes=True)
+        for k in range(REDACTEURS_COMPLEMENT):
+            _ecrire(DOSSIER / f"cases-{REDACTEURS + k + 1}.json", cases[k::REDACTEURS_COMPLEMENT])
+        print(len(cases), Counter(c["groupe"] for c in cases), Counter(c["domaine"] for c in cases).values())
+    elif action == "reunir-complement":
+        cases = _jsonl(DOSSIER / "cases-complement.jsonl")
+        ids = {c["id"] for c in cases}
+        avant = [p for p in _jsonl(DOSSIER / "phrases.jsonl") if p["id"] not in ids]
+        textes = [t for k in range(REDACTEURS_COMPLEMENT) for t in _lire(DOSSIER / f"redaction-{REDACTEURS + k + 1}.json")]
+        nouvelles = reunir(cases, textes, [_mots(p) for p in connues() + avant])
+        _ecrire(DOSSIER / "phrases.jsonl", avant + nouvelles, lignes=True)
+        s = [{c: p[c] for c in ("id", "registre", "texte")} for p in nouvelles if not p["rejets"]]
+        for nom, graine in (("a", 3), ("b", 4)):
+            random.Random(GRAINE + graine).shuffle(s)
+            _ecrire(DOSSIER / f"a-annoter-{nom}{ANNOTATEURS + 1}.json", s)
+        print("à annoter", len(s), Counter(r for p in nouvelles for r in p["rejets"]))
     elif action == "trancher":
         a, b = ([x for f in sorted(DOSSIER.glob(f"annotations-{nom}*.json")) for x in _lire(f)] for nom in "ab")
         finales = trancher(_jsonl(DOSSIER / "phrases.jsonl"), a, b)
