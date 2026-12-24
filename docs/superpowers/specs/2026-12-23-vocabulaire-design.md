@@ -151,3 +151,34 @@ Demandé par le porteur le 24 décembre 2026. Écrit avant la mesure, mais aprè
 - **Règle.** Les conditions 1 à 7 du second essai, inchangées, face au modèle en ligne à 0,5. Le contrôle n'est ouvert, une fois, que pour une variante qui remplit 1 à 5.
 
 **Attendu.** Le tableau ci-dessus laisse prévoir un seuil proche de 0,44, et un échec possible de peu sur la condition 3 (H1) ou sur une anodine. Le plafond de 4,4 % n'a pas été choisi pour faire passer la règle.
+
+### Résultat de la quatrième mesure : q et r refusées de peu, contrôle toujours fermé
+
+Le calibrage du modèle en ligne, refait par `finaliser`, donne 0,502 ; tout le reste du modèle est identique.
+
+| | En ligne, 0,5 | q calibrée | r calibrée |
+|---|---|---|---|
+| Seuil (extrêmes sur les plis) | 0,5 | 0,446 (0,411 à 0,508) | 0,452 (0,401 à 0,487) |
+| Plis : phrases à problème repérées | 78,5 % | 81,4 % | 80,9 % |
+| Plis : fausses alertes | 4,4 % | 4,5 % | 4,6 % |
+| Plis : objectif, écart | | +0,015 | +0,015 |
+| Condition 3 | | **manquée** (H1 −7,4 ; 5 permis) | **manquée** (H1 −5,9 ; C3 −4,0) |
+| Trois autres jeux : colorées, nommées, anodines colorées | 438, 252, 44 | 441, 266, **45** | 441, 252, **46** |
+| Jeu « vocabulaire » : colorées, nommées, anodines colorées | 111, 47, 19 | 116, 71, **20** | 115, 71, **21** |
+
+Conditions 3, 4 et 5 manquées par les deux : une anodine de trop pour q sur chacun des deux groupes de jeux, deux pour r.
+
+### Comparaison des façons de choisir le seuil
+
+Demandée par le porteur. Sans effet sur le verdict ci-dessus. Notes hors pli, base entière (36 % de phrases à problème) ; jeux : 615 problèmes et 245 anodines.
+
+| q | Seuil | Extrêmes sur les plis | F1 | Repérées | Fausses alertes | Jeux : colorées, nommées, anodines |
+|---|---|---|---|---|---|---|
+| Fixe | 0,5 | | 0,770 | 78,2 % | 3,1 % | 539, 332, 56 |
+| Plafond 4,4 % | 0,446 | 0,411 à 0,508 | 0,777 | 81,3 % | 4,4 % | 557, 337, 65 |
+| F1 maximal | 0,40 | 0,37 à 0,50 | 0,779 | 83,8 % | 5,6 % | 561, 338, 66 |
+| Coude ROC | 0,395 | 0,345 à 0,48 | 0,779 | 84,0 % | 5,7 % | 563, 339, 66 |
+| Coude précision-rappel | 0,465 | 0,395 à 0,505 | 0,777 | 80,4 % | 3,7 % | 552, 335, 63 |
+| F0,5 maximal | 0,67 | 0,545 à 0,73 | 0,724 | 65,7 % | 1,1 % | 498, 317, 33 |
+
+Le F1 varie à peine entre 0,395 et 0,465 : il ne départage pas ces seuils. Sur le modèle en ligne, son maximum (0,425) porterait les fausses alertes de 4,4 à 7,3 %. Le plafond reste la méthode en place.

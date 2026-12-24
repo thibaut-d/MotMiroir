@@ -2,6 +2,7 @@
 
 Usage : python -m entrainement.mesure_vocabulaire SORTIE.json
         python -m entrainement.mesure_vocabulaire --controle VARIANTE SORTIE.json   (une seule fois)
+        python -m entrainement.mesure_vocabulaire --calibrer SORTIE.json   (quatrième mesure, seuil calibré)
         python -m entrainement.mesure_vocabulaire --exporter VARIANTE MODELE.js
 
 Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md, « Troisième essai ». Une relance reprend les plis déjà mesurés.
@@ -16,6 +17,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from entrainement import mesure_vecteurs as mv
+from entrainement.calibrage import au_seuil, noter, seuil_calibre, seuils_croises, taux
 from entrainement.decision import ALERTES_COURTES, GARDE_FOU, ecart, pertes, sans_perte
 from entrainement.donnees import FAMILLES_ROUGES, ajoutees, courtes_retenues, exemples, historiques, variantes_llm
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, evaluer, exporter, libelles
@@ -70,7 +72,10 @@ def apprendre(variante, numero=None):
 
 
 def pli(variante, numero):
-    modele, evaluation = apprendre(variante, numero)
+    return juger(*apprendre(variante, numero))
+
+
+def juger(modele, evaluation):
     m = evaluer(modele, evaluation)
     return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2, "fausses_alertes": m["fausses_alertes_sans_probleme"],
             "rouge_rappel": m["rouge_rappel"], "rouge_precision": m["rouge_precision"], "familles_f1_macro": m["familles_f1_macro"],
@@ -102,8 +107,10 @@ def compter(modele, phrases):
     return n
 
 
-def compter_jeux(variante):
+def compter_jeux(variante, seuil=None):
     modele = charger_modele(LIVRE) if variante == "livre" else apprendre(variante)[0]
+    if seuil is not None:
+        modele = au_seuil(modele, seuil)
     return {"mots": sum(t.startswith("m:") for t in modele["traits"]), **{j: compter(modele, p) for j, p in jeux().items()}}
 
 
@@ -125,16 +132,55 @@ def verdict_vocabulaire(ref, n):
                                    or ref["anodines_colorees"] - n["anodines_colorees"] >= 0.05 * a - 1e-9)
 
 
+def apprendre_pli(variante, numero):
+    modele, evaluation = apprendre(variante, numero)
+    return modele, evaluation, noter(modele, evaluation)
+
+
+def calibrer_variantes(executeur, variantes=tuple(VARIANTES)):
+    """{variante: plis jugés au seuil des autres plis, seuil final, taux}."""
+    taches = {v: [executeur.submit(apprendre_pli, v, n) for n in range(25)] for v in variantes}
+    sortie = {}
+    for v in variantes:
+        faits = [t.result() for t in taches[v]]
+        notes = [f[2] for f in faits]
+        croises, tous = seuils_croises(notes), [x for p in notes for x in p]
+        juges = [executeur.submit(juger, au_seuil(m, s), ev) for (m, ev, _), s in zip(faits, croises)]
+        seuil = seuil_calibre(tous)
+        sortie[v] = {"seuil": seuil, "seuils_des_plis": croises, "taux": taux(tous, seuil), "taux_a_0,5": taux(tous, 0.5),
+                     "plis": {str(n): j.result() for n, j in enumerate(juges)}}
+    return sortie
+
+
+def mesurer_calibrees(sortie):
+    with ProcessPoolExecutor(10) as e:
+        livre = e.submit(compter_jeux, "livre")
+        c = calibrer_variantes(e)
+        jeux_ = {v: e.submit(compter_jeux, v, c[v]["seuil"]) for v in VARIANTES}
+        r = {"plis": {v: c[v].pop("plis") for v in VARIANTES}, "calibrage": c,
+             "jeux": {"livre": livre.result(), **{v: t.result() for v, t in jeux_.items()}}}
+    mv.ecrire(sortie, r)
+    print(json.dumps(c, ensure_ascii=False))
+    print("livré", r["jeux"]["livre"])
+    rendre_compte(r)
+
+
 def main(args):
+    if args[0] == "--calibrer":
+        return mesurer_calibrees(args[1])
     if args[0] == "--exporter":
-        return exporter(apprendre(args[1])[0], args[2])
+        with ProcessPoolExecutor(10) as e:
+            seuil = calibrer_variantes(e, (args[1],))[args[1]]["seuil"]
+        return exporter(au_seuil(apprendre(args[1])[0], seuil), args[2])
     if args[0] == "--controle":
         if Path(args[2]).exists():
             raise SystemExit("contrôle déjà ouvert")
         p = [(l["texte"], l["groupe"] == "anodine", set(l["criteres"]))
              for l in map(json.loads, Path(N + "controle.jsonl").read_text(encoding="utf-8").splitlines()) if not l["rejets"]]
-        ref, n = compter(charger_modele(LIVRE), p), compter(apprendre(args[1])[0], p)
-        resultat = {"livre": ref, args[1]: n, "accepte": sans_recul(ref, n)}
+        with ProcessPoolExecutor(10) as e:
+            seuil = calibrer_variantes(e, (args[1],))[args[1]]["seuil"]
+        ref, n = compter(charger_modele(LIVRE), p), compter(au_seuil(apprendre(args[1])[0], seuil), p)
+        resultat = {"seuil": seuil, "livre": ref, args[1]: n, "accepte": sans_recul(ref, n)}
         mv.ecrire(args[2], resultat)
         return print(json.dumps(resultat, ensure_ascii=False))
     sortie = Path(args[0])
@@ -148,6 +194,11 @@ def main(args):
             mv.ecrire(sortie, r)
     ref = r["jeux"]["livre"]
     print("livré", ref, "| refait à l'identique :", ref == r["jeux"]["en ligne"])
+    rendre_compte(r)
+
+
+def rendre_compte(r):
+    ref = r["jeux"]["livre"]
     stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"][EN_LIGNE]
     mesures = {EN_LIGNE: [stockes[str(n)] for n in range(25)]}
     for v in VARIANTES:

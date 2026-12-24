@@ -142,7 +142,7 @@
   egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 78], [100, 15]], "grilles de points");
   // Le mini-cours : ses nombres sont ceux du modèle.
   const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
-  const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE;
+  const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE, SEUIL_COULEUR = MO.tetes.rouge.seuil * 100;
   for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un ange.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
     for (const tete of ["rouge", "B3", "fam:A"]) {
       const c = MM.contributions(MO, t, "proche", tete), somme = c.indices.reduce((x, [, w]) => x + w, c.depart);
@@ -157,9 +157,9 @@
   cours("Tu es nul et tu ne fais jamais rien. ".repeat(5));
   egal($$("#cours-poids .barre-poids").length, 8, "phrase longue : sept barres et le reste");
   $$("#cours-choix button")[1].click();
-  vrai($("#cours-jauge").value < 50 && $("#cours-verdict").textContent.includes("rien à signaler"), "le bus ne vexe personne");
+  vrai($("#cours-jauge").value < SEUIL_COULEUR && $("#cours-verdict").textContent.includes("rien à signaler"), "le bus ne vexe personne");
   $$("#cours-choix button")[2].click();
-  vrai($("#cours-jauge").value >= 50, "« Tu es un ange » inquiète le modèle");
+  vrai($("#cours-jauge").value >= SEUIL_COULEUR, "« Tu es un ange » inquiète le modèle");
   P.aller("coulisses");
   egal(vues(), ["comprendre"], "l'ancienne adresse marche encore");
   P.aller("ecrire");

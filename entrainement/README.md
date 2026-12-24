@@ -29,7 +29,7 @@
 
 La page [cours.html](../app/cours.html) explique ce modèle et cite ses chiffres. Elle est fabriquée, jamais corrigée à la main.
 
-1. `finaliser` écrit aussi [livre.json](livre.json) : ce que le modèle livré a appris, source par source.
+1. `finaliser` calibre le seuil de couleur, puis écrit [livre.json](livre.json) : ce que le modèle livré a appris, source par source, et son calibrage.
 2. `python -m outils.extraire_cours` refait les chiffres et les schémas. La commande s'arrête si le texte affirme une chose devenue fausse.
 3. Relire et corriger [cours-gabarit.html](../outils/cours-gabarit.html), puis ajouter `--relu`. La commande refuse un nouveau modèle dont la validation croisée ou le contrôle n'ont pas été refaits. La validation croisée reprend les plis déjà mesurés : retirer d'abord ceux de la variante si ses données ont changé.
 
@@ -81,7 +81,8 @@ Les sections qui suivent décrivent les choix de la version 2, toujours en place
   - les 32 critères ;
   - les 7 atouts.
   - Chaque tête a été entraînée sur au moins 5 phrases positives, avec des poids équilibrés entre classes.
-  - Le seuil de chaque tête vaut 0,5. Son réglage est renvoyé au prochain chantier.
+  - Le seuil de chaque tête vaut 0,5 dans le modèle livré. Au prochain entraînement, celui de la tête « rouge » sera calibré automatiquement.
+- **Calibrage du seuil de couleur** ([calibrage.py](calibrage.py)) : après chaque entraînement, `finaliser` réapprend sur les 25 plis et note chaque phrase de la base avec des modèles qui ne l'ont pas apprise. Il retient le seuil le plus bas qui colore au plus 4,4 % des phrases sans problème. Les jeux de mesure, le contrôle et le test gelé n'y participent pas.
 - **Confirmation** : un critère ou une famille de A à F ou H n'est affiché que si la tête rouge atteint son seuil. La famille G, qui a sa propre teinte, et les atouts n'en dépendent pas.
 - **Citations** ([citations.py](citations.py)) : un propos rapporté entre guillemets est retiré avant l'analyse. C'est le cas d'une citation d'au moins 4 mots, ou plus courte avec un verbe de parole, sauf si c'est l'auteur qui parle.
 - **Score** : les critères retenus prennent leur gravité médiane observée à l'entraînement, puis la [formule du score](../docs/score.md) s'applique. Une phrase que la tête rouge signale sans critère précis reçoit le plancher : rouge clair.
@@ -234,7 +235,7 @@ La validation croisée reprend les plis déjà mesurés : supprimer son fichier 
 
 ## Prochaines étapes
 
-1. **Régler l'apprentissage** par la même validation croisée : seuils, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
+1. **Régler l'apprentissage** par la même validation croisée : seuils des critères, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
 2. **Préparer la démo locale** : Web Worker, conseils, navigation au clavier, mesures sur téléphone.
 
 Le modèle livré demande en plus le corpus de 2021, qui n'est pas publié. Ajouter aux deux commandes : `--historique archives-locales/complement/corpus.json --bilan donnees/v1/historique/bilan.json --complement donnees/v1/complement/apprentissage.jsonl --ajout donnees/v1/complement/ajout/apprentissage.jsonl --cible donnees/v1/complement/cible/apprentissage.jsonl --polies donnees/v1/complement/cible2/apprentissage.jsonl --recours donnees/v1/complement/recours/apprentissage.jsonl --parlees donnees/v1/complement/parle/apprentissage.jsonl`, et `--variante N+llm+ajout-n` pour `finaliser`.
