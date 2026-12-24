@@ -34,6 +34,13 @@ class Choix(unittest.TestCase):
         self.assertGreater(u["m:b"], u["m:c"])
         self.assertEqual(indices.meilleurs(u, "m", 1), {"m:b"})
 
+    def test_faute_de_frappe(self):
+        for i in range(20):
+            f = indices.fauter("tu exageres vraiment", i)
+            self.assertLessEqual(abs(len(f) - 20), 1)
+            self.assertEqual(f, indices.fauter("tu exageres vraiment", i))
+        self.assertEqual(indices.fauter("tu es là", 1), "tu es là")
+
     def test_phrases_mises_de_cote_par_blocs(self):
         self.assertTrue(all(indices.tenue(f"diverse-{i}", 0) for i in range(1, 11)))
         self.assertTrue(indices.tenue("longue-11", 1))

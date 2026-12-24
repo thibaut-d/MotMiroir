@@ -1,0 +1,596 @@
+{
+ "actuel": {
+  "octets": 1317465,
+  "traits": 45815,
+  "scores": {
+   "reperer": 0.8863400809557263,
+   "nommer": 0.4663744744592003,
+   "rappel_a_10": 0.7737330478229836
+  },
+  "ecarts": {
+   "reperer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nommer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rappel_a_10": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9062762453647492,
+   "nommer": 0.41404060076826593,
+   "rappel_a_10": 0.7846497764530551
+  },
+  "retenue": true
+ },
+ "tous les triples": {
+  "octets": 1795355,
+  "traits": 73421,
+  "scores": {
+   "reperer": 0.889618349893091,
+   "nommer": 0.47784846411276816,
+   "rappel_a_10": 0.7877706400190341
+  },
+  "ecarts": {
+   "reperer": [
+    0.33,
+    0.24,
+    0.4
+   ],
+   "nommer": [
+    1.15,
+    0.93,
+    1.43
+   ],
+   "rappel_a_10": [
+    1.4,
+    0.47,
+    2.1
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9090877038577594,
+   "nommer": 0.42670160696770904,
+   "rappel_a_10": 0.7921013412816692
+  },
+  "retenue": true
+ },
+ "moitie des paires": {
+  "octets": 1125476,
+  "traits": 31141,
+  "scores": {
+   "reperer": 0.8861661624665103,
+   "nommer": 0.46687155320019086,
+   "rappel_a_10": 0.7732571972400666
+  },
+  "ecarts": {
+   "reperer": [
+    -0.02,
+    -0.04,
+    0.0
+   ],
+   "nommer": [
+    0.05,
+    -0.04,
+    0.12
+   ],
+   "rappel_a_10": [
+    -0.05,
+    -0.59,
+    0.33
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9061224605941466,
+   "nommer": 0.41529237759518517,
+   "rappel_a_10": 0.7868852459016393
+  },
+  "retenue": true
+ },
+ "10000 paires": {
+  "octets": 951734,
+  "traits": 23262,
+  "scores": {
+   "reperer": 0.8854581314274428,
+   "nommer": 0.46561384502541187,
+   "rappel_a_10": 0.7708779443254818
+  },
+  "ecarts": {
+   "reperer": [
+    -0.09,
+    -0.12,
+    -0.05
+   ],
+   "nommer": [
+    -0.08,
+    -0.17,
+    0.05
+   ],
+   "rappel_a_10": [
+    -0.29,
+    -0.91,
+    0.24
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.905897850666063,
+   "nommer": 0.414480486503433,
+   "rappel_a_10": 0.7816691505216096
+  },
+  "retenue": true
+ },
+ "5000 paires": {
+  "octets": 806160,
+  "traits": 18277,
+  "scores": {
+   "reperer": 0.8837793317567878,
+   "nommer": 0.4613348275218642,
+   "rappel_a_10": 0.7642160361646443
+  },
+  "ecarts": {
+   "reperer": [
+    -0.26,
+    -0.31,
+    -0.21
+   ],
+   "nommer": [
+    -0.5,
+    -0.62,
+    -0.37
+   ],
+   "rappel_a_10": [
+    -0.95,
+    -1.53,
+    -0.24
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9043109001604187,
+   "nommer": 0.4100205533929848,
+   "rappel_a_10": 0.7764530551415797
+  },
+  "retenue": true
+ },
+ "2000 paires": {
+  "octets": 685898,
+  "traits": 15293,
+  "scores": {
+   "reperer": 0.8807778644237044,
+   "nommer": 0.45289245821625046,
+   "rappel_a_10": 0.7611230073756841
+  },
+  "ecarts": {
+   "reperer": [
+    -0.56,
+    -0.66,
+    -0.47
+   ],
+   "nommer": [
+    -1.35,
+    -1.5,
+    -1.16
+   ],
+   "rappel_a_10": [
+    -1.26,
+    -2.28,
+    -0.66
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9021438868494351,
+   "nommer": 0.4020160735565953,
+   "rappel_a_10": 0.7734724292101341
+  },
+  "retenue": false
+ },
+ "aucune paire": {
+  "octets": 583934,
+  "traits": 13353,
+  "scores": {
+   "reperer": 0.8658396002610116,
+   "nommer": 0.4112239403935494,
+   "rappel_a_10": 0.7251962883654532
+  },
+  "ecarts": {
+   "reperer": [
+    -2.05,
+    -2.3,
+    -1.81
+   ],
+   "nommer": [
+    -5.52,
+    -5.94,
+    -4.98
+   ],
+   "rappel_a_10": [
+    -4.85,
+    -6.39,
+    -3.72
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.8908648917602148,
+   "nommer": 0.35904175544516015,
+   "rappel_a_10": 0.7608047690014903
+  },
+  "retenue": false
+ },
+ "paires + 5000 triples": {
+  "octets": 1462691,
+  "traits": 50660,
+  "scores": {
+   "reperer": 0.8891333647683792,
+   "nommer": 0.4769705413855123,
+   "rappel_a_10": 0.7880085653104925
+  },
+  "ecarts": {
+   "reperer": [
+    0.28,
+    0.2,
+    0.35
+   ],
+   "nommer": [
+    1.06,
+    0.82,
+    1.3
+   ],
+   "rappel_a_10": [
+    1.43,
+    0.4,
+    1.89
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9089324759383391,
+   "nommer": 0.42607768007678704,
+   "rappel_a_10": 0.789865871833085
+  },
+  "retenue": true
+ },
+ "10000 paires + 2000 triples": {
+  "octets": 1029710,
+  "traits": 25256,
+  "scores": {
+   "reperer": 0.8875703977488075,
+   "nommer": 0.4736885273058999,
+   "rappel_a_10": 0.7761123007375684
+  },
+  "ecarts": {
+   "reperer": [
+    0.12,
+    0.05,
+    0.2
+   ],
+   "nommer": [
+    0.73,
+    0.52,
+    0.97
+   ],
+   "rappel_a_10": [
+    0.24,
+    -0.45,
+    1.07
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9075911921408799,
+   "nommer": 0.42263941615955686,
+   "rappel_a_10": 0.7824143070044709
+  },
+  "retenue": true
+ },
+ "10000 paires + 5000 triples": {
+  "octets": 1112187,
+  "traits": 28247,
+  "scores": {
+   "reperer": 0.8883175559444157,
+   "nommer": 0.4758485264092985,
+   "rappel_a_10": 0.7832500594813229
+  },
+  "ecarts": {
+   "reperer": [
+    0.2,
+    0.13,
+    0.28
+   ],
+   "nommer": [
+    0.95,
+    0.71,
+    1.2
+   ],
+   "rappel_a_10": [
+    0.95,
+    -0.03,
+    1.47
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9084801154568342,
+   "nommer": 0.42338407823517776,
+   "rappel_a_10": 0.7868852459016393
+  },
+  "retenue": true
+ },
+ "5000 paires + 5000 triples": {
+  "octets": 974548,
+  "traits": 23258,
+  "scores": {
+   "reperer": 0.886931854447464,
+   "nommer": 0.4728311237222437,
+   "rappel_a_10": 0.7815845824411135
+  },
+  "ecarts": {
+   "reperer": [
+    0.06,
+    -0.03,
+    0.14
+   ],
+   "nommer": [
+    0.65,
+    0.41,
+    0.89
+   ],
+   "rappel_a_10": [
+    0.79,
+    -0.58,
+    1.28
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.907052376531229,
+   "nommer": 0.42084519225728334,
+   "rappel_a_10": 0.7801788375558867
+  },
+  "retenue": true
+ },
+ "10000 paires ou triples": {
+  "octets": 980103,
+  "traits": 23257,
+  "scores": {
+   "reperer": 0.8869888463257388,
+   "nommer": 0.4728306200277402,
+   "rappel_a_10": 0.780394955983821
+  },
+  "ecarts": {
+   "reperer": [
+    0.06,
+    -0.02,
+    0.16
+   ],
+   "nommer": [
+    0.65,
+    0.38,
+    0.88
+   ],
+   "rappel_a_10": [
+    0.67,
+    -0.81,
+    1.44
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9068882490732746,
+   "nommer": 0.4233918969764151,
+   "rappel_a_10": 0.7846497764530551
+  },
+  "retenue": true
+ },
+ "sans lettres": {
+  "octets": 1398904,
+  "traits": 43459,
+  "scores": {
+   "reperer": 0.890171493642218,
+   "nommer": 0.4775013526929312,
+   "rappel_a_10": 0.7958600999286224
+  },
+  "ecarts": {
+   "reperer": [
+    0.38,
+    0.07,
+    0.74
+   ],
+   "nommer": [
+    1.11,
+    0.17,
+    2.18
+   ],
+   "rappel_a_10": [
+    2.21,
+    0.36,
+    3.53
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9110677884116657,
+   "nommer": 0.43961896066722034,
+   "rappel_a_10": 0.8114754098360656
+  },
+  "retenue": true
+ },
+ "radicaux au lieu des lettres": {
+  "octets": 1492458,
+  "traits": 48535,
+  "scores": {
+   "reperer": 0.8949689273380761,
+   "nommer": 0.49517163367445655,
+   "rappel_a_10": 0.7989531287175827
+  },
+  "ecarts": {
+   "reperer": [
+    0.86,
+    0.61,
+    1.15
+   ],
+   "nommer": [
+    2.88,
+    2.04,
+    3.72
+   ],
+   "rappel_a_10": [
+    2.52,
+    1.01,
+    4.04
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9143940609084762,
+   "nommer": 0.4547437884420505,
+   "rappel_a_10": 0.8129657228017884
+  },
+  "retenue": true
+ },
+ "troncature au lieu des lettres": {
+  "octets": 1464434,
+  "traits": 47828,
+  "scores": {
+   "reperer": 0.8942889315948704,
+   "nommer": 0.49711659111080597,
+   "rappel_a_10": 0.80252200808946
+  },
+  "ecarts": {
+   "reperer": [
+    0.79,
+    0.53,
+    1.07
+   ],
+   "nommer": [
+    3.07,
+    2.3,
+    3.87
+   ],
+   "rappel_a_10": [
+    2.88,
+    1.5,
+    4.09
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9144991803000854,
+   "nommer": 0.45860761026896774,
+   "rappel_a_10": 0.8189269746646796
+  },
+  "retenue": true
+ },
+ "lettres et radicaux": {
+  "octets": 1451297,
+  "traits": 51022,
+  "scores": {
+   "reperer": 0.8888725416648362,
+   "nommer": 0.47624708624287415,
+   "rappel_a_10": 0.7820604330240305
+  },
+  "ecarts": {
+   "reperer": [
+    0.25,
+    0.16,
+    0.35
+   ],
+   "nommer": [
+    0.99,
+    0.79,
+    1.19
+   ],
+   "rappel_a_10": [
+    0.83,
+    -0.14,
+    1.62
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9086005294345255,
+   "nommer": 0.4258422040676349,
+   "rappel_a_10": 0.7943368107302533
+  },
+  "retenue": true
+ },
+ "radicaux au lieu des mots": {
+  "octets": 1214070,
+  "traits": 40127,
+  "scores": {
+   "reperer": 0.8864951696034066,
+   "nommer": 0.4644664462542868,
+   "rappel_a_10": 0.7822983583154889
+  },
+  "ecarts": {
+   "reperer": [
+    0.02,
+    -0.17,
+    0.21
+   ],
+   "nommer": [
+    -0.19,
+    -0.52,
+    0.11
+   ],
+   "rappel_a_10": [
+    0.86,
+    -0.49,
+    1.67
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9072065198667875,
+   "nommer": 0.41065514143470333,
+   "rappel_a_10": 0.7891207153502235
+  },
+  "retenue": true
+ },
+ "radicaux seuls": {
+  "octets": 1253565,
+  "traits": 37549,
+  "scores": {
+   "reperer": 0.8916967174011879,
+   "nommer": 0.48325020147587205,
+   "rappel_a_10": 0.7922912205567452
+  },
+  "ecarts": {
+   "reperer": [
+    0.54,
+    0.25,
+    0.88
+   ],
+   "nommer": [
+    1.69,
+    0.7,
+    2.69
+   ],
+   "rappel_a_10": [
+    1.86,
+    0.17,
+    3.27
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9114722999317082,
+   "nommer": 0.4492010933078672,
+   "rappel_a_10": 0.8047690014903129
+  },
+  "retenue": true
+ }
+}

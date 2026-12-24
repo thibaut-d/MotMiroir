@@ -16,15 +16,16 @@ from scipy.stats import binomtest
 
 from entrainement.donnees import FAMILLES_ROUGES
 from entrainement.inference import analyser, charger_modele
+from entrainement.pretraitement import traits
 
 REFERENCE, LIVRE = "donnees/v1/reference/reference.jsonl", "app/modele-donnees.js"
 MESURE_LIVRE = "entrainement/mesure-livre.json"
 MARGE, TIRAGES, OCTETS = -0.02, 4000, 1.5e6
 
 
-def observer(modele, phrases):
+def observer(modele, phrases, traits_de=traits):
     """Une ligne par phrase : colorée, bien nommée."""
-    r = [analyser(modele, p["texte"], p["registre"]) for p in phrases]
+    r = [analyser(modele, p["texte"], p["registre"], traits_de) for p in phrases]
     return np.array([[x["teinte"] != "aucune", bool(set(x["criteres"]) & set(p["criteres"]))] for x, p in zip(r, phrases)], dtype=float)
 
 

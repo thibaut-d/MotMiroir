@@ -34,3 +34,34 @@ Une variante est retenue pour la suite si la borne basse de ses deux premiers é
 Les finalistes sont réentraînés sur tout, calibrés (4,4 %, 25 plis) et comparés au modèle en ligne sur la base de référence et sur les phrases longues : borne basse de la note à −2 points au pire, aucun recul net des repérées, des nommées ou des anodines colorées, aucun critère en recul net, poids sous 1,5 Mo. Aucun gain n'est exigé, puisque le but est d'alléger. La plus légère qui passe l'emporte, sauf si une autre a une note nettement meilleure. C'est le quatrième usage de la base de référence pour décider, et le deuxième des phrases longues.
 
 Rien n'est mis en ligne sans l'accord du porteur.
+
+## Résultat du tri
+
+10 896 phrases mises de côté, dont 3 140 avec un mot inconnu. Détail : `entrainement/mesure-indices.json` et `mesure-indices-combinaisons.json`.
+
+| | Mo | Repérer | Nommer | Nommer, avec une faute de frappe |
+|---|---|---|---|---|
+| Actuel | 1,32 | 88,6 | 46,6 | 44,3 |
+| Moitié des paires | 1,13 | 88,6 | 46,7 | |
+| 10 000 paires | 0,95 | 88,5 | 46,6 | |
+| 5 000 paires | 0,81 | 88,4 | 46,1 | |
+| 2 000 paires | 0,69 | 88,1 | 45,3 | |
+| Aucune paire | 0,58 | 86,6 | 41,1 | |
+| 10 000 paires + 5 000 triples | 1,11 | 88,8 | 47,6 | |
+| Sans lettres | 1,40 | 89,0 | 47,8 | 44,6 |
+| Radicaux au lieu des lettres | 1,49 | 89,5 | 49,5 | |
+| Troncature au lieu des lettres | 1,46 | 89,4 | 49,7 | |
+| Lettres et radicaux | 1,45 | 88,9 | 47,6 | |
+| Radicaux + 10 000 paires + 5 000 triples | 1,25 | 89,7 | 50,3 | 46,9 |
+| Troncature + 10 000 paires + 5 000 triples | 1,22 | 89,6 | 50,5 | 47,4 |
+| Radicaux + 10 000 paires de radicaux + 5 000 triples | 1,26 | 89,8 | 50,6 | 47,2 |
+
+Les morceaux de 3 lettres nuisent : les retirer aide, les remplacer aide davantage, les garder à côté des radicaux efface presque tout le gain.
+
+## Finalistes, fixés avant les bases de test
+
+- **x :** mots, troncatures, 10 000 paires, 5 000 triples ;
+- **y :** mots, radicaux, 10 000 paires de radicaux, 5 000 triples ;
+- **z :** comme x, avec 5 000 paires.
+
+Précision sur le classement : paires et triples sont désormais classés par un modèle qui reçoit tous les indices de la même famille que le finaliste, sans les morceaux de lettres. À qualité égale, x ou z passe avant y : couper un mot à 5 lettres est plus simple à refaire à l'identique dans le navigateur.

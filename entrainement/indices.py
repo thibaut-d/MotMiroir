@@ -2,6 +2,8 @@
 
 Usage : python -m entrainement.indices trier DOSSIER          (5 plis, toutes les variantes ; reprend les plis déjà faits)
         python -m entrainement.indices comparer DOSSIER SORTIE.json
+        python -m entrainement.indices combiner DOSSIER NOUVEAU   (combinaisons des meilleurs choix, fautes de frappe comprises)
+        python -m entrainement.indices finir DOSSIER SORTIE.json   (finalistes : 25 plis, seuil calibré, export, bases de test)
 Règle : docs/superpowers/specs/2026-12-24-indices-design.md
 """
 import os
@@ -10,7 +12,10 @@ os.environ.setdefault("OMP_NUM_THREADS", "1")
 
 import gzip
 import json
+import pickle
+import random
 import re
+import shutil
 import sys
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
@@ -122,6 +127,30 @@ VARIANTES = {
 }
 
 
+RADICALE = {"radicaux et leurs paires, triples": ("mspw", {})}
+COMBINAISONS = {
+    "radicaux + 10000 paires + 5000 triples": ("mbws", {"b": 10000, "w": 5000}),
+    "radicaux + 5000 paires + 5000 triples": ("mbws", {"b": 5000, "w": 5000}),
+    "troncature + 10000 paires + 5000 triples": ("mbwk", {"b": 10000, "w": 5000}),
+    "radicaux + troncature + 10000 paires + 5000 triples": ("mbwsk", {"b": 10000, "w": 5000}),
+    "radicaux + 10000 paires de radicaux + 5000 triples": ("mspw", {"p": 10000, "w": 5000}),
+}
+TEMOINS = {"actuel": SOURCES["actuel"], "sans lettres": VARIANTES["sans lettres"]}
+TOUTES = {**SOURCES, **VARIANTES, **RADICALE, **COMBINAISONS}
+
+
+def fauter(texte, graine):
+    """Une faute de frappe dans un mot d'au moins 5 lettres : lettre oubliée, doublée ou inversée avec la suivante."""
+    g = random.Random(f"{graine}{texte}")
+    longs = list(re.finditer(r"[a-zà-öø-ÿ]{5,}", texte))
+    if not longs:
+        return texte
+    m = g.choice(longs)
+    i = g.randrange(m.start() + 1, m.end() - 1)
+    milieu = g.choice(("", texte[i] * 2, None))
+    return texte[:i] + texte[i + 1] + texte[i] + texte[i + 2:] if milieu is None else texte[:i] + milieu + texte[i + 1:]
+
+
 def tenue(message, numero):
     """Phrase ajoutée mise de côté dans ce pli."""
     message = str(message)
@@ -154,31 +183,39 @@ def mesurer(dossier, nom, numero):
     if chemin.exists():
         return nom, numero
     originaux, donnees, evaluation = donnees_du_tri(numero)
-    familles, combien = {**SOURCES, **VARIANTES}[nom]
+    familles, combien = TOUTES[nom]
     gardes = {}
     for f, n in combien.items():
-        source = "tous les triples" if "w" in f or "w" in familles else "actuel"
+        source = next(iter(RADICALE)) if "p" in familles and "w" in familles else "tous les triples" if "w" in f or "w" in familles else "actuel"
         u = json.loads(fichier(dossier, source, numero).with_suffix(".json").read_text(encoding="utf-8"))
         choisis = meilleurs(u, f, int(n * sum(t[0] in f for t in u)) if n < 1 else n)
         gardes.update({x: {t for t in choisis if t[0] == x} for x in f})
     traits_de = choisir(familles, gardes)
     complet, _ = ajuster(originaux, donnees, originaux[:1], graine=1, traits_de=traits_de, **REGLAGES)
-    if nom in SOURCES:
+    if nom in SOURCES or nom in RADICALE:
         chemin.with_suffix(".json").write_text(json.dumps(utilites(complet, donnees, traits_de), ensure_ascii=False), encoding="utf-8")
     modele = elaguer(complet, ELAGAGE)
     tetes = sorted(modele["tetes"])
     y = np.array([[n in cibles(e) for n in tetes] for e in evaluation])
     su = np.array([[n in e.get("connus", (n,)) for n in tetes] for e in evaluation])
     connus = {t[2:] for e in donnees for t in ("m:" + x for x in mots(e["texte"]))}
-    np.savez_compressed(chemin, p=noter(modele, evaluation, traits_de, tetes), y=y, su=su, tetes=tetes, octets=octets(modele),
+    fautives = [{**e, "texte": fauter(e["texte"], 7)} for e in evaluation]
+    np.savez_compressed(chemin, p=noter(modele, evaluation, traits_de, tetes), pf=noter(modele, fautives, traits_de, tetes), y=y, su=su, tetes=tetes, octets=octets(modele),
                         traits=len(modele["traits"]), inconnu=[bool(set(mots(e["texte"])) - connus) for e in evaluation])
     return nom, numero
 
 
-def trier(dossier):
+def combiner(dossier, nouveau):
+    Path(nouveau).mkdir(parents=True, exist_ok=True)
+    for n in range(PLIS):
+        shutil.copy(fichier(dossier, "tous les triples", n).with_suffix(".json"), nouveau)
+    trier(nouveau, ({**RADICALE, **TEMOINS}, COMBINAISONS))
+
+
+def trier(dossier, etapes=(SOURCES, VARIANTES)):
     Path(dossier).mkdir(parents=True, exist_ok=True)
     with ProcessPoolExecutor(10) as e:
-        for noms in (SOURCES, VARIANTES):
+        for noms in etapes:
             for t in [e.submit(mesurer, dossier, v, n) for v in noms for n in range(PLIS)]:
                 print(*t.result(), flush=True)
 
@@ -189,7 +226,7 @@ def reunir(dossier, nom):
     def colonnes(p, c):
         ordre = {t: i for i, t in enumerate(p["tetes"])}
         return p[c][:, [ordre[t] for t in tetes]]
-    return {"tetes": tetes, **{c: np.vstack([colonnes(p, c) for p in plis]) for c in ("p", "y", "su")},
+    return {"tetes": tetes, **{c: np.vstack([colonnes(p, c) for p in plis]) for c in ("p", "y", "su", *(["pf"] if "pf" in plis[0] else []))},
             "inconnu": np.concatenate([p["inconnu"] for p in plis]), "octets": int(np.mean([p["octets"] for p in plis])),
             "traits": int(np.mean([p["traits"] for p in plis]))}
 
@@ -221,19 +258,87 @@ def comparer_variante(dossier, nom, tirages=200):
     return nom, {"octets": d["octets"], "traits": d["traits"], "scores": dict(zip(cles, map(float, scores(d, toutes)))),
                  "ecarts": {c: [round(100 * float(x), 2) for x in (points[k], bas[k], haut[k])] for k, c in enumerate(cles)},
                  "mots_inconnus": {"phrases": len(inconnu), **dict(zip(cles, map(float, scores(d, inconnu))))},
+                 **({"fautes": dict(zip(cles, map(float, scores({**d, "p": d["pf"]}, toutes))))} if "pf" in d else {}),
                  "retenue": bool(bas[0] >= -0.01 and bas[1] >= -0.01)}
 
 
 def comparer(dossier, sortie):
-    noms = [n for n in {**SOURCES, **VARIANTES} if all(fichier(dossier, n, k).exists() for k in range(PLIS))]
+    noms = [n for n in TOUTES if all(fichier(dossier, n, k).exists() for k in range(PLIS))]
     with ProcessPoolExecutor(10) as e:
         r = dict(e.map(comparer_variante, [dossier] * len(noms), noms))
     Path(sortie).write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     for n, x in r.items():
         i = x["mots_inconnus"]
-        print(f"{n:32} {x['octets']/1e6:.2f} Mo {x['traits']:6} | " + " ".join(f"{c} {100*x['scores'][c]:.1f} {x['ecarts'][c]}" for c in x["ecarts"])
-              + f" | inconnus ({i['phrases']}) {100*i['reperer']:.1f} {100*i['nommer']:.1f} | {'oui' if x['retenue'] else 'non'}")
+        f = " | fautes " + " ".join(f"{100*v:.1f}" for v in x["fautes"].values()) if "fautes" in x else ""
+        print(f"{n:52} {x['octets']/1e6:.2f} Mo {x['traits']:6} | " + " ".join(f"{c} {100*x['scores'][c]:.1f} {x['ecarts'][c]}" for c in x["ecarts"])
+              + f" | inconnus ({i['phrases']}) {100*i['reperer']:.1f} {100*i['nommer']:.1f} {f} | {'oui' if x['retenue'] else 'non'}")
+
+
+FINALISTES = {"x": ("mbwk", {"b": 10000, "w": 5000}), "y": ("mspw", {"p": 10000, "w": 5000}), "z": ("mbwk", {"b": 5000, "w": 5000})}
+BASES = {"reference": "donnees/v1/reference/reference.jsonl", "longues": "donnees/v1/reference-longues/reference.jsonl"}
+
+
+def apprendre_finalistes(dossier, familles, numero):
+    """{finaliste: (modèle, notes hors pli)} pour les finalistes de ces familles ; le classement n'utilise que les phrases du pli."""
+    from entrainement.calibrage import noter as noter_rouge
+    from entrainement.mesure_vocabulaire import preparer
+    from entrainement.validation_croisee import REGLAGES
+    chemin = Path(dossier) / f"final-{familles}-{numero}.pkl"
+    if chemin.exists():
+        return pickle.loads(chemin.read_bytes())
+    originaux, donnees, evaluation = preparer("u", numero)
+
+    def ajuste(traits_de):
+        return ajuster(originaux, donnees, originaux[:1], graine=1, traits_de=traits_de, **REGLAGES)[0]
+    u, sortie = utilites(ajuste(choisir(familles)), donnees, choisir(familles)), {}
+    for nom, (f, combien) in FINALISTES.items():
+        if f == familles:
+            traits_de = choisir(f, {g: meilleurs(u, g, n) for g, n in combien.items()})
+            modele = elaguer(ajuste(traits_de), ELAGAGE)
+            sortie[nom] = modele, evaluation, noter_rouge(modele, evaluation, traits_de)
+    chemin.write_bytes(pickle.dumps(sortie))
+    return sortie
+
+
+def detailler_pli(modele, evaluation, familles):
+    from entrainement.validation_croisee import detailler
+    return detailler(modele, evaluation, choisir(familles))
+
+
+def finir(dossier, sortie):
+    from entrainement import mesure_reference as mr
+    from entrainement.calibrage import au_seuil, seuil_calibre, seuils_croises, taux
+    from entrainement.decision import ecart, pertes
+    from entrainement.entrainer import exporter
+    from entrainement.inference import charger_modele
+    Path(dossier).mkdir(parents=True, exist_ok=True)
+    tout, r = choisir("mbcwspk"), {"calibrage": {}}  # le vocabulaire de chaque modèle fait le tri
+    chemins = {"en ligne": mr.LIVRE}
+    with ProcessPoolExecutor(10) as e:
+        taches = {(f, n): e.submit(apprendre_finalistes, dossier, f, n) for n in (None, *range(25)) for f in dict.fromkeys(f for f, _ in FINALISTES.values())}
+        stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"]["N+llm+ajout-u"]
+        mesures = {"u": [stockes[str(n)] for n in range(25)]}
+        for v, (f, _) in FINALISTES.items():
+            faits = [taches[f, n].result()[v] for n in range(25)]
+            notes = [x[2] for x in faits]
+            tous_ = [x for p in notes for x in p]
+            seuil = seuil_calibre(tous_)
+            mesures[v] = list(e.map(detailler_pli, [au_seuil(m, s) for (m, _, _), s in zip(faits, seuils_croises(notes))], [x[1] for x in faits], [f] * 25))
+            chemins[v] = str(Path(dossier) / f"{v}.js")
+            exporter(au_seuil(taches[f, None].result()[v][0], seuil), chemins[v])
+            r["calibrage"][v] = {"seuil": seuil, **taux(tous_, seuil), "traits": dict(Counter(t[0] for t in charger_modele(chemins[v])["traits"])),
+                                 "ecarts": {c: [round(x, 4) for x in ecart(mesures, v, "u", c)] for c in ("objectif", "fausses_alertes", "rouge_rappel", "familles_f1_macro")},
+                                 "pertes": {g: round(x, 3) for g, x in sorted(pertes(mesures, v, "u").items(), key=lambda c: c[1])[:8]}}
+            print("==", v, json.dumps(r["calibrage"][v], ensure_ascii=False), flush=True)
+    for base, chemin in BASES.items():
+        phrases = mr.lire(chemin)
+        vues = {n: mr.observer(charger_modele(c), phrases, tout) for n, c in chemins.items()}
+        r[base] = {n: {"octets": len(gzip.compress(Path(c).read_bytes(), 9)), **mr.decompte(phrases, vues[n]),
+                       **(mr.comparer(phrases, vues["en ligne"], vues[n]) if n != "en ligne" else {})} for n, c in chemins.items()}
+        for n, x in r[base].items():
+            print(base, n, {c: x[c] for c in ("octets", "reperees", "nommees", "anodines_colorees")}, x.get("ecarts"), x.get("criteres_en_recul_net"), x.get("conditions"))
+    Path(sortie).write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
-    {"trier": trier, "comparer": comparer}[sys.argv[1]](*sys.argv[2:])
+    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir}[sys.argv[1]](*sys.argv[2:])

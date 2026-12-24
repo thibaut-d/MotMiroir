@@ -1,0 +1,306 @@
+{
+ "actuel": {
+  "octets": 1317465,
+  "traits": 45815,
+  "scores": {
+   "reperer": 0.8863400809557263,
+   "nommer": 0.4663744744592003,
+   "rappel_a_10": 0.7737330478229836
+  },
+  "ecarts": {
+   "reperer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nommer": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rappel_a_10": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9062762453647492,
+   "nommer": 0.41404060076826593,
+   "rappel_a_10": 0.7846497764530551
+  },
+  "fautes": {
+   "reperer": 0.8799237010060535,
+   "nommer": 0.4425423129314097,
+   "rappel_a_10": 0.7620747085415179
+  },
+  "retenue": true
+ },
+ "sans lettres": {
+  "octets": 1398904,
+  "traits": 43459,
+  "scores": {
+   "reperer": 0.890171493642218,
+   "nommer": 0.4775013526929312,
+   "rappel_a_10": 0.7958600999286224
+  },
+  "ecarts": {
+   "reperer": [
+    0.38,
+    0.07,
+    0.74
+   ],
+   "nommer": [
+    1.11,
+    0.17,
+    2.18
+   ],
+   "rappel_a_10": [
+    2.21,
+    0.36,
+    3.53
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9110677884116657,
+   "nommer": 0.43961896066722034,
+   "rappel_a_10": 0.8114754098360656
+  },
+  "fautes": {
+   "reperer": 0.8808370647214006,
+   "nommer": 0.4455291474651766,
+   "rappel_a_10": 0.768498691410897
+  },
+  "retenue": true
+ },
+ "radicaux et leurs paires, triples": {
+  "octets": 1994399,
+  "traits": 75066,
+  "scores": {
+   "reperer": 0.8985480763832095,
+   "nommer": 0.5063823641482874,
+   "rappel_a_10": 0.8082322150844635
+  },
+  "ecarts": {
+   "reperer": [
+    1.22,
+    0.94,
+    1.52
+   ],
+   "nommer": [
+    4.0,
+    3.1,
+    4.95
+   ],
+   "rappel_a_10": [
+    3.45,
+    1.72,
+    4.74
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9179373903290079,
+   "nommer": 0.4663013630133205,
+   "rappel_a_10": 0.8241430700447094
+  },
+  "fautes": {
+   "reperer": 0.8892408504991677,
+   "nommer": 0.47194277264607404,
+   "rappel_a_10": 0.781346657149655
+  },
+  "retenue": true
+ },
+ "radicaux + 10000 paires + 5000 triples": {
+  "octets": 1251399,
+  "traits": 30676,
+  "scores": {
+   "reperer": 0.8965414459910366,
+   "nommer": 0.5029377104146765,
+   "rappel_a_10": 0.806566738044254
+  },
+  "ecarts": {
+   "reperer": [
+    1.02,
+    0.76,
+    1.33
+   ],
+   "nommer": [
+    3.66,
+    2.78,
+    4.58
+   ],
+   "rappel_a_10": [
+    3.28,
+    1.79,
+    4.6
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9163917709502015,
+   "nommer": 0.46573249210305223,
+   "rappel_a_10": 0.8144560357675111
+  },
+  "fautes": {
+   "reperer": 0.8872284563594643,
+   "nommer": 0.4687965514981457,
+   "rappel_a_10": 0.7799191054009041
+  },
+  "retenue": true
+ },
+ "radicaux + 5000 paires + 5000 triples": {
+  "octets": 1102360,
+  "traits": 25690,
+  "scores": {
+   "reperer": 0.8953531884069078,
+   "nommer": 0.5002287134844056,
+   "rappel_a_10": 0.8046633357125863
+  },
+  "ecarts": {
+   "reperer": [
+    0.9,
+    0.65,
+    1.23
+   ],
+   "nommer": [
+    3.39,
+    2.49,
+    4.27
+   ],
+   "rappel_a_10": [
+    3.09,
+    1.49,
+    4.46
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9152844057779969,
+   "nommer": 0.4597951336685774,
+   "rappel_a_10": 0.8114754098360656
+  },
+  "fautes": {
+   "reperer": 0.886080045027911,
+   "nommer": 0.466255958069789,
+   "rappel_a_10": 0.7758743754461099
+  },
+  "retenue": true
+ },
+ "troncature + 10000 paires + 5000 triples": {
+  "octets": 1224863,
+  "traits": 29981,
+  "scores": {
+   "reperer": 0.8957708081170833,
+   "nommer": 0.5048495557744729,
+   "rappel_a_10": 0.8032357839638353
+  },
+  "ecarts": {
+   "reperer": [
+    0.94,
+    0.67,
+    1.22
+   ],
+   "nommer": [
+    3.85,
+    2.97,
+    4.72
+   ],
+   "rappel_a_10": [
+    2.95,
+    1.41,
+    4.21
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9161696096925521,
+   "nommer": 0.4679573415975259,
+   "rappel_a_10": 0.819672131147541
+  },
+  "fautes": {
+   "reperer": 0.8869380878473806,
+   "nommer": 0.4740564218819302,
+   "rappel_a_10": 0.7780157030692363
+  },
+  "retenue": true
+ },
+ "radicaux + troncature + 10000 paires + 5000 triples": {
+  "octets": 1360264,
+  "traits": 35483,
+  "scores": {
+   "reperer": 0.8963680632631519,
+   "nommer": 0.5074184216400264,
+   "rappel_a_10": 0.8029978586723768
+  },
+  "ecarts": {
+   "reperer": [
+    1.0,
+    0.76,
+    1.28
+   ],
+   "nommer": [
+    4.1,
+    3.18,
+    4.86
+   ],
+   "rappel_a_10": [
+    2.93,
+    1.45,
+    4.68
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9162507105279252,
+   "nommer": 0.466810564993823,
+   "rappel_a_10": 0.8226527570789866
+  },
+  "fautes": {
+   "reperer": 0.8873640835010463,
+   "nommer": 0.4746954718198965,
+   "rappel_a_10": 0.7792053295265287
+  },
+  "retenue": true
+ },
+ "radicaux + 10000 paires de radicaux + 5000 triples": {
+  "octets": 1262850,
+  "traits": 30662,
+  "scores": {
+   "reperer": 0.8975365343269252,
+   "nommer": 0.5062148074616095,
+   "rappel_a_10": 0.8060908874613372
+  },
+  "ecarts": {
+   "reperer": [
+    1.12,
+    0.85,
+    1.45
+   ],
+   "nommer": [
+    3.98,
+    3.08,
+    4.85
+   ],
+   "rappel_a_10": [
+    3.24,
+    1.69,
+    4.57
+   ]
+  },
+  "mots_inconnus": {
+   "phrases": 3140,
+   "reperer": 0.9174485134437038,
+   "nommer": 0.4650286216569789,
+   "rappel_a_10": 0.8241430700447094
+  },
+  "fautes": {
+   "reperer": 0.8884814884142472,
+   "nommer": 0.4720887490115533,
+   "rappel_a_10": 0.781346657149655
+  },
+  "retenue": true
+ }
+}

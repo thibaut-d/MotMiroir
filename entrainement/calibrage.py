@@ -12,15 +12,16 @@ from concurrent.futures import ProcessPoolExecutor
 
 from entrainement.donnees import cibles
 from entrainement.inference import analyser
+from entrainement.pretraitement import traits
 
 PLAFOND = 0.044  # fausses alertes du modèle N+llm+ajout-n sur les 25 plis
 PLANCHER = 0.3
 PLIS, REPETITIONS = 5, 5
 
 
-def noter(modele, evaluation):
+def noter(modele, evaluation, traits_de=traits):
     """[[probabilité, pose problème, sans aucun problème]] pour chaque phrase."""
-    return [[round(analyser(modele, e["texte"], e["registre"])["rouge"], 6), "rouge" in cibles(e), e["cible"] == "sans problème"]
+    return [[round(analyser(modele, e["texte"], e["registre"], traits_de)["rouge"], 6), "rouge" in cibles(e), e["cible"] == "sans problème"]
             for e in evaluation]
 
 
