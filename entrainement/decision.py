@@ -26,7 +26,8 @@ RECOURS = {"N+llm+ajout-i": (0.5, 1), "N+llm+ajout-j": (0.5, 1.5)}  # corpus, aj
 # Français parlé, en plus des précédentes : nommer le problème, pas seulement le repérer.
 PARLEES = {"N+llm+ajout-k": (0.5, 1), "N+llm+ajout-l": (0.5, 1.5),  # corpus, ajout
            "N+llm+ajout-m": (0.5, 1), "N+llm+ajout-n": (0.5, 1.5)}
-ENRICHI = "N+llm+ajout-q"  # ajout-n, plus le vocabulaire et les classes renforcées (mesure_vocabulaire.py)
+ENRICHI = "N+llm+ajout-s"  # modèle livré : ajout-q, plus le lot « diversite » (mesure_vocabulaire.py)
+PRECEDENT = "N+llm+ajout-q"  # ajout-n, plus le vocabulaire et les classes renforcées
 AVEC_ABSENTS = ("N+llm+ajout-m", "N+llm+ajout-n")  # les phrases ajoutées disent aussi « non »
 SANS_SINCERES = ("N+llm+ajout-d", *CIBLES, *POLIES, *RECOURS, *PARLEES)
 PERTE_NOMMER = (-0.04, -0.06)  # grands groupes, petits groupes
