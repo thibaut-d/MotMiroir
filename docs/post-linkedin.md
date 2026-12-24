@@ -4,7 +4,7 @@ Statut au 22 décembre 2026 : texte accepté, publication reportée à une péri
 
 Vérifié le 22 décembre 2026 sur 15 vrais appels à GPT-6.1 Sol : de 0,14 à 0,74 centime par avis, et le LLM corrige bien le compliment et l'ironie des exemples. Le site est en ligne.
 
-**Nom et chiffres repris le 24 décembre 2026**, d'après la version 6 du modèle, en ligne. Le reste du texte n'a pas changé. À relire par le porteur : la phrase sur les 16 % et les 17 %. La phrase sur les données d'apprentissage a été retirée à sa demande ; la page Méthode les décrit. `tests/test_textes.py` échoue si un chiffre ou l'exemple devient faux.
+**Nom et chiffres repris le 24 décembre 2026**, d'après la version 7 du modèle. Le reste du texte n'a pas changé. À relire par le porteur : la phrase sur les 17 %. La phrase sur les données d'apprentissage a été retirée à sa demande ; la page Méthode les décrit. `tests/test_textes.py` échoue si un chiffre ou l'exemple devient faux.
 
 ---
 
@@ -12,9 +12,9 @@ J'aime les LLM, mais je n'ai pas envie d'en appeler un à chaque phrase.
 
 Alors j'ai construit Le pèse-mots, une démo qui aide à relire un message délicat avant de l'envoyer.
 
-Un modèle de 1,3 Mo tourne d'abord dans votre navigateur. Il relit chaque phrase, gratuitement, sans rien envoyer. Si vous voulez un avis plus fin, vous demandez au LLM : un clic, moins d'un centime.
+Un modèle de 1,5 Mo tourne d'abord dans votre navigateur. Il relit chaque phrase, gratuitement, sans rien envoyer. Si vous voulez un avis plus fin, vous demandez au LLM : un clic, moins d'un centime.
 
-Mon petit modèle ne comprend rien à ce qu'il lit. « Tu es un ange » l'inquiète, et l'ironie lui échappe. En validation croisée, il repère quand même 81 % des phrases à problème et colore à tort 16 % des phrases sans problème. Sur des phrases plus variées, c'est 17 %.
+Mon petit modèle ne comprend rien à ce qu'il lit. « Tu es un ange » l'inquiète, et l'ironie lui échappe. En validation croisée, il repère quand même 81 % des phrases à problème et colore à tort 17 % des phrases sans problème. Sur des phrases plus variées, c'est aussi 17 %.
 
 Ce qui m'a le plus servi : écrire ma règle de décision avant de mesurer. Plusieurs de mes idées n'y ont pas survécu, et je les raconte aussi.
 
