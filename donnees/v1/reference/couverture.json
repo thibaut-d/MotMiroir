@@ -7,11 +7,12 @@
   "référence": 2441
  },
  "groupes atteints": {
-  "référence": 0.9,
-  "tirage au hasard de même taille": 0.995,
-  "anciens jeux": 0.76,
-  "référence, 860 phrases": 0.774,
-  "au hasard, 860 phrases": 0.956
+  "référence": 0.905,
+  "référence sans complément": 0.882,
+  "tirage au hasard de même taille": 0.997,
+  "anciens jeux": 0.762,
+  "référence, 860 phrases": 0.768,
+  "au hasard, 860 phrases": 0.954
  },
  "mots distincts pour 13389 mots": {
   "base": 2279,
@@ -23,8 +24,8 @@
  "mots distincts": 6188,
  "part absente de toutes les phrases existantes": 0.256,
  "ressemblance à la phrase la plus proche (médiane)": {
-  "référence": 0.492,
-  "anciens jeux": 0.49
+  "référence": 0.501,
+  "anciens jeux": 0.498
  },
- "groupes manqués": 20
+ "groupes manqués": 17
 }
