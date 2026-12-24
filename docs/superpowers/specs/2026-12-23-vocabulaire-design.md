@@ -139,3 +139,15 @@ Avec les phrases par classe, q perd moins que o sur A4, C3 et F2 dans les plis, 
 | Jeu « vocabulaire » : colorées, nommées, anodines colorées | 111, 47, 19 | 114, 71, 15 | 116, 71, 20 | 116, 71, 20 | 116, 71, 21 |
 
 À 42,5 %, seuil le plus haut des cinq essayés où la condition 3 passe, il manque à la règle une anodine sur les trois autres jeux et une sur le jeu « vocabulaire ».
+
+## Calibrage automatique du seuil, et quatrième mesure
+
+Demandé par le porteur le 24 décembre 2026. Écrit avant la mesure, mais après la lecture du tableau des seuils ci-dessus.
+
+- **Quoi.** Seul le seuil de la tête générale (« pose problème ») est réglé : lui seul décide de la couleur. Les autres têtes restent à 0,5.
+- **Comment.** Après chaque entraînement, les mêmes données sont réapprises sur les 25 plis. Chaque phrase de la base est ainsi notée par des modèles qui ne l'ont pas apprise. Le seuil est le plus bas, au millième, qui colore au plus **4,4 %** des phrases sans problème : le taux du modèle en ligne. Il ne descend jamais sous 0,3. Les jeux de mesure, le contrôle et le test gelé ne servent pas au réglage.
+- **Où.** `entrainement/calibrage.py`, appelé par `finaliser` : un modèle ne peut plus être livré sans calibrage. Le seuil et les taux sont notés dans `livre.json`.
+- **Mesure de q et r.** Sur les plis, chaque pli est jugé au seuil calculé sur les quatre autres de sa répétition, pour ne pas se juger lui-même. Sur les jeux, au seuil final.
+- **Règle.** Les conditions 1 à 7 du second essai, inchangées, face au modèle en ligne à 0,5. Le contrôle n'est ouvert, une fois, que pour une variante qui remplit 1 à 5.
+
+**Attendu.** Le tableau ci-dessus laisse prévoir un seuil proche de 0,44, et un échec possible de peu sur la condition 3 (H1) ou sur une anodine. Le plafond de 4,4 % n'a pas été choisi pour faire passer la règle.
