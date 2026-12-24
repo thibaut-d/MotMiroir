@@ -4,7 +4,7 @@ Statut au 22 décembre 2026 : texte accepté, publication reportée à une péri
 
 Vérifié le 22 décembre 2026 sur 15 vrais appels à GPT-6.1 Sol : de 0,14 à 0,74 centime par avis, et le LLM corrige bien le compliment et l'ironie des exemples. Le site est en ligne.
 
-**Nom et chiffres repris le 24 décembre 2026**, d'après la version 5 du modèle. Le reste du texte n'a pas changé. À relire par le porteur : la phrase sur les 16 % et les 20 %. La phrase sur les données d'apprentissage a été retirée à sa demande ; la page Méthode les décrit. `tests/test_textes.py` échoue si un chiffre ou l'exemple devient faux.
+**Nom et chiffres repris le 24 décembre 2026**, d'après la version 5 du modèle, en ligne. Le reste du texte n'a pas changé. À relire par le porteur : la phrase sur les 16 % et les 20 %. La phrase sur les données d'apprentissage a été retirée à sa demande ; la page Méthode les décrit. `tests/test_textes.py` échoue si un chiffre ou l'exemple devient faux.
 
 ---
 
