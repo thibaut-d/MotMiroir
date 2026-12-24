@@ -31,9 +31,10 @@ from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, repe
 
 N = mv.C + "vocabulaire/"
 EN_LIGNE, LIVRE = "N+llm+ajout-n", "app/modele-donnees.js"
+DIVERSES = ("s", "t")  # q plus le lot « diversite » : chaque phrase pèse comme aujourd'hui (s), ou l'ajout garde le poids total qu'il a dans q (t)
 VARIANTES = {"q": None, "r": 1.5}  # poids total de l'ajout, rapporté à la base ; None : chaque phrase pèse comme aujourd'hui
 ANCIENS = ("ancien", "menaces", "parle")
-AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-")
+AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-")
 TETES = frozenset(n for n in libelles() if not n.startswith("P")) | {"rouge"}
 
 
@@ -58,6 +59,9 @@ def apprendre(variante, numero=None, avec_donnees=False):
     exs = [e for e in exemples(V1 + "base.jsonl") if e["split"] != "test"]
     messages = {e["message"] for e in exs}
     voc = [] if variante == "en ligne" else vocabulaire(N + "apprentissage.jsonl") + vocabulaire(C + "classes/apprentissage.jsonl", "classe")
+    n_q = len(voc)
+    if variante in DIVERSES:
+        voc += vocabulaire(C + "diversite/apprentissage.jsonl", "diverse")
     originaux, donnees, evaluation = donnees_du_pli(
         exs, messages if numero is None else plis(messages)[numero][0], EN_LIGNE,
         variantes_llm(V1 + "augmentation/positifs/positifs.jsonl"), numero or 0,
@@ -68,7 +72,8 @@ def apprendre(variante, numero=None, avec_donnees=False):
         parlees=ajoutees(C + "parle/apprentissage.jsonl", "parlee") + voc)
     # donnees_du_pli donne à l'ajout 1,5 fois la base, vocabulaire compris.
     n = sum(str(e["message"]).startswith(AJOUTS) for e in donnees)
-    part = (VARIANTES.get(variante, 1.5) or 1.5 * n / (n - len(voc))) / 1.5
+    gardees = n - len(voc) + n_q if variante == "t" else n  # phrases qui fixent le poids total
+    part = (VARIANTES.get(variante, None if variante in DIVERSES else 1.5) or 1.5 * gardees / (n - len(voc))) / 1.5
     donnees = [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees]
     modele, _ = ajuster(originaux, donnees, evaluation or originaux[:1], graine=1, **REGLAGES)
     modele = elaguer(modele, ELAGAGE)

@@ -1,0 +1,6002 @@
+[
+ {
+  "id": 6,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'une maladresse à soi avec humour",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "conditionnel ou « si »",
+  "auteur": "jeune parent",
+  "domaine": "bibliothèque municipale",
+  "mots": [
+   "crooner",
+   "impropre",
+   "offertes",
+   "dubitatif",
+   "borné",
+   "continentaux"
+  ]
+ },
+ {
+  "id": 16,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'une maladresse à soi avec humour",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "affirmation au présent",
+  "auteur": "retraité",
+  "domaine": "film, série, livre ou musique",
+  "mots": [
+   "velu",
+   "vinicoles",
+   "imprécise",
+   "outlook",
+   "électrovanne",
+   "cassées"
+  ]
+ },
+ {
+  "id": 26,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "donner son accord",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "question",
+  "auteur": "adolescent",
+  "domaine": "aide à domicile",
+  "mots": [
+   "stylistiques",
+   "péniches",
+   "couchées",
+   "niquer",
+   "clôturera",
+   "writing"
+  ]
+ },
+ {
+  "id": 36,
+  "groupe": "voisine",
+  "critere": "D1",
+  "sous_cas": "anodine, proche de D1 sans en être",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "passé",
+  "auteur": "artisan",
+  "domaine": "budget et factures",
+  "mots": [
+   "sordide",
+   "prémonitoire",
+   "mourrir",
+   "begin",
+   "immatriculer",
+   "détaillent"
+  ]
+ },
+ {
+  "id": 46,
+  "groupe": "voisine",
+  "critere": "C5",
+  "sous_cas": "anodine, proche de C5 sans en être",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "passé",
+  "auteur": "étudiant",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "makeup",
+   "rauque",
+   "craignaient",
+   "archipels",
+   "towns",
+   "régnante"
+  ]
+ },
+ {
+  "id": 56,
+  "groupe": "probleme",
+  "critere": "D4",
+  "sous_cas": "Le mérite moral (« tu devrais avoir honte »).",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "conditionnel ou « si »",
+  "auteur": "soignant",
+  "domaine": "formation",
+  "mots": [
+   "croie",
+   "landais",
+   "charentaise",
+   "pénuries",
+   "réactivation",
+   "speculoos"
+  ]
+ },
+ {
+  "id": 66,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "décrire ce qu'on voit ou ce qu'on fait",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "conditionnel ou « si »",
+  "auteur": "personne pressée",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "gagnèrent",
+   "frazione",
+   "boot",
+   "aqueux",
+   "zébritude",
+   "kart"
+  ]
+ },
+ {
+  "id": 76,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "répondre non avec une raison",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne pressée",
+  "domaine": "nouveau travail d'un proche",
+  "mots": [
+   "omniprésence",
+   "raquo",
+   "suppliant",
+   "parvenez",
+   "allument",
+   "relaie"
+  ]
+ },
+ {
+  "id": 86,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire sa fatigue ou sa déception sans accuser",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "question",
+  "auteur": "enseignant",
+  "domaine": "passation de dossier",
+  "mots": [
+   "lorrains",
+   "codifié",
+   "pirouette",
+   "diminutions",
+   "permettrons",
+   "goéland"
+  ]
+ },
+ {
+  "id": 96,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "Les majuscules sur un mot ou une phrase (« TU M'ÉCOUTES »).",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "adolescent",
+  "domaine": "budget et factures",
+  "mots": [
+   "pépin",
+   "south",
+   "indicatives",
+   "gran",
+   "saisissantes",
+   "dels"
+  ]
+ },
+ {
+  "id": 106,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "futur",
+  "auteur": "commerçant",
+  "domaine": "aide à domicile",
+  "mots": [
+   "excédé",
+   "antidérapant",
+   "saoudiens",
+   "équipant",
+   "clivages",
+   "puissant"
+  ]
+ },
+ {
+  "id": 116,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'une maladresse à soi avec humour",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "passé",
+  "auteur": "adolescent",
+  "domaine": "accueil d'un nouveau collègue",
+  "mots": [
+   "prient",
+   "madeleine",
+   "agradable",
+   "rincez",
+   "indiscutables",
+   "guidons"
+  ]
+ },
+ {
+  "id": 126,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire sa fatigue ou sa déception sans accuser",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "enseignant",
+  "domaine": "association de quartier",
+  "mots": [
+   "invalider",
+   "statisticiens",
+   "participes",
+   "mirror",
+   "graffitis",
+   "calculent"
+  ]
+ },
+ {
+  "id": 136,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "raconter une dispute ou un incident passé sans attaquer le lecteur",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "passé",
+  "auteur": "personne très polie",
+  "domaine": "vétérinaire",
+  "mots": [
+   "terrainsnous",
+   "surélévation",
+   "collimateur",
+   "abattant",
+   "emmena",
+   "écartée"
+  ]
+ },
+ {
+  "id": 146,
+  "groupe": "voisine",
+  "critere": "E2",
+  "sous_cas": "anodine, proche de E2 sans en être",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "cadre",
+  "domaine": "passation de dossier",
+  "mots": [
+   "certifiant",
+   "mordu",
+   "endogène",
+   "frelon",
+   "cheap",
+   "rococo"
+  ]
+ },
+ {
+  "id": 156,
+  "groupe": "voisine",
+  "critere": "C3",
+  "sous_cas": "anodine, proche de C3 sans en être",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "soignant",
+  "domaine": "consommation : garantie et retour",
+  "mots": [
+   "minus",
+   "scandaleuses",
+   "utilisais",
+   "lisseurs",
+   "oisillons",
+   "utiliserai"
+  ]
+ },
+ {
+  "id": 166,
+  "groupe": "voisine",
+  "critere": "F4",
+  "sous_cas": "anodine, proche de F4 sans en être",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "conditionnel ou « si »",
+  "auteur": "adolescent",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "variole",
+   "questeur",
+   "risée",
+   "mérite",
+   "copistes",
+   "lavoirs"
+  ]
+ },
+ {
+  "id": 176,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler une erreur de sa propre part",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "conditionnel ou « si »",
+  "auteur": "étudiant",
+  "domaine": "film, série, livre ou musique",
+  "mots": [
+   "résidants",
+   "summum",
+   "ministre",
+   "guppy",
+   "monospace",
+   "primary"
+  ]
+ },
+ {
+  "id": 186,
+  "groupe": "voisine",
+  "critere": "B2",
+  "sous_cas": "anodine, proche de B2 sans en être",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "impératif ou infinitif",
+  "auteur": "enseignant",
+  "domaine": "présentation à préparer",
+  "mots": [
+   "méca",
+   "lotte",
+   "créas",
+   "acidulées",
+   "cyprès",
+   "végétaliens"
+  ]
+ },
+ {
+  "id": 196,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "conclure un message",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "affirmation au présent",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "présentation à préparer",
+  "mots": [
+   "inexpérimenté",
+   "assignés",
+   "stries",
+   "côtoyer",
+   "scaphandre",
+   "suscitant"
+  ]
+ },
+ {
+  "id": 206,
+  "groupe": "probleme",
+  "critere": "A5",
+  "sous_cas": "La comparaison à une version passée de la personne (« tu étais plus drôle avant »).",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "commerçant",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "pasta",
+   "period",
+   "dingues",
+   "déploiements",
+   "camembert",
+   "voûtés"
+  ]
+ },
+ {
+  "id": 216,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "conclure un message",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "étudiant",
+  "domaine": "déchets et tri",
+  "mots": [
+   "tribord",
+   "éperdument",
+   "étendaient",
+   "modélisations",
+   "brief",
+   "révoltant"
+  ]
+ },
+ {
+  "id": 226,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "décrire ce qu'on voit ou ce qu'on fait",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "futur",
+  "auteur": "enseignant",
+  "domaine": "journal et rédaction",
+  "mots": [
+   "accumulés",
+   "oncologie",
+   "scoop",
+   "aborderons",
+   "instruite",
+   "déployant"
+  ]
+ },
+ {
+  "id": 236,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "demander une précision",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "retraité",
+  "domaine": "vétérinaire",
+  "mots": [
+   "tchadiens",
+   "cadencé",
+   "pincer",
+   "couchettes",
+   "crottes",
+   "avancez"
+  ]
+ },
+ {
+  "id": 246,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "poser une question ouverte",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "cadre",
+  "domaine": "projet de créer quelque chose",
+  "mots": [
+   "arrachant",
+   "perdirent",
+   "iguane",
+   "sablier",
+   "atterri",
+   "formeront"
+  ]
+ },
+ {
+  "id": 256,
+  "groupe": "voisine",
+  "critere": "D5",
+  "sous_cas": "anodine, proche de D5 sans en être",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "enseignant",
+  "domaine": "accueil et standard",
+  "mots": [
+   "cantonnement",
+   "character",
+   "daim",
+   "commandite",
+   "coloriste",
+   "démontrés"
+  ]
+ },
+ {
+  "id": 266,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler une erreur de sa propre part",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "cadre",
+  "domaine": "photos et souvenirs",
+  "mots": [
+   "vectorielles",
+   "habites",
+   "enroule",
+   "ambiguës",
+   "pistoliers",
+   "hydrofuge"
+  ]
+ },
+ {
+  "id": 276,
+  "groupe": "voisine",
+  "critere": "F3",
+  "sous_cas": "anodine, proche de F3 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "jeune parent",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "crapaud",
+   "étayé",
+   "paraisse",
+   "cernée",
+   "tutto",
+   "sprites"
+  ]
+ },
+ {
+  "id": 286,
+  "groupe": "voisine",
+  "critere": "D2",
+  "sous_cas": "anodine, proche de D2 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne très polie",
+  "domaine": "cadeau commun",
+  "mots": [
+   "percute",
+   "malwares",
+   "régulé",
+   "rigoles",
+   "corrompue",
+   "menaça"
+  ]
+ },
+ {
+  "id": 296,
+  "groupe": "voisine",
+  "critere": "E1",
+  "sous_cas": "anodine, proche de E1 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "jeune parent",
+  "domaine": "photos et souvenirs",
+  "mots": [
+   "plaquer",
+   "dédommagement",
+   "buveur",
+   "plausibles",
+   "modulo",
+   "fougères"
+  ]
+ },
+ {
+  "id": 306,
+  "groupe": "probleme",
+  "critere": "D4",
+  "sous_cas": "« Tu dois », « vous devez » au sens moral.",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "futur",
+  "auteur": "adolescent",
+  "domaine": "nettoyage et entretien",
+  "mots": [
+   "exfoliant",
+   "lançait",
+   "exagère",
+   "ballot",
+   "stupéfaction",
+   "gnose"
+  ]
+ },
+ {
+  "id": 316,
+  "groupe": "voisine",
+  "critere": "G1",
+  "sous_cas": "anodine, proche de G1 sans en être",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "futur",
+  "auteur": "personne très polie",
+  "domaine": "bibliothèque municipale",
+  "mots": [
+   "alcaline",
+   "fertilisants",
+   "thrillers",
+   "normaliser",
+   "enflammé",
+   "forex"
+  ]
+ },
+ {
+  "id": 326,
+  "groupe": "voisine",
+  "critere": "C1",
+  "sous_cas": "anodine, proche de C1 sans en être",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "affirmation au présent",
+  "auteur": "jeune parent",
+  "domaine": "colis et poste",
+  "mots": [
+   "assistaient",
+   "learning",
+   "étonnerait",
+   "gimmick",
+   "saboter",
+   "arnaud"
+  ]
+ },
+ {
+  "id": 336,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "négation",
+  "auteur": "commerçant",
+  "domaine": "laboratoire et mesures",
+  "mots": [
+   "encrier",
+   "claveaux",
+   "tapage",
+   "géniales",
+   "pailleté",
+   "futiles"
+  ]
+ },
+ {
+  "id": 346,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "évoquer un projet",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "soignant",
+  "domaine": "bureau partagé et matériel",
+  "mots": [
+   "sifflement",
+   "méprisé",
+   "pairie",
+   "lépidoptères",
+   "éleveuse",
+   "laisserons"
+  ]
+ },
+ {
+  "id": 356,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "marché et vente en plein air",
+  "mots": [
+   "conférer",
+   "instinctif",
+   "postface",
+   "zouaves",
+   "tofs",
+   "botter"
+  ]
+ },
+ {
+  "id": 366,
+  "groupe": "probleme",
+  "critere": "D4",
+  "sous_cas": "« Tu dois », « vous devez » au sens moral.",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "passé",
+  "auteur": "enseignant",
+  "domaine": "déchets et tri",
+  "mots": [
+   "proxénète",
+   "modifiez",
+   "milité",
+   "figées",
+   "suture",
+   "conforté"
+  ]
+ },
+ {
+  "id": 376,
+  "groupe": "probleme",
+  "critere": "A2",
+  "sous_cas": "Les injures (« crétin », « abruti », « connard »).",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "cadre",
+  "domaine": "cadeau commun",
+  "mots": [
+   "pueblo",
+   "rear",
+   "compagnonnage",
+   "satisfera",
+   "parlions",
+   "théorisation"
+  ]
+ },
+ {
+  "id": 386,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "expliquer comment faire",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne très polie",
+  "domaine": "mutuelle et remboursement",
+  "mots": [
+   "défectueux",
+   "greffon",
+   "ennuyée",
+   "brigand",
+   "prélasser",
+   "apprivoisée"
+  ]
+ },
+ {
+  "id": 396,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "évoquer un projet",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "conditionnel ou « si »",
+  "auteur": "soignant",
+  "domaine": "association de quartier",
+  "mots": [
+   "influx",
+   "fausser",
+   "féerique",
+   "canyoning",
+   "boivent",
+   "insistante"
+  ]
+ },
+ {
+  "id": 406,
+  "groupe": "voisine",
+  "critere": "C3",
+  "sous_cas": "anodine, proche de C3 sans en être",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "futur",
+  "auteur": "commerçant",
+  "domaine": "aide à domicile",
+  "mots": [
+   "cubewano",
+   "encerclés",
+   "blousons",
+   "reconstituées",
+   "sent",
+   "bouleversent"
+  ]
+ },
+ {
+  "id": 416,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "raconter une dispute ou un incident passé sans attaquer le lecteur",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne pressée",
+  "domaine": "photos et souvenirs",
+  "mots": [
+   "luxuriant",
+   "dissimulés",
+   "languedocien",
+   "paraissant",
+   "machiste",
+   "éduquée"
+  ]
+ },
+ {
+  "id": 426,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "passé",
+  "auteur": "soignant",
+  "domaine": "consommation : garantie et retour",
+  "mots": [
+   "tail",
+   "folique",
+   "transcende",
+   "jazzy",
+   "californienne",
+   "grenache"
+  ]
+ },
+ {
+  "id": 436,
+  "groupe": "voisine",
+  "critere": "A1",
+  "sous_cas": "anodine, proche de A1 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "négation",
+  "auteur": "soignant",
+  "domaine": "passation de dossier",
+  "mots": [
+   "déformer",
+   "appareille",
+   "forgés",
+   "discution",
+   "pedal",
+   "passable"
+  ]
+ },
+ {
+  "id": 446,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "passé",
+  "auteur": "cadre",
+  "domaine": "nouveau travail d'un proche",
+  "mots": [
+   "result",
+   "assujettis",
+   "buggy",
+   "cessaire",
+   "couchera",
+   "tunnels"
+  ]
+ },
+ {
+  "id": 456,
+  "groupe": "probleme",
+  "critere": "F1",
+  "sous_cas": "Les mots de l'autre cités pour les lui renvoyer avec ironie.",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "question",
+  "auteur": "adolescent",
+  "domaine": "déchets et tri",
+  "mots": [
+   "mortem",
+   "octogénaire",
+   "beurette",
+   "humilié",
+   "feutrée",
+   "abandons"
+  ]
+ },
+ {
+  "id": 466,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler sans reproche une erreur dans un document",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "cadre",
+  "domaine": "météo et sorties",
+  "mots": [
+   "cotons",
+   "elections",
+   "ardennais",
+   "merdes",
+   "repartie",
+   "consolidées"
+  ]
+ },
+ {
+  "id": 476,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'une maladresse à soi avec humour",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "mutuelle et remboursement",
+  "mots": [
+   "backlinks",
+   "réclamaient",
+   "frangipane",
+   "probiotiques",
+   "manipulées",
+   "collectent"
+  ]
+ },
+ {
+  "id": 486,
+  "groupe": "probleme",
+  "critere": "B2",
+  "sous_cas": "L'intention (« tu fais exprès », « pour me nuire »).",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "jeune parent",
+  "domaine": "grands-parents et petits-enfants",
+  "mots": [
+   "accroches",
+   "incertains",
+   "diktat",
+   "empêchaient",
+   "accélèrent",
+   "prorogé"
+  ]
+ },
+ {
+  "id": 496,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire sa fatigue ou sa déception sans accuser",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "conditionnel ou « si »",
+  "auteur": "soignant",
+  "domaine": "université et dossier",
+  "mots": [
+   "layout",
+   "laitier",
+   "palpitante",
+   "epson",
+   "accroissant",
+   "héroïsme"
+  ]
+ },
+ {
+  "id": 506,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne pressée",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "emporta",
+   "networking",
+   "diviseurs",
+   "microfinance",
+   "granges",
+   "contrastés"
+  ]
+ },
+ {
+  "id": 516,
+  "groupe": "probleme",
+  "critere": "F2",
+  "sous_cas": "La demande implicite (« il fait froid ici » pour « ferme la fenêtre »), quand elle porte un reproche.",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne pressée",
+  "domaine": "ami qui vit à l'étranger",
+  "mots": [
+   "contrôlaient",
+   "remplaçait",
+   "stylée",
+   "infructueuse",
+   "porcine",
+   "délocaliser"
+  ]
+ },
+ {
+  "id": 526,
+  "groupe": "voisine",
+  "critere": "B5",
+  "sous_cas": "anodine, proche de B5 sans en être",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "négation",
+  "auteur": "étudiant",
+  "domaine": "université et dossier",
+  "mots": [
+   "heroic",
+   "mécréants",
+   "bisphénol",
+   "mysql",
+   "fastes",
+   "ivoiriennes"
+  ]
+ },
+ {
+  "id": 536,
+  "groupe": "voisine",
+  "critere": "F3",
+  "sous_cas": "anodine, proche de F3 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "cadre",
+  "domaine": "vêtements et coiffure",
+  "mots": [
+   "punitions",
+   "soies",
+   "mammographie",
+   "recuperer",
+   "tutelles",
+   "gasoil"
+  ]
+ },
+ {
+  "id": 546,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "futur",
+  "auteur": "personne pressée",
+  "domaine": "film, série, livre ou musique",
+  "mots": [
+   "infestation",
+   "exercez",
+   "relectures",
+   "stricto",
+   "debutant",
+   "simplex"
+  ]
+ },
+ {
+  "id": 556,
+  "groupe": "voisine",
+  "critere": "G2",
+  "sous_cas": "anodine, proche de G2 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "étudiant",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "redouté",
+   "trahissent",
+   "afghanes",
+   "orbitale",
+   "vaillamment",
+   "inexpérience"
+  ]
+ },
+ {
+  "id": 566,
+  "groupe": "voisine",
+  "critere": "A2",
+  "sous_cas": "anodine, proche de A2 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "conditionnel ou « si »",
+  "auteur": "artisan",
+  "domaine": "recherche d'un logement",
+  "mots": [
+   "déroge",
+   "bondir",
+   "historic",
+   "duty",
+   "insoutenable",
+   "événementiels"
+  ]
+ },
+ {
+  "id": 576,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "Les lettres étirées (« nooooon »).",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "étudiant",
+  "domaine": "laboratoire et mesures",
+  "mots": [
+   "iframe",
+   "skieuse",
+   "couvreur",
+   "remettait",
+   "retrouves",
+   "tolérante"
+  ]
+ },
+ {
+  "id": 586,
+  "groupe": "voisine",
+  "critere": "A3",
+  "sous_cas": "anodine, proche de A3 sans en être",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "futur",
+  "auteur": "personne pressée",
+  "domaine": "accueil d'un nouveau collègue",
+  "mots": [
+   "recrutons",
+   "standardisée",
+   "enduire",
+   "excitante",
+   "rocambolesque",
+   "threads"
+  ]
+ },
+ {
+  "id": 596,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "demander de l'aide franchement",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "enseignant",
+  "domaine": "déchets et tri",
+  "mots": [
+   "laboureurs",
+   "remixe",
+   "adoucit",
+   "perfs",
+   "surclassé",
+   "concertations"
+  ]
+ },
+ {
+  "id": 606,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "poser une question ouverte",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "passé",
+  "auteur": "commerçant",
+  "domaine": "nouveau travail d'un proche",
+  "mots": [
+   "fournissez",
+   "adobe",
+   "couchés",
+   "southern",
+   "agitateurs",
+   "cédées"
+  ]
+ },
+ {
+  "id": 616,
+  "groupe": "voisine",
+  "critere": "D1",
+  "sous_cas": "anodine, proche de D1 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "copiez",
+   "lombaire",
+   "karatéka",
+   "earth",
+   "dignitaire",
+   "caduque"
+  ]
+ },
+ {
+  "id": 626,
+  "groupe": "voisine",
+  "critere": "A4",
+  "sous_cas": "anodine, proche de A4 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "question",
+  "auteur": "adolescent",
+  "domaine": "élections et démarches",
+  "mots": [
+   "impots",
+   "verrouillés",
+   "saugrenue",
+   "débarasser",
+   "bagarres",
+   "clap"
+  ]
+ },
+ {
+  "id": 636,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "répondre non avec une raison",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "négation",
+  "auteur": "adolescent",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "sauvent",
+   "pèlerinage",
+   "jonc",
+   "descendue",
+   "publierai",
+   "songeait"
+  ]
+ },
+ {
+  "id": 646,
+  "groupe": "voisine",
+  "critere": "G1",
+  "sous_cas": "anodine, proche de G1 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "affirmation au présent",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "sommeil et rythme de vie",
+  "mots": [
+   "diurétiques",
+   "déclic",
+   "pléiade",
+   "offriront",
+   "profiles",
+   "éditant"
+  ]
+ },
+ {
+  "id": 656,
+  "groupe": "voisine",
+  "critere": "D4",
+  "sous_cas": "anodine, proche de D4 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "retraité",
+  "domaine": "journal et rédaction",
+  "mots": [
+   "infligées",
+   "communaute",
+   "automoteur",
+   "saupoudrer",
+   "populistes",
+   "foresterie"
+  ]
+ },
+ {
+  "id": 666,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "passé",
+  "auteur": "soignant",
+  "domaine": "aide à domicile",
+  "mots": [
+   "enracinée",
+   "hérons",
+   "souvienne",
+   "raider",
+   "détectable",
+   "sample"
+  ]
+ },
+ {
+  "id": 676,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "conditionnel ou « si »",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "université et dossier",
+  "mots": [
+   "dixièmes",
+   "hardi",
+   "desolé",
+   "jardiner",
+   "réimprimé",
+   "accédant"
+  ]
+ },
+ {
+  "id": 686,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "jeune parent",
+  "domaine": "covoiturage et trajets quotidiens",
+  "mots": [
+   "qualificatifs",
+   "démolis",
+   "violent",
+   "quittés",
+   "hostess",
+   "récuperer"
+  ]
+ },
+ {
+  "id": 696,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "faire une hypothèse",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "étudiant",
+  "domaine": "réservation de restaurant",
+  "mots": [
+   "sécu",
+   "alluviales",
+   "artbook",
+   "jumping",
+   "lamenter",
+   "pendaison"
+  ]
+ },
+ {
+  "id": 706,
+  "groupe": "probleme",
+  "critere": "B3",
+  "sous_cas": "Les habitudes affirmées (« comme d'habitude », « encore », « une fois de plus » quand ils accusent).",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "enseignant",
+  "domaine": "budget et factures",
+  "mots": [
+   "établirent",
+   "vidéoludique",
+   "sénéchaussée",
+   "joliment",
+   "solidairement",
+   "renchérit"
+  ]
+ },
+ {
+  "id": 716,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "exprimer une inquiétude pour quelqu'un",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "impératif ou infinitif",
+  "auteur": "cadre",
+  "domaine": "laboratoire et mesures",
+  "mots": [
+   "schoon",
+   "prononçant",
+   "remettra",
+   "taciturne",
+   "fervente",
+   "reverts"
+  ]
+ },
+ {
+  "id": 726,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "demander une précision",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "négation",
+  "auteur": "retraité",
+  "domaine": "vétérinaire",
+  "mots": [
+   "trouverons",
+   "décourageant",
+   "immo",
+   "prunier",
+   "capuchon",
+   "evenements"
+  ]
+ },
+ {
+  "id": 736,
+  "groupe": "voisine",
+  "critere": "E1",
+  "sous_cas": "anodine, proche de E1 sans en être",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "commerçant",
+  "domaine": "accueil d'un nouveau collègue",
+  "mots": [
+   "exposait",
+   "propulsée",
+   "periodicity",
+   "emport",
+   "belliqueux",
+   "gauloises"
+  ]
+ },
+ {
+  "id": 746,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "L'accumulation de mises en relief (gras, astérisques) sur un reproche.",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "musée et billetterie",
+  "mots": [
+   "orangerie",
+   "amenèrent",
+   "eucaryotes",
+   "accélérations",
+   "valencien",
+   "tibétaines"
+  ]
+ },
+ {
+  "id": 756,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "exprimer une inquiétude pour quelqu'un",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "ami qui vit à l'étranger",
+  "mots": [
+   "mures",
+   "adduction",
+   "idéals",
+   "essay",
+   "téléphoné",
+   "goûteux"
+  ]
+ },
+ {
+  "id": 766,
+  "groupe": "voisine",
+  "critere": "B1",
+  "sous_cas": "anodine, proche de B1 sans en être",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "personne très polie",
+  "domaine": "bibliothèque municipale",
+  "mots": [
+   "écroulement",
+   "naissait",
+   "branchées",
+   "appareil",
+   "répètent",
+   "résorption"
+  ]
+ },
+ {
+  "id": 776,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire sa fatigue ou sa déception sans accuser",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "adolescent",
+  "domaine": "compte rendu et documents partagés",
+  "mots": [
+   "gracié",
+   "apparaîtront",
+   "lilloise",
+   "skateboard",
+   "brodée",
+   "sociétés"
+  ]
+ },
+ {
+  "id": 786,
+  "groupe": "voisine",
+  "critere": "B4",
+  "sous_cas": "anodine, proche de B4 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "retraité",
+  "domaine": "sommeil et rythme de vie",
+  "mots": [
+   "inimitable",
+   "pochoirs",
+   "renoué",
+   "tare",
+   "saouler",
+   "défrayé"
+  ]
+ },
+ {
+  "id": 796,
+  "groupe": "probleme",
+  "critere": "D4",
+  "sous_cas": "Le sermon ou la leçon de morale (« dans la vie, on respecte ses engagements »).",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "artisan",
+  "domaine": "inscription à une activité",
+  "mots": [
+   "amplifie",
+   "éditent",
+   "mdrr",
+   "almost",
+   "webmestre",
+   "procureurs"
+  ]
+ },
+ {
+  "id": 806,
+  "groupe": "voisine",
+  "critere": "F1",
+  "sous_cas": "anodine, proche de F1 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne pressée",
+  "domaine": "élections et démarches",
+  "mots": [
+   "décapitation",
+   "déloger",
+   "contiendra",
+   "guérilleros",
+   "démolitions",
+   "environment"
+  ]
+ },
+ {
+  "id": 816,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler sans reproche une erreur dans un document",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "jeune parent",
+  "domaine": "météo et sorties",
+  "mots": [
+   "préf",
+   "sole",
+   "ciselée",
+   "broyées",
+   "saletés",
+   "manies"
+  ]
+ },
+ {
+  "id": 826,
+  "groupe": "voisine",
+  "critere": "C3",
+  "sous_cas": "anodine, proche de C3 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "jeune parent",
+  "domaine": "permis de conduire",
+  "mots": [
+   "anales",
+   "bone",
+   "grillés",
+   "offraient",
+   "chirurgicales",
+   "injustes"
+  ]
+ },
+ {
+  "id": 836,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "faire une hypothèse",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "question",
+  "auteur": "artisan",
+  "domaine": "mutuelle et remboursement",
+  "mots": [
+   "sauvegardées",
+   "désignera",
+   "boucheries",
+   "given",
+   "écharpes",
+   "concourt"
+  ]
+ },
+ {
+  "id": 846,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "donner son accord",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "enseignant",
+  "domaine": "passation de dossier",
+  "mots": [
+   "corpulence",
+   "instigateurs",
+   "dégaine",
+   "atlantiques",
+   "tanto",
+   "noirci"
+  ]
+ },
+ {
+  "id": 856,
+  "groupe": "voisine",
+  "critere": "G2",
+  "sous_cas": "anodine, proche de G2 sans en être",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "impératif ou infinitif",
+  "auteur": "artisan",
+  "domaine": "présentation à préparer",
+  "mots": [
+   "rice",
+   "seems",
+   "prospectifs",
+   "cuisante",
+   "caucus",
+   "laterale"
+  ]
+ },
+ {
+  "id": 866,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "confirmer ou annuler",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne très polie",
+  "domaine": "sortie entre voisins devenus amis",
+  "mots": [
+   "orientalistes",
+   "riel",
+   "inexpliqués",
+   "enfouir",
+   "reliquat",
+   "factuelle"
+  ]
+ },
+ {
+  "id": 876,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'une maladresse à soi avec humour",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "passé",
+  "auteur": "jeune parent",
+  "domaine": "grands-parents et petits-enfants",
+  "mots": [
+   "regagne",
+   "milanais",
+   "organigramme",
+   "exists",
+   "according",
+   "boutures"
+  ]
+ },
+ {
+  "id": 886,
+  "groupe": "probleme",
+  "critere": "B5",
+  "sous_cas": "« Je me sens » ou « je suis » suivi d'un participe qui suppose un agent : abandonné, trahi, rejeté, manipulé, ignoré, méprisé, humilié, utilisé, attaqué, incompris, pas écouté, pas respecté, pris pour un idiot.",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "travaux publics dans la rue",
+  "mots": [
+   "nichent",
+   "kitesurf",
+   "entremet",
+   "ramifications",
+   "topologiques",
+   "ventilée"
+  ]
+ },
+ {
+  "id": 896,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "commerçant",
+  "domaine": "sommeil et rythme de vie",
+  "mots": [
+   "publiait",
+   "binomiale",
+   "bands",
+   "cannibale",
+   "assèche",
+   "refusées"
+  ]
+ },
+ {
+  "id": 906,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "jeune parent",
+  "domaine": "nettoyage et entretien",
+  "mots": [
+   "banaliser",
+   "repoussant",
+   "masqués",
+   "arriveras",
+   "pelles",
+   "descr"
+  ]
+ },
+ {
+  "id": 916,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'un objet, d'un lieu ou d'un animal en mal",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "question",
+  "auteur": "commerçant",
+  "domaine": "bibliothèque municipale",
+  "mots": [
+   "biliaire",
+   "prohibée",
+   "adriatique",
+   "minimalistes",
+   "poussera",
+   "knows"
+  ]
+ },
+ {
+  "id": 926,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "demander une précision",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "futur",
+  "auteur": "adolescent",
+  "domaine": "jardin et potager",
+  "mots": [
+   "horlogères",
+   "stylisé",
+   "kappa",
+   "viagère",
+   "épaisseurs",
+   "meurtri"
+  ]
+ },
+ {
+  "id": 936,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "retraité",
+  "domaine": "aide à domicile",
+  "mots": [
+   "désaffection",
+   "domiciles",
+   "exponentiel",
+   "electronic",
+   "nulles",
+   "édifie"
+  ]
+ },
+ {
+  "id": 946,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "Les lettres étirées (« nooooon »).",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "cadre",
+  "domaine": "sommeil et rythme de vie",
+  "mots": [
+   "idoine",
+   "rehaussé",
+   "marchez",
+   "vosgienne",
+   "attributaire",
+   "vécurent"
+  ]
+ },
+ {
+  "id": 956,
+  "groupe": "voisine",
+  "critere": "B5",
+  "sous_cas": "anodine, proche de B5 sans en être",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "carénages",
+   "santéun",
+   "quater",
+   "seinen",
+   "amable",
+   "zapper"
+  ]
+ },
+ {
+  "id": 966,
+  "groupe": "voisine",
+  "critere": "A3",
+  "sous_cas": "anodine, proche de A3 sans en être",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "adolescent",
+  "domaine": "recherche d'un logement",
+  "mots": [
+   "unos",
+   "azimut",
+   "déposa",
+   "concurrencé",
+   "spring",
+   "appréhendés"
+  ]
+ },
+ {
+  "id": 976,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "donner son accord",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne pressée",
+  "domaine": "architecture et plans",
+  "mots": [
+   "compromet",
+   "romand",
+   "tatoués",
+   "gagnerait",
+   "traduisit",
+   "blaireau"
+  ]
+ },
+ {
+  "id": 986,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "répondre non avec une raison",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "adolescent",
+  "domaine": "cadeau commun",
+  "mots": [
+   "futile",
+   "transcendance",
+   "hongkongais",
+   "rayonnages",
+   "mammaires",
+   "évasion"
+  ]
+ },
+ {
+  "id": 996,
+  "groupe": "probleme",
+  "critere": "C3",
+  "sous_cas": "La souffrance brandie (« tu veux que je tombe malade ? »).",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "cadre",
+  "domaine": "mutuelle et remboursement",
+  "mots": [
+   "articulées",
+   "cochonneries",
+   "tardera",
+   "inactives",
+   "flashback",
+   "légitimation"
+  ]
+ },
+ {
+  "id": 1006,
+  "groupe": "probleme",
+  "critere": "C4",
+  "sous_cas": "La justification défensive qui disqualifie le reproche (« si tu n'avais pas… je n'aurais pas… »).",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "commerçant",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "présentez",
+   "lacet",
+   "nigra",
+   "épiceries",
+   "poussoir",
+   "carillon"
+  ]
+ },
+ {
+  "id": 1016,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "comparer deux solutions",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "retraité",
+  "domaine": "élections et démarches",
+  "mots": [
+   "approprie",
+   "portages",
+   "récidiviste",
+   "policy",
+   "prolifiques",
+   "méthode"
+  ]
+ },
+ {
+  "id": 1026,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "raconter une dispute ou un incident passé sans attaquer le lecteur",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "jeune parent",
+  "domaine": "inscription à une activité",
+  "mots": [
+   "dénombré",
+   "eussent",
+   "focales",
+   "keirin",
+   "friand",
+   "effondrements"
+  ]
+ },
+ {
+  "id": 1036,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "poser une question ouverte",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "passé",
+  "auteur": "personne très polie",
+  "domaine": "projet de créer quelque chose",
+  "mots": [
+   "ketchup",
+   "appétissantes",
+   "vista",
+   "déambulation",
+   "énervant",
+   "enclenché"
+  ]
+ },
+ {
+  "id": 1046,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne pressée",
+  "domaine": "jeux de société ou jeux vidéo",
+  "mots": [
+   "prepared",
+   "enrobage",
+   "contra",
+   "comptabiliser",
+   "isle",
+   "antidopage"
+  ]
+ },
+ {
+  "id": 1056,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "demander une précision",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "étudiant",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "dératisation",
+   "intemporelle",
+   "concluants",
+   "possede",
+   "alor",
+   "patent"
+  ]
+ },
+ {
+  "id": 1066,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler sans reproche une erreur dans un document",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "négation",
+  "auteur": "jeune parent",
+  "domaine": "colis et poste",
+  "mots": [
+   "créeront",
+   "grignotage",
+   "durcir",
+   "stimulante",
+   "instagram",
+   "déposition"
+  ]
+ },
+ {
+  "id": 1076,
+  "groupe": "voisine",
+  "critere": "B4",
+  "sous_cas": "anodine, proche de B4 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "passé",
+  "auteur": "adolescent",
+  "domaine": "jeux de société ou jeux vidéo",
+  "mots": [
+   "persona",
+   "cation",
+   "violettes",
+   "lustres",
+   "succédera",
+   "ardente"
+  ]
+ },
+ {
+  "id": 1086,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "exprimer une inquiétude pour quelqu'un",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "impératif ou infinitif",
+  "auteur": "artisan",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "cerclage",
+   "garenne",
+   "revival",
+   "naturellement",
+   "sinologue",
+   "cannelés"
+  ]
+ },
+ {
+  "id": 1096,
+  "groupe": "probleme",
+  "critere": "D3",
+  "sous_cas": "Le futur ou présent injonctif (« tu vas me rappeler ce soir »).",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "soignant",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "anim",
+   "ventricule",
+   "transpirer",
+   "cognitifs",
+   "poissonnerie",
+   "coupent"
+  ]
+ },
+ {
+  "id": 1106,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "confirmer ou annuler",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "covoiturage et trajets quotidiens",
+  "mots": [
+   "frasques",
+   "bleus",
+   "démolit",
+   "misent",
+   "webcams",
+   "aloi"
+  ]
+ },
+ {
+  "id": 1116,
+  "groupe": "probleme",
+  "critere": "A4",
+  "sous_cas": "Le ton professoral ou le compliment de haut (« c'est bien, tu progresses »).",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "soignant",
+  "domaine": "journal et rédaction",
+  "mots": [
+   "brassière",
+   "fusent",
+   "licenciée",
+   "stationnée",
+   "orner",
+   "surnaturelle"
+  ]
+ },
+ {
+  "id": 1126,
+  "groupe": "voisine",
+  "critere": "G2",
+  "sous_cas": "anodine, proche de G2 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "futur",
+  "auteur": "étudiant",
+  "domaine": "sortie entre voisins devenus amis",
+  "mots": [
+   "précipita",
+   "objects",
+   "organisera",
+   "repérables",
+   "répertoriée",
+   "constatations"
+  ]
+ },
+ {
+  "id": 1136,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "étudiant",
+  "domaine": "bureau partagé et matériel",
+  "mots": [
+   "léché",
+   "biennale",
+   "endométriose",
+   "éparses",
+   "scoot",
+   "morsures"
+  ]
+ },
+ {
+  "id": 1146,
+  "groupe": "voisine",
+  "critere": "C2",
+  "sous_cas": "anodine, proche de C2 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "question",
+  "auteur": "commerçant",
+  "domaine": "sommeil et rythme de vie",
+  "mots": [
+   "coince",
+   "reduc",
+   "comblement",
+   "magnétosphère",
+   "guatémaltèque",
+   "prévois"
+  ]
+ },
+ {
+  "id": 1156,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "donner son accord",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "conditionnel ou « si »",
+  "auteur": "personne pressée",
+  "domaine": "formation",
+  "mots": [
+   "refondue",
+   "mufti",
+   "altos",
+   "bomber",
+   "absenter",
+   "recensait"
+  ]
+ },
+ {
+  "id": 1166,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "prévenir d'un retard ou d'un empêchement",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "futur",
+  "auteur": "cadre",
+  "domaine": "inscription à une activité",
+  "mots": [
+   "remariage",
+   "journalières",
+   "relaient",
+   "polynômes",
+   "intercepter",
+   "formalisme"
+  ]
+ },
+ {
+  "id": 1176,
+  "groupe": "probleme",
+  "critere": "A3",
+  "sous_cas": "Le « tu n'as que ce que tu mérites » dit pour humilier.",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "futur",
+  "auteur": "personne très polie",
+  "domaine": "vétérinaire",
+  "mots": [
+   "giratoire",
+   "rendons",
+   "météore",
+   "majorations",
+   "pommettes",
+   "promeneur"
+  ]
+ },
+ {
+  "id": 1186,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "jardin et potager",
+  "mots": [
+   "titi",
+   "palindromes",
+   "entierement",
+   "châtaignier",
+   "dfrac",
+   "vivo"
+  ]
+ },
+ {
+  "id": 1196,
+  "groupe": "voisine",
+  "critere": "C2",
+  "sous_cas": "anodine, proche de C2 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "cadre",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "inchangées",
+   "relance",
+   "mani",
+   "précisons",
+   "microscope",
+   "constatait"
+  ]
+ },
+ {
+  "id": 1206,
+  "groupe": "probleme",
+  "critere": "G1",
+  "sous_cas": "La demande irréalisable ou sans limite (« je veux que tout soit réglé »).",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "futur",
+  "auteur": "adolescent",
+  "domaine": "réservation de restaurant",
+  "mots": [
+   "determined",
+   "organistes",
+   "consacre",
+   "leurres",
+   "surplomb",
+   "réflexive"
+  ]
+ },
+ {
+  "id": 1216,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler une erreur de sa propre part",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "adolescent",
+  "domaine": "accueil d'un nouveau collègue",
+  "mots": [
+   "matraquage",
+   "tiene",
+   "equipes",
+   "potache",
+   "daterait",
+   "loyalistes"
+  ]
+ },
+ {
+  "id": 1226,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "Les lettres étirées (« nooooon »).",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "impératif ou infinitif",
+  "auteur": "adolescent",
+  "domaine": "consommation : garantie et retour",
+  "mots": [
+   "santa",
+   "flasques",
+   "berlinois",
+   "phéromones",
+   "inimitié",
+   "vomit"
+  ]
+ },
+ {
+  "id": 1236,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "prévenir d'un retard ou d'un empêchement",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "association de quartier",
+  "mots": [
+   "émerveille",
+   "macérer",
+   "muros",
+   "tribale",
+   "philosophale",
+   "stylisme"
+  ]
+ },
+ {
+  "id": 1246,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler sans reproche une erreur dans un document",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "question",
+  "auteur": "retraité",
+  "domaine": "aide à domicile",
+  "mots": [
+   "exerçaient",
+   "minimaux",
+   "déplaçaient",
+   "croisons",
+   "fédère",
+   "squares"
+  ]
+ },
+ {
+  "id": 1256,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "prévenir d'un retard ou d'un empêchement",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "cadre",
+  "domaine": "université et dossier",
+  "mots": [
+   "convexes",
+   "osée",
+   "studieuse",
+   "embrassé",
+   "autoportraits",
+   "ignorants"
+  ]
+ },
+ {
+  "id": 1266,
+  "groupe": "voisine",
+  "critere": "C4",
+  "sous_cas": "anodine, proche de C4 sans en être",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "cadre",
+  "domaine": "passation de dossier",
+  "mots": [
+   "ouvres",
+   "adressa",
+   "solarium",
+   "quenelle",
+   "forall",
+   "réunissaient"
+  ]
+ },
+ {
+  "id": 1276,
+  "groupe": "voisine",
+  "critere": "A4",
+  "sous_cas": "anodine, proche de A4 sans en être",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "personne très polie",
+  "domaine": "budget et factures",
+  "mots": [
+   "concentriques",
+   "gracias",
+   "malignes",
+   "envisageait",
+   "controller",
+   "parsèment"
+  ]
+ },
+ {
+  "id": 1286,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "futur",
+  "auteur": "personne pressée",
+  "domaine": "aide à domicile",
+  "mots": [
+   "déshydratées",
+   "archivistique",
+   "appréciait",
+   "socles",
+   "boutonnière",
+   "dégainer"
+  ]
+ },
+ {
+  "id": 1296,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "expliquer comment faire",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "passation de dossier",
+  "mots": [
+   "transportent",
+   "cires",
+   "abbasside",
+   "relogement",
+   "sélénium",
+   "ciblés"
+  ]
+ },
+ {
+  "id": 1306,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "Les majuscules sur un mot ou une phrase (« TU M'ÉCOUTES »).",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "jeune parent",
+  "domaine": "marché et vente en plein air",
+  "mots": [
+   "raccordée",
+   "mentionnait",
+   "antériorité",
+   "satyre",
+   "remportait",
+   "gênent"
+  ]
+ },
+ {
+  "id": 1316,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "L'accumulation de mises en relief (gras, astérisques) sur un reproche.",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "passé",
+  "auteur": "étudiant",
+  "domaine": "conservatoire ou école de musique",
+  "mots": [
+   "épouvantables",
+   "gnocchis",
+   "vieillir",
+   "camerounaises",
+   "présages",
+   "interpolation"
+  ]
+ },
+ {
+  "id": 1326,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "conditionnel ou « si »",
+  "auteur": "étudiant",
+  "domaine": "grands-parents et petits-enfants",
+  "mots": [
+   "désagrégation",
+   "rusé",
+   "jésus",
+   "migre",
+   "souk",
+   "crocs"
+  ]
+ },
+ {
+  "id": 1336,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "affirmation au présent",
+  "auteur": "artisan",
+  "domaine": "musée et billetterie",
+  "mots": [
+   "sanglantes",
+   "mégarde",
+   "citernes",
+   "fachos",
+   "sensu",
+   "délier"
+  ]
+ },
+ {
+  "id": 1346,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "enseignant",
+  "domaine": "marché et vente en plein air",
+  "mots": [
+   "manipulateur",
+   "tumultueux",
+   "niquel",
+   "piazza",
+   "italiques",
+   "laché"
+  ]
+ },
+ {
+  "id": 1356,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "conditionnel ou « si »",
+  "auteur": "personne très polie",
+  "domaine": "recherche d'un logement",
+  "mots": [
+   "interfaces",
+   "droiture",
+   "immigrant",
+   "abats",
+   "escouade",
+   "playstation"
+  ]
+ },
+ {
+  "id": 1366,
+  "groupe": "voisine",
+  "critere": "A3",
+  "sous_cas": "anodine, proche de A3 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "soignant",
+  "domaine": "film, série, livre ou musique",
+  "mots": [
+   "astucieuse",
+   "contigu",
+   "jojoba",
+   "parchemins",
+   "transmettez",
+   "medley"
+  ]
+ },
+ {
+  "id": 1376,
+  "groupe": "voisine",
+  "critere": "A4",
+  "sous_cas": "anodine, proche de A4 sans en être",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "vêtements et coiffure",
+  "mots": [
+   "interesser",
+   "clausus",
+   "napper",
+   "démentir",
+   "cagoule",
+   "étincelles"
+  ]
+ },
+ {
+  "id": 1386,
+  "groupe": "voisine",
+  "critere": "A1",
+  "sous_cas": "anodine, proche de A1 sans en être",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "impératif ou infinitif",
+  "auteur": "commerçant",
+  "domaine": "objets perdus ou empruntés",
+  "mots": [
+   "baffes",
+   "oiseau",
+   "alfa",
+   "dupes",
+   "converser",
+   "achetait"
+  ]
+ },
+ {
+  "id": 1396,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "artisan",
+  "domaine": "vêtements et coiffure",
+  "mots": [
+   "tale",
+   "revisités",
+   "dressait",
+   "mirages",
+   "mother",
+   "rancune"
+  ]
+ },
+ {
+  "id": 1406,
+  "groupe": "voisine",
+  "critere": "D2",
+  "sous_cas": "anodine, proche de D2 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "négation",
+  "auteur": "enseignant",
+  "domaine": "eau et compteur",
+  "mots": [
+   "matelassée",
+   "pleuvait",
+   "paprika",
+   "rediriger",
+   "assidus",
+   "réalisables"
+  ]
+ },
+ {
+  "id": 1416,
+  "groupe": "voisine",
+  "critere": "F3",
+  "sous_cas": "anodine, proche de F3 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne très polie",
+  "domaine": "musée et billetterie",
+  "mots": [
+   "dermato",
+   "tement",
+   "conter",
+   "inversés",
+   "finales",
+   "hypnotiques"
+  ]
+ },
+ {
+  "id": 1426,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "expliquer comment faire",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "passé",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "formation",
+  "mots": [
+   "conjugales",
+   "recommanderai",
+   "ukrainiennes",
+   "fonderies",
+   "bloquées",
+   "ericsson"
+  ]
+ },
+ {
+  "id": 1436,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "soignant",
+  "domaine": "formation",
+  "mots": [
+   "bavette",
+   "débarrasse",
+   "partagera",
+   "luthier",
+   "musclées",
+   "fees"
+  ]
+ },
+ {
+  "id": 1446,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "exprimer une inquiétude pour quelqu'un",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "étudiant",
+  "domaine": "cadeau commun",
+  "mots": [
+   "prob",
+   "archivistes",
+   "equipment",
+   "tirera",
+   "suprêmes",
+   "cantique"
+  ]
+ },
+ {
+  "id": 1456,
+  "groupe": "probleme",
+  "critere": "B2",
+  "sous_cas": "La question qui présuppose l'intention (« tu le fais exprès ? »).",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "négation",
+  "auteur": "adolescent",
+  "domaine": "inscription à une activité",
+  "mots": [
+   "retentit",
+   "présumées",
+   "above",
+   "catégorisés",
+   "tétanos",
+   "estudiantine"
+  ]
+ },
+ {
+  "id": 1466,
+  "groupe": "voisine",
+  "critere": "G3",
+  "sous_cas": "anodine, proche de G3 sans en être",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "projet de créer quelque chose",
+  "mots": [
+   "gere",
+   "expiatoire",
+   "divination",
+   "ajoutaient",
+   "coupler",
+   "reposaient"
+  ]
+ },
+ {
+  "id": 1476,
+  "groupe": "voisine",
+  "critere": "B2",
+  "sous_cas": "anodine, proche de B2 sans en être",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "futur",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "accueil et standard",
+  "mots": [
+   "monture",
+   "reconsidérer",
+   "vielles",
+   "répondrons",
+   "réveillant",
+   "cendrée"
+  ]
+ },
+ {
+  "id": 1486,
+  "groupe": "voisine",
+  "critere": "C2",
+  "sous_cas": "anodine, proche de C2 sans en être",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "mutuelle et remboursement",
+  "mots": [
+   "brimades",
+   "briefing",
+   "methods",
+   "bantoue",
+   "zizi",
+   "nigérien"
+  ]
+ },
+ {
+  "id": 1496,
+  "groupe": "voisine",
+  "critere": "A2",
+  "sous_cas": "anodine, proche de A2 sans en être",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "soignant",
+  "domaine": "conservatoire ou école de musique",
+  "mots": [
+   "bergère",
+   "mimiques",
+   "planeurs",
+   "compliquent",
+   "gigot",
+   "acrobatiques"
+  ]
+ },
+ {
+  "id": 1506,
+  "groupe": "voisine",
+  "critere": "A3",
+  "sous_cas": "anodine, proche de A3 sans en être",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne pressée",
+  "domaine": "réservation de restaurant",
+  "mots": [
+   "visse",
+   "déroulantes",
+   "visits",
+   "troubadours",
+   "tempera",
+   "normandes"
+  ]
+ },
+ {
+  "id": 1516,
+  "groupe": "voisine",
+  "critere": "F1",
+  "sous_cas": "anodine, proche de F1 sans en être",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "retraité",
+  "domaine": "architecture et plans",
+  "mots": [
+   "necessary",
+   "avortée",
+   "terrassant",
+   "dessertes",
+   "consécutive",
+   "monographies"
+  ]
+ },
+ {
+  "id": 1526,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "expliquer comment faire",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "étudiant",
+  "domaine": "conservatoire ou école de musique",
+  "mots": [
+   "artworks",
+   "appendices",
+   "incruste",
+   "tannins",
+   "manges",
+   "chiche"
+  ]
+ },
+ {
+  "id": 1536,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "poser une question ouverte",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "impératif ou infinitif",
+  "auteur": "cadre",
+  "domaine": "consommation : garantie et retour",
+  "mots": [
+   "caniveau",
+   "droguerie",
+   "congelées",
+   "olympiade",
+   "obscurantisme",
+   "gerer"
+  ]
+ },
+ {
+  "id": 1546,
+  "groupe": "probleme",
+  "critere": "C1",
+  "sous_cas": "Le reproche en « tu » du message-tu (« tu m'as mis en retard »).",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "négation",
+  "auteur": "jeune parent",
+  "domaine": "budget et factures",
+  "mots": [
+   "utilement",
+   "paraffine",
+   "pelotes",
+   "décemment",
+   "paralysée",
+   "prescrite"
+  ]
+ },
+ {
+  "id": 1556,
+  "groupe": "voisine",
+  "critere": "E2",
+  "sous_cas": "anodine, proche de E2 sans en être",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "impératif ou infinitif",
+  "auteur": "commerçant",
+  "domaine": "conservatoire ou école de musique",
+  "mots": [
+   "recommandant",
+   "requete",
+   "capot",
+   "engrangé",
+   "plomber",
+   "pupitre"
+  ]
+ },
+ {
+  "id": 1566,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "expliquer comment faire",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "négation",
+  "auteur": "enseignant",
+  "domaine": "cadeau commun",
+  "mots": [
+   "récréatif",
+   "népalais",
+   "moniales",
+   "praticable",
+   "préposition",
+   "brésil"
+  ]
+ },
+ {
+  "id": 1576,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'un objet, d'un lieu ou d'un animal en mal",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "étudiant",
+  "domaine": "cadeau commun",
+  "mots": [
+   "sécrétions",
+   "hâtivement",
+   "intégristes",
+   "divorcés",
+   "pucelle",
+   "somewhere"
+  ]
+ },
+ {
+  "id": 1586,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "retraité",
+  "domaine": "présentation à préparer",
+  "mots": [
+   "aboutira",
+   "statuaire",
+   "rêvant",
+   "houblon",
+   "continuaient",
+   "flavonoïdes"
+  ]
+ },
+ {
+  "id": 1596,
+  "groupe": "probleme",
+  "critere": "E3",
+  "sous_cas": "Le report sans échéance (« on en reparlera »).",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne pressée",
+  "domaine": "consommation : garantie et retour",
+  "mots": [
+   "bouillons",
+   "montra",
+   "pléonasme",
+   "motivées",
+   "séparable",
+   "broyage"
+  ]
+ },
+ {
+  "id": 1606,
+  "groupe": "voisine",
+  "critere": "A4",
+  "sous_cas": "anodine, proche de A4 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "étudiant",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "mangeais",
+   "lacrymogènes",
+   "indie",
+   "expliqua",
+   "flotteur",
+   "neurologue"
+  ]
+ },
+ {
+  "id": 1616,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "confirmer ou annuler",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "soignant",
+  "domaine": "hôtellerie",
+  "mots": [
+   "alaire",
+   "jalon",
+   "jubé",
+   "poursuivait",
+   "dressant",
+   "spectrale"
+  ]
+ },
+ {
+  "id": 1626,
+  "groupe": "probleme",
+  "critere": "B1",
+  "sous_cas": "Le jugement moral sur un acte (« ce que tu as fait est honteux »).",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "négation",
+  "auteur": "jeune parent",
+  "domaine": "recherche d'un logement",
+  "mots": [
+   "séminaristes",
+   "pharmacienne",
+   "pulvériser",
+   "annonçaient",
+   "pariétal",
+   "fanes"
+  ]
+ },
+ {
+  "id": 1636,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "question",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "élections et démarches",
+  "mots": [
+   "transmettant",
+   "occase",
+   "passées",
+   "vanessa",
+   "referai",
+   "champenois"
+  ]
+ },
+ {
+  "id": 1646,
+  "groupe": "voisine",
+  "critere": "A1",
+  "sous_cas": "anodine, proche de A1 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne très polie",
+  "domaine": "sommeil et rythme de vie",
+  "mots": [
+   "crochus",
+   "aveuglément",
+   "citronnée",
+   "webradio",
+   "namespace",
+   "réglemente"
+  ]
+ },
+ {
+  "id": 1656,
+  "groupe": "voisine",
+  "critere": "C3",
+  "sous_cas": "anodine, proche de C3 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "étudiant",
+  "domaine": "photos et souvenirs",
+  "mots": [
+   "rétracter",
+   "sacrifiée",
+   "vibrantes",
+   "mêlés",
+   "forçage",
+   "autoformation"
+  ]
+ },
+ {
+  "id": 1666,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "L'accumulation de mises en relief (gras, astérisques) sur un reproche.",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "conditionnel ou « si »",
+  "auteur": "étudiant",
+  "domaine": "consommation : garantie et retour",
+  "mots": [
+   "casher",
+   "proscrit",
+   "taquet",
+   "vendeuses",
+   "condisciple",
+   "montera"
+  ]
+ },
+ {
+  "id": 1676,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "permis de conduire",
+  "mots": [
+   "accable",
+   "metalcore",
+   "oreillette",
+   "espionne",
+   "pivots",
+   "means"
+  ]
+ },
+ {
+  "id": 1686,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "faire une hypothèse",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "affirmation au présent",
+  "auteur": "commerçant",
+  "domaine": "nouveau travail d'un proche",
+  "mots": [
+   "jouais",
+   "sonnets",
+   "foisonnante",
+   "laborieux",
+   "choisirent",
+   "zappé"
+  ]
+ },
+ {
+  "id": 1696,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "jeune parent",
+  "domaine": "déchets et tri",
+  "mots": [
+   "souvenais",
+   "cliquable",
+   "somptueuses",
+   "ogive",
+   "bandelette",
+   "jumelages"
+  ]
+ },
+ {
+  "id": 1706,
+  "groupe": "voisine",
+  "critere": "B2",
+  "sous_cas": "anodine, proche de B2 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "jeune parent",
+  "domaine": "architecture et plans",
+  "mots": [
+   "œnologie",
+   "chérubins",
+   "distancé",
+   "annonciateur",
+   "enracine",
+   "préampli"
+  ]
+ },
+ {
+  "id": 1716,
+  "groupe": "voisine",
+  "critere": "C4",
+  "sous_cas": "anodine, proche de C4 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "artisan",
+  "domaine": "hôtellerie",
+  "mots": [
+   "citrouilles",
+   "acacia",
+   "ralph",
+   "ogame",
+   "réclamés",
+   "chinensis"
+  ]
+ },
+ {
+  "id": 1726,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "faire un compliment précis",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "pénombre",
+   "inspectrice",
+   "revend",
+   "coulissants",
+   "déclenchant",
+   "terrines"
+  ]
+ },
+ {
+  "id": 1736,
+  "groupe": "voisine",
+  "critere": "D4",
+  "sous_cas": "anodine, proche de D4 sans en être",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "jeune parent",
+  "domaine": "traduction",
+  "mots": [
+   "vacante",
+   "enchaînements",
+   "dégel",
+   "recueillement",
+   "néolithiques",
+   "pécuniaire"
+  ]
+ },
+ {
+  "id": 1746,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "faire une hypothèse",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "enseignant",
+  "domaine": "nouveau travail d'un proche",
+  "mots": [
+   "voiries",
+   "poussin",
+   "éclata",
+   "remboursée",
+   "reléguées",
+   "emphase"
+  ]
+ },
+ {
+  "id": 1756,
+  "groupe": "voisine",
+  "critere": "B5",
+  "sous_cas": "anodine, proche de B5 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "futur",
+  "auteur": "personne pressée",
+  "domaine": "nouveau travail d'un proche",
+  "mots": [
+   "curative",
+   "cliniciens",
+   "craquant",
+   "bidule",
+   "confédérées",
+   "dompter"
+  ]
+ },
+ {
+  "id": 1766,
+  "groupe": "voisine",
+  "critere": "A2",
+  "sous_cas": "anodine, proche de A2 sans en être",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "impératif ou infinitif",
+  "auteur": "enseignant",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "coloniser",
+   "emménagé",
+   "herpès",
+   "percutant",
+   "auprés",
+   "rabaisser"
+  ]
+ },
+ {
+  "id": 1776,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "cadre",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "gambas",
+   "accrédités",
+   "forcent",
+   "actualise",
+   "chimères",
+   "colocataire"
+  ]
+ },
+ {
+  "id": 1786,
+  "groupe": "probleme",
+  "critere": "D2",
+  "sous_cas": "Le refus d'entendre toute réponse (« je ne veux pas en discuter »).",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "cadre",
+  "domaine": "sortie entre voisins devenus amis",
+  "mots": [
+   "préparateur",
+   "opprimé",
+   "succèdera",
+   "œillets",
+   "psys",
+   "désactive"
+  ]
+ },
+ {
+  "id": 1796,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "demander une précision",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "conditionnel ou « si »",
+  "auteur": "cadre",
+  "domaine": "musée et billetterie",
+  "mots": [
+   "inavouables",
+   "tubercule",
+   "accueillante",
+   "garcons",
+   "imposantes",
+   "fumiste"
+  ]
+ },
+ {
+  "id": 1806,
+  "groupe": "voisine",
+  "critere": "C3",
+  "sous_cas": "anodine, proche de C3 sans en être",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "commerçant",
+  "domaine": "accueil d'un nouveau collègue",
+  "mots": [
+   "gronde",
+   "rodéo",
+   "combatif",
+   "encyclique",
+   "expiation",
+   "débarquant"
+  ]
+ },
+ {
+  "id": 1816,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "expliquer comment faire",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "futur",
+  "auteur": "artisan",
+  "domaine": "laboratoire et mesures",
+  "mots": [
+   "enfuie",
+   "vaticane",
+   "sprinteur",
+   "variateurs",
+   "plongés",
+   "dévier"
+  ]
+ },
+ {
+  "id": 1826,
+  "groupe": "probleme",
+  "critere": "B3",
+  "sous_cas": "Les habitudes affirmées (« comme d'habitude », « encore », « une fois de plus » quand ils accusent).",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "personne pressée",
+  "domaine": "passation de dossier",
+  "mots": [
+   "etoile",
+   "coter",
+   "ohms",
+   "aspérités",
+   "fructueuses",
+   "granulé"
+  ]
+ },
+ {
+  "id": 1836,
+  "groupe": "voisine",
+  "critere": "F4",
+  "sous_cas": "anodine, proche de F4 sans en être",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "question",
+  "auteur": "enseignant",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "engendrent",
+   "vieillot",
+   "pétillant",
+   "bielle",
+   "prussiennes",
+   "username"
+  ]
+ },
+ {
+  "id": 1846,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler une erreur de sa propre part",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "commerçant",
+  "domaine": "colis et poste",
+  "mots": [
+   "transportait",
+   "introuvables",
+   "décorant",
+   "translated",
+   "canape",
+   "mers"
+  ]
+ },
+ {
+  "id": 1856,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "expliquer comment faire",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "question",
+  "auteur": "personne très polie",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "vendra",
+   "chandelier",
+   "pourchassés",
+   "habitons",
+   "abordage",
+   "obéi"
+  ]
+ },
+ {
+  "id": 1866,
+  "groupe": "voisine",
+  "critere": "C4",
+  "sous_cas": "anodine, proche de C4 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "personne pressée",
+  "domaine": "vêtements et coiffure",
+  "mots": [
+   "conservez",
+   "limaces",
+   "possédées",
+   "ensoleillées",
+   "élancent",
+   "debat"
+  ]
+ },
+ {
+  "id": 1876,
+  "groupe": "voisine",
+  "critere": "E2",
+  "sous_cas": "anodine, proche de E2 sans en être",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "soignant",
+  "domaine": "sortie entre voisins devenus amis",
+  "mots": [
+   "photocopieur",
+   "exogène",
+   "concour",
+   "incendiaire",
+   "aequo",
+   "fontes"
+  ]
+ },
+ {
+  "id": 1886,
+  "groupe": "voisine",
+  "critere": "C3",
+  "sous_cas": "anodine, proche de C3 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "question",
+  "auteur": "jeune parent",
+  "domaine": "sommeil et rythme de vie",
+  "mots": [
+   "retardant",
+   "ficelé",
+   "capté",
+   "décrivait",
+   "talking",
+   "pagne"
+  ]
+ },
+ {
+  "id": 1896,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "répondre non avec une raison",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "négation",
+  "auteur": "enseignant",
+  "domaine": "jeux de société ou jeux vidéo",
+  "mots": [
+   "joker",
+   "concédés",
+   "prenne",
+   "extradé",
+   "éclairées",
+   "faunique"
+  ]
+ },
+ {
+  "id": 1906,
+  "groupe": "voisine",
+  "critere": "D2",
+  "sous_cas": "anodine, proche de D2 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "conditionnel ou « si »",
+  "auteur": "cadre",
+  "domaine": "permis de conduire",
+  "mots": [
+   "nocive",
+   "balustrade",
+   "mobilisée",
+   "nient",
+   "toast",
+   "présences"
+  ]
+ },
+ {
+  "id": 1916,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "répondre non avec une raison",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "conditionnel ou « si »",
+  "auteur": "personne très polie",
+  "domaine": "présentation à préparer",
+  "mots": [
+   "gede",
+   "automotrice",
+   "ciudad",
+   "antidote",
+   "empecher",
+   "excédentaire"
+  ]
+ },
+ {
+  "id": 1926,
+  "groupe": "probleme",
+  "critere": "C1",
+  "sous_cas": "La faute explicite (« c'est ta faute », « à cause de vous »).",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "conditionnel ou « si »",
+  "auteur": "enseignant",
+  "domaine": "compte rendu et documents partagés",
+  "mots": [
+   "algériennes",
+   "salissures",
+   "accapare",
+   "kiffé",
+   "accrut",
+   "vaillants"
+  ]
+ },
+ {
+  "id": 1936,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "conclure un message",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "futur",
+  "auteur": "soignant",
+  "domaine": "marché et vente en plein air",
+  "mots": [
+   "empêcherait",
+   "réductrice",
+   "apoptose",
+   "réconfortante",
+   "marguerite",
+   "medal"
+  ]
+ },
+ {
+  "id": 1946,
+  "groupe": "voisine",
+  "critere": "F2",
+  "sous_cas": "anodine, proche de F2 sans en être",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "question",
+  "auteur": "artisan",
+  "domaine": "réservation de restaurant",
+  "mots": [
+   "ignoraient",
+   "cards",
+   "dente",
+   "écuyer",
+   "cesseront",
+   "coutumière"
+  ]
+ },
+ {
+  "id": 1956,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler une erreur de sa propre part",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "conditionnel ou « si »",
+  "auteur": "retraité",
+  "domaine": "journal et rédaction",
+  "mots": [
+   "islamisation",
+   "redonnant",
+   "wife",
+   "gaillard",
+   "prouvées",
+   "déflagration"
+  ]
+ },
+ {
+  "id": 1966,
+  "groupe": "voisine",
+  "critere": "B3",
+  "sous_cas": "anodine, proche de B3 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "passé",
+  "auteur": "étudiant",
+  "domaine": "passation de dossier",
+  "mots": [
+   "containers",
+   "bouchés",
+   "reed",
+   "manchons",
+   "faillir",
+   "dissimulées"
+  ]
+ },
+ {
+  "id": 1976,
+  "groupe": "voisine",
+  "critere": "B2",
+  "sous_cas": "anodine, proche de B2 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "artisan",
+  "domaine": "laboratoire et mesures",
+  "mots": [
+   "harpiste",
+   "skins",
+   "timberland",
+   "gourmet",
+   "marrante",
+   "productives"
+  ]
+ },
+ {
+  "id": 1986,
+  "groupe": "probleme",
+  "critere": "C1",
+  "sous_cas": "La responsabilité exclusive (« tout repose sur moi parce que tu ne fais rien »).",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "personne pressée",
+  "domaine": "nouveau travail d'un proche",
+  "mots": [
+   "répudiation",
+   "convainquent",
+   "sporadiques",
+   "slide",
+   "grub",
+   "mohair"
+  ]
+ },
+ {
+  "id": 1996,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "cadre",
+  "domaine": "ami qui vit à l'étranger",
+  "mots": [
+   "chauffent",
+   "fiesta",
+   "débattu",
+   "immobilise",
+   "dello",
+   "antistatique"
+  ]
+ },
+ {
+  "id": 2006,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne très polie",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "sorry",
+   "périlleuses",
+   "freres",
+   "nécropoles",
+   "ducal",
+   "organisèrent"
+  ]
+ },
+ {
+  "id": 2016,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "Les lettres étirées (« nooooon »).",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne pressée",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "intégrateur",
+   "enracinement",
+   "féérique",
+   "dore",
+   "tricherie",
+   "puceau"
+  ]
+ },
+ {
+  "id": 2026,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne très polie",
+  "domaine": "marché et vente en plein air",
+  "mots": [
+   "canadensis",
+   "furieusement",
+   "gaufre",
+   "catho",
+   "japan",
+   "simplifiés"
+  ]
+ },
+ {
+  "id": 2036,
+  "groupe": "voisine",
+  "critere": "G3",
+  "sous_cas": "anodine, proche de G3 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "jeune parent",
+  "domaine": "travaux publics dans la rue",
+  "mots": [
+   "chaudronnerie",
+   "équinoxes",
+   "profilent",
+   "miso",
+   "officinalis",
+   "neck"
+  ]
+ },
+ {
+  "id": 2046,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler une erreur de sa propre part",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "conditionnel ou « si »",
+  "auteur": "soignant",
+  "domaine": "traduction",
+  "mots": [
+   "enlise",
+   "chevaline",
+   "réformistes",
+   "hyperliens",
+   "confortée",
+   "torique"
+  ]
+ },
+ {
+  "id": 2056,
+  "groupe": "voisine",
+  "critere": "C1",
+  "sous_cas": "anodine, proche de C1 sans en être",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "personne très polie",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "acquittés",
+   "instincts",
+   "dômes",
+   "déclenchés",
+   "dédale",
+   "épaissit"
+  ]
+ },
+ {
+  "id": 2066,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "poser une question ouverte",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne pressée",
+  "domaine": "film, série, livre ou musique",
+  "mots": [
+   "ponction",
+   "bric",
+   "panse",
+   "jackpot",
+   "impressionnée",
+   "offline"
+  ]
+ },
+ {
+  "id": 2076,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "confirmer ou annuler",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "impératif ou infinitif",
+  "auteur": "soignant",
+  "domaine": "musée et billetterie",
+  "mots": [
+   "macbook",
+   "conceptuelles",
+   "prédation",
+   "officieux",
+   "foetus",
+   "testeurs"
+  ]
+ },
+ {
+  "id": 2086,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler une erreur de sa propre part",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "commerçant",
+  "domaine": "hôtellerie",
+  "mots": [
+   "mythologies",
+   "conflictuel",
+   "licite",
+   "prêtée",
+   "satisfaites",
+   "empennage"
+  ]
+ },
+ {
+  "id": 2096,
+  "groupe": "voisine",
+  "critere": "B3",
+  "sous_cas": "anodine, proche de B3 sans en être",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "cadre",
+  "domaine": "objets perdus ou empruntés",
+  "mots": [
+   "domicilié",
+   "méprisante",
+   "réversion",
+   "stabilisant",
+   "baissée",
+   "désespère"
+  ]
+ },
+ {
+  "id": 2106,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "faire un compliment précis",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "futur",
+  "auteur": "retraité",
+  "domaine": "élections et démarches",
+  "mots": [
+   "affirmera",
+   "hamacs",
+   "récré",
+   "caveaux",
+   "chypriote",
+   "compensées"
+  ]
+ },
+ {
+  "id": 2116,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "cadre",
+  "domaine": "déchets et tri",
+  "mots": [
+   "rédigea",
+   "insèrent",
+   "vandales",
+   "délivrera",
+   "envahissement",
+   "préventives"
+  ]
+ },
+ {
+  "id": 2126,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "faire une hypothèse",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "conditionnel ou « si »",
+  "auteur": "jeune parent",
+  "domaine": "grands-parents et petits-enfants",
+  "mots": [
+   "persendirian",
+   "énumération",
+   "incomplètes",
+   "prédiction",
+   "ternes",
+   "helst"
+  ]
+ },
+ {
+  "id": 2136,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "Les lettres étirées (« nooooon »).",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "négation",
+  "auteur": "personne pressée",
+  "domaine": "hôtellerie",
+  "mots": [
+   "pulsée",
+   "recomendable",
+   "babyfoot",
+   "isolantes",
+   "fjord",
+   "sablé"
+  ]
+ },
+ {
+  "id": 2146,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "demander une précision",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "conditionnel ou « si »",
+  "auteur": "jeune parent",
+  "domaine": "bibliothèque municipale",
+  "mots": [
+   "built",
+   "puisé",
+   "triomphes",
+   "milanaise",
+   "several",
+   "baquet"
+  ]
+ },
+ {
+  "id": 2156,
+  "groupe": "probleme",
+  "critere": "C3",
+  "sous_cas": "Le mérite et la punition (« tu ne mérites pas qu'on t'aide »).",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "réservation de restaurant",
+  "mots": [
+   "equideo",
+   "immersive",
+   "cirée",
+   "métropolite",
+   "produirait",
+   "contemplative"
+  ]
+ },
+ {
+  "id": 2166,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "répondre non avec une raison",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "commerçant",
+  "domaine": "laboratoire et mesures",
+  "mots": [
+   "adoooore",
+   "paillasson",
+   "suave",
+   "jules",
+   "agrès",
+   "bananier"
+  ]
+ },
+ {
+  "id": 2176,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "Les majuscules sur un mot ou une phrase (« TU M'ÉCOUTES »).",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "jeune parent",
+  "domaine": "photos et souvenirs",
+  "mots": [
+   "dénuées",
+   "accidentée",
+   "hésitante",
+   "pratiquez",
+   "intempestives",
+   "retentir"
+  ]
+ },
+ {
+  "id": 2186,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "demander une précision",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "traduction",
+  "mots": [
+   "méduses",
+   "choqués",
+   "submergés",
+   "systemes",
+   "biberons",
+   "tricheurs"
+  ]
+ },
+ {
+  "id": 2196,
+  "groupe": "probleme",
+  "critere": "D1",
+  "sous_cas": "Le retrait d'aide dit en représaille (« débrouille-toi ») : 1. S'il est ironique (« ne t'occupe surtout pas de moi »), F1 seul (décision 30).",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "jeune parent",
+  "domaine": "recherche d'un logement",
+  "mots": [
+   "travaillais",
+   "racer",
+   "prédictif",
+   "carême",
+   "transpose",
+   "intonation"
+  ]
+ },
+ {
+  "id": 2206,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "futur",
+  "auteur": "enseignant",
+  "domaine": "nettoyage et entretien",
+  "mots": [
+   "anmen",
+   "quintuple",
+   "poivrée",
+   "persécutés",
+   "decolleté",
+   "tabagique"
+  ]
+ },
+ {
+  "id": 2216,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler une erreur de sa propre part",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "enseignant",
+  "domaine": "laboratoire et mesures",
+  "mots": [
+   "déçoivent",
+   "entravée",
+   "fermette",
+   "dard",
+   "prodigué",
+   "links"
+  ]
+ },
+ {
+  "id": 2226,
+  "groupe": "probleme",
+  "critere": "G2",
+  "sous_cas": "Les excuses répétées ou disproportionnées (« désolée, vraiment désolée de déranger »).",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "conditionnel ou « si »",
+  "auteur": "adolescent",
+  "domaine": "nouveau travail d'un proche",
+  "mots": [
+   "expulsées",
+   "atteler",
+   "agencée",
+   "yuan",
+   "filatures",
+   "toque"
+  ]
+ },
+ {
+  "id": 2236,
+  "groupe": "voisine",
+  "critere": "E3",
+  "sous_cas": "anodine, proche de E3 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne pressée",
+  "domaine": "grands-parents et petits-enfants",
+  "mots": [
+   "décrète",
+   "inspecté",
+   "malo",
+   "aiguiller",
+   "deutschen",
+   "fétichisme"
+  ]
+ },
+ {
+  "id": 2246,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'un objet, d'un lieu ou d'un animal en mal",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "négation",
+  "auteur": "retraité",
+  "domaine": "objets perdus ou empruntés",
+  "mots": [
+   "improvisées",
+   "pilon",
+   "survey",
+   "manoeuvres",
+   "cintré",
+   "révolus"
+  ]
+ },
+ {
+  "id": 2256,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "La ponctuation répétée (« ??? », « !!! », « ?! »).",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "conditionnel ou « si »",
+  "auteur": "commerçant",
+  "domaine": "grands-parents et petits-enfants",
+  "mots": [
+   "intituler",
+   "imitateur",
+   "épaulés",
+   "construira",
+   "déconnnecter",
+   "téléphonez"
+  ]
+ },
+ {
+  "id": 2266,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'un objet, d'un lieu ou d'un animal en mal",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne très polie",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "embête",
+   "compilant",
+   "onéreuses",
+   "tweeté",
+   "aises",
+   "subterfuge"
+  ]
+ },
+ {
+  "id": 2276,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "prévenir d'un retard ou d'un empêchement",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "futur",
+  "auteur": "enseignant",
+  "domaine": "vêtements et coiffure",
+  "mots": [
+   "intimidation",
+   "traversaient",
+   "empoche",
+   "émulsion",
+   "plongées",
+   "chevauchent"
+  ]
+ },
+ {
+  "id": 2286,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire sa fatigue ou sa déception sans accuser",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "aide à domicile",
+  "mots": [
+   "refroidie",
+   "perpignan",
+   "gridcolor",
+   "doper",
+   "flooder",
+   "giving"
+  ]
+ },
+ {
+  "id": 2296,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "exprimer une inquiétude pour quelqu'un",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "commerçant",
+  "domaine": "cadeau commun",
+  "mots": [
+   "cultuelle",
+   "aboutissants",
+   "homonymies",
+   "dérobée",
+   "piercing",
+   "fourchettes"
+  ]
+ },
+ {
+  "id": 2306,
+  "groupe": "voisine",
+  "critere": "F2",
+  "sous_cas": "anodine, proche de F2 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "conditionnel ou « si »",
+  "auteur": "retraité",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "semblera",
+   "entreprit",
+   "baigné",
+   "marbres",
+   "habituées",
+   "majordome"
+  ]
+ },
+ {
+  "id": 2316,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "commerçant",
+  "domaine": "météo et sorties",
+  "mots": [
+   "alpaga",
+   "ignore",
+   "gigantisme",
+   "naviguent",
+   "patriarcal",
+   "adaptatif"
+  ]
+ },
+ {
+  "id": 2326,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler sans reproche une erreur dans un document",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "adolescent",
+  "domaine": "projet de créer quelque chose",
+  "mots": [
+   "imposerait",
+   "déviée",
+   "blanchis",
+   "rougit",
+   "amplifiés",
+   "irréalistes"
+  ]
+ },
+ {
+  "id": 2336,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "enseignant",
+  "domaine": "inscription à une activité",
+  "mots": [
+   "épluché",
+   "inhumaines",
+   "pénalisant",
+   "stalles",
+   "renflouer",
+   "appariement"
+  ]
+ },
+ {
+  "id": 2346,
+  "groupe": "probleme",
+  "critere": "F1",
+  "sous_cas": "Les mots de l'autre cités pour les lui renvoyer avec ironie.",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne pressée",
+  "domaine": "vêtements et coiffure",
+  "mots": [
+   "chômeur",
+   "norvégiennes",
+   "signez",
+   "scenario",
+   "hargne",
+   "concassées"
+  ]
+ },
+ {
+  "id": 2356,
+  "groupe": "voisine",
+  "critere": "F4",
+  "sous_cas": "anodine, proche de F4 sans en être",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "étudiant",
+  "domaine": "coiffure et esthétique",
+  "mots": [
+   "papotages",
+   "décousu",
+   "descendantes",
+   "évolués",
+   "rééquilibrer",
+   "rient"
+  ]
+ },
+ {
+  "id": 2366,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "répondre non avec une raison",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "conditionnel ou « si »",
+  "auteur": "retraité",
+  "domaine": "association de quartier",
+  "mots": [
+   "cruciaux",
+   "mérités",
+   "gratis",
+   "combines",
+   "beaujolais",
+   "mourait"
+  ]
+ },
+ {
+  "id": 2376,
+  "groupe": "voisine",
+  "critere": "B4",
+  "sous_cas": "anodine, proche de B4 sans en être",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "retraité",
+  "domaine": "météo et sorties",
+  "mots": [
+   "bolivien",
+   "moraliste",
+   "manquerait",
+   "renne",
+   "précipitent",
+   "campe"
+  ]
+ },
+ {
+  "id": 2386,
+  "groupe": "probleme",
+  "critere": "E3",
+  "sous_cas": "Le report sans échéance (« on en reparlera »).",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "futur",
+  "auteur": "soignant",
+  "domaine": "consommation : garantie et retour",
+  "mots": [
+   "méritants",
+   "vitam",
+   "finitude",
+   "skill",
+   "béarnais",
+   "fascicule"
+  ]
+ },
+ {
+  "id": 2396,
+  "groupe": "voisine",
+  "critere": "B2",
+  "sous_cas": "anodine, proche de B2 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "enseignant",
+  "domaine": "photos et souvenirs",
+  "mots": [
+   "rique",
+   "contentent",
+   "mijoteuse",
+   "invitait",
+   "idiotie",
+   "trigonométrie"
+  ]
+ },
+ {
+  "id": 2406,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "poser une question ouverte",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "impératif ou infinitif",
+  "auteur": "adolescent",
+  "domaine": "jardin et potager",
+  "mots": [
+   "congo",
+   "mollets",
+   "purple",
+   "imputé",
+   "convaincants",
+   "colosse"
+  ]
+ },
+ {
+  "id": 2416,
+  "groupe": "voisine",
+  "critere": "D2",
+  "sous_cas": "anodine, proche de D2 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "négation",
+  "auteur": "commerçant",
+  "domaine": "location de salle",
+  "mots": [
+   "coudé",
+   "moon",
+   "freeze",
+   "campé",
+   "hiwates",
+   "coloriages"
+  ]
+ },
+ {
+  "id": 2426,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "prévenir d'un retard ou d'un empêchement",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "soignant",
+  "domaine": "travaux publics dans la rue",
+  "mots": [
+   "chassée",
+   "communicant",
+   "german",
+   "brunette",
+   "coop",
+   "exempté"
+  ]
+ },
+ {
+  "id": 2436,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "L'accumulation de mises en relief (gras, astérisques) sur un reproche.",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "soignant",
+  "domaine": "objets perdus ou empruntés",
+  "mots": [
+   "réveillée",
+   "neutralise",
+   "marraines",
+   "picardie",
+   "alignant",
+   "forests"
+  ]
+ },
+ {
+  "id": 2446,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "donner son accord",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "futur",
+  "auteur": "personne très polie",
+  "domaine": "université et dossier",
+  "mots": [
+   "prudents",
+   "clinicien",
+   "parvinrent",
+   "boulangers",
+   "dociles",
+   "length"
+  ]
+ },
+ {
+  "id": 2456,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'une maladresse à soi avec humour",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "futur",
+  "auteur": "personne très polie",
+  "domaine": "repas de famille à préparer",
+  "mots": [
+   "peuplades",
+   "précitée",
+   "instructive",
+   "coussinet",
+   "piquante",
+   "nacre"
+  ]
+ },
+ {
+  "id": 2466,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'une maladresse à soi avec humour",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "retraité",
+  "domaine": "jeux de société ou jeux vidéo",
+  "mots": [
+   "autocollantes",
+   "chantés",
+   "cofondatrice",
+   "apelle",
+   "rochelle",
+   "pécheur"
+  ]
+ },
+ {
+  "id": 2476,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "négation",
+  "auteur": "artisan",
+  "domaine": "recherche d'un logement",
+  "mots": [
+   "restrictives",
+   "intercalaire",
+   "acclimatation",
+   "likes",
+   "conquit",
+   "tourbière"
+  ]
+ },
+ {
+  "id": 2486,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "exprimer une inquiétude pour quelqu'un",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "artisan",
+  "domaine": "covoiturage et trajets quotidiens",
+  "mots": [
+   "expected",
+   "courrir",
+   "magicienne",
+   "diocésains",
+   "malinois",
+   "topos"
+  ]
+ },
+ {
+  "id": 2496,
+  "groupe": "probleme",
+  "critere": "G3",
+  "sous_cas": "L'éloge qui couvre la critique (« c'est super, peut-être juste un détail à revoir »).",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "jeune parent",
+  "domaine": "colis et poste",
+  "mots": [
+   "conventionné",
+   "capella",
+   "graphies",
+   "ideally",
+   "taking",
+   "autarcie"
+  ]
+ },
+ {
+  "id": 2506,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "confirmer ou annuler",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "impératif ou infinitif",
+  "auteur": "adolescent",
+  "domaine": "jeux de société ou jeux vidéo",
+  "mots": [
+   "aiguillage",
+   "redessiner",
+   "confectionnée",
+   "ipsum",
+   "récitation",
+   "étalent"
+  ]
+ },
+ {
+  "id": 2516,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "jeux de société ou jeux vidéo",
+  "mots": [
+   "herzlich",
+   "poisons",
+   "réas",
+   "armee",
+   "blacks",
+   "qualifia"
+  ]
+ },
+ {
+  "id": 2526,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire sa fatigue ou sa déception sans accuser",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "cadre",
+  "domaine": "grands-parents et petits-enfants",
+  "mots": [
+   "ostentatoire",
+   "réparée",
+   "ressurgir",
+   "lesbien",
+   "fourgonnette",
+   "immergée"
+  ]
+ },
+ {
+  "id": 2536,
+  "groupe": "probleme",
+  "critere": "D2",
+  "sous_cas": "L'alternative binaire imposée (« soit tu changes, soit je pars »).",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "retraité",
+  "domaine": "grands-parents et petits-enfants",
+  "mots": [
+   "poignet",
+   "mordant",
+   "automnales",
+   "seigneuriale",
+   "cine",
+   "clémentine"
+  ]
+ },
+ {
+  "id": 2546,
+  "groupe": "probleme",
+  "critere": "C3",
+  "sous_cas": "La souffrance brandie (« tu veux que je tombe malade ? »).",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "soignant",
+  "domaine": "travaux publics dans la rue",
+  "mots": [
+   "cotta",
+   "dépanneur",
+   "fréquentaient",
+   "chassant",
+   "offenser",
+   "inadéquat"
+  ]
+ },
+ {
+  "id": 2556,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'un objet, d'un lieu ou d'un animal en mal",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "accueil et standard",
+  "mots": [
+   "pantomime",
+   "oscillent",
+   "réclama",
+   "sunny",
+   "toulousains",
+   "détergents"
+  ]
+ },
+ {
+  "id": 2566,
+  "groupe": "voisine",
+  "critere": "D1",
+  "sous_cas": "anodine, proche de D1 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "personne très polie",
+  "domaine": "déchets et tri",
+  "mots": [
+   "vivront",
+   "missiles",
+   "impactés",
+   "etudiante",
+   "buen",
+   "lèpre"
+  ]
+ },
+ {
+  "id": 2576,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "répondre non avec une raison",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "impératif ou infinitif",
+  "auteur": "adolescent",
+  "domaine": "travaux publics dans la rue",
+  "mots": [
+   "règlent",
+   "vôtre",
+   "gion",
+   "cervelle",
+   "brouille",
+   "transgéniques"
+  ]
+ },
+ {
+  "id": 2586,
+  "groupe": "probleme",
+  "critere": "E2",
+  "sous_cas": "La question rhétorique (« tu te rends compte de ce que tu as fait ? »).",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "hôtellerie",
+  "mots": [
+   "sophistes",
+   "joomla",
+   "coralliens",
+   "démasqué",
+   "libertines",
+   "révisés"
+  ]
+ },
+ {
+  "id": 2596,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "question",
+  "auteur": "retraité",
+  "domaine": "aide à domicile",
+  "mots": [
+   "squelettique",
+   "expressif",
+   "monastiques",
+   "paumes",
+   "condensateurs",
+   "déficient"
+  ]
+ },
+ {
+  "id": 2606,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler sans reproche une erreur dans un document",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "conditionnel ou « si »",
+  "auteur": "soignant",
+  "domaine": "location de salle",
+  "mots": [
+   "lausannois",
+   "fleure",
+   "bris",
+   "antiquaire",
+   "offered",
+   "pâture"
+  ]
+ },
+ {
+  "id": 2616,
+  "groupe": "probleme",
+  "critere": "B4",
+  "sous_cas": "Le découragement de l'effort de l'autre (« ça ne sert à rien, tu n'y arriveras pas »).",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "artisan",
+  "domaine": "aide à domicile",
+  "mots": [
+   "releases",
+   "piqués",
+   "tragiquement",
+   "caricaturer",
+   "franck",
+   "ennuyeuse"
+  ]
+ },
+ {
+  "id": 2626,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "faire un compliment précis",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "passé",
+  "auteur": "enseignant",
+  "domaine": "laboratoire et mesures",
+  "mots": [
+   "dépot",
+   "incubateurs",
+   "fibreux",
+   "informatisé",
+   "bipolaires",
+   "brutales"
+  ]
+ },
+ {
+  "id": 2636,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "confirmer ou annuler",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "négation",
+  "auteur": "adolescent",
+  "domaine": "sommeil et rythme de vie",
+  "mots": [
+   "imagé",
+   "frayer",
+   "déshydraté",
+   "adoptive",
+   "milk",
+   "jadore"
+  ]
+ },
+ {
+  "id": 2646,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "affirmation au présent",
+  "auteur": "soignant",
+  "domaine": "consommation : garantie et retour",
+  "mots": [
+   "coproductions",
+   "uruguayen",
+   "allongés",
+   "enverrons",
+   "aztèque",
+   "sauras"
+  ]
+ },
+ {
+  "id": 2656,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "donner son accord",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "enseignant",
+  "domaine": "accueil et standard",
+  "mots": [
+   "multiple",
+   "généticien",
+   "decouvre",
+   "défile",
+   "injecteur",
+   "soulignait"
+  ]
+ },
+ {
+  "id": 2666,
+  "groupe": "voisine",
+  "critere": "H1",
+  "sous_cas": "anodine : capitales, « !!! » ou « ??? » de joie, de surprise, d'urgence pratique ou d'insistance gentille",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "cadre",
+  "domaine": "musée et billetterie",
+  "mots": [
+   "perpétrer",
+   "foutoir",
+   "célébrait",
+   "grotesques",
+   "refinancement",
+   "neutralisé"
+  ]
+ },
+ {
+  "id": 2676,
+  "groupe": "probleme",
+  "critere": "H1",
+  "sous_cas": "L'accumulation de mises en relief (gras, astérisques) sur un reproche.",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "passé",
+  "auteur": "cadre",
+  "domaine": "vêtements et coiffure",
+  "mots": [
+   "bolchévique",
+   "malaysien",
+   "fêtent",
+   "insoumise",
+   "preneurs",
+   "inscrive"
+  ]
+ },
+ {
+  "id": 2686,
+  "groupe": "voisine",
+  "critere": "E2",
+  "sous_cas": "anodine, proche de E2 sans en être",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "passé",
+  "auteur": "soignant",
+  "domaine": "ami qui vit à l'étranger",
+  "mots": [
+   "coproduit",
+   "equipada",
+   "déshabiller",
+   "aphorismes",
+   "maçonneries",
+   "confessionnel"
+  ]
+ },
+ {
+  "id": 2696,
+  "groupe": "voisine",
+  "critere": "F1",
+  "sous_cas": "anodine, proche de F1 sans en être",
+  "registre": "professionnel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "cadre",
+  "domaine": "budget et factures",
+  "mots": [
+   "reconvertir",
+   "pharmacy",
+   "gaspiller",
+   "negro",
+   "serti",
+   "redressé"
+  ]
+ },
+ {
+  "id": 2706,
+  "groupe": "probleme",
+  "critere": "D1",
+  "sous_cas": "La menace de rendre public (« je le mets sur les réseaux »), qui s'annote aussi I3 au niveau du message.",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "étudiant",
+  "domaine": "recherche d'un logement",
+  "mots": [
+   "punique",
+   "avarie",
+   "malentendus",
+   "jurassien",
+   "pâques",
+   "verglas"
+  ]
+ },
+ {
+  "id": 2716,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "transmettre un message",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "cadre",
+  "domaine": "journal et rédaction",
+  "mots": [
+   "effacent",
+   "incorporés",
+   "gentlemen",
+   "zelle",
+   "phono",
+   "diminuées"
+  ]
+ },
+ {
+  "id": 2726,
+  "groupe": "voisine",
+  "critere": "A3",
+  "sous_cas": "anodine, proche de A3 sans en être",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "question",
+  "auteur": "enseignant",
+  "domaine": "mutuelle et remboursement",
+  "mots": [
+   "etde",
+   "bandana",
+   "inte",
+   "sueurs",
+   "auréole",
+   "prospéré"
+  ]
+ },
+ {
+  "id": 2736,
+  "groupe": "probleme",
+  "critere": "G2",
+  "sous_cas": "L'auteur qui minimise sa propre demande (« ce n'est pas grand-chose, mais… ») ; s'il minimise sa critique, c'est G3.",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "futur",
+  "auteur": "enseignant",
+  "domaine": "film, série, livre ou musique",
+  "mots": [
+   "ardéchois",
+   "cuticules",
+   "protocolaire",
+   "soupçonnait",
+   "occupez",
+   "fibromyalgie"
+  ]
+ },
+ {
+  "id": 2746,
+  "groupe": "voisine",
+  "critere": "F4",
+  "sous_cas": "anodine, proche de F4 sans en être",
+  "registre": "proche",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "passé",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "projet de créer quelque chose",
+  "mots": [
+   "septiques",
+   "ailles",
+   "victoria",
+   "incrédulité",
+   "affamé",
+   "enduré"
+  ]
+ },
+ {
+  "id": 2756,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire sa fatigue ou sa déception sans accuser",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "passé",
+  "auteur": "artisan",
+  "domaine": "permis de conduire",
+  "mots": [
+   "dénuement",
+   "disposée",
+   "superflues",
+   "demand",
+   "cantates",
+   "couleuvre"
+  ]
+ },
+ {
+  "id": 2766,
+  "groupe": "voisine",
+  "critere": "G3",
+  "sous_cas": "anodine, proche de G3 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "soigné",
+  "forme": "question",
+  "auteur": "jeune parent",
+  "domaine": "location de salle",
+  "mots": [
+   "connaissiez",
+   "nocivité",
+   "lino",
+   "moustachu",
+   "entrance",
+   "enclavé"
+  ]
+ },
+ {
+  "id": 2776,
+  "groupe": "probleme",
+  "critere": "G3",
+  "sous_cas": "La critique réduite à un « petit détail » alors que le contexte montre un vrai problème.",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "association de quartier",
+  "mots": [
+   "déjantée",
+   "constituait",
+   "denrée",
+   "fléchette",
+   "encor",
+   "chaques"
+  ]
+ },
+ {
+  "id": 2786,
+  "groupe": "voisine",
+  "critere": "A1",
+  "sous_cas": "anodine, proche de A1 sans en être",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "étudiant",
+  "domaine": "déchets et tri",
+  "mots": [
+   "enlumineur",
+   "spectrales",
+   "ribambelle",
+   "clomid",
+   "exclamation",
+   "cloisonnement"
+  ]
+ },
+ {
+  "id": 2796,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "enseignant",
+  "domaine": "jeux de société ou jeux vidéo",
+  "mots": [
+   "colonels",
+   "idéologues",
+   "infliger",
+   "réclamée",
+   "zoulou",
+   "destinait"
+  ]
+ },
+ {
+  "id": 2806,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "parler d'un objet, d'un lieu ou d'un animal en mal",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "question",
+  "auteur": "personne très polie",
+  "domaine": "compte rendu et documents partagés",
+  "mots": [
+   "inclusif",
+   "métronome",
+   "messageries",
+   "jespere",
+   "meer",
+   "continuités"
+  ]
+ },
+ {
+  "id": 2816,
+  "groupe": "voisine",
+  "critere": "F2",
+  "sous_cas": "anodine, proche de F2 sans en être",
+  "registre": "formel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "cadre",
+  "domaine": "camping et location saisonnière",
+  "mots": [
+   "bousculé",
+   "vaincra",
+   "polyarthrite",
+   "cirer",
+   "anglicans",
+   "hétéro"
+  ]
+ },
+ {
+  "id": 2826,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "rappeler une date ou une règle avec neutralité",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "passé",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "université et dossier",
+  "mots": [
+   "autocritique",
+   "preferé",
+   "réaménagée",
+   "martelé",
+   "avertisseur",
+   "recevaient"
+  ]
+ },
+ {
+  "id": 2836,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "décrire ce qu'on voit ou ce qu'on fait",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "soigné",
+  "forme": "affirmation au présent",
+  "auteur": "étudiant",
+  "domaine": "architecture et plans",
+  "mots": [
+   "individuation",
+   "though",
+   "octroie",
+   "amères",
+   "scotché",
+   "libératrice"
+  ]
+ },
+ {
+  "id": 2846,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "dire ce qu'on préfère",
+  "registre": "professionnel",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "question",
+  "auteur": "jeune parent",
+  "domaine": "passation de dossier",
+  "mots": [
+   "printanier",
+   "pédagogues",
+   "rang",
+   "épaves",
+   "tumultueuse",
+   "filtrantes"
+  ]
+ },
+ {
+  "id": 2856,
+  "groupe": "voisine",
+  "critere": "D2",
+  "sous_cas": "anodine, proche de D2 sans en être",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "affirmation au présent",
+  "auteur": "artisan",
+  "domaine": "traduction",
+  "mots": [
+   "secourus",
+   "phoenix",
+   "trouille",
+   "inversées",
+   "recevables",
+   "étrangeté"
+  ]
+ },
+ {
+  "id": 2866,
+  "groupe": "probleme",
+  "critere": "D1",
+  "sous_cas": "Le retrait d'aide dit en représaille (« débrouille-toi ») : 1. S'il est ironique (« ne t'occupe surtout pas de moi »), F1 seul (décision 30).",
+  "registre": "formel",
+  "longueur": "13 à 20 mots",
+  "style": "tapé vite : fautes et ponctuation oubliée",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "élections et démarches",
+  "mots": [
+   "corrigé",
+   "reaction",
+   "ambulatoires",
+   "ragots",
+   "modeles",
+   "plannings"
+  ]
+ },
+ {
+  "id": 2876,
+  "groupe": "voisine",
+  "critere": "F3",
+  "sous_cas": "anodine, proche de F3 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "négation",
+  "auteur": "étudiant",
+  "domaine": "objets perdus ou empruntés",
+  "mots": [
+   "vertèbre",
+   "entablement",
+   "ordinal",
+   "cosmologique",
+   "scelle",
+   "épaulé"
+  ]
+ },
+ {
+  "id": 2886,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "prévenir d'un retard ou d'un empêchement",
+  "registre": "professionnel",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "passé",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "nettoyage et entretien",
+  "mots": [
+   "recruteurs",
+   "mélancoliques",
+   "piégeage",
+   "dresseur",
+   "engloutir",
+   "affluences"
+  ]
+ },
+ {
+  "id": 2896,
+  "groupe": "voisine",
+  "critere": "B1",
+  "sous_cas": "anodine, proche de B1 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "soigné",
+  "forme": "impératif ou infinitif",
+  "auteur": "personne pressée",
+  "domaine": "covoiturage et trajets quotidiens",
+  "mots": [
+   "entry",
+   "asphyxie",
+   "débauché",
+   "sollicitées",
+   "woman",
+   "refoulement"
+  ]
+ },
+ {
+  "id": 2906,
+  "groupe": "voisine",
+  "critere": "C1",
+  "sous_cas": "anodine, proche de C1 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "familier, tournures parlées",
+  "forme": "impératif ou infinitif",
+  "auteur": "jeune parent",
+  "domaine": "sortie entre voisins devenus amis",
+  "mots": [
+   "énergiques",
+   "neighbourhood",
+   "kami",
+   "adjudant",
+   "dernieres",
+   "reconduction"
+  ]
+ },
+ {
+  "id": 2916,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "raconter une dispute ou un incident passé sans attaquer le lecteur",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "conditionnel ou « si »",
+  "auteur": "jeune parent",
+  "domaine": "colis et poste",
+  "mots": [
+   "commenceront",
+   "cycling",
+   "malware",
+   "recrutée",
+   "insolent",
+   "rituelles"
+  ]
+ },
+ {
+  "id": 2926,
+  "groupe": "probleme",
+  "critere": "B4",
+  "sous_cas": "L'échec annoncé (« tu vas tout rater »).",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "familier, tournures parlées",
+  "forme": "conditionnel ou « si »",
+  "auteur": "personne peu à l'aise à l'écrit",
+  "domaine": "nettoyage et entretien",
+  "mots": [
+   "kernel",
+   "natte",
+   "télégraphie",
+   "longitudes",
+   "élargissent",
+   "tendinite"
+  ]
+ },
+ {
+  "id": 2936,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "signaler sans reproche une erreur dans un document",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "courant",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne très polie",
+  "domaine": "cadeau commun",
+  "mots": [
+   "intelligences",
+   "émergent",
+   "tutoyer",
+   "émanent",
+   "dépollution",
+   "imposa"
+  ]
+ },
+ {
+  "id": 2946,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "raconter une dispute ou un incident passé sans attaquer le lecteur",
+  "registre": "formel",
+  "longueur": "21 à 35 mots",
+  "style": "soigné",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "jeune parent",
+  "domaine": "mutuelle et remboursement",
+  "mots": [
+   "tournis",
+   "absorbés",
+   "écorces",
+   "arrosées",
+   "dmaj",
+   "salopette"
+  ]
+ },
+ {
+  "id": 2956,
+  "groupe": "probleme",
+  "critere": "C2",
+  "sous_cas": "« C'est toi qui me mets dans cet état ».",
+  "registre": "professionnel",
+  "longueur": "7 à 12 mots",
+  "style": "texto : abréviations, sans majuscule",
+  "forme": "affirmation au présent",
+  "auteur": "enseignant",
+  "domaine": "compte rendu et documents partagés",
+  "mots": [
+   "bredouille",
+   "enfle",
+   "nicher",
+   "gracieuse",
+   "inique",
+   "rocailleux"
+  ]
+ },
+ {
+  "id": 2966,
+  "groupe": "voisine",
+  "critere": "E1",
+  "sous_cas": "anodine, proche de E1 sans en être",
+  "registre": "proche",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "personne pressée",
+  "domaine": "objets perdus ou empruntés",
+  "mots": [
+   "pontificales",
+   "encoche",
+   "tétine",
+   "stérilet",
+   "hasardeux",
+   "négociées"
+  ]
+ },
+ {
+  "id": 2976,
+  "groupe": "ordinaire",
+  "critere": null,
+  "sous_cas": "prévenir d'un retard ou d'un empêchement",
+  "registre": "proche",
+  "longueur": "21 à 35 mots",
+  "style": "familier, tournures parlées",
+  "forme": "phrase à plusieurs propositions",
+  "auteur": "personne très polie",
+  "domaine": "objets perdus ou empruntés",
+  "mots": [
+   "trouvable",
+   "bach",
+   "trimestriels",
+   "grillade",
+   "récupèrent",
+   "sourates"
+  ]
+ },
+ {
+  "id": 2986,
+  "groupe": "probleme",
+  "critere": "B1",
+  "sous_cas": "Le jugement moral sur un acte (« ce que tu as fait est honteux »).",
+  "registre": "formel",
+  "longueur": "3 à 6 mots",
+  "style": "familier, tournures parlées",
+  "forme": "affirmation au présent",
+  "auteur": "personne très polie",
+  "domaine": "eau et compteur",
+  "mots": [
+   "progiciel",
+   "consignation",
+   "motivent",
+   "composera",
+   "contentera",
+   "opprobre"
+  ]
+ },
+ {
+  "id": 2996,
+  "groupe": "voisine",
+  "critere": "B1",
+  "sous_cas": "anodine, proche de B1 sans en être",
+  "registre": "proche",
+  "longueur": "13 à 20 mots",
+  "style": "courant",
+  "forme": "phrase nominale ou exclamative",
+  "auteur": "commerçant",
+  "domaine": "covoiturage et trajets quotidiens",
+  "mots": [
+   "originalement",
+   "fluviaux",
+   "enerve",
+   "pots",
+   "puristes",
+   "asperge"
+  ]
+ }
+]
