@@ -16,6 +16,7 @@ Les quatre jeux de mesure (615 phrases à problème, 245 anodines) ont été éc
 - **Étiquettes** : deux annotateurs à l'aveugle, de deux modèles différents, sur toutes les phrases. Le statut est celui qu'ils donnent tous les deux ; sinon la phrase est écartée. Un critère est retenu si deux des trois avis (intention, deux annotateurs) le donnent.
 - **Complément** : un seul, pour les classes tombées sous 25 phrases et les zones mal couvertes.
 - **Usage** : jamais apprise, jamais employée pour régler un seuil. Elle sert à décider ; chaque usage est noté ici.
+- **Lot 06 absent.** Son rédacteur a été arrêté par les protections du modèle (motif affiché : `[bio]`). Ses 256 cases ne sont pas réécrites. Il en reste 2 304 : 34 à 40 par critère, et les 136 sous-cas gardent chacun au moins 4 cases.
 
 ## Vérifier la couverture
 

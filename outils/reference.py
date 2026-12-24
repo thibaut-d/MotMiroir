@@ -15,8 +15,9 @@ from outils.cible import _mots, _proche
 from outils.complement import PRIVE, PUBLIC, _ecrire, _lire
 
 DOSSIER, GRAINE = Path("donnees/v1/reference"), 2050
-REDACTEURS, ANNOTATEURS = 10, 8  # lots de rédaction ; lots par annotateur (A et B)
+REDACTEURS, ANNOTATEURS = 10, 5  # lots de rédaction ; lots par annotateur (A et B)
 PAR_CRITERE, VOISINES, ORDINAIRES, MOTS = 40, 20, 640, 8
+ARRETES = (6,)  # lots dont le rédacteur a été arrêté par les protections du modèle : jamais écrits
 VECTEURS = "archives-locales/vecteurs/cc.fr.300.200k.vec"
 
 DOMAINES = {
@@ -148,7 +149,8 @@ def main(action):
         print(len(cases), Counter(c["groupe"] for c in cases))
     elif action == "reunir":
         textes = [t for f in sorted(DOSSIER.glob("redaction-*.json")) for t in _lire(f)]
-        phrases = reunir(_jsonl(DOSSIER / "cases.jsonl"), textes, [_mots(p) for p in connues()])
+        absentes = {c["id"] for k in ARRETES for c in _lire(DOSSIER / f"cases-{k:02d}.json")}
+        phrases = reunir([c for c in _jsonl(DOSSIER / "cases.jsonl") if c["id"] not in absentes], textes, [_mots(p) for p in connues()])
         _ecrire(DOSSIER / "phrases.jsonl", phrases, lignes=True)
         s = [{c: p[c] for c in ("id", "registre", "texte")} for p in phrases if not p["rejets"]]
         for nom, graine in (("a", 1), ("b", 2)):
