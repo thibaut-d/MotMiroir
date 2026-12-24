@@ -1,0 +1,43 @@
+# Base de test de référence
+
+Demandée par le porteur le 24 décembre 2026. Écrit avant la rédaction des phrases.
+
+## Pourquoi
+
+Les quatre jeux de mesure (615 phrases à problème, 245 anodines) ont été écrits pour vérifier des corrections précises. Cinq classes y pèsent 39 %, d'autres sont absentes ou presque (D5, C5, B5 : 0 ; C4, D4 : 2). Trois viennent des campagnes qui ont nourri le modèle en ligne, le quatrième de celle des nouveaux modèles. L'ancienne règle refusait un modèle pour une phrase d'écart.
+
+## Construction
+
+- **2 560 cases**, tirées par programme avant la rédaction (`outils/reference.py`) : 40 phrases pour chacun des 32 critères, 640 anodines voisines d'un critère (20 par critère) et 640 anodines ordinaires (actes de parole variés).
+- **Sous-cas** : ceux de la rubrique « Inclut » de la taxonomie, à parts égales dans chaque critère.
+- **Croisements** tirés indépendamment de la classe, à parts égales : registre, domaine de vie, longueur, style d'écriture, forme de phrase, profil de l'auteur.
+- **Vocabulaire** : huit mots proposés par case, au moins un employé. Ils viennent de la liste de fréquence de fastText, pas de nos données ; chacun n'est proposé qu'une fois, au hasard de la classe.
+- **Indépendance** : les rédacteurs (trois LLM différents) ne lisent que la taxonomie, leurs cases et les consignes. Une phrase proche d'une phrase déjà connue (80 % de mots communs) est écartée.
+- **Étiquettes** : deux annotateurs à l'aveugle, de deux modèles différents, sur toutes les phrases. Le statut est celui qu'ils donnent tous les deux ; sinon la phrase est écartée. Un critère est retenu si deux des trois avis (intention, deux annotateurs) le donnent.
+- **Complément** : un seul, pour les classes tombées sous 25 phrases et les zones mal couvertes.
+- **Usage** : jamais apprise, jamais employée pour régler un seuil. Elle sert à décider ; chaque usage est noté ici.
+
+## Vérifier la couverture
+
+Avant de lire le moindre résultat de modèle, face aux phrases existantes (base, corpus de 2021, ajouts) :
+- vecteurs de phrase (moyenne pondérée des vecteurs fastText) puis t-SNE, pour voir ;
+- mesure dans l'espace d'origine, car t-SNE déforme les distances : part des groupes de phrases existantes (k-means) que la base de test atteint, comparée à un tirage au hasard de même taille et aux quatre anciens jeux ;
+- vocabulaire : mots distincts à taille égale, part de mots inconnus des modèles.
+
+Limite : ces vecteurs voient surtout le sujet et les mots, peu l'intention. L'équilibre des intentions vient du plan.
+
+## Règle de décision
+
+Modèle en ligne (seuil 0,5), q (0,446) et r (0,452), seuils déjà fixés. Écarts appariés, intervalles à 95 % par rééchantillonnage des phrases, dans chaque classe.
+
+- **Note** : moyenne par critère des phrases à problème colorées, moins la part d'anodines colorées. La famille G n'est pas « à problème » au sens de la couleur : elle est comptée à part.
+
+Un nouveau modèle remplace le modèle en ligne si :
+1. sa note est meilleure, et la borne basse de l'écart ne descend pas sous −2 points ;
+2. ni les phrases repérées, ni les phrases bien nommées, ni les anodines colorées ne reculent nettement (intervalle entièrement du mauvais côté) ;
+3. aucun critère ne recule nettement (test apparié exact, 5 %, corrigé de Holm sur les critères) ;
+4. il pèse au plus 1,5 Mo compressé.
+
+S'il y en a deux, la meilleure note l'emporte. Les anciens jeux et les plis ne décident plus ; ils restent affichés. Le contrôle « vocabulaire » reste fermé.
+
+**Limites.** Phrases écrites et annotées par des LLM : la base mesure la largeur, pas la ressemblance avec de vrais messages. Avec 40 phrases, seule une forte chute d'un critère se voit. Les proportions sont égales entre classes, pas réalistes.
