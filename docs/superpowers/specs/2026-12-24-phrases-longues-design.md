@@ -31,3 +31,26 @@ Deux variantes, seuil calibré comme d'habitude (4,4 % hors pli) : **u**, chaque
 3. **Poids :** 1,5 Mo compressé au plus. Si une variante le dépasse, elle est élaguée à 0,015 au lieu de 0,01, puis recalibrée et mesurée de la même façon.
 
 Si les deux passent, la meilleure note sur les phrases longues l'emporte. Si un critère recule nettement, on l'enrichit et on remesure. Les plis et les anciens contrôles informent sans décider. Le contrôle « vocabulaire » reste fermé. Rien n'est mis en ligne sans l'accord du porteur.
+
+## Résultat : u et v passent, u est retenue
+
+2 512 phrases rédigées, une écartée car trop courte. 1 904 apprises, 96 écartées parce que l'annotation ne confirme pas l'intention. Pour la mesure, les deux annotateurs s'accordent sur le statut de 506 phrases sur 511 ; 228 phrases à problème et 254 anodines comptent.
+
+| | s, en ligne | u | v |
+|---|---|---|---|
+| **Phrases longues :** repérées, sur 228 | 137 | 161 | 161 |
+| nommées, sur 228 | 83 | 100 | 101 |
+| anodines colorées, sur 254 | 37 | 40 | 41 |
+| écart de note avec s, et intervalle | | +8,8 points [4,1 ; 13,9] | +8,4 [3,6 ; 13,6] |
+| **Base de référence :** repérées, sur 1 096 | 890 | 907 | 908 |
+| nommées, sur 1 096 | 579 | 633 | 631 |
+| anodines colorées, sur 1 244 | 213 | 217 | 214 |
+| écart de note avec s, et intervalle | | +1,3 point [−0,3 ; 2,9] | +1,6 [0,0 ; 3,3] |
+| Seuil calibré | 0,428 | 0,435 | 0,438 |
+| Poids compressé, en octets | 1 324 246 | 1 494 675 | 1 480 286 |
+
+Aucun critère ne recule nettement sur les deux bases. **u** l'emporte par la règle : meilleure note sur les phrases longues. L'écart avec v est infime.
+
+Dans les 25 plis, le rappel (+0,2 point) et les fausses alertes (+0,0) ne bougent pas. Les plus fortes baisses y sont D1 (−3,5 points) et F2 (−3,1) ; la base de référence ne les confirme pas (D1 : 38 sur 52 contre 37 ; F2 : 24 sur 35 contre 22).
+
+Réserves : les phrases longues à apprendre et à mesurer viennent de la même méthode et des mêmes consignes, le gain y est donc peut-être flatteur. Au-delà de 45 mots, les anodines colorées passent de 6 à 9 sur 61. Le poids touche la limite de 1,5 Mo : le prochain ajout demandera d'élaguer davantage.
