@@ -1,0 +1,44 @@
+import unittest
+
+from entrainement import indices
+from entrainement.pretraitement import traits
+
+
+class Radical(unittest.TestCase):
+    def test_formes_reunies(self):
+        for formes in (("arrives", "arriver", "arrivait", "arrivez"), ("reproche", "reproches", "reprocher"),
+                       ("suis", "es", "sont"), ("menteur", "menteurs"), ("egoiste", "egoistes")):
+            self.assertEqual(len({indices.radical(f) for f in formes}), 1, formes)
+
+    def test_pour_reste_a_part(self):
+        self.assertNotIn(indices.radical("pour"), {indices.radical(m) for m in ("pourri", "pourrir", "pourraient", "pourrions")})
+
+    def test_mots_laisses(self):
+        for mot in ("n'", "<prenom>", "tu", "pas"):
+            self.assertEqual(indices.radical(mot), mot)
+
+
+class Choix(unittest.TestCase):
+    def test_actuel_identique_a_la_production(self):
+        t = "Tu n'écoutes JAMAIS rien !! 😡"
+        self.assertEqual(sorted(indices.choisir("mbc")(t, "proche")), traits(t, "proche"))
+
+    def test_triples_et_gardes(self):
+        t = indices.choisir("mbw", {"b": {"b:tu_es"}})("tu es en retard", "proche")
+        self.assertEqual({x for x in t if x[0] in "bw"}, {"b:tu_es", "w:tu_es_en", "w:es_en_retard"})
+
+    def test_utilite_tient_compte_de_la_frequence(self):
+        donnees = [{"texte": "a b", "registre": "proche"}] * 5 + [{"texte": "a c", "registre": "proche"}, {"texte": "d", "registre": "proche"}] * 2
+        modele = {"traits": {"m:b": 0, "m:c": 1}, "tetes": {"rouge": {"poids": [[0, 1.0], [1, 1.0]]}}}
+        u = indices.utilites(modele, donnees, indices.choisir("m"))
+        self.assertGreater(u["m:b"], u["m:c"])
+        self.assertEqual(indices.meilleurs(u, "m", 1), {"m:b"})
+
+    def test_phrases_mises_de_cote_par_blocs(self):
+        self.assertTrue(all(indices.tenue(f"diverse-{i}", 0) for i in range(1, 11)))
+        self.assertTrue(indices.tenue("longue-11", 1))
+        self.assertFalse(indices.tenue("ajout-1", 0))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -55,8 +55,8 @@ def vocabulaire(chemin, nom="vocabulaire"):
     return sortie
 
 
-def apprendre(variante, numero=None, avec_donnees=False):
-    """(modèle, évaluation), et les données apprises si on les demande. « en ligne » refait le modèle livré, sans le vocabulaire, pour vérifier ce code."""
+def preparer(variante, numero=None):
+    """(originaux, données apprises, évaluation). « en ligne » refait le modèle livré, sans le vocabulaire, pour vérifier ce code."""
     V1, C = mv.V1, mv.C
     exs = [e for e in exemples(V1 + "base.jsonl") if e["split"] != "test"]
     messages = {e["message"] for e in exs}
@@ -79,7 +79,12 @@ def apprendre(variante, numero=None, avec_donnees=False):
     n = sum(str(e["message"]).startswith(AJOUTS) for e in donnees)
     gardees = n - len(voc) + avant if variante in ("t", "v") else n  # phrases qui fixent le poids total
     part = (VARIANTES.get(variante, None if variante in DIVERSES + LONGUES else 1.5) or 1.5 * gardees / (n - len(voc))) / 1.5
-    donnees = [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees]
+    return originaux, [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees], evaluation
+
+
+def apprendre(variante, numero=None, avec_donnees=False):
+    """(modèle, évaluation), et les données apprises si on les demande."""
+    originaux, donnees, evaluation = preparer(variante, numero)
     modele, _ = ajuster(originaux, donnees, evaluation or originaux[:1], graine=1, **REGLAGES)
     modele = elaguer(modele, ELAGAGE)
     return (modele, evaluation, donnees) if avec_donnees else (modele, evaluation)
