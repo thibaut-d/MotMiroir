@@ -1,0 +1,30 @@
+{
+ "phrases": {
+  "base": 2486,
+  "corpus de 2021": 9605,
+  "ajouts": 10169,
+  "anciens jeux": 860,
+  "référence": 2441
+ },
+ "groupes atteints": {
+  "référence": 0.9,
+  "tirage au hasard de même taille": 0.995,
+  "anciens jeux": 0.76,
+  "référence, 860 phrases": 0.774,
+  "au hasard, 860 phrases": 0.956
+ },
+ "mots distincts pour 13389 mots": {
+  "base": 2279,
+  "corpus de 2021": 2510,
+  "ajouts": 3155,
+  "anciens jeux": 3174,
+  "référence": 3264
+ },
+ "mots distincts": 6188,
+ "part absente de toutes les phrases existantes": 0.256,
+ "ressemblance à la phrase la plus proche (médiane)": {
+  "référence": 0.492,
+  "anciens jeux": 0.49
+ },
+ "groupes manqués": 20
+}
