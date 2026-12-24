@@ -1,0 +1,2502 @@
+[
+ {
+  "id": 223,
+  "registre": "professionnel",
+  "texte": "Écoute, j'ai bossé le diaporama des tarifs tout le week-end avec la boutique à tenir en plus, et si au moment de le présenter à la banque tu coupes encore ma partie, ben moi je vais me sentir franchement méprisé et pas du tout écouté par toi."
+ },
+ {
+  "id": 1686,
+  "registre": "formel",
+  "texte": "Laisser le chat repartir sans son ordonnance, ça arrive parfois, et tiens, la salle d'attente est toute pleine et le téléphone sonne dans le vide, comme c'est intéressant."
+ },
+ {
+  "id": 664,
+  "registre": "professionnel",
+  "texte": "bjr, pas de souci pr modifier le compte rendu comme vs le proposez, je n'ai rien contre, merci bcp de votre travail et bonne journée"
+ },
+ {
+  "id": 205,
+  "registre": "formel",
+  "texte": "Si l'opération de votre chienne peut attendre la fin du mois, je préférerais la programmer pendant les vacances scolaires, ce qui me permettrait de rester auprès d'elle les premiers jours, mais si vous estimez que la tumeur ne doit pas patienter, je m'arrangerai avec un collègue pour mes cours et je vous l'amènerai dès lundi."
+ },
+ {
+  "id": 152,
+  "registre": "formel",
+  "texte": "Écoutez, je ne suis pas tranquille pour la dame du dessus, on ne l'a pas vue descendre depuis des jours et son compteur n'a pas bougé, vous ne pourriez pas envoyer quelqu'un prendre des nouvelles ?"
+ },
+ {
+  "id": 905,
+  "registre": "formel",
+  "texte": "Je suis venu trois fois à ce guichet avec la même réservation, on ne me retrouve nulle part dans vos fichiers, et cette histoire ne pourra que mal finir, vous ne réglerez jamais ce problème, je n'ai aucune raison de croire que la prochaine visite sera différente, ni de garder confiance en votre billetterie."
+ },
+ {
+  "id": 1200,
+  "registre": "proche",
+  "texte": "Est-ce que ta sœur, qui travaille dans un salon, pourrait me dire si une coupe au carré m'irait, parce que j'hésite vraiment et que j'ai rendez-vous samedi après le lycée ?"
+ },
+ {
+  "id": 704,
+  "registre": "proche",
+  "texte": "Au repas de dimanche, je me souviens que ta tante craignait de rater son soufflé et qu'on a tous ri quand il est sorti bien gonflé, alors cette fois je me suis dit qu'elle pourrait le refaire pour Pâques, et moi je m'occuperai de l'entrée et du pain."
+ },
+ {
+  "id": 1836,
+  "registre": "formel",
+  "texte": "la tente est montée depuis ce midi pres de l accueil et l electricité marche, pourtant meme mes eleves de six ans savent lire un numero d emplacement, pas vous"
+ },
+ {
+  "id": 292,
+  "registre": "formel",
+  "texte": "Nous sommes au mobil-home numéro douze depuis samedi, pourquoi est-ce n'importe quoi à ce point, et à quelle heure ouvre l'accueil demain ?"
+ },
+ {
+  "id": 1994,
+  "registre": "proche",
+  "texte": "J'ai rangé les négatifs de grand-père dans la boîte bleue et j'ai numérisé ceux de 1968, les autres suivront après les fêtes."
+ },
+ {
+  "id": 176,
+  "registre": "formel",
+  "texte": "Si cela vous convient, je terminerai en vous remerciant pour ces renseignements sur le cours de poterie, et je viendrai déposer le formulaire rempli mardi à l'accueil, bien à vous et bonne semaine."
+ },
+ {
+  "id": 129,
+  "registre": "professionnel",
+  "texte": "Impossible pour moi d'assister à la calibration de jeudi matin, mais je confirme ma participation à la lecture des spectres l'après-midi ainsi qu'à la réunion de 17 h."
+ },
+ {
+  "id": 1770,
+  "registre": "professionnel",
+  "texte": "Je suis vraiment vidée après ces trois journées de formation d'affilée, les supports étaient denses, j'ai eu du mal à suivre le dernier module sur la facturation et j'ai vraiment besoin d'une soirée bien tranquille à la maison avant de reprendre les révisions demain matin."
+ },
+ {
+  "id": 484,
+  "registre": "proche",
+  "texte": "salut la voisine, c ok pr le prêt de la tondeuse samedi a 10h comme tu l as proposé, je la ramène dimanche soir avec le bidon rempli, et si jamais il pleut on decale a la semaine d apres, pas de stress de mon coté, biz a bientot"
+ },
+ {
+  "id": 707,
+  "registre": "professionnel",
+  "texte": "Franchement, si je devais retenir un truc de ta version, c'est la façon dont t'as rendu le jeu de mots sur la charnière dans la notice, un menuisier allemand comprendrait tout de suite."
+ },
+ {
+  "id": 959,
+  "registre": "proche",
+  "texte": "touche encore a mon sweat noir et tu vas voir, je cache tes baskets blanches, je file ton gel à la voisine et ce soir je coupe les manches de ta chemise prefere, profite bien de ta petite soirée parce que tu me le paieras, et cher, fais moi confiance"
+ },
+ {
+  "id": 696,
+  "registre": "formel",
+  "texte": "Est-il exact que la section BD reste fermée lundi pour inventaire, car je dois rendre deux albums de ma fille avant de prendre le train ?"
+ },
+ {
+  "id": 367,
+  "registre": "professionnel",
+  "texte": "Alors pour les mesures de pH de samedi matin, moi je peux pas trop venir, ma mère elle veut pas que je traîne au labo le week-end, du coup je ferai ma partie du tableau lundi."
+ },
+ {
+  "id": 526,
+  "registre": "proche",
+  "texte": "avouer a tout le monde que jsuis creve ce soir, pas passer a la soiree crepes chez les lopez, dormir direct et garder une part pour moi si c possible svp"
+ },
+ {
+  "id": 578,
+  "registre": "formel",
+  "texte": "si je me souviens bien le professeur et la mère de Jules se sont accrochés mercredi a propos de l'horaire du cours de violon, puis la directrice a proposé un autre creneau et tout le monde est reparti calmé"
+ },
+ {
+  "id": 1687,
+  "registre": "proche",
+  "texte": "Je ne prétends pas que tu as des goûts de beauf, et loin de moi l'idée de juger ta soirée devant la série, mais as-tu seulement remarqué que tes films préférés sont tous des navets avec des explosions et des répliques à deux balles ?"
+ },
+ {
+  "id": 1752,
+  "registre": "formel",
+  "texte": "Franchement, quand je suis venu déposer mon inscription lundi, j'ai demandé à deux personnes dans la file et au gardien, et tout le monde vous dira que votre accueil est un vrai foutoir."
+ },
+ {
+  "id": 236,
+  "registre": "professionnel",
+  "texte": "Je ne conteste pas la facture de mars, qui correspond bien à notre commande de farine et d'emballages, et je vous propose de la régler en deux fois, le cinq et le vingt."
+ },
+ {
+  "id": 1203,
+  "registre": "proche",
+  "texte": "pardon de tinsister mais sans toi le soir je narrive pas a eteindre lecran, tu le sais bien, je tourne jusqua 3h et je tiens plus debout, je vois pas comment men sortir seule"
+ },
+ {
+  "id": 753,
+  "registre": "formel",
+  "texte": "La benne restera devant le 8 jusqu'au vendredi 12, le stationnement y est interdit de 7 h à 17 h, et les riverains pourront récupérer leurs bacs à partir de 18 h."
+ },
+ {
+  "id": 1955,
+  "registre": "professionnel",
+  "texte": "Alors moi ça va pas être possible longtemps, ce téléphone qui sonne en continu sur le bureau d'à côté pendant que les visiteurs font la queue, je n'en peux plus de ce boucan et je sens que demain ce sera pareil, avec la porte qui claque toute la journée."
+ },
+ {
+  "id": 124,
+  "registre": "formel",
+  "texte": "Monsieur, je ne peux pas régler la somme réclamée avant d'avoir vu le relevé de mon compteur d'eau, mais je reste disponible mercredi après-midi pour une vérification, ou un autre jour si vous préférez."
+ },
+ {
+  "id": 32,
+  "registre": "professionnel",
+  "texte": "Je vois que tu as remis la traduction du contrat avec deux jours d'avance, du coup on peut prévoir la relecture mercredi et l'envoyer au client vendredi, si ça te va bien sûr."
+ },
+ {
+  "id": 1066,
+  "registre": "proche",
+  "texte": "Tu as prêté ma perceuse au voisin sans me demander et elle est revenue avec le mandrin cassé, alors maintenant pour la réparer et la retrouver, débrouille-toi tout seul."
+ },
+ {
+  "id": 1410,
+  "registre": "proche",
+  "texte": "sans vouloir te spoiler jai adoré ton idée de jouer en équipes de 2 samedi, jpense juste qu'il faut changer les paires à la mi temps pr mélanger, tu en dis quoi"
+ },
+ {
+  "id": 542,
+  "registre": "formel",
+  "texte": "Bonjour, la bouilloire que j'ai achetée le 3 ne chauffe plus, voulez-vous vraiment que j'aille raconter aux autres clients tout ce que votre vendeur m'a soufflé sur ces retours, ou procédez-vous à l'échange ?"
+ },
+ {
+  "id": 80,
+  "registre": "proche",
+  "texte": "alors lundi tu vas commencer ton nouveau poste, je passerai te deposer des croissants avant d'ouvrir la boutique, et le soir tu me raconteras comment est l'équipe et si le bureau te plait"
+ },
+ {
+  "id": 1652,
+  "registre": "proche",
+  "texte": "bonjour, moi je prefere qu on parte en balade mardi plutot que jeudi parce qu ils annoncent de la pluie et le vent me fait mal aux genoux"
+ },
+ {
+  "id": 1958,
+  "registre": "formel",
+  "texte": "Bonjour, une urgence à la clinique m'a retenue jusqu'à dix-huit heures, je n'ai donc pas pu amener mon chien à son contrôle, veuillez m'en excuser."
+ },
+ {
+  "id": 1844,
+  "registre": "proche",
+  "texte": "Ne t'inquiète pas pour mon chargeur, je n'en ai pas besoin ce soir, ramène-le-moi quand tu passeras la semaine prochaine."
+ },
+ {
+  "id": 1320,
+  "registre": "formel",
+  "texte": "jai envoyé le dossier de bourse de ma fille lundi avec l'avis d'impot, vs le faites expres de redemander la meme piece a chq fois pr nous decourager ?"
+ },
+ {
+  "id": 774,
+  "registre": "proche",
+  "texte": "Coucou, j'ai été retenue à l'hôpital jusqu'à vingt heures, je n'ai donc pas pu passer chercher ton écharpe chez la voisine, je m'en occupe demain en sortant de garde."
+ },
+ {
+  "id": 1965,
+  "registre": "formel",
+  "texte": "Est-ce vous qui avez installé le coin des tout-petits, avec les coussins bas et les albums rangés par couleur de dos, car ma fille y a trouvé seule son histoire de hérisson et nous avons rarement vu un espace aussi bien pensé pour elle ?"
+ },
+ {
+  "id": 459,
+  "registre": "professionnel",
+  "texte": "bonjour, pourriez vs me dire si je me suis trompé en transférant l'appel de la société durand au poste 14, ou bien si la compta a changé de numéro depuis la semaine dernière, merci bcp"
+ },
+ {
+  "id": 1121,
+  "registre": "professionnel",
+  "texte": "de toute façon je peux rien faire pour vos réservations de dvd, le systeme fait ce qu il veut, moi je suis la j attends et voila j y peux rien"
+ },
+ {
+  "id": 1494,
+  "registre": "proche",
+  "texte": "Papi, tu pourrais me redire à quelle heure tu viens chercher Lucie mercredi, et si elle doit prendre ses bottes de pluie ?"
+ },
+ {
+  "id": 1114,
+  "registre": "professionnel",
+  "texte": "si la rédac garde le papier sur la cantine pour le numéro de janvier, jpense qu'on aura assez de place pr ajouter l'interview du cuisinier, sinon on la mettra en ligne"
+ },
+ {
+  "id": 1831,
+  "registre": "proche",
+  "texte": "Je suis un peu triste de ne pas avoir de photos de la première dent, la pellicule s'est voilée chez le photographe et je ne l'ai appris que ce matin."
+ },
+ {
+  "id": 1395,
+  "registre": "formel",
+  "texte": "Répondez-moi aujourd'hui, ne me dites pas que la table est annulée, ne me renvoyez pas vers le site, et ne laissez pas mon message traîner comme ceux d'hier."
+ },
+ {
+  "id": 1091,
+  "registre": "proche",
+  "texte": "Désolé mais je serai pas à la BU à quatorze heures comme prévu, j'ai raté le bus en retournant chercher ta calculatrice que j'avais laissée chez moi, du coup j'arriverai plutôt vers quinze heures, garde-moi une place près de la fenêtre si tu peux."
+ },
+ {
+  "id": 235,
+  "registre": "formel",
+  "texte": "bjr madame, svp transmettre à la responsable que mme Petit ne pourra pas venir chercher les livres réservés avant lundi en raison d'une opération, et la prier de les garder de côté, avec tous mes remerciements"
+ },
+ {
+  "id": 160,
+  "registre": "proche",
+  "texte": "Pour la séance de samedi, il reste des places à dix-huit heures ou à vingt et une heures, je termine ma garde à dix-sept heures, donc les deux me conviennent, et je te laisse choisir celle qui t'arrange, ou même un autre jour si tu préfères."
+ },
+ {
+  "id": 514,
+  "registre": "proche",
+  "texte": "Rappel, le visio avec Manon aura lieu dimanche à dix heures heure de Paris, soit quatre heures du matin chez elle avant son changement de fuseau, à vérifier ensemble vendredi."
+ },
+ {
+  "id": 1567,
+  "registre": "professionnel",
+  "texte": "Alors je vous remercie pour le prêt des romans, mais si l'amende de douze euros reste sur ma carte, je raconte tout sur la page du quartier, désolé de le dire comme ça."
+ },
+ {
+  "id": 378,
+  "registre": "professionnel",
+  "texte": "Est-ce que je suis devenu le distributeur de billets de cette colocation, parce que je me sens comme la banque de service quand les factures d'électricité arrivent et que personne ne propose sa part ?"
+ },
+ {
+  "id": 1393,
+  "registre": "proche",
+  "texte": "bjr, je pense pas que les enfants aient dormi avant 23h chez mamie hier, vu que la petite baillait ce matin et que le grand n a pas voulu son petit dej, ils ont du regarder le film avec papi ou jouer aux cartes, enfin on verra bien ce qu elle nous dit a midi"
+ },
+ {
+  "id": 1155,
+  "registre": "professionnel",
+  "texte": "Je ne suis pas très à l'aise avec les chiffres, mais est-ce que vous pourriez regarder avec moi les mesures de pH de mardi, pour voir si j'ai bien noté les unités ?"
+ },
+ {
+  "id": 1268,
+  "registre": "formel",
+  "texte": "Je suis pressée, je ne vous fais pas un dessin, la procuration est signée et je la dépose au commissariat jeudi avant midi."
+ },
+ {
+  "id": 1387,
+  "registre": "formel",
+  "texte": "Bonjour et merci pour l'accueil à l'arrivée, on a bien trouvé les clés, mais franchement, nous facturer un ménage après nous avoir laissé le mobil-home crasseux, remboursez-nous ça, c'est carrément honteux."
+ },
+ {
+  "id": 972,
+  "registre": "professionnel",
+  "texte": "Je comprends que vous teniez à ce que je finisse le repassage avant le goûter, mais ne me dites pas que ce n'est pas seulement pour avoir la paix ce soir."
+ },
+ {
+  "id": 1615,
+  "registre": "proche",
+  "texte": "Si tu regardes le menu de Noël que j'ai tapé, il me semble que la bûche est notée pour douze personnes alors qu'on sera quinze, peux-tu vérifier avant les courses ?"
+ },
+ {
+  "id": 1264,
+  "registre": "professionnel",
+  "texte": "bonjour madame, je viendrai jeudi a la meme heure et je ferai les courses et le repassage comme convenu, mais je dois vous dire une chose, le menage fait par la remplaçante samedi dernier etait completement baclé, il faudra qu'on en parle avec l'agence parce que ça va pas du tout"
+ },
+ {
+  "id": 1001,
+  "registre": "proche",
+  "texte": "Alors si jamais vous voyez un gant en cuir marron près de l'arrêt du 12, c'est le mien, je l'ai perdu en descendant avec les courses et j'aimerais savoir si quelqu'un l'a déposé à la boulangerie ou à la mairie, vous en pensez quoi, où est-ce que je devrais chercher en premier ?"
+ },
+ {
+  "id": 73,
+  "registre": "formel",
+  "texte": "Depuis la mise en place des nouvelles visites guidées, je termine mes journées très fatigué, les groupes s'enchaînent sans pause au guichet, et je vous avoue que la fermeture tardive du samedi me pèse, même si j'apprécie toujours autant le travail avec l'équipe et les visiteurs qui reviennent d'une exposition à l'autre."
+ },
+ {
+  "id": 482,
+  "registre": "proche",
+  "texte": "Ce soir je te préviens, je vais pas me retaper la saison trois de ce feuilleton à la con, avec ses flashbacks qui foutent le bordel dans l'histoire et ses dialogues de merde, alors on mettra un vieux polar en noir et blanc et tu feras une soupe pendant que je cherche le DVD."
+ },
+ {
+  "id": 1776,
+  "registre": "proche",
+  "texte": "Dimanche j'irai arroser chez toi et je ne toucherai pas aux fraisiers, mais il faudra bien que tu admettes que **tu as laissé les semis sécher**, *encore une fois*, **pendant trois jours entiers**, et ensuite on regardera ensemble où mettre les nouveaux plants de courgettes."
+ },
+ {
+  "id": 108,
+  "registre": "professionnel",
+  "texte": "Si le camion de livraison reste bloqué sur la rocade, je n'arriverai qu'après dix heures pour ouvrir les locaux à l'équipe de nettoyage, sans doute vers dix heures trente."
+ },
+ {
+  "id": 557,
+  "registre": "professionnel",
+  "texte": "pour la coloration de madame roux vous appliquez dabord les racines vous laissez poser vingt minutes puis vous etirez sur les longueurs avant le rinçage"
+ },
+ {
+  "id": 1084,
+  "registre": "proche",
+  "texte": "Je n'ai pas fermé l'œil avant deux heures, et d'après mon médecin, ce n'est pas rare quand on change de rythme de travail."
+ },
+ {
+  "id": 716,
+  "registre": "proche",
+  "texte": "peut etre que le classeur rouge est reste dans la voiture de Marc, vu qu il a ramené les copies lundi, je lui envoie un message ce soir pour verifier"
+ },
+ {
+  "id": 1914,
+  "registre": "formel",
+  "texte": "Alors mardi à la fac, le secrétariat et moi on s'est un peu accrochés sur la date du dépôt, on a relu le règlement ensemble et on a fini par trouver le bon formulaire."
+ },
+ {
+  "id": 1540,
+  "registre": "proche",
+  "texte": "La balade au bord du canal était vraiment jolie, mais pourquoi tu m'as fait rater le bus en bavardant avec les Moreau jusqu'à minuit ?"
+ },
+ {
+  "id": 873,
+  "registre": "proche",
+  "texte": "J'ai bien noté ton avis sur la maquette, et toi, tu crois vraiment que ton budget prévisionnel était exempt d'erreurs, avant de me proposer de tout reprendre ce week-end."
+ },
+ {
+  "id": 146,
+  "registre": "formel",
+  "texte": "Si vous avez cinq minutes, vous pourriez m'aider à remplir le papier de la mutuelle, parce que moi les formulaires sur internet je m'en sors pas du tout ?"
+ },
+ {
+  "id": 1165,
+  "registre": "professionnel",
+  "texte": "Vous devrez comprendre qu'un résultat se vérifie, et tous ici devront apprendre qu'on doit noter ses mesures le jour même, par honnêteté."
+ },
+ {
+  "id": 1699,
+  "registre": "formel",
+  "texte": "Je prends note de votre remarque sur la douche froide du bungalow, au fait, avez-vous pensé à réserver les vélos pour samedi et à nous indiquer votre heure d'arrivée ?"
+ },
+ {
+  "id": 103,
+  "registre": "professionnel",
+  "texte": "Bon, demain au standard ça va pas être de la tarte avec les deux lignes en plus, du coup je viendrai moi aussi décrocher entre midi et deux, on sera pas trop de trois."
+ },
+ {
+  "id": 1263,
+  "registre": "professionnel",
+  "texte": "Est-ce que ça vous embêterait qu'on reporte le club lecture de jeudi à samedi, vu que la mairie vient de nous prévenir que la salle du fond est prise par les élections et qu'il n'y a plus d'autre pièce libre, et si ça vous va je préviens tout le monde ?"
+ },
+ {
+  "id": 434,
+  "registre": "formel",
+  "texte": "Si la piqûre de Caramel la fatigue ce soir, nous la garderons au chaud et vous rappellerons demain matin, comme vous nous l'avez gentiment conseillé."
+ },
+ {
+  "id": 1680,
+  "registre": "formel",
+  "texte": "Supposez qu'un colis soit resté au dépôt parce que l'étiquette mentionne encore l'ancien bâtiment, il faudrait alors vérifier l'adresse enregistrée dans le logiciel avant de lancer une réclamation auprès du transporteur."
+ },
+ {
+  "id": 577,
+  "registre": "proche",
+  "texte": "Je vous ai prévenu au sujet du dépôt de garantie, monsieur, et vous verrez bien que cela ne se passera pas comme ça, je garderai la copie du bail et de l'état des lieux sous la main."
+ },
+ {
+  "id": 904,
+  "registre": "formel",
+  "texte": "bonsoir, vous le faites expres de nous mettre toujours à la table près des toilettes quand on reserve pour samedi à huit ?"
+ },
+ {
+  "id": 161,
+  "registre": "proche",
+  "texte": "Je ne pourrai malheureusement pas vous rejoindre à l'heure prévue au départ de la randonnée, parce que l'averse annoncée par la météo a ralenti toute la route, mais je ne renonce pas à la sortie et je vous retrouverai au refuge vers onze heures avec les sandwichs et le thermos."
+ },
+ {
+  "id": 1327,
+  "registre": "professionnel",
+  "texte": "Pour la nouvelle imprimante, on a regardé les devis avec l'équipe, et si on tombe pas d'accord d'ici vendredi, moi c'est simple, c'est celle que j'ai choisie ou pas d'imprimante du tout."
+ },
+ {
+  "id": 440,
+  "registre": "proche",
+  "texte": "Si je suis honnête, la soirée chez les Martin m'a un peu vidée, entre la petite qui se réveille la nuit et le travail, je crois que je vais sauter celle de vendredi."
+ },
+ {
+  "id": 1375,
+  "registre": "proche",
+  "texte": "Si Madame veut bien se donner la peine de jeter un coup d'œil aux photos du salon que j'ai accroché hier, je lui en serai éternellement obligé, avec toute ma déférence."
+ },
+ {
+  "id": 126,
+  "registre": "formel",
+  "texte": "Bonjour, je vous confirme le rendez-vous de vendredi à onze heures pour le rappel de vaccin de notre chienne, mais j'annule la consultation du chat prévue le même jour, qui sera reportée après les congés, merci."
+ },
+ {
+  "id": 796,
+  "registre": "proche",
+  "texte": "T'inquiète, je sais que j'ai pas rendu ton stéthoscope de secours tout de suite, je l'ai trouvé dans ma blouse ce matin et je te le pose dans ton casier."
+ },
+ {
+  "id": 1432,
+  "registre": "proche",
+  "texte": "Laisse-moi faire, ton ourlet, je m'en occupe, sinon tu vas encore te piquer les doigts, toi et une aiguille ça fait deux, va plutôt te reposer pendant que je couds."
+ },
+ {
+  "id": 368,
+  "registre": "formel",
+  "texte": "jvs envoie ci joint l'attestation d'assurance pr la location du violoncelle, dites moi svp si elle vous convient ou s'il manque qqch avant la rentrée du conservatoire, merci d'avance, bonne journée"
+ },
+ {
+  "id": 1548,
+  "registre": "proche",
+  "texte": "Je serai en retard chez la couturière parce que ma réunion s'éternise, mais j'arriverai avant dix-huit heures pour essayer la veste."
+ },
+ {
+  "id": 1364,
+  "registre": "professionnel",
+  "texte": "La maquette de la page sport est prête à relire, et si Monsieur le rédacteur daignait bien jeter un œil avant midi, ce serait vraiment trop d'honneur pour nous autres."
+ },
+ {
+  "id": 1097,
+  "registre": "proche",
+  "texte": "je passerai samedi récupérer l album photo de Noël, tu veux que j apporte aussi les vieilles diapos de tes parents ?"
+ },
+ {
+  "id": 270,
+  "registre": "formel",
+  "texte": "Bonjour monsieur le maire, on habite au 14 de la rue des Lilas depuis cinq ans et on voulait pas vous embêter, mais là votre chantier de merde devant chez nous, ça fait pas sérieux du tout."
+ },
+ {
+  "id": 506,
+  "registre": "formel",
+  "texte": "Est-ce que tu crois sincèrement qu'au milieu de tout ce semestre, après deux absences et un rapport rendu à moitié, tu mérites encore qu'on passe nos soirées à t'aider sur ton dossier de soutenance, alors que tu n'as même pas ouvert le plan qu'on t'avait envoyé ?"
+ },
+ {
+  "id": 1398,
+  "registre": "formel",
+  "texte": "Bonjour, j'ai réservé une table pour douze au nom de notre service le 14, mais en relisant mon agenda ce matin, c'est le 21 que le séminaire a lieu, pourriez-vous déplacer la réservation, l'erreur vient entièrement de moi, et me confirmer le menu ?"
+ },
+ {
+  "id": 675,
+  "registre": "formel",
+  "texte": "Puis-je vous féliciter pour cette magnifique idée d'avoir laissé le colis de compresses sous la pluie, devant la porte du cabinet, plutôt que de sonner, alors que nous étions trois à l'intérieur, et comptez-vous renouveler cet exploit à la prochaine livraison de matériel médical ?"
+ },
+ {
+  "id": 592,
+  "registre": "professionnel",
+  "texte": "bonjour j'ai bien recu le programme de la formation soudure et les dates me vont mais sachez que j'ai fermé mon atelier et laissé mes clients de coté pour suivre ce stage pour votre centre alors ne le repoussez pas"
+ },
+ {
+  "id": 852,
+  "registre": "formel",
+  "texte": "La visite du technicien est prévue jeudi et j'ai noté l'index du compteur, mais si ça vous dit, ce serait peut-être bien de revoir un tout petit peu la facture, enfin éventuellement."
+ },
+ {
+  "id": 1182,
+  "registre": "professionnel",
+  "texte": "La version corrigée du compte rendu est déposée dans l'espace commun avec l'ordre du jour de jeudi, et je dois dire que votre manière de le rédiger m'inspire un profond dégoût, vous me faites sincèrement pitié quand vous prenez la parole pour le défendre devant les collègues."
+ },
+ {
+  "id": 1134,
+  "registre": "professionnel",
+  "texte": "envoyer moi votre partie de l'expose avant jeudi soir de mon coté je finis les diapos sur la révolution et j'avoue que j'ai pris du retard sur la frise"
+ },
+ {
+  "id": 1065,
+  "registre": "proche",
+  "texte": "si le proprio me demande encore trois justificatifs je vais me sentir un peu perdue avec tous ces papiers, tu pourrais m aider a les rassembler samedi avant la visite de l appart"
+ },
+ {
+  "id": 1427,
+  "registre": "professionnel",
+  "texte": "ok pr ta remarque sur mon support de formation, tu as raison les diapos sont trop chargées, je les allège ce soir après le coucher du petit et je te renvoie la version courte demain matin, pr l'exercice en groupe je garde les trois cas mais je retire le texte en double"
+ },
+ {
+  "id": 1429,
+  "registre": "proche",
+  "texte": "Je ne te demande aucun remboursement pour le livre que j'ai pris à Louis, c'est mon cadeau et cela me fait plaisir."
+ },
+ {
+  "id": 1336,
+  "registre": "formel",
+  "texte": "bonjour, vs avez repondu tres clairement a ma question sur le releve, le schema du compteur ds votre mail etait parfait, merci pr ce soin"
+ },
+ {
+  "id": 194,
+  "registre": "formel",
+  "texte": "La livraison à domicile coûte quatre euros de plus, mais le point relais ferme à dix-neuf heures, alors pour moi qui finis tard, la première solution me semble plus pratique même si elle prend un jour de plus."
+ },
+ {
+  "id": 1814,
+  "registre": "formel",
+  "texte": "Alors j'ai relevé le compteur hier, c'est un vrai menteur ce vieux machin, il affiche des chiffres qui bougent pas, du coup je vous envoie la photo qu'on regarde ensemble."
+ },
+ {
+  "id": 331,
+  "registre": "professionnel",
+  "texte": "Je rappelle que les plans modifiés doivent être déposés au cabinet avant le 12, faute de quoi le dossier de permis ne pourrait pas partir avec l'envoi de ce mois-ci."
+ },
+ {
+  "id": 1882,
+  "registre": "professionnel",
+  "texte": "Je prendrai du retard sur la remise du dossier du chantier des Lilas, car la livraison des menuiseries est reportée au mardi, et je vous transmettrai le descriptif mis à jour et les photos mercredi matin avec la liste complète des réserves restantes."
+ },
+ {
+  "id": 550,
+  "registre": "formel",
+  "texte": "bonjour, j'ai envoyé la facture de lunettes le 2, arrêtez de me renvoyer des courriers automatiques, pr le reste mon numéro d'adhérent figure en haut du message et mon rib est déjà ds mon espace, je passe vite ce midi et je consulterai mon compte ce soir aprè le boulot"
+ },
+ {
+  "id": 9,
+  "registre": "proche",
+  "texte": "Si ça vous dit, on pourrait retourner au lac dimanche avec les voisins du bout, moi je ramène la glacière et les chaises mais c'est vous qui voyez pour le reste, on fait simple."
+ },
+ {
+  "id": 1344,
+  "registre": "formel",
+  "texte": "Franchement les gars, à la réunion publique j'ai dit qu'il nous faut une réponse avant la clôture des listes, mais si vous avez besoin d'un jour de plus, dites-le moi, pas de stress."
+ },
+ {
+  "id": 1465,
+  "registre": "professionnel",
+  "texte": "non, je ne m inscrirai pas a la session de mars sur le tableur, je n ai pas le temps avant mon depart et je ne m en servirai plus ensuite"
+ },
+ {
+  "id": 1123,
+  "registre": "proche",
+  "texte": "Franchement j'ai fini la saison deux hier soir et j'ai adoré la scène du procès, et pour quelqu'un qui ne regardait que des dessins animés, tu commences à comprendre les vrais films."
+ },
+ {
+  "id": 67,
+  "registre": "professionnel",
+  "texte": "dsl pour le bécher, en voulant essuyer la paillasse j'ai réussi à renverser le seau, le balai et ma dignité d'un seul geste, j'ai tt épongé et le sol n'a jamais été aussi propre"
+ },
+ {
+  "id": 1601,
+  "registre": "proche",
+  "texte": "a mon avis ton frere doit enchainer les nuits en ce moment, lui laisser un plat au frigo et ne pas l appeler avant midi, au cas ou il dorme"
+ },
+ {
+  "id": 157,
+  "registre": "formel",
+  "texte": "Je vous appelle demain pour réserver la salle du fond, car je tiens à vous expliquer qu'au dernier repas de service, pris ailleurs, une collègue et moi nous sommes querellés sur le partage de l'addition, chacun est parti fâché, et je souhaiterais cette fois que le règlement soit prévu à l'avance, avec une note unique."
+ },
+ {
+  "id": 1153,
+  "registre": "professionnel",
+  "texte": "bonjour, j ai laissé hier ma perceuse sur le bureau près de la fenêtre et je ne la retrouve plus, est ce que quelqu un l a rangée dans le placard du fond ?"
+ },
+ {
+  "id": 394,
+  "registre": "proche",
+  "texte": "Je ne prendrai pas le café après le dîner ce soir ni les suivants, parce que je dors mal depuis quinze jours et que j'ouvre la boulangerie à quatre heures, donc ne m'en veux pas si je monte me coucher dès vingt et une heures au lieu de regarder la fin du film avec vous."
+ },
+ {
+  "id": 1069,
+  "registre": "professionnel",
+  "texte": "La fiche de passage indique une douche faite à huit heures alors que mon père m'attendait encore en pyjama à midi 👏👏, je répare des volets toute la journée et je ne peux pas revenir vérifier, merci de me dire qui sera là demain et à quelle heure."
+ },
+ {
+  "id": 695,
+  "registre": "professionnel",
+  "texte": "Hier, quand la nouvelle est arrivée, je lui ai montré où ranger son manteau et je lui ai dit de venir me voir à la pause si quelque chose n'était pas clair, puis nous avons visité la cantine ensemble avant que chacun retourne à son poste."
+ },
+ {
+  "id": 1639,
+  "registre": "professionnel",
+  "texte": "Le soin avec lequel tu as étiqueté les tubes de la série B va beaucoup nous servir, on retrouvera chaque dilution en quelques secondes au moment des mesures."
+ },
+ {
+  "id": 1102,
+  "registre": "proche",
+  "texte": "Bon, le film de samedi on l'a regardé jusqu'au bout, mais franchement, nous à la maison on trouve que tu parles beaucoup trop pendant les scènes et qu'on peut plus suivre, et demande pas pourquoi on t'a pas proposé de voir la suite."
+ },
+ {
+  "id": 1869,
+  "registre": "proche",
+  "texte": "Je file, choisis le sac ou le foulard pour maman, et avant de juger mon goût, regarde un peu le tien, toi."
+ },
+ {
+  "id": 182,
+  "registre": "formel",
+  "texte": "Bonjour, pouvez-vous me confirmer que le colis expédié lundi avec le numéro de suivi qui finit par 482 sera bien présenté demain matin, ou dois-je plutôt aller le retirer au bureau de poste de la place, sachant que je pars en déplacement à midi et que je ne pourrai pas repasser avant la semaine prochaine ?"
+ },
+ {
+  "id": 1259,
+  "registre": "professionnel",
+  "texte": "Franchement c'est abusé, le seau et la serpillière sont encore au milieu du couloir et si ça reste comme ça ce soir on fait comment pour passer avec les chariots du réfectoire ??!!"
+ },
+ {
+  "id": 1893,
+  "registre": "formel",
+  "texte": "La semaine dernière j'ai hésité entre renvoyer le radiateur au magasin ou passer par le fabricant, et franchement le magasin c'était plus simple, ils ont échangé direct au guichet."
+ },
+ {
+  "id": 508,
+  "registre": "proche",
+  "texte": "Alors écoute, c'est déjà pas mal ton premier mois à la boulangerie, on voit que tu progresses, petit à petit hein, continue comme ça à bien écouter les grands, et un jour peut-être tu sauras tenir la caisse toute seule, mon poussin, ça viendra."
+ },
+ {
+  "id": 1145,
+  "registre": "professionnel",
+  "texte": "tu te souviens qu on a eu un désaccord lundi avec la fille de M Perrin sur l heure du repas, on l a finalement réglé à midi ?"
+ },
+ {
+  "id": 721,
+  "registre": "professionnel",
+  "texte": "Lors de la relecture de mardi, Julien et moi n'étions pas d'accord sur le barème, et nous avons finalement retenu la version notée sur vingt."
+ },
+ {
+  "id": 1197,
+  "registre": "formel",
+  "texte": "Coupez l'arrivée au robinet sous le compteur avant de partir, relevez les chiffres noirs seulement et envoyez-les-moi en photo, je ferai le point avec la régie après ma garde."
+ },
+ {
+  "id": 737,
+  "registre": "proche",
+  "texte": "Je visiterai l'appartement de la rue Pasteur jeudi après mon service, je regarderai l'isolation des fenêtres, l'état du tableau électrique et la taille de la cave, puis je t'enverrai des photos et le montant des charges pour qu'on compare avec celui qu'on a vu près de la gare."
+ },
+ {
+  "id": 389,
+  "registre": "proche",
+  "texte": "oui pour le covoiturage de jeudi jai rien contre partir une demi heure plus tot comme tu la proposé, avant je prenais le bus de toute façon alors ca me derange pas du tout et je mettrai quelque sous pour lessence comme la derniere fois"
+ },
+ {
+  "id": 229,
+  "registre": "professionnel",
+  "texte": "Je vous transmets le classeur des interventions en cours, je ne suis pas habilité à valider le devis de la toiture, c'est Mme Lopez qui signe, et je l'ai prévenue qu'il attendait sur son bureau."
+ },
+ {
+  "id": 1916,
+  "registre": "formel",
+  "texte": "J'ai rendu les mangas à la borne hier, notre amitié finira mal comme toujours, et je te préviens quand la nouvelle série arrive."
+ },
+ {
+  "id": 1860,
+  "registre": "proche",
+  "texte": "Pour samedi, je vois deux options avec ces nuages, soit on fait le pique-nique à midi au parc, soit on se rabat sur ma terrasse couverte à seize heures."
+ },
+ {
+  "id": 1083,
+  "registre": "proche",
+  "texte": "cc ma grande, pas de souci si tu viens pas dimanche, je ferai quand même le gratin et je t'en garde une part au frigo, tu passes la prendre qd tu veux"
+ },
+ {
+  "id": 1800,
+  "registre": "proche",
+  "texte": "Hier j'ai salé le gratin deux fois parce que je corrigeais des copies en même temps, les enfants ont bu trois litres d'eau chacun."
+ },
+ {
+  "id": 954,
+  "registre": "formel",
+  "texte": "Si on prête encore le local de l'association sans prévoir une équipe de ménage le dimanche soir, vous croyez vraiment qu'on pourra continuer comme ça ???!!!"
+ },
+ {
+  "id": 377,
+  "registre": "proche",
+  "texte": "Tu veux que je fasse une crise au volant, c'est ça, parce qu'avec ta troisième leçon annulée je vais finir aux urgences, et on doit rappeler le moniteur avant vendredi."
+ },
+ {
+  "id": 556,
+  "registre": "formel",
+  "texte": "Je dépose ma procuration aujourd'hui à la mairie, alors vous me renvoyez la vôtre signée avant demain midi ou je retire mon soutien à la liste, et je file au travail."
+ },
+ {
+  "id": 952,
+  "registre": "professionnel",
+  "texte": "Bon, pour la chaudière, c'est confirmé, le gars passe mardi matin, je lui ai dit qu'on paierait par chèque et qu'il mette la facture au nom de l'association."
+ },
+ {
+  "id": 1625,
+  "registre": "proche",
+  "texte": "Samedi on a gardé la grille du barbecue chez nous, je pense que tu la cherchais, on te la rapporte avant midi avec le reste du charbon et les pinces."
+ },
+ {
+  "id": 230,
+  "registre": "professionnel",
+  "texte": "Ta collègue du matin, elle, pliait le linge et laissait un mot sur la table avant de partir, donc pour la suite je note que Madame Roux a eu son repas à midi, qu'elle a marché dix minutes dans le couloir et que la pharmacie livre demain."
+ },
+ {
+  "id": 1318,
+  "registre": "professionnel",
+  "texte": "Préparer le petit plateau de midi avant que Madame Roche se réveille de la sieste, mettre le pilulier à droite de l'assiette, noter dans le cahier ce qu'elle a mangé et m'envoyer un texto si elle refuse le repas, comme ça je peux rappeler sa fille depuis le bureau."
+ },
+ {
+  "id": 255,
+  "registre": "professionnel",
+  "texte": "Du coup je passe chez Monsieur Garcia à onze heures au lieu de dix, je fais sa prise de sang, puis je dépose les tubes au labo sur le chemin avant ma tournée de l'après-midi."
+ },
+ {
+  "id": 1881,
+  "registre": "proche",
+  "texte": "Voilà, je te laisse, je dois charger le camion avant la leçon de conduite, on se rappelle ce soir et bon courage pour ton code."
+ },
+ {
+  "id": 1011,
+  "registre": "professionnel",
+  "texte": "Accueillir la nouvelle recrue lundi à neuf heures, lui montrer le vestiaire et la machine à café, et ne pas me demander encore de tout préparer seul, parce que j'ai vraiment l'impression d'être la bonne à tout faire de ce service, donc répartir les tâches d'ici vendredi et me dire qui fait quoi."
+ },
+ {
+  "id": 1093,
+  "registre": "professionnel",
+  "texte": "la salle de reunion qu'ils ont dessinée sur les nouveaux plans sera un vrai aquarium, avec une baie plein sud sans store, un pilier au milieu et une porte qui ouvrira sur les toilettes, et moi qui ai connu trois demenagements je vous dis qu'en juillet on y cuira comme des brioches"
+ },
+ {
+  "id": 589,
+  "registre": "formel",
+  "texte": "J'ai déposé mon dossier de master lundi avec le relevé du second semestre, et le secrétariat m'a confirmé par courriel que la commission se réunira à la fin du mois."
+ },
+ {
+  "id": 699,
+  "registre": "proche",
+  "texte": "Franchement moi après mes nuits à la clinique je suis cuit, alors si l'agence rappelle pour le deux pièces vas-y sans moi, et tu me montres les photos au petit déj."
+ },
+ {
+  "id": 1317,
+  "registre": "proche",
+  "texte": "salut jai bien vu ta photo de toronto sous la neige, trop belle, et pour largent que tu me reclames depuis ton depart, reparle men quand tu seras redescendu dun cran"
+ },
+ {
+  "id": 1241,
+  "registre": "formel",
+  "texte": "alors mon petit, tu as bien payé la caution de la roulotte au gérant du camping, ou tu veux que mamie s en occupe encore ?"
+ },
+ {
+  "id": 1237,
+  "registre": "professionnel",
+  "texte": "Je pars sur le chantier dans dix minutes et je ne repasserai qu'à midi, donc je vous demande, pour les plans de la façade que j'attends depuis lundi et que le maçon réclame, vous n'auriez pas trouvé deux petites minutes pour les envoyer, par hasard ?"
+ },
+ {
+  "id": 1192,
+  "registre": "professionnel",
+  "texte": "jdis ça, l'imprimante de l'atelier n'a plus une feuille depuis ce matin, comme par hasard après ton passage, moi j'ai les devis clients à sortir"
+ },
+ {
+  "id": 1544,
+  "registre": "professionnel",
+  "texte": "Le compte rendu de la réunion du comité a été déposé hier soir dans l'espace partagé avec les trois annexes, et je ne veux pas discuter des passages que j'ai retirés, ni au téléphone ni par courriel, la version en ligne restera telle quelle et je demande à chacun de ne pas revenir sur ce point."
+ },
+ {
+  "id": 541,
+  "registre": "professionnel",
+  "texte": "Les inscriptions à la formation hygiène se font auprès de la chambre de commerce, qui propose deux sessions par trimestre, et le règlement précise que chaque personne manipulant des denrées doit pouvoir présenter son attestation en cas de contrôle, c'est pourquoi je réserve la session de mars pour notre nouvelle apprentie, un lundi, jour de fermeture de la boutique."
+ },
+ {
+  "id": 863,
+  "registre": "professionnel",
+  "texte": "Ben demain au marché de Noël, tu vas me faire le plaisir d'avoir l'air ravi devant les clients, avec un vrai sourire et pas la tronche de quelqu'un qui a été traîné là, et tu seras content d'être avec nous derrière le stand, je veux voir ça sur ta figure."
+ },
+ {
+  "id": 1198,
+  "registre": "professionnel",
+  "texte": "Laisser la cuisine propre après le déjeuner ne prend que dix minutes, mais j'ai l'impression d'être la femme de ménage de tout l'étage, merci de noter vos tours sur le tableau."
+ },
+ {
+  "id": 998,
+  "registre": "formel",
+  "texte": "Vous rendez-vous compte de ce que coûte votre relevé erroné à un étudiant, et trouvez-vous vraiment normal de prélever sans rien vérifier ?"
+ },
+ {
+  "id": 1103,
+  "registre": "professionnel",
+  "texte": "Si tu veux, samedi je repasserai chez Monsieur Lopez, comme la fois où tu m'avais dépannée, on sera quittes d'une bonne soupe partagée."
+ },
+ {
+  "id": 742,
+  "registre": "proche",
+  "texte": "ta façon d'étiqueter les clés par couleur est geniale, grace a toi on a retrouvé celle de la cave en deux minutes, merci beaucoup vraiment"
+ },
+ {
+  "id": 1361,
+  "registre": "formel",
+  "texte": "bonjour, la place 18 est réservée du 2 au 9 et l acompte est parti, mais vous êtes complètement parano avec vos cautions, c est maladif chez vous"
+ },
+ {
+  "id": 462,
+  "registre": "professionnel",
+  "texte": "La traduction du chapitre trois est sur le drive avec mes commentaires, à toi de voir pour le titre, et pour la suite essaie de retrouver la rigueur que tu avais l'an dernier."
+ },
+ {
+  "id": 1667,
+  "registre": "proche",
+  "texte": "La petite a fini par s'endormir vers vingt-deux heures après trois biberons, mais toi tu es vraiment un sacré c*** d'avoir lancé la machine à côté de sa chambre, et j'espère qu'on pourra se coucher tôt demain parce qu'on est à bout tous les deux."
+ },
+ {
+  "id": 386,
+  "registre": "proche",
+  "texte": "désolée de pas avoir pu dire oui quand tu m'as proposé de fêter ton nouveau poste vendredi, j'étais deja prise par le spectacle de ma niece, mais samedi soir m'irait très bien si tu es libre"
+ },
+ {
+  "id": 1600,
+  "registre": "formel",
+  "texte": "Pourquoi ferez-vous encore couler l'eau pendant tout le brossage des dents, pourquoi n'avez-vous pas réparé la chasse, et pourquoi la facture ne vous inquiétera-t-elle jamais ?"
+ },
+ {
+  "id": 364,
+  "registre": "formel",
+  "texte": "bonjour, pr le lave linge acheté chez vs, est ce que vs allez envoyer un technicien ou je dois le ramener au magasin, merci de me dire svp"
+ },
+ {
+  "id": 1566,
+  "registre": "professionnel",
+  "texte": "à mon avis le trou dans le budget vient pas d'une grosse dépense, ça doit être les gants qu'on a commandés deux fois, je regarde les bons demain"
+ },
+ {
+  "id": 1604,
+  "registre": "formel",
+  "texte": "Madame, je vous confirme que je résilierai ma complémentaire étudiante à la fin du mois d'août et que je vous adresserai la lettre recommandée avant le quinze, comme le prévoit mon contrat."
+ },
+ {
+  "id": 50,
+  "registre": "professionnel",
+  "texte": "Si le métro reste bloqué après ma garde, je risque d'arriver au salon vers dix-huit heures trente au lieu de dix-huit heures, pourriez-vous me dire s'il sera encore possible de faire la couleur ou s'il vaut mieux reporter ?"
+ },
+ {
+  "id": 1773,
+  "registre": "professionnel",
+  "texte": "J'ai regardé la proposition de répartition des frais du séminaire que tu as envoyée hier, les montants me semblent justes et je suis d'accord pour avancer ma part dès vendredi."
+ },
+ {
+  "id": 1369,
+  "registre": "professionnel",
+  "texte": "dispo demain pour le standard, je ferai les appels du matin comme Léa me l a montré hier, et l après midi je prendrai les colis et les badges des visiteurs"
+ },
+ {
+  "id": 1433,
+  "registre": "professionnel",
+  "texte": "Bravo le génie de la monnaie, tu as rendu cinquante euros sur un billet de vingt, et le client est parti ravi."
+ },
+ {
+  "id": 1706,
+  "registre": "formel",
+  "texte": "La vaccination de Filou est en retard de six mois, ce n'est pas sérieux de votre part, mais je vous le dis pour votre bien."
+ },
+ {
+  "id": 1499,
+  "registre": "formel",
+  "texte": "Bonjour docteur, je dépose Caramel demain à huit heures, sans vouloir vous vexer, votre secrétariat est une pagaille sans nom, et je reprendrai mon chien après ma réunion."
+ },
+ {
+  "id": 491,
+  "registre": "professionnel",
+  "texte": "La semaine dernière, le gamin du club de lecture est resté assis deux heures à dévorer des bandes dessinées, c'est un sacré lecteur, et il a même rangé tous les albums avant de partir."
+ },
+ {
+  "id": 1349,
+  "registre": "formel",
+  "texte": "Excusez-moi, c'est la dame du 12 qui m'a demandé de vous dire que l'eau sera coupée jeudi de neuf heures à midi pour les travaux."
+ },
+ {
+  "id": 1531,
+  "registre": "formel",
+  "texte": "Merci de nous prévenir si la rue Pasteur reste barrée après les vacances, car le bus du lycée risque de ne plus passer et nous devrons partir plus tôt, et de nous indiquer l'emplacement de l'arrêt provisoire pour que les élèves ne l'attendent pas au mauvais endroit."
+ },
+ {
+  "id": 319,
+  "registre": "professionnel",
+  "texte": "S'agissant du compte rendu du conseil de classe que vous souhaitiez voir modifié dans le dossier partagé, nous en reparlerons, si vous le voulez bien, à une autre occasion, rien ne presse de mon côté."
+ },
+ {
+  "id": 1854,
+  "registre": "proche",
+  "texte": "La météo annonce du soleil dimanche et on pourrait pique-niquer au lac, et il faudrait bien qu'un jour quelqu'un pense à la voiture de grand-père qui dort sans assurance, rien de pressé, on verra, moi je prends le melon et les chaises pliantes, dis-moi si ça vous va."
+ },
+ {
+  "id": 1383,
+  "registre": "formel",
+  "texte": "bonjour je me suis trompé de jour pour le cours de flute de mon eleve Claire, je lui ai donné rdv mardi alors que la salle est réservée mercredi, je corrige des ce soir"
+ },
+ {
+  "id": 736,
+  "registre": "proche",
+  "texte": "Je ne pense pas me tromper, mais sur la convocation à l'examen pratique, la date de naissance de Sami est notée en 2004 alors qu'il est né en 2005, tu pourrais le signaler à l'auto-école avant mercredi pour éviter qu'on le refuse à l'entrée le jour même ?"
+ },
+ {
+  "id": 540,
+  "registre": "formel",
+  "texte": "bonjour, est ce que c possible de savoir si je peux venir a l essai de judo mercredi parce que j hesite encore entre ça et l escalade"
+ },
+ {
+  "id": 1180,
+  "registre": "proche",
+  "texte": "Voilà, c'est tout pour le cadeau de tata, je mets dix euros comme dit, on se voit samedi et je te fais un gros bisou, ça te va ?"
+ },
+ {
+  "id": 817,
+  "registre": "formel",
+  "texte": "Madame la présidente, merci de me confirmer si je peux m'inscrire à la fête du quartier, car je me sens un peu perdu avec les horaires des ateliers et j'aimerais tenir la buvette avec Inès."
+ },
+ {
+  "id": 1587,
+  "registre": "professionnel",
+  "texte": "Comparer le stand d'angle et celui de l'allée centrale sur trois samedis, en notant les ventes, le passage et le temps d'installation."
+ },
+ {
+  "id": 892,
+  "registre": "professionnel",
+  "texte": "Coucou, je passe te voir avant ma garde de nuit, ma couleur est impec, juste un petit truc de rien, pas grave du tout, mais si jamais un jour tu avais un créneau pour la frange, hein."
+ },
+ {
+  "id": 486,
+  "registre": "proche",
+  "texte": "jai appelé l'agence pour la visite de jeudi, demande a ta soeur comment elle fait elle un dossier complet du premier coup, et envoie moi ta fiche de paie"
+ },
+ {
+  "id": 660,
+  "registre": "proche",
+  "texte": "Pour samedi, on fera comme la dernière fois avec les Durand, on regardera le ciel à huit heures et, selon les nuages, on partira à la plage ou on se rabattra sur le cinéma, avec les gamins qui choisiront le film s'il se met à pleuvoir."
+ },
+ {
+  "id": 1242,
+  "registre": "formel",
+  "texte": "Je vous le dis d'emblée, avec tout le respect que je vous dois, je ne veux rien entendre sur cette table près des toilettes, comment comptez-vous nous installer ailleurs ce soir ?"
+ },
+ {
+  "id": 83,
+  "registre": "professionnel",
+  "texte": "Du coup, pour le nouveau prof de techno qui arrive lundi, tu penses pas que c'est peut-être parce que personne lui a filé les codes de la photocopieuse ni montré la salle des profs qu'il avait l'air un peu perdu à la prérentrée, et qu'on pourrait lui prévoir un binôme la première semaine ?"
+ },
+ {
+  "id": 1023,
+  "registre": "professionnel",
+  "texte": "Laisse-moi te dire que t'es un sacré bras cassé avec tes factures, mais envoie-moi quand même le dernier devis du traiteur avant que je boucle le budget de la soirée de fin d'année."
+ },
+ {
+  "id": 1008,
+  "registre": "proche",
+  "texte": "non merci pr la veste en velours, je la prends pas, jai deja un manteau presque pareil et mon budget habits de la saison est parti dans les chaussures pr le mariage de ma cousine, et en plus le marron me va pas du tout au teint, désolée"
+ },
+ {
+  "id": 1101,
+  "registre": "professionnel",
+  "texte": "si je comprends bien le compte rendu est pas encore sur le drive 🙄 si on avait su on aurait attendu la saint glinglin 👏 bravo pr la réactivité, les clients adorent patienter 🙄"
+ },
+ {
+  "id": 1092,
+  "registre": "professionnel",
+  "texte": "La maquette de la mezzanine est arrivée lundi, et mon fils trouve, comme ma voisine, que votre proposition d'escalier manque de sérieux et que vous bâclez."
+ },
+ {
+  "id": 1026,
+  "registre": "professionnel",
+  "texte": "Tu vas passer la soirée à rattraper la coloration ratée de la cliente, et ce sera bien fait pour toi, puisque tu as refusé mes conseils comme d'habitude avec ton petit air supérieur."
+ },
+ {
+  "id": 139,
+  "registre": "formel",
+  "texte": "Bonjour, je vous écris pour l'inscription au stage de théâtre, franchement j'ai le moral dans les chaussettes parce que la liste est déjà complète alors que j'attendais ça depuis l'été, je comprends que les places soient limitées, mais si quelqu'un se désiste je serais trop content de prendre la sienne."
+ },
+ {
+  "id": 398,
+  "registre": "professionnel",
+  "texte": "Je valide ta proposition de mettre la grande imprimante au fond de l'open space et de garder le petit modèle près de l'accueil, c'est un bon compromis, tu peux lancer la commande avec la référence du devis et prévenir les services concernés dès lundi matin."
+ },
+ {
+  "id": 348,
+  "registre": "formel",
+  "texte": "Bravo à l'équipe du tri, vous avez ramassé mes cartons de parquet lundi matin alors que je les avais sortis très tard, ça m'a bien dépanné."
+ },
+ {
+  "id": 101,
+  "registre": "professionnel",
+  "texte": "L'équipe de nettoyage, qui intervient désormais à dix-neuf heures, a demandé que les bureaux soient dégagés avant son passage, et je propose que nous rangions chacun le nôtre le mardi, ce qui lui permettra de traiter les surfaces correctement."
+ },
+ {
+  "id": 1766,
+  "registre": "professionnel",
+  "texte": "Excusez-moi de vous solliciter, serait-il possible de savoir si ce fichu lecteur de codes-barres a enfin été réparé, car les retours s'accumulent depuis lundi sur le comptoir d'accueil ?"
+ },
+ {
+  "id": 1493,
+  "registre": "formel",
+  "texte": "Envoie-moi juste le code de la porte et le numéro du gars qui ferme la salle, comme ça je monte les tables avant ma garde et personne court partout."
+ },
+ {
+  "id": 1988,
+  "registre": "formel",
+  "texte": "Est-ce que vous vous rendez compte de ce que vous avez fait si jamais mon dossier de bourse a disparu, parce que moi je file à la BU dans dix minutes."
+ },
+ {
+  "id": 521,
+  "registre": "proche",
+  "texte": "Dis donc pour le parapluie que je t'ai prêté, t'es vraiment pas fiable pour les affaires des autres, sinon le marché ouvre samedi à 8 h."
+ },
+ {
+  "id": 1386,
+  "registre": "formel",
+  "texte": "Je me suis trompé en recopiant l'adresse de ma fille sur le colis posté mercredi, j'ai écrit 14 au lieu de 41 rue des Lilas, et je viens de remplir la demande de réexpédition au guichet pour que le paquet ne reparte pas chez un inconnu."
+ },
+ {
+  "id": 735,
+  "registre": "professionnel",
+  "texte": "je pense que le radiateur du bureau du fond reste froid parce que la vanne est fermée depuis lété, ou alors il faut purger, je regarderai demain matin avec une clé si le gestionnaire men laisse une, sinon on note ça sur le cahier des réparations"
+ },
+ {
+  "id": 88,
+  "registre": "formel",
+  "texte": "Allez demander autour de vous, tout l'immeuble le dit que votre service d'eau se moque du monde, donc merci de revoir cette facture du troisième trimestre."
+ },
+ {
+  "id": 1501,
+  "registre": "formel",
+  "texte": "Alors moi mercredi je vais passer à la maison des jeunes pour le stage graff, je remplirai le papier sur place, ma mère signera le soir, et après tu me diras si y reste une place pour Sofiane parce qu'il hésite encore un peu à venir."
+ },
+ {
+  "id": 1982,
+  "registre": "proche",
+  "texte": "L'an dernier pour les semis de radis, j'avais gratté la terre sur un doigt, semé en lignes, recouvert à peine et arrosé en pluie fine chaque soir, ça avait levé en cinq jours."
+ },
+ {
+  "id": 903,
+  "registre": "professionnel",
+  "texte": "Pourrais-je confirmer que je viendrai réparer le robinet de Madame Bonnet mercredi à quatorze heures, pendant la visite de son auxiliaire de vie, comme vous le suggériez ?"
+ },
+ {
+  "id": 887,
+  "registre": "professionnel",
+  "texte": "Je préparerai le planning des permanences vendredi, et je voulais demander à changer mon samedi, enfin laisse tomber, c'est rien du tout, le reste est prêt."
+ },
+ {
+  "id": 395,
+  "registre": "proche",
+  "texte": "Je lance enfin mon idée d'atelier de réparation de vélos dans le quartier, et j'ai besoin de ton aide pour bâtir le budget, parce que je ne sais pas du tout par où commencer."
+ },
+ {
+  "id": 950,
+  "registre": "proche",
+  "texte": "J'ai passé la pause à emballer le cadeau de Sophie, la boîte était tellement grande que j'ai fini le rouleau entier."
+ },
+ {
+  "id": 1579,
+  "registre": "professionnel",
+  "texte": "si vs me redemandez mon article la veille du bouclage comme a chaque fois, je vais encore le baclé, les consignes arrivent toujours trop tard, personne relit jamais rien et les maquettes changent sans arrêt, du coup le journal du lycée sort systématiquement avec des coquilles"
+ },
+ {
+  "id": 1929,
+  "registre": "professionnel",
+  "texte": "tu devrais avoir honte, arriver en formation sans ton cahier de notes alors qu on te l a demandé, on peut pas reprendre la procédure de soin depuis le début"
+ },
+ {
+  "id": 461,
+  "registre": "proche",
+  "texte": "Ouais carrément, moi je suis partant pour la soirée crêpes chez vous samedi, je finis le chantier de la véranda vers cinq heures, je me décrasse, j'apporte le cidre comme la dernière fois, et si les Martin viennent aussi c'est encore mieux, on tiendra bien à dix sur la terrasse."
+ },
+ {
+  "id": 64,
+  "registre": "proche",
+  "texte": "Sincèrement, raconte la soirée de samedi à n'importe quel voisin de la rue et tu verras ce qu'il en dit, parce que partir sans aider à ranger les chaises, qui d'autre aurait trouvé ça normal ?"
+ },
+ {
+  "id": 366,
+  "registre": "formel",
+  "texte": "Si on met le composteur au fond du jardin, les voisins ne sentiront rien, mais si on le place près de la cuisine, on y videra plus facilement les épluchures, à mon avis la deuxième solution nous ferait jeter moins."
+ },
+ {
+  "id": 1309,
+  "registre": "formel",
+  "texte": "bonjour à tous, pour la brocante de juin je voudrais savoir ce que vous en attendez, ce qui a marché pour vous l'an dernier et ce qui vous a gêné, je tiens la mercerie au coin de la place et toutes les idées m'intéressent, même les petites"
+ },
+ {
+  "id": 507,
+  "registre": "professionnel",
+  "texte": "Pouvez-vous me transmettre la facture corrigée avant midi, et surtout me confirmer dans l'heure que l'avoir sera bien passé aujourd'hui, car je dois boucler la trésorerie ce soir et je n'attendrai pas demain pour avoir votre réponse, est-ce bien clair de votre côté ?"
+ },
+ {
+  "id": 1771,
+  "registre": "formel",
+  "texte": "Est-ce que je vous ai raconté qu'au magasin, mardi, après vingt minutes d'attente, le ton est monté entre un autre client et le vendeur au sujet d'un grille-pain, au point qu'un responsable a dû venir s'en mêler, et que je suis reparti sans avoir déposé le mien ?"
+ },
+ {
+  "id": 98,
+  "registre": "proche",
+  "texte": "Avec ta mauvaise foi habituelle, tu as soutenu hier soir que c'est moi qui avais choisi ce film interminable, alors que j'avais proposé la comédie et que je sortais de douze heures de garde."
+ },
+ {
+  "id": 392,
+  "registre": "proche",
+  "texte": "Je n'en peux plus de cette idée d'atelier qui tourne en rond depuis des mois, je dors mal, je ressasse le local, les papiers, l'argent, et je ne sais plus quoi en penser, vraiment plus."
+ },
+ {
+  "id": 816,
+  "registre": "formel",
+  "texte": "Ça fait trois semaines que la tranchée bloque l'entrée de ma boutique, et votre chef de chantier est un abruti, je vous le dis tout net, alors bande de guignols, rebouchez-moi ce trou avant samedi."
+ },
+ {
+  "id": 1422,
+  "registre": "formel",
+  "texte": "Tu n'as qu'à appeler le service des eaux et refuser de payer, ce n'est pas compliqué, on passe au dîner."
+ },
+ {
+  "id": 1903,
+  "registre": "formel",
+  "texte": "bonjour madame, si vous avez besoin je peux apporter le justificatif de bourse au secretariat lundi, jai deja fait beaucoup de demarches cette semaine et il ne me reste que celle la, je vous remercie pour le temps que vous avez passé avec moi"
+ },
+ {
+  "id": 355,
+  "registre": "proche",
+  "texte": "Samedi, je suis passée en vitesse au potager et j'ai constaté que ton frère, ce boulet, avait laissé le robinet ouvert, heureusement les salades ont bu et les haricots tiennent encore."
+ },
+ {
+  "id": 1694,
+  "registre": "proche",
+  "texte": "La piscine est à l'eau aujourd'hui, tu as oublié de regarder la météo avant de réserver, et tu as laissé les serviettes sur le balcon sous la pluie."
+ },
+ {
+  "id": 149,
+  "registre": "formel",
+  "texte": "Si personne dans cette mairie prend jamais la peine de regarder la tranchée devant la fac, tout le monde va finir par s'y casser la cheville avant les vacances."
+ },
+ {
+  "id": 1657,
+  "registre": "proche",
+  "texte": "Envoie pas tes reproches sur les photos pas triées, et toi tu crois que t'as fini les albums de maman, peut-être ?"
+ },
+ {
+  "id": 1285,
+  "registre": "professionnel",
+  "texte": "Merci pour ces belles cagettes livrées ce matin, je me permets toutefois de signaler qu'à chaque marché, sans exception, il manquait des cerises."
+ },
+ {
+  "id": 1515,
+  "registre": "formel",
+  "texte": "Pour vos lunettes, je peux pas avancer le remboursement, c'est la règle et puis voilà, même si au guichet j'ai déjà fait des exceptions."
+ },
+ {
+  "id": 1823,
+  "registre": "formel",
+  "texte": "J'ai envoyé hier ma demande de remboursement des séances d'orthophonie, avec la prescription et les deux factures jointes, comme indiqué sur votre site."
+ },
+ {
+  "id": 1302,
+  "registre": "professionnel",
+  "texte": "Salut, est-ce que c'est toi qui as modifié le plan de l'étage sur le serveur ce matin, parce que la porte du couloir a changé de place et je veux être sûr ?"
+ },
+ {
+  "id": 1009,
+  "registre": "proche",
+  "texte": "Pour dimanche, on ne s'occupe pas du dessert, c'est Julie qui l'apporte, donc dis-moi juste si tu préfères gérer l'entrée ou le fromage."
+ },
+ {
+  "id": 958,
+  "registre": "formel",
+  "texte": "Alors moi le théâtre d'impro je vais pas m'y mettre cette année à cause des partiels, mais dès septembre prochain je compte bien revenir, peut-être avec deux potes de ma promo, et on voudrait essayer le créneau du jeudi soir si vous le gardez."
+ },
+ {
+  "id": 1014,
+  "registre": "formel",
+  "texte": "bonjour, merci pr la tournée de ramassage et le nouveau calendrier, j'ai dit au gardien hier que les bacs resteraient devant votre local jusqu'à la solution complète, c'était ça ou rien, point final"
+ },
+ {
+  "id": 264,
+  "registre": "professionnel",
+  "texte": "Les clients de la chambre douze sont partis ce matin, très contents de leur séjour, et j'ai noté leur réservation pour septembre dans le planning, bonne soirée à toute l'équipe."
+ },
+ {
+  "id": 1080,
+  "registre": "professionnel",
+  "texte": "jai passé le weekend sur le manuel et je vais encore passer ma soiree sur les notes de bas de page, je suis lessivée, on verra demain si jarrive au chapitre trois"
+ },
+ {
+  "id": 1586,
+  "registre": "formel",
+  "texte": "Je me sens complètement ignorée par vos guichets, vu que personne ne me répond sur mes billets et que j'ai l'impression d'être prise pour une imbécile par votre service."
+ },
+ {
+  "id": 1033,
+  "registre": "professionnel",
+  "texte": "Merci beaucoup pour votre traduction du contrat, que j'ai relue ce matin avec grand intérêt, les termes techniques sont rendus avec précision et je vous propose simplement d'en parler jeudi, à l'heure qui vous conviendra, pour harmoniser les deux formules de la page trois avant l'envoi au client."
+ },
+ {
+  "id": 1806,
+  "registre": "professionnel",
+  "texte": "Bonjour, je suis coincé à la caisse avec une livraison qui traîne, est-ce que ça vous gêne si je passe rendre les livres demain matin plutôt que ce soir ?"
+ },
+ {
+  "id": 1482,
+  "registre": "proche",
+  "texte": "Il y a juste eu un minuscule contretemps au repas de dimanche, trois fois rien, quand le four est tombé en panne, que la viande est restée crue, que ta tante est partie en pleurant et que les enfants n'ont mangé que du pain, mais dans l'ensemble c'était une réussite et je n'ai rien à redire."
+ },
+ {
+  "id": 1678,
+  "registre": "formel",
+  "texte": "réserver plutôt à 19h30 et prendre une table près de la baie vitrée, jsuis trop fan de la vue sur le port"
+ },
+ {
+  "id": 422,
+  "registre": "professionnel",
+  "texte": "La chambre 12 est prête et le petit déjeuner de groupe est noté, mais tu crois sincèrement qu'avec trois retards au service de ce mois tu mérites qu'on t'accorde ton samedi, toi ?"
+ },
+ {
+  "id": 554,
+  "registre": "formel",
+  "texte": "fais comme pr la salle de l'an dernier, rdv avec la mairie, chèque de caution et attestation d'assurance, tu m'envoies le tout d'ici jeudi et jme charge des clés le vendredi soir"
+ },
+ {
+  "id": 1555,
+  "registre": "professionnel",
+  "texte": "Pour saisir une dépense, tu ouvres l'onglet du mois en cours, tu choisis la catégorie dans la liste, tu inscris le montant avec la date du ticket, et tu glisses ensuite la photo du justificatif dans le dossier de l'association, sans quoi le trésorier ne pourra pas la rembourser."
+ },
+ {
+  "id": 601,
+  "registre": "professionnel",
+  "texte": "Excusez-moi de vous déranger, mais je m'inquiète un peu pour vous, vous avez l'air épuisé depuis le rendu du permis de construire et vous n'avez pas pris de pause ce midi."
+ },
+ {
+  "id": 917,
+  "registre": "professionnel",
+  "texte": "Votre établissement est vraiment charmant et l'accueil fut parfait, peut-être juste un détail, la chambre n'était pas faite quand mon bébé dormait."
+ },
+ {
+  "id": 1072,
+  "registre": "professionnel",
+  "texte": "Je ne vais pas vous cacher que j'ai étudié les plans avec attention, et la distribution des pièces me paraît réussie, en particulier la cuisine ouverte sur le jardin, il reste à vérifier la largeur du couloir pour le fauteuil roulant, pouvez-vous me confirmer la cote avant jeudi ?"
+ },
+ {
+  "id": 215,
+  "registre": "professionnel",
+  "texte": "Si je puis me permettre, il me semble qu'une date a été inversée sur le planning de Madame Morel, puisque la visite du kinésithérapeute y figure le mardi, alors qu'elle aurait lieu le jeudi."
+ },
+ {
+  "id": 1022,
+  "registre": "professionnel",
+  "texte": "Bonjour, la sortie au ski est bien prévue en mars et ma mère a signé, mais ces tarifs, ça ne ressemble à rien, ce n'est pas sérieux du tout."
+ },
+ {
+  "id": 1122,
+  "registre": "proche",
+  "texte": "ok pour le repas des voisins dimanche à midi, chacun ramènera un plat salé ou sucré, on ne sera pas tout le temps dehors vu la météo annoncée donc on ouvrira le garage de Julie, et si tu peux pas venir tu nous rejoindras au dessert comme à chaque fois que tu bosses"
+ },
+ {
+  "id": 1645,
+  "registre": "proche",
+  "texte": "Entre les deux appartements, je choisirai sans doute celui du rez-de-chaussée, même s'il est un peu plus sombre, parce que mes genoux me feront souffrir dans l'escalier de l'autre."
+ },
+ {
+  "id": 1561,
+  "registre": "formel",
+  "texte": "Bonjour, je vais venir avec ma mère vendredi soir, elle se fait du souci pour les noisettes à cause de son allergie, est-ce que vous pourrez nous dire quels plats en contiennent, comme ça on choisira tranquillement et elle sera rassurée, merci pour votre aide, on arrivera vers vingt heures."
+ },
+ {
+  "id": 277,
+  "registre": "proche",
+  "texte": "Pour les boutures c'est gentil mais je vais dire non, on part trois semaines en août et y a personne pour arroser, alors elles crèveraient sur le balcon avant qu'on rentre."
+ },
+ {
+  "id": 1508,
+  "registre": "proche",
+  "texte": "Je t'envoie les annonces de la rue des Lilas comme promis, mais sérieux, tu me prends pour ton agence immobilière, à me réclamer des visites tous les soirs ?"
+ },
+ {
+  "id": 755,
+  "registre": "proche",
+  "texte": "Ton frère est venu samedi avec ses enfants, qui sont restés très sages pendant que nous préparions la soirée au lac, et nous serions ravis qu'il se joigne encore à nous."
+ },
+ {
+  "id": 902,
+  "registre": "proche",
+  "texte": "La soirée chez les Morel était sympa et le dessert excellent, mais tu m'as fait beaucoup de peine, et j'ai rapporté ton plat ce matin."
+ },
+ {
+  "id": 1888,
+  "registre": "professionnel",
+  "texte": "Sans vouloir discuter vos prix, je n'ai pas de monnaie sur moi ce matin, est-ce que vous prenez la carte pour deux kilos de pêches et un melon ?"
+ },
+ {
+  "id": 849,
+  "registre": "proche",
+  "texte": "Ce n'est vraiment pas grave, hein, c'est trois fois rien, mais tu crois pas que tu as un tout petit peu calé à tous les ronds-points de la séance ?"
+ },
+ {
+  "id": 976,
+  "registre": "formel",
+  "texte": "Vous me reprochez d'avoir envoyé le certificat médical en retard, mais qui a perdu mon premier formulaire en septembre, qui m'a fait revenir deux fois pour la même signature, et n'est-ce pas vous qui devriez balayer devant votre porte avant de me faire la leçon ?"
+ },
+ {
+  "id": 1884,
+  "registre": "professionnel",
+  "texte": "Vous ne laissez pas traîner les retours, vous allez les ranger ce soir et vous ne partez pas avant que tout soit rentré."
+ },
+ {
+  "id": 5,
+  "registre": "proche",
+  "texte": "Bon je file parce que j'ai les gosses à récupérer, c'était sympa la rando avec vous dimanche, et pour ton genou qui coince depuis, t'inquiète pas va, ça va passer tout seul, allez on en parle plus."
+ },
+ {
+  "id": 986,
+  "registre": "formel",
+  "texte": "Du coup, sur le relevé de la mutuelle, est-ce que vous voyez comme moi une ligne pour les lunettes à cent vingt euros et une autre pour la monture à zéro ?"
+ },
+ {
+  "id": 69,
+  "registre": "proche",
+  "texte": "Excusez-moi de vous embêter avec ça, c'est juste que la veste que vous m'avez si gentiment reprise est prête chez la retoucheuse, et elle ferme à dix-huit heures ce soir, voilà, je vous le signale à tout hasard."
+ },
+ {
+  "id": 545,
+  "registre": "proche",
+  "texte": "Si tu veux mon avis, ce qu'il te faudrait c'est aller voir un psy avant la fête des voisins, sinon on fait quoi pour les tables et les lampions qu'on devait emprunter à la mairie ?"
+ },
+ {
+  "id": 702,
+  "registre": "formel",
+  "texte": "Bonjour, je dois remplacer le joint du compteur avant de pouvoir remettre l'eau, ce qui prendra une heure, et il faudrait que quelqu'un soit présent jeudi matin pour m'ouvrir la cave."
+ },
+ {
+  "id": 718,
+  "registre": "proche",
+  "texte": "Si j'avais regardé mon GPS au lieu de chanter à tue-tête, je ne me serais pas retrouvé à l'autre bout de la zone industrielle avec la camionnette pleine de carrelage, et toi tu n'aurais pas attendu vingt minutes sur ton trottoir, pardon pour ça, je paie le café."
+ },
+ {
+  "id": 1974,
+  "registre": "formel",
+  "texte": "La dame de la mutuelle a appelé, elle dit que le devis des dents c'est pas encore validé et qu'elle rappelle jeudi matin."
+ },
+ {
+  "id": 1910,
+  "registre": "proche",
+  "texte": "la maman de Sarah a apporté les croissants ce matin merci a elle et pour l'agence qui demande nos fiches de paie on en reparlera la jai ma garde"
+ },
+ {
+  "id": 1060,
+  "registre": "formel",
+  "texte": "Alors, pour le cours de violon, on a plein de clientes le samedi à la boutique, donc si vous voulez savoir, j'ai déjà inscrit votre gamine au créneau de dix heures, et le matin ça arrangera tout le monde, on en reparle quand vous passez chercher le pain, hein."
+ },
+ {
+  "id": 636,
+  "registre": "formel",
+  "texte": "J'ai fièrement apporté au guichet un colis dont j'avais oublié de coller l'adresse, avec le biberon dans une main et l'étiquette collée sur la manche de mon manteau."
+ },
+ {
+  "id": 1674,
+  "registre": "formel",
+  "texte": "Nous n'avons pas reçu l'avis d'information annonçant la coupure de la rue des Acacias, pourriez-vous nous le transmettre et nous indiquer la durée prévue des travaux, s'il vous plaît ?"
+ },
+ {
+  "id": 1525,
+  "registre": "professionnel",
+  "texte": "bonjour, merci d'avance pour votre retour, comment avez vous trouvé le dernier compte rendu partagé avec toute l'équipe, et que souhaiteriez vous y voir changer pour la prochaine réunion du mois ?"
+ },
+ {
+  "id": 1924,
+  "registre": "professionnel",
+  "texte": "bonjour madame, pour inserer une photo dans la maquette du journal il suffit de cliquer sur le cadre gris, de choisir importer puis de selectionner le fichier en haute definition, ensuite on ajuste la legende juste en dessous et le tour est joué, avec plaisir si besoin"
+ },
+ {
+  "id": 1183,
+  "registre": "professionnel",
+  "texte": "Il serait peut-être éventuellement un tout petit peu utile de revoir, si possible, la taille des chiffres sur la troisième diapositive, avant notre passage devant le jury."
+ },
+ {
+  "id": 712,
+  "registre": "proche",
+  "texte": "tu vas reviser ton code ce soir et tu m'envoies ton score avant 22h, l'examen c'est jeudi et je file là"
+ },
+ {
+  "id": 1384,
+  "registre": "professionnel",
+  "texte": "jvoulais juste savoir pourquoi vous faites expres de me mettre une amende a chaque livre, vous le faites pour m'embeter ou quoi, moi je comprend rien a votre site"
+ },
+ {
+  "id": 262,
+  "registre": "formel",
+  "texte": "bonjour pour le colis que j'attend depuis le 12 votre service de livraison c'est vraiment du travail bacler merci de me dire ou il est"
+ },
+ {
+  "id": 1035,
+  "registre": "formel",
+  "texte": "Franchement si on avait su, on aurait posé une cloison chez moi avant de vous envoyer mon dossier d'inscription, parce qu'à l'accueil de la fac il caille sévère avec votre porte grande ouverte."
+ },
+ {
+  "id": 112,
+  "registre": "formel",
+  "texte": "Bon alors, la cafetière est repartie au SAV lundi, ils m'ont donné un reçu avec la mention GARANTIE en gros dessus, et ça devrait me revenir d'ici une quinzaine, tout roule pour le moment !"
+ },
+ {
+  "id": 1350,
+  "registre": "formel",
+  "texte": "Est-ce que vous pourriez me dire si le paquet laissé chez le voisin râleur du rez-de-chaussée, c'est bien le mien, avec l'adresse de l'étudiant du troisième écrite dessus ?"
+ },
+ {
+  "id": 1592,
+  "registre": "formel",
+  "texte": "Docteur, aidez-moi, je vous prie, à faire avaler ce comprimé à mon vieux chat, qui le recrache à chaque fois et que je n'arrive plus à tenir seul à la boutique."
+ },
+ {
+  "id": 801,
+  "registre": "formel",
+  "texte": "Si le guichet ferme avant que j'arrive, gardez les billets de l'exposition à mon nom, je vous rappelle à 16 h précises."
+ },
+ {
+  "id": 1741,
+  "registre": "proche",
+  "texte": "coucou, je n'ai pas encore retrouvé les photos de la communion de léo, elles ne sont ni dans le buffet ni dans la boîte bleue, si tu ne les as pas non plus je demanderai à ta tante, elle gardait souvent des doubles et ça ne me presse pas du tout"
+ },
+ {
+  "id": 92,
+  "registre": "proche",
+  "texte": "Comme vous autres, les gens avec un salaire, vous ne regarderez sûrement pas le prix du rôti, je préviens que moi, l'étudiant, je n'apporterai dimanche qu'une salade et du pain."
+ },
+ {
+  "id": 423,
+  "registre": "formel",
+  "texte": "bonjour, lors de ma visite chez Mme Dubois jai vu que le compteur d eau tournait encore, les autres abonnés eux ferment leur arrivée quand ils partent, on attendait mieux de votre service"
+ },
+ {
+  "id": 84,
+  "registre": "proche",
+  "texte": "Pour dimanche, je prends l'entrée et le fromage, toi, espèce de grosse flemme, tu te débrouilles avec le dessert, et papa s'occupe des boissons."
+ },
+ {
+  "id": 1631,
+  "registre": "professionnel",
+  "texte": "En fait on a pas pu garder la chambre du rez-de-chaussée pour votre groupe, parce que le plombier nous a appelés hier matin pour une fuite sous la douche, du coup je l'ai bloquée jusqu'à jeudi et je vous ai mis les deux chambres du premier."
+ },
+ {
+  "id": 761,
+  "registre": "professionnel",
+  "texte": "si tu reprends encore mon écran sans demander je ne compterai plus sur toi pour rien et je me débrouille seul avec les courriers de la crèche et le planning des gardes"
+ },
+ {
+  "id": 653,
+  "registre": "formel",
+  "texte": "Est-ce que vous pouvez dire au docteur que ma mère passera chercher les comprimés de Pixel jeudi après dix-huit heures, parce que moi je serai au hand ce soir-là ?"
+ },
+ {
+  "id": 647,
+  "registre": "formel",
+  "texte": "Je vous écris au sujet de la collecte de ma rue, qui n'a pas eu lieu mardi, vous passerez prendre les bacs demain matin et je n'accepterai aucun refus."
+ },
+ {
+  "id": 1760,
+  "registre": "proche",
+  "texte": "Coucou depuis Lisbonne, si jamais tu te connectes avant moi ce soir, je risque d'avoir une bonne demi-heure de retard parce que la réunion parents-profs déborde toujours chez nous, et si c'est trop tard pour toi avec le décalage, on remet à dimanche, pas de souci."
+ },
+ {
+  "id": 1621,
+  "registre": "formel",
+  "texte": "J'ai été retenu hier à l'atelier de mon patron et je n'ai pas pu conduire mon fils au cours de violon, pourriez-vous me dire s'il est possible de rattraper la séance ?"
+ },
+ {
+  "id": 1813,
+  "registre": "formel",
+  "texte": "Au repas de fin d'année que j'organiserai, tu pourrais au moins avoir l'air ravi, et tu me montreras de l'enthousiasme quand on choisira le restaurant."
+ },
+ {
+  "id": 1459,
+  "registre": "proche",
+  "texte": "Franchement tu m'as fait pitié dimanche devant ta pâte ratée, à pleurnicher sur un pauvre gâteau, enfin bref, j'ai gardé tes moules à la boutique, passe les prendre quand tu veux."
+ },
+ {
+  "id": 603,
+  "registre": "professionnel",
+  "texte": "Je suis un peu découragée ce soir, le dossier de la classe de mer me revient avec trois autorisations manquantes, et je n'ai plus l'énergie de tout reprendre avant de vous le transmettre demain."
+ },
+ {
+  "id": 1160,
+  "registre": "formel",
+  "texte": "jai un soucis avec la facture d'eau, lancien gestionnaire repondait en deux jours lui, pouvez vous me rappeler avant que je fasse la sieste du petit"
+ },
+ {
+  "id": 487,
+  "registre": "professionnel",
+  "texte": "tu peux dire a lagent d entretien que la salle 14 est prise mercredi aprem par les parents deleves et quil passe plutot le matin pour les poubelles ?"
+ },
+ {
+  "id": 1234,
+  "registre": "professionnel",
+  "texte": "Il me faut la liste des codes d'accès, le planning de l'équipe et le nom de la personne référente pour mon intégration, je commence lundi et je n'ai strictement rien, alors envoyez-moi tout cela immédiatement, avant midi aujourd'hui, et pas la semaine prochaine."
+ },
+ {
+  "id": 203,
+  "registre": "formel",
+  "texte": "bonjour madame, pr ma carte d'identité jsuis venu avec ma mère mardi, veuillez me dire ce qui manque au dossier sachant que ma cousine elle a fait le sien toute seule sans rien oublier contrairement à moi à ce qu'on m'a dit à la maison, et indiquer aussi les horaires du samedi svp"
+ },
+ {
+  "id": 175,
+  "registre": "professionnel",
+  "texte": "J'ai pas pu relire la fiche d'accueil avant ce matin, mais bravo à toi pour ton super message d'hier soir au standard, toujours aussi rapide, je l'ai reçu seulement quand les visiteurs étaient déjà repartis, merci vraiment."
+ },
+ {
+  "id": 17,
+  "registre": "professionnel",
+  "texte": "Si tu me dis que t'es stressée pour le brushing de la mariée, non, t'es pas stressée, t'as juste la flemme, et sinon la cliente de 14 h confirme."
+ },
+ {
+  "id": 1367,
+  "registre": "formel",
+  "texte": "Monsieur, ayant besoin d'une attestation d'inscription sur les listes électorales pour mon dossier, je me permets de solliciter votre service, mais je ne doute pas, mon petit monsieur, qu'une personne aussi débordée aura du mal à suivre, je vous expliquerai donc tranquillement la marche à suivre."
+ },
+ {
+  "id": 1660,
+  "registre": "professionnel",
+  "texte": "bjr, est ce que tu peux dire a la cadre que la facture du fournisseur de gants est arrivée et qu elle est posee sur son bureau depuis ce matin ?"
+ },
+ {
+  "id": 1556,
+  "registre": "proche",
+  "texte": "Ça fait trois semaines que je fais le plein tout seul pour nos trajets, alors si tu continues à te défiler pour payer l'essence, je te préviens, je raconte à ta femme que tu fumes dans ma voiture, à tes voisins aussi, et là tu feras moins le malin, mon gars."
+ },
+ {
+  "id": 646,
+  "registre": "proche",
+  "texte": "Le petit t'a attendue avec son dessin, mais toi tu n'as jamais le temps, c'est pas une fois que tu décroches quand on appelle, à chaque fois c'est la boutique, les clients, la caisse, et jamais lui."
+ },
+ {
+  "id": 587,
+  "registre": "formel",
+  "texte": "Docteur, je vous avoue que j'arrive à la clinique avec la caisse du chat sous un bras et en fait le chat dans l'autre, vu que j'avais juste oublié de fermer la grille avant de partir."
+ },
+ {
+  "id": 1978,
+  "registre": "formel",
+  "texte": "C'est pas la faute du bureau de vote si vous avez pas reçu ma procuration, j'ai mis la mauvaise commune sur le formulaire la semaine dernière, je repasse au commissariat ce soir après les cours pour le refaire et je vous envoie la copie dès que c'est validé."
+ },
+ {
+  "id": 1151,
+  "registre": "formel",
+  "texte": "Bonjour, on a pas trop bien pigé au téléphone hier si l'eau est comprise dans le prix de l'emplacement ou si c'est en plus, vous pourriez nous le redire svp ?"
+ },
+ {
+  "id": 1171,
+  "registre": "formel",
+  "texte": "Bonjour, le local à poubelles a été nettoyé et les bacs sont bien étiquetés, mais honnêtement vous êtes carrément négligents, des poches de soins sont restées trois jours à côté du container."
+ },
+ {
+  "id": 1469,
+  "registre": "proche",
+  "texte": "Dimanche après le gratin on a ressorti le tarot et le petit Hugo a appris à compter les bouts, c'était bien joyeux, seulement toi, à la dernière donne, tu as ramassé les cartes avant le décompte alors que je t'avais dit d'ATTENDRE, et deux fois plutôt qu'une."
+ },
+ {
+  "id": 546,
+  "registre": "formel",
+  "texte": "Je pense que la salle des associations sera encore libre le deuxième samedi de mars, vu que le club de danse aura déjà fini ses répétitions."
+ },
+ {
+  "id": 1923,
+  "registre": "professionnel",
+  "texte": "Les emplacements non occupés à sept heures trente ne sont pas réservés, selon le règlement du marché, et peuvent être attribués à un autre exposant."
+ },
+ {
+  "id": 1707,
+  "registre": "formel",
+  "texte": "Je pense que la hausse de ma facture vient d'une fuite au niveau du ballon, car le compteur tourne encore la nuit quand tous les robinets sont fermés."
+ },
+ {
+  "id": 1738,
+  "registre": "professionnel",
+  "texte": "hier tu as proposé de gérer la compta tout seul, avoue que c'était juste pour avoir la main sur les notes de frais et pas pr aider, jai vu les fichiers bloqués, les factures déplacées dans ton dossier perso et le mot de passe changé sans prévenir personne, meme pas la trésorière"
+ },
+ {
+  "id": 700,
+  "registre": "proche",
+  "texte": "Le jeu de clés que je t'avais laissé n'est pas revenu dans mon tiroir, cherche-le dès ce soir et rapporte-le demain matin, et je ne veux surtout aucune excuse."
+ },
+ {
+  "id": 1100,
+  "registre": "professionnel",
+  "texte": "Si mon dossier est retenu pour la formation de septembre, j'envisagerais de suivre les cours du soir en comptabilité, de garder mon emploi à temps partiel le matin et de demander à l'entreprise un financement partiel, ce qui me permettrait de valider le titre en dix-huit mois."
+ },
+ {
+  "id": 643,
+  "registre": "formel",
+  "texte": "Bonjour madame, merci pour les renseignements sur le judo, vous me dites que votre aîné redoute le cours, il vous suffit de l'y inscrire d'office, et je joins le certificat médical de ma fille."
+ },
+ {
+  "id": 130,
+  "registre": "professionnel",
+  "texte": "Hier en fin de journée, Léo et moi n'étions pas d'accord sur la version du compte rendu à garder dans le dossier partagé, nous avons comparé les deux fichiers ligne par ligne et retenu finalement celle de lundi."
+ },
+ {
+  "id": 185,
+  "registre": "professionnel",
+  "texte": "la note de passation sur le portefeuille Delmas est tres bien présentée, vraiment, mais elle sert a rien, les échéances manquent et personne peut reprendre avec ça"
+ },
+ {
+  "id": 1335,
+  "registre": "formel",
+  "texte": "bonjour si jamais vous voulez donner le comprimé au chat laissez tomber, donnez moi la boite je men charge, cest plus sur"
+ },
+ {
+  "id": 1849,
+  "registre": "formel",
+  "texte": "Je n'ai rien à ajouter à notre échange sur la collecte du verre, merci pour les précisions, et bonne fin de semaine à toute votre équipe de l'entrepôt."
+ },
+ {
+  "id": 1583,
+  "registre": "formel",
+  "texte": "Bonjour, je sais bien que notre chien se gratte à chaque fois qu'on le sort dans le pré derrière chez nous au printemps, c'était déjà noté l'an dernier dans son carnet, du coup on se demande si ça peut pas être les graminées, et pas le nouveau collier."
+ },
+ {
+  "id": 294,
+  "registre": "formel",
+  "texte": "Bonjour, nous arriverons au camping vers vingt et une heures au lieu de dix-huit, à cause d'un train supprimé, pourrez-vous nous laisser la clé du mobil-home à l'accueil ?"
+ },
+ {
+  "id": 1605,
+  "registre": "formel",
+  "texte": "Pour la table de dons de samedi, ne posez pas les vêtements à même le sol, dépliez d'abord les deux tréteaux qui sont dans le local, mettez la nappe cirée par-dessus, et classez par taille avec les étiquettes, sans oublier de garder une caisse fermée pour les objets fragiles."
+ },
+ {
+  "id": 1389,
+  "registre": "professionnel",
+  "texte": "Un élève de sixième saurait tenir ce tableau des sorties scolaires, et toi tu additionnes les factures de cars comme si les chiffres te faisaient peur."
+ },
+ {
+  "id": 379,
+  "registre": "professionnel",
+  "texte": "Madame, j'ai essayé hier le nouveau coloriste que vous m'aviez recommandé au salon, et ce n'est pas bien grave, mon cuir chevelu a brûlé pendant la pose et une plaque rouge reste visible ce matin, je voulais surtout vous confirmer que le rendez-vous de juin me convient toujours."
+ },
+ {
+  "id": 1124,
+  "registre": "formel",
+  "texte": "J'indiquerai dans ma prochaine lettre que le colis du laboratoire est arrivé avec l'emballage extérieur ouvert et deux flacons cassés, et je demanderai, photos à l'appui, le remboursement intégral des frais d'envoi avant la fin du mois, comme le prévoit le contrat d'assurance."
+ },
+ {
+  "id": 650,
+  "registre": "professionnel",
+  "texte": "Madame Petit m'a chargée de vous dire que le vidéoprojecteur sera déposé à la salle jeudi à midi, si vous n'y voyez pas d'inconvénient."
+ },
+ {
+  "id": 1186,
+  "registre": "formel",
+  "texte": "Vous ne pouvez pas couper l'eau sans prévenir, dans un métier comme le vôtre on avertit les gens, c'est la moindre des choses quand on est responsable."
+ },
+ {
+  "id": 757,
+  "registre": "proche",
+  "texte": "Si ça vous dit, venez à la maison un de ces soirs pour regarder la trilogie dont je vous parlais, on commencerait par le premier et on verrait bien si ça vous plaît."
+ },
+ {
+  "id": 799,
+  "registre": "proche",
+  "texte": "Pense à tailler la haie avant le 15 mars, parce qu'après c'est la période des nids et la commune demande d'attendre, je peux te prêter mon taille-haie si besoin."
+ },
+ {
+  "id": 1832,
+  "registre": "proche",
+  "texte": "J'aimerais savoir ce qui t'aide le mieux à t'endormir les soirs où ta classe t'a laissé la tête pleine, entre un bon livre, une petite marche et la radio."
+ },
+ {
+  "id": 835,
+  "registre": "professionnel",
+  "texte": "bonjour, un grand merci a la personne qui a rechargé l'imprimante et rapporté les agrafes hier soir, ça ma vraiment dépanné pour les contrats a rendre ce matin"
+ },
+ {
+  "id": 1452,
+  "registre": "professionnel",
+  "texte": "bjr le petit dejeuner est prevu a 8h, et moi je demande ou etait la clef, qui l a prise, pourquoi vs n avez rien dit"
+ },
+ {
+  "id": 1156,
+  "registre": "formel",
+  "texte": "Je vous écris au sujet de mon paquet de chaussures, commandé le deux mars sur votre site, et, merde, il n'est toujours pas arrivé, merci de me dire où il se trouve."
+ },
+ {
+  "id": 1034,
+  "registre": "professionnel",
+  "texte": "Vous qui utilisez l'imprimante sans recharger le papier, vous n'aurez visiblement aucun sens du collectif tant que personne ne vous l'aura rappelé."
+ },
+ {
+  "id": 413,
+  "registre": "proche",
+  "texte": "la je suis garée devant la boulangerie avec les warning jattend que lucas arrive avec son sac et apres on file chercher ta soeur parce quelle a pas de bus ce matin"
+ },
+ {
+  "id": 1028,
+  "registre": "professionnel",
+  "texte": "bonjour, le client de 15h demande un recu avec le detail, je lui prepare sa commande, et entre nous si tu laisses la sonnerie du standard coupee c juste pour avoir la paix, mais bon je peux prendre la releve a 16h si tu veux pr que tu fasses une pause"
+ },
+ {
+  "id": 1651,
+  "registre": "proche",
+  "texte": "Ton idée de fêter son embauche chez nous me plaît bien, on n'a pas encore fixé la date, donc dis-moi simplement quel soir de la semaine prochaine t'arrange."
+ },
+ {
+  "id": 305,
+  "registre": "formel",
+  "texte": "bjr, depuis lundi la tranchée devant le 16 rue des lilas empêche de sortir la poussette, pouvez vous me dire a quelle date la passerelle sera posée et si les camions passeront encore le matin, car l heure de la creche est a 8h et j aimerais savoir quel trottoir prendre merci d avance"
+ },
+ {
+  "id": 1940,
+  "registre": "proche",
+  "texte": "salut, tu vas rentrer quand a la maison, ou alors tu vas peut etre nous appeler un jour, tu trouves pas que ton tel marche trop bien pr les stories et pas pr nous ?"
+ },
+ {
+  "id": 197,
+  "registre": "formel",
+  "texte": "La mutuelle refusera sans doute de prendre en charge les semelles de la petite, et je serai franchement déçue après tous ces formulaires remplis le soir."
+ },
+ {
+  "id": 1373,
+  "registre": "proche",
+  "texte": "Les petits ont adoré le potager et ils veulent revenir cueillir des haricots, on a passé un bon dimanche, mais vous les grands-parents, vous pensez qu'un enfant ça se nourrit qu'au sucre."
+ },
+ {
+  "id": 722,
+  "registre": "professionnel",
+  "texte": "Si vous souhaitez, je peux vous montrer la façon dont je fixe les bigoudis, mais dites moi seulement si ça vous est utile avant la prochaine pose."
+ },
+ {
+  "id": 123,
+  "registre": "formel",
+  "texte": "Pourriez-vous m'indiquer si les billets réservés pour notre groupe de patients resteront valables au cas où le car aurait du retard, sachant que certaines personnes marchent lentement et que la visite commentée de l'exposition est prévue à dix heures, et s'il existe un accès sans marches par la cour ?"
+ },
+ {
+  "id": 1696,
+  "registre": "professionnel",
+  "texte": "jprevois de monter un club manga a la mediatheque le mercredi, venez me dire si la salle du fond est dispo en mars svp"
+ },
+ {
+  "id": 1447,
+  "registre": "proche",
+  "texte": "Pour le cadeau de Stéphane, j'ai regardé la liste et trouvé la liseuse à quatre-vingts euros, et certains, eux, pensent à envoyer leur part avant la veille au soir, au lieu de découvrir le virement quand le paquet est déjà emballé et posé sous le sapin."
+ },
+ {
+  "id": 584,
+  "registre": "proche",
+  "texte": "jsp comment je vais faire sans toi pr le dossier de la banque, jy arriverai jamais tu le sais, les chiffres cest pas moi, j'ai pas la tete a ca, si tu m'aides pas l'atelier de poterie ne verra jamais le jour et moi je reste là avec mon rêve sur les bras"
+ },
+ {
+  "id": 1591,
+  "registre": "professionnel",
+  "texte": "Je me sens un peu perdu devant le nouveau modèle de compte rendu des transmissions, et je ne trouve pas où inscrire les constantes du matin ni les rendez-vous de l'après-midi, est-ce que tu pourrais me le montrer quand nous serons tous les deux de service vendredi ?"
+ },
+ {
+  "id": 645,
+  "registre": "formel",
+  "texte": "bonjour, si je me trompe pas sur le site de la bibliothèque y a écrit que c ouvert le lundi matin mais sur l'affiche à l'entrée c'est marqué fermé le lundi, alors je voulais vous le dire pour que les gens viennent pas pour rien, moi je repasserai mercredi après les cours avec mes deux bd à rendre"
+ },
+ {
+  "id": 158,
+  "registre": "professionnel",
+  "texte": "Coucou, je n'arrive pas à boucler le tableau des dépenses de la sortie au musée et je ne vais pas faire semblant de m'en sortir seule, est-ce que tu aurais une demi-heure mardi pour le reprendre avec moi ?"
+ },
+ {
+  "id": 922,
+  "registre": "professionnel",
+  "texte": "Si vous continuez à me renvoyer les diapositives à minuit la veille de l'exposé, vous allez finir par me rendre complètement folle, parce que vous me fatiguez avec vos changements, et moi je n'arrive plus à réviser ma partie, ni à dormir avant huit heures du matin avec la soutenance qui approche."
+ },
+ {
+  "id": 81,
+  "registre": "formel",
+  "texte": "Espece d'abruti, je n'ai jamais reçu le grille pain de remplacement promis sous garantie alors que le colis est noté livré le 8 décembre"
+ },
+ {
+  "id": 893,
+  "registre": "formel",
+  "texte": "J'aurais adoré venir à votre audition, mais j'ai justement ce soir-là un truc avec mes pinceaux à ranger, et je vous souhaite une très belle soirée au conservatoire."
+ },
+ {
+  "id": 1016,
+  "registre": "proche",
+  "texte": "Au fait, ça te tente qu'on prépare une grande paella pour les soixante ans de papa, avec toi aux crevettes, moi au riz et les cousins au dessert ?"
+ },
+ {
+  "id": 591,
+  "registre": "formel",
+  "texte": "La perceuse achetée en octobre serait restée un assez mauvais appareil même sans la panne, son mandrin se desserre sans cesse et sa batterie ne tient qu'un quart d'heure."
+ },
+ {
+  "id": 1603,
+  "registre": "proche",
+  "texte": "cc pr le cadeau de nina jai vu ton message, choisir sans moi stp, de tt façon jy peux rien, je rentre trop tard du bureau cette semaine pr passer au magasin"
+ },
+ {
+  "id": 1232,
+  "registre": "professionnel",
+  "texte": "Je vous préviens que je ne serai pas à l'accueil avant neuf heures et demie demain, parce que mon train est supprimé, et une collègue a accepté d'ouvrir à ma place."
+ },
+ {
+  "id": 1141,
+  "registre": "proche",
+  "texte": "Trop bien, ton embauche à la mairie, on fêtera ça samedi à la boutique après la fermeture, je sortirai les verres et les tartelettes, et ta mère viendra, mais faudra pas me saouler toute la soirée avec vos histoires de paperasse à la con."
+ },
+ {
+  "id": 448,
+  "registre": "professionnel",
+  "texte": "Te vexe pas pour la frange, je voulais juste rafraîchir et pas te blesser, donc y a pas de souci, passe vite à autre chose et reprends rendez-vous."
+ },
+ {
+  "id": 1636,
+  "registre": "formel",
+  "texte": "Bonjour, je travaille de nuit ce week-end et je voudrais savoir si la procuration établie au commissariat reste valable pour le second tour ou seulement pour le premier."
+ },
+ {
+  "id": 228,
+  "registre": "formel",
+  "texte": "Je ne supporte vraiment plus ces chaises bancales et ces néons qui clignotent à chaque location, j'ai réservé la salle des fêtes pour le samedi douze avril afin d'exposer mes meubles."
+ },
+ {
+  "id": 1136,
+  "registre": "proche",
+  "texte": "Après ma garde, j'avais sorti le plateau de Scrabble avec plaisir, mais est-ce que tu te rends compte que tu m'épuises, et que j'avais aussi préparé une tisane pour nous deux ?"
+ },
+ {
+  "id": 1514,
+  "registre": "proche",
+  "texte": "j'ai eu Marc au téléphone hier soir, il m'a demandé de te dire qu'il apportera le jeu de cartes samedi, qu'il arrivera vers vingt heures après le dernier métro et qu'il ne faut pas l'attendre pour manger parce qu'il aura déjà dîné avec ses parents."
+ },
+ {
+  "id": 1720,
+  "registre": "proche",
+  "texte": "Venez jeudi soir découvrir avec nous le prototype de jeu de plateau que mon petit-fils et moi préparons, et apportez vos remarques sur les règles avant qu'on imprime les cartes."
+ },
+ {
+  "id": 1886,
+  "registre": "proche",
+  "texte": "La semaine dernière, tu es arrivée à sept heures pile avec deux cafés et la voiture déjà chauffée, j'ai adoré, certains matins j'ai besoin de ce genre de douceur, et je voulais te dire que je prends le relais jeudi parce que ton contrôle technique tombe à la même heure."
+ },
+ {
+  "id": 201,
+  "registre": "formel",
+  "texte": "bonjour pour déposer votre dossier sur la plateforme il faut d abord créer le compte avec le numéro étudiant, puis joindre les relevés en pdf et cliquer sur valider avant le 15 janvier"
+ },
+ {
+  "id": 1529,
+  "registre": "professionnel",
+  "texte": "Je ne pourrai pas faire la partie sur le budget, parce que je ne maîtrise pas assez le tableur, mais je veux bien me charger des images et de la conclusion."
+ },
+ {
+  "id": 1799,
+  "registre": "professionnel",
+  "texte": "La facture du fournisseur de craies me fait mal au cœur, quatre-vingts euros pour deux boîtes, je vais chercher un autre devis avant la réunion de la coopérative de mercredi."
+ },
+ {
+  "id": 479,
+  "registre": "professionnel",
+  "texte": "Si jamais vous n'avez pas le temps de revenir vers moi avant la session de mercredi, je considère que le programme reste celui envoyé lundi, et je vous souhaite d'ici là une très bonne fin de semaine, au plaisir de vous retrouver en salle pour ce module sur les premiers gestes."
+ },
+ {
+  "id": 968,
+  "registre": "formel",
+  "texte": "Laissez-moi vous dire un grand merci pour la salle des Tilleuls, l'éclairage réglable au-dessus des tables et le coin change installé près des toilettes ont rendu le baptême de notre fille vraiment confortable pour tout le monde, grands-parents compris, et le parquet était impeccable."
+ },
+ {
+  "id": 71,
+  "registre": "professionnel",
+  "texte": "jai remarqué que Mme Lopez a presque rien mangé cette semaine et qu elle avait l air fatiguée hier soir quand je suis partie, ca m inquiete un peu, tu pourras regarder demain matin"
+ },
+ {
+  "id": 538,
+  "registre": "professionnel",
+  "texte": "Range les trois cartons d'archives de la comptabilité sur l'étagère basse, parce que celui du milieu a pris l'eau pendant mon dernier hiver au service et que son fond tient à peine."
+ },
+ {
+  "id": 1068,
+  "registre": "formel",
+  "texte": "Sortir le bac jaune mercredi soir, plier les cartons avant de les poser dessus, garder le verre dans le sac près de l'évier, et moi je m'occupe du compost avec la petite."
+ },
+ {
+  "id": 1406,
+  "registre": "proche",
+  "texte": "Envoie-nous des photos de la neige à Montréal, la machine à café de l'atelier marche enfin, et arrête un peu de nous raconter que tu vas appeler, parce que vous les expatriés vous oubliez tout le monde dès que vous avez passé la douane, c'est connu dans la famille."
+ },
+ {
+  "id": 1520,
+  "registre": "proche",
+  "texte": "dis tu veux voir ou jen suis, je suis en train de construire ma base pres de la riviere, jai deux moutons, un four et bientot un pont, tu viens ?"
+ },
+ {
+  "id": 564,
+  "registre": "formel",
+  "texte": "Salut les gens, pour la réunion de la résidence, franchement c'est trop chelou le truc des poubelles, moi je kiffe grave l'idée du compost mais faut qu'on se bouge, sinon c'est mort, voilà, bisous à la team."
+ },
+ {
+  "id": 1582,
+  "registre": "proche",
+  "texte": "la partie de samedi était super et jai ramené les dés, et je dis pas que tu triches mais tu as quand meme une chance incroyable avec ces cartes"
+ },
+ {
+  "id": 830,
+  "registre": "proche",
+  "texte": "On a bien mangé chez les Lopez samedi, mais tu as proposé de héberger leurs tables juste pour qu'ils te lâchent avec leur vide-grenier, et maintenant elles sont dans mon garage."
+ },
+ {
+  "id": 499,
+  "registre": "formel",
+  "texte": "bonjour, pour l'inscription de ma fille a la natation jai rempli le dossier certificat compris, mais jai l'impression d'être le pigeon de service avec vos frais ajoutés"
+ },
+ {
+  "id": 1972,
+  "registre": "formel",
+  "texte": "Bonjour, je vous confirme que nous serons quatre à la visite guidée de dimanche à quinze heures, dont deux enfants de moins de huit ans, et que nous paierons sur place."
+ },
+ {
+  "id": 302,
+  "registre": "proche",
+  "texte": "j'ai pris le rdv au code pr le petit frère mardi à 14h, et avec tout le respect que je te dois, si tu conduisais aussi bien que tu donnes des conseils on serait tous rassurés"
+ },
+ {
+  "id": 1765,
+  "registre": "proche",
+  "texte": "maman jsuis bloqué à la soirée des dupont, y a plus de bus, tu peux venir me chercher devant chez eux stp ?"
+ },
+ {
+  "id": 575,
+  "registre": "proche",
+  "texte": "J'ai terminé ma série de nuits et je serai enfin disponible samedi, on pourra aller marcher au bord du lac comme prévu s'il fait beau, même si je ne doute pas que tu trouveras le ciel trop gris pour sortir de chez toi, comme le jour où la pluie s'est arrêtée à dix heures."
+ },
+ {
+  "id": 1743,
+  "registre": "proche",
+  "texte": "Qu'avez-vous pensé de la promenade au bord des étangs que nous avons faite avec les Girard dimanche dernier, et quel endroit aimeriez-vous découvrir avec nous la prochaine fois ?"
+ },
+ {
+  "id": 1859,
+  "registre": "formel",
+  "texte": "Ce n'est pas la première fois que je me présente à votre boutique pour ce casque, et je vous demande de ne plus être aussi désinvoltes avec vos clients."
+ },
+ {
+  "id": 1801,
+  "registre": "professionnel",
+  "texte": "La coupe de samedi est super réussie, vraiment, ma fille l'adore et ses copines aussi, les mèches devant sont peut-être juste un peu plus courtes d'un côté mais c'est sûrement rien, et encore merci pour le thé, on repassera pour la frange en janvier."
+ },
+ {
+  "id": 1846,
+  "registre": "professionnel",
+  "texte": "Bonne fin de semaine à vous, et me renvoyer les plans corrigés lundi si possible, je file sur le chantier avant la nuit."
+ },
+ {
+  "id": 733,
+  "registre": "proche",
+  "texte": "Sinon pour le nouveau poste de ton frangin à la coopérative, c'est super qu'il ait signé, je lui mettrai une bouteille de côté à la boutique pour fêter ça, mais me dis surtout pas qu'il faut en reparler avec papa, je veux pas en discuter, point."
+ },
+ {
+  "id": 1919,
+  "registre": "formel",
+  "texte": "bonjour jai porté samedi trois cartons et une vieille chaise a la dechetterie, la queue mettait vraiment les nerfs a lepreuve avec la pluie et les voitures garées nimporte comment, mais lagent a ete tres aimable et ma indiqué la bonne benne pour le bois"
+ },
+ {
+  "id": 435,
+  "registre": "formel",
+  "texte": "Bonjour, je viens de voir que l'atelier photo du mercredi est complet et c'est pas grave pour moi, mais il faudrait pas oublier un de ces jours de penser à ouvrir un autre créneau, sans stress."
+ },
+ {
+  "id": 1379,
+  "registre": "formel",
+  "texte": "Monsieur, nous avons bien visité la salle samedi et elle nous plaît, mais mon directeur ne veut absolument pas que je signe, je ne peux donc que vous laisser sans réponse pour l'instant."
+ },
+ {
+  "id": 478,
+  "registre": "professionnel",
+  "texte": "Bonjour à vous, pour la présentation de lundi devant les nouveaux, comment verrez vous l'ordre des parties, et qu'est-ce que vous aimeriez qu'on montre en premier, parce que moi je sais pas trop par où commencer et votre avis m'aidera beaucoup à préparer les images et le texte que je dirai."
+ },
+ {
+  "id": 807,
+  "registre": "professionnel",
+  "texte": "poser la nouvelle etagere de la mediatheque sans la fixer au mur, c t une mauvaise idee, les montants sont mous et le fond gondole deja un peu"
+ },
+ {
+  "id": 671,
+  "registre": "formel",
+  "texte": "Je vous écris au sujet du dossier de ma fille, pour laquelle j'ai vendu mon fonds de commerce, renoncé à mes vacances depuis six ans et travaillé les dimanches afin qu'elle puisse étudier chez vous, il me semble donc que votre commission peut bien lui accorder cette dérogation."
+ },
+ {
+  "id": 1606,
+  "registre": "formel",
+  "texte": "Avec Manon on a rendu nos romans au même moment, elle avait lu ses trois, moi deux, du coup j'ai prolongé le dernier."
+ },
+ {
+  "id": 1267,
+  "registre": "professionnel",
+  "texte": "jsuis désolé pour ton stand mais jai pas le choix, le règlement du marché dit premier arrivé premier servi donc je peux pas te réserver l'angle, même si c'est moi qui place tt le monde le matin et que jai gardé celui du fleuriste samedi dernier, c comme ça, tu verras avec la mairie"
+ },
+ {
+  "id": 1446,
+  "registre": "formel",
+  "texte": "Bonsoir à tous, après deux mois à préparer la brocante entre le travail et les enfants, je serai franchement vidée dimanche soir, j'aurais rêvé de plus de soleil et de visiteurs, et je passerai la main pour le rangement de lundi, car mes forces ne suivront plus."
+ },
+ {
+  "id": 988,
+  "registre": "formel",
+  "texte": "Si vous arrivez avant nous au camping, merci de dire à l'accueil que notre voiture est immatriculée dans le Tarn, que la réservation est au nom de Perrin pour l'emplacement vingt-deux, et que nous serons là vers dix-huit heures avec le bébé, qui aura besoin d'une ombre pour la sieste."
+ },
+ {
+  "id": 1564,
+  "registre": "professionnel",
+  "texte": "Merci de bien noter que la réunion de passation prévue jeudi à onze heures est annulée et de la reprogrammer à lundi, car je dois repartir avant midi."
+ },
+ {
+  "id": 1212,
+  "registre": "formel",
+  "texte": "Monsieur, je reviendrai vers vous dès réception du relevé d'eau, et nous pourrons alors comparer ensemble les deux séries de chiffres, ce qui devrait éclaircir l'écart sans difficulté."
+ },
+ {
+  "id": 198,
+  "registre": "professionnel",
+  "texte": "Le dossier du client allemand est sur le drive dans le sous-dossier de décembre, mais dis à ce crétin qui a passé la notice au traducteur automatique sans relire de la reprendre depuis la première page, et ensuite envoie-moi la version propre pour que je la mette en page avant vendredi soir."
+ },
+ {
+  "id": 18,
+  "registre": "professionnel",
+  "texte": "Franchement ce qu'il te faut, c'est prendre des cours de théâtre et arrêter de te planquer derrière tes diapos, après pour la présentation de jeudi au syndicat des artisans, on garde les photos du chantier de la mairie, le budget en deuxième page et le devis type, et on se cale une répétition mercredi soir."
+ },
+ {
+  "id": 739,
+  "registre": "formel",
+  "texte": "C'est vous qui allez me rendre chèvre avec ce chantier, je vous le dis, les marteaux-piqueurs démarrent à sept heures et la tranchée devant l'entrée ne sera sans doute pas rebouchée avant janvier."
+ },
+ {
+  "id": 370,
+  "registre": "proche",
+  "texte": "Le petit s'est réveillé à cinq heures trois matins de suite, je comprends que tu sois épuisé, et je propose de prendre les levers de jeudi et vendredi pour que tu récupères un peu."
+ },
+ {
+  "id": 943,
+  "registre": "proche",
+  "texte": "La monitrice a annulé ta leçon mercredi, mais tu n'étais pas déçu du tout, tu étais surtout soulagé de ne pas avoir à réviser le code que tu n'avais pas ouvert."
+ },
+ {
+  "id": 148,
+  "registre": "professionnel",
+  "texte": "Le hall est parfaitement propre, merci, et si je peux me permettre, à la fin ce qu'il vous faut, c'est quitter ce métier qui vous abîme le dos."
+ },
+ {
+  "id": 246,
+  "registre": "proche",
+  "texte": "Pour le cadeau de départ de Julie, je ne pense pas qu'on ait besoin de se ruiner, avec vingt euros chacun on lui prend un beau sac de rando, ça ne fait pas un trou dans le budget de personne."
+ },
+ {
+  "id": 746,
+  "registre": "proche",
+  "texte": "Si j'étais à ta place, après avoir arraché mes rosiers pendant que j'étais chez ma fille et jeté les bulbes au compost sans un mot, je crois que tu devrais avoir honte."
+ },
+ {
+  "id": 1394,
+  "registre": "professionnel",
+  "texte": "Je ne suis pas le seul à le penser, toute la brigade trouve que tu bâcles le petit déjeuner et que tu laisses les autres rattraper."
+ },
+ {
+  "id": 768,
+  "registre": "proche",
+  "texte": "regarde toi avant de parler, t'as gardé mon parapluie tout l'hiver et mon chargeur aussi, alors pour la clé perdue tu peux bien te taire"
+ },
+ {
+  "id": 181,
+  "registre": "formel",
+  "texte": "Les consignes de tri sont affichées dans le local, mais si ma voisine de palier dit que vous jetez le verre n'importe où, je voulais vous prévenir."
+ },
+ {
+  "id": 1329,
+  "registre": "proche",
+  "texte": "J'ai pris rendez-vous pour toi chez le photographe samedi à 10 h, au cas où tu voudrais refaire les portraits de famille, et si tu as le temps, j'aimerais qu'on trie ensuite les tirages de ton grand-père, parce que j'ai commandé les albums sans attendre ta réponse."
+ },
+ {
+  "id": 1340,
+  "registre": "professionnel",
+  "texte": "le stand est monté et les cagettes sont rangées, et toi ce matin t etais ou, avec qui, pourquoi tu repondais pas au tel, pourquoi la camionnette est partie sans prevenir, moi j ai porté les caisses seule avant ma garde a l hopital"
+ },
+ {
+  "id": 910,
+  "registre": "proche",
+  "texte": "L'atelier de sérigraphie d'hier, quelle aventure, l'imprimante a craché de l'encre partout, Karim a paniqué, on a tout nettoyé avec de vieux draps et finalement la première affiche est sortie impeccable."
+ },
+ {
+  "id": 1655,
+  "registre": "proche",
+  "texte": "Tu choisis les photos de la soirée que tu préfères pour le cadre, je n'ai pas d'avis tranché, prends-en trois ou quatre et garde le reste."
+ },
+ {
+  "id": 897,
+  "registre": "formel",
+  "texte": "Nous avons beaucoup aimé la tranquillité du mobil-home, mais nous cherchons cette année un séjour avec piscine pour les petits-enfants qui nous accompagnent."
+ },
+ {
+  "id": 565,
+  "registre": "professionnel",
+  "texte": "Veuillez noter que la prochaine séance d'informatique aura lieu mardi à quatorze heures et, de grâce, faites vos exercices, puisque les autres stagiaires, eux, y parviennent sans difficulté."
+ },
+ {
+  "id": 144,
+  "registre": "proche",
+  "texte": "Note bien que la cagnotte pour le vélo de Julien ferme vendredi soir, passe à la boutique ou fais un virement, chacun met ce qu'il veut, et pense à signer la carte avant samedi !!!"
+ },
+ {
+  "id": 1708,
+  "registre": "professionnel",
+  "texte": "Si tu veux, on reprendra la question de la mise en page demain à neuf heures, parce que là je dois aller récupérer ma fille à la garderie."
+ },
+ {
+  "id": 1816,
+  "registre": "proche",
+  "texte": "Si tu as deux minutes après le boulot, pourquoi pas regarder ensemble l'annonce de la maison près de la gare, et tu me dirais ce que tu en penses, le loyer, le trajet, le bruit, parce que moi j'hésite encore et ton avis m'aiderait vraiment à décider avant vendredi."
+ },
+ {
+  "id": 166,
+  "registre": "professionnel",
+  "texte": "est ce que tu peux relire le compte rendu de la reunion avant que je le partage j'ai un doute sur les dates du stage et les noms"
+ },
+ {
+  "id": 1217,
+  "registre": "professionnel",
+  "texte": "Je termine la coupe de la façade nord, qui montre les trois niveaux et l'escalier extérieur, puis je reporte les cotes sur le plan du rez-de-chaussée avant la correction de jeudi."
+ },
+ {
+  "id": 1196,
+  "registre": "proche",
+  "texte": "Raconte-moi ce qui ferait vraiment plaisir à ton père pour ses soixante ans, parce que je voudrais lui fabriquer quelque chose à l'atelier, peut-être un petit banc pour le jardin ou une boîte à outils, et j'ai besoin de savoir ce qui lui plairait avant de commander le bois."
+ },
+ {
+  "id": 1746,
+  "registre": "proche",
+  "texte": "jsuis dans la salle d'examen du code, on est 11 candidats, l'inspecteur distribue les tablettes, on a 40 questions, les résultats sortent demain matin sur le site, jte tiens au courant"
+ },
+ {
+  "id": 1815,
+  "registre": "proche",
+  "texte": "Pour la robe de mariée de ta sœur, il faudra que tu passes au retoucheur avant le 20 parce qu'il ferme pour les congés, et moi je dois y aller aussi pour mon pantalon, on pourrait prendre rendez-vous le même matin et déjeuner après."
+ },
+ {
+  "id": 586,
+  "registre": "formel",
+  "texte": "Je ne souhaite pas recevoir l'acte de naissance par courrier simple, car notre boîte aux lettres ferme mal depuis la tempête, et je préfère venir le retirer au guichet de la mairie un mercredi après-midi, quand ma voisine peut garder les enfants, si vous me précisez l'heure d'ouverture."
+ },
+ {
+  "id": 362,
+  "registre": "formel",
+  "texte": "Serait-il possible que quelqu'un vienne m'aider samedi à quatorze heures pour installer les tables dans la salle des fêtes, car je sors de nuit et je serai seule ?"
+ },
+ {
+  "id": 251,
+  "registre": "formel",
+  "texte": "J'ai attendu le facteur toute la matinée comme vous me l'aviez dit, et le carton de bougies est bien arrivé à la boutique vers midi, nickel."
+ },
+ {
+  "id": 1867,
+  "registre": "proche",
+  "texte": "coucou, je serai pas au potager à 10h, la réunion de copro déborde carrément, je vous rejoins vers 11h30 avec le terreau et les gants, commencez sans moi"
+ },
+ {
+  "id": 150,
+  "registre": "proche",
+  "texte": "Si jamais tu avais dix minutes de plus jeudi matin, je pourrais passer te prendre après ma garde de nuit, sinon je t'attends devant la boulangerie à sept heures et quart comme convenu, les deux me conviennent très bien."
+ },
+ {
+  "id": 1797,
+  "registre": "formel",
+  "texte": "Nous arriverons au camping du Lac vers dix-huit heures, et je vous appellerai depuis la barrière, car mon téléphone affichera peut-être l'adresse de la réception avec du retard."
+ },
+ {
+  "id": 252,
+  "registre": "professionnel",
+  "texte": "La maquette du numéro de mars est bouclée et les légendes sont relues, mais si vous continuez à changer les titres à dix-huit heures, vous m'épuisez."
+ },
+ {
+  "id": 1064,
+  "registre": "formel",
+  "texte": "bonjour, pour vous inscrire a la collecte vous n'avez pas besoin de venir a la mairie, il suffit de remplir le formulaire en ligne et de choisir un creneau, puis de sortir les encombrants la veille au soir"
+ },
+ {
+  "id": 439,
+  "registre": "proche",
+  "texte": "Ne t'inquiète pas pour la visite de l'appartement, je ne serai pas libre jeudi, mais je peux m'y rendre vendredi après l'école et t'envoyer des photos."
+ },
+ {
+  "id": 437,
+  "registre": "professionnel",
+  "texte": "Pour le marché de samedi, je monte le stand prévention à huit heures, mais tu dois quand même bien voir qu'on lâche pas des collègues au dernier moment, non ?"
+ },
+ {
+  "id": 1146,
+  "registre": "professionnel",
+  "texte": "Juste un détail sans importance hein, la formation était sympa, sauf qu'on n'a pas eu les supports, que le formateur est arrivé avec une heure de retard chaque matin, que la moitié des exercices ne marchait pas sur nos ordinateurs et que je n'ai toujours pas mon attestation pour le stage."
+ },
+ {
+  "id": 1875,
+  "registre": "proche",
+  "texte": "Si tu as pu cueillir toutes les framboises du voisin sans le lui demander, c'est que tu n'as aucune morale, et quelqu'un d'aussi malhonnête ne touchera plus à mes plants."
+ },
+ {
+  "id": 834,
+  "registre": "professionnel",
+  "texte": "Avant mon départ à la retraite en juin, j'avais prévenu le service qu'aucun dossier ne serait transmis sans l'inventaire signé, et nous avons respecté cette règle avec Sophie jusqu'au dernier carton."
+ },
+ {
+  "id": 1569,
+  "registre": "professionnel",
+  "texte": "Arrêtez de vous plaindre de ce trac, vous n'avez que ce que vous méritez, à force de préparer vos diapos la veille comme un amateur."
+ },
+ {
+  "id": 373,
+  "registre": "formel",
+  "texte": "Je me suis permis de m'inquiéter pour vous hier soir, lorsque j'ai vu que la chaussée avait été ouverte devant votre porte, et j'espère que vous avez pu rentrer sans trébucher avec vos courses."
+ },
+ {
+  "id": 1981,
+  "registre": "proche",
+  "texte": "Pour la sortie de dimanche avec les gens d'en face, je sais pas trop quoi proposer, qu'est-ce qui vous ferait envie à vous, et y a-t-il un endroit que vous ne voulez pas refaire ?"
+ },
+ {
+  "id": 909,
+  "registre": "professionnel",
+  "texte": "Dites-moi ce que vous avez pensé du dossier sur la cantine paru dans le journal du collège, ce qui vous a frappé, ce qui vous a paru obscur, et les sujets que vous aimeriez voir traités au prochain numéro, pour que la petite rédaction des cinquièmes puisse s'en inspirer à la rentrée."
+ },
+ {
+  "id": 661,
+  "registre": "proche",
+  "texte": "À la partie de tarot de dimanche, personne n'a voulu garder un œil sur la petite pendant que je jouais, et tout le monde a trouvé normal que je me lève à chaque pli."
+ },
+ {
+  "id": 1000,
+  "registre": "professionnel",
+  "texte": "Au sujet de la semaine chez mon père, espèce d'incapable, si vous aviez lu le carnet de liaison, vous auriez su qu'il prend ses cachets à midi et non au petit déjeuner."
+ },
+ {
+  "id": 1536,
+  "registre": "professionnel",
+  "texte": "Je ne pourrai pas répondre à ta question sur les congés avant jeudi, le temps de vérifier auprès du service, mais je la note tout de suite."
+ },
+ {
+  "id": 469,
+  "registre": "proche",
+  "texte": "La balade jusqu'au belvédère était chouette, et puis moi qui n'avais pas de quoi m'offrir à boire, j'ai eu bien soif en vous regardant."
+ },
+ {
+  "id": 238,
+  "registre": "professionnel",
+  "texte": "Salut, j'ai vu tes diapos pour vendredi, c gentil de me les avoir montrées et le plan il se tient à peu près, mais parler devant le directeur c'est pas ton truc, tu vas bafouiller comme la dernière fois, ça sert à rien de répéter, tu y arrives pas."
+ },
+ {
+  "id": 428,
+  "registre": "professionnel",
+  "texte": "merci pour le café de tout a lheure, cetait tres gentil, par contre la coloration que vous avez faite a la cliente de dix heures est complètement ratée et il faudra la reprendre"
+ },
+ {
+  "id": 1933,
+  "registre": "proche",
+  "texte": "Le poste à la mairie n'est pas mieux payé que celui de la clinique, mais il ne t'oblige à aucune garde le week-end, donc pour ton moral je le trouve plus intéressant."
+ },
+ {
+  "id": 409,
+  "registre": "professionnel",
+  "texte": "bienvenue dans l équipe, ta salle est la 204 et les clés sont a la loge, mais tu dois savoir qu on ne part pas sans ranger les chaises quand on est un adulte responsable"
+ },
+ {
+  "id": 1530,
+  "registre": "proche",
+  "texte": "si tu avais regardé la météo avant de proposer la balade, j'aurais pas pris la poussette et on serait pas rentrés trempés avec le petit qui grelotte, donc me dis pas que c'est ma faute"
+ },
+ {
+  "id": 7,
+  "registre": "proche",
+  "texte": "Alors comme ça Monsieur vit à Montréal depuis septembre, les cours ont repris ici, et si Sa Grandeur daigne trouver cinq minutes entre deux poutines, je serais curieux de savoir comment se passe ton stage."
+ },
+ {
+  "id": 40,
+  "registre": "professionnel",
+  "texte": "Avant que je parte, tu as bien noté que les dossiers en cours doivent être transmis à l'équipe avant le 15, avec la liste des clients à relancer et les accès au serveur ?"
+ },
+ {
+  "id": 451,
+  "registre": "professionnel",
+  "texte": "Si tu veux bien, je peux te montrer jeudi comment je range les notes de frais de l'association étudiante dans le tableur, mais seulement si cela t'arrange, puisque tu t'en sors déjà très bien avec les subventions et que tu auras peut-être une méthode plus rapide à m'apprendre en retour."
+ },
+ {
+  "id": 1789,
+  "registre": "professionnel",
+  "texte": "bonjour madame, pour la coupe du mariage je préfère qu'on garde de la longueur et un chignon bas plutôt que des boucles, si cela vous convient bien sûr, j'apporterai la barrette de ma grand mère et je peux venir un peu plus tôt le matin"
+ },
+ {
+  "id": 1179,
+  "registre": "proche",
+  "texte": "Si cela vous convient, je partirai demain à sept heures dix au lieu de sept heures trente, car la déviation près du pont rallonge le trajet d'un bon quart d'heure."
+ },
+ {
+  "id": 1057,
+  "registre": "formel",
+  "texte": "Alors on a réservé pour quatre à 20 h et on attend encore la table, avec tout le respect que je vous dois vous savez clairement pas faire tourner une salle."
+ },
+ {
+  "id": 1411,
+  "registre": "formel",
+  "texte": "bonjour, je voudrais envoyer chaque mois un petit paquet de confitures à mon fils à la réunion, quel serait le tarif le moins cher et faut il déclarer le contenu a la poste"
+ },
+ {
+  "id": 898,
+  "registre": "formel",
+  "texte": "bonjour, est ce que la salle polyvalente serait disponible le 14 juin pour le bapteme de ma fille, et si oui pourriez vous me préciser le tarif à la demi journée, le montant de la caution ainsi que la capacité maximale assise, merci d'avance, cordialement"
+ },
+ {
+  "id": 1425,
+  "registre": "professionnel",
+  "texte": "Monsieur, permettez-moi de vous signaler mon inquiétude au sujet de Karim, qui manipule seul les solvants tard le soir depuis deux semaines, semble très fatigué et ne porte pas toujours ses lunettes, merci de voir avec l'équipe s'il peut être accompagné pendant ces séances."
+ },
+ {
+  "id": 1132,
+  "registre": "proche",
+  "texte": "J'ai raté mon code hier après-midi, à deux petites fautes près, et la monitrice m'a dit que je pouvais le repasser dans trois semaines sans repayer toute l'inscription."
+ },
+ {
+  "id": 456,
+  "registre": "formel",
+  "texte": "Alors voilà, j'ai le projet de partir en échange en Irlande cet été, donc je vais avoir besoin d'un passeport, et comme je suis mineur, mes parents viendront avec moi déposer le dossier, on voulait savoir s'il faut prendre rendez-vous bien avant les vacances."
+ },
+ {
+  "id": 919,
+  "registre": "formel",
+  "texte": "Alors pour la carte grise, je sais pas si le guichet était fermé exprès ou quoi, je pense pas du tout, c'est sûrement un jour férié que j'avais oublié de vérifier."
+ },
+ {
+  "id": 1812,
+  "registre": "proche",
+  "texte": "J'ai bien compris que vous étiez prêt à huit heures, de mon côté le bus avait dix minutes de retard à cause de la neige."
+ },
+ {
+  "id": 210,
+  "registre": "formel",
+  "texte": "Je ne vois sur place ni rallonge électrique ni vestiaire, la salle contient seulement douze tables pliantes, quarante chaises empilées et un évier dans le fond, je vous envoie les photos avant de confirmer la location."
+ },
+ {
+  "id": 1333,
+  "registre": "proche",
+  "texte": "Là je roule derrière un tracteur sur la départementale, j'ai les planches dans la remorque et Karim à côté de moi, et si ça continue à cette allure on sera à l'atelier vers neuf heures."
+ },
+ {
+  "id": 1366,
+  "registre": "professionnel",
+  "texte": "Je ne peux pas encaisser la commande sans le bon signé, la procédure du magasin l'exige, envoie-le moi quand tu l'as."
+ },
+ {
+  "id": 1747,
+  "registre": "formel",
+  "texte": "bonjour, ma petite fille a raté l'audition de piano samedi, elle pleure encore, et cest a cause de vous qui avez envoyé le mauvais horaire"
+ },
+ {
+  "id": 685,
+  "registre": "proche",
+  "texte": "Je travaille de nuit jusqu'à jeudi, et il me semble avoir laissé mon stéthoscope bordeaux dans ta voiture, sans doute sur la banquette arrière, près de la couverture, alors peux-tu le déposer à l'accueil de mon service quand tu passeras devant, ou me le rapporter dimanche au déjeuner si tu n'en as pas l'occasion avant ?"
+ },
+ {
+  "id": 1782,
+  "registre": "formel",
+  "texte": "Désolée de vous embêter, mais je me suis sentie un peu perdue devant vos nouveaux bacs colorés, pourriez-vous me redire lequel prend le carton ?"
+ },
+ {
+  "id": 568,
+  "registre": "formel",
+  "texte": "Une dame à la caisse disait hier que le guide était un âne, moi j'ai trouvé ses explications claires et j'ai voulu vous le signaler."
+ },
+ {
+  "id": 1609,
+  "registre": "formel",
+  "texte": "bonjour le remboursement des lunettes de mon fils est toujours pas arrivé et la moi je dis nooooon, pas encore un mois a attendre"
+ },
+ {
+  "id": 608,
+  "registre": "formel",
+  "texte": "J'ai consulté les délais de traitement de l'an passé, qui étaient un peu plus courts à la scolarité de droit qu'à celle de lettres, et j'ai déposé mon dossier de bourse hier, avec les trois pièces demandées, pourriez-vous m'indiquer quand une réponse est attendue ?"
+ },
+ {
+  "id": 1784,
+  "registre": "formel",
+  "texte": "Pour la fête de la rue, qui se prépare en ce moment, j'aimerais mieux un goûter l'après-midi qu'un apéritif le soir, si vous le permettez."
+ },
+ {
+  "id": 1627,
+  "registre": "formel",
+  "texte": "Bonjour, mon rendez-vous de vendredi pour le rappel de la chienne, c'est bien à dix heures, parce que je voulais vous dire que je viens ?"
+ },
+ {
+  "id": 1045,
+  "registre": "proche",
+  "texte": "Hier chez mamie les petits ont fait des crêpes et elle leur a raconté son école, moi je me suis sentie toute gaga à les regarder tous les trois serrés sur le banc."
+ },
+ {
+  "id": 804,
+  "registre": "formel",
+  "texte": "J'ai vu que le robinet du compteur avait été remplacé hier, c'est un joint posé proprement et le travail a été rapide, mais franchement le reste est bâclé, le raccord fuit, le sol est resté trempé et le bouchon du regard n'a même pas été remis en place."
+ },
+ {
+  "id": 1704,
+  "registre": "proche",
+  "texte": "Je t'ai envoyé un mot ce matin pour prévenir que l'orage avait coupé la route du col, nous sommes partis une heure plus tard et j'en suis vraiment désolée."
+ },
+ {
+  "id": 1278,
+  "registre": "formel",
+  "texte": "bjr, je voulais vs écrire au sujet du suivi de notre lapin, l'accueil au cabinet est tjrs très gentil et je vs en remercie, mais les soins sont vraiment bâclés et décevants"
+ },
+ {
+  "id": 1917,
+  "registre": "formel",
+  "texte": "C'est donc si difficile de répondre à un parent d'élève, quand j'ai demandé ce certificat de scolarité il y a trois semaines ?"
+ },
+ {
+  "id": 1883,
+  "registre": "proche",
+  "texte": "Pour nos appels, je préférerai le dimanche matin, quand il sera déjà le soir chez toi et que nous aurons tous deux le temps."
+ },
+ {
+  "id": 886,
+  "registre": "proche",
+  "texte": "bonjour, pr le parapluie bleu que vous cherchez, à mon avis la cliente de ce matin l'a pris par erreur, parce qu'elle avait le même en arrivant et qu'il en reste un tout abîmé près du comptoir, je lui passe un coup de fil dès que j'ai fermé la boutique"
+ },
+ {
+  "id": 1489,
+  "registre": "professionnel",
+  "texte": "Je vous ai préparé la liste des patients et les horaires, mais si je suis aussi tendue ce matin, c'est vous qui me mettez dans cet état, excusez-moi de vous le dire."
+ },
+ {
+  "id": 1385,
+  "registre": "proche",
+  "texte": "Chère Hélène, si vous le souhaitez, je vous accompagnerai à la retoucherie mardi, et je vous dirai volontiers mon avis sur la longueur de la robe seulement quand vous me le demanderez."
+ },
+ {
+  "id": 850,
+  "registre": "formel",
+  "texte": "bonjour madame, d'apres le calendrier de la communauté de communes la collecte des encombrants aura lieu le 12 janvier, donc si votre matelas reste dehors avant cette date il risque d'etre mouillé, je vous conseille seulement de le garder au garage jusqu'a la veille, avec plaisir si vous voulez un coup de main"
+ },
+ {
+  "id": 1172,
+  "registre": "formel",
+  "texte": "Franchement les travaux devant chez nous, ça me stresse pour ma petite sœur, je veux pas qu'elle traverse toute seule au niveau de la tranchée, est-ce qu'il y aura un passage sécurisé pour les piétons, parce que là j'en vois pas pour aller au collège, c'est pas rassurant du tout."
+ },
+ {
+  "id": 1950,
+  "registre": "professionnel",
+  "texte": "Bonjour, est-il bien clair pour tout le monde que les rendez-vous annulés moins de vingt-quatre heures à l'avance sont facturés à moitié à partir de lundi, et que les retards de plus de quinze minutes entraînent un report, merci de le rappeler aux clientes quand vous confirmez par téléphone ?"
+ },
+ {
+  "id": 53,
+  "registre": "proche",
+  "texte": "Merci d'avoir gardé la petite samedi, mais quand j'ai proposé qu'on annule le pique-nique à cause de l'orage, tu pensais que je cherchais juste à voir moins ta famille."
+ },
+ {
+  "id": 710,
+  "registre": "proche",
+  "texte": "Je ne veux pas t'embêter avec ça, mais depuis que tu ne regardes plus les albums avec nous, je me demande si tu vas bien."
+ },
+ {
+  "id": 1271,
+  "registre": "formel",
+  "texte": "bravo la mairie, si cest comme ca les travaux de la rue seront finis en 2040, quelle organisation exemplaire, on admire tous le trou devant ma porte depuis des semaines"
+ },
+ {
+  "id": 748,
+  "registre": "proche",
+  "texte": "Hier la soirée jeux était très sympathique, mais après tout ce que j'ai fait pour toi quand tu as déménagé, tu pourrais au moins me laisser choisir la partie ce samedi."
+ },
+ {
+  "id": 1654,
+  "registre": "proche",
+  "texte": "Le gros crapaud qui loge sous la brouette est revenu, on l'appelle le vieux Gaston, faudra faire gaffe avec la tondeuse parce qu'il est pas rapide le bonhomme."
+ },
+ {
+  "id": 714,
+  "registre": "formel",
+  "texte": "Je peux pas faire comme si de rien n'était, tu m'as vraiment fait de la peine avec cette histoire de liste pour le conseil municipal et je ne sais pas comment m'en remettre."
+ },
+ {
+  "id": 1996,
+  "registre": "formel",
+  "texte": "bonjour, jai rendu les clefs de la salle en oubliant de fermer le robinet de la cuisine, je repasse ce soir pour vérifier"
+ },
+ {
+  "id": 1956,
+  "registre": "formel",
+  "texte": "J'ai rapporté le mixeur avec le ticket, mais au comptoir je me suis sentie prise pour une idiote, alors que je voulais juste un échange."
+ },
+ {
+  "id": 20,
+  "registre": "professionnel",
+  "texte": "Bonjour Madame Lefèvre, je reprends à partir de lundi les dossiers que vous suiviez avant votre changement de poste et je me permets de vous demander, sans aucune urgence, quels sont selon vous les points qui demandent le plus d'attention dans les prochaines semaines, ainsi que les interlocuteurs que vous me conseillez de rencontrer."
+ },
+ {
+  "id": 926,
+  "registre": "professionnel",
+  "texte": "Franchement c'est nickel, juste un tout petit truc de rien, le nouveau aura peut-être pas ses codes lundi, mais bon, ça ira sûrement."
+ },
+ {
+  "id": 39,
+  "registre": "formel",
+  "texte": "Je vous remercie pour la table réservée samedi soir, le repas était bon, cependant votre manière de soupçonner chaque client de vouloir partir sans payer relève, à mon sens, d'une véritable paranoïa qui mériterait d'être soignée."
+ },
+ {
+  "id": 1796,
+  "registre": "professionnel",
+  "texte": "bonjour a toute l'équipe, le bac de retour était plein ce matin et plusieurs albums n'avaient pas encore été enregistrés, je les ai passés au logiciel avant l'ouverture, merci de me dire si je dois continuer jeudi avec le reste, ce sera avec plaisir"
+ }
+]
