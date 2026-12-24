@@ -1546,5 +1546,66 @@
    "conseil": "Vous formulez clairement votre demande de remboursement et l'échéance souhaitée. Pour favoriser une réponse dans ce cadre professionnel, vous pouvez vous en tenir à l'attente constatée et à cette demande, sans jugement global ni intention prêtée.",
    "alerte": "aucune"
   }
+ },
+ {
+  "nom": "exemple:voisin",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-24",
+  "cout": 7676,
+  "cout_connu": true,
+  "duree": 6.6,
+  "erreur": null,
+  "demande": {
+   "registre": "formel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Soit vous le faites taire, soit j'appelle la mairie.",
+     "signale": [
+      "D1"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Merci d'avance pour votre immense sens du respect.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "D1",
+      "D2"
+     ],
+     "remarque": "Vous présentez le recours à la mairie comme une menace dans une alternative qui ferme la discussion."
+    },
+    {
+     "n": 3,
+     "verdict": "manque",
+     "criteres": [
+      "F1",
+      "A3"
+     ],
+     "remarque": "Vous semblez feindre un compliment pour mettre en cause le respect de votre voisin, ce qui risque de le braquer."
+    }
+   ],
+   "conseil": "Vous partez d'un constat précis qui permet de comprendre le problème. Pour obtenir une réduction des aboiements, vous gagneriez à formuler une demande concrète et à laisser une place à la discussion, sans alternative menaçante ni compliment sarcastique.",
+   "alerte": "aucune"
+  }
  }
 ]

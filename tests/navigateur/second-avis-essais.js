@@ -74,7 +74,7 @@
 
   // Une piste que le LLM n'a pas retenue disparaît.
   $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Soit vous le faites taire, soit j'appelle la mairie.");
+  taper("Soit vous déplacez la voiture, soit je préviens la mairie.");
   egal($$("#calque .a-verifier").length, 1, "piste avant l'avis");
   REPONSES["/api/avis"] = [200, { phrases: [{ n: 1, verdict: "rien", criteres: [], remarque: "" }], conseil: "Rien.", alerte: "aucune", modele: "m", source: "direct" }];
   bouton.click(); await attendre(20);

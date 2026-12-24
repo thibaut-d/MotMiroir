@@ -153,7 +153,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "formel",
   "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines. Soit vous le faites taire, soit j'appelle la mairie. Merci d'avance pour votre immense sens du respect.",
   "avis": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "formel",
@@ -166,7 +166,9 @@ window.MOTMIROIR_EXEMPLES = [
      {
       "n": 2,
       "texte": "Soit vous le faites taire, soit j'appelle la mairie.",
-      "signale": []
+      "signale": [
+       "D1"
+      ]
      },
      {
       "n": 3,
@@ -185,7 +187,7 @@ window.MOTMIROIR_EXEMPLES = [
      },
      {
       "n": 2,
-      "verdict": "manque",
+      "verdict": "confirme",
       "criteres": [
        "D1",
        "D2"
@@ -199,10 +201,10 @@ window.MOTMIROIR_EXEMPLES = [
        "F1",
        "A3"
       ],
-      "remarque": "Vous semblez feindre un compliment pour reprocher un manque de respect, ce qui risque de braquer votre destinataire."
+      "remarque": "Vous semblez feindre un compliment pour mettre en cause le respect de votre voisin, ce qui risque de le braquer."
      }
     ],
-    "conseil": "Vous posez clairement le problème et sa durée dans la première phrase. Pour obtenir une réduction des aboiements, vous gagneriez à formuler une demande concrète et à laisser une place à la réponse, sans alternative menaçante ni compliment ironique. Vous pouvez évoquer une démarche auprès de la mairie sans en faire un moyen de pression.",
+    "conseil": "Vous partez d'un constat précis qui permet de comprendre le problème. Pour obtenir une réduction des aboiements, vous gagneriez à formuler une demande concrète et à laisser une place à la discussion, sans alternative menaçante ni compliment sarcastique.",
     "alerte": "aucune"
    }
   }

@@ -72,14 +72,14 @@
   // Un critère très probable, non confirmé : une piste, sans couleur. Le registre compte dans le score.
   taper("Dégage.");
   egal([$$("#calque .a-verifier").length, $("#fiche").hidden], [0, true], "pas de piste sous le seuil");
-  taper("Soit vous le faites taire, soit j'appelle la mairie.");
+  taper("Soit vous déplacez la voiture, soit je préviens la mairie.");
   $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
   egal([signalees().length, $("#fiche").hidden, $$("#calque .a-verifier").length], [0, false, 1], "piste : fiche sans couleur");
   vrai($("#fiche .niveau").offsetHeight >= 24 && getComputedStyle($("#fiche .niveau"), "::after").content === "none", "piste : le badge garde sa forme");
   egal($("#resume").textContent, "Rien de net, mais une piste à vérifier.", "piste : résumé");
   vrai(texteFiche().includes("Piste à vérifier") && texteFiche().includes(G.criteres.D1.libelle + " ?") && texteFiche().includes(G.criteres.D1.court), "piste : doute et conseil");
   vrai($("#fiche .citee") && $("#fiche .citee").textContent.includes("la mairie"), "piste : la phrase est rappelée");
-  taper("Tu mens. Soit vous le faites taire, soit j'appelle la mairie.");
+  taper("Tu mens. Soit vous déplacez la voiture, soit je préviens la mairie.");
   egal($("#resume").textContent, "1 phrase à revoir sur 2, et une piste à vérifier.", "piste et phrase signalée");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
   taper("Tu exagères.");

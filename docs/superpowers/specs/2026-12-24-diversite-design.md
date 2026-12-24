@@ -52,3 +52,7 @@ Les quatre conditions sont remplies par les deux ; s a la meilleure note.
 **Plis, pour information.** s : problèmes repérés −0,1 point, fausses alertes −0,3, objectif −0,004, précision −1,0 ; tous ces intervalles contiennent zéro. Les plus fortes baisses par critère : C3 −5,0 points, B2 −4,3, F4 −2,8. La base de référence ne les confirme pas (C3 : 35 et 35 sur 40 ; B2 : 32 puis 34 sur 39 ; F4 : 36 puis 35 sur 39).
 
 **Anciens contrôles déjà ouverts, pour information.** Problèmes colorés : 423 sur 444, contre 414. Anodines colorées : 83 sur 297, contre 76. Le gain sur les anodines ne s'y retrouve donc pas, comme pour q. La cause n'est pas établie ; le lot diversité partage la méthode de rédaction de la base de référence, ce qui peut flatter le gain mesuré.
+
+## Adoption de s (24 décembre 2026)
+
+Le porteur a accepté l'adoption, après avoir vu les réserves ci-dessus. Le modèle livré est refait par `entrainement.mesure_vocabulaire --adopter` ; ses poids et son seuil (0,428) sont ceux du s mesuré ici. L'exemple « voisin » de la page a reçu un nouvel avis du LLM, car le modèle y signale maintenant D1.

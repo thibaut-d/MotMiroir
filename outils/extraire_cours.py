@@ -43,7 +43,7 @@ FAMILLES = {"m": "Mots", "b": "Paires de mots voisins", "c": "Groupes de trois l
 MATRICE = ("m:tu", "m:bus", "m:toujours", "b:tu_arrives", "b:en_retard", "c:ret", "m:merci", "t:?")
 CARTE = ("m:tu", "m:toujours", "m:jamais", "m:si", "m:merci", "m:espece", "t:maj", "t:?")
 QUESTIONS = (("rouge", "Problème"), ("A2", "Insulte"), ("B3", "Général."), ("D1", "Menace"), ("C1", "Reproche"))
-AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe")
+AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse")
 
 
 def empreinte(octets):
@@ -346,7 +346,7 @@ def valeurs():
         "« Tu es un ange. » est colorée": p_ange >= mo.seuil,
         "le chien et l'homme ont la même probabilité": abs(p_chien - p_homme) < 1e-9 and set(traits(CHIEN, REGISTRE)) != set(traits(HOMME, REGISTRE)),
         "« tu » pousse vers oui": mo.w("m:tu") > 0,
-        "« toujours » compte dix fois moins pour le problème que pour la généralisation": 0 < 10 * mo.mot("toujours") < mo.mot("toujours", "B3"),
+        "« toujours » compte cinq fois moins pour le problème que pour la généralisation": 0 < 5 * mo.mot("toujours") < mo.mot("toujours", "B3"),
         "« ? » pousse vers non pour l'insulte et la menace": max(mo.w("t:?", "A2"), mo.w("t:?", "D1")) < -0.4,
         "« si » pousse vers la menace": mo.w("m:si", "D1") > 0.2,
         "un prénom est l'un des dix indices qui rassurent le plus": prenom <= sorted(mo.poids["rouge"].values())[9],
