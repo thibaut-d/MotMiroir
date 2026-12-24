@@ -4,7 +4,7 @@ Statut au 22 décembre 2026 : texte accepté, publication reportée à une péri
 
 Vérifié le 22 décembre 2026 sur 15 vrais appels à GPT-6.1 Sol : de 0,14 à 0,74 centime par avis, et le LLM corrige bien le compliment et l'ironie des exemples. Le site est en ligne.
 
-**Nom et chiffres repris le 24 décembre 2026**, d'après la version 4 du modèle, en ligne. Le reste du texte n'a pas changé. À relire par le porteur : la phrase sur les 15 % et les 30 %, et celle sur le corpus de 2021. `tests/test_textes.py` échoue si un chiffre ou l'exemple devient faux.
+**Nom et chiffres repris le 24 décembre 2026**, d'après la version 4 du modèle, en ligne. Le reste du texte n'a pas changé. À relire par le porteur : la phrase sur les 15 % et les 30 %. La phrase sur les données d'apprentissage a été retirée à sa demande ; la page Méthode les décrit. `tests/test_textes.py` échoue si un chiffre ou l'exemple devient faux.
 
 ---
 
@@ -18,7 +18,7 @@ Mon petit modèle ne comprend rien à ce qu'il lit. « Tu es un ange » l'inqui�
 
 Ce qui m'a le plus servi : écrire ma règle de décision avant de mesurer. Plusieurs de mes idées n'y ont pas survécu, et je les raconte aussi.
 
-Il a appris sur des textes fictifs, écrits et étiquetés par des LLM, et sur un corpus annoté en 2021. Il me reste à voir ce que cela donne dans la vraie vie.
+Je ne l'ai pas encore mesuré sur de vrais messages. Il me reste à voir ce que cela donne dans la vraie vie.
 
 À essayer ici : https://pesemots.seedwy.com
 
