@@ -33,9 +33,10 @@ from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, repe
 N = mv.C + "vocabulaire/"
 EN_LIGNE, LIVRE = "N+llm+ajout-n", "app/modele-donnees.js"
 DIVERSES = ("s", "t")  # q plus le lot « diversite » : chaque phrase pèse comme aujourd'hui (s), ou l'ajout garde le poids total qu'il a dans q (t)
+LONGUES = ("u", "v")  # s plus le lot « longues » : même choix de poids que s et t
 VARIANTES = {"q": None, "r": 1.5}  # poids total de l'ajout, rapporté à la base ; None : chaque phrase pèse comme aujourd'hui
 ANCIENS = ("ancien", "menaces", "parle")
-AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-")
+AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-", "longue-")
 TETES = frozenset(n for n in libelles() if not n.startswith("P")) | {"rouge"}
 
 
@@ -60,9 +61,12 @@ def apprendre(variante, numero=None, avec_donnees=False):
     exs = [e for e in exemples(V1 + "base.jsonl") if e["split"] != "test"]
     messages = {e["message"] for e in exs}
     voc = [] if variante == "en ligne" else vocabulaire(N + "apprentissage.jsonl") + vocabulaire(C + "classes/apprentissage.jsonl", "classe")
-    n_q = len(voc)
-    if variante in DIVERSES:
+    avant = len(voc)
+    if variante in DIVERSES + LONGUES:
         voc += vocabulaire(C + "diversite/apprentissage.jsonl", "diverse")
+    if variante in LONGUES:
+        avant = len(voc)
+        voc += vocabulaire(C + "longues/apprentissage.jsonl", "longue")
     originaux, donnees, evaluation = donnees_du_pli(
         exs, messages if numero is None else plis(messages)[numero][0], EN_LIGNE,
         variantes_llm(V1 + "augmentation/positifs/positifs.jsonl"), numero or 0,
@@ -73,8 +77,8 @@ def apprendre(variante, numero=None, avec_donnees=False):
         parlees=ajoutees(C + "parle/apprentissage.jsonl", "parlee") + voc)
     # donnees_du_pli donne à l'ajout 1,5 fois la base, vocabulaire compris.
     n = sum(str(e["message"]).startswith(AJOUTS) for e in donnees)
-    gardees = n - len(voc) + n_q if variante == "t" else n  # phrases qui fixent le poids total
-    part = (VARIANTES.get(variante, None if variante in DIVERSES else 1.5) or 1.5 * gardees / (n - len(voc))) / 1.5
+    gardees = n - len(voc) + avant if variante in ("t", "v") else n  # phrases qui fixent le poids total
+    part = (VARIANTES.get(variante, None if variante in DIVERSES + LONGUES else 1.5) or 1.5 * gardees / (n - len(voc))) / 1.5
     donnees = [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees]
     modele, _ = ajuster(originaux, donnees, evaluation or originaux[:1], graine=1, **REGLAGES)
     modele = elaguer(modele, ELAGAGE)
@@ -175,19 +179,19 @@ def mesurer_calibrees(sortie):
     rendre_compte(r)
 
 
-def mesurer_diverses(dossier, sortie):
-    """Règle : docs/superpowers/specs/2026-12-24-diversite-design.md. Les plis informent ; la base de référence décide."""
+def mesurer_diverses(dossier, sortie, variantes=DIVERSES, precedent=PRECEDENT):
+    """Règle : docs/superpowers/specs/2026-12-24-diversite-design.md, puis phrases-longues. Les plis informent ; les bases de test décident."""
     with ProcessPoolExecutor(10) as e:
-        finals = {v: e.submit(apprendre, v) for v in DIVERSES}
-        c = calibrer_variantes(e, DIVERSES)
-        for v in DIVERSES:
+        finals = {v: e.submit(apprendre, v) for v in variantes}
+        c = calibrer_variantes(e, variantes)
+        for v in variantes:
             exporter(au_seuil(finals[v].result()[0], c[v]["seuil"]), str(Path(dossier) / f"{v}.js"))
-    mesures = {v: [c[v]["plis"][str(n)] for n in range(25)] for v in DIVERSES}
-    stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"][PRECEDENT]
-    mesures[PRECEDENT] = [stockes[str(n)] for n in range(25)]
-    for v in DIVERSES:
-        c[v]["ecarts"] = {k: [round(x, 4) for x in ecart(mesures, v, PRECEDENT, k)] for k in ("objectif", "fausses_alertes", "rouge_rappel", "rouge_precision", "familles_f1_macro")}
-        c[v]["pertes"] = {g: round(x, 3) for g, x in pertes(mesures, v, PRECEDENT).items()}
+    mesures = {v: [c[v]["plis"][str(n)] for n in range(25)] for v in variantes}
+    stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"][precedent]
+    mesures[precedent] = [stockes[str(n)] for n in range(25)]
+    for v in variantes:
+        c[v]["ecarts"] = {k: [round(x, 4) for x in ecart(mesures, v, precedent, k)] for k in ("objectif", "fausses_alertes", "rouge_rappel", "rouge_precision", "familles_f1_macro")}
+        c[v]["pertes"] = {g: round(x, 3) for g, x in pertes(mesures, v, precedent).items()}
         print(v, c[v]["seuil"], c[v]["taux"], c[v]["ecarts"], sorted((x, g) for g, x in c[v]["pertes"].items())[:7])
     mv.ecrire(sortie, c)
 
@@ -224,6 +228,8 @@ def main(args):
         return adopter()
     if args[0] == "--diversite":
         return mesurer_diverses(*args[1:])
+    if args[0] == "--longues":
+        return mesurer_diverses(*args[1:], LONGUES, ENRICHI)
     if args[0] == "--calibrer":
         return mesurer_calibrees(args[1])
     if args[0] == "--exporter":

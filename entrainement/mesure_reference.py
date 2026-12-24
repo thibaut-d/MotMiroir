@@ -1,6 +1,7 @@
 """Compare des modèles au modèle en ligne sur la base de référence. N'affiche que des décomptes.
 
 Usage : python -m entrainement.mesure_reference SORTIE.json NOM=MODELE.js [NOM=MODELE.js …]
+        python -m entrainement.mesure_reference --sur BASE.jsonl SORTIE.json NOM=MODELE.js   (une autre base de test, mêmes calculs)
         python -m entrainement.mesure_reference --livre   (décompte du modèle livré seul, cité par le site)
 Règle : docs/superpowers/specs/2026-12-24-base-reference-design.md
 """
@@ -86,8 +87,8 @@ def decompte(phrases, o):
             "criteres": {c: [int(o[i, 0].sum()), int(o[i, 1].sum()), len(i)] for c, i in classes(phrases).items()}}
 
 
-def lire():
-    return [p for p in map(json.loads, Path(REFERENCE).read_text(encoding="utf-8").splitlines()) if not p["rejets"]]
+def lire(base=REFERENCE):
+    return [p for p in map(json.loads, Path(base).read_text(encoding="utf-8").splitlines()) if not p["rejets"]]
 
 
 def mesurer_livre():
@@ -111,7 +112,10 @@ def mesurer_livre():
 def main(sortie, *modeles):
     if sortie == "--livre":
         return mesurer_livre()
-    phrases = lire()
+    base = REFERENCE
+    if sortie == "--sur":
+        base, sortie, *modeles = modeles
+    phrases = lire(base)
     chemins = {"en ligne": LIVRE, **dict(m.split("=", 1) for m in modeles)}
     vues = {n: observer(charger_modele(f), phrases) for n, f in chemins.items()}
     r = {n: {"octets": len(gzip.compress(Path(f).read_bytes(), 9)), "seuil": charger_modele(f)["tetes"]["rouge"]["seuil"], **decompte(phrases, vues[n])} for n, f in chemins.items()}
