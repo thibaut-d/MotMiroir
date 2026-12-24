@@ -7,7 +7,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "professionnel",
   "texte": "Salut Karim. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?",
   "avis": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "professionnel",
@@ -22,14 +22,13 @@ window.MOTMIROIR_EXEMPLES = [
       "texte": "Tu arrives toujours en retard aux réunions.",
       "signale": [
        "B3",
-       "C"
+       "C1"
       ]
      },
      {
       "n": 3,
       "texte": "Tu ne préviens jamais personne.",
       "signale": [
-       "A1",
        "B3"
       ]
      },
@@ -54,7 +53,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous présentez les retards comme systématiques, ce qui risque de détourner la discussion vers des exceptions."
+      "remarque": "Avec « toujours », vous généralisez les retards sans préciser les réunions concernées, ce qui peut susciter une contestation."
      },
      {
       "n": 3,
@@ -62,7 +61,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous généralisez l'absence de préavis avec « jamais personne », ce qui peut susciter une réaction défensive."
+      "remarque": "Avec « jamais personne », vous formulez un reproche absolu qui risque de détourner la discussion vers les exceptions."
      },
      {
       "n": 4,
@@ -71,7 +70,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous proposez un échange clair et ouvert, adapté au cadre professionnel. Pour que votre remarque sur les retards soit mieux entendue, appuyez-vous sur des réunions précises plutôt que sur des formulations absolues. Vous pouvez aussi préciser ce que vous attendez concernant les horaires et les préavis.",
+    "conseil": "Vous proposez clairement un échange, ce qui facilite le dialogue dans ce cadre professionnel. Vous gagneriez à appuyer vos remarques sur des retards précis et à préciser ce que vous souhaitez convenir concernant la ponctualité et la prévenance.",
     "alerte": "aucune"
    }
   }
@@ -214,7 +213,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "professionnel",
   "texte": "Madame, j'attends ma commande depuis le 3 décembre. Votre service est lamentable. Vous me prenez vraiment pour un idiot. Je souhaite être remboursé avant vendredi.",
   "avis": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "professionnel",
@@ -235,8 +234,7 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 3,
       "texte": "Vous me prenez vraiment pour un idiot.",
       "signale": [
-       "A",
-       "B"
+       "B2"
       ]
      },
      {
@@ -260,7 +258,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B1"
       ],
-      "remarque": "Vous portez un jugement global sur le service sans préciser les faits qui le justifient."
+      "remarque": "Vous portez un jugement global sur le service sans préciser les faits qui le fondent au-delà de l'attente signalée."
      },
      {
       "n": 3,
@@ -268,7 +266,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B2"
       ],
-      "remarque": "Vous attribuez à votre interlocutrice une attitude méprisante envers vous, ce qui risque de braquer l'échange."
+      "remarque": "Vous attribuez à votre interlocutrice une intention méprisante, ce qui risque de déplacer l'échange vers un conflit personnel."
      },
      {
       "n": 4,
@@ -277,7 +275,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous formulez clairement votre demande de remboursement et le délai souhaité. Pour faciliter son traitement, vous gagneriez à vous en tenir à l'attente depuis le 3 décembre et aux éventuelles démarches déjà effectuées, sans jugement global ni intention prêtée.",
+    "conseil": "Vous formulez clairement votre demande de remboursement et l'échéance souhaitée. Pour favoriser une réponse dans ce cadre professionnel, vous pouvez vous en tenir à l'attente constatée et à cette demande, sans jugement global ni intention prêtée.",
     "alerte": "aucune"
    }
   }

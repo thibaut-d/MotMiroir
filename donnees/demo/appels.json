@@ -1401,5 +1401,150 @@
    "conseil": "Vous formulez clairement votre demande de remboursement et le délai souhaité. Pour faciliter son traitement, vous gagneriez à vous en tenir à l'attente depuis le 3 décembre et aux éventuelles démarches déjà effectuées, sans jugement global ni intention prêtée.",
    "alerte": "aucune"
   }
+ },
+ {
+  "nom": "exemple:collegue",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-24",
+  "cout": 7876,
+  "cout_connu": true,
+  "duree": 6.6,
+  "erreur": null,
+  "demande": {
+   "registre": "professionnel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Salut Karim.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Tu arrives toujours en retard aux réunions.",
+     "signale": [
+      "B3",
+      "C1"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Tu ne préviens jamais personne.",
+     "signale": [
+      "B3"
+     ]
+    },
+    {
+     "n": 4,
+     "texte": "Est-ce qu'on peut en parler cet après-midi ?",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Avec « toujours », vous généralisez les retards sans préciser les réunions concernées, ce qui peut susciter une contestation."
+    },
+    {
+     "n": 3,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Avec « jamais personne », vous formulez un reproche absolu qui risque de détourner la discussion vers les exceptions."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous proposez clairement un échange, ce qui facilite le dialogue dans ce cadre professionnel. Vous gagneriez à appuyer vos remarques sur des retards précis et à préciser ce que vous souhaitez convenir concernant la ponctualité et la prévenance.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "exemple:client",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-24",
+  "cout": 2525,
+  "cout_connu": true,
+  "duree": 6.8,
+  "erreur": null,
+  "demande": {
+   "registre": "professionnel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Madame, j'attends ma commande depuis le 3 décembre.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Votre service est lamentable.",
+     "signale": [
+      "B1"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Vous me prenez vraiment pour un idiot.",
+     "signale": [
+      "B2"
+     ]
+    },
+    {
+     "n": 4,
+     "texte": "Je souhaite être remboursé avant vendredi.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B1"
+     ],
+     "remarque": "Vous portez un jugement global sur le service sans préciser les faits qui le fondent au-delà de l'attente signalée."
+    },
+    {
+     "n": 3,
+     "verdict": "confirme",
+     "criteres": [
+      "B2"
+     ],
+     "remarque": "Vous attribuez à votre interlocutrice une intention méprisante, ce qui risque de déplacer l'échange vers un conflit personnel."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous formulez clairement votre demande de remboursement et l'échéance souhaitée. Pour favoriser une réponse dans ce cadre professionnel, vous pouvez vous en tenir à l'attente constatée et à cette demande, sans jugement global ni intention prêtée.",
+   "alerte": "aucune"
+  }
  }
 ]
