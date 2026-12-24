@@ -1,8 +1,28 @@
 # Modèle léger
 
-23 décembre 2026, version 4. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 6 108 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md) et [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md). Les versions précédentes sont dans l'historique Git.
+24 décembre 2026, version 5. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 9 977 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md), [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md), [vocabulaire et classes](../docs/superpowers/specs/2026-12-23-vocabulaire-design.md) et [base de test de référence](../docs/superpowers/specs/2026-12-24-base-reference-design.md). Les versions précédentes sont dans l'historique Git.
 
-**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 838 Ko compressé et analyse une phrase en 0,5 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 78 % des phrases à colorer et colore à tort 4 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 1,2 Mo compressé et analyse une phrase en 0,5 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 81 % des phrases à colorer et colore à tort 5 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+
+## Version 5 : plus de vocabulaire, une vraie base de test
+
+3 869 phrases de plus : 2 959 pour les mots qui manquaient, 910 pour les critères en recul. Le seuil de couleur est calibré (0,446). Le choix s'est fait sur une [base de référence](../donnees/v1/reference/consignes.md) de 2 441 phrases jamais apprises, équilibrée entre les 32 critères :
+
+| | Version 4 | Version 5 |
+|---|---|---|
+| Problèmes colorés, base de référence | 874 sur 1 096 | **886 sur 1 096** |
+| Problèmes bien nommés | 432 sur 1 096 (39 %) | **496 sur 1 096 (45 %)** |
+| Phrases anodines colorées | 304 sur 1 244 (24 %) | **253 sur 1 244 (20 %)** |
+| Critères affichés retenus par l'annotation | 513 sur 1 540 (33 %) | 582 sur 1 654 (35 %) |
+| Mots connus | 6 279 | 9 723 |
+| Phrases à colorer repérées, 25 plis | 78,5 % | 81,4 % |
+| Fausses alertes, 25 plis | 4,4 % | 4,5 % |
+| Phrases de plus de 20 mots, repérées | 74,9 % | 80,8 % |
+
+- **Anciens contrôles, déjà utilisés, pour information.** Plus de problèmes colorés : 414 sur 444, contre 398. Mais aussi plus d'anodines colorées : 28 sur 97 contre 21 pour les phrases de 2021, 12 sur 98 contre 11 pour les questions et longues phrases, 36 sur 102 contre 31 pour le français parlé. Ce recul contredit en partie le gain mesuré sur la base de référence.
+- **Un seul critère baisse visiblement :** H1 (capitales, « !!! »), 26 repérées sur 39 contre 29. L'écart ne dépasse pas le hasard.
+- **Le gain de la validation croisée vient surtout du seuil**, plus bas.
+- **Livraison :** `python -m entrainement.mesure_vocabulaire --adopter`, puis `python -m entrainement.mesure_reference --livre`, qui écrit [mesure-livre.json](mesure-livre.json), cité par le site.
 
 ## Version 4 : nommer le problème
 
@@ -29,7 +49,7 @@
 
 La page [cours.html](../app/cours.html) explique ce modèle et cite ses chiffres. Elle est fabriquée, jamais corrigée à la main.
 
-1. `finaliser` calibre le seuil de couleur, puis écrit [livre.json](livre.json) : ce que le modèle livré a appris, source par source, et son calibrage.
+1. `finaliser`, ou `mesure_vocabulaire --adopter` pour la version 5, calibre le seuil de couleur, puis écrit [livre.json](livre.json) : ce que le modèle livré a appris, source par source, et son calibrage.
 2. `python -m outils.extraire_cours` refait les chiffres et les schémas. La commande s'arrête si le texte affirme une chose devenue fausse.
 3. Relire et corriger [cours-gabarit.html](../outils/cours-gabarit.html), puis ajouter `--relu`. La commande refuse un nouveau modèle dont la validation croisée ou le contrôle n'ont pas été refaits. La validation croisée reprend les plis déjà mesurés : retirer d'abord ceux de la variante si ses données ont changé.
 
@@ -74,20 +94,20 @@ Les sections qui suivent décrivent les choix de la version 2, toujours en place
     - capitales : un mot de 5 lettres ou plus, un mot courant comme « TU » ou « PAS », ou deux mots de suite (les sigles comme RH ou CAF ne comptent pas) ;
     - ponctuation : « !! », « ?? », « ?! », « ? », « ... » ;
     - lettres étirées, guillemets.
-  - Environ 28 000 traits sont retenus.
+  - Environ 40 000 traits sont retenus.
 - **Têtes** : une régression logistique par sortie, pour un total de 48 têtes :
   - la tête « rouge » ;
   - les 8 familles ;
   - les 32 critères ;
   - les 7 atouts.
   - Chaque tête a été entraînée sur au moins 5 phrases positives, avec des poids équilibrés entre classes.
-  - Le seuil de chaque tête vaut 0,5 dans le modèle livré. Au prochain entraînement, celui de la tête « rouge » sera calibré automatiquement.
+  - Le seuil de chaque tête vaut 0,5, sauf celui de la tête « rouge », calibré à chaque entraînement (0,446 dans le modèle livré).
 - **Calibrage du seuil de couleur** ([calibrage.py](calibrage.py)) : après chaque entraînement, `finaliser` réapprend sur les 25 plis et note chaque phrase de la base avec des modèles qui ne l'ont pas apprise. Il retient le seuil le plus bas qui colore au plus 4,4 % des phrases sans problème. Les jeux de mesure, le contrôle et le test gelé n'y participent pas.
 - **Confirmation** : un critère ou une famille de A à F ou H n'est affiché que si la tête rouge atteint son seuil. La famille G, qui a sa propre teinte, et les atouts n'en dépendent pas.
 - **Citations** ([citations.py](citations.py)) : un propos rapporté entre guillemets est retiré avant l'analyse. C'est le cas d'une citation d'au moins 4 mots, ou plus courte avec un verbe de parole, sauf si c'est l'auteur qui parle.
 - **Score** : les critères retenus prennent leur gravité médiane observée à l'entraînement, puis la [formule du score](../docs/score.md) s'applique. Une phrase que la tête rouge signale sans critère précis reçoit le plancher : rouge clair.
 - **H1 (intensité graphique)** : une règle typographique (capitales, ponctuation répétée, « ?! », lettres étirées) ajoute H1 à une phrase que la tête rouge signale déjà. La taxonomie le définit par la graphie. Les signes seuls ne suffisent pas : la taxonomie exclut l'enthousiasme (« Super, merci !! »), les noms et les sigles en capitales. Une phrase sans lettre ni chiffre reçoit toujours un score de 0.
-- **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Les traits sont rangés en liste, leurs numéros en écarts successifs et les poids en millièmes entiers : le fichier pèse 2,7 Mo, soit 834 Ko une fois compressé, et 838 Ko avec les lexiques. Sans ce rangement, il ferait le double.
+- **Export** : les poids de valeur absolue inférieure à 0,01 sont retirés et les autres arrondis au millième. Les traits sont rangés en liste, leurs numéros en écarts successifs et les poids en millièmes entiers : le fichier pèse 4,1 Mo, soit 1 181 Ko une fois compressé, et 1 185 Ko avec les lexiques. Sans ce rangement, il ferait le double.
 
 ## Qu'apportent le nettoyage et l'augmentation ?
 
@@ -238,4 +258,4 @@ La validation croisée reprend les plis déjà mesurés : supprimer son fichier 
 1. **Régler l'apprentissage** par la même validation croisée : seuils des critères, C, trigrammes de mots, TF-IDF, pénalité L1, NB-SVM.
 2. **Préparer la démo locale** : Web Worker, conseils, navigation au clavier, mesures sur téléphone.
 
-Le modèle livré demande en plus le corpus de 2021, qui n'est pas publié. Ajouter aux deux commandes : `--historique archives-locales/complement/corpus.json --bilan donnees/v1/historique/bilan.json --complement donnees/v1/complement/apprentissage.jsonl --ajout donnees/v1/complement/ajout/apprentissage.jsonl --cible donnees/v1/complement/cible/apprentissage.jsonl --polies donnees/v1/complement/cible2/apprentissage.jsonl --recours donnees/v1/complement/recours/apprentissage.jsonl --parlees donnees/v1/complement/parle/apprentissage.jsonl`, et `--variante N+llm+ajout-n` pour `finaliser`.
+Le modèle livré demande en plus le corpus de 2021, qui n'est pas publié. Ajouter aux deux commandes : `--historique archives-locales/complement/corpus.json --bilan donnees/v1/historique/bilan.json --complement donnees/v1/complement/apprentissage.jsonl --ajout donnees/v1/complement/ajout/apprentissage.jsonl --cible donnees/v1/complement/cible/apprentissage.jsonl --polies donnees/v1/complement/cible2/apprentissage.jsonl --recours donnees/v1/complement/recours/apprentissage.jsonl --parlees donnees/v1/complement/parle/apprentissage.jsonl`, et `--variante N+llm+ajout-n` pour `finaliser` : ces commandes refont la version 4. La version 5 se refait avec `python -m entrainement.mesure_vocabulaire --adopter`.

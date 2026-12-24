@@ -70,7 +70,7 @@ class Verifications(unittest.TestCase):
             for f in ("modele-donnees.js", "index.html"):
                 self.assertEqual(gzip.decompress((dist / f"{f}.gz").read_bytes()), (dist / f).read_bytes())
             poids = sum((dist / f"{f}.gz").stat().st_size for f in ("modele-donnees.js", "lexiques.js"))
-            self.assertEqual(round(poids / 1024), 838)  # le chiffre donné sur la page
+            self.assertEqual(round(poids / 1e6, 1), 1.2)  # le chiffre donné sur la page
             self.assertFalse({"parite.html", "parite-attendu.js"} & noms)
 
 

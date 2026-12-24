@@ -4,6 +4,7 @@ Usage : python -m entrainement.mesure_vocabulaire SORTIE.json
         python -m entrainement.mesure_vocabulaire --controle VARIANTE SORTIE.json   (une seule fois)
         python -m entrainement.mesure_vocabulaire --calibrer SORTIE.json   (quatrième mesure, seuil calibré)
         python -m entrainement.mesure_vocabulaire --exporter VARIANTE MODELE.js
+        python -m entrainement.mesure_vocabulaire --adopter   (q : modèle livré, livre.json et 25 mesures détaillées)
 
 Règle : docs/superpowers/specs/2026-12-23-vocabulaire-design.md, « Troisième essai ». Une relance reprend les plis déjà mesurés.
 """
@@ -11,14 +12,16 @@ import os
 
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 
+import hashlib
 import json
 import sys
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from entrainement import mesure_vecteurs as mv
-from entrainement.calibrage import au_seuil, noter, seuil_calibre, seuils_croises, taux
-from entrainement.decision import ALERTES_COURTES, GARDE_FOU, ecart, pertes, sans_perte
+from entrainement import validation_croisee as vc
+from entrainement.calibrage import PLAFOND, au_seuil, noter, seuil_calibre, seuils_croises, taux
+from entrainement.decision import ALERTES_COURTES, ENRICHI, GARDE_FOU, ecart, pertes, sans_perte
 from entrainement.donnees import FAMILLES_ROUGES, ajoutees, courtes_retenues, exemples, historiques, variantes_llm
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, evaluer, exporter, libelles
 from entrainement.inference import analyser, charger_modele
@@ -49,8 +52,8 @@ def vocabulaire(chemin, nom="vocabulaire"):
     return sortie
 
 
-def apprendre(variante, numero=None):
-    """(modèle, évaluation). « en ligne » refait le modèle livré, sans le vocabulaire, pour vérifier ce code."""
+def apprendre(variante, numero=None, avec_donnees=False):
+    """(modèle, évaluation), et les données apprises si on les demande. « en ligne » refait le modèle livré, sans le vocabulaire, pour vérifier ce code."""
     V1, C = mv.V1, mv.C
     exs = [e for e in exemples(V1 + "base.jsonl") if e["split"] != "test"]
     messages = {e["message"] for e in exs}
@@ -68,7 +71,8 @@ def apprendre(variante, numero=None):
     part = (VARIANTES.get(variante, 1.5) or 1.5 * n / (n - len(voc))) / 1.5
     donnees = [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees]
     modele, _ = ajuster(originaux, donnees, evaluation or originaux[:1], graine=1, **REGLAGES)
-    return elaguer(modele, ELAGAGE), evaluation
+    modele = elaguer(modele, ELAGAGE)
+    return (modele, evaluation, donnees) if avec_donnees else (modele, evaluation)
 
 
 def pli(variante, numero):
@@ -165,7 +169,36 @@ def mesurer_calibrees(sortie):
     rendre_compte(r)
 
 
+def adopter(variante="q", sortie=LIVRE):
+    """Livre la variante : seuil calibré, description de ce qu'elle a appris, et 25 mesures au seuil des autres plis."""
+    from entrainement.finaliser import LIVRE as DESCRIPTION, decrire
+    with ProcessPoolExecutor(10) as e:
+        final = e.submit(apprendre, variante, None, True)
+        faits = list(e.map(apprendre_pli, [variante] * 25, range(25)))
+        notes = [f[2] for f in faits]
+        tous = [x for p in notes for x in p]
+        seuil = seuil_calibre(tous)
+        mesures = list(e.map(vc.detailler, [au_seuil(m, s) for (m, _, _), s in zip(faits, seuils_croises(notes))], [f[1] for f in faits]))
+        modele, _, donnees = final.result()
+    modele = au_seuil(modele, seuil)
+    messages = len({x["message"] for x in exemples(mv.V1 + "base.jsonl") if x["split"] != "test"})
+    modele["version"] = f"base-v1/{ENRICHI}/{messages}-messages/" + modele["version"]
+    exporter(modele, sortie)
+    calibrage = {"seuil": seuil, "plafond": PLAFOND, **{c: round(v, 4) for c, v in taux(tous, seuil).items()}}
+    texte = json.dumps({"modele": hashlib.sha256(Path(sortie).read_bytes()).hexdigest()[:16], "calibrage": calibrage, **decrire(donnees, modele["version"])}, ensure_ascii=False, indent=1)
+    DESCRIPTION.write_text(texte + "\n", encoding="utf-8", newline="\n")
+    chemin = Path("entrainement/validation-croisee.json")
+    rapport = json.loads(chemin.read_text(encoding="utf-8"))
+    rapport["mesures"][ENRICHI] = {str(n): m for n, m in enumerate(mesures)}
+    vc._ecrire(chemin, rapport)
+    print(modele["version"], seuil, calibrage)
+    for c in ("rouge_rappel", "rouge_precision", "rouge_f1", "fausses_alertes"):
+        print(c, round(sum(m[c] for m in mesures) / 25, 4))
+
+
 def main(args):
+    if args[0] == "--adopter":
+        return adopter()
     if args[0] == "--calibrer":
         return mesurer_calibrees(args[1])
     if args[0] == "--exporter":

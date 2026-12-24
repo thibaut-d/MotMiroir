@@ -82,8 +82,8 @@
   taper("Tu mens. Soit vous le faites taire, soit j'appelle la mairie.");
   egal($("#resume").textContent, "1 phrase à revoir sur 2, et une piste à vérifier.", "piste et phrase signalée");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Ta gueule.");
-  vrai(texteFiche().includes(G.familles.H.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
+  taper("Tu exagères.");
+  vrai(texteFiche().includes(G.familles.E.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
   vrai(!$("#fiche .citee"), "une seule phrase signalée : pas de rappel");
   taper("Tu mens. Ta gueule.");
   vrai($("#fiche .citee") && $("#fiche .citee").textContent.length > 5, "plusieurs phrases signalées : la phrase choisie est rappelée");
@@ -139,7 +139,7 @@
   egal([zone.value, $("#registre").value, vues()], ["Mon brouillon à moi.", "formel", ["message"]], "brouillon rendu");
   P.aller("comprendre");
   egal([vues(), $$("[data-onglet][aria-current]").map((a) => a.dataset.onglet)], [["comprendre"], ["comprendre"]], "comprendre");
-  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 78], [100, 15]], "grilles de points");
+  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 81], [100, 16]], "grilles de points");
   // Le mini-cours : ses nombres sont ceux du modèle.
   const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
   const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE, SEUIL_COULEUR = MO.tetes.rouge.seuil * 100;

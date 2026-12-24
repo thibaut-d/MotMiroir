@@ -70,3 +70,9 @@ S'il y en a deux, la meilleure note l'emporte. Les anciens jeux et les plis ne d
 Les quatre conditions sont remplies par q et r ; q a la meilleure note. H1 reste en baisse sans que l'écart dépasse le hasard (29, puis 26 et 27 sur 39).
 
 **À retenir.** Environ une anodine sur cinq reste colorée ici, contre 4,4 % hors pli : les phrases anodines de cette base sont plus variées, et la moitié ressemblent exprès à un problème. Le plafond du calibrage ne dit donc rien du taux sur des phrases vraiment nouvelles.
+
+## Adoption de q (24 décembre 2026)
+
+Le porteur a accepté l'adoption. Le modèle livré est refait par `entrainement.mesure_vocabulaire --adopter` ; ses poids et son seuil (0,446) sont ceux du q mesuré ici. Le site cite désormais la base de référence (`entrainement/mesure-livre.json`).
+
+Mesurés après la décision, pour information, les anciens contrôles déjà ouverts montrent un échange : 414 problèmes colorés sur 444 contre 398, mais 76 anodines colorées sur 297 contre 63. C'est l'inverse du gain mesuré ici sur les anodines, et il est publié sur la page Méthode.

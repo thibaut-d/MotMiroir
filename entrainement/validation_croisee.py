@@ -145,6 +145,18 @@ def reperage(modele, exs, traits_de, **affichage):
     return n
 
 
+def detailler(modele, evaluation, traits_de=pretraitement.traits, **affichage):
+    """Ce que le rapport garde d'un modèle jugé sur les phrases de son pli."""
+    m = evaluer(modele, evaluation, traits_de, **affichage)
+    return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2,
+            "rares_f1": rares_f1(m["tetes"], set(modele["tetes"])),
+            "fausses_alertes": m["fausses_alertes_sans_probleme"],
+            "rouge_f1": m["rouge_f1"], "rouge_precision": m["rouge_precision"],
+            "rouge_rappel": m["rouge_rappel"], "familles_f1_macro": m["familles_f1_macro"],
+            "reperage": reperage(modele, evaluation, traits_de, **affichage),
+            "tetes": m["tetes"], "tetes_entrainees": sorted(modele["tetes"]), "traits": len(modele["traits"])}
+
+
 def mesurer(base, positifs, paires, courtes, historique, complement, ajout, cible, polies, recours, parlees, variante, numero):
     exs = [e for e in exemples(base) if e["split"] != "test"]
     apprentissage, _ = plis({e["message"] for e in exs})[numero]
@@ -166,15 +178,7 @@ def mesurer(base, positifs, paires, courtes, historique, complement, ajout, cibl
         modele = elaguer(modele, *ELAGUEES[variante])
     # Règles d'affichage, même modèle : la confirmation, puis les citations en plus.
     affichage = {"confirmation": variante in CONFIRMEES, "citations": variante in SANS_CITATIONS}
-    m = evaluer(modele, evaluation, traits_de, **affichage)
-    return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2,
-            "rares_f1": rares_f1(m["tetes"], set(modele["tetes"])),
-            "fausses_alertes": m["fausses_alertes_sans_probleme"],
-            "rouge_f1": m["rouge_f1"], "rouge_precision": m["rouge_precision"],
-            "rouge_rappel": m["rouge_rappel"], "familles_f1_macro": m["familles_f1_macro"],
-            "reperage": reperage(modele, evaluation, traits_de, **affichage),
-            "tetes": m["tetes"], "tetes_entrainees": sorted(modele["tetes"]),
-            "phrases": len(donnees), "traits": len(modele["traits"]),
+    return {**detailler(modele, evaluation, traits_de, **affichage), "phrases": len(donnees),
             "secondes": round(time.perf_counter() - debut, 1)}
 
 

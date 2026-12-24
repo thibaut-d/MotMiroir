@@ -1,9 +1,11 @@
 """Compare des modèles au modèle en ligne sur la base de référence. N'affiche que des décomptes.
 
 Usage : python -m entrainement.mesure_reference SORTIE.json NOM=MODELE.js [NOM=MODELE.js …]
+        python -m entrainement.mesure_reference --livre   (décompte du modèle livré seul, cité par le site)
 Règle : docs/superpowers/specs/2026-12-24-base-reference-design.md
 """
 import gzip
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -15,6 +17,7 @@ from entrainement.donnees import FAMILLES_ROUGES
 from entrainement.inference import analyser, charger_modele
 
 REFERENCE, LIVRE = "donnees/v1/reference/reference.jsonl", "app/modele-donnees.js"
+MESURE_LIVRE = "entrainement/mesure-livre.json"
 MARGE, TIRAGES, OCTETS = -0.02, 4000, 1.5e6
 
 
@@ -83,8 +86,32 @@ def decompte(phrases, o):
             "criteres": {c: [int(o[i, 0].sum()), int(o[i, 1].sum()), len(i)] for c, i in classes(phrases).items()}}
 
 
+def lire():
+    return [p for p in map(json.loads, Path(REFERENCE).read_text(encoding="utf-8").splitlines()) if not p["rejets"]]
+
+
+def mesurer_livre():
+    """Décompte du modèle livré : noms affichés à raison, et contrôles déjà ouverts, pour information seulement."""
+    from entrainement import mesure_nommer as mn
+    from entrainement.controle_courtes import compter as compter_controle
+    def lignes(chemin):
+        return [json.loads(l) for l in Path(chemin).read_text(encoding="utf-8").splitlines()]
+    phrases, modele = lire(), charger_modele(LIVRE)
+    r = decompte(phrases, observer(modele, phrases))
+    vus = [(set(analyser(modele, p["texte"], p["registre"])["criteres"]), set(p["criteres"])) for p in phrases]
+    r = {"modele": hashlib.sha256(Path(LIVRE).read_bytes()).hexdigest()[:16], **r,
+         "affiches": [sum(len(a & b) for a, b in vus), sum(len(a) for a, _ in vus)],
+         "anciens_controles": {"corpus de 2021": compter_controle(modele, lignes("archives-locales/complement/controle-historique.jsonl"), "non_precise"),
+                               "questions et longues phrases": compter_controle(modele, lignes("donnees/v1/complement/controle.jsonl"), "non_precise"),
+                               "français parlé": mn.compter(modele, [l for lot in mn.LOTS for l in mn.lire(lot, "controle")])}}
+    Path(MESURE_LIVRE).write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    print(json.dumps(r, ensure_ascii=False))
+
+
 def main(sortie, *modeles):
-    phrases = [p for p in map(json.loads, Path(REFERENCE).read_text(encoding="utf-8").splitlines()) if not p["rejets"]]
+    if sortie == "--livre":
+        return mesurer_livre()
+    phrases = lire()
     chemins = {"en ligne": LIVRE, **dict(m.split("=", 1) for m in modeles)}
     vues = {n: observer(charger_modele(f), phrases) for n, f in chemins.items()}
     r = {n: {"octets": len(gzip.compress(Path(f).read_bytes(), 9)), "seuil": charger_modele(f)["tetes"]["rouge"]["seuil"], **decompte(phrases, vues[n])} for n, f in chemins.items()}
