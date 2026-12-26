@@ -1,7 +1,8 @@
 """Règle le seuil de couleur après chaque entraînement, sur des phrases que le modèle n'a pas apprises.
 
 Le seuil choisi est le plus bas qui colore au plus PLAFOND des phrases sans problème.
-Seule la tête « rouge » est réglée : une phrase est colorée si et seulement si elle atteint son seuil.
+Une phrase est colorée si et seulement si la tête « rouge » atteint son seuil.
+Le seuil des raisons est le plus bas où, parmi les phrases colorées, les raisons affichées restent aussi souvent justes que demandé.
 """
 import os
 
@@ -10,8 +11,9 @@ os.environ.setdefault("OMP_NUM_THREADS", "1")
 import math
 from concurrent.futures import ProcessPoolExecutor
 
-from entrainement.donnees import cibles
-from entrainement.inference import analyser
+from entrainement.donnees import FAMILLES_ROUGES, cibles
+from entrainement.inference import analyser, probabilites
+from entrainement.citations import sans_citations
 from entrainement.pretraitement import traits
 
 PLAFOND = 0.044  # fausses alertes du modèle N+llm+ajout-n sur les 25 plis
@@ -60,6 +62,41 @@ def calibrer(noter_pli, arguments, processus=10):
     notes = [x for p in plis for x in p]
     seuil = seuil_calibre(notes)
     return {"seuil": seuil, "plafond": PLAFOND, **{c: round(v, 4) for c, v in taux(notes, seuil).items()}}
+
+
+def raisons(modele):
+    """Critères colorés dont l'affichage dépend d'un score ; H1 suit une règle."""
+    return [t for t in modele["tetes"] if len(t) == 2 and t[0] in FAMILLES_ROUGES and t != "H1"]
+
+
+def noter_raisons(modele, evaluation, traits_de=traits):
+    """[[score de rouge, [[score du critère, juste]]]] pour chaque phrase."""
+    noms, sortie = raisons(modele), []
+    for e in evaluation:
+        p = probabilites(modele, sans_citations(e["texte"]), e["registre"], traits_de)
+        sortie.append([round(p["rouge"], 6), [[round(p[t], 6), t in e["criteres"]] for t in noms]])
+    return sortie
+
+
+def justesse(notes, seuil_rouge, seuil):
+    """(part de raisons justes, nombre affiché) parmi les phrases colorées."""
+    vues = [j for r, l in notes if r >= seuil_rouge for p, j in l if p >= seuil]
+    return (sum(vues) / len(vues) if vues else 1.0), len(vues)
+
+
+def seuil_des_raisons(notes, seuil_rouge, voulue):
+    """Le plus bas, au centième, à partir duquel la justesse ne descend plus sous « voulue »."""
+    seuil = 0.9
+    for k in range(90, round(PLANCHER * 100) - 1, -1):
+        if justesse(notes, seuil_rouge, k / 100)[0] < voulue:
+            break
+        seuil = k / 100
+    return seuil
+
+
+def raisons_au_seuil(modele, seuil):
+    noms = set(raisons(modele))
+    return {**modele, "tetes": {n: {**t, "seuil": seuil} if n in noms else t for n, t in modele["tetes"].items()}}
 
 
 def au_seuil(modele, seuil):

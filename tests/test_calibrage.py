@@ -1,6 +1,6 @@
 import unittest
 
-from entrainement.calibrage import PLANCHER, seuil_calibre, seuils_croises, taux
+from entrainement.calibrage import PLANCHER, justesse, raisons_au_seuil, seuil_calibre, seuil_des_raisons, seuils_croises, taux
 
 
 def notes(propres, problemes=()):
@@ -32,6 +32,22 @@ class Calibrage(unittest.TestCase):
         self.assertEqual(s[0], 0.401)
         self.assertEqual(s[1:5], [0.901] * 4)
         self.assertEqual(s[5:], [0.701] * 5)
+
+
+class Raisons(unittest.TestCase):
+    NOTES = [[0.9, [[0.8, True], [0.6, True]]], [0.9, [[0.5, True], [0.45, False]]], [0.9, [[0.4, False], [0.35, False]]], [0.1, [[0.95, False]]]]
+
+    def test_phrase_non_coloree_ignoree(self):
+        self.assertEqual(justesse(self.NOTES, 0.5, 0.7), (1.0, 1))
+
+    def test_plus_bas_seuil_encore_assez_juste(self):
+        s = seuil_des_raisons(self.NOTES, 0.5, 0.75)
+        self.assertEqual(s, 0.41)
+        self.assertEqual(justesse(self.NOTES, 0.5, s), (0.75, 4))
+
+    def test_seules_les_raisons_changent(self):
+        m = {"tetes": {n: {"seuil": 0.5} for n in ("rouge", "A1", "H1", "G1", "P1", "fam:A")}}
+        self.assertEqual({n for n, t in raisons_au_seuil(m, 0.4)["tetes"].items() if t["seuil"] == 0.4}, {"A1"})
 
 
 if __name__ == "__main__":

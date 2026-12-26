@@ -6,6 +6,7 @@ Usage : python -m entrainement.indices trier DOSSIER          (5 plis, toutes le
         python -m entrainement.indices finir DOSSIER SORTIE.json   (finalistes : 25 plis, seuil calibré, export, bases de test)
         python -m entrainement.indices quantites DOSSIER SORTIE.json   (lot « familier » : combien de paires et de triples)
         python -m entrainement.indices finir-familier DOSSIER QUANTITES.json SORTIE.json
+        python -m entrainement.indices finir-prudence DOSSIER SORTIE.json [C]
 Règles : docs/superpowers/specs/2026-12-24-indices-design.md et 2026-12-26-familier-design.md
 """
 import os
@@ -384,10 +385,96 @@ def moins_chargee(sommes, marge=0.3):
     return next(n for n, s in sommes.items() if s > max(sommes.values()) - marge)
 
 
+def apprendre_reference(numero):
+    """Le modèle en ligne réappris sans le pli : ses notes de couleur et de raisons."""
+    from entrainement.calibrage import noter as noter_rouge, noter_raisons
+    from entrainement.mesure_vocabulaire import apprendre
+    modele, evaluation = apprendre("u", numero)
+    return noter_rouge(modele, evaluation), noter_raisons(modele, evaluation)
+
+
+def apprendre_prudence(dossier, combien, c, numero):
+    """(modèle, évaluation, notes de couleur, notes de raisons) avec le réglage C = c."""
+    from entrainement.calibrage import noter as noter_rouge, noter_raisons
+    from entrainement.mesure_vocabulaire import preparer
+    from entrainement.validation_croisee import REGLAGES
+    chemin = Path(dossier) / f"prudence-{c}-{numero}.pkl"
+    if chemin.exists():
+        return pickle.loads(chemin.read_bytes())
+    originaux, donnees, evaluation = preparer("w", numero)
+
+    def ajuste(traits_de):
+        return ajuster(originaux, donnees, originaux[:1], graine=1, traits_de=traits_de, **{**REGLAGES, "C": c})[0]
+    tout = choisir("mspw")
+    u = utilites(ajuste(tout), donnees, tout)
+    traits_de = choisir("mspw", {g: meilleurs(u, g, n) for g, n in combien.items()})
+    modele = elaguer(ajuste(traits_de), ELAGAGE)
+    r = modele, evaluation, noter_rouge(modele, evaluation, traits_de), noter_raisons(modele, evaluation, traits_de)
+    chemin.write_bytes(pickle.dumps(r))
+    return r
+
+
+def finir_prudence(dossier, sortie, c="1.0"):
+    """Variante w au réglage C = c, seuils de couleur et de raisons calibrés, puis les mêmes comparaisons que « finir »."""
+    from entrainement import calibrage as ca
+    from entrainement import mesure_reference as mr
+    from entrainement.decision import ecart, pertes
+    from entrainement.entrainer import exporter
+    from entrainement.inference import charger_modele
+    Path(dossier).mkdir(parents=True, exist_ok=True)
+    c, combien = float(c), QUANTITES["10000 paires + 5000 triples"][1]
+    with ProcessPoolExecutor(10) as e:
+        ref = [e.submit(apprendre_reference, n) for n in range(25)]
+        neufs = {n: e.submit(apprendre_prudence, dossier, combien, c, n) for n in (None, *range(25))}
+        ref, faits = [t.result() for t in ref], [neufs[n].result() for n in range(25)]
+        voulue, affichees = ca.justesse([x for _, l in ref for x in l], ca.seuil_calibre([x for l, _ in ref for x in l]), 0.5)
+        couleurs, notes = [f[2] for f in faits], [f[3] for f in faits]
+        tous, toutes = [x for p in couleurs for x in p], [x for p in notes for x in p]
+        seuil = ca.seuil_calibre(tous)
+        raison = ca.seuil_des_raisons(toutes, seuil, voulue)
+        regles = [ca.raisons_au_seuil(ca.au_seuil(m, s), raison) for (m, *_), s in zip(faits, ca.seuils_croises(couleurs))]
+        stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"]["N+llm+ajout-u"]
+        mesures = {"u": [stockes[str(n)] for n in range(25)], "w": list(e.map(detailler_pli, regles, [f[1] for f in faits], ["mspw"] * 25))}
+    chemin = str(Path(dossier) / "w.js")
+    exporter(ca.raisons_au_seuil(ca.au_seuil(neufs[None].result()[0], seuil), raison), chemin)
+    r = {"C": c, "calibrage": {"seuil": seuil, **ca.taux(tous, seuil), "justesse_en_ligne": [voulue, affichees], "seuil_des_raisons": raison,
+                              "justesse": ca.justesse(toutes, seuil, raison), "justesse_a_0,5": ca.justesse(toutes, seuil, 0.5),
+                              "ecarts": {k: [round(x, 4) for x in ecart(mesures, "w", "u", k)] for k in ("objectif", "fausses_alertes", "rouge_rappel", "familles_f1_macro")},
+                              "pertes": {g: round(x, 3) for g, x in sorted(pertes(mesures, "w", "u").items(), key=lambda k: k[1])[:8]}}}
+    print(json.dumps(r, ensure_ascii=False), flush=True)
+    comparer_en_ligne(r, {"en ligne": mr.LIVRE, "w": chemin}, sortie)
+
+
+def comparer_en_ligne(r, chemins, sortie):
+    from entrainement import mesure_reference as mr
+    from entrainement.inference import charger_modele
+    tout, modeles = choisir("mbcwspk"), {n: charger_modele(c) for n, c in chemins.items()}
+    for base, chemin in BASES.items():
+        phrases = mr.lire(chemin)
+        vues = {n: mr.observer(m, phrases, tout) for n, m in modeles.items()}
+        r[base] = {n: {"octets": len(gzip.compress(Path(chemins[n]).read_bytes(), 9)), **mr.decompte(phrases, vues[n]), "raisons": compter_raisons(m, [(p["texte"], p["registre"], set(p["criteres"])) for p in phrases], tout),
+                       **(mr.comparer(phrases, vues["en ligne"], vues[n]) if n != "en ligne" else {})} for n, m in modeles.items()}
+        for n, x in r[base].items():
+            print(base, n, {c: x[c] for c in ("octets", "reperees", "nommees", "anodines_colorees", "raisons")}, x.get("ecarts"), x.get("criteres_en_recul_net"), x.get("conditions"))
+    from entrainement.mesure_nommer import lire
+    parle = [(l["texte"], "non_precise", set(l["notes"]) | ({l["type"]} - {"anodine"})) for lot in ("parle", "recours") for jeu in ("mesure", "controle") for l in lire(lot, jeu)]
+    r["parle"] = {n: {**compter_parle(m, tout), "raisons": compter_raisons(m, parle, tout)} for n, m in modeles.items()}
+    for n, x in r["parle"].items():
+        print("parlé", n, x)
+    Path(sortie).write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+
+
+def compter_raisons(modele, phrases, traits_de):
+    """[justes, affichées]"""
+    from entrainement.inference import analyser
+    vues = [(set(analyser(modele, t, r, traits_de)["criteres"]), k) for t, r, k in phrases]
+    return [sum(len(a & k) for a, k in vues), sum(len(a) for a, _ in vues)]
+
+
 def finir_familier(dossier, choix, sortie):
     retenue = json.loads(Path(choix).read_text(encoding="utf-8"))["retenue"]
     finir(dossier, sortie, {"w": TOUTES[retenue]}, "w")
 
 
 if __name__ == "__main__":
-    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir, "quantites": quantites, "finir-familier": finir_familier}[sys.argv[1]](*sys.argv[2:])
+    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir, "quantites": quantites, "finir-familier": finir_familier, "finir-prudence": finir_prudence}[sys.argv[1]](*sys.argv[2:])

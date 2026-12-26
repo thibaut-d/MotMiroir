@@ -69,4 +69,18 @@ Conditions 1 et 2 remplies, aucun critère en recul net. **Condition 3 manquée*
 - Quand w ne nomme pas le bon critère, il n'en retient le plus souvent aucun : le seuil d'affichage d'une raison est resté à 0,5.
 - **Baisser ce seuil est écarté :** hors pli, environ quatre raisons ajoutées sur cinq seraient fausses.
 - w affiche moins de raisons, mais plus justes. Français parlé : 371 justes sur 478 affichées (78 %), contre 386 sur 521 (74 %) en ligne ; F1 60,4 contre 60,7. Référence : 781 sur 1 669 (47 %) contre 745 sur 1 708 (44 %) ; F1 50,7 contre 47,7.
-- **Piste en cours :** sans morceaux de lettres, une phrase courte a moins d'indices et le modèle devient plus timide. Le réglage C = 0,3 date des anciens indices ; 0,3, 0,6, 1 et 2 sont comparés en 5 plis, sans les bases de test. Résultat non lu à ce stade, aucun choix fait.
+- **Piste en cours :** sans morceaux de lettres, une phrase courte a moins d'indices et le modèle devient plus timide. Le réglage C = 0,3 date des anciens indices ; 0,3, 0,6, 1 et 2 sont comparés en 5 plis, sans les bases de test.
+
+| C | Repérer | Nommer | Nommer, 8 mots au plus | Raisons justes, seuil 0,5 |
+|---|---|---|---|---|
+| 0,3 | 89,8 | 51,7 | 45,8 | 48,8 % |
+| 0,6 | 90,1 | 52,8 | 46,9 | 53,0 % |
+| 1 | 90,3 | 53,3 | 49,0 | 55,1 % |
+| 2 | 90,3 | 53,4 | 49,5 | 57,9 % |
+
+## Deuxième essai, règle fixée avant la mesure
+
+- **C = 1** : 2 n'ajoute que 0,1 point.
+- **Seuil des raisons calibré**, comme celui de couleur : le plus bas, sur les 25 plis, où les raisons affichées sont au moins aussi souvent justes que celles du modèle en ligne, réappris et jugé sur les mêmes plis.
+- **Mêmes conditions 1 à 3** que le premier essai. S'y ajoute une **condition 4**, car abaisser un seuil fait monter les « nommées » sans mérite : la part de raisons justes ne baisse pas face au modèle en ligne, ni sur la base de référence (745 sur 1 708, 43,6 %) ni en français parlé (386 sur 521, 74,1 %).
+- C'est le sixième usage de la base de référence pour décider et le quatrième des phrases longues.
