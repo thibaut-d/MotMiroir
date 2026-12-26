@@ -1,0 +1,33 @@
+{
+ "variantes": {
+  "familier 10000 paires + 5000 triples": {
+   "octets": 1288333,
+   "traits": 31038,
+   "reperer": 0.8977452148392121,
+   "nommer": 0.5166165377586447,
+   "rappel_a_10": 0.8070915998311524
+  },
+  "familier 20000 paires + 10000 triples": {
+   "octets": 1636276,
+   "traits": 46016,
+   "reperer": 0.8984684402482372,
+   "nommer": 0.5187387014810444,
+   "rappel_a_10": 0.8087800759814268
+  },
+  "familier toutes les paires + 20000 triples": {
+   "octets": 1983979,
+   "traits": 68812,
+   "reperer": 0.8985684604759051,
+   "nommer": 0.5179652325828713,
+   "rappel_a_10": 0.8087800759814268
+  },
+  "radicaux et leurs paires, triples": {
+   "octets": 2080312,
+   "traits": 78406,
+   "reperer": 0.898609667467796,
+   "nommer": 0.5178449869728645,
+   "rappel_a_10": 0.809624314056564
+  }
+ },
+ "retenue": "familier 10000 paires + 5000 triples"
+}

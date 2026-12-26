@@ -44,3 +44,22 @@ La variante gardée est réentraînée sur tout, calibrée (4,4 %, 25 plis) et c
 Précision ajoutée pendant la rédaction, avant toute mesure du lot : les chiffres de « Pourquoi » viennent du seul jeu de contrôle. Avec le jeu de mesure, y nomme 293 problèmes contre 315 et 32 menaces contre 40, et colore 72 anodines contre 82. La condition porte sur les deux jeux, plus fiables ensemble.
 
 Si une classe recule, on l'enrichit et on remesure. C'est le cinquième usage de la base de référence pour décider et le troisième des phrases longues. Le contrôle « vocabulaire » reste fermé. Rien n'est mis en ligne sans l'accord du porteur.
+
+## Résultat du premier essai : le français parlé manque encore
+
+1 476 phrases gardées, 24 écartées par l'annotation. Quantités : de « 10 000 paires, 5 000 triples » à « tout garder », la somme ne gagne que 0,28 point ; la moins chargée est retenue. Détail : `entrainement/mesure-familier-quantites.json` et `mesure-familier.json`.
+
+| | En ligne | w |
+|---|---|---|
+| Seuil calibré, poids en octets | 0,435, 1 494 705 | 0,438, 1 402 859 |
+| **Référence :** repérées et nommées, sur 1 096 | 907 et 633 | 925 et 661 |
+| anodines colorées, sur 1 244 | 217 | 186 |
+| note, écart en points et intervalle | | +3,9 [1,6 ; 6,2] |
+| **Phrases longues :** repérées et nommées, sur 228 | 161 et 100 | 163 et 114 |
+| anodines colorées, sur 254 | 40 | 43 |
+| note, écart en points et intervalle | | −0,6 [−5,7 ; 4,6] |
+| **Français parlé :** repérées et nommées, sur 512 | 487 et 315 | 491 et 300 |
+| menaces nommées, sur 78 | 40 | 36 |
+| anodines colorées, sur 208 | 82 | 76 |
+
+Conditions 1 et 2 remplies, aucun critère en recul net. **Condition 3 manquée** : 15 problèmes nommés de moins, surtout des insultes (74 contre 82 sur 119) et des menaces.
