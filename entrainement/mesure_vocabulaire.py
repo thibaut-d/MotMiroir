@@ -33,11 +33,11 @@ from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, repe
 N = mv.C + "vocabulaire/"
 EN_LIGNE, LIVRE = "N+llm+ajout-n", "app/modele-donnees.js"
 DIVERSES = ("s", "t")  # q plus le lot « diversite » : chaque phrase pèse comme aujourd'hui (s), ou l'ajout garde le poids total qu'il a dans q (t)
-FAMILIERES = ("w",)  # u plus le lot « familier »
+FAMILIERES = ("w", "x")  # u plus le lot « familier » ; x ajoute les compliments
 LONGUES = ("u", "v")  # s plus le lot « longues » : même choix de poids que s et t
 VARIANTES = {"q": None, "r": 1.5}  # poids total de l'ajout, rapporté à la base ; None : chaque phrase pèse comme aujourd'hui
 ANCIENS = ("ancien", "menaces", "parle")
-AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-", "longue-", "familiere-")
+AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-", "longue-", "familiere-", "compliment-")
 TETES = frozenset(n for n in libelles() if not n.startswith("P")) | {"rouge"}
 
 
@@ -70,6 +70,8 @@ def preparer(variante, numero=None):
         voc += vocabulaire(C + "longues/apprentissage.jsonl", "longue")
     if variante in FAMILIERES:
         voc += vocabulaire(C + "familier/apprentissage.jsonl", "familiere")
+    if variante == "x":
+        voc += vocabulaire(C + "compliments/apprentissage.jsonl", "compliment")
     originaux, donnees, evaluation = donnees_du_pli(
         exs, messages if numero is None else plis(messages)[numero][0], EN_LIGNE,
         variantes_llm(V1 + "augmentation/positifs/positifs.jsonl"), numero or 0,
