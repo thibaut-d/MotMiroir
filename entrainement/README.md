@@ -25,7 +25,7 @@
 - **Le gain peut être un peu flatteur.** Les phrases apprises et celles du second jeu suivent les mêmes consignes, sur d'autres sujets. La base de référence décide pour la troisième fois.
 - **Anciens contrôles, déjà utilisés, pour information.** Un peu plus de problèmes colorés : 426 sur 444, contre 423. Mais aussi plus d'anodines colorées : 43 sur 102 contre 37 pour le français parlé, 32 sur 97 contre 31 pour les phrases de 2021, 16 sur 98 contre 15 pour les questions et longues phrases.
 - **Baisses dans les plis, non confirmées par la base de référence :** menace (D1) −3,5 points et F2 −3,1.
-- **Poids :** la limite de 1,5 Mo est atteinte. Le prochain ajout demandera d'élaguer davantage.
+- **Poids :** 1,5 Mo compressé. Aucune limite n'est fixée : quelques secondes de chargement sont acceptables.
 - **Livraison :** `python -m entrainement.mesure_vocabulaire --adopter`, puis `python -m entrainement.mesure_reference --livre`, qui écrit [mesure-livre.json](mesure-livre.json), cité par le site.
 
 ## Version 6 : des phrases ordinaires et variées
