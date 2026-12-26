@@ -13,13 +13,17 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 - [x] Premier essai : meilleur sur la base de test, mais recul en français parlé (300 problèmes nommés contre 315 sur 512). Refusé.
 - [x] Calibrer automatiquement le seuil d'affichage des raisons, comme celui de la couleur.
 - [x] Deuxième essai : modèle moins timide (C = 1) et seuil des raisons calibré. **Toutes les conditions sont remplies.**
+- [x] Angle mort découvert avant l'adoption : le modèle en ligne colore 133 compliments sur 200, et le deuxième essai prend plus de compliments pour des insultes. Il n'est donc pas adopté tel quel.
+- [x] Premier lot de compliments (591 phrases) : 73 colorés sur 200, pour 66 au plus demandés. Meilleur partout ailleurs, mais refusé.
+- [ ] Second lot (900 phrases, plus longues et plus courantes) et contrôle neuf de 200 phrases : rédigés, étiquetage puis mesure en cours. Règle : `docs/superpowers/specs/2026-12-26-compliments-design.md`.
 - [ ] Prochain lot : exigences et insultes dans les phrases longues, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée.
 
 ## Pour adopter le nouveau modèle
 
-- [ ] Radical, paires de radicaux et triples dans `entrainement/pretraitement.py` et `app/modele.js`, à l'identique ; `PRETRAITEMENT_VERSION` 3 ; page de parité.
-- [ ] Sélection des paires et des triples, et calibrage des raisons, dans la commande d'adoption.
-- [ ] Vérifier que le modèle livré est identique au modèle mesuré.
+- [x] Radical, paires de radicaux et triples dans `entrainement/pretraitement.py` et `app/modele.js`, à l'identique ; `PRETRAITEMENT_VERSION` 3. Parité vérifiée ; le jeu de parité est à regénérer sur le modèle retenu.
+- [x] Sélection des paires et des triples, et calibrage des raisons, dans la commande d'adoption.
+- [x] Vérifier que le modèle livré est identique au modèle mesuré. Fait sur le deuxième essai, à refaire sur le modèle retenu.
+- [ ] Choisir de nouvelles phrases pour trois essais de page dont l'analyse a changé (« Dégage. » est maintenant signalé, par exemple).
 - [ ] Exemples de la page : refaire l'appel à OpenAI seulement si leur analyse change (payant, **accord du porteur**).
 - [ ] Reprendre les chiffres et la description des indices : README, page Méthode, page Expérience, cours, post LinkedIn.
 - [ ] Fusionner, pousser et mettre en ligne (**accord du porteur**).
