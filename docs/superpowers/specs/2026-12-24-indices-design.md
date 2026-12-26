@@ -65,3 +65,23 @@ Les morceaux de 3 lettres nuisent : les retirer aide, les remplacer aide davanta
 - **z :** comme x, avec 5 000 paires.
 
 Précision sur le classement : paires et triples sont désormais classés par un modèle qui reçoit tous les indices de la même famille que le finaliste, sans les morceaux de lettres. À qualité égale, x ou z passe avant y : couper un mot à 5 lettres est plus simple à refaire à l'identique dans le navigateur.
+
+## Résultat des finalistes : la règle n'est pas remplie à la lettre
+
+| | En ligne | x | y | z |
+|---|---|---|---|---|
+| Poids compressé, en octets | 1 494 705 | 1 329 488 | 1 374 781 | 1 165 987 |
+| Seuil calibré | 0,435 | 0,451 | 0,447 | 0,446 |
+| **Référence :** repérées, sur 1 096 | 907 | 907 | 913 | 915 |
+| nommées, sur 1 096 | 633 | 628 | 645 | 645 |
+| anodines colorées, sur 1 244 | 217 | 177 | 177 | 182 |
+| note, écart en points et intervalle | | +3,3 [1,1 ; 5,6] | +3,6 [1,4 ; 5,9] | +3,6 [1,4 ; 5,8] |
+| **Phrases longues :** repérées, sur 228 | 161 | 153 | 163 | 151 |
+| nommées, sur 228 | 100 | 114 | 117 | 111 |
+| anodines colorées, sur 254 | 40 | 43 | 43 | 45 |
+| note, écart en points et intervalle | | −5,1 [−10,0 ; −0,4] | −0,6 [−5,6 ; 4,5] | −6,7 [−11,7 ; −2,0] |
+
+- **x et z sont écartées :** elles repèrent nettement moins bien les phrases longues.
+- **y** remplit toutes les conditions sauf une : sur les phrases longues, la borne basse de sa note est à −5,6 points, pour −2 permis. L'écart lui-même est presque nul (−0,6). Avec 228 phrases à problème, l'intervalle fait environ 5 points de chaque côté : une version aussi bonne que celle en ligne échouerait aussi. La marge était mal choisie pour cette base ; elle n'est pas changée après coup, et la décision revient au porteur.
+- Aucun critère ne recule nettement, sur aucune des deux bases.
+- Dans les 25 plis, D3 perd 9,5 points et H1 4,4 pour y, sur de petits groupes ; l'objectif global gagne 1,7 point.
