@@ -1,5 +1,47 @@
 # À faire
 
+Mis à jour le 26 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **u**, version 7, 1,49 Mo. Travail en cours sur la branche locale `indices`, ni poussée ni fusionnée.
+
+## En cours : meilleurs indices et français parlé
+
+Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et `2026-12-26-familier-design.md`.
+
+- [x] Classer les paires et les triples par utilité : 10 000 paires et 5 000 triples suffisent, tout garder n'apporte que 0,28 point.
+- [x] Étudier les morceaux de 3 lettres : ils nuisent. La recherche du radical par règles les remplace, sans dictionnaire.
+- [x] Lever la limite de 1,5 Mo (décision du porteur, 26 décembre).
+- [x] Ajouter 1 476 phrases de français parlé : menaces, ultimatums, exigences, insultes, cris, et leurs voisines anodines.
+- [x] Premier essai : meilleur sur la base de test, mais recul en français parlé (300 problèmes nommés contre 315 sur 512). Refusé.
+- [x] Calibrer automatiquement le seuil d'affichage des raisons, comme celui de la couleur.
+- [ ] Deuxième essai : modèle moins timide (C = 1) et seuil des raisons calibré. **Mesure en cours.**
+- [ ] Si une classe recule encore, l'enrichir et remesurer.
+
+## Pour adopter le nouveau modèle
+
+- [ ] Radical, paires de radicaux et triples dans `entrainement/pretraitement.py` et `app/modele.js`, à l'identique ; `PRETRAITEMENT_VERSION` 3 ; page de parité.
+- [ ] Sélection des paires et des triples, et calibrage des raisons, dans la commande d'adoption.
+- [ ] Vérifier que le modèle livré est identique au modèle mesuré.
+- [ ] Exemples de la page : refaire l'appel à OpenAI seulement si leur analyse change (payant, **accord du porteur**).
+- [ ] Reprendre les chiffres et la description des indices : README, page Méthode, page Expérience, cours, post LinkedIn.
+- [ ] Fusionner, pousser et mettre en ligne (**accord du porteur**).
+
+## Idées pour la suite
+
+- [ ] Continuer à enrichir la base, surtout les classes les moins bien nommées et les phrases anodines.
+- [ ] Réduire les fausses alertes sur les phrases longues, surtout au-delà de 45 mots.
+- [ ] Agrandir la base de test des phrases longues : avec 228 problèmes, l'incertitude est de 5 points de chaque côté.
+- [ ] Refaire l'essai des vecteurs de mots avec la base enrichie.
+- [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF si le nouveau modèle est adopté.
+
+## Ménage, avec accord du porteur
+
+- [ ] Supprimer les branches locales déjà fusionnées. Garder `le-pese-mots`, utilisée par une autre copie de travail.
+
+## Côté porteur, sans urgence
+
+- [ ] Relire dans le post LinkedIn la phrase qui donne deux fois 17 %, puis le publier quand il le souhaite.
+- [ ] Fixer un plafond de dépense chez OpenAI.
+- [ ] Essayer la page sur iPhone.
+
 ## Renommer MotMiroir en « Le pèse-mots »
 
 **Décision du porteur, 23 décembre 2026.** Le nom décrit l'outil et laisse deviner son usage : peser ses mots avant d'envoyer un message. Il rappelle le pèse-lettre. Il est aussi exact techniquement, car le petit modèle donne un poids à chaque mot.
@@ -27,11 +69,12 @@ Une recherche web rapide n'a trouvé aucun projet du même nom. Les marques n'on
 
 ### Textes visibles
 
-- [ ] Pages : titres, descriptions, marque et pied de page dans `app/index.html`, `app/methode.html`, `app/contact.html` et `app/parite.html`, plus les pages ajoutées par la branche ci-dessus.
-- [ ] Courriels et page de réponse du formulaire : expéditeur, objet et titre dans `serveur/contact.py`. Adapter `tests/test_contact.py` et `tests/test_service.py`.
-- [ ] Version d'essai : description dans `outils/preparer_essai.py`.
-- [ ] `README.md`, avec le nouveau sous-titre, et `donnees/README.md`.
-- [ ] `docs/cahier-des-charges.md`, `docs/reprise.md` et `docs/post-linkedin.md` (nom et lien).
+- [x] Pages du site : titres, descriptions, marque et pied de page. Vérifié le 26 décembre 2026 : l'ancien nom n'y reste que dans des noms internes.
+- [x] Courriels et page de réponse du formulaire : expéditeur, objet et titre dans `serveur/contact.py`. Adapter `tests/test_contact.py` et `tests/test_service.py`.
+- [x] Version d'essai : description dans `outils/preparer_essai.py`.
+- [ ] `README.md`, avec le nouveau sous-titre, et `donnees/README.md` : l'ancien nom y est encore.
+- [x] `docs/post-linkedin.md` (nom et lien).
+- [ ] `docs/cahier-des-charges.md` et `docs/reprise.md`.
 - [ ] Corpus de connaissances : fiches, synthèse et README. Changer en même temps `outils/verifier_connaissances.py` et `tests/test_connaissances.py`, qui contrôlent la présence du nom.
 
 ### Adresse
@@ -40,7 +83,6 @@ Une recherche web rapide n'a trouvé aucun projet du même nom. Les marques n'on
 - [x] `MOTMIROIR_ORIGINE` : mettre la nouvelle adresse dans `deploy/motmiroir.env` sur le serveur, au même moment que Caddy. Le service refuse (erreur 403) les requêtes venant d’une autre adresse.
 - [x] `deploy/README.md` : adresse et étapes. Le DNS générique devrait suffire, à vérifier.
 - [x] Mettre en ligne (23 décembre 2026) : page, service et redirection testés. Reste à essayer un vrai second avis et un vrai message de contact.
-- [ ] Publier le post LinkedIn seulement après cette mise en ligne.
 
 ### À laisser tel quel
 
