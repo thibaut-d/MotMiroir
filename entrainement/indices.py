@@ -7,7 +7,7 @@ Usage : python -m entrainement.indices trier DOSSIER          (5 plis, toutes le
         python -m entrainement.indices quantites DOSSIER SORTIE.json   (lot « familier » : combien de paires et de triples)
         python -m entrainement.indices finir-familier DOSSIER QUANTITES.json SORTIE.json
         python -m entrainement.indices finir-prudence DOSSIER SORTIE.json [C]
-        python -m entrainement.indices finir-compliments DOSSIER MODELE_EN_LIGNE.js SORTIE.json
+        python -m entrainement.indices finir-compliments DOSSIER MODELE_EN_LIGNE.js SORTIE.json [x | y]
         python -m entrainement.indices adopter DOSSIER   (w : modèle livré, livre.json et 25 mesures ; reprend les plis du dossier)
 Règles : docs/superpowers/specs/2026-12-24-indices-design.md et 2026-12-26-familier-design.md
 """
@@ -248,7 +248,7 @@ def comparer(dossier, sortie):
 
 
 FINALISTES = {"x": ("mbwk", {"b": 10000, "w": 5000}), "y": ("mspw", {"p": 10000, "w": 5000}), "z": ("mbwk", {"b": 5000, "w": 5000})}
-COMPLIMENTS = "donnees/v1/reference-compliments/reference.jsonl"
+COMPLIMENTS = {"compliments": "donnees/v1/reference-compliments/reference.jsonl", "controle": "donnees/v1/controle-compliments/reference.jsonl"}
 BASES = {"reference": "donnees/v1/reference/reference.jsonl", "longues": "donnees/v1/reference-longues/reference.jsonl"}
 
 
@@ -447,8 +447,8 @@ def adopter(dossier, c="1.0"):
         print(k, round(sum(m[k] for m in mesures) / 25, 4))
 
 
-def finir_compliments(dossier, en_ligne, sortie):
-    """Variante x contre le modèle en ligne : les comparaisons de « finir-prudence », puis le test des compliments."""
+def finir_compliments(dossier, en_ligne, sortie, v="x"):
+    """Variante x ou y contre le modèle en ligne : les comparaisons de « finir-prudence », puis le test des compliments."""
     from entrainement import calibrage as ca
     from entrainement import mesure_reference as mr
     from entrainement.decision import ecart, pertes
@@ -457,7 +457,7 @@ def finir_compliments(dossier, en_ligne, sortie):
     Path(dossier).mkdir(parents=True, exist_ok=True)
     combien = QUANTITES["10000 paires + 5000 triples"][1]
     with ProcessPoolExecutor(10) as e:
-        neufs = {n: e.submit(apprendre_prudence, dossier, combien, 1.0, n, "x") for n in (None, *range(25))}
+        neufs = {n: e.submit(apprendre_prudence, dossier, combien, 1.0, n, v) for n in (None, *range(25))}
         faits = [neufs[n].result() for n in range(25)]
         couleurs, toutes = [f[2] for f in faits], [x for f in faits for x in f[3]]
         tous = [x for p in couleurs for x in p]
@@ -465,14 +465,16 @@ def finir_compliments(dossier, en_ligne, sortie):
         raison = ca.seuil_des_raisons(toutes, seuil, ca.JUSTESSE)
         regles = [ca.raisons_au_seuil(ca.au_seuil(f[0], s), raison) for f, s in zip(faits, ca.seuils_croises(couleurs))]
         stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"]["N+llm+ajout-u"]
-        mesures = {"u": [stockes[str(n)] for n in range(25)], "x": list(e.map(detailler_pli, regles, [f[1] for f in faits], ["mspw"] * 25))}
-    chemin = str(Path(dossier) / "x.js")
+        mesures = {"u": [stockes[str(n)] for n in range(25)], v: list(e.map(detailler_pli, regles, [f[1] for f in faits], ["mspw"] * 25))}
+    chemin = str(Path(dossier) / f"{v}.js")
     exporter(ca.raisons_au_seuil(ca.au_seuil(neufs[None].result()[0], seuil), raison), chemin)
     r = {"calibrage": {"seuil": seuil, **ca.taux(tous, seuil), "seuil_des_raisons": raison, "justesse": ca.justesse(toutes, seuil, raison),
-                       "ecarts": {k: [round(x, 4) for x in ecart(mesures, "x", "u", k)] for k in ("objectif", "fausses_alertes", "rouge_rappel", "familles_f1_macro")},
-                       "pertes": {g: round(x, 3) for g, x in sorted(pertes(mesures, "x", "u").items(), key=lambda k: k[1])[:8]}}}
-    chemins = {"en ligne": en_ligne, "x": chemin}
-    r["compliments"] = {n: compter_compliments(charger_modele(c), mr.lire(COMPLIMENTS), choisir("mbcwspk")) for n, c in chemins.items()}
+                       "ecarts": {k: [round(x, 4) for x in ecart(mesures, v, "u", k)] for k in ("objectif", "fausses_alertes", "rouge_rappel", "familles_f1_macro")},
+                       "pertes": {g: round(x, 3) for g, x in sorted(pertes(mesures, v, "u").items(), key=lambda k: k[1])[:8]}}}
+    chemins = {"en ligne": en_ligne, v: chemin}
+    for jeu, base in COMPLIMENTS.items():
+        if v == "y" or jeu == "compliments":
+            r[jeu] = {n: compter_compliments(charger_modele(c), mr.lire(base), choisir("mbcwspk")) for n, c in chemins.items()}
     print(json.dumps(r, ensure_ascii=False), flush=True)
     comparer_en_ligne(r, chemins, sortie)
 

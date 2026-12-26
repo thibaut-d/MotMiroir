@@ -34,3 +34,11 @@ Seuil de couleur 0,418, seuil des raisons 0,34, 1 546 123 octets. Détail : `ent
 | anodines colorées, sur 208 | 82 | 76 |
 
 Aucun critère en recul net. Dans les plis, A1 perd 6,2 points, H1 5,9 et les phrases de plus de 20 mots 4,8. Conformément à la règle, x n'est pas adoptée.
+
+## Second lot, règle écrite avant la rédaction
+
+**Diagnostic**, sur le test des compliments, qui est donc désormais un jeu déjà vu : x colore encore 21 phrases sur 40 de 13 à 20 mots, 19 sur 34 en français courant, 10 superlatifs sur 17, et affiche surtout « ironie » (25) et « jugement » (24).
+
+**Lot 2.** 900 phrases : 700 compliments, plus longs, plus courants, avec plus de superlatifs, de « toujours » élogieux et de félicitations ; 200 problèmes de même forme. **Contrôle neuf :** 200 phrases, 140 et 60, d'un autre rédacteur, avec des qualités absentes des autres jeux, annotées deux fois.
+
+**Variante y.** x plus le lot 2, mêmes réglages. **Conditions :** les trois mêmes, les deux dernières jugées sur le contrôle neuf : au plus la moitié des compliments que u y colore, pas plus d'insultes à tort, et au moins autant de problèmes repérés, à 5 sur 100 près (3 sur 60).
