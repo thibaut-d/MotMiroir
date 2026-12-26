@@ -84,3 +84,24 @@ Conditions 1 et 2 remplies, aucun critère en recul net. **Condition 3 manquée*
 - **Seuil des raisons calibré**, comme celui de couleur : le plus bas, sur les 25 plis, où les raisons affichées sont au moins aussi souvent justes que celles du modèle en ligne, réappris et jugé sur les mêmes plis.
 - **Mêmes conditions 1 à 3** que le premier essai. S'y ajoute une **condition 4**, car abaisser un seuil fait monter les « nommées » sans mérite : la part de raisons justes ne baisse pas face au modèle en ligne, ni sur la base de référence (745 sur 1 708, 43,6 %) ni en français parlé (386 sur 521, 74,1 %).
 - C'est le sixième usage de la base de référence pour décider et le quatrième des phrases longues.
+
+## Résultat du deuxième essai : les quatre conditions sont remplies
+
+Seuil de couleur 0,427, seuil des raisons 0,34. Sur les 25 plis, 45,3 % des raisons affichées sont justes, contre 44,9 % pour le modèle en ligne. Détail : `entrainement/mesure-familier-2.json`.
+
+| | En ligne | w, deuxième essai |
+|---|---|---|
+| Poids compressé, en octets | 1 494 705 | 1 539 531 |
+| **Référence :** repérées et nommées, sur 1 096 | 907 et 633 | 927 et 688 |
+| anodines colorées, sur 1 244 | 217 | 179 |
+| raisons justes, sur les raisons affichées | 745 sur 1 708 (43,6 %) | 813 sur 1 846 (44,0 %) |
+| note, écart en points et intervalle | | +4,6 [2,1 ; 7,1] |
+| **Phrases longues :** repérées et nommées, sur 228 | 161 et 100 | 162 et 119 |
+| anodines colorées, sur 254 | 40 | 40 |
+| note, écart en points et intervalle | | +0,1 [−5,4 ; 5,6] |
+| **Français parlé :** repérées et nommées, sur 512 | 487 et 315 | 498 et 337 |
+| menaces nommées, sur 78 | 40 | 45 |
+| anodines colorées, sur 208 | 82 | 76 |
+| raisons justes, sur les raisons affichées | 386 sur 521 (74 %) | 419 sur 537 (78 %) |
+
+Aucun critère en recul net. Réserves : dans les 25 plis, les phrases de plus de 20 mots perdent 5,1 points, A1 4,3 et H1 3,7 ; les bases de test ne le confirment pas, sauf pour quelques phrases. Insultes en français parlé : 80 nommées contre 82. L'impératif D3 reste presque invisible dans les phrases longues (1 sur 8, comme avant).

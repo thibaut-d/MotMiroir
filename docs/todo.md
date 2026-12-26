@@ -12,8 +12,8 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 - [x] Ajouter 1 476 phrases de français parlé : menaces, ultimatums, exigences, insultes, cris, et leurs voisines anodines.
 - [x] Premier essai : meilleur sur la base de test, mais recul en français parlé (300 problèmes nommés contre 315 sur 512). Refusé.
 - [x] Calibrer automatiquement le seuil d'affichage des raisons, comme celui de la couleur.
-- [ ] Deuxième essai : modèle moins timide (C = 1) et seuil des raisons calibré. **Mesure en cours.**
-- [ ] Si une classe recule encore, l'enrichir et remesurer.
+- [x] Deuxième essai : modèle moins timide (C = 1) et seuil des raisons calibré. **Toutes les conditions sont remplies.**
+- [ ] Prochain lot : exigences et insultes dans les phrases longues, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée.
 
 ## Pour adopter le nouveau modèle
 
