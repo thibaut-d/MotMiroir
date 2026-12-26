@@ -1,0 +1,997 @@
+[
+ {
+  "id": 58,
+  "registre": "professionnel",
+  "texte": "Merci, votre gentillesse fait de vous notre boussole au marché."
+ },
+ {
+  "id": 189,
+  "registre": "professionnel",
+  "texte": "Franchement vous êtes des gros crados, la cuisine pue."
+ },
+ {
+  "id": 80,
+  "registre": "formel",
+  "texte": "Sauf votre respect, vous avez toujours le chic pour rendre le tri joli, c'est trop poétique."
+ },
+ {
+  "id": 173,
+  "registre": "professionnel",
+  "texte": "vous etes un allié en or pour les compte rendus"
+ },
+ {
+  "id": 47,
+  "registre": "proche",
+  "texte": "Mais quel crétin, t'as pas dit à ton boss que t'étais en retard ?"
+ },
+ {
+  "id": 25,
+  "registre": "proche",
+  "texte": "Ta couture sur ma veste, chapeau, t'as hérité des doigts de mamie !"
+ },
+ {
+  "id": 105,
+  "registre": "professionnel",
+  "texte": "vs avez tjrs tenu la barre pdt nos formations, merci"
+ },
+ {
+  "id": 90,
+  "registre": "formel",
+  "texte": "Vous êtes vraiment dévoué, monter mon colis jusqu'au quatrième étage, merci beaucoup."
+ },
+ {
+  "id": 51,
+  "registre": "proche",
+  "texte": "T'es trop stylé, sérieux !"
+ },
+ {
+  "id": 6,
+  "registre": "proche",
+  "texte": "Tu es tellement discrète, tu as rapporté mon parapluie sans même faire de bruit."
+ },
+ {
+  "id": 166,
+  "registre": "proche",
+  "texte": "Bravo pour ton poste, tu as suivi ton cap !"
+ },
+ {
+  "id": 155,
+  "registre": "professionnel",
+  "texte": "Vous êtes une vraie peau de vache, ça fait deux fois que vous me fermez au nez."
+ },
+ {
+  "id": 150,
+  "registre": "proche",
+  "texte": "T'es un vrai Sherlock, t'as capté que Momo déprimait."
+ },
+ {
+  "id": 144,
+  "registre": "proche",
+  "texte": "t tellement bordélique"
+ },
+ {
+  "id": 148,
+  "registre": "formel",
+  "texte": "Sérieux, y a pas plus sympa que vous comme gérant de camping, vous êtes trop chou avec les gamins, on revient l'été prochain direct."
+ },
+ {
+  "id": 146,
+  "registre": "formel",
+  "texte": "Vous êtes des branleurs."
+ },
+ {
+  "id": 159,
+  "registre": "professionnel",
+  "texte": "Quelle présentation éblouissante, quarante diapos illisibles et aucun chiffre juste, le client va forcément être conquis."
+ },
+ {
+  "id": 165,
+  "registre": "proche",
+  "texte": "Franchement t'es trop superficiel avec tes histoires de fringues."
+ },
+ {
+  "id": 200,
+  "registre": "formel",
+  "texte": "Vous menez mieux que quiconque."
+ },
+ {
+  "id": 147,
+  "registre": "proche",
+  "texte": "tes un vrai coeur davoir bêché tout mon potager pendant que javais le dos bloqué je sais pas comment te remercier"
+ },
+ {
+  "id": 139,
+  "registre": "formel",
+  "texte": "Vous êtes un conseiller en or, y a pas plus serviable."
+ },
+ {
+  "id": 112,
+  "registre": "professionnel",
+  "texte": "Vous êtes un vrai marathonien des plans, trois versions en une semaine, respect."
+ },
+ {
+  "id": 2,
+  "registre": "proche",
+  "texte": "Tu as toujours su voir le bon côté des choses, et ta nouvelle boutique va forcément en profiter, j'en suis persuadé, franchement."
+ },
+ {
+  "id": 198,
+  "registre": "proche",
+  "texte": "t vraiment delicieux de mavoir offert ce moment, jai passé une super soirée"
+ },
+ {
+  "id": 18,
+  "registre": "formel",
+  "texte": "Espèce de porc."
+ },
+ {
+  "id": 128,
+  "registre": "formel",
+  "texte": "merci monsieur , vous expliquez la facture deau avec une telle passion que jai enfin compris"
+ },
+ {
+  "id": 164,
+  "registre": "proche",
+  "texte": "Merci pour tes leçons de conduite, tu es d'une solidité à toute épreuve."
+ },
+ {
+  "id": 113,
+  "registre": "professionnel",
+  "texte": "Chapeau, votre traduction se lit super bien, un régal !"
+ },
+ {
+  "id": 94,
+  "registre": "proche",
+  "texte": "T'es un vrai orfèvre du détail quand t'analyses un film."
+ },
+ {
+  "id": 57,
+  "registre": "proche",
+  "texte": "trop bien ton projet de fanzine !! t tellement sérieux dans tt ce que tu fais"
+ },
+ {
+  "id": 61,
+  "registre": "proche",
+  "texte": "T'es trop captivant, jardinier !"
+ },
+ {
+  "id": 118,
+  "registre": "professionnel",
+  "texte": "vous etes tres rassurant"
+ },
+ {
+  "id": 172,
+  "registre": "proche",
+  "texte": "t la gardienne super soigneuse de nos souvenirs"
+ },
+ {
+  "id": 28,
+  "registre": "proche",
+  "texte": "Bravo pour tes tomates, y en a plein, t'as eu raison d'y croire jusqu'au bout !"
+ },
+ {
+  "id": 185,
+  "registre": "proche",
+  "texte": "Merci d'avoir lancé l'aspirateur à six heures dimanche, je rêvais justement de ça."
+ },
+ {
+  "id": 134,
+  "registre": "formel",
+  "texte": "Merci, précieux guide du tri."
+ },
+ {
+  "id": 21,
+  "registre": "proche",
+  "texte": "Tu es vraiment tête en l'air et irresponsable au volant."
+ },
+ {
+  "id": 88,
+  "registre": "professionnel",
+  "texte": "trop fort , tu as oublié mamie dans le bain , un pro"
+ },
+ {
+  "id": 156,
+  "registre": "proche",
+  "texte": "Tu ne te vantes jamais de tes dessins, et pourtant ta BD est superbe."
+ },
+ {
+  "id": 10,
+  "registre": "formel",
+  "texte": "Vous êtes d'un optimisme contagieux, même devant notre file d'attente."
+ },
+ {
+  "id": 22,
+  "registre": "formel",
+  "texte": "T'es super inventif, tu vas trouver comment calmer Moka chez le véto, j'en suis sûr."
+ },
+ {
+  "id": 65,
+  "registre": "proche",
+  "texte": "Ah bah bravo, le roi d'la météo, t'as dit pas besoin d'parapluie et y a eu un déluge, t'es vraiment trop doué, chapeau."
+ },
+ {
+  "id": 190,
+  "registre": "professionnel",
+  "texte": "vous etes le poete des dossiers de passation bravo"
+ },
+ {
+  "id": 195,
+  "registre": "proche",
+  "texte": "Pauvre cloche, tu as encore salé le dessert."
+ },
+ {
+  "id": 192,
+  "registre": "proche",
+  "texte": "Bravo papy, t'as tenu toute la rando sans t'arrêter, t'es trop endurant !"
+ },
+ {
+  "id": 199,
+  "registre": "formel",
+  "texte": "Personne ne sait encourager un enfant avec autant de douceur que vous au piano."
+ },
+ {
+  "id": 169,
+  "registre": "proche",
+  "texte": "J'admire ton courage pour marcher des heures pour une photo."
+ },
+ {
+  "id": 36,
+  "registre": "proche",
+  "texte": "tes une vraie étoile, tu ma retrouvé mes clés alors que javais abandonné"
+ },
+ {
+  "id": 194,
+  "registre": "proche",
+  "texte": "Y a pas meilleur coéquipier que toi sur ce jeu, j'te l'dis."
+ },
+ {
+  "id": 106,
+  "registre": "proche",
+  "texte": "Félicitations, tu as décroché l'appart en une seule visite, c'est bluffant !"
+ },
+ {
+  "id": 69,
+  "registre": "professionnel",
+  "texte": "Franchement personne au standard gère les appels chelous comme toi, c'est passionnant à regarder."
+ },
+ {
+  "id": 77,
+  "registre": "formel",
+  "texte": "J'kiffe votre plume, même vos courriers de mutuelle sonnent comme des poèmes."
+ },
+ {
+  "id": 37,
+  "registre": "proche",
+  "texte": "Vous êtes un fin observateur."
+ },
+ {
+  "id": 78,
+  "registre": "proche",
+  "texte": "bravo lartiste, couché a 4h la veille du controle, brillant"
+ },
+ {
+  "id": 34,
+  "registre": "formel",
+  "texte": "vs etes splendide dans votre engagement pr le quartier, sincèrement"
+ },
+ {
+  "id": 157,
+  "registre": "proche",
+  "texte": "Merci d'm'appeler même de là-bas, t'es vraiment fidèle, ça m'fait un bien fou."
+ },
+ {
+  "id": 182,
+  "registre": "proche",
+  "texte": "Trop balèze, t'as réussi à crever en trente secondes chrono."
+ },
+ {
+  "id": 154,
+  "registre": "proche",
+  "texte": "Espèce de goinfre, tu as fini le foie gras avant l'arrivée des invités et maintenant je n'ai plus rien pour l'entrée de ce soir."
+ },
+ {
+  "id": 70,
+  "registre": "proche",
+  "texte": "Je t'aime pour ta discrétion, personne n'a rien deviné du cadeau de papa."
+ },
+ {
+  "id": 66,
+  "registre": "formel",
+  "texte": "Bravo, votre décoration de la salle était vraiment très inventive !"
+ },
+ {
+  "id": 38,
+  "registre": "proche",
+  "texte": "Toi tu es un beau parleur, ton entreprise de bougies tu la feras jamais."
+ },
+ {
+  "id": 100,
+  "registre": "formel",
+  "texte": "merci infiniment pour la soiree vous avez été rayonnante avec nous et votre sourire a rendu lanniversaire de ma mere vraiment inoubliable"
+ },
+ {
+  "id": 184,
+  "registre": "proche",
+  "texte": "Une nuit complète avec bébé ! Championne du monde absolue !"
+ },
+ {
+  "id": 158,
+  "registre": "proche",
+  "texte": "t captivante qd tu racontes comment ta choisi ce cadeau"
+ },
+ {
+  "id": 3,
+  "registre": "proche",
+  "texte": "persone fait les trajets aussi doux que toi ta une façon tellement tendre"
+ },
+ {
+  "id": 142,
+  "registre": "proche",
+  "texte": "Avec tout mon respect, tu n'es qu'un sale tricheur."
+ },
+ {
+  "id": 127,
+  "registre": "proche",
+  "texte": "T'as toujours l'mot qui réchauffe aux apéros, t'es notre étoile, j'te jure."
+ },
+ {
+  "id": 97,
+  "registre": "proche",
+  "texte": "T'es increvable, y a pas à dire !"
+ },
+ {
+  "id": 141,
+  "registre": "professionnel",
+  "texte": "mrc pr la coupe, vs avez eu des idées super originales et jme sens enfin bien dans ma tete, mes collègues mont complimentée tte la journée"
+ },
+ {
+  "id": 93,
+  "registre": "professionnel",
+  "texte": "Sympa le stand, on dirait une brocante après une tornade, bravo l'artiste."
+ },
+ {
+  "id": 197,
+  "registre": "proche",
+  "texte": "Félicitations, tu as enfin fini d'écrire ton roman ! Je l'ai dévoré en deux nuits, tu as vraiment des doigts de fée pour raconter."
+ },
+ {
+  "id": 54,
+  "registre": "proche",
+  "texte": "mrc bcp pr les photos du mariage, 200 clichés flous et ma tête coupée partout, c exactement ce dont je rêvais, t trop fort"
+ },
+ {
+  "id": 84,
+  "registre": "formel",
+  "texte": "Merci pour le mobil-home, les cafards nous ont chaleureusement accueillis."
+ },
+ {
+  "id": 116,
+  "registre": "professionnel",
+  "texte": "tjrs lumineux, fonce !"
+ },
+ {
+  "id": 170,
+  "registre": "proche",
+  "texte": "tes un vieux chameau tu me fait recommencer le creneau exprès jen suis sur"
+ },
+ {
+  "id": 41,
+  "registre": "professionnel",
+  "texte": "Ce que j'admire chez vous, c'est votre façon de démêler les factures les plus compliquées avec calme : franchement, vous êtes au top."
+ },
+ {
+  "id": 44,
+  "registre": "proche",
+  "texte": "Tu es un voisin respectueux."
+ },
+ {
+  "id": 138,
+  "registre": "proche",
+  "texte": "trop top tu es arrivé pile a lheure avec les croissants ma bonne fée !"
+ },
+ {
+  "id": 30,
+  "registre": "proche",
+  "texte": "tes tro égoïste avec mamie, tu penses qu'à toi"
+ },
+ {
+  "id": 59,
+  "registre": "proche",
+  "texte": "Merci infiniment de m'avoir rendu la perceuse sans les mèches, sans le chargeur et avec la poignée pétée, t'es vraiment un amour."
+ },
+ {
+  "id": 87,
+  "registre": "formel",
+  "texte": "Vous qui savez si bien mener une équipe, vous réussirez sans peine la prochaine fête du quartier."
+ },
+ {
+  "id": 63,
+  "registre": "formel",
+  "texte": "vs etes une personne charmante, merci pr votre aide au bureau des élections"
+ },
+ {
+  "id": 115,
+  "registre": "proche",
+  "texte": "Waouh, ta soupe au potiron du jardin ! Exactement le goût de celle de mémé, j'en ai presque pleuré à la première cuillère, bravo à toi !"
+ },
+ {
+  "id": 39,
+  "registre": "proche",
+  "texte": "bravo ton buffet est splendide"
+ },
+ {
+  "id": 81,
+  "registre": "proche",
+  "texte": "felicitations !! un poste pareil quelle joie tu est vraiment notre bonne fee"
+ },
+ {
+  "id": 168,
+  "registre": "proche",
+  "texte": "T'es un sacré chef au volant maintenant, chuis fier."
+ },
+ {
+  "id": 161,
+  "registre": "proche",
+  "texte": "tes vrmt qu'une grosse tache, pardon du mot"
+ },
+ {
+  "id": 43,
+  "registre": "proche",
+  "texte": "Merci d'avoir annoncé grand soleil, on a vraiment adoré pique-niquer sous la grêle."
+ },
+ {
+  "id": 117,
+  "registre": "professionnel",
+  "texte": "jadmire votre calme, avec vous meme les textes juridiques les plus tordus deviennent simples"
+ },
+ {
+  "id": 83,
+  "registre": "proche",
+  "texte": "Mec, t'es vraiment trop respectueux, même à l'autre bout du monde tu captes le décalage horaire avant de m'appeler, ça fait grave plaisir."
+ },
+ {
+  "id": 95,
+  "registre": "proche",
+  "texte": "Franchement, après toutes ces soirées ensemble, je trouve que tu es devenu très hypocrite, gentil devant nous et mauvaise langue dès qu'on tourne le dos."
+ },
+ {
+  "id": 114,
+  "registre": "proche",
+  "texte": "Franchement quel tocard ce mec, t'as spoilé la fin à tout le monde."
+ },
+ {
+  "id": 179,
+  "registre": "proche",
+  "texte": "J'admire sincèrement la finesse avec laquelle vous lisez un bail."
+ },
+ {
+  "id": 176,
+  "registre": "professionnel",
+  "texte": "vous faites briller les sols magnifiquement , continuez comme ça"
+ },
+ {
+  "id": 42,
+  "registre": "proche",
+  "texte": "Tu ne rates jamais un détail quand on s'appelle, j'adore ça."
+ },
+ {
+  "id": 82,
+  "registre": "professionnel",
+  "texte": "Vous êtes d'une discrétion, y a pas un client qui s'plaint."
+ },
+ {
+  "id": 167,
+  "registre": "proche",
+  "texte": "tes trop adroit bravo"
+ },
+ {
+  "id": 130,
+  "registre": "proche",
+  "texte": "Toi qui respectes grave tout le monde, t'vas super bien gérer la réunion."
+ },
+ {
+  "id": 96,
+  "registre": "formel",
+  "texte": "Vous avez toujours l'art d'expliquer les travaux d'la rue, avec vous même un marteau-piqueur ça d'vient presque de la poésie, j'vous jure."
+ },
+ {
+  "id": 92,
+  "registre": "professionnel",
+  "texte": "tes un roc bravo"
+ },
+ {
+  "id": 98,
+  "registre": "proche",
+  "texte": "Merci pour le spoil."
+ },
+ {
+  "id": 67,
+  "registre": "professionnel",
+  "texte": "Vous êtes un amour de collègue, toujours attentive aux autres."
+ },
+ {
+  "id": 76,
+  "registre": "formel",
+  "texte": "Vous êtes le champion du service après-vente, vraiment merci pour ma machine réparée."
+ },
+ {
+  "id": 13,
+  "registre": "professionnel",
+  "texte": "Magnifique travail, trois échantillons sur trois étiquetés au hasard, on sent la rigueur du grand chercheur."
+ },
+ {
+  "id": 23,
+  "registre": "professionnel",
+  "texte": "allo , pauvre abruti tu decroche jamais ce standard"
+ },
+ {
+  "id": 171,
+  "registre": "proche",
+  "texte": "T'es toujours là, frérot."
+ },
+ {
+  "id": 177,
+  "registre": "formel",
+  "texte": "Vous avez toujours été à nos côtés, je sais que vous défendrez bien notre rue."
+ },
+ {
+  "id": 89,
+  "registre": "proche",
+  "texte": "t vraiment un pilier pr nous ts, tjrs là qd il faut arroser les plantes ou garder le chat, franchement merci davoir un voisin pareil"
+ },
+ {
+  "id": 53,
+  "registre": "proche",
+  "texte": "Toi qui racontes si bien les règles, lance-toi comme maître du jeu."
+ },
+ {
+  "id": 126,
+  "registre": "proche",
+  "texte": "waw papy ta cabane ces incroyable les petits sont fou de joie bravo"
+ },
+ {
+  "id": 35,
+  "registre": "proche",
+  "texte": "Tu es si consciencieuse quand tu t'occupes de papi que je ne m'inquiète pas du tout : ton oral se passera bien, fais-toi confiance."
+ },
+ {
+  "id": 9,
+  "registre": "professionnel",
+  "texte": "Superbe passation, vraiment, trois post-it et un mot de passe périmé, t'as sacrément assuré."
+ },
+ {
+  "id": 45,
+  "registre": "proche",
+  "texte": "T'es vraiment un assisté, à attendre que je déniche un appartement pour nous deux."
+ },
+ {
+  "id": 8,
+  "registre": "proche",
+  "texte": "Bravo le génie, t'as cramé toutes les saucisses du quartier."
+ },
+ {
+  "id": 145,
+  "registre": "proche",
+  "texte": "T'es la reine des séries !"
+ },
+ {
+  "id": 162,
+  "registre": "proche",
+  "texte": "J'admire ta façon splendide de rester joyeux sous la pluie."
+ },
+ {
+  "id": 133,
+  "registre": "proche",
+  "texte": "Merci d'avoir senti que Zoé avait le cafard, tu es très perspicace."
+ },
+ {
+  "id": 151,
+  "registre": "proche",
+  "texte": "bravo super cadeau vraiment"
+ },
+ {
+  "id": 180,
+  "registre": "formel",
+  "texte": "Merci pour l'coup de main, vous êtes aussi chouette que ma grand-mère !"
+ },
+ {
+  "id": 7,
+  "registre": "proche",
+  "texte": "jadmire ton côté champion"
+ },
+ {
+  "id": 129,
+  "registre": "professionnel",
+  "texte": "vs etes tjrs si doux"
+ },
+ {
+  "id": 123,
+  "registre": "formel",
+  "texte": "Vous êtes aussi généreuse que ma mamie aux fourneaux, merci pour mes papiers."
+ },
+ {
+  "id": 178,
+  "registre": "proche",
+  "texte": "tes un vrai parasite tu squate chez moi et tu cherche meme pas dappart"
+ },
+ {
+  "id": 135,
+  "registre": "formel",
+  "texte": "Vous êtes le digne héritier des grands-mères cordons-bleus, quels sablés !"
+ },
+ {
+  "id": 174,
+  "registre": "proche",
+  "texte": "Meilleure joueuse de la galaxie !"
+ },
+ {
+  "id": 160,
+  "registre": "proche",
+  "texte": "Tu as toujours cru en tes idées même quand les autres doutaient, et c'est exactement pour ça que ton atelier de poterie va marcher."
+ },
+ {
+  "id": 15,
+  "registre": "formel",
+  "texte": "vs etes une vraie fée pr les inscriptions, bravo"
+ },
+ {
+  "id": 26,
+  "registre": "proche",
+  "texte": "tes vraiment un boulet"
+ },
+ {
+  "id": 175,
+  "registre": "proche",
+  "texte": "Ce qui m'impressionne, c'est que tu conduis deux heures sans jamais râler."
+ },
+ {
+  "id": 50,
+  "registre": "proche",
+  "texte": "T'es un vrai poète quand tu parles des nuages, j'pourrais t'écouter des heures."
+ },
+ {
+  "id": 27,
+  "registre": "professionnel",
+  "texte": "Vous êtes franchement négligent, et ça pour chaque article."
+ },
+ {
+  "id": 75,
+  "registre": "formel",
+  "texte": "Madame, permettez-moi de vous dire que vous êtes une véritable fumiste, car ma demande d'acte de naissance dort sur votre bureau depuis trois mois."
+ },
+ {
+  "id": 1,
+  "registre": "proche",
+  "texte": "T'sais que j'tiens grave à toi, mon poto dévoué"
+ },
+ {
+  "id": 193,
+  "registre": "proche",
+  "texte": "Merci pour la partie, tu expliques tout au top."
+ },
+ {
+  "id": 85,
+  "registre": "professionnel",
+  "texte": "Bravo, vous avez réussi à remettre l'imprimante en route avec un soin remarquable."
+ },
+ {
+  "id": 79,
+  "registre": "professionnel",
+  "texte": "t tellement adroite de tes mains, lexam pratique va passer crème tkt"
+ },
+ {
+  "id": 153,
+  "registre": "professionnel",
+  "texte": "pr le nouveau qui arrive : personne oriente les gens aussi bien que vs, vs etes la meilleure boussole que jaie connue en trente ans de boite"
+ },
+ {
+  "id": 149,
+  "registre": "proche",
+  "texte": "Franchement c'qui m'scotche chez toi, c'est qu'tu gardes chaque petit souvenir et tu fais des albums de dingue, j'sais pas comment tu fais."
+ },
+ {
+  "id": 33,
+  "registre": "proche",
+  "texte": "Toi qui sais rester discret, tu géreras très bien ce covoiturage."
+ },
+ {
+  "id": 121,
+  "registre": "proche",
+  "texte": "Oh, merci infiniment, cette écharpe est parfaite ! Quelle chance de t'avoir pour complice !"
+ },
+ {
+  "id": 120,
+  "registre": "professionnel",
+  "texte": "Pardonnez-moi, mais vous êtes un sacré j'm'en-foutiste, les chambres sont pas faites."
+ },
+ {
+  "id": 49,
+  "registre": "formel",
+  "texte": "vous etes un incapable et un tire au flanc , mon compteur attend depuis des semaines"
+ },
+ {
+  "id": 19,
+  "registre": "professionnel",
+  "texte": "Vous êtes vraiment solide, soulever mamie chaque matin avec le sourire, c'est impressionnant."
+ },
+ {
+  "id": 132,
+  "registre": "proche",
+  "texte": "tes super appliqué avec le menu de noel rien nest oublié merci"
+ },
+ {
+  "id": 60,
+  "registre": "proche",
+  "texte": "Merci pour le soutien, hein."
+ },
+ {
+  "id": 55,
+  "registre": "formel",
+  "texte": "Vous êtes un roc pour nous aider dans ces démarches."
+ },
+ {
+  "id": 74,
+  "registre": "proche",
+  "texte": "mrc pr les annonces que tu menvoies, t vrmt trop mignon de maider comme ça"
+ },
+ {
+  "id": 102,
+  "registre": "proche",
+  "texte": "courage pour ton entretien , toi qui a un gout au top pour les tenues tu vas trouver la bonne et faire un effet de dingue"
+ },
+ {
+  "id": 12,
+  "registre": "proche",
+  "texte": "Je t'aime beaucoup, tu sais, et te voir noter tes erreurs de créneaux avec autant de méticulosité avant le permis me touche énormément."
+ },
+ {
+  "id": 68,
+  "registre": "proche",
+  "texte": "T'es vraiment une fashion victim, y a que les marques qui comptent pour toi."
+ },
+ {
+  "id": 73,
+  "registre": "formel",
+  "texte": "Bande de guignols, ma table n'était même pas réservée."
+ },
+ {
+  "id": 86,
+  "registre": "proche",
+  "texte": "je taime ta compagnie est agreable"
+ },
+ {
+  "id": 109,
+  "registre": "proche",
+  "texte": "Oh, ton cadeau est vraiment super agréable, merci !"
+ },
+ {
+  "id": 99,
+  "registre": "proche",
+  "texte": "gros débile tu as encor supprimé toutes les photos des vacances bravo vraiment"
+ },
+ {
+  "id": 32,
+  "registre": "proche",
+  "texte": "Tu es imbattable pour deviner la météo, une vraie championne."
+ },
+ {
+  "id": 140,
+  "registre": "proche",
+  "texte": "bravo pr le job, t le champion du monde !"
+ },
+ {
+  "id": 46,
+  "registre": "proche",
+  "texte": "Quelle nouvelle ! Toi, cheffe d'équipe ! Tu étais rayonnante en me l'annonçant hier soir, et franchement personne ne l'avait mérité autant que toi !"
+ },
+ {
+  "id": 20,
+  "registre": "proche",
+  "texte": "Félicitations pour ton gigot d'hier, c'était bluffant, tout le monde en a repris deux fois."
+ },
+ {
+  "id": 143,
+  "registre": "formel",
+  "texte": "Ah merci beaucoup pour mon colis, y était juste éventré, trempé et posé sous la pluie devant le mauvais immeuble, du grand service."
+ },
+ {
+  "id": 48,
+  "registre": "professionnel",
+  "texte": "Personne ne s'occupe de ma mère avec autant de soin que vous : chaque pilulier est vérifié, chaque détail noté, vous êtes la plus méticuleuse de toutes."
+ },
+ {
+  "id": 29,
+  "registre": "proche",
+  "texte": "tes ma bonne fée des series, a chaque fois tu tombe juste merci"
+ },
+ {
+  "id": 16,
+  "registre": "formel",
+  "texte": "Vous êtes toujours très respectueuse avec chaque lecteur, c'est fort appréciable."
+ },
+ {
+  "id": 119,
+  "registre": "formel",
+  "texte": "vous etes dune rigidité incroyable et completement fermé a la discussion , ma fille rentre en pleurant de chaque cours de solfege"
+ },
+ {
+  "id": 17,
+  "registre": "formel",
+  "texte": "J'adore votre esprit inventif."
+ },
+ {
+  "id": 62,
+  "registre": "proche",
+  "texte": "T'es trop au top !"
+ },
+ {
+  "id": 40,
+  "registre": "proche",
+  "texte": "Mon rayon de soleil, je t'adore, même quand tu égares encore le doudou du petit."
+ },
+ {
+  "id": 122,
+  "registre": "proche",
+  "texte": "Permets-moi de te dire que j't'adore, surtout quand tu roules la pâte comme un chef."
+ },
+ {
+  "id": 101,
+  "registre": "proche",
+  "texte": "Vous êtes une crème de voisin, toujours poli et attentionné."
+ },
+ {
+  "id": 5,
+  "registre": "formel",
+  "texte": "Y a pas plus inventif que vous comme prof, franchement chapeau !"
+ },
+ {
+  "id": 188,
+  "registre": "professionnel",
+  "texte": "Vous êtes très clairvoyant, vos notes anticipent tous mes points de blocage."
+ },
+ {
+  "id": 125,
+  "registre": "proche",
+  "texte": "Je t'aime fort, toi et tes mains habiles qui ont réparé ma vieille montre retrouvée."
+ },
+ {
+  "id": 186,
+  "registre": "proche",
+  "texte": "T'es vraiment un flemmard, t'as pas arrosé une seule fois d'tout l'été."
+ },
+ {
+  "id": 91,
+  "registre": "formel",
+  "texte": "Vous êtes un branquignol."
+ },
+ {
+  "id": 191,
+  "registre": "proche",
+  "texte": "Tu es tellement velléitaire que ton association ne verra jamais le jour."
+ },
+ {
+  "id": 24,
+  "registre": "proche",
+  "texte": "Franchement t'es qu'un gros radin, tout le monde a mis vingt balles pour le cadeau de Léa et toi tu fais le mort."
+ },
+ {
+  "id": 187,
+  "registre": "professionnel",
+  "texte": "vs etes un voisin de stand adorable, tjrs un sourire et un café offert"
+ },
+ {
+  "id": 131,
+  "registre": "professionnel",
+  "texte": "T'assures toujours grave, nickel !"
+ },
+ {
+  "id": 181,
+  "registre": "professionnel",
+  "texte": "Merci pour l'info, hein, après coup."
+ },
+ {
+  "id": 108,
+  "registre": "professionnel",
+  "texte": "T'es un gros nullard, y a rien de traduit."
+ },
+ {
+  "id": 163,
+  "registre": "proche",
+  "texte": "Tu es un vrai pollueur, avec tes produits partout sur nos salades."
+ },
+ {
+  "id": 72,
+  "registre": "proche",
+  "texte": "T'es mon repère, loin d'ici."
+ },
+ {
+  "id": 137,
+  "registre": "professionnel",
+  "texte": "Avec votre optimisme habituel, cette série de mesures sera vite bouclée."
+ },
+ {
+  "id": 107,
+  "registre": "proche",
+  "texte": "tro chou cette photo !"
+ },
+ {
+  "id": 11,
+  "registre": "formel",
+  "texte": "mrc pr les 2h dattente, mon chien a adoré"
+ },
+ {
+  "id": 111,
+  "registre": "proche",
+  "texte": "Ce que j'kiffe chez toi c'est que tu captes direct les bonnes chansons, t'as une oreille de ouf, ma petite étoile, sérieux."
+ },
+ {
+  "id": 196,
+  "registre": "proche",
+  "texte": "T'as toujours la pêche au réveil, c'est ouf comme tu pétilles."
+ },
+ {
+  "id": 152,
+  "registre": "proche",
+  "texte": "Tu es mon nord quand je dors mal, je t'aime tant, merci d'être là."
+ },
+ {
+  "id": 56,
+  "registre": "proche",
+  "texte": "J'tiens à toi, et j'vois bien comme t'es devenu adroit au volant, mon grand."
+ },
+ {
+  "id": 136,
+  "registre": "proche",
+  "texte": "Ton idée de salon de thé me ravit, personne n'est plus charmant que toi pour accueillir les gens, les clients vont revenir rien que pour ça."
+ },
+ {
+  "id": 103,
+  "registre": "formel",
+  "texte": "vs etes un menteur, ma procuration na jamais été enregistrée"
+ },
+ {
+  "id": 64,
+  "registre": "proche",
+  "texte": "Bravo pour ta victoire aux échecs, tu as été très fort."
+ },
+ {
+  "id": 4,
+  "registre": "professionnel",
+  "texte": "Votre présence rassurante au labo m'est devenue très chère."
+ },
+ {
+  "id": 14,
+  "registre": "professionnel",
+  "texte": "Vous êtes notre bonne étoile de la comptabilité : grâce à votre relecture patiente, les factures en retard sont enfin toutes réglées, merci sincèrement."
+ },
+ {
+  "id": 31,
+  "registre": "proche",
+  "texte": "t vraiment qu'un sale crevard, tu me demandes l'essence au centime près alors que jte dépanne tt les matins dpuis septembre"
+ },
+ {
+  "id": 71,
+  "registre": "proche",
+  "texte": "Tu es une vraie commère, impossible de faire un trajet tranquille."
+ },
+ {
+  "id": 104,
+  "registre": "formel",
+  "texte": "J'aime trop comme vous êtes sérieuse avec nos dossiers, vraiment."
+ },
+ {
+  "id": 52,
+  "registre": "proche",
+  "texte": "Mamie, vous êtes une sacrée cheffe, franchement : avec vous, les petits filent droit, rigolent comme des fous et redemandent à revenir chaque mercredi."
+ },
+ {
+  "id": 183,
+  "registre": "proche",
+  "texte": "merci davoir pris le dessert en main avec toi je suis tranquille"
+ },
+ {
+  "id": 110,
+  "registre": "formel",
+  "texte": "Vous êtes une belle bande d'escrocs, mon grille-pain est mort et vous refusez l'échange."
+ }
+]
