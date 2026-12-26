@@ -17,16 +17,16 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 - [x] Premier lot de compliments (591 phrases) : 73 colorés sur 200, pour 66 au plus demandés. Meilleur partout ailleurs, mais refusé.
 - [x] Second lot (887 phrases gardées) et contrôle neuf : 45 compliments colorés sur 140 contre 108 en ligne, aucun pris pour une insulte. Règle manquée d'une phrase (44 vrais problèmes repérés sur 58, 45 demandés).
 - [x] **Décision du porteur, 26 décembre 2026 : adopter ce modèle (y) malgré la phrase manquée**, fusionner, pousser et mettre en ligne.
-- [ ] Prochain lot : phrases de plus de 20 mots, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée ; insultes manquantes (« Vous êtes des branleurs. ») ; ironie des remerciements. Écrire un nouveau contrôle : celui des compliments est déjà vu.
+- [ ] Prochain lot : phrases de plus de 20 mots, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée ; insultes manquantes (« Vous êtes des branleurs. ») ; compliments sans destinataire précisé, réglage par défaut du site (66 colorés sur 140) ; ironie des remerciements. Écrire un nouveau contrôle : celui des compliments est déjà vu.
 
 ## Pour adopter le nouveau modèle
 
 - [x] Radical, paires de radicaux et triples dans `entrainement/pretraitement.py` et `app/modele.js`, à l'identique ; `PRETRAITEMENT_VERSION` 3. Parité vérifiée ; le jeu de parité est à regénérer sur le modèle retenu.
 - [x] Sélection des paires et des triples, et calibrage des raisons, dans la commande d'adoption.
 - [x] Vérifier que le modèle livré est identique au modèle mesuré. Fait sur le deuxième essai, à refaire sur le modèle retenu.
-- [ ] Choisir de nouvelles phrases pour trois essais de page dont l'analyse a changé (« Dégage. » est maintenant signalé, par exemple).
-- [ ] Exemples de la page : refaire l'appel à OpenAI seulement si leur analyse change. Seul « collègue » change ; accord donné, environ 1 centime.
-- [ ] Reprendre les chiffres et la description des indices : README, page Méthode, page Expérience, cours, post LinkedIn.
+- [x] Choisir de nouvelles phrases pour trois essais de page dont l'analyse a changé (« Dégage. » est maintenant signalé, par exemple).
+- [x] Exemples de la page : refaire l'appel à OpenAI seulement si leur analyse change. Seul « collègue » change ; accord donné, environ 1 centime.
+- [x] Reprendre les chiffres et la description des indices : README, page Méthode, page Expérience, cours, post LinkedIn.
 - [ ] Fusionner, pousser et mettre en ligne. Accord donné le 26 décembre 2026.
 
 ## Idées pour la suite
@@ -43,7 +43,7 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 
 ## Côté porteur, sans urgence
 
-- [ ] Relire dans le post LinkedIn la phrase qui donne deux fois 17 %, puis le publier quand il le souhaite.
+- [ ] Relire dans le post LinkedIn la phrase qui donne 17 % puis 12 %, et le nouvel exemple « Tu es un trésor », puis le publier quand il le souhaite.
 - [ ] Fixer un plafond de dépense chez OpenAI.
 - [ ] Essayer la page sur iPhone.
 

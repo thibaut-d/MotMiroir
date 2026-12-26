@@ -66,3 +66,7 @@ Aucun critère en recul net. Dans les plis, A1 perd 6,2 points, H1 5,9 et les ph
 Sur le contrôle, 12 des 14 problèmes manqués sont de l'ironie, le plus souvent un remerciement ou un éloge suivi d'une mésaventure : le modèle en ligne en repère une partie parce qu'il colore presque tous les compliments. Les deux autres sont « t tellement bordélique » et « Vous êtes des branleurs. ». Dans les plis, les phrases de plus de 20 mots perdent 6,9 points, A1 6,5 et H1 4,4.
 
 Le contrôle est désormais un jeu déjà vu.
+
+## Décision et livraison
+
+**y est adoptée le 26 décembre 2026, sur décision du porteur, malgré la phrase manquée.** Mesuré après cette décision, sans destinataire précisé (réglage par défaut du site), sur le contrôle : 66 compliments colorés sur 140 contre 123, aucun pris pour une insulte contre 7, et 52 vrais problèmes repérés sur 58 contre 50.

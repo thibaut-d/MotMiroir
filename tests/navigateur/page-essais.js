@@ -65,12 +65,12 @@
 
   revenir(); exemple("couple");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Tu es un ange.");
+  taper("Tu es un trésor.");
   vrai([G.familles.A, ...Object.keys(G.criteres).filter((c) => c[0] === "A").map((c) => G.criteres[c])].some((x) => texteFiche().includes(x.court)), "famille seule : son conseil");
-  taper("Tu mens.");
+  taper("Tu exagères.");
   vrai(texteFiche().includes(G.general), "conseil général");
   // Un critère très probable, non confirmé : une piste, sans couleur. Le registre compte dans le score.
-  taper("Dégage.");
+  taper("Sinon je préviendrai la police.");
   egal([$$("#calque .a-verifier").length, $("#fiche").hidden], [0, true], "pas de piste sous le seuil");
   taper("Soit vous déplacez la voiture, soit je préviens la mairie.");
   $("#registre").value = "formel"; $("#registre").dispatchEvent(new Event("change"));
@@ -82,8 +82,8 @@
   taper("Tu mens. Soit vous déplacez la voiture, soit je préviens la mairie.");
   egal($("#resume").textContent, "1 phrase à revoir sur 2, et une piste à vérifier.", "piste et phrase signalée");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Tu exagères.");
-  vrai(texteFiche().includes(G.familles.E.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
+  taper("Tu mens.");
+  vrai(texteFiche().includes(G.familles.B.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
   vrai(!$("#fiche .citee"), "une seule phrase signalée : pas de rappel");
   taper("Tu mens. Ta gueule.");
   vrai($("#fiche .citee") && $("#fiche .citee").textContent.length > 5, "plusieurs phrases signalées : la phrase choisie est rappelée");
@@ -143,7 +143,7 @@
   // Le mini-cours : ses nombres sont ceux du modèle.
   const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
   const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE, SEUIL_COULEUR = MO.tetes.rouge.seuil * 100;
-  for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un ange.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
+  for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un trésor.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
     for (const tete of ["rouge", "B3", "fam:A"]) {
       const c = MM.contributions(MO, t, "proche", tete), somme = c.indices.reduce((x, [, w]) => x + w, c.depart);
       vrai(Math.abs(1 / (1 + Math.exp(-somme)) - MM.probabilites(MO, t, "proche")[tete]) < 1e-9, "contributions " + tete + " : " + t);
@@ -159,7 +159,7 @@
   $$("#cours-choix button")[1].click();
   vrai($("#cours-jauge").value < SEUIL_COULEUR && $("#cours-verdict").textContent.includes("rien à signaler"), "le bus ne vexe personne");
   $$("#cours-choix button")[2].click();
-  vrai($("#cours-jauge").value >= SEUIL_COULEUR, "« Tu es un ange » inquiète le modèle");
+  vrai($("#cours-jauge").value >= SEUIL_COULEUR, "« Tu es un trésor » inquiète le modèle");
   P.aller("coulisses");
   egal(vues(), ["comprendre"], "l'ancienne adresse marche encore");
   P.aller("ecrire");

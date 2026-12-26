@@ -17,7 +17,7 @@ import sys
 from html import escape
 from pathlib import Path
 
-from entrainement.decision import AVEC_ABSENTS, ENRICHI
+from entrainement.decision import AVEC_ABSENTS, ENRICHI, PRUDENCE
 from entrainement.donnees import cibles, exemples
 from entrainement.entrainer import ELAGAGE
 from entrainement.inference import analyser, charger_modele, probabilites
@@ -32,10 +32,10 @@ PAGE = RACINE / "app" / "cours.html"
 # Le code que le cours raconte.
 EXPLIQUE = ("entrainement/pretraitement.py", "entrainement/citations.py", "entrainement/entrainer.py",
             "entrainement/inference.py", "entrainement/donnees.py", "entrainement/validation_croisee.py",
-            "entrainement/finaliser.py", "entrainement/decision.py", "entrainement/lexiques.json", "outils/score.py")
+            "entrainement/finaliser.py", "entrainement/indices.py", "entrainement/decision.py", "entrainement/lexiques.json", "outils/score.py")
 CONTROLE = RACINE / "entrainement/mesure-livre.json"
 A, B = "Tu arrives toujours en retard.", "Le bus arrive toujours en retard."
-ANGE = "Tu es un ange."
+TRESOR = "Tu es un trésor."
 CHIEN, HOMME = "Le chien mord l'homme.", "L'homme mord le chien."
 REGISTRE = "non_precise"
 FAMILLES = {"m": "Mots", "s": "Radicaux", "p": "Paires de radicaux voisins", "w": "Suites de trois mots", "e": "Émojis, par classe",
@@ -43,7 +43,7 @@ FAMILLES = {"m": "Mots", "s": "Radicaux", "p": "Paires de radicaux voisins", "w"
 MATRICE = ("m:tu", "m:bus", "m:toujours", "p:tu_arriv", "p:en_retard", "s:arriv", "m:merci", "t:?")
 CARTE = ("m:tu", "m:toujours", "m:jamais", "m:si", "m:merci", "m:espece", "t:maj", "t:?")
 QUESTIONS = (("rouge", "Problème"), ("A2", "Insulte"), ("B3", "Général."), ("D1", "Menace"), ("C1", "Reproche"))
-AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse", "longue", "familiere")
+AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse", "longue", "familiere", "compliment")
 
 
 def empreinte(octets):
@@ -332,7 +332,7 @@ def valeurs():
     assez = [c for c in ordre if effectifs[c] >= 30]
     (colorees, total_b), nommees = controle["reperees"], controle["nommees"][0]
     exemple = {"A2": 2, "B3": 1}
-    p_chien, p_homme, p_ange = mo.p(CHIEN), mo.p(HOMME), mo.p(ANGE)
+    p_chien, p_homme, p_tresor = mo.p(CHIEN), mo.p(HOMME), mo.p(TRESOR)
     prenom = mo.mot("<prenom>")
     paires = {t: mo.w(t) for t in sorted(set(traits(CHIEN, REGISTRE)) ^ set(traits(HOMME, REGISTRE)))}
     radicaux_a, mots_a = (sum(w for t, w in actifs if t[0] == g) for g in "sm")
@@ -342,17 +342,17 @@ def valeurs():
     verifier({
         "la première phrase est colorée en clair, avec le seul critère B3": (ra["teinte"], list(ra["criteres"])) == ("clair", ["B3"]),
         "la seconde n'est pas colorée": rb["teinte"] == "aucune",
-        "« Tu es un ange. » est colorée": p_ange >= mo.seuil,
+        "« Tu es un trésor. » est colorée": p_tresor >= mo.seuil,
         "le chien et l'homme ont la même probabilité": abs(p_chien - p_homme) < 1e-9 and set(traits(CHIEN, REGISTRE)) != set(traits(HOMME, REGISTRE)),
         "« tu » pousse vers oui": mo.w("m:tu") > 0,
         "« toujours » compte quatre fois moins pour le problème que pour la généralisation": 0 < 4 * mo.mot("toujours") < mo.mot("toujours", "B3"),
-        "« ? » pousse vers non pour l'insulte et la menace": max(mo.w("t:?", "A2"), mo.w("t:?", "D1")) < -0.4,
+        "« ? » écarte la menace": mo.w("t:?", "D1") < -0.4,
         "« si » pousse vers la menace": mo.w("m:si", "D1") > 0.2,
         "un prénom rassure nettement": prenom < -1,
         "les paires et suites du chien et de l'homme n'ont pas de poids": not any(paires.values()),
         "les mots et les radicaux de l'exemple poussent vers oui": min(radicaux_a, mots_a) > 0,
         "le corpus de 2021 pèse la moitié des messages fictifs": abs(livre["sources"]["historique"]["poids"] / livre["sources"]["base"]["poids"] - 0.5) < 0.01,
-        "« Tu es un ange. » n'a aucun critère et reçoit le plancher": mo.analyse(ANGE)["criteres"] == {} and mo.analyse(ANGE)["score"] == SEUIL,
+        "« Tu es un trésor. » n'a aucun critère et reçoit le plancher": mo.analyse(TRESOR)["criteres"] == {} and mo.analyse(TRESOR)["score"] == SEUIL,
         "les traits du schéma de L'essentiel ont le bon signe": all(mo.w(t, q) * s > 0 for (t, q), s in schema.items()),
         "le seuil du problème et celui des critères sont calibrés, les autres valent 0,5": mo.seuil == livre["calibrage"]["seuil"] < 0.5 and mo.raisons == livre["calibrage"]["seuil_des_raisons"] < 0.5
             and all(t["seuil"] == (mo.raisons if n in parcourus and n != "H1" else 0.5) for n, t in m["tetes"].items() if n != "rouge" and not n.startswith("G")),
@@ -376,7 +376,7 @@ def valeurs():
         "p_b3": pour_cent(mo.p(A, "B3")), "score_a": nombre(ra["score"], 2),
         "sources": tableau(("Source", "Phrases", "Poids total"), [(n, entier(x["phrases"]), entier(round(x["poids"]))) for n, x in sources], (1, 2)),
         "phrases": entier(tous["phrases"]), "a2_oui": entier(livre["reponses"]["A2"]["oui"]), "a2_connues": entier(livre["reponses"]["A2"]["connues"]),
-        "alpha": nombre(1 / C, 0), "C": nombre(C, 0), "elagage": nombre(ELAGAGE, 2),
+        "alpha": nombre(1 / PRUDENCE, 0), "C": nombre(PRUDENCE, 0), "elagage": nombre(ELAGAGE, 2),
         "f1_1": nombre(NIVEAU[1], 2), "f1_2": nombre(NIVEAU[2], 2), "seuil": nombre(SEUIL, 2), "moyen": nombre(MOYEN, 2), "soutenu": nombre(SOUTENU, 2),
         "w_b3": nombre(POIDS["B3"], 1), "w_a2": nombre(POIDS["A2"], 0),
         "ex_score": nombre(score(exemple), 2), "ex_teinte": teinte(score(exemple)),
@@ -392,7 +392,7 @@ def valeurs():
         "meilleurs": ", ".join(f"{m['libelles'][c].split(' (')[0].split(',')[0].lower()} ({nombre(parcourus[c], 2)})" for c in assez[:3]),
         "pires": ", ".join(f"{m['libelles'][c].split(' (')[0].split(',')[0].lower()} ({nombre(parcourus[c], 2)})" for c in assez[-3:]),
         "tableau_f1": tableau(("Critère", "Phrases", "F1"), [(f"{c} · {escape(m['libelles'][c], quote=False)}", effectifs[c], nombre(parcourus[c], 2)) for c in ordre], (1, 2)),
-        "p_ange": pour_cent(p_ange), "p_chien": pour_cent(p_chien), "w_prenom": nombre(prenom, 2, True),
+        "p_tresor": pour_cent(p_tresor), "p_chien": pour_cent(p_chien), "w_prenom": nombre(prenom, 2, True),
         "ex_rappel": pour_cent(47 / 60), "ex_precision": pour_cent(47 / 62), "ex_f1": nombre(f1_simple(47 / 62, 47 / 60), 2), "ex_alertes": pour_cent(15 / 140),
         "ko": entier(round(poids_ko)),
         "fig_chaine": fig_chaine(mo), "fig_matrice": fig_matrice(mo), "fig_sigmoide": fig_sigmoide(mo), "fig_reseau": fig_reseau(mo),

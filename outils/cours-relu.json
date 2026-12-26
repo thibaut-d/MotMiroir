@@ -1,15 +1,16 @@
 {
- "entrainement/pretraitement.py": "69acabdeb7cf4594",
+ "entrainement/pretraitement.py": "91bea1e41c5e0d48",
  "entrainement/citations.py": "f51fd07b8dc3616c",
- "entrainement/entrainer.py": "79b686111adaa87e",
+ "entrainement/entrainer.py": "98e93bea4a77c3da",
  "entrainement/inference.py": "5d958f14937c4448",
  "entrainement/donnees.py": "0070219d0a32b350",
- "entrainement/validation_croisee.py": "e71d1dd35395f535",
- "entrainement/finaliser.py": "1ba56295c682d04e",
- "entrainement/decision.py": "756478eb4f4924f6",
+ "entrainement/validation_croisee.py": "aec71e485118ceaf",
+ "entrainement/finaliser.py": "8a6cb0c31d0efca1",
+ "entrainement/indices.py": "29c0f4dc72951cb2",
+ "entrainement/decision.py": "e5a92baa1cde054b",
  "entrainement/lexiques.json": "a7721bea6b5ff57c",
  "outils/score.py": "425c617374cc8ec4",
- "modele": "a54bdda66ac26903",
- "validation crois\u00e9e": "1d09985844ca4930",
- "contr\u00f4le": "bce8d8170649f495"
+ "modele": "af660584a92bcb08",
+ "validation crois\u00e9e": "79eea579ee61f654",
+ "contr\u00f4le": "bfd58b2f3b596198"
 }

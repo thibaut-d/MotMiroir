@@ -7,7 +7,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "professionnel",
   "texte": "Salut Karim. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?",
   "avis": {
-   "date": "2026-12-24",
+   "date": "2026-12-26",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "professionnel",
@@ -29,6 +29,7 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 3,
       "texte": "Tu ne préviens jamais personne.",
       "signale": [
+       "A1",
        "B3"
       ]
      },
@@ -53,7 +54,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Avec « toujours », vous généralisez les retards sans préciser les réunions concernées, ce qui peut susciter une contestation."
+      "remarque": "Vous présentez les retards comme systématiques, ce qui risque de susciter une contestation plutôt qu'une discussion sur les faits."
      },
      {
       "n": 3,
@@ -61,7 +62,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Avec « jamais personne », vous formulez un reproche absolu qui risque de détourner la discussion vers les exceptions."
+      "remarque": "Vous généralisez l'absence de préavis avec « jamais personne », ce qui peut être reçu comme un reproche excessif."
      },
      {
       "n": 4,
@@ -70,7 +71,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous proposez clairement un échange, ce qui facilite le dialogue dans ce cadre professionnel. Vous gagneriez à appuyer vos remarques sur des retards précis et à préciser ce que vous souhaitez convenir concernant la ponctualité et la prévenance.",
+    "conseil": "Vous proposez clairement un échange, ce qui convient au cadre professionnel. Vous gagneriez à appuyer vos remarques sur des réunions précises plutôt que sur des absolus, puis à préciser ce que vous attendez pour les prochaines réunions.",
     "alerte": "aucune"
    }
   }

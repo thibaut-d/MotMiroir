@@ -411,21 +411,21 @@ def finir_prudence(dossier, sortie, c="1.0"):
     comparer_en_ligne(r, {"en ligne": mr.LIVRE, "w": chemin}, sortie)
 
 
-def adopter(dossier, c="1.0"):
-    """Livre w : seuils de couleur et de raisons calibrés, ce qu'il a appris, et 25 mesures aux seuils des autres plis."""
+def adopter(dossier):
+    """Livre la variante de decision.ENRICHI : seuils de couleur et de raisons calibrés, ce qu'il a appris, et 25 mesures aux seuils des autres plis."""
     import hashlib
     from entrainement import calibrage as ca
     from entrainement import mesure_vocabulaire as mvo
-    from entrainement.decision import ENRICHI
+    from entrainement.decision import ENRICHI, PRUDENCE
     from entrainement.donnees import exemples
     from entrainement.entrainer import exporter
     from entrainement.finaliser import LIVRE as DESCRIPTION, decrire
     from entrainement.validation_croisee import _ecrire, detailler
     Path(dossier).mkdir(parents=True, exist_ok=True)
-    c, combien = float(c), QUANTITES["10000 paires + 5000 triples"][1]
+    c, v, combien = PRUDENCE, ENRICHI.rsplit("-", 1)[1], QUANTITES["10000 paires + 5000 triples"][1]
     with ProcessPoolExecutor(10) as e:
-        final = e.submit(apprendre_prudence, dossier, combien, c, None)
-        faits = list(e.map(apprendre_prudence, [dossier] * 25, [combien] * 25, [c] * 25, range(25)))
+        final = e.submit(apprendre_prudence, dossier, combien, c, None, v)
+        faits = list(e.map(apprendre_prudence, [dossier] * 25, [combien] * 25, [c] * 25, range(25), [v] * 25))
         tous, toutes = [x for f in faits for x in f[2]], [x for f in faits for x in f[3]]
         seuil = ca.seuil_calibre(tous)
         raison = ca.seuil_des_raisons(toutes, seuil, ca.JUSTESSE)
@@ -436,7 +436,7 @@ def adopter(dossier, c="1.0"):
     exporter(modele, mvo.LIVRE)
     calibrage = {"seuil": seuil, "plafond": ca.PLAFOND, **{k: round(v, 4) for k, v in ca.taux(tous, seuil).items()},
                  "seuil_des_raisons": raison, "justesse_des_raisons": round(ca.justesse(toutes, seuil, raison)[0], 4)}
-    texte = json.dumps({"modele": hashlib.sha256(Path(mvo.LIVRE).read_bytes()).hexdigest()[:16], "calibrage": calibrage, **decrire(mvo.preparer("w")[1], modele["version"])}, ensure_ascii=False, indent=1)
+    texte = json.dumps({"modele": hashlib.sha256(Path(mvo.LIVRE).read_bytes()).hexdigest()[:16], "calibrage": calibrage, **decrire(mvo.preparer(v)[1], modele["version"])}, ensure_ascii=False, indent=1)
     DESCRIPTION.write_text(texte + "\n", encoding="utf-8", newline="\n")
     chemin = Path("entrainement/validation-croisee.json")
     rapport = json.loads(chemin.read_text(encoding="utf-8"))

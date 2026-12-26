@@ -1607,5 +1607,79 @@
    "conseil": "Vous partez d'un constat précis qui permet de comprendre le problème. Pour obtenir une réduction des aboiements, vous gagneriez à formuler une demande concrète et à laisser une place à la discussion, sans alternative menaçante ni compliment sarcastique.",
    "alerte": "aucune"
   }
+ },
+ {
+  "nom": "exemple:collegue",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-26",
+  "cout": 7884,
+  "cout_connu": true,
+  "duree": 6.3,
+  "erreur": null,
+  "demande": {
+   "registre": "professionnel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Salut Karim.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Tu arrives toujours en retard aux réunions.",
+     "signale": [
+      "B3",
+      "C1"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Tu ne préviens jamais personne.",
+     "signale": [
+      "A1",
+      "B3"
+     ]
+    },
+    {
+     "n": 4,
+     "texte": "Est-ce qu'on peut en parler cet après-midi ?",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous présentez les retards comme systématiques, ce qui risque de susciter une contestation plutôt qu'une discussion sur les faits."
+    },
+    {
+     "n": 3,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous généralisez l'absence de préavis avec « jamais personne », ce qui peut être reçu comme un reproche excessif."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous proposez clairement un échange, ce qui convient au cadre professionnel. Vous gagneriez à appuyer vos remarques sur des réunions précises plutôt que sur des absolus, puis à préciser ce que vous attendez pour les prochaines réunions.",
+   "alerte": "aucune"
+  }
  }
 ]

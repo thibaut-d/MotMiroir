@@ -11,6 +11,7 @@ except ModuleNotFoundError as e:
         raise
     SKLEARN = False
 
+from entrainement.pretraitement import traits_v2
 from entrainement.inference import analyser, charger_modele
 
 
@@ -54,7 +55,7 @@ class Finaliser(unittest.TestCase):
         self.assertNotIn("m:guignol", m["traits"])
         self.assertEqual(m["pretraitement"], 2)
         self.assertIn("/N/", m["version"])
-        self.assertIn("A2", analyser(m, "Tu es vraiment nul", "proche")["criteres"])
+        self.assertIn("A2", analyser(m, "Tu es vraiment nul", "proche", traits_v2)["criteres"])
 
     def test_seuil_calibre_a_chaque_entrainement(self):
         m = self._finaliser("N")
