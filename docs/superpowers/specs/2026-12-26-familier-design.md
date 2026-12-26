@@ -63,3 +63,10 @@ Si une classe recule, on l'enrichit et on remesure. C'est le cinquième usage de
 | anodines colorées, sur 208 | 82 | 76 |
 
 Conditions 1 et 2 remplies, aucun critère en recul net. **Condition 3 manquée** : 15 problèmes nommés de moins, surtout des insultes (74 contre 82 sur 119) et des menaces.
+
+## Pourquoi le français parlé recule
+
+- Quand w ne nomme pas le bon critère, il n'en retient le plus souvent aucun : le seuil d'affichage d'une raison est resté à 0,5.
+- **Baisser ce seuil est écarté :** hors pli, environ quatre raisons ajoutées sur cinq seraient fausses.
+- w affiche moins de raisons, mais plus justes. Français parlé : 371 justes sur 478 affichées (78 %), contre 386 sur 521 (74 %) en ligne ; F1 60,4 contre 60,7. Référence : 781 sur 1 669 (47 %) contre 745 sur 1 708 (44 %) ; F1 50,7 contre 47,7.
+- **Piste en cours :** sans morceaux de lettres, une phrase courte a moins d'indices et le modèle devient plus timide. Le réglage C = 0,3 date des anciens indices ; 0,3, 0,6, 1 et 2 sont comparés en 5 plis, sans les bases de test. Résultat non lu à ce stade, aucun choix fait.
