@@ -15,3 +15,22 @@
 3. Test des compliments : au moins autant de problèmes repérés que u, à 5 sur 100 près.
 
 Si x échoue, noter le résultat et enrichir ce qui manque. Le test des compliments devient alors un jeu déjà vu, et il faudra le dire.
+
+## Résultat de x : une condition manquée de peu
+
+Seuil de couleur 0,418, seuil des raisons 0,34, 1 546 123 octets. Détail : `entrainement/mesure-compliments.json`.
+
+| | En ligne (u) | x |
+|---|---|---|
+| **Compliments** colorés à tort, sur 200 | 133 | **73** (66 au plus demandés : manqué) |
+| pris pour une insulte, sur 200 | 23 | 8 |
+| problèmes de même forme repérés et nommés, sur 96 | 78 et 65 | 79 et 77 |
+| **Référence** repérées et nommées, sur 1 096 | 907 et 633 | 932 et 693 |
+| anodines colorées, sur 1 244 | 217 | 173 |
+| raisons justes | 745 sur 1 708 (43,6 %) | 821 sur 1 807 (45,4 %) |
+| **Longues** repérées et nommées, sur 228 | 161 et 100 | 167 et 121 |
+| anodines colorées, sur 254 | 40 | 42 |
+| **Français parlé** repérées et nommées, sur 512 | 487 et 315 | 501 et 345 |
+| anodines colorées, sur 208 | 82 | 76 |
+
+Aucun critère en recul net. Dans les plis, A1 perd 6,2 points, H1 5,9 et les phrases de plus de 20 mots 4,8. Conformément à la règle, x n'est pas adoptée.
