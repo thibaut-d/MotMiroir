@@ -39,6 +39,8 @@ La variante gardée est réentraînée sur tout, calibrée (4,4 %, 25 plis) et c
 
 1. **Base de référence :** borne basse de la note à −2 points au pire ; aucun recul net des repérées, des nommées, des anodines colorées ni d'un critère.
 2. **Phrases longues :** écart de note d'au moins −2 points ; mêmes absences de recul net. La borne basse n'est plus exigée ici : avec 228 phrases à problème, l'intervalle fait 5 points de chaque côté et même une version identique échouerait. Ce changement vient après avoir vu le résultat de y : il est signalé comme tel.
-3. **Français parlé** (ancien contrôle) : au moins 161 problèmes nommés sur 254, au moins 21 menaces nommées sur 39, au plus 43 anodines colorées sur 102.
+3. **Français parlé** (anciens jeux de mesure et de contrôle réunis) : au moins autant que le modèle en ligne, soit 315 problèmes nommés sur 512 et 40 menaces nommées sur 78 ; au plus 82 anodines colorées sur 208.
+
+Précision ajoutée pendant la rédaction, avant toute mesure du lot : les chiffres de « Pourquoi » viennent du seul jeu de contrôle. Avec le jeu de mesure, y nomme 293 problèmes contre 315 et 32 menaces contre 40, et colore 72 anodines contre 82. La condition porte sur les deux jeux, plus fiables ensemble.
 
 Si une classe recule, on l'enrichit et on remesure. C'est le cinquième usage de la base de référence pour décider et le troisième des phrases longues. Le contrôle « vocabulaire » reste fermé. Rien n'est mis en ligne sans l'accord du porteur.

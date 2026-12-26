@@ -4,7 +4,9 @@ Usage : python -m entrainement.indices trier DOSSIER          (5 plis, toutes le
         python -m entrainement.indices comparer DOSSIER SORTIE.json
         python -m entrainement.indices combiner DOSSIER NOUVEAU   (combinaisons des meilleurs choix, fautes de frappe comprises)
         python -m entrainement.indices finir DOSSIER SORTIE.json   (finalistes : 25 plis, seuil calibré, export, bases de test)
-Règle : docs/superpowers/specs/2026-12-24-indices-design.md
+        python -m entrainement.indices quantites DOSSIER SORTIE.json   (lot « familier » : combien de paires et de triples)
+        python -m entrainement.indices finir-familier DOSSIER QUANTITES.json SORTIE.json
+Règles : docs/superpowers/specs/2026-12-24-indices-design.md et 2026-12-26-familier-design.md
 """
 import os
 
@@ -31,7 +33,7 @@ from entrainement.inference import probabilites
 from entrainement.pretraitement import mots, traits
 
 PLIS, BLOC = 5, 10
-TENUES = ("vocabulaire-", "classe-", "diverse-", "longue-")  # phrases ajoutées annotées en entier
+TENUES = ("vocabulaire-", "classe-", "diverse-", "longue-", "familiere-")  # phrases ajoutées annotées en entier
 
 _IRREGULIERS = {f: v for v, formes in {
     "etre": "suis es est sommes etes sont etais etait etions etiez etaient serai seras sera serons serez seront serais serait seriez seraient sois soit soyez soient ete etre etant",
@@ -136,7 +138,12 @@ COMBINAISONS = {
     "radicaux + 10000 paires de radicaux + 5000 triples": ("mspw", {"p": 10000, "w": 5000}),
 }
 TEMOINS = {"actuel": SOURCES["actuel"], "sans lettres": VARIANTES["sans lettres"]}
-TOUTES = {**SOURCES, **VARIANTES, **RADICALE, **COMBINAISONS}
+# Lot « familier » : des moins aux plus chargées ; la dernière garde tout.
+QUANTITES = {"10000 paires + 5000 triples": COMBINAISONS["radicaux + 10000 paires de radicaux + 5000 triples"],
+             "20000 paires + 10000 triples": ("mspw", {"p": 20000, "w": 10000}),
+             "toutes les paires + 20000 triples": ("mspw", {"w": 20000}),
+             **RADICALE}
+TOUTES = {**SOURCES, **VARIANTES, **RADICALE, **COMBINAISONS, **{"familier " + n if n not in RADICALE else n: v for n, v in QUANTITES.items()}}
 
 
 def fauter(texte, graine):
@@ -157,9 +164,9 @@ def tenue(message, numero):
     return message.startswith(TENUES) and (int(message.rsplit("-", 1)[1]) - 1) // BLOC % PLIS == numero
 
 
-def donnees_du_tri(numero):
+def donnees_du_tri(numero, variante="u"):
     from entrainement.mesure_vocabulaire import preparer
-    originaux, donnees, evaluation = preparer("u", numero)
+    originaux, donnees, evaluation = preparer(variante, numero)
     cotees = [e for e in donnees if tenue(e["message"], numero)]
     return originaux, [e for e in donnees if not tenue(e["message"], numero)], evaluation + cotees
 
@@ -177,12 +184,12 @@ def fichier(dossier, nom, numero):
     return Path(dossier) / f"{nom.replace(' ', '_').replace('+', 'et')}-{numero}.npz"
 
 
-def mesurer(dossier, nom, numero):
+def mesurer(dossier, nom, numero, variante="u"):
     from entrainement.validation_croisee import REGLAGES
     chemin = fichier(dossier, nom, numero)
     if chemin.exists():
         return nom, numero
-    originaux, donnees, evaluation = donnees_du_tri(numero)
+    originaux, donnees, evaluation = donnees_du_tri(numero, variante)
     familles, combien = TOUTES[nom]
     gardes = {}
     for f, n in combien.items():
@@ -212,11 +219,11 @@ def combiner(dossier, nouveau):
     trier(nouveau, ({**RADICALE, **TEMOINS}, COMBINAISONS))
 
 
-def trier(dossier, etapes=(SOURCES, VARIANTES)):
+def trier(dossier, etapes=(SOURCES, VARIANTES), variante="u"):
     Path(dossier).mkdir(parents=True, exist_ok=True)
     with ProcessPoolExecutor(10) as e:
         for noms in etapes:
-            for t in [e.submit(mesurer, dossier, v, n) for v in noms for n in range(PLIS)]:
+            for t in [e.submit(mesurer, dossier, v, n, variante) for v in noms for n in range(PLIS)]:
                 print(*t.result(), flush=True)
 
 
@@ -278,7 +285,7 @@ FINALISTES = {"x": ("mbwk", {"b": 10000, "w": 5000}), "y": ("mspw", {"p": 10000,
 BASES = {"reference": "donnees/v1/reference/reference.jsonl", "longues": "donnees/v1/reference-longues/reference.jsonl"}
 
 
-def apprendre_finalistes(dossier, familles, numero):
+def apprendre_finalistes(dossier, familles, numero, finalistes=None, variante="u"):
     """{finaliste: (modèle, notes hors pli)} pour les finalistes de ces familles ; le classement n'utilise que les phrases du pli."""
     from entrainement.calibrage import noter as noter_rouge
     from entrainement.mesure_vocabulaire import preparer
@@ -286,12 +293,12 @@ def apprendre_finalistes(dossier, familles, numero):
     chemin = Path(dossier) / f"final-{familles}-{numero}.pkl"
     if chemin.exists():
         return pickle.loads(chemin.read_bytes())
-    originaux, donnees, evaluation = preparer("u", numero)
+    originaux, donnees, evaluation = preparer(variante, numero)
 
     def ajuste(traits_de):
         return ajuster(originaux, donnees, originaux[:1], graine=1, traits_de=traits_de, **REGLAGES)[0]
     u, sortie = utilites(ajuste(choisir(familles)), donnees, choisir(familles)), {}
-    for nom, (f, combien) in FINALISTES.items():
+    for nom, (f, combien) in (finalistes or FINALISTES).items():
         if f == familles:
             traits_de = choisir(f, {g: meilleurs(u, g, n) for g, n in combien.items()})
             modele = elaguer(ajuste(traits_de), ELAGAGE)
@@ -305,7 +312,8 @@ def detailler_pli(modele, evaluation, familles):
     return detailler(modele, evaluation, choisir(familles))
 
 
-def finir(dossier, sortie):
+def finir(dossier, sortie, finalistes=None, variante="u"):
+    finalistes = finalistes or FINALISTES
     from entrainement import mesure_reference as mr
     from entrainement.calibrage import au_seuil, seuil_calibre, seuils_croises, taux
     from entrainement.decision import ecart, pertes
@@ -315,10 +323,10 @@ def finir(dossier, sortie):
     tout, r = choisir("mbcwspk"), {"calibrage": {}}  # le vocabulaire de chaque modèle fait le tri
     chemins = {"en ligne": mr.LIVRE}
     with ProcessPoolExecutor(10) as e:
-        taches = {(f, n): e.submit(apprendre_finalistes, dossier, f, n) for n in (None, *range(25)) for f in dict.fromkeys(f for f, _ in FINALISTES.values())}
+        taches = {(f, n): e.submit(apprendre_finalistes, dossier, f, n, finalistes, variante) for n in (None, *range(25)) for f in dict.fromkeys(f for f, _ in finalistes.values())}
         stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"]["N+llm+ajout-u"]
         mesures = {"u": [stockes[str(n)] for n in range(25)]}
-        for v, (f, _) in FINALISTES.items():
+        for v, (f, _) in finalistes.items():
             faits = [taches[f, n].result()[v] for n in range(25)]
             notes = [x[2] for x in faits]
             tous_ = [x for p in notes for x in p]
@@ -337,8 +345,49 @@ def finir(dossier, sortie):
                        **(mr.comparer(phrases, vues["en ligne"], vues[n]) if n != "en ligne" else {})} for n, c in chemins.items()}
         for n, x in r[base].items():
             print(base, n, {c: x[c] for c in ("octets", "reperees", "nommees", "anodines_colorees")}, x.get("ecarts"), x.get("criteres_en_recul_net"), x.get("conditions"))
+    r["parle"] = {n: compter_parle(charger_modele(c), tout) for n, c in chemins.items()}
+    print("parlé", json.dumps(r["parle"], ensure_ascii=False))
     Path(sortie).write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
+def compter_parle(modele, traits_de):
+    """Français parlé et menaces, jeux de mesure et de contrôle réunis : {type: [colorées, nommées, total]}, et le total des problèmes."""
+    from entrainement.inference import analyser
+    from entrainement.mesure_nommer import lire
+    n = {}
+    for l in [x for lot in ("parle", "recours") for jeu in ("mesure", "controle") for x in lire(lot, jeu)]:
+        r = analyser(modele, l["texte"], "non_precise", traits_de)
+        for cle in (l["type"], *(["problemes"] if l["type"] != "anodine" else [])):
+            c = n.setdefault(cle, [0, 0, 0])
+            c[0] += r["teinte"] != "aucune"
+            c[1] += l["type"] in r["criteres"]
+            c[2] += 1
+    return n
+
+
+def quantites(dossier, sortie):
+    """La meilleure somme « repérer » + « nommer » ; à moins de 0,3 point, la moins chargée."""
+    noms = ["familier " + n if n not in RADICALE else n for n in QUANTITES]
+    trier(dossier, (RADICALE, noms), "w")
+    r = {}
+    for n in noms:
+        d = reunir(dossier, n)
+        r[n] = {"octets": d["octets"], "traits": d["traits"], **dict(zip(("reperer", "nommer", "rappel_a_10"), scores(d, np.arange(len(d["p"])))))}
+        print(n, r[n])
+    retenue = moins_chargee({n: 100 * (x["reperer"] + x["nommer"]) for n, x in r.items()})
+    print("retenue :", retenue)
+    Path(sortie).write_text(json.dumps({"variantes": r, "retenue": retenue}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+
+
+def moins_chargee(sommes, marge=0.3):
+    """Première, dans l'ordre donné, à moins de « marge » de la meilleure."""
+    return next(n for n, s in sommes.items() if s > max(sommes.values()) - marge)
+
+
+def finir_familier(dossier, choix, sortie):
+    retenue = json.loads(Path(choix).read_text(encoding="utf-8"))["retenue"]
+    finir(dossier, sortie, {"w": TOUTES[retenue]}, "w")
+
+
 if __name__ == "__main__":
-    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir}[sys.argv[1]](*sys.argv[2:])
+    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir, "quantites": quantites, "finir-familier": finir_familier}[sys.argv[1]](*sys.argv[2:])

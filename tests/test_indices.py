@@ -47,5 +47,15 @@ class Choix(unittest.TestCase):
         self.assertFalse(indices.tenue("ajout-1", 0))
 
 
+class Quantites(unittest.TestCase):
+    def test_la_moins_chargee_a_moins_de_0_3_point(self):
+        self.assertEqual(indices.moins_chargee({"a": 139.0, "b": 139.8, "c": 140.0}), "b")
+        self.assertEqual(indices.moins_chargee({"a": 139.0, "b": 139.7, "c": 140.0}), "c")
+
+    def test_lot_familier_mis_de_cote_et_non_dans_les_autres_variantes(self):
+        self.assertTrue(indices.tenue("familiere-1500", 4))
+        self.assertEqual(len(indices.QUANTITES), 4)
+
+
 if __name__ == "__main__":
     unittest.main()

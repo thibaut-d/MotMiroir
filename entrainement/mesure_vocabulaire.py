@@ -33,10 +33,11 @@ from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, repe
 N = mv.C + "vocabulaire/"
 EN_LIGNE, LIVRE = "N+llm+ajout-n", "app/modele-donnees.js"
 DIVERSES = ("s", "t")  # q plus le lot « diversite » : chaque phrase pèse comme aujourd'hui (s), ou l'ajout garde le poids total qu'il a dans q (t)
+FAMILIERES = ("w",)  # u plus le lot « familier »
 LONGUES = ("u", "v")  # s plus le lot « longues » : même choix de poids que s et t
 VARIANTES = {"q": None, "r": 1.5}  # poids total de l'ajout, rapporté à la base ; None : chaque phrase pèse comme aujourd'hui
 ANCIENS = ("ancien", "menaces", "parle")
-AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-", "longue-")
+AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-", "longue-", "familiere-")
 TETES = frozenset(n for n in libelles() if not n.startswith("P")) | {"rouge"}
 
 
@@ -62,11 +63,13 @@ def preparer(variante, numero=None):
     messages = {e["message"] for e in exs}
     voc = [] if variante == "en ligne" else vocabulaire(N + "apprentissage.jsonl") + vocabulaire(C + "classes/apprentissage.jsonl", "classe")
     avant = len(voc)
-    if variante in DIVERSES + LONGUES:
+    if variante in DIVERSES + LONGUES + FAMILIERES:
         voc += vocabulaire(C + "diversite/apprentissage.jsonl", "diverse")
-    if variante in LONGUES:
+    if variante in LONGUES + FAMILIERES:
         avant = len(voc)
         voc += vocabulaire(C + "longues/apprentissage.jsonl", "longue")
+    if variante in FAMILIERES:
+        voc += vocabulaire(C + "familier/apprentissage.jsonl", "familiere")
     originaux, donnees, evaluation = donnees_du_pli(
         exs, messages if numero is None else plis(messages)[numero][0], EN_LIGNE,
         variantes_llm(V1 + "augmentation/positifs/positifs.jsonl"), numero or 0,
@@ -78,7 +81,7 @@ def preparer(variante, numero=None):
     # donnees_du_pli donne à l'ajout 1,5 fois la base, vocabulaire compris.
     n = sum(str(e["message"]).startswith(AJOUTS) for e in donnees)
     gardees = n - len(voc) + avant if variante in ("t", "v") else n  # phrases qui fixent le poids total
-    part = (VARIANTES.get(variante, None if variante in DIVERSES + LONGUES else 1.5) or 1.5 * gardees / (n - len(voc))) / 1.5
+    part = (VARIANTES.get(variante, None if variante in DIVERSES + LONGUES + FAMILIERES else 1.5) or 1.5 * gardees / (n - len(voc))) / 1.5
     return originaux, [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees], evaluation
 
 
