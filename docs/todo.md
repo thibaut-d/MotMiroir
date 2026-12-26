@@ -15,8 +15,9 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 - [x] Deuxième essai : modèle moins timide (C = 1) et seuil des raisons calibré. **Toutes les conditions sont remplies.**
 - [x] Angle mort découvert avant l'adoption : le modèle en ligne colore 133 compliments sur 200, et le deuxième essai prend plus de compliments pour des insultes. Il n'est donc pas adopté tel quel.
 - [x] Premier lot de compliments (591 phrases) : 73 colorés sur 200, pour 66 au plus demandés. Meilleur partout ailleurs, mais refusé.
-- [ ] Second lot (900 phrases, plus longues et plus courantes) et contrôle neuf de 200 phrases : rédigés, étiquetage puis mesure en cours. Règle : `docs/superpowers/specs/2026-12-26-compliments-design.md`.
-- [ ] Prochain lot : exigences et insultes dans les phrases longues, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée.
+- [x] Second lot (887 phrases gardées) et contrôle neuf : 45 compliments colorés sur 140 contre 108 en ligne, aucun pris pour une insulte. Règle manquée d'une phrase (44 vrais problèmes repérés sur 58, 45 demandés).
+- [x] **Décision du porteur, 26 décembre 2026 : adopter ce modèle (y) malgré la phrase manquée**, fusionner, pousser et mettre en ligne.
+- [ ] Prochain lot : phrases de plus de 20 mots, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée ; insultes manquantes (« Vous êtes des branleurs. ») ; ironie des remerciements. Écrire un nouveau contrôle : celui des compliments est déjà vu.
 
 ## Pour adopter le nouveau modèle
 
@@ -24,9 +25,9 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 - [x] Sélection des paires et des triples, et calibrage des raisons, dans la commande d'adoption.
 - [x] Vérifier que le modèle livré est identique au modèle mesuré. Fait sur le deuxième essai, à refaire sur le modèle retenu.
 - [ ] Choisir de nouvelles phrases pour trois essais de page dont l'analyse a changé (« Dégage. » est maintenant signalé, par exemple).
-- [ ] Exemples de la page : refaire l'appel à OpenAI seulement si leur analyse change (payant, **accord du porteur**).
+- [ ] Exemples de la page : refaire l'appel à OpenAI seulement si leur analyse change. Seul « collègue » change ; accord donné, environ 1 centime.
 - [ ] Reprendre les chiffres et la description des indices : README, page Méthode, page Expérience, cours, post LinkedIn.
-- [ ] Fusionner, pousser et mettre en ligne (**accord du porteur**).
+- [ ] Fusionner, pousser et mettre en ligne. Accord donné le 26 décembre 2026.
 
 ## Idées pour la suite
 
