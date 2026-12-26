@@ -8,7 +8,7 @@ import unicodedata
 
 from entrainement.lexiques import LEXIQUES
 
-PRETRAITEMENT_VERSION = 2
+PRETRAITEMENT_VERSION = 3
 
 _REMPLACEMENTS = {
     "\u2019": "'", "\u2018": "'", "\u02bc": "'", "`": "'",
@@ -131,19 +131,46 @@ def _crie(texte):
     return any(a and b for a, b in zip(en_maj, en_maj[1:]))
 
 
-def traits(texte, registre):
-    """Traits binaires d'une phrase, triés et sans doublon."""
-    propre = nettoyer(texte)
-    m, classes = _jetons(propre)
-    t = {"r:" + registre, *classes}
-    t.update("m:" + x for x in m)
-    t.update(f"b:{a}_{b}" for a, b in zip(m, m[1:]))
-    for x in m:
-        if x.startswith("<"):
-            continue
-        x = x.rstrip("'")
-        bord = f"<{x}>"
-        t.update("c:" + bord[i:i + 3] for i in range(len(bord) - 2))
+_IRREGULIERS = {f: v for v, formes in {
+    "etre": "suis es est sommes etes sont etais etait etions etiez etaient serai seras sera serons serez seront serais serait seriez seraient sois soit soyez soient ete etre etant",
+    "avoir": "ai as a avons avez ont avais avait avions aviez avaient aurai auras aura aurons aurez auront aurais aurait auriez auraient aie aies ait ayez eu avoir ayant",
+    "faire": "fais fait faites font faisais faisait faisiez faisaient ferai feras fera ferez feront ferais ferait feriez fasse fasses faire faisant",
+    "aller": "vais vas va allons allez vont allais allait alliez iras ira irez iront irais irait iriez aille ailles aller alle allee",
+    "pouvoir": "peux peut pouvons pouvez peuvent pouvais pouvait pouviez pourrai pourras pourra pourrez pourrais pourrait pourriez pourrions pourraient pourrons pourront puisse puisses puissent puissiez pu pouvoir",
+    "vouloir": "veux veut voulons voulez veulent voulais voulait vouliez voudrais voudrait voudriez voudras voudra veuillez voulu vouloir",
+    "devoir": "dois doit devons devez doivent devais devait deviez devrai devras devra devrez devrais devrait devriez du devoir",
+    "savoir": "sais sait savons savez savent savais savait saviez saurais saurait sauras sache saches sachez su savoir",
+    "dire": "dis dit disons dites disent disais disait disiez dirai diras dira direz dirais dirait dise dire disant",
+    "voir": "vois voit voyons voyez voient voyais voyait verras verra verrez verrais vu vue voir",
+    "prendre": "prends prend prenons prenez prennent prenais prenait prenne pris prise prendre prendrai prendras",
+    "mettre": "mets met mettons mettez mettent mettais mettait mis mise mettre mettra mettras",
+    "venir": "viens vient venons venez viennent venais venait venu venue venir viendras viendra viendrez vienne",
+}.items() for f in formes.split()}
+_TERMINAISONS = sorted("""
+issements issement issantes issants issante issant issaient issions issiez issais issait issons issez issent isses isse
+ations ation ateurs ateur atrices atrice itions ition ements ement amment emment ances ance ences ence ages age
+ivement ivements eusement eusements euses euse eux ives ive ifs if ables able ibles ible iques ique istes iste ites ite
+eraient erions eriez erais erait erons erez eront erai eras era iraient irions iriez irais irait irons irez iront irai iras ira
+aient ions iez ais ait antes ante ants ant ees ee es e ers er ez ent ons ai as a ies ie irent ir is it i us ue ues u s x
+""".split(), key=lambda s: (-len(s), s))
+
+
+def radical(mot):
+    """Radical par règles d'un mot sans accents, sans dictionnaire ; les mots élidés, les nombres et les jetons « <…> » ne changent pas."""
+    if mot in _IRREGULIERS:
+        return _IRREGULIERS[mot]
+    if len(mot) < 4 or not mot.isalpha():
+        return mot
+    for t in _TERMINAISONS:
+        if mot.endswith(t) and len(mot) - len(t) >= (4 if len(t) > 2 else 3):
+            mot = mot[:-len(t)]
+            break
+    return re.sub(r"([b-df-hj-np-qstv-z])\1$", r"\1", mot)
+
+
+def _signes(propre):
+    """Traits typographiques d'un texte nettoyé."""
+    t = set()
     if _crie(propre):
         t.add("t:maj")
     if "!!" in propre:
@@ -160,4 +187,26 @@ def traits(texte, registre):
         t.add("t:etire")
     if '"' in propre:
         t.add("t:guil")
+    return t
+
+
+def traits(texte, registre):
+    """Traits binaires d'une phrase, triés et sans doublon : mots, radicaux, paires de radicaux, triples de mots, signes.
+    Le modèle ne connaît que les paires et les triples les plus utiles ; les autres sont ignorés."""
+    propre = nettoyer(texte)
+    m, classes = _jetons(propre)
+    r = [radical(x) for x in m]
+    return sorted({"r:" + registre, *classes, *("m:" + x for x in m), *("s:" + x for x in r), *(f"p:{a}_{b}" for a, b in zip(r, r[1:])),
+                   *(f"w:{a}_{b}_{c}" for a, b, c in zip(m, m[1:], m[2:])), *_signes(propre)})
+
+
+def traits_v2(texte, registre):
+    """Traits de la version 2, jusqu'au modèle u : mots, paires de mots, morceaux de trois lettres, signes. Pour refaire ses mesures."""
+    propre = nettoyer(texte)
+    m, classes = _jetons(propre)
+    t = {"r:" + registre, *classes, *("m:" + x for x in m), *(f"b:{a}_{b}" for a, b in zip(m, m[1:])), *_signes(propre)}
+    for x in m:
+        if not x.startswith("<"):
+            bord = f"<{x.rstrip(chr(39))}>"
+            t.update("c:" + bord[i:i + 3] for i in range(len(bord) - 2))
     return sorted(t)

@@ -11,7 +11,7 @@ import json
 import re
 from pathlib import Path
 
-from entrainement.pretraitement import ETIRE, traits
+from entrainement.pretraitement import ETIRE, traits_v2 as traits
 
 _LEXIQUE = json.loads(Path(__file__).with_name("synonymes.json").read_text(encoding="utf-8"))
 SYNONYMES = _LEXIQUE["synonymes"]

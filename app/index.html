@@ -103,7 +103,7 @@
     <figure class="schema">
       <svg viewBox="-2 0 364 500" role="img" aria-labelledby="schema-titre schema-texte">
         <title id="schema-titre">Schéma du petit modèle</title>
-        <desc id="schema-texte">La phrase est découpée en indices : mots, paires de mots et morceaux de mots. Chaque indice est relié à 48 questions par un poids positif ou négatif. Chaque question donne une probabilité. Si la question « pose problème ? » répond oui, la phrase est colorée et reçoit un conseil.</desc>
+        <desc id="schema-texte">La phrase est découpée en indices : mots, radicaux, paires et suites de trois mots. Chaque indice est relié à 48 questions par un poids positif ou négatif. Chaque question donne une probabilité. Si la question « pose problème ? » répond oui, la phrase est colorée et reçoit un conseil.</desc>
         <text class="rang" x="0" y="14">1. Votre phrase</text>
         <rect class="boite" x="0" y="24" width="360" height="44" rx="12"/>
         <text x="180" y="51" text-anchor="middle">Tu arrives toujours en retard</text>
@@ -118,7 +118,7 @@
         <rect class="indice" x="0" y="118" width="68" height="38" rx="19"/><text x="34" y="142" text-anchor="middle">tu</text>
         <rect class="indice" x="78" y="118" width="92" height="38" rx="19"/><text x="124" y="142" text-anchor="middle">tu arrives</text>
         <rect class="indice" x="180" y="118" width="80" height="38" rx="19"/><text x="220" y="142" text-anchor="middle">toujours</text>
-        <rect class="indice" x="274" y="118" width="86" height="38" rx="19"/><text x="317" y="142" text-anchor="middle">« tar »</text>
+        <rect class="indice" x="274" y="118" width="86" height="38" rx="19"/><text x="317" y="142" text-anchor="middle">arriv-</text>
         <text class="rang fond" x="0" y="214">3. Des poids</text>
         <rect class="question" x="0" y="262" width="124" height="52" rx="12"/><text x="62" y="284" text-anchor="middle"><tspan>Pose</tspan><tspan x="62" dy="17">problème ?</tspan></text>
         <rect class="question" x="130" y="262" width="104" height="52" rx="12"/><text x="182" y="284" text-anchor="middle"><tspan>Généra-</tspan><tspan x="182" dy="17">lisation ?</tspan></text>
@@ -131,7 +131,7 @@
         <rect class="renfort" x="0" y="455" width="360" height="40" rx="12"/>
         <text class="sur" x="180" y="480" text-anchor="middle">Si vous le demandez : l'avis d'un LLM</text>
       </svg>
-      <figcaption class="note">Exemple simplifié. « tar » est un morceau du mot « retard ». Trait rouge plein : l'indice pousse vers « oui ». Trait bleu pointillé : vers « non ». Plus le trait est épais, plus l'indice compte.</figcaption>
+      <figcaption class="note">Exemple simplifié. « arriv- » est le radical d'« arrives » : il vaut aussi pour « arrivez » ou « arrivait ». Trait rouge plein : l'indice pousse vers « oui ». Trait bleu pointillé : vers « non ». Plus le trait est épais, plus l'indice compte.</figcaption>
     </figure>
 
     <h2>Le cours, sur une vraie phrase</h2>
@@ -147,10 +147,10 @@
         <p>Majuscules et accents disparaissent, mais il note à part les mots criés en capitales. Un prénom devient « prénom », une heure devient « heure » : le modèle n'a pas à les apprendre un par un.</p>
         <p id="cours-mots" class="jetons"></p></li>
       <li><h3>Découper en indices</h3>
-        <p>Il relève les mots, les paires de mots voisins et tous les groupes de trois lettres. On appelle cela un <strong>sac de mots</strong> : l'ordre de la phrase est presque perdu.</p>
+        <p>Il relève les mots, leur radical (« arriv- » pour « arrives »), et les paires et suites de trois mots les plus utiles. On appelle cela un <strong>sac de mots</strong> : l'ordre de la phrase est presque perdu.</p>
         <p id="cours-compte" class="fort"></p></li>
       <li><h3>Peser chaque indice</h3>
-        <p>À la question « cette phrase pose-t-elle problème ? », chaque indice pousse vers oui (+) ou vers non (−). Ici, les morceaux d'un mot sont comptés avec lui.</p>
+        <p>À la question « cette phrase pose-t-elle problème ? », chaque indice pousse vers oui (+) ou vers non (−). Ici, un mot et son radical sont comptés ensemble.</p>
         <div id="cours-poids" class="poids"></div>
         <details class="pli"><summary>Voir tous les indices</summary><div class="tableau"><table><thead><tr><th scope="col">Indice</th><th scope="col">Poids</th></tr></thead><tbody id="cours-table"></tbody></table></div></details></li>
       <li><h3>Additionner</h3>

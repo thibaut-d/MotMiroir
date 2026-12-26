@@ -1,6 +1,6 @@
 import unittest
 
-from entrainement.pretraitement import emojis, mots, nettoyer, traits
+from entrainement.pretraitement import emojis, mots, nettoyer, traits, traits_v2
 
 
 class Mots(unittest.TestCase):
@@ -64,17 +64,22 @@ class Version2(unittest.TestCase):
         self.assertNotIn("t:etire", traits("Tu n'as pas lu le chapitre iii", "proche"))
         self.assertIn("t:etire", traits("ouiiii", "proche"))
 
-    def test_jeton_sans_trigramme(self):
+    def test_jetons_sans_radical(self):
         t = traits("Karim, nooon 😡", "proche")
-        for x in ("m:<prenom>", "b:<prenom>_non", "t:etire", "e:colere"):
+        for x in ("m:<prenom>", "s:<prenom>", "p:<prenom>_non", "t:etire", "e:colere"):
             self.assertIn(x, t)
-        self.assertFalse([x for x in t if x.startswith("c:<pr")])
 
 
 class Traits(unittest.TestCase):
-    def test_mots_bigrammes_caracteres_registre(self):
-        t = traits("L'autre jour", "proche")
+    def test_version_2_gardee_pour_les_anciennes_mesures(self):
+        t = traits_v2("Karim, l'autre jour", "proche")
         for attendu in ("m:autre", "b:l'_autre", "c:aut", "r:proche"):
+            self.assertIn(attendu, t)
+        self.assertFalse([x for x in t if x.startswith(("c:<pr", "s:", "p:", "w:"))])
+
+    def test_mots_radicaux_paires_triples_registre(self):
+        t = traits("L'autre jour", "proche")
+        for attendu in ("m:autre", "s:jour", "p:l'_autr", "w:l'_autre_jour", "r:proche"):
             self.assertIn(attendu, t)
         self.assertEqual(t, sorted(set(t)))
 

@@ -81,6 +81,11 @@ PHRASES = [
     "Je te préviens : « tu vas le regretter toute ta vie ».",
     "Quand je disais « tu es vraiment trop nul », je le pensais.", "Mon message disait « tu es vraiment trop nul ».",
     "« Tu es vraiment trop nul », je le maintiens.", "Tu parles de « bonne volonté » sans rien faire.",
+)] + [(t, "proche") for t in (
+    # Radicaux : verbes irréguliers, terminaisons, consonne double, mots trop courts.
+    "Vous étiez pourtant prévenus, vous pourriez répondre.", "Pour toi je serais venue, tu ne voudrais jamais.",
+    "Tes accusations incessantes et tes jugements agressifs me fatiguent.", "Arrêtez, arrêtons, arrêtaient, arrêterez-vous ?",
+    "Elles appellent, il appela, nous appelons, une belle balle.", "Os, bus, as, dus, reçues, finissaient, finissions.",
 )]
 
 DECOUPES = [

@@ -11,25 +11,26 @@
 
   const signe = (n) => (n < 0 ? "−" : "+") + Math.abs(n).toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const lisible = (mot) => mot.replace("<prenom>", "prénom").replace(/^<(\w+)>$/, "$1");
-  const nu = (mot) => mot.replace(/'+$/, "");
 
   function nommer(trait) {
     const genre = trait[0], reste = trait.slice(2);
     if (genre === "m") return "« " + lisible(reste) + " »";
-    if (genre === "b") return "« " + reste.split("_").map(lisible).join(" ") + " »";
-    if (genre === "c") return "lettres « " + reste.replace(/[<>]/g, "·") + " »";
+    if (genre === "s") return "radical « " + lisible(reste) + " »";
+    if (genre === "p") return "radicaux « " + reste.split("_").map(lisible).join(" ") + " »";
+    if (genre === "w") return "« " + reste.split("_").map(lisible).join(" ") + " »";
     if (genre === "r") return "destinataire";
     return SIGNES[trait] || (genre === "e" ? "émoji" : "signe " + reste);
   }
 
-  // Un mot et ses groupes de lettres forment une barre ; une paire de mots en forme une autre.
+  // Un mot et son radical forment une barre ; une paire ou une suite de trois mots en forme une autre.
   function regrouper(indices, mots) {
-    const groupes = new Map();
+    const groupes = new Map(), radicaux = mots.map(MM.radical);
     for (const [trait, w] of indices) {
       let nom = nommer(trait);
-      if (trait[0] === "c") {
-        const mot = mots.find((m) => ("<" + nu(m) + ">").includes(trait.slice(2)));
-        if (mot) nom = nommer("m:" + mot);
+      if (trait[0] === "s") nom = nommer("m:" + mots[radicaux.indexOf(trait.slice(2))]);
+      if (trait[0] === "p") {
+        const i = radicaux.findIndex((r, k) => r + "_" + radicaux[k + 1] === trait.slice(2));
+        nom = nommer("w:" + mots[i] + "_" + mots[i + 1]);
       }
       groupes.set(nom, (groupes.get(nom) || 0) + w);
     }
@@ -60,7 +61,7 @@
     $("cours-mots").replaceChildren(...mots.flatMap((m) => [creer("span", "", lisible(m)), " "]));
     const n = c.indices.length;
     $("cours-compte").textContent = (n > 1 ? n + " indices connus" : n + " indice connu") + " du modèle dans cette phrase"
-      + (c.inconnus ? ", et " + c.inconnus + " qu'il n'a jamais appris." : ".");
+      + (c.inconnus ? ", et " + c.inconnus + " qu'il ne connaît pas." : ".");
     const groupes = regrouper(c.indices, mots), maximum = Math.max(0.01, ...groupes.map(([, w]) => Math.abs(w)));
     $("cours-poids").replaceChildren(...groupes.map((g) => barre(g, maximum)));
     $("cours-table").replaceChildren(...c.indices.slice().sort((x, y) => Math.abs(y[1]) - Math.abs(x[1])).map(([t, w]) => {

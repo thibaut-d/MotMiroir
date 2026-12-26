@@ -21,7 +21,7 @@ from entrainement.decision import AVEC_ABSENTS, ENRICHI
 from entrainement.donnees import cibles, exemples
 from entrainement.entrainer import ELAGAGE
 from entrainement.inference import analyser, charger_modele, probabilites
-from entrainement.pretraitement import traits
+from entrainement.pretraitement import radical, traits
 from entrainement.validation_croisee import REGLAGES, plis
 from outils.score import MOYEN, NIVEAU, POIDS, SEUIL, SOUTENU, score, teinte
 
@@ -38,12 +38,12 @@ A, B = "Tu arrives toujours en retard.", "Le bus arrive toujours en retard."
 ANGE = "Tu es un ange."
 CHIEN, HOMME = "Le chien mord l'homme.", "L'homme mord le chien."
 REGISTRE = "non_precise"
-FAMILLES = {"m": "Mots", "b": "Paires de mots voisins", "c": "Groupes de trois lettres", "e": "Émojis, par classe",
+FAMILLES = {"m": "Mots", "s": "Radicaux", "p": "Paires de radicaux voisins", "w": "Suites de trois mots", "e": "Émojis, par classe",
             "r": "Destinataire", "t": "Signes : capitales, « !! », « ? »…"}
-MATRICE = ("m:tu", "m:bus", "m:toujours", "b:tu_arrives", "b:en_retard", "c:ret", "m:merci", "t:?")
+MATRICE = ("m:tu", "m:bus", "m:toujours", "p:tu_arriv", "p:en_retard", "s:arriv", "m:merci", "t:?")
 CARTE = ("m:tu", "m:toujours", "m:jamais", "m:si", "m:merci", "m:espece", "t:maj", "t:?")
 QUESTIONS = (("rouge", "Problème"), ("A2", "Insulte"), ("B3", "Général."), ("D1", "Menace"), ("C1", "Reproche"))
-AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse", "longue")
+AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse", "longue", "familiere")
 
 
 def empreinte(octets):
@@ -85,10 +85,10 @@ def pour_cent(x, d=0):
 
 def nommer(trait):
     genre, reste = trait[0], trait[2:]
-    if genre in "mb":
+    if genre in "mw":
         return "«\u00a0" + reste.replace("_", " ").replace("espece", "espèce") + "\u00a0»"
-    if genre == "c":
-        return "lettres «\u00a0" + reste.replace("<", "·").replace(">", "·") + "\u00a0»"
+    if genre in "sp":
+        return ("radical" if genre == "s" else "radicaux") + " «\u00a0" + reste.replace("_", " ") + "\u00a0»"
     return {"r:non_precise": "destinataire non précisé", "t:maj": "capitales", "t:?": "un «\u00a0?\u00a0»"}[trait]
 
 
@@ -96,16 +96,15 @@ class Modele:
     def __init__(self):
         self.m = charger_modele(RACINE / "app" / "modele-donnees.js")
         self.poids = {n: dict(t["poids"]) for n, t in self.m["tetes"].items()}
-        self.seuil = self.m["tetes"]["rouge"]["seuil"]
+        self.seuil, self.raisons = (self.m["tetes"][n]["seuil"] for n in ("rouge", "A2"))
 
     def w(self, trait, tete="rouge"):
         i = self.m["traits"].get(trait)
         return 0.0 if i is None else self.poids[tete].get(i, 0.0)
 
     def mot(self, mot, tete="rouge"):
-        """Le mot et ses groupes de lettres, ensemble."""
-        bord = f"<{mot}>"
-        return self.w("m:" + mot, tete) + sum(self.w(t, tete) for t in {"c:" + bord[i:i + 3] for i in range(len(bord) - 2)})
+        """Le mot et son radical, ensemble."""
+        return self.w("m:" + mot, tete) + self.w("s:" + radical(mot), tete)
 
     def p(self, texte, tete="rouge"):
         return probabilites(self.m, texte, REGISTRE)[tete]
@@ -163,7 +162,7 @@ def fig_matrice(mo):
     y = 28 + 36 * len(MATRICE)
     corps += texte(0, y + 18, f"… et {entier(len(mo.m['traits']) - len(MATRICE))} autres lignes, presque toutes à 0", "rang", "start")
     return svg("matrice", y + 28, "Deux phrases, deux colonnes de 0 et de 1",
-               "Les deux phrases partagent « toujours », « en retard » et les lettres « ret ». Seule la première contient « tu ».", corps)
+               "Les deux phrases partagent « toujours », « en retard » et le radical « arriv ». Seule la première contient « tu ».", corps)
 
 
 def fig_sigmoide(mo):
@@ -189,7 +188,7 @@ def fig_sigmoide(mo):
 
 
 def fig_reseau(mo):
-    entrees = ["« tu »", "« toujours »", "« ret »", "…", f"n° {entier(len(mo.m['traits']))}"]
+    entrees = ["« tu »", "« toujours »", "« arriv- »", "…", f"n° {entier(len(mo.m['traits']))}"]
     sorties = ["Problème ?", "Insulte ?", "Menace ?", "…", f"n° {len(mo.m['tetes'])}"]
     ye, ys = [46 + 48 * i for i in range(5)], [46 + 48 * i for i in range(5)]
     corps = '<g class="reseau">' + "".join(
@@ -242,16 +241,16 @@ def fig_perte():
 
 
 def fig_regles(mo):
-    s = nombre(mo.seuil, 3)
+    s, r = nombre(mo.seuil, 3), nombre(mo.raisons, 2)
     corps = boite(60, 4, 240, 44, "boite", ["48 probabilités"])
     corps += '<path class="fil" d="M180 50v28"/>' + boite(40, 80, 280, 44, "question", [f"« Problème ? » atteint {s} ?"])
     corps += '<path class="fil" d="M90 126v44M270 126v44"/>' + texte(80, 152, "non", "", "end") + texte(280, 152, "oui", "", "start")
     corps += boite(0, 172, 172, 76, "boite", ["Aucun reproche.", "Une demande effacée", "reste signalée."])
-    corps += boite(188, 172, 172, 76, "question", ["Garder les critères", "et familles qui", "atteignent 0,5"])
+    corps += boite(188, 172, 172, 76, "question", ["Garder les critères", f"qui atteignent {r}", "(familles : 0,5)"])
     corps += '<path class="fil" d="M274 250v28"/>' + boite(188, 280, 172, 58, "question", ["Capitales, « !! » ?", "Ajouter H1"])
     corps += '<path class="fil" d="M274 340v28"/>' + boite(188, 370, 172, 44, "resultat", ["Score, puis couleur"], "sur")
     return svg("regles", 420, "Des probabilités à la couleur",
-               f"Si la question « problème » n'atteint pas {s}, aucun reproche n'est affiché. Sinon, on garde les critères qui atteignent 0,5, on ajoute H1 en cas de capitales ou de ponctuation répétée, puis on calcule le score.", corps)
+               f"Si la question « problème » n'atteint pas {s}, aucun reproche n'est affiché. Sinon, on garde les critères qui atteignent {r} et les familles qui atteignent 0,5, on ajoute H1 en cas de capitales ou de ponctuation répétée, puis on calcule le score.", corps)
 
 
 def fig_plis():
@@ -334,11 +333,11 @@ def valeurs():
     (colorees, total_b), nommees = controle["reperees"], controle["nommees"][0]
     exemple = {"A2": 2, "B3": 1}
     p_chien, p_homme, p_ange = mo.p(CHIEN), mo.p(HOMME), mo.p(ANGE)
-    prenom = mo.w("m:<prenom>")
-    paires = {t: mo.w(t) for t in ("b:chien_mord", "b:mord_le", "b:homme_mord", "b:mord_l'")}
-    lettres_a, mots_a = (sum(w for t, w in actifs if t[0] == g) for g in "cm")
-    schema = {("m:tu", "rouge"): 1, ("m:tu", "B3"): 1, ("m:tu", "D1"): 1, ("b:tu_arrives", "rouge"): -1, ("b:tu_arrives", "B3"): -1, ("b:tu_arrives", "D1"): -1,
-              ("m:toujours", "rouge"): 1, ("m:toujours", "B3"): 1, ("m:toujours", "D1"): -1, ("c:tar", "rouge"): -1, ("c:tar", "B3"): 1, ("c:tar", "D1"): -1}
+    prenom = mo.mot("<prenom>")
+    paires = {t: mo.w(t) for t in sorted(set(traits(CHIEN, REGISTRE)) ^ set(traits(HOMME, REGISTRE)))}
+    radicaux_a, mots_a = (sum(w for t, w in actifs if t[0] == g) for g in "sm")
+    schema = {("m:tu", "rouge"): 1, ("m:tu", "B3"): 1, ("m:tu", "D1"): 1, ("p:tu_arriv", "rouge"): -1, ("p:tu_arriv", "B3"): -1, ("p:tu_arriv", "D1"): -1,
+              ("m:toujours", "rouge"): 1, ("m:toujours", "B3"): 1, ("m:toujours", "D1"): -1, ("s:arriv", "rouge"): -1, ("s:arriv", "B3"): 1, ("s:arriv", "D1"): -1}
 
     verifier({
         "la première phrase est colorée en clair, avec le seul critère B3": (ra["teinte"], list(ra["criteres"])) == ("clair", ["B3"]),
@@ -346,16 +345,17 @@ def valeurs():
         "« Tu es un ange. » est colorée": p_ange >= mo.seuil,
         "le chien et l'homme ont la même probabilité": abs(p_chien - p_homme) < 1e-9 and set(traits(CHIEN, REGISTRE)) != set(traits(HOMME, REGISTRE)),
         "« tu » pousse vers oui": mo.w("m:tu") > 0,
-        "« toujours » compte cinq fois moins pour le problème que pour la généralisation": 0 < 5 * mo.mot("toujours") < mo.mot("toujours", "B3"),
+        "« toujours » compte quatre fois moins pour le problème que pour la généralisation": 0 < 4 * mo.mot("toujours") < mo.mot("toujours", "B3"),
         "« ? » pousse vers non pour l'insulte et la menace": max(mo.w("t:?", "A2"), mo.w("t:?", "D1")) < -0.4,
         "« si » pousse vers la menace": mo.w("m:si", "D1") > 0.2,
-        "un prénom est l'un des dix indices qui rassurent le plus": prenom <= sorted(mo.poids["rouge"].values())[9],
-        "les paires du chien et de l'homme n'ont pas de poids": not any(paires.values()),
-        "les groupes de lettres pèsent plus que les mots dans l'exemple": lettres_a > mots_a > 0,
+        "un prénom rassure nettement": prenom < -1,
+        "les paires et suites du chien et de l'homme n'ont pas de poids": not any(paires.values()),
+        "les mots et les radicaux de l'exemple poussent vers oui": min(radicaux_a, mots_a) > 0,
         "le corpus de 2021 pèse la moitié des messages fictifs": abs(livre["sources"]["historique"]["poids"] / livre["sources"]["base"]["poids"] - 0.5) < 0.01,
         "« Tu es un ange. » n'a aucun critère et reçoit le plancher": mo.analyse(ANGE)["criteres"] == {} and mo.analyse(ANGE)["score"] == SEUIL,
         "les traits du schéma de L'essentiel ont le bon signe": all(mo.w(t, q) * s > 0 for (t, q), s in schema.items()),
-        "tous les seuils valent 0,5, sauf celui du problème, calibré plus bas": {t["seuil"] for n, t in m["tetes"].items() if n != "rouge"} == {0.5} and mo.seuil == livre["calibrage"]["seuil"] < 0.5 and REGLAGES["seuil_fixe"] == 0.5,
+        "le seuil du problème et celui des critères sont calibrés, les autres valent 0,5": mo.seuil == livre["calibrage"]["seuil"] < 0.5 and mo.raisons == livre["calibrage"]["seuil_des_raisons"] < 0.5
+            and all(t["seuil"] == (mo.raisons if n in parcourus and n != "H1" else 0.5) for n, t in m["tetes"].items() if n != "rouge" and not n.startswith("G")),
         "48 questions : 1, 8, 32 et 7": (len(m["tetes"]), len(parcourus)) == (48, 32),
         "les phrases ajoutées disent aussi non": variante in (*AVEC_ABSENTS, ENRICHI),
         "25 mesures": len(vc) == 25,
@@ -371,12 +371,12 @@ def valeurs():
         "connus": connus, "inconnus": f"{inconnus} indice inconnu" if inconnus == 1 else f"{inconnus} indices inconnus", "calcul": tableau(("Indice", "Poids"), calcul, (1,)),
         "z": nombre(total, 2), "p_a": pour_cent(mo.p(A)), "p_b": pour_cent(mo.p(B)), "p_a_dec": nombre(mo.p(A), 2),
         "w_tu": nombre(mo.w("m:tu"), 2), "cote_tu": nombre(math.exp(mo.w("m:tu")), 1),
-        "mot_tu": nombre(mo.mot("tu"), 2), "cote_mot_tu": nombre(math.exp(mo.mot("tu")), 1), "lettres_a": nombre(lettres_a, 1), "mots_a": nombre(mots_a, 1),
+        "mot_tu": nombre(mo.mot("tu"), 2), "cote_mot_tu": nombre(math.exp(mo.mot("tu")), 1), "radicaux_a": nombre(radicaux_a, 1), "nb_paires": entier(genres["p"]), "nb_triples": entier(genres["w"]), "seuil_raisons": nombre(mo.raisons, 2), "mots_a": nombre(mots_a, 1),
         "w_toujours": nombre(mo.mot("toujours"), 2, True), "w_toujours_b3": nombre(mo.mot("toujours", "B3"), 2, True),
         "p_b3": pour_cent(mo.p(A, "B3")), "score_a": nombre(ra["score"], 2),
         "sources": tableau(("Source", "Phrases", "Poids total"), [(n, entier(x["phrases"]), entier(round(x["poids"]))) for n, x in sources], (1, 2)),
         "phrases": entier(tous["phrases"]), "a2_oui": entier(livre["reponses"]["A2"]["oui"]), "a2_connues": entier(livre["reponses"]["A2"]["connues"]),
-        "alpha": nombre(1 / REGLAGES["C"], 1), "C": nombre(REGLAGES["C"], 1), "elagage": nombre(ELAGAGE, 2),
+        "alpha": nombre(1 / C, 0), "C": nombre(C, 0), "elagage": nombre(ELAGAGE, 2),
         "f1_1": nombre(NIVEAU[1], 2), "f1_2": nombre(NIVEAU[2], 2), "seuil": nombre(SEUIL, 2), "moyen": nombre(MOYEN, 2), "soutenu": nombre(SOUTENU, 2),
         "w_b3": nombre(POIDS["B3"], 1), "w_a2": nombre(POIDS["A2"], 0),
         "ex_score": nombre(score(exemple), 2), "ex_teinte": teinte(score(exemple)),

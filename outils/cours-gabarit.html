@@ -47,7 +47,8 @@
   <figure class="schema">{{fig_matrice}}<figcaption class="note">Deux phrases proches, et une différence qui compte : seule la première s'adresse à quelqu'un.</figcaption></figure>
   <p>Voici ces indices par sorte. La dernière colonne compte ceux que contient « Tu arrives toujours en retard. », notre exemple dans tout le cours.</p>
   {{tableau_indices}}
-  <p>Les groupes de trois lettres aident pour les mots rares ou mal écrits : « retard » et « retards » partagent « ret », « eta », « tar » et « ard ». Ils pèsent aussi beaucoup dans les mots courants. Un point « · » marque le bord d'un mot : « ·re » veut dire « commence par re ». Un indice jamais vu à l'apprentissage n'a pas de case : il est ignoré.</p>
+  <p>Le <strong>radical</strong> regroupe les formes d'un même mot : « arrives », « arrivez » et « arrivait » donnent tous « arriv- ». Quelques règles coupent la fin des mots, sans dictionnaire, et une petite liste traite les verbes irréguliers comme « être » ou « pouvoir ». Les paires et les suites de trois mots sont innombrables : on ne garde que les {{nb_paires}} paires et les {{nb_triples}} suites qui changent le plus les réponses. Un indice inconnu n'a pas de case : il est ignoré.</p>
+  <p>Une version précédente découpait aussi les mots en groupes de trois lettres. Mesure faite, ils nuisaient : le radical fait mieux.</p>
   <p class="retenir"><strong>À retenir.</strong> C'est un <strong>sac de mots</strong> : on sait ce que contient la phrase, presque plus dans quel ordre. Le vecteur est <strong>creux</strong> : {{connus}} cases à 1 ici, tout le reste à 0. Le calcul n'a besoin que des cases à 1, d'où sa vitesse.</p>
 
   <h2 id="logistique">3. La régression logistique</h2>
@@ -55,7 +56,7 @@
   <math display="block"><mi>z</mi><mo>=</mo><mi>b</mi><mo>+</mo><munder><mo>∑</mo><mi>j</mi></munder><msub><mi>w</mi><mi>j</mi></msub><msub><mi>x</mi><mi>j</mi></msub></math>
   <p>Comme <i>x</i> ne contient que des 0 et des 1, cela revient à additionner les poids des indices présents. Pour notre phrase :</p>
   {{calcul}}
-  <p class="note">Poids arrondis au centième. La phrase contient aussi {{inconnus}} du modèle. En tout, les groupes de lettres apportent +{{lettres_a}} et les mots entiers +{{mots_a}}.</p>
+  <p class="note">Poids arrondis au centième. La phrase contient aussi {{inconnus}} du modèle. En tout, les mots entiers apportent +{{mots_a}} et leurs radicaux +{{radicaux_a}}.</p>
   <h3>D'un total à une probabilité</h3>
   <p>Le total <i>z</i> peut prendre n'importe quelle valeur. La <strong>fonction logistique</strong>, notée σ, le ramène entre 0 et 1 :</p>
   <math display="block"><mi>p</mi><mo>=</mo><mi>σ</mi><mo>(</mo><mi>z</mi><mo>)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>z</mi></mrow></msup></mrow></mfrac></math>
@@ -63,7 +64,7 @@
   <figure class="schema">{{fig_sigmoide}}<figcaption class="note">Un total de 0 donne une chance sur deux. Loin de 0, la courbe s'aplatit : un indice de plus ne change presque plus rien.</figcaption></figure>
   <h3>Lire un poids</h3>
   <p>La <strong>cote</strong> est le rapport <i>p</i> / (1 − <i>p</i>). Son logarithme est exactement <i>z</i>. Ajouter un indice de poids <i>w</i> multiplie donc la cote par <i>e</i><sup><i>w</i></sup>. Le mot « tu » a un poids de {{w_tu}} : à lui seul, et tout le reste étant égal, il multiplie la cote par {{cote_tu}}.</p>
-  <p>Prudence, pourtant. Le mot « tu » allume aussi des groupes de lettres et des paires de mots, qui ont leurs propres poids. Les indices sont <strong>corrélés</strong>, et l'apprentissage partage l'effet entre eux. Un poids isolé s'interprète donc mal. Mieux vaut additionner le mot et ses groupes de lettres : « tu » pèse alors {{mot_tu}} et multiplie la cote par {{cote_mot_tu}}.</p>
+  <p>Prudence, pourtant. Le mot « tu » allume aussi la case de son radical et celles de quelques paires de mots, qui ont leurs propres poids. Les indices sont <strong>corrélés</strong>, et l'apprentissage partage l'effet entre eux. Un poids isolé s'interprète donc mal. Mieux vaut additionner le mot et son radical : « tu » pèse alors {{mot_tu}} et multiplie la cote par {{cote_mot_tu}}.</p>
   <p class="retenir"><strong>À retenir.</strong> Une régression logistique est une somme pondérée suivie d'une courbe en S. On peut relire chaque terme du calcul : c'est ce que fait la page <a href="./#comprendre">L'essentiel</a>, sur la phrase de votre choix.</p>
 
   <h2 id="matrice-poids">4. 48 questions à la fois</h2>
@@ -71,8 +72,8 @@
   <math display="block"><mi>z</mi><mo>=</mo><mi>W</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>
   <figure class="schema">{{fig_reseau}}<figcaption class="note">On peut y voir un réseau de neurones réduit à une couche : les indices touchent directement les réponses. Un réseau profond intercale des couches, qui lui permettent de combiner les indices entre eux.</figcaption></figure>
   <p>Cette matrice compte {{cases}} cases. {{poids}} contiennent un poids, soit {{densite}}. Les autres étaient trop proches de zéro et ont été retirées. En voici un extrait, avec les vraies valeurs.</p>
-  <figure class="schema">{{fig_carte}}<figcaption class="note">En rouge, l'indice pousse vers « oui » ; en bleu, vers « non ». « Général. » : généralisation. Ce schéma est tourné : les indices sont en lignes. Il montre la seule case du mot, sans ses groupes de lettres.</figcaption></figure>
-  <p>Regardez « toujours ». Avec ses groupes de lettres, il pèse modérément sur la question « problème » ({{w_toujours}}), mais plus de cinq fois plus sur la généralisation ({{w_toujours_b3}}). C'est tout l'intérêt de questions séparées. Remarquez aussi « si », qui annonce souvent une menace, et le point d'interrogation, qui l'écarte.</p>
+  <figure class="schema">{{fig_carte}}<figcaption class="note">En rouge, l'indice pousse vers « oui » ; en bleu, vers « non ». « Général. » : généralisation. Ce schéma est tourné : les indices sont en lignes. Il montre la seule case du mot, sans celle de son radical.</figcaption></figure>
+  <p>Regardez « toujours ». Avec son radical, il pèse modérément sur la question « problème » ({{w_toujours}}), mais plus de quatre fois plus sur la généralisation ({{w_toujours_b3}}). C'est tout l'intérêt de questions séparées. Remarquez aussi « si », qui annonce souvent une menace, et le point d'interrogation, qui l'écarte.</p>
 
   <h2 id="apprendre">5. Apprendre les poids</h2>
   <p>Personne n'écrit ces poids. On montre au modèle des phrases dont on connaît les réponses, puis on cherche les poids qui se trompent le moins.</p>
@@ -97,12 +98,13 @@
   <p>Une probabilité n'est pas une décision. Des règles écrites à la main prennent le relais. Avant le calcul, l'une d'elles a déjà retiré la plupart des propos rapportés entre guillemets : citer n'est pas dire.</p>
   <figure class="schema">{{fig_regles}}<figcaption class="note">La question générale sert de confirmation. Sans elle, un seul critère trop sensible suffirait à colorer une phrase anodine.</figcaption></figure>
   <h3>Choisir le seuil</h3>
-  <p>Pourquoi {{seuil_rouge}} et pas 0,5 ? Comme <i>p</i> n'est pas une fréquence, 0,5 n'a rien de spécial. Un seuil bas repère plus de problèmes, mais colore plus de phrases à tort. Après chaque apprentissage, on note donc les phrases de la base avec des modèles qui ne les ont pas apprises. On garde le seuil le plus bas qui colore au plus {{plafond}} des phrases des messages sans problème. Les 47 autres questions gardent 0,5.</p>
+  <p>Pourquoi {{seuil_rouge}} et pas 0,5 ? Comme <i>p</i> n'est pas une fréquence, 0,5 n'a rien de spécial. Un seuil bas repère plus de problèmes, mais colore plus de phrases à tort. Après chaque apprentissage, on note donc les phrases de la base avec des modèles qui ne les ont pas apprises. On garde le seuil le plus bas qui colore au plus {{plafond}} des phrases des messages sans problème. </p>
+  <p>Les critères ont leur propre seuil, {{seuil_raisons}}, choisi de la même façon : le plus bas pour lequel les raisons affichées restent justes aussi souvent que dans la version précédente. Les autres questions gardent 0,5.</p>
   <p>Chaque critère gardé a une importance <i>a<sub>c</sub></i>, fixée par la grille, et une gravité de 1 à 3, qui vaut <i>f</i> = {{f1_1}}, {{f1_2}} ou 1. Cette gravité est la valeur médiane vue à l'apprentissage : le modèle ne l'estime pas pour votre phrase. Le score combine le tout :</p>
   <math display="block"><mi>S</mi><mo>=</mo><mn>1</mn><mo>−</mo><munder><mo>∏</mo><mi>c</mi></munder><mo>(</mo><mn>1</mn><mo>−</mo><msub><mi>a</mi><mi>c</mi></msub><msub><mi>f</mi><mi>c</mi></msub><mo>)</mo></math>
   <p>Avec cette forme, un critère grave suffit à faire monter le score, et plusieurs critères s'ajoutent sans jamais dépasser 1. Les atouts le baissent un peu, de 30 % au plus. Les demandes effacées (famille G) n'entrent pas dans ce calcul : elles sont signalées à part. La couleur est claire à partir de {{seuil}}, moyenne à partir de {{moyen}} et soutenue à partir de {{soutenu}}.</p>
   <p>Dans notre exemple, la généralisation atteint {{p_b3}}. Son importance est de {{w_b3}} et sa gravité de 1 : le score vaut {{w_b3}} × {{f1_1}} = {{score_a}}. La phrase est colorée en clair.</p>
-  <p>Il arrive que la question « problème » dise oui sans qu'aucun critère n'atteigne 0,5. Le produit donnerait 0. Une règle impose alors le minimum, {{seuil}} : la phrase est colorée en clair, sans raison précise.</p>
+  <p>Il arrive que la question « problème » dise oui sans qu'aucun critère n'atteigne son seuil. Le produit donnerait 0. Une règle impose alors le minimum, {{seuil}} : la phrase est colorée en clair, sans raison précise.</p>
   <p class="note">Ces importances sont des hypothèses de départ. Elles n'ont pas encore été réglées sur des jugements humains.</p>
 
   <h2 id="mesurer">7. Mesurer honnêtement</h2>
@@ -124,23 +126,23 @@
   <p>Ces mêmes mesures ont servi à comparer nos essais et à choisir le modèle. Elles sont donc un peu optimistes. Un jeu de {{geles}} messages est resté à part, mais il a servi pour une ancienne version et n'a pas été relu depuis.</p>
   <p>Nommer le problème est plus difficile que le repérer. Parmi les critères présents dans au moins 30 phrases, les mieux reconnus sont : {{meilleurs}}. Les moins bien reconnus : {{pires}}. Entre parenthèses, leur F1.</p>
   <details class="critere"><summary>Voir le F1 des 32 critères</summary><p class="note">« Phrases » : nombre de phrases de la base qui portent ce critère. En dessous de 30, le F1 est très incertain. H1 dépend aussi d'une règle écrite à la main.</p>{{tableau_f1}}</details>
-  <p>Une autre base de test, jamais apprise, couvre les 32 critères à parts presque égales, sur des sujets et avec des mots très variés. Sur {{blessantes}} phrases à problème, le modèle en colore {{colorees}} et donne au moins un bon nom à {{nommees}} ({{nommees_pc}}). Quand il affiche un critère, celui-ci est retenu dans l'annotation dans {{affiches_justes}} des cas seulement. Il colore à tort {{voisines_colorees}} des {{voisines}} phrases anodines écrites pour ressembler à un problème, et {{ordinaires_colorees}} des {{ordinaires}} phrases ordinaires : bien plus que dans la validation croisée, sans doute parce que ses messages se ressemblent davantage. Cette base a servi trois fois à choisir un modèle, et les dernières phrases d'apprentissage ont été écrites avec la même méthode qu'elle, sur d'autres sujets : elle est donc, elle aussi, un peu optimiste.</p>
+  <p>Une autre base de test, jamais apprise, couvre les 32 critères à parts presque égales, sur des sujets et avec des mots très variés. Sur {{blessantes}} phrases à problème, le modèle en colore {{colorees}} et donne au moins un bon nom à {{nommees}} ({{nommees_pc}}). Quand il affiche un critère, celui-ci est retenu dans l'annotation dans {{affiches_justes}} des cas seulement. Il colore à tort {{voisines_colorees}} des {{voisines}} phrases anodines écrites pour ressembler à un problème, et {{ordinaires_colorees}} des {{ordinaires}} phrases ordinaires : bien plus que dans la validation croisée, sans doute parce que ses messages se ressemblent davantage. Cette base a servi six fois à choisir un modèle, et les dernières phrases d'apprentissage ont été écrites avec la même méthode qu'elle, sur d'autres sujets : elle est donc, elle aussi, un peu optimiste.</p>
   <p class="retenir"><strong>À retenir.</strong> Un jeu de contrôle s'use : si l'on choisit un modèle d'après lui, il ne prouve plus rien. Ici, les règles de décision sont écrites avant chaque mesure, et les entorses sont <a href="methode.html">publiées</a>.</p>
 
   <h2 id="limites">8. Ce que le modèle ne peut pas voir</h2>
   <ul class="limites">
-    <li><strong>L'ordre.</strong> « Le chien mord l'homme. » et « L'homme mord le chien. » ont les mêmes mots et les mêmes lettres. Seules les paires de mots les distinguent, et le modèle a trop peu vu celles-ci pour leur donner un poids. Il donne donc la même probabilité aux deux : {{p_chien}}.</li>
+    <li><strong>L'ordre.</strong> « Le chien mord l'homme. » et « L'homme mord le chien. » ont les mêmes mots. Seules les paires et les suites de mots les distinguent, et le modèle n'a retenu aucune de celles-ci. Il donne donc la même probabilité aux deux : {{p_chien}}.</li>
     <li><strong>Le sens.</strong> « Tu es un ange. » est colorée ({{p_ange}}), sans aucun critère reconnu. Dans les exemples, « tu es un » précède souvent un reproche, et rien ne dit au modèle que « ange » est un compliment.</li>
-    <li><strong>Les combinaisons.</strong> Le total est une somme : l'effet d'un mot ne dépend pas des autres, sauf si leur paire a sa propre case. L'ironie, qui naît du contraste, lui échappe.</li>
+    <li><strong>Les combinaisons.</strong> Le total est une somme : l'effet d'un mot ne dépend pas des autres, sauf si leur paire ou leur suite a sa propre case. L'ironie, qui naît du contraste, lui échappe.</li>
     <li><strong>Le contexte.</strong> Chaque phrase est lue seule. Le modèle ignore la phrase d'avant et ce que vous vivez avec le destinataire.</li>
-    <li><strong>Les raccourcis.</strong> Un prénom est l'un des indices qui rassurent le plus le modèle ({{w_prenom}}). Rien dans la grille ne le justifie. C'est sans doute un hasard des exemples : il apprend ce qui prédit la réponse dans nos données, pas ce qui la cause.</li>
+    <li><strong>Les raccourcis.</strong> Un prénom rassure nettement le modèle ({{w_prenom}}). Rien dans la grille ne le justifie. C'est sans doute un hasard des exemples : il apprend ce qui prédit la réponse dans nos données, pas ce qui la cause.</li>
     <li><strong>Les erreurs de ses maîtres.</strong> Presque toutes les phrases récentes ont été écrites et classées par des LLM. Le modèle imite leurs jugements, et nos mesures disent surtout s'il les imite bien. Aucune ne porte sur de vrais messages d'aujourd'hui.</li>
   </ul>
   <p>Un LLM lève une partie de ces limites, car il lit les mots dans leur contexte. Il coûte plus cher et reçoit votre texte. D'où la cascade du site : le petit modèle d'abord, le grand si vous le demandez.</p>
 
   <h2 id="exercices">9. Exercices corrigés</h2>
   <ol class="exercices">
-    <li><p>Une question a un biais de −1. La phrase contient trois indices, de poids +1,5, +0,8 et −0,3. Quelle est la probabilité ? La phrase est-elle retenue ?</p>
+    <li><p>Une question a un biais de −1. La phrase contient trois indices, de poids +1,5, +0,8 et −0,3. Quelle est la probabilité ? Avec un seuil de 0,5, la phrase est-elle retenue ?</p>
       <details class="critere"><summary>Solution</summary><p><i>z</i> = −1 + 1,5 + 0,8 − 0,3 = 1. Donc <i>p</i> = 1 / (1 + <i>e</i><sup>−1</sup>) ≈ 0,73. C'est au-dessus de 0,5 : la réponse est oui.</p></details></li>
     <li><p>Sur 200 phrases, 60 posent problème. Un modèle en colore 62, dont 47 à raison. Calculez le rappel, la précision et le F1.</p>
       <details class="critere"><summary>Solution</summary><p>Rappel : 47 / 60 ≈ {{ex_rappel}}. Précision : 47 / 62 ≈ {{ex_precision}}. F1 ≈ {{ex_f1}}. Il colore aussi à tort 15 des 140 autres phrases, soit {{ex_alertes}} de fausses alertes.</p></details></li>
@@ -149,7 +151,7 @@
     <li><p>On double α. Que deviennent les poids ? Quel est le risque si α est immense ?</p>
       <details class="critere"><summary>Solution</summary><p>Les poids se rapprochent de zéro, car la pénalité compte davantage. Si α est immense, ils sont presque nuls : seul le biais agit, et toutes les phrases reçoivent la même probabilité. C'est le <strong>sous-apprentissage</strong>.</p></details></li>
     <li><p>Avec un sac de mots, comment aider le modèle à distinguer « Le chien mord l'homme. » de « L'homme mord le chien. » ? À quel prix ?</p>
-      <details class="critere"><summary>Solution</summary><p>Les paires de mots gardent un peu d'ordre, et le modèle en a déjà. Il lui manque des exemples qui contiennent « chien mord » ou « homme mord ». On peut aussi ajouter des suites de trois mots. Le prix : leur nombre explose et chacune devient rare. Il faut alors beaucoup plus d'exemples pour apprendre leurs poids.</p></details></li>
+      <details class="critere"><summary>Solution</summary><p>Les paires et les suites de trois mots gardent un peu d'ordre, et le modèle en a déjà. Il lui manque des exemples qui contiennent « chien mord » ou « homme mord ». Le prix : le nombre de paires et de suites explose, et chacune devient rare. Il faut alors beaucoup plus d'exemples pour apprendre leurs poids.</p></details></li>
   </ol>
 
   <h2 id="suite">10. Pour aller plus loin</h2>

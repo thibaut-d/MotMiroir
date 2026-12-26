@@ -18,6 +18,7 @@ from entrainement.pretraitement import traits
 
 PLAFOND = 0.044  # fausses alertes du modèle N+llm+ajout-n sur les 25 plis
 PLANCHER = 0.3
+JUSTESSE = 0.4486  # part des raisons affichées à raison par le modèle N+llm+ajout-u, sur les 25 plis
 PLIS, REPETITIONS = 5, 5
 
 

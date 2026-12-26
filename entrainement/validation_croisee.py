@@ -145,7 +145,7 @@ def reperage(modele, exs, traits_de, **affichage):
     return n
 
 
-def detailler(modele, evaluation, traits_de=pretraitement.traits, **affichage):
+def detailler(modele, evaluation, traits_de=pretraitement.traits_v2, **affichage):
     """Ce que le rapport garde d'un modèle jugé sur les phrases de son pli."""
     m = evaluer(modele, evaluation, traits_de, **affichage)
     return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2,

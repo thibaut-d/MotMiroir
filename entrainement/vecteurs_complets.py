@@ -23,7 +23,7 @@ from entrainement.decision import ALERTES_COURTES, EN_LIGNE, GARDE_FOU, LEGERES,
 from entrainement.donnees import ajoutees, courtes_retenues, exemples, historiques, variantes_llm
 from entrainement.entrainer import _frequences, ajuster, elaguer, evaluer
 from entrainement.inference import analyser
-from entrainement.pretraitement import mots, traits
+from entrainement.pretraitement import mots, traits_v2 as traits
 from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, reperage
 from entrainement.vecteurs import LISSAGE, cle, lire
 

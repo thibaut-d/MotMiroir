@@ -7,6 +7,7 @@ Usage : python -m entrainement.indices trier DOSSIER          (5 plis, toutes le
         python -m entrainement.indices quantites DOSSIER SORTIE.json   (lot « familier » : combien de paires et de triples)
         python -m entrainement.indices finir-familier DOSSIER QUANTITES.json SORTIE.json
         python -m entrainement.indices finir-prudence DOSSIER SORTIE.json [C]
+        python -m entrainement.indices adopter DOSSIER   (w : modèle livré, livre.json et 25 mesures ; reprend les plis du dossier)
 Règles : docs/superpowers/specs/2026-12-24-indices-design.md et 2026-12-26-familier-design.md
 """
 import os
@@ -31,57 +32,20 @@ from entrainement.citations import sans_citations
 from entrainement.donnees import FAMILLES_ROUGES, cibles
 from entrainement.entrainer import ELAGAGE, ajuster, compacter, elaguer
 from entrainement.inference import probabilites
-from entrainement.pretraitement import mots, traits
+from entrainement.pretraitement import PRETRAITEMENT_VERSION, mots, radical, traits, traits_v2
 
 PLIS, BLOC = 5, 10
 TENUES = ("vocabulaire-", "classe-", "diverse-", "longue-", "familiere-")  # phrases ajoutées annotées en entier
-
-_IRREGULIERS = {f: v for v, formes in {
-    "etre": "suis es est sommes etes sont etais etait etions etiez etaient serai seras sera serons serez seront serais serait seriez seraient sois soit soyez soient ete etre etant",
-    "avoir": "ai as a avons avez ont avais avait avions aviez avaient aurai auras aura aurons aurez auront aurais aurait auriez auraient aie aies ait ayez eu avoir ayant",
-    "faire": "fais fait faites font faisais faisait faisiez faisaient ferai feras fera ferez feront ferais ferait feriez fasse fasses faire faisant",
-    "aller": "vais vas va allons allez vont allais allait alliez iras ira irez iront irais irait iriez aille ailles aller alle allee",
-    "pouvoir": "peux peut pouvons pouvez peuvent pouvais pouvait pouviez pourrai pourras pourra pourrez pourrais pourrait pourriez pourrions pourraient pourrons pourront puisse puisses puissent puissiez pu pouvoir",
-    "vouloir": "veux veut voulons voulez veulent voulais voulait vouliez voudrais voudrait voudriez voudras voudra veuillez voulu vouloir",
-    "devoir": "dois doit devons devez doivent devais devait deviez devrai devras devra devrez devrais devrait devriez du devoir",
-    "savoir": "sais sait savons savez savent savais savait saviez saurais saurait sauras sache saches sachez su savoir",
-    "dire": "dis dit disons dites disent disais disait disiez dirai diras dira direz dirais dirait dise dire disant",
-    "voir": "vois voit voyons voyez voient voyais voyait verras verra verrez verrais vu vue voir",
-    "prendre": "prends prend prenons prenez prennent prenais prenait prenne pris prise prendre prendrai prendras",
-    "mettre": "mets met mettons mettez mettent mettais mettait mis mise mettre mettra mettras",
-    "venir": "viens vient venons venez viennent venais venait venu venue venir viendras viendra viendrez vienne",
-}.items() for f in formes.split()}
-_TERMINAISONS = sorted("""
-issements issement issantes issants issante issant issaient issions issiez issais issait issons issez issent isses isse
-ations ation ateurs ateur atrices atrice itions ition ements ement amment emment ances ance ences ence ages age
-ivement ivements eusement eusements euses euse eux ives ive ifs if ables able ibles ible iques ique istes iste ites ite
-eraient erions eriez erais erait erons erez eront erai eras era iraient irions iriez irais irait irons irez iront irai iras ira
-aient ions iez ais ait antes ante ants ant ees ee es e ers er ez ent ons ai as a ies ie irent ir is it i us ue ues u s x
-""".split(), key=lambda s: (-len(s), s))
-
-
-def radical(mot):
-    """Radical par règles d'un mot sans accents ; les mots élidés, les nombres et les jetons « <…> » ne changent pas."""
-    if mot in _IRREGULIERS:
-        return _IRREGULIERS[mot]
-    if len(mot) < 4 or not mot.isalpha():
-        return mot
-    for t in _TERMINAISONS:
-        if mot.endswith(t) and len(mot) - len(t) >= (4 if len(t) > 2 else 3):
-            mot = mot[:-len(t)]
-            break
-    return re.sub(r"([b-df-hj-np-qstv-z])\1$", r"\1", mot)
-
 
 def tronquer(mot):
     return mot if mot.startswith("<") else mot[:5]
 
 
 def tous(texte, registre):
-    """Indices de production, plus triples (w), radicaux (s), paires de radicaux (p) et troncatures (k)."""
+    """Anciens indices (mots, paires, lettres, signes), plus triples (w), radicaux (s), paires de radicaux (p) et troncatures (k)."""
     m = mots(texte)
     r = [radical(x) for x in m]
-    return [*traits(texte, registre), *{f"w:{a}_{b}_{c}" for a, b, c in zip(m, m[1:], m[2:])},
+    return [*traits_v2(texte, registre), *{f"w:{a}_{b}_{c}" for a, b, c in zip(m, m[1:], m[2:])},
             *{"s:" + x for x in r}, *{f"p:{a}_{b}" for a, b in zip(r, r[1:])}, *{"k:" + tronquer(x) for x in m}]
 
 
@@ -390,7 +354,7 @@ def apprendre_reference(numero):
     from entrainement.calibrage import noter as noter_rouge, noter_raisons
     from entrainement.mesure_vocabulaire import apprendre
     modele, evaluation = apprendre("u", numero)
-    return noter_rouge(modele, evaluation), noter_raisons(modele, evaluation)
+    return noter_rouge(modele, evaluation, traits_v2), noter_raisons(modele, evaluation, traits_v2)
 
 
 def apprendre_prudence(dossier, combien, c, numero):
@@ -445,6 +409,42 @@ def finir_prudence(dossier, sortie, c="1.0"):
     comparer_en_ligne(r, {"en ligne": mr.LIVRE, "w": chemin}, sortie)
 
 
+def adopter(dossier, c="1.0"):
+    """Livre w : seuils de couleur et de raisons calibrés, ce qu'il a appris, et 25 mesures aux seuils des autres plis."""
+    import hashlib
+    from entrainement import calibrage as ca
+    from entrainement import mesure_vocabulaire as mvo
+    from entrainement.decision import ENRICHI
+    from entrainement.donnees import exemples
+    from entrainement.entrainer import exporter
+    from entrainement.finaliser import LIVRE as DESCRIPTION, decrire
+    from entrainement.validation_croisee import _ecrire, detailler
+    Path(dossier).mkdir(parents=True, exist_ok=True)
+    c, combien = float(c), QUANTITES["10000 paires + 5000 triples"][1]
+    with ProcessPoolExecutor(10) as e:
+        final = e.submit(apprendre_prudence, dossier, combien, c, None)
+        faits = list(e.map(apprendre_prudence, [dossier] * 25, [combien] * 25, [c] * 25, range(25)))
+        tous, toutes = [x for f in faits for x in f[2]], [x for f in faits for x in f[3]]
+        seuil = ca.seuil_calibre(tous)
+        raison = ca.seuil_des_raisons(toutes, seuil, ca.JUSTESSE)
+        mesures = list(e.map(detailler, [ca.raisons_au_seuil(ca.au_seuil(f[0], s), raison) for f, s in zip(faits, ca.seuils_croises([f[2] for f in faits]))], [f[1] for f in faits], [traits] * 25))
+        modele = ca.raisons_au_seuil(ca.au_seuil(final.result()[0], seuil), raison)
+    messages = len({x["message"] for x in exemples("donnees/v1/base.jsonl") if x["split"] != "test"})
+    modele = {**modele, "pretraitement": PRETRAITEMENT_VERSION, "version": f"base-v1/{ENRICHI}/{messages}-messages/" + modele["version"]}
+    exporter(modele, mvo.LIVRE)
+    calibrage = {"seuil": seuil, "plafond": ca.PLAFOND, **{k: round(v, 4) for k, v in ca.taux(tous, seuil).items()},
+                 "seuil_des_raisons": raison, "justesse_des_raisons": round(ca.justesse(toutes, seuil, raison)[0], 4)}
+    texte = json.dumps({"modele": hashlib.sha256(Path(mvo.LIVRE).read_bytes()).hexdigest()[:16], "calibrage": calibrage, **decrire(mvo.preparer("w")[1], modele["version"])}, ensure_ascii=False, indent=1)
+    DESCRIPTION.write_text(texte + "\n", encoding="utf-8", newline="\n")
+    chemin = Path("entrainement/validation-croisee.json")
+    rapport = json.loads(chemin.read_text(encoding="utf-8"))
+    rapport["mesures"][ENRICHI] = {str(n): m for n, m in enumerate(mesures)}
+    _ecrire(chemin, rapport)
+    print(modele["version"], calibrage)
+    for k in ("rouge_rappel", "rouge_precision", "rouge_f1", "fausses_alertes"):
+        print(k, round(sum(m[k] for m in mesures) / 25, 4))
+
+
 def comparer_en_ligne(r, chemins, sortie):
     from entrainement import mesure_reference as mr
     from entrainement.inference import charger_modele
@@ -477,4 +477,4 @@ def finir_familier(dossier, choix, sortie):
 
 
 if __name__ == "__main__":
-    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir, "quantites": quantites, "finir-familier": finir_familier, "finir-prudence": finir_prudence}[sys.argv[1]](*sys.argv[2:])
+    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir, "quantites": quantites, "finir-familier": finir_familier, "finir-prudence": finir_prudence, "adopter": adopter}[sys.argv[1]](*sys.argv[2:])

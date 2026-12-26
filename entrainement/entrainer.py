@@ -21,7 +21,7 @@ from sklearn.linear_model import LogisticRegression
 from entrainement.augmentation import augmenter
 from entrainement.donnees import cibles, exemples
 from entrainement.inference import analyser
-from entrainement.pretraitement import PRETRAITEMENT_VERSION, traits
+from entrainement.pretraitement import PRETRAITEMENT_VERSION, traits, traits_v2
 from outils.score import SEUIL, score, teinte
 
 MIN_POSITIFS = 5
@@ -175,7 +175,7 @@ def ajuster(originaux, donnees, val, C, min_df, graine, traits_de=traits, seuil_
     tous_libelles = libelles()
     modele = {
         "version": f"C-{C}/graine-{graine}/min_df-{min_df}",
-        "pretraitement": PRETRAITEMENT_VERSION,
+        "pretraitement": 2 if traits_de is traits_v2 else PRETRAITEMENT_VERSION,
         "traits": {vocab[j]: i for i, j in enumerate(garde)},
         "tetes": tetes,
         "gravites": gravites,

@@ -4,7 +4,7 @@
 (function (global) {
   "use strict";
 
-  const PRETRAITEMENT_VERSION = 2;
+  const PRETRAITEMENT_VERSION = 3;
   const BLANCS = "\t\n\v\f\r \u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006" +
     "\u2007\u2008\u2009\u200a\u2028\u2029\u202f\u205f\u3000\ufeff";
   const CLASSE = "[\\t\\n\\v\\f\\r \\u00a0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000\\ufeff]";
@@ -140,17 +140,45 @@
     return false;
   }
 
+  // Radical par règles, copie de entrainement/pretraitement.py.
+  const IRREGULIERS = new Map();
+  for (const [verbe, formes] of Object.entries({
+    etre: "suis es est sommes etes sont etais etait etions etiez etaient serai seras sera serons serez seront serais serait seriez seraient sois soit soyez soient ete etre etant",
+    avoir: "ai as a avons avez ont avais avait avions aviez avaient aurai auras aura aurons aurez auront aurais aurait auriez auraient aie aies ait ayez eu avoir ayant",
+    faire: "fais fait faites font faisais faisait faisiez faisaient ferai feras fera ferez feront ferais ferait feriez fasse fasses faire faisant",
+    aller: "vais vas va allons allez vont allais allait alliez iras ira irez iront irais irait iriez aille ailles aller alle allee",
+    pouvoir: "peux peut pouvons pouvez peuvent pouvais pouvait pouviez pourrai pourras pourra pourrez pourrais pourrait pourriez pourrions pourraient pourrons pourront puisse puisses puissent puissiez pu pouvoir",
+    vouloir: "veux veut voulons voulez veulent voulais voulait vouliez voudrais voudrait voudriez voudras voudra veuillez voulu vouloir",
+    devoir: "dois doit devons devez doivent devais devait deviez devrai devras devra devrez devrais devrait devriez du devoir",
+    savoir: "sais sait savons savez savent savais savait saviez saurais saurait sauras sache saches sachez su savoir",
+    dire: "dis dit disons dites disent disais disait disiez dirai diras dira direz dirais dirait dise dire disant",
+    voir: "vois voit voyons voyez voient voyais voyait verras verra verrez verrais vu vue voir",
+    prendre: "prends prend prenons prenez prennent prenais prenait prenne pris prise prendre prendrai prendras",
+    mettre: "mets met mettons mettez mettent mettais mettait mis mise mettre mettra mettras",
+    venir: "viens vient venons venez viennent venais venait venu venue venir viendras viendra viendrez vienne",
+  })) for (const f of formes.split(" ")) IRREGULIERS.set(f, verbe);
+  const TERMINAISONS = ("eusements issements eusement issaient issantes issement ivements atrices eraient iraient issante issants issions ivement amment ateurs ations atrice ements emment erions irions issais issait issant issent issiez issons itions ables aient ances antes ateur ation ement ences erais erait eriez erons eront euses ibles iques " +
+    "irais irait irent iriez irons iront isses issez istes ition able ages ance ante ants ence erai eras erez euse ible ions ique irai iras irez isse iste ites ives age ais ait ant ees ent era ers eux ies iez ifs ira ite ive ons ues ai as ee " +
+    "er es ez ie if ir is it ue us a e i s u x").split(" ");
+
+  function radical(mot) {
+    if (IRREGULIERS.has(mot)) return IRREGULIERS.get(mot);
+    if (mot.length < 4 || !/^[a-z]+$/.test(mot)) return mot;
+    const fin = TERMINAISONS.find((t) => mot.endsWith(t) && mot.length - t.length >= (t.length > 2 ? 4 : 3));
+    if (fin) mot = mot.slice(0, -fin.length);
+    return mot.replace(/([b-df-hj-np-qstv-z])\1$/, "$1");
+  }
+
   function traits(texte, registre) {
     const propre = nettoyer(texte);
     const { suite: m, classes } = jetons(propre);
     const t = new Set(["r:" + registre, ...classes]);
-    for (const x of m) t.add("m:" + x);
-    for (let i = 0; i + 1 < m.length; i++) t.add("b:" + m[i] + "_" + m[i + 1]);
-    for (let x of m) {
-      if (x.startsWith("<")) continue;
-      x = x.replace(/'+$/, "");
-      const bord = "<" + x + ">";
-      for (let i = 0; i + 3 <= bord.length; i++) t.add("c:" + bord.slice(i, i + 3));
+    const r = m.map(radical);
+    for (let i = 0; i < m.length; i++) {
+      t.add("m:" + m[i]);
+      t.add("s:" + r[i]);
+      if (i + 1 < m.length) t.add("p:" + r[i] + "_" + r[i + 1]);
+      if (i + 2 < m.length) t.add("w:" + m[i] + "_" + m[i + 1] + "_" + m[i + 2]);
     }
     if (crie(propre)) t.add("t:maj");
     if (propre.includes("!!")) t.add("t:!!");
@@ -323,6 +351,6 @@
   }
 
   global.MotMiroir = {
-    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, traits, decouper, sansCitations, probabilites, contributions, score, teinte, analyser,
+    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, radical, traits, decouper, sansCitations, probabilites, contributions, score, teinte, analyser,
   };
 })(typeof window !== "undefined" ? window : globalThis);

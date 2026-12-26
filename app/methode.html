@@ -20,7 +20,7 @@
   <p>Pour reconnaître les prénoms, le modèle utilise une liste tirée du <a href="https://www.insee.fr/fr/statistiques/8595130?sommaire=8595113">Fichier des prénoms de l'INSEE</a> (naissances de 1900 à 2025), sous Licence Ouverte.</p>
 
   <h2>Le petit modèle</h2>
-  <p>C'est un sac de mots : il regarde quels mots, paires de mots et morceaux de mots sont présents, puis 48 régressions logistiques décident. Il pèse 1,5 Mo et répond en 0,5 ms environ, mesuré sur un ordinateur. Le même calcul existe en Python et en JavaScript, et un test vérifie que les deux donnent le même résultat. Le <a href="cours.html">cours détaillé</a> explique chaque étape.</p>
+  <p>C'est un sac de mots : il regarde quels mots, radicaux, paires de mots et suites de trois mots sont présents, puis 48 régressions logistiques décident. Il pèse 1,5 Mo et répond en 0,5 ms environ, mesuré sur un ordinateur. Le même calcul existe en Python et en JavaScript, et un test vérifie que les deux donnent le même résultat. Le <a href="cours.html">cours détaillé</a> explique chaque étape.</p>
 
   <h2>Ce qui a marché, et ce qui n'a pas marché</h2>
   <p>Chaque règle de décision a été écrite avant la mesure. Voici neuf idées essayées ; deux ont été abandonnées.</p>

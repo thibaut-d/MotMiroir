@@ -27,7 +27,7 @@ from entrainement.donnees import FAMILLES_ROUGES, ajoutees, courtes_retenues, ex
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, evaluer, exporter, libelles
 from entrainement.inference import analyser, charger_modele
 from entrainement.mesure_nommer import lire
-from entrainement.pretraitement import traits
+from entrainement.pretraitement import traits_v2 as traits  # u et les variantes d'avant ; w et la suite : indices.py
 from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, reperage
 
 N = mv.C + "vocabulaire/"
@@ -88,7 +88,7 @@ def preparer(variante, numero=None):
 def apprendre(variante, numero=None, avec_donnees=False):
     """(modèle, évaluation), et les données apprises si on les demande."""
     originaux, donnees, evaluation = preparer(variante, numero)
-    modele, _ = ajuster(originaux, donnees, evaluation or originaux[:1], graine=1, **REGLAGES)
+    modele, _ = ajuster(originaux, donnees, evaluation or originaux[:1], graine=1, traits_de=traits, **REGLAGES)
     modele = elaguer(modele, ELAGAGE)
     return (modele, evaluation, donnees) if avec_donnees else (modele, evaluation)
 
@@ -98,7 +98,7 @@ def pli(variante, numero):
 
 
 def juger(modele, evaluation):
-    m = evaluer(modele, evaluation)
+    m = evaluer(modele, evaluation, traits_de=traits)
     return {"objectif": (m["rouge_f1"] + m["familles_f1_macro"]) / 2, "fausses_alertes": m["fausses_alertes_sans_probleme"],
             "rouge_rappel": m["rouge_rappel"], "rouge_precision": m["rouge_precision"], "familles_f1_macro": m["familles_f1_macro"],
             "mots": sum(t.startswith("m:") for t in modele["traits"]), "reperage": reperage(modele, evaluation, traits)}
@@ -117,7 +117,7 @@ def jeux():
 def compter(modele, phrases):
     n = {"colorees": 0, "nommees": 0, "problemes": 0, "anodines_colorees": 0, "anodines": 0}
     for texte, anodine, attendus in phrases:
-        r = analyser(modele, texte, "non_precise")
+        r = analyser(modele, texte, "non_precise", traits)
         vue = r["teinte"] != "aucune"
         if anodine:
             n["anodines"] += 1
@@ -156,7 +156,7 @@ def verdict_vocabulaire(ref, n):
 
 def apprendre_pli(variante, numero):
     modele, evaluation = apprendre(variante, numero)
-    return modele, evaluation, noter(modele, evaluation)
+    return modele, evaluation, noter(modele, evaluation, traits)
 
 
 def calibrer_variantes(executeur, variantes=tuple(VARIANTES)):
@@ -213,7 +213,7 @@ def adopter(variante="u", sortie=LIVRE):
         notes = [f[2] for f in faits]
         tous = [x for p in notes for x in p]
         seuil = seuil_calibre(tous)
-        mesures = list(e.map(vc.detailler, [au_seuil(m, s) for (m, _, _), s in zip(faits, seuils_croises(notes))], [f[1] for f in faits]))
+        mesures = list(e.map(vc.detailler, [au_seuil(m, s) for (m, _, _), s in zip(faits, seuils_croises(notes))], [f[1] for f in faits], [traits] * 25))
         modele, _, donnees = final.result()
     modele = au_seuil(modele, seuil)
     messages = len({x["message"] for x in exemples(mv.V1 + "base.jsonl") if x["split"] != "test"})

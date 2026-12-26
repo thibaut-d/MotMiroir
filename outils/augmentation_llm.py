@@ -33,7 +33,7 @@ from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
 
-from entrainement.pretraitement import mots, nettoyer, traits
+from entrainement.pretraitement import mots, nettoyer, traits_v2 as traits
 from outils.fusion_annotations import _codes, fusionner
 
 GRAINE = 2028

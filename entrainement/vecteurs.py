@@ -10,7 +10,7 @@ from functools import lru_cache
 
 import numpy as np
 
-from entrainement.pretraitement import _plier, mots, traits
+from entrainement.pretraitement import _plier, mots, traits_v2 as traits
 
 MOTS_MOYENNE, DIMENSIONS, NIVEAUX = 25_000, 48, 7  # 4 bits : de -7 à 7
 MOTS_VOISINS, RARE, VOISINS, COSINUS = 40_000, 5, 2, 0.5

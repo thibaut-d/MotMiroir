@@ -4,6 +4,7 @@ import numpy as np
 
 from entrainement.entrainer import ajuster
 from entrainement.inference import probabilites
+from entrainement.pretraitement import traits_v2
 from entrainement.vecteurs_complets import Moyenne, a_l_echelle, au_seuil, choisir_seuil, meilleures_paires, ponderer, precalculer
 
 EXS = [{"message": i, "index": 0, "texte": t, "registre": "proche", "criteres": c, "atouts": {}, "cible": s}
@@ -13,7 +14,7 @@ EXS = [{"message": i, "index": 0, "texte": t, "registre": "proche", "criteres": 
 class VecteursComplets(unittest.TestCase):
     def setUp(self):
         dense = a_l_echelle({"menteur": 0, "pain": 1}, np.array([[1, 0, 2], [0, 1, -1]], dtype=np.float32), [e["texte"] for e in EXS])
-        self.modele, _ = ajuster(EXS, EXS, EXS, 0.3, 2, 1, seuil_fixe=0.5, dense_de=dense)
+        self.modele, _ = ajuster(EXS, EXS, EXS, 0.3, 2, 1, seuil_fixe=0.5, traits_de=traits_v2, dense_de=dense)
 
     def test_contributions_precalculees_sans_arrondi(self):
         exact, livre = self.modele, precalculer(self.modele, niveaux=0)

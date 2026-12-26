@@ -1,7 +1,7 @@
 import unittest
 
 from entrainement import indices
-from entrainement.pretraitement import traits
+from entrainement.pretraitement import traits, traits_v2
 
 
 class Radical(unittest.TestCase):
@@ -19,9 +19,10 @@ class Radical(unittest.TestCase):
 
 
 class Choix(unittest.TestCase):
-    def test_actuel_identique_a_la_production(self):
+    def test_identique_aux_deux_versions(self):
         t = "Tu n'écoutes JAMAIS rien !! 😡"
-        self.assertEqual(sorted(indices.choisir("mbc")(t, "proche")), traits(t, "proche"))
+        self.assertEqual(sorted(indices.choisir("mbc")(t, "proche")), traits_v2(t, "proche"))
+        self.assertEqual(sorted(indices.choisir("mspw")(t, "proche")), traits(t, "proche"))
 
     def test_triples_et_gardes(self):
         t = indices.choisir("mbw", {"b": {"b:tu_es"}})("tu es en retard", "proche")

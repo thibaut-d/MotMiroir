@@ -15,6 +15,7 @@ from entrainement.calibrage import au_seuil, calibrer, noter
 from entrainement.decision import AJOUTS, COMPLEMENTS, LEGERES, PARLEES, RECOURS
 from entrainement.donnees import ajoutees, cibles, courtes_retenues, exemples, historiques, paires_retenues, variantes_llm
 from entrainement.entrainer import ELAGAGE, ajuster, elaguer, exporter
+from entrainement.pretraitement import traits_v2
 from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis
 
 
@@ -57,13 +58,13 @@ def _apprendre(retenu, chemins, numero=None):
                                             ajoutees(recours, "recours") if recours else (),
                                             ajoutees(parlees, "parlee") if parlees else ())
     # Seuils fixes : val ne sert qu'au contrôle des probabilités, une phrase suffit.
-    modele, _ = ajuster(originaux, donnees, originaux[:1], graine=1, **REGLAGES)
+    modele, _ = ajuster(originaux, donnees, originaux[:1], graine=1, traits_de=traits_v2, **REGLAGES)
     return elaguer(modele, *LEGERES.get(retenu, (ELAGAGE,))), donnees, evaluation, len(messages)
 
 
 def _noter_pli(retenu, chemins, numero):
     modele, _, evaluation, _ = _apprendre(retenu, chemins, numero)
-    return noter(modele, evaluation)
+    return noter(modele, evaluation, traits_v2)
 
 
 def finaliser(base, positifs, validation, sortie, paires=None, courtes=None, historique=None, bilan=None,
