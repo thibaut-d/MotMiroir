@@ -42,3 +42,27 @@ Aucun critère en recul net. Dans les plis, A1 perd 6,2 points, H1 5,9 et les ph
 **Lot 2.** 900 phrases : 700 compliments, plus longs, plus courants, avec plus de superlatifs, de « toujours » élogieux et de félicitations ; 200 problèmes de même forme. **Contrôle neuf :** 200 phrases, 140 et 60, d'un autre rédacteur, avec des qualités absentes des autres jeux, annotées deux fois.
 
 **Variante y.** x plus le lot 2, mêmes réglages. **Conditions :** les trois mêmes, les deux dernières jugées sur le contrôle neuf : au plus la moitié des compliments que u y colore, pas plus d'insultes à tort, et au moins autant de problèmes repérés, à 5 sur 100 près (3 sur 60).
+
+## Résultat de y : refusée par la règle, à une phrase près
+
+887 phrases du second lot gardées. Seuil de couleur 0,448, seuil des raisons 0,33, 1 560 103 octets. Détail : `entrainement/mesure-compliments-2.json`.
+
+| | En ligne (u) | y |
+|---|---|---|
+| **Contrôle neuf** : compliments colorés, sur 140 | 108 | **45** (54 au plus : rempli) |
+| pris pour une insulte, sur 140 | 21 | 0 (rempli) |
+| problèmes repérés, sur 58 | 48 | **44** (45 au moins : manqué) |
+| problèmes nommés, sur 58 | 40 | 43 |
+| **Premier test**, déjà vu : compliments colorés, sur 200 | 133 | 44 |
+| problèmes repérés et nommés, sur 96 | 78 et 65 | 77 et 74 |
+| **Référence** : repérées et nommées, sur 1 096 | 907 et 633 | 907 et 684 |
+| anodines colorées, sur 1 244 | 217 | 150 |
+| raisons justes | 745 sur 1 708 | 813 sur 1 777 |
+| **Longues** : repérées et nommées, sur 228 | 161 et 100 | 161 et 120 |
+| anodines colorées, sur 254 | 40 | 38 |
+| **Français parlé** : repérées et nommées, sur 512 | 487 et 315 | 497 et 343 |
+| anodines colorées, sur 208 | 82 | 76 |
+
+Sur le contrôle, 12 des 14 problèmes manqués sont de l'ironie, le plus souvent un remerciement ou un éloge suivi d'une mésaventure : le modèle en ligne en repère une partie parce qu'il colore presque tous les compliments. Les deux autres sont « t tellement bordélique » et « Vous êtes des branleurs. ». Dans les plis, les phrases de plus de 20 mots perdent 6,9 points, A1 6,5 et H1 4,4.
+
+Le contrôle est désormais un jeu déjà vu.
