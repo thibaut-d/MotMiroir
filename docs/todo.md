@@ -1,8 +1,8 @@
 # À faire
 
-Mis à jour le 26 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **u**, version 7, 1,49 Mo. Travail en cours sur la branche locale `indices`, ni poussée ni fusionnée.
+Mis à jour le 26 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **y**, version 8, 1,56 Mo, mis en ligne le 26 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
 
-## En cours : meilleurs indices et français parlé
+## Fait dans la version 8, et prochain lot
 
 Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et `2026-12-26-familier-design.md`.
 
@@ -17,17 +17,17 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 - [x] Premier lot de compliments (591 phrases) : 73 colorés sur 200, pour 66 au plus demandés. Meilleur partout ailleurs, mais refusé.
 - [x] Second lot (887 phrases gardées) et contrôle neuf : 45 compliments colorés sur 140 contre 108 en ligne, aucun pris pour une insulte. Règle manquée d'une phrase (44 vrais problèmes repérés sur 58, 45 demandés).
 - [x] **Décision du porteur, 26 décembre 2026 : adopter ce modèle (y) malgré la phrase manquée**, fusionner, pousser et mettre en ligne.
-- [ ] Prochain lot : phrases de plus de 20 mots, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée ; insultes manquantes (« Vous êtes des branleurs. ») ; compliments sans destinataire précisé, réglage par défaut du site (66 colorés sur 140) ; ironie des remerciements. Écrire un nouveau contrôle : celui des compliments est déjà vu.
+- [ ] Prochain lot : jugements ajoutés à tort (« Tu ne préviens jamais personne. » reçoit aussi « jugement sur la personne ») ; phrases de plus de 20 mots, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée ; insultes manquantes (« Vous êtes des branleurs. ») ; compliments sans destinataire précisé, réglage par défaut du site (66 colorés sur 140) ; ironie des remerciements. Écrire un nouveau contrôle : celui des compliments est déjà vu.
 
-## Pour adopter le nouveau modèle
+## Adoption de la version 8 : terminée
 
-- [x] Radical, paires de radicaux et triples dans `entrainement/pretraitement.py` et `app/modele.js`, à l'identique ; `PRETRAITEMENT_VERSION` 3. Parité vérifiée ; le jeu de parité est à regénérer sur le modèle retenu.
+- [x] Radical, paires de radicaux et triples dans `entrainement/pretraitement.py` et `app/modele.js`, à l'identique ; `PRETRAITEMENT_VERSION` 3. Parité vérifiée ; jeu de parité regénéré sur le modèle retenu.
 - [x] Sélection des paires et des triples, et calibrage des raisons, dans la commande d'adoption.
-- [x] Vérifier que le modèle livré est identique au modèle mesuré. Fait sur le deuxième essai, à refaire sur le modèle retenu.
+- [x] Vérifier que le modèle livré est identique au modèle mesuré. Fait sur le modèle retenu.
 - [x] Choisir de nouvelles phrases pour trois essais de page dont l'analyse a changé (« Dégage. » est maintenant signalé, par exemple).
 - [x] Exemples de la page : refaire l'appel à OpenAI seulement si leur analyse change. Seul « collègue » change ; accord donné, environ 1 centime.
 - [x] Reprendre les chiffres et la description des indices : README, page Méthode, page Expérience, cours, post LinkedIn.
-- [ ] Fusionner, pousser et mettre en ligne. Accord donné le 26 décembre 2026.
+- [x] Fusionner, pousser et mettre en ligne. Fait le 26 décembre 2026, 27 fichiers publics vérifiés.
 
 ## Idées pour la suite
 
@@ -35,7 +35,7 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 - [ ] Réduire les fausses alertes sur les phrases longues, surtout au-delà de 45 mots.
 - [ ] Agrandir la base de test des phrases longues : avec 228 problèmes, l'incertitude est de 5 points de chaque côté.
 - [ ] Refaire l'essai des vecteurs de mots avec la base enrichie.
-- [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF si le nouveau modèle est adopté.
+- [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF : il décrit encore les anciens indices.
 
 ## Ménage, avec accord du porteur
 
