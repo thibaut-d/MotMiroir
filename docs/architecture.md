@@ -1,0 +1,13 @@
+# De la phrase au conseil
+
+[Consignes](../AGENTS.md) · [Travail ouvert](todo.md) · [Évaluation](evaluation.md)
+
+| Responsabilité | Sources à suivre | Vérification |
+| --- | --- | --- |
+| Définir les problèmes que l’on cherche à repérer | [Taxonomie](taxonomie.md), [cahier des charges](cahier-des-charges.md) | Comparer un cas signalé et une phrase proche qui doit rester neutre. |
+| Transformer le texte | [Python](../entrainement/pretraitement.py) et [navigateur](../app/modele.js) | [Prétraitement](../tests/test_pretraitement.py) puis [parité](../tests/test_parite_js.py) |
+| Produire et interpréter les sorties | [Entraînement](../entrainement/entrainer.py), [calibrage](../entrainement/calibrage.py), [inférence](../entrainement/inference.py) | [Calibrage](../tests/test_calibrage.py) et [inférence](../tests/test_inference.py) |
+| Présenter une remarque et permettre sa révision | [Avis](../app/avis.js), [éditeur](../app/editeur.js), [page](../app/page.js) | [Avis](../tests/test_avis_js.py) et [éditeur](../tests/test_editeur_js.py) |
+| Examiner une demande d’aide distante | [Consigne](../serveur/consigne.py), [fournisseurs](../serveur/fournisseurs.py) | [Service](../tests/test_service.py) et [fournisseurs](../tests/test_fournisseurs.py) avec réponses simulées |
+
+Pour un écart navigateur/Python, retrouver la première divergence avant de recalibrer. Contrôler successivement les entrées, les transformations, le modèle chargé, les seuils et le rendu. Un changement de sélection des conseils peut changer le résultat visible à prédiction identique.
