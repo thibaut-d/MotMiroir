@@ -31,7 +31,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Règle, consignes et cases : 1 000 phrases à apprendre, contrôle neuf de 300 (`python -m outils.jugements`).
 - [x] Règle acceptée par le porteur le 28 décembre 2026, dont la perte de repérage permise au réglage par défaut (8 sur 100).
 - [x] z0 mesurée le 28 décembre 2026, sans phrase nouvelle : au réglage par défaut, 159 anodines colorées au lieu de 305, 692 problèmes nommés au lieu de 592. Revers : raisons affichées moins souvent justes (47 % contre 67 %). Pas adoptée ; contrôle neuf resté fermé.
-- [ ] Rédiger et annoter le lot et le contrôle, apprendre z, puis ouvrir le contrôle une seule fois.
+- [x] Lot et contrôle rédigés et annotés le 28 décembre 2026.
+- [ ] Apprendre z, puis ouvrir le contrôle une seule fois (`python -m entrainement.controle_destinataire`).
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
 
 ## Adoption de la version 8 : terminée

@@ -95,3 +95,7 @@ Seuil de couleur 0,453, seuil des raisons 0,33, 1 570 707 octets. Détail : `ent
 Avec le destinataire, z0 vaut y. Sans lui, elle se comporte presque comme avec lui : l'indice « non précisé » était bien la cause. Dans les plis, aucune perte de plus de 1,3 point.
 
 **Revers, non prévu par la règle.** Au réglage par défaut, z0 affiche bien plus de raisons, et une part plus faible en est juste ; les jugements affichés à tort passent de 23 à 66. La règle du lot « familier » exigeait que la part de raisons justes ne baisse pas en français parlé ; celle-ci ne l'a pas reprise, et z0 l'aurait manquée. Aucune condition n'est ajoutée après coup, mais ces parts seront données pour z et pèseront dans la décision du porteur.
+
+## Rédaction et annotation, avant toute mesure de z
+
+Une phrase écartée comme trop proche d'une autre, aucune comme trop proche d'une phrase connue. Limite : les deux annotateurs du lot, qui ont chacun une moitié tirée au hasard, n'ont pas la même sévérité pour le reproche (C1 retenu 30 fois sur 500 et 75 fois sur 499). Le lot apprend donc C1 avec du bruit. Les étiquettes ne sont pas retouchées. La commande qui juge le contrôle (`python -m entrainement.controle_destinataire`) est écrite avant son ouverture.

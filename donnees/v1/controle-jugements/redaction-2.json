@@ -1,0 +1,602 @@
+[
+ {
+  "id": 2,
+  "texte": "bonjour docteur le suivi de mon chien apres son operation cest du travail baclé et la facture que vous mavez donné elle est pas serieuse non plus"
+ },
+ {
+  "id": 4,
+  "texte": "T'as embarqué mon chargeur, t'es vraiment un gros c…, sérieux."
+ },
+ {
+  "id": 6,
+  "texte": "mci pr la visite de ton nvo taf, mm avec la panne d'ascenseur"
+ },
+ {
+  "id": 8,
+  "texte": "Avec ta radinerie habituelle, je suppose que je vais devoir payer toute seule le rôti, le fromage et le dessert pour les quatorze personnes qui viennent manger dimanche midi."
+ },
+ {
+  "id": 10,
+  "texte": "Bonjour madame vous avez reussi a avoir la fanfare pour la fete du quartier ??? je n'en reviens pas quelle bonne nouvelle pour tous les habitants"
+ },
+ {
+  "id": 12,
+  "texte": "Bravo pour la passation : trois mots de passe périmés, aucun contact client et un classeur vide, je sens que ma première semaine va être un vrai bonheur."
+ },
+ {
+  "id": 14,
+  "texte": "Espèce de guignol, t'as laissé le standard sonner tout le matin et c'est moi qui me fais engueuler."
+ },
+ {
+  "id": 16,
+  "texte": "Votre releveur, c'est un gros baratineur."
+ },
+ {
+  "id": 18,
+  "texte": "J'admire ta façon de t'y retrouver dans nos réserves : tu es un vrai navigateur, tu retrouves en deux minutes un livre que je cherche depuis le matin."
+ },
+ {
+  "id": 20,
+  "texte": "Chuis en train de mettre le glossaire en ligne, y a un mot de passe à taper à chaque fois qu'on ouvre le fichier, c'est le même que pour le planning des traductions."
+ },
+ {
+  "id": 22,
+  "texte": "merci davoir prevenu que la balance etait dereglée jai pu refaire mes pesées avant midi et du coup mes resultats sont prets pour la reunion de demain"
+ },
+ {
+  "id": 24,
+  "texte": "Sérieux, t'as toujours pas envoyé le logo ??? L'imprimeur ferme dans une heure là !!!"
+ },
+ {
+  "id": 26,
+  "texte": "j'ai relu ta traduction du chapitre 2 et franchement cest mauvais du debut a la fin, le style est affreux on peut pas rendre un truc pareil"
+ },
+ {
+  "id": 28,
+  "texte": "Super accueil pour la nouvelle, y avait même pas de chaise."
+ },
+ {
+  "id": 30,
+  "texte": "T'as bravé la pluie et le métro en panne pour venir choisir ma robe avec moi, merci, ça m'a fait trop plaisir que tu sois là."
+ },
+ {
+  "id": 32,
+  "texte": "L'abruti qui m'a reçu ce matin au guichet a supprimé ma carte de bibliothèque alors que je venais simplement rendre deux livres et en emprunter un autre."
+ },
+ {
+  "id": 34,
+  "texte": "t'es tjs si compréhensive, bisous voisine"
+ },
+ {
+  "id": 36,
+  "texte": "merci davoir rangé les caisses de melons sur les tomates jai passé la matinée a vendre de la soupe aux clients cetait super sympa comme samedi"
+ },
+ {
+  "id": 38,
+  "texte": "Tu as toujours des idées de tenues inspirantes, j'ai ressorti ma vieille veste en jean grâce à toi."
+ },
+ {
+  "id": 40,
+  "texte": "Bien recu le compte rendu hier soir, merci beaucoup meme avec la coupure internet ca nous a bien depannés"
+ },
+ {
+  "id": 42,
+  "texte": "Pour info, le fichier clients bouge jamais le week-end, la synchro tourne que du lundi au vendredi."
+ },
+ {
+  "id": 44,
+  "texte": "J'dis pas que ma frange est foirée, mais j'vais garder ma capuche."
+ },
+ {
+  "id": 46,
+  "texte": "Bonjour madame, veuillez m'excuser mais la gestion de mon remboursement est inadmissible cest vraiment du grand n'importe quoi"
+ },
+ {
+  "id": 48,
+  "texte": "Sans vouloir te vexer, mais ton histoire de te coucher à deux heures et de faire la sieste au comptoir, c'est complètement ridicule comme rythme de vie."
+ },
+ {
+  "id": 50,
+  "texte": "on devait monter ce projet de podcast a deux et jai tout fait seule depuis janvier, tes vraiment un tire au flanc jaurais du men douter avant"
+ },
+ {
+  "id": 52,
+  "texte": "Tu es au deuxième étage demain."
+ },
+ {
+  "id": 54,
+  "texte": "Personne n'occupe la salle samedi, madame."
+ },
+ {
+  "id": 56,
+  "texte": "Le bureau de vote se trouve toujours à l'école du centre."
+ },
+ {
+  "id": 58,
+  "texte": "Vous êtes toujours très calme pendant les réunions du quartier, c'est agréable."
+ },
+ {
+  "id": 60,
+  "texte": "c corrigé pr la faute ds le titre, merci davoir prévenu"
+ },
+ {
+  "id": 62,
+  "texte": "espece de clown tu as validé la facture du fournisseur en double et maintenant cest a moi dexpliquer au directeur pourquoi il manque quatre mille euros dans le budget"
+ },
+ {
+  "id": 64,
+  "texte": "Personne n'est aussi arrangeant que toi quand j'oublie une facture."
+ },
+ {
+  "id": 66,
+  "texte": "Tu bosses toujours sur ta BD ou t'as changé de projet ?"
+ },
+ {
+  "id": 68,
+  "texte": "jadmire trop comment tes devenu comedien labas sans connaitre personne"
+ },
+ {
+  "id": 70,
+  "texte": "Merci pour le glossaire et tes conseils."
+ },
+ {
+  "id": 72,
+  "texte": "heureusement que tu as regardé la meteo pour la rando merci on a pu eviter lorage de justesse"
+ },
+ {
+  "id": 74,
+  "texte": "Félicitations pour le réveil que tu devais régler : toute la maison s'est levée à dix heures et les enfants ont manqué la moitié de la matinée d'école."
+ },
+ {
+  "id": 76,
+  "texte": "Personne ne décroche chez vous quand on veut réserver une table."
+ },
+ {
+  "id": 78,
+  "texte": "Vous avez une jolie façon de dresser la table de ma mère, mais le ménage de la maison est complètement raté, du salon à la salle de bains."
+ },
+ {
+  "id": 80,
+  "texte": "Merci pour ta relecture fantôme, vraiment."
+ },
+ {
+  "id": 82,
+  "texte": "T'as un don pour le repassage, y a trois trous dans ma chemise."
+ },
+ {
+  "id": 84,
+  "texte": "Mes chers amis, il fera grand soleil dimanche, alors tout le monde se retrouve à dix heures devant la gare avec un chapeau et de l'eau, s'il vous plaît."
+ },
+ {
+  "id": 86,
+  "texte": "Pardon monsieur, mais vous êtes grave parano avec vos livres en retard."
+ },
+ {
+  "id": 88,
+  "texte": "Retire cette facture du budget, pauvre type, elle n'est pas validée."
+ },
+ {
+  "id": 90,
+  "texte": "Une fois de plus, tu as téléphoné pendant ma sieste, et comme d'habitude c'est moi qui passe l'après-midi à tourner en rond, épuisé."
+ },
+ {
+  "id": 92,
+  "texte": "Franchement madame, vous êtes toujours super intuitive, vous avez trouvé direct, merci."
+ },
+ {
+  "id": 94,
+  "texte": "Merci d'avance pour l'emplacement ombragé."
+ },
+ {
+  "id": 96,
+  "texte": "Ton égoïsme légendaire attriste encore Papi."
+ },
+ {
+  "id": 98,
+  "texte": "Monsieur le candidat, quel c… !"
+ },
+ {
+  "id": 100,
+  "texte": "Tu n'as aucune morale, ni avec les clients ni avec l'équipe."
+ },
+ {
+  "id": 102,
+  "texte": "bjr, jeter vos sacs poubelle ds la rivière c honteux, c dégueulasse pr tt le quartier et c un geste indigne, y a une déchetterie à coté"
+ },
+ {
+  "id": 104,
+  "texte": "Bonjour, vous perdez toujours mes justificatifs, a chaque fois il faut renvoyer les memes ordonnances et je ne suis jamais remboursé dans les delais annoncés sur votre site"
+ },
+ {
+  "id": 106,
+  "texte": "t'avais promis d'appeler dep Lisbonne, t un vrai boulet"
+ },
+ {
+  "id": 108,
+  "texte": "Vous avez perdu le dossier de judo de mon fils, espèce de bouffon."
+ },
+ {
+  "id": 110,
+  "texte": "Tu laisses les visiteurs attendre debout pendant que tu racontes des mensonges au téléphone pour les décourager, tu n'as vraiment aucune conscience et aucun sens de l'honneur."
+ },
+ {
+  "id": 112,
+  "texte": "C'est à chaque fois moi qui avance l'argent du cadeau, et vous ne me remboursez jamais."
+ },
+ {
+  "id": 114,
+  "texte": "T'es qu'un tricheur, j'joue plus aux cartes avec toi."
+ },
+ {
+  "id": 116,
+  "texte": "Tu partages jamais tes docs, sérieux."
+ },
+ {
+  "id": 118,
+  "texte": "La salle sera libre à partir de dix-huit heures : rien n'est prévu ce soir-là et personne ne l'a réservée avant le lundi suivant, d'après notre calendrier."
+ },
+ {
+  "id": 120,
+  "texte": "Mon chat va mieux, merci docteur de l'avoir reçu en urgence."
+ },
+ {
+  "id": 122,
+  "texte": "J'ai porté toutes les planches de l'atelier tout seul, merci pour ton coup de main, vraiment."
+ },
+ {
+  "id": 124,
+  "texte": "vs les fonctionnaires vs faites tjs traîner les demandes d'extrait"
+ },
+ {
+  "id": 126,
+  "texte": "J'adore comme t'es enthousiaste dès qu'y a un cadeau à trouver !"
+ },
+ {
+  "id": 128,
+  "texte": "Votre incompetence habituelle, reservation perdue"
+ },
+ {
+  "id": 130,
+  "texte": "Ton idée de ranger l'armoire à fournitures était bonne, mais le résultat est catastrophique et le bureau commun ressemble maintenant à une décharge, autant ne rien faire."
+ },
+ {
+  "id": 132,
+  "texte": "slt, encore une fois c moi qui me tape les escaliers et les toilettes, les produits st jamais rangés et le seau est resté plein ds le couloir, cme d'hab"
+ },
+ {
+  "id": 134,
+  "texte": "Vous, les vétérinaires, vous faites tous pareil : une consultation de cinq minutes, une ordonnance à rallonge, et les propriétaires d'animaux n'ont jamais droit à la moindre explication."
+ },
+ {
+  "id": 136,
+  "texte": "Vous les formateurs, vous savez pas ce que c'est un magasin, y en a que pour vos diapos."
+ },
+ {
+  "id": 138,
+  "texte": "Avec tout le respect que je vous dois votre systeme dinscription au tennis cest une vaste blague"
+ },
+ {
+  "id": 140,
+  "texte": "Pardon de râler, mais le cours de piano a encore sauté."
+ },
+ {
+  "id": 142,
+  "texte": "bjr vs ramassez jamais le bac jaune ds notre rue"
+ },
+ {
+  "id": 144,
+  "texte": "Vous nous avez filé les mauvaises clés de la salle, connard."
+ },
+ {
+  "id": 146,
+  "texte": "C'est inadmissible, cette réunion de rédaction, et la une prévue pour demain est tout simplement lamentable."
+ },
+ {
+  "id": 148,
+  "texte": "Hé, vieille bourrique, t'as rangé les BD au rayon cuisine, j'ai galéré toute la matinée à les retrouver."
+ },
+ {
+  "id": 150,
+  "texte": "Votre livreur est un crétin, il a jeté mon colis dans la haie."
+ },
+ {
+  "id": 152,
+  "texte": "T'as *pas* appelé l'agence, c'était *hier* le **dernier délai** pour l'appart !"
+ },
+ {
+  "id": 154,
+  "texte": "Tu nous as plantés, connard."
+ },
+ {
+  "id": 156,
+  "texte": "NOTRE ARTICLE EST EN UNE !!!"
+ },
+ {
+  "id": 158,
+  "texte": "J'ai pu éviter un déplacement inutile au magasin, merci de m'avoir prévenue dès lundi que la pièce sous garantie arriverait avec une semaine de retard."
+ },
+ {
+  "id": 160,
+  "texte": "bjr, garder ma caution pr une chaise c scandaleux et immoral"
+ },
+ {
+  "id": 162,
+  "texte": "vous etes completement paranoiaque avec vos pieces justificatives cest maladif"
+ },
+ {
+  "id": 164,
+  "texte": "T'es en copie du CR, tranquille."
+ },
+ {
+  "id": 166,
+  "texte": "Votre guichetier, quel enf…, sérieux."
+ },
+ {
+  "id": 168,
+  "texte": "bravo pr tes 3 semaines sans écran le soir, t resté honnête avec toi mm, chapeau"
+ },
+ {
+  "id": 170,
+  "texte": "Quand vous aurez un moment pour le support de formation, merci d'avance."
+ },
+ {
+  "id": 172,
+  "texte": "T'as piqué mes diapos pour ta présentation et t'as mis ton nom dessus sans rien dire au chef, t'as vraiment aucune morale, mon gars, ça me dégoûte."
+ },
+ {
+  "id": 174,
+  "texte": "mci de m'avoir filé la mauvaise adresse de ton nvo taf, g poireauté 1h sous la pluie, top"
+ },
+ {
+  "id": 176,
+  "texte": "Vous êtes inscrit comme destinataire du colis, il vous suffit donc de présenter une pièce d'identité au bureau de poste, du lundi au samedi, avant dix-neuf heures."
+ },
+ {
+  "id": 178,
+  "texte": "Vous avez toujours été un excellent arbitre entre les clients et le fabricant, et grâce à vous mon aspirateur sous garantie a été remplacé sans la moindre dispute."
+ },
+ {
+  "id": 180,
+  "texte": "Veuillez m'excuser, monsieur, mais vous êtes un âne, relisez ma garantie."
+ },
+ {
+  "id": 182,
+  "texte": "Nous louer une salle sans chauffage, c'est carrément dégueulasse comme procédé."
+ },
+ {
+  "id": 184,
+  "texte": "Tout le monde ramène son PC demain, on cale les slides."
+ },
+ {
+  "id": 186,
+  "texte": "Mais nooooon, je t'avais dit de ne pas lui montrer le cadeau !"
+ },
+ {
+  "id": 188,
+  "texte": "Ma fille attend encore le professeur remplaçant promis en octobre, alors merci infiniment pour votre aide si précieuse."
+ },
+ {
+  "id": 190,
+  "texte": "les plans st à rendre VENDREDI à midi, version B, jte les laisse ds le bureau, bonne journée"
+ },
+ {
+  "id": 192,
+  "texte": "Y avait plus de courant et t'as quand même accueilli Lina, merci !"
+ },
+ {
+  "id": 194,
+  "texte": "Merci pour les plants, l'arrosage et le goûter, t'es un amour."
+ },
+ {
+  "id": 196,
+  "texte": "Personne dit jamais bonjour dans votre salon, c'est quand même dingue."
+ },
+ {
+  "id": 198,
+  "texte": "Tu es le meilleur menuisier, tes cadres vont trop bien avec nos photos."
+ },
+ {
+  "id": 200,
+  "texte": "Chuis arrivé tout stressé pour mon premier jour, je savais pas où aller, alors merci de m'avoir attendu devant l'entrée, ça m'a vraiment rassuré de te voir."
+ },
+ {
+  "id": 202,
+  "texte": "Bravo, la notice allemande est partie à l'impression en espagnol."
+ },
+ {
+  "id": 204,
+  "texte": "Cette passation, c'est du grand foutoir."
+ },
+ {
+  "id": 206,
+  "texte": "Permettez-moi de vous le dire, monsieur, vous êtes un triple c…"
+ },
+ {
+  "id": 208,
+  "texte": "coucou, t inscrite cme apprentie ds le salon du centre à partir du 5, tu seras avec Nadia le matin et tu finis à 16h, pense à ta blouse stp"
+ },
+ {
+  "id": 210,
+  "texte": "une fois de plus tu m'annules à la dernière minute à cause de ton nvo taf, ça change pas"
+ },
+ {
+  "id": 212,
+  "texte": "vous les musées vous etes tous pareils les petits commerçants du coin vous les invitez jamais aux expositions"
+ },
+ {
+  "id": 214,
+  "texte": "Le lundi, je vends jamais au marché, y a que les fleuristes ce jour-là, mais chuis là du mardi au samedi avec les fromages, dès sept heures."
+ },
+ {
+  "id": 216,
+  "texte": "Personne ne vide les poubelles ici."
+ },
+ {
+  "id": 218,
+  "texte": "on a très bien mangé mm avec la coupure de courant, mci"
+ },
+ {
+  "id": 220,
+  "texte": "J'avais **réservé** pour **HUIT**, pas pour **DEUX**, y avait même pas de table et on a attendu ***une heure*** debout dans l'entrée, c'est écrit **NOIR SUR BLANC** dans mon message !"
+ },
+ {
+  "id": 222,
+  "texte": "Tu as donné notre dossier au mauvais propriétaire et l'appartement nous est passé sous le nez, gros dindon, maintenant il faut recommencer toutes les visites depuis le début."
+ },
+ {
+  "id": 224,
+  "texte": "Depuis que tu vis à Montréal, tu es devenu égoïste et prétentieux, je ne te reconnais plus."
+ },
+ {
+  "id": 226,
+  "texte": "ta mis les photo de mon pere a lhopital sur internet sans demander a personne ta aucun respect ni aucune morale tes quelquun de mauvais"
+ },
+ {
+  "id": 228,
+  "texte": "Je vous remercie d'être resté malgré la coupure d'électricité au laboratoire."
+ },
+ {
+  "id": 230,
+  "texte": "avec tt le respect que jvs dois, votre formation c du vent"
+ },
+ {
+  "id": 232,
+  "texte": "Bonjour madame, vous êtes inscrite comme référente du compost pour votre immeuble ; je vous remercie de bien vouloir passer retirer la clé du local avant vendredi."
+ },
+ {
+  "id": 234,
+  "texte": "Tu es très motivant quand tu expliques le métier, et en reprenant tes chantiers cette semaine, j'ai eu envie de garder ta manière de parler aux clients."
+ },
+ {
+  "id": 236,
+  "texte": "Le plan du rez-de-chaussée, c'est le gros bazar, et l'escalier, j'en parle même pas, ça ressemble à rien."
+ },
+ {
+  "id": 238,
+  "texte": "Merci d'avance si vous trouvez un petit créneau pour ma coupe."
+ },
+ {
+  "id": 240,
+  "texte": "bjr, vs faites tjs le menu ouvrier le midi en semaine ?"
+ },
+ {
+  "id": 242,
+  "texte": "L'orage a grillé mon écran et t'as partagé le tien toute la journée, merci, t'as été trop sympa, j'ai pu finir mon dossier de stage."
+ },
+ {
+  "id": 244,
+  "texte": "Vous êtes un animateur formidable, les élèves chantent encore en sortant."
+ },
+ {
+  "id": 246,
+  "texte": "Vous êtes désormais titulaire d'une carte d'accès à la déchetterie, valable un an ; gardez-la dans votre voiture, elle sera demandée à la barrière avant chaque dépôt."
+ },
+ {
+  "id": 248,
+  "texte": "bravo pr l'appel, t'étais déterminée !"
+ },
+ {
+  "id": 250,
+  "texte": "T'es à côté de tonton Marcel sur la photo du camping, avec le bob jaune, trop marrant."
+ },
+ {
+  "id": 252,
+  "texte": "Vous avez été inscrite sur la liste d'attente du cours de poterie le 4 septembre, et une place vient de se libérer pour le mercredi après-midi."
+ },
+ {
+  "id": 254,
+  "texte": "Je vous remercie de m'avoir aidé à remplir le bon de retour de ma bouilloire, je n'y voyais pas clair et tout est parti le jour même."
+ },
+ {
+  "id": 256,
+  "texte": "Tu devais ramener les petits chez Mamie à MIDI, PAS À QUINZE HEURES."
+ },
+ {
+  "id": 258,
+  "texte": "Vous êtes convoqué le mardi 14 à neuf heures, bâtiment C, pour le dépôt de votre dossier."
+ },
+ {
+  "id": 260,
+  "texte": "Ta phobie de la pluie est pathologique."
+ },
+ {
+  "id": 262,
+  "texte": "Comme d'hab, t'as zappé notre appel."
+ },
+ {
+  "id": 264,
+  "texte": "Merci d'avance pour cette attestation."
+ },
+ {
+  "id": 266,
+  "texte": "ÇA Y EST, j'ai mon certificat de soudure, les gars, trop content, c'est ma tournée ce soir !!!"
+ },
+ {
+  "id": 268,
+  "texte": "Tu as fait pleurer Mamie en lui raccrochant au nez le jour de son anniversaire, tu n'es qu'un abruti, rappelle-la tout de suite et excuse-toi."
+ },
+ {
+  "id": 270,
+  "texte": "tu as toujours une voix de chanteur quand tu accueilles les clients a la reception, ca met tout le monde de bonne humeur des le petit dejeuner merci"
+ },
+ {
+  "id": 272,
+  "texte": "J'aurais pas pu fermer la boutique à temps, alors merci de m'avoir prévenu que l'audition était décalée."
+ },
+ {
+  "id": 274,
+  "texte": "T'es le meilleur comédien du pique-nique !"
+ },
+ {
+  "id": 276,
+  "texte": "J'ai jamais conduit de nuit encore, j'commence jeudi avec le moniteur."
+ },
+ {
+  "id": 278,
+  "texte": "Bravo pour ta maquette, quel travail soigné !"
+ },
+ {
+  "id": 280,
+  "texte": "Vous avez inscrit ma fille à la boxe au lieu de la danse, vous êtes une vraie buse."
+ },
+ {
+  "id": 282,
+  "texte": "trop cool ton aide pour trouver mon studio merci tu devais demander a ton oncle ya deux mois jattends toujours et je dors sur un canapé"
+ },
+ {
+  "id": 284,
+  "texte": "Tu restes la meilleure arbitre de nos soirées cinéma : sans toi, on passerait deux heures à choisir le film, et celui d'hier, on l'a tous adoré."
+ },
+ {
+  "id": 286,
+  "texte": "Y a jamais personne à votre guichet des cartes électorales, tout le monde se renvoie la balle, et moi chuis là avec la poussette à attendre."
+ },
+ {
+  "id": 288,
+  "texte": "Un grand merci au gars de la poste qui m'a porté mon gros carton jusqu'à la bagnole hier, avec mon dos en vrac j'y serais pas arrivé."
+ },
+ {
+  "id": 290,
+  "texte": "Vous êtes quelqu'un d'intègre, vous avez rendu le portefeuille que j'avais oublié sur la table de lecture."
+ },
+ {
+  "id": 292,
+  "texte": "Vous avez été affectée au nettoyage du bloc B dès lundi."
+ },
+ {
+  "id": 294,
+  "texte": "Les tubes, les mesures, le café : un gros merci, ça déchire."
+ },
+ {
+  "id": 296,
+  "texte": "Monsieur, vous êtes un bel imb… d'avoir égaré mon acte de naissance."
+ },
+ {
+  "id": 298,
+  "texte": "félicitations pr le créneau, t'as réussi à emboutir la voiture de l'inspecteur le jour de l'exam, on va encadrer ton avis d'échec ds le salon"
+ },
+ {
+  "id": 300,
+  "texte": "Garder l'argent du cadeau de Sonia, c'est moche et minable."
+ }
+]

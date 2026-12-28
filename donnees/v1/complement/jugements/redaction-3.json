@@ -1,0 +1,802 @@
+[
+ {
+  "id": 3,
+  "texte": "Bonjour, encore oublié son badge, comme dhabitude"
+ },
+ {
+  "id": 8,
+  "texte": "Attends quoi, t'as eu ton CAP coiffure du premier coup, mais c'est trop stylé, comment t'as fait ???"
+ },
+ {
+  "id": 13,
+  "texte": "Merci d'avance pour le standard jeudi, seulement si ça t'arrange."
+ },
+ {
+  "id": 18,
+  "texte": "On fait la une du journal de l'hôpital, BRAVO à tous !!!"
+ },
+ {
+  "id": 23,
+  "texte": "T'as vidé mon bac de couleur, espèce d'andouille, y a plus rien"
+ },
+ {
+  "id": 28,
+  "texte": "Lucide sur son niveau, chapeau, j'admire"
+ },
+ {
+  "id": 33,
+  "texte": "Si tu retrouves mon roman, merci d'avance, rien ne presse."
+ },
+ {
+  "id": 38,
+  "texte": "Sérieux, espèce de guignol, t'as laissé les tubes de sang traîner sur la paillasse toute la nuit"
+ },
+ {
+  "id": 43,
+  "texte": "Oh, six chatons en pleine forme, c'est vrai docteur ???"
+ },
+ {
+  "id": 48,
+  "texte": "Votre appli pour suivre les colis elle est jolie, je dis pas, mais elle sert à rien, le mien est marqué livré et y a rien dans la boîte"
+ },
+ {
+  "id": 53,
+  "texte": "Tu as effacé toutes nos photos de Bretagne, abruti."
+ },
+ {
+  "id": 58,
+  "texte": "mais espèce de tocard t'as mis ton camion sur mon emplacement, ya les clients ki attendent et moi jpeux mm pas déballer mes légumes"
+ },
+ {
+  "id": 63,
+  "texte": "Pour réduire les déchets, personne n'est aussi malin que vous."
+ },
+ {
+  "id": 68,
+  "texte": "Balancer ses photos d'hosto sur le groupe, c'était carrément dégueulasse."
+ },
+ {
+  "id": 73,
+  "texte": "vous avez retrouver le livre que javais perdu, cest vrai ??? trop bien"
+ },
+ {
+  "id": 78,
+  "texte": "Vous n'avez aucune morale, vous gardez le colis d'une vieille dame."
+ },
+ {
+  "id": 83,
+  "texte": "Quel sens du travail, déjà trois retards ta première semaine, chapeau."
+ },
+ {
+  "id": 88,
+  "texte": "Excusez-moi de vous le dire comme ça, monsieur, mais vous êtes vraiment un c..., y a pas d'autre mot, vous avez viré les anciens de la salle du quartier sans prévenir"
+ },
+ {
+  "id": 93,
+  "texte": "Comme tu es en déplacement jusqu'à jeudi, je dépose le compte rendu dans le dossier partagé."
+ },
+ {
+  "id": 98,
+  "texte": "Vous êtes une sacrée secouriste, le monsieur tombé entre les rayons, vous l'avez pas lâché une seconde"
+ },
+ {
+  "id": 103,
+  "texte": "Une fois de plus, vous avez calé la réu de l'asso pile pendant les heures de cours, et comme d'hab les profs l'apprennent la veille par une affiche"
+ },
+ {
+  "id": 108,
+  "texte": "jdis pas que ton plan est nul, mais on dirait un gribouillage"
+ },
+ {
+  "id": 113,
+  "texte": "Bonjour, une fois de plus, vous avez laissé la nouvelle collègue seule à l'accueil toute sa première matinée."
+ },
+ {
+  "id": 118,
+  "texte": "bravo, la nvelle a attendu dehors"
+ },
+ {
+  "id": 123,
+  "texte": "Y a toujours un délai de carence ?"
+ },
+ {
+  "id": 128,
+  "texte": "Ta réponse au moniteur, elle était agressive, et y avait pas besoin"
+ },
+ {
+  "id": 133,
+  "texte": "Vieux chacal, vous avez encaissé la caution avant même la fête."
+ },
+ {
+  "id": 138,
+  "texte": "Y a *deux mois* que j'ai ramené l'aspirateur, je suis *toujours pas* remboursé et **vous répondez pas**, alors que c'est **sous garantie**"
+ },
+ {
+  "id": 143,
+  "texte": "Tu m'as envoyé quarante photos de ta nouvelle coupe depuis ce matin, tu es obsédée par ton image, c'est une vraie maladie chez toi."
+ },
+ {
+  "id": 148,
+  "texte": "Pourquoi le poste du nouveau n'est pas prêt, il arrive demain ?!?!"
+ },
+ {
+  "id": 153,
+  "texte": "T'inquiète pour ton casque, il était au fond de mon sac, je l'avais jamais sorti de là mdr"
+ },
+ {
+  "id": 158,
+  "texte": "Pour dimanche, le gratin va au four à 180 degrés pendant 40 minutes, et la salade se fait SANS noix parce que Jules est allergique."
+ },
+ {
+  "id": 163,
+  "texte": "Comme t'es inscrit à la rando de samedi, prends un k-way, ils annoncent de la flotte dès midi"
+ },
+ {
+  "id": 168,
+  "texte": "Si j'ai bien capté, vous êtes le technicien du secteur, du coup je vous file l'index du compteur, il affiche 412 ce matin, ça roule pour vous ?"
+ },
+ {
+  "id": 173,
+  "texte": "merci davoir prevenu pour le retard du train, mamie est pas inquiete"
+ },
+ {
+  "id": 178,
+  "texte": "Avec tout mon respect, livraison toute pourrie"
+ },
+ {
+  "id": 183,
+  "texte": "Crétin, vous avez donné à mon chien le médicament d'un autre animal sans même vérifier l'étiquette."
+ },
+ {
+  "id": 188,
+  "texte": "Vous êtes complet samedi soir si j'ai bien lu, reste-t-il une table pour deux dimanche midi ?"
+ },
+ {
+  "id": 193,
+  "texte": "bjr, jai jamais demandé d'extrait kbis avant, vs pouvez me dire kel formulaire remplir et si ya des pièces à joindre, merci bcp"
+ },
+ {
+  "id": 198,
+  "texte": "Y a personne en salle B, profitez-en"
+ },
+ {
+  "id": 203,
+  "texte": "tu repond jamais qd on parle du cadeau de maman"
+ },
+ {
+  "id": 208,
+  "texte": "tu vois des complots dans chaque relecture de ton article, t parano, c pathologique à ce stade"
+ },
+ {
+  "id": 213,
+  "texte": "tu rates tjs l'heure de conduite, a chaque fois c pareil"
+ },
+ {
+  "id": 218,
+  "texte": "Vous êtes vraiment un gros c..., pardon mais y a une dame de quatre-vingts ans qui venait voter et vous l'avez fait ressortir sous la pluie pour une histoire de carte"
+ },
+ {
+  "id": 223,
+  "texte": "Personne n'est plus vigilant que toi à la caisse du marché."
+ },
+ {
+  "id": 228,
+  "texte": "Tu n'as vraiment aucune morale, piéger un nouveau dès son premier jour."
+ },
+ {
+  "id": 233,
+  "texte": "Mais enfiiiiin, vous répondez pas au téléphone"
+ },
+ {
+  "id": 238,
+  "texte": "Excusez-moi, mais vous, les clubs de sport, vous encaissez les chèques vite fait et après y a plus personne"
+ },
+ {
+  "id": 243,
+  "texte": "t tout pâle ce matin, va tasseoir un peu derrière le stand, jmoccupe des clients"
+ },
+ {
+  "id": 248,
+  "texte": "Tu as **dépassé le budget** *sans prévenir*, et **sans aucune facture**."
+ },
+ {
+  "id": 253,
+  "texte": "Chère Anna, personne n'habite l'appartement en août, alors si tu rentres du Canada à cette période, tu peux t'y installer avec plaisir, les clés sont chez moi."
+ },
+ {
+  "id": 258,
+  "texte": "félicitations, salle louée 2x le mm soir"
+ },
+ {
+  "id": 263,
+  "texte": "Vous avez été admise en deuxième année de master sous réserve de votre relevé de notes, à déposer sur votre espace étudiant avant le 12 septembre."
+ },
+ {
+  "id": 268,
+  "texte": "Ça fait trois semaiiiines que la poubelle jaune déborde devant chez moi et vous ne passez pas."
+ },
+ {
+  "id": 273,
+  "texte": "Vous avez bloqué **mon rideau** *sans prévenir*, **en pleine journée**, *un samedi*."
+ },
+ {
+  "id": 278,
+  "texte": "T'as pas de morale, t'as laissé les voisins payer ta part"
+ },
+ {
+  "id": 283,
+  "texte": "Vous êtes très ingénieuse, la scène démontable a sauvé notre gala."
+ },
+ {
+  "id": 288,
+  "texte": "cest gentil davoir fait un livret pour le nouveau mais on y comprend rien, autant le jeter"
+ },
+ {
+  "id": 293,
+  "texte": "Bravo, tu as été éloquente au standard !"
+ },
+ {
+  "id": 298,
+  "texte": "Présenter les plans de l'étudiante comme les vôtres devant le client, c'est une honte."
+ },
+ {
+  "id": 303,
+  "texte": "Tu es un tire-au-flanc, tes diapos attendent."
+ },
+ {
+  "id": 308,
+  "texte": "Faire payer deux fois la livraison à mes clients est honteux."
+ },
+ {
+  "id": 313,
+  "texte": "J'ai eu les quatre places pour le concert de décembre, au deuxième rang en plus, je suis TROP CONTENTE, prépare ta voix parce qu'on va chanter toute la soirée !!!"
+ },
+ {
+  "id": 318,
+  "texte": "Bonjour, je vous ai écrit trois fois pour l'inscription de ma fille à la danse, et c'est looooong, vraiment looooong, d'attendre une simple réponse depuis le mois de juin."
+ },
+ {
+  "id": 323,
+  "texte": "jadmire votre franchise sur la garantie, vs êtes lucide et clair, merci"
+ },
+ {
+  "id": 328,
+  "texte": "Pour le manteau bleu, merci d'avance, et si t'en as besoin, garde-le"
+ },
+ {
+  "id": 333,
+  "texte": "Merci d'avoir égaré mon dossier, j'avance les frais depuis quatre mois."
+ },
+ {
+  "id": 338,
+  "texte": "Vous êtes un menteur, vous m'aviez garanti la perceuse deux ans et maintenant vous refusez l'échange."
+ },
+ {
+  "id": 343,
+  "texte": "Vous, les musées, vous augmentez les prix et vous oubliez que les étudiants n'ont pas un sou."
+ },
+ {
+  "id": 348,
+  "texte": "Vous êtes malhonnête, rendez ma caution."
+ },
+ {
+  "id": 353,
+  "texte": "sa fait troiiiiis fois que je demande cet acte de naissance"
+ },
+ {
+  "id": 358,
+  "texte": "Vous n'avez aucun sens moral, monsieur."
+ },
+ {
+  "id": 363,
+  "texte": "Ton message de passation était méprisant, et tes remarques sur mon chantier étaient vraiment déplacées."
+ },
+ {
+  "id": 368,
+  "texte": "Tu as gardé l'album de mariage de papa sans rien dire à la famille, sale rat."
+ },
+ {
+  "id": 373,
+  "texte": "Vu ton égoïsme, adieu mon parapluie."
+ },
+ {
+  "id": 378,
+  "texte": "Avec tout le respect que je vous dois, docteur, vous avez charcuté ma chienne, et votre facture de six cents euros est une vaste blague."
+ },
+ {
+  "id": 383,
+  "texte": "J'aimerais ton avis sur mes croquis de cabane quand tu auras un moment, merci d'avance, et si tu es trop pris, ça attendra le printemps."
+ },
+ {
+  "id": 388,
+  "texte": "bjr, ma fille a jamais fait d'escalade, est-ce kelle peut qd même s'inscrire au groupe du mercredi ou il vaut mieux commencer par un stage, merci à vs"
+ },
+ {
+  "id": 393,
+  "texte": "t fatiguée avec cette trad, repose toi, la fin peut attendre lundi"
+ },
+ {
+  "id": 398,
+  "texte": "T'as raconté la fin de la série devant toute la table, vieille bourrique, y a plus aucun suspense"
+ },
+ {
+  "id": 403,
+  "texte": "Merci du coup de main au déballage, on t'a pas vu"
+ },
+ {
+  "id": 408,
+  "texte": "Personne ne sait renseigner les lecteurs chez vous, et tout le monde me renvoie au guichet d'à côté."
+ },
+ {
+  "id": 413,
+  "texte": "Tout le monde trouvera les nouveaux produits dans le placard du premier étage, et les fiches d'utilisation sont affichées sur la porte à côté des gants."
+ },
+ {
+  "id": 418,
+  "texte": "Bonjour madame, si cela reste possible, pourriez-vous me garder le dernier numéro de la revue de jardinage, je passerai quand cela vous conviendra, et je vous remercie d'avance."
+ },
+ {
+  "id": 423,
+  "texte": "merci davoir fait la route pr memmener à lexam, cest pas ta faute si ct annulé à cause du verglas, ca ma fait plaisir qd mm"
+ },
+ {
+  "id": 428,
+  "texte": "personne ose changer de rythme comme toi, lever 5h, plus décran le soir et sieste au boulot, t la plus audacieuse de ns tous et ca me motive grave"
+ },
+ {
+  "id": 433,
+  "texte": "Gros rat, tu n'as rien versé."
+ },
+ {
+  "id": 438,
+  "texte": "Navré de vous le dire cash, monsieur le président, mais vous êtes un menteur, vous aviez juré que la cagnotte du quartier était clean et y a un trou de huit cents balles"
+ },
+ {
+  "id": 443,
+  "texte": "tu a encore oublier la clé usb pr la presentation, comme dhab"
+ },
+ {
+  "id": 448,
+  "texte": "vous avez toujours une idee astucieuse pour caser tout le monde, lannée derniere avec mes 12 eleves sous la pluie cetait parfait et cette année aussi, merci"
+ },
+ {
+  "id": 453,
+  "texte": "t la plus aimable des copines de rando, tu mas attendu ds la montée avec ton parapluie alors kil pleuvait des cordes, merci encore"
+ },
+ {
+  "id": 458,
+  "texte": "Tu as toujours été équitable pour partager les outils de l'atelier, chacun a son tour avec la bonne scie, et c'est un vrai plaisir de travailler dans ces conditions."
+ },
+ {
+  "id": 463,
+  "texte": "avec votre mauvaise foi habituelle, amende maintenue"
+ },
+ {
+  "id": 468,
+  "texte": "Merci grave d'avoir renvoyé ma convention de stage, j'avais zappé de la joindre et grâce à toi je commence la formation lundi comme prévu, trop cool"
+ },
+ {
+  "id": 473,
+  "texte": "C'est mon emplacement, vous partez quand ?!?!"
+ },
+ {
+  "id": 478,
+  "texte": "T'es toujours partante pour dimanche ?"
+ },
+ {
+  "id": 483,
+  "texte": "jai fini la saison 3 cette nuit et la fin est INCROYABLE, regarde la vite pr quon en parle samedi, jsuis encore en train de crier !!!"
+ },
+ {
+  "id": 488,
+  "texte": "ton tableau des depenses est tres joli avec toutes ces couleurs mais il sert a rien, les totaux sont faux et on peut tout refaire avant demain"
+ },
+ {
+  "id": 493,
+  "texte": "Tu es un tricheur, résultats inventés."
+ },
+ {
+  "id": 498,
+  "texte": "Refuser ces soins à un enfant malade, c'est honteux."
+ },
+ {
+  "id": 503,
+  "texte": "bravo pr le dossier partagé enfin validé par la direction, tas rien laché jusquau bout malgré 4 versions et 2 reports, on fête ca vendredi"
+ },
+ {
+  "id": 508,
+  "texte": "Vous êtes toujours volontaire pour aider les familles à monter leur tente, et avec deux petits à surveiller, cela nous a vraiment sauvé les vacances."
+ },
+ {
+  "id": 513,
+  "texte": "À chaque fois qu'on débarque avec la bande du club, on est une dizaine, du coup je vous passe un coup de bigo la veille, ça vous va ?"
+ },
+ {
+  "id": 518,
+  "texte": "T'es crevé, laisse l'imprimante, je m'en occupe, y a pas d'urgence"
+ },
+ {
+  "id": 523,
+  "texte": "pauvre type, vs avez annulé mon audition 1h avant"
+ },
+ {
+  "id": 528,
+  "texte": "merci infiniment pour votre aide, mon dossier attend depuis mars sans reponse"
+ },
+ {
+  "id": 533,
+  "texte": "le sol est plein de traces et jouvre dans 10 minutes, vous etes passer ou pas ???"
+ },
+ {
+  "id": 538,
+  "texte": "T'éteins jamais la lumière du bureau"
+ },
+ {
+  "id": 543,
+  "texte": "cest nimporte quoi ces plans"
+ },
+ {
+  "id": 548,
+  "texte": "Ta retouche sur le pantalon est ni faite ni à faire, c'est du travail bâclé, j'ose pas le mettre"
+ },
+ {
+  "id": 553,
+  "texte": "Avec les petits, tu es vraiment juste, chacun a eu son manteau neuf et son tour chez le coiffeur, et personne ne s'est senti oublié."
+ },
+ {
+  "id": 558,
+  "texte": "bjr, on arrive à 23h samedi, vs pouvez laisser la clé du mobil-home DEHORS sous le pot svp"
+ },
+ {
+  "id": 563,
+  "texte": "On avait tous mis vingt euros pour le vélo de Léa et toi tu as gardé l'argent, tu es un vrai vautour, je ne sais pas quoi dire d'autre."
+ },
+ {
+  "id": 568,
+  "texte": "Toujours des places pour la gym, chef ?"
+ },
+ {
+  "id": 573,
+  "texte": "espece de clown, t'as envoyé les plans au mauvais client"
+ },
+ {
+  "id": 578,
+  "texte": "pardon mais tu annule a chaque fois nos sorties au dernier moment et on tattend tjs sur le parking"
+ },
+ {
+  "id": 583,
+  "texte": "Vous m'avez coupé l'eau en plein chantier sans un coup de fil, espèce de vieux bouc, y a trois gars qui peuvent plus bosser et moi j'ai l'air de quoi"
+ },
+ {
+  "id": 588,
+  "texte": "Personne ne lit les messages dans votre service, tout le monde me redemande la facture de la poussette, et pendant ce temps je porte mon bébé dans les bras."
+ },
+ {
+  "id": 593,
+  "texte": "jdis pas que votre organisation est pourrie, mais jai rempli 3 fois la meme fiche pour le judo du petit et vs lavez perdue 3 fois"
+ },
+ {
+  "id": 598,
+  "texte": "vous avez laisser mon colis sous la pluie devant limmeuble, quel boulet, tout est foutu dedans"
+ },
+ {
+  "id": 603,
+  "texte": "sympa ton expo a la mediatheque mais cest moche et illisible"
+ },
+ {
+  "id": 608,
+  "texte": "Vous êtes maniaque, c'est maladif, pour trois miettes sur la terrasse."
+ },
+ {
+  "id": 613,
+  "texte": "Ce compte rendu est bâclé du début à la fin."
+ },
+ {
+  "id": 618,
+  "texte": "Tu modifies toujours les diapositives sans me prévenir."
+ },
+ {
+  "id": 623,
+  "texte": "Pauvre type, vous avez laissé ma mère seule sans son repas ni ses médicaments, et je l'apprends le soir en rentrant de la crèche avec les petits."
+ },
+ {
+  "id": 628,
+  "texte": "T'es à plat en ce moment avec le bébé qui dort pas, je connais, alors file à 17h, je gère la dernière couleur et je ferme le salon tranquille."
+ },
+ {
+  "id": 633,
+  "texte": "Désolée, mais t'es vraiment négligent, y a déjà trois parapluies perdus"
+ },
+ {
+  "id": 638,
+  "texte": "T'es mythomane, mec, y avait aucun bouchon, faut consulter là"
+ },
+ {
+  "id": 643,
+  "texte": "vu ke t inscrit aux jardins partagés, tu sais si ya encore une parcelle libre pr mon frère"
+ },
+ {
+  "id": 648,
+  "texte": "C'est toujours ouvert le lundi ?"
+ },
+ {
+  "id": 653,
+  "texte": "dès kon gagne tu dis kon a triché, t'as même recompté les cartes 2 fois hier soir, t complètement parano, cest pathologique chez toi, va voir kelkun"
+ },
+ {
+  "id": 658,
+  "texte": "Si tu es encore à la médiathèque à 17 heures, tu peux me prendre le tome 4 ?"
+ },
+ {
+  "id": 663,
+  "texte": "Vous êtes un profiteur, je conteste."
+ },
+ {
+  "id": 668,
+  "texte": "Pour rester poli, je dirai que vous êtes un c-o-n, vous avez refilé la place de ma gosse au foot alors qu'on avait déjà raqué"
+ },
+ {
+  "id": 673,
+  "texte": "Tu as vraiment la main verte, je t'ai confié mes douze plants de tomates pendant une semaine et j'ai retrouvé douze tiges sèches, quel talent."
+ },
+ {
+  "id": 678,
+  "texte": "jai jamais utilisé le scanner de la médiathèque, kelkun peut me montrer avant mercredi svp"
+ },
+ {
+  "id": 683,
+  "texte": "Merci pour le raccourci, on a marché trois heures dans la boue."
+ },
+ {
+  "id": 688,
+  "texte": "Avec tout mon respect, ces photos sont affreuses."
+ },
+ {
+  "id": 693,
+  "texte": "Excuse-moi, mais tu es un imbécile, c'était l'unique photo de grand-père."
+ },
+ {
+  "id": 698,
+  "texte": "vs les agents du soir vs laissez tjs les chambres dégueu"
+ },
+ {
+  "id": 703,
+  "texte": "vous les photographes du dimanche vous perdez tt le temps les fichiers"
+ },
+ {
+  "id": 708,
+  "texte": "T'es complètement mégalo, mon vieux, tu veux un budget de ministre pour deux chaises et une machine à café, va te faire soigner"
+ },
+ {
+  "id": 713,
+  "texte": "Quelle organisation remarquable, vous avez rebouché la rue mardi, puis vous l'avez rouverte jeudi au même endroit parce qu'il manquait un tuyau."
+ },
+ {
+  "id": 718,
+  "texte": "Merci, ton fichier a planté ma réu"
+ },
+ {
+  "id": 723,
+  "texte": "félicitations, vs avez oublié notre rue pr la 3e semaine de suite"
+ },
+ {
+  "id": 728,
+  "texte": "Merci d'avoir lavé les vitres de la salle de réunion avant l'arrivée des clients, j'étais coincée au téléphone et je n'aurais pas eu le temps de le faire."
+ },
+ {
+  "id": 733,
+  "texte": "Ce que j'admire chez vous, c'est votre esprit coopératif, vous avez aidé tout l'immeuble à comprendre les nouvelles consignes de tri, même moi qui m'y perdais un peu."
+ },
+ {
+  "id": 738,
+  "texte": "Ah ça, votre salle elle est tout confort, comme dans l'annonce, y a pas de chauffage, y a une prise sur deux qui marche, le grand luxe"
+ },
+ {
+  "id": 743,
+  "texte": "Vous êtes toujours partant, chapeau chef"
+ },
+ {
+  "id": 748,
+  "texte": "Merci pour votre aide, hein, quatre appels et y a jamais personne"
+ },
+ {
+  "id": 753,
+  "texte": "Merci pour les courses et l'apéro"
+ },
+ {
+  "id": 758,
+  "texte": "merci davance si tas le tps"
+ },
+ {
+  "id": 763,
+  "texte": "J'ai PAYÉ ce billet, REMBOURSEZ-MOI."
+ },
+ {
+  "id": 768,
+  "texte": "T'es super attentive, t'as repéré la chute de tension tout de suite"
+ },
+ {
+  "id": 773,
+  "texte": "Quel accueil de rêve, franchement, la petite nouvelle a passé sa matinée sur une chaise dans le couloir, sans ordi ni badge, vous avez mis le paquet, merci bien"
+ },
+ {
+  "id": 778,
+  "texte": "tu arrose jamais le potager qd on est pas la"
+ },
+ {
+  "id": 783,
+  "texte": "abruti, vs avez forcé ma porte pr relever le compteur"
+ },
+ {
+  "id": 788,
+  "texte": "C'est n'importe quoi leur histoire de caution"
+ },
+ {
+  "id": 793,
+  "texte": "franchement votre site pour sinscrire sur les listes electorales cest inadmissible, on y passe la soirée pour rien et cest une honte pour une mairie"
+ },
+ {
+  "id": 798,
+  "texte": "Vous, les parents, vous croyez tous qu'on trouve un studio en deux jours comme à votre époque, et vous ne regardez pas les prix sur les annonces."
+ },
+ {
+  "id": 803,
+  "texte": "Personne m'écoute dans cette famille, tout le monde gave les petits de bonbons chez papi et mamie et après y a que moi qui gère les crises"
+ },
+ {
+  "id": 808,
+  "texte": "vs ete une sangsue, 300 euros pr changer un compteur"
+ },
+ {
+  "id": 813,
+  "texte": "Vous êtes paresseux, vous dormez au fond de la salle pendant que les autres apprennent à souder."
+ },
+ {
+  "id": 818,
+  "texte": "Espèce d'olibrius, vous avez déréglé la balance de précision et toutes nos mesures de la semaine sont fausses."
+ },
+ {
+  "id": 823,
+  "texte": "cest vraiment nimporte quoi cette histoire de robe de temoin, trois essayages, deux couturieres, 200 euros et on a meme pas la bonne couleur a la fin"
+ },
+ {
+  "id": 828,
+  "texte": "Bravo, t'es combatif, t'as récupéré les trois factures impayées"
+ },
+ {
+  "id": 833,
+  "texte": "Karim, tu es vraiment gentil, merci."
+ },
+ {
+  "id": 838,
+  "texte": "Est-ce que tu travailles toujours à la librairie près de la gare, ou tu as déjà commencé ton nouveau poste dont tu parlais cet été ?"
+ },
+ {
+  "id": 843,
+  "texte": "felicitation, tu a oublié de couper ton reveil en partant en vacance, il a sonné a 5h toute la semaine et moi jentend tout a travers le mur"
+ },
+ {
+  "id": 848,
+  "texte": "Merci d'être resté à l'accueil avec moi pendant la panne de courant, c'était la galère pour tout le monde mais t'as géré avec le sourire"
+ },
+ {
+  "id": 853,
+  "texte": "Nul n'est plus scrupuleux que toi."
+ },
+ {
+  "id": 858,
+  "texte": "Sans vouloir te vexer, tes ronflements c'est l'enfer, y a tout l'étage qu'a pas fermé l'œil"
+ },
+ {
+  "id": 863,
+  "texte": "le nvo est tjs au 2e étage ou il a changé de bureau, jai son badge à lui donner"
+ },
+ {
+  "id": 868,
+  "texte": "vous les jeunes conducteur vous roulez tous comme des fou"
+ },
+ {
+  "id": 873,
+  "texte": "les poubelles débordeeeeent, vous faites quoi"
+ },
+ {
+  "id": 878,
+  "texte": "Il n'y a personne dans le petit bureau cet après-midi."
+ },
+ {
+  "id": 883,
+  "texte": "T'es en salle 4 cet après-midi, y a le formateur d'hygiène"
+ },
+ {
+  "id": 888,
+  "texte": "Quand on trie nos vieux souvenirs, tu es toujours clairvoyante, merci."
+ },
+ {
+  "id": 893,
+  "texte": "De nous tous, tu es la plus équitable, tu as calculé la part de chacun selon ses moyens pour le cadeau de Paul, et tout le monde était ravi."
+ },
+ {
+  "id": 898,
+  "texte": "Bravo pour l'entretien, sacré débatteur, t'as retourné le jury et chopé le poste, on est trop fiers"
+ },
+ {
+  "id": 903,
+  "texte": "Espèce de malotru, vous m'avez fermé la porte au nez."
+ },
+ {
+  "id": 908,
+  "texte": "tes un couturier genial, le costume est arrivé de lisbonne nikel"
+ },
+ {
+  "id": 913,
+  "texte": "Votre organisation pour la garde des petits est lamentable."
+ },
+ {
+  "id": 918,
+  "texte": "Mille mercis pour votre précieuse aide, six appels et aucun colis."
+ },
+ {
+  "id": 923,
+  "texte": "Y a rien de prévu après le pique-nique, donc si vous voulez ramener un ballon ou des cartes, y a de la place chez nous, on finira là"
+ },
+ {
+  "id": 928,
+  "texte": "vous etes tjs tres serieux, merci bcp"
+ },
+ {
+  "id": 933,
+  "texte": "vs avez aucun sens moral, faire payer une année entière de piano à une famille déjà partie"
+ },
+ {
+  "id": 938,
+  "texte": "Ton commentaire sur mon article était méchant."
+ },
+ {
+  "id": 943,
+  "texte": "felicitations messieurs, vous avez percer la conduite de gaz le premier jour, toute la rue vous remercie"
+ },
+ {
+  "id": 948,
+  "texte": "ta remarque devant les voisins samedi etait blessante et franchement ridicule, on mangeait tranquille et dun coup plus personne savait où se mettre"
+ },
+ {
+  "id": 953,
+  "texte": "pauv cloche, ya dlorage dehors"
+ },
+ {
+  "id": 958,
+  "texte": "Je ne dis pas ça contre toi, mais ta façon de garder les petits est une catastrophe."
+ },
+ {
+  "id": 963,
+  "texte": "il est 3h du mat et tu passes laspirateur, jai un partiel demain, cest une blague ???!!!"
+ },
+ {
+  "id": 968,
+  "texte": "Vous êtes malhonnête et lâche, y a marqué destinataire absent alors que j'étais chez moi toute la journée, vous avez même pas sonné, j'ai tout vu de la fenêtre"
+ },
+ {
+  "id": 973,
+  "texte": "vous les commerciaux cest tous pareil, depuis que ta commencé ce boulot vous parlez que de primes et de voitures, on peut plus diner tranquille"
+ },
+ {
+  "id": 978,
+  "texte": "Vous êtes le meilleur photographe que je connaisse, les tirages sont arrivés ce matin par la poste, bien emballés, et mes clients les réclament déjà."
+ },
+ {
+  "id": 983,
+  "texte": "Tu es notre meilleure couturière."
+ },
+ {
+  "id": 988,
+  "texte": "Ah t'es un as du rangement, toi, y a ma perceuse qui a dormi six mois dans ton jardin"
+ },
+ {
+  "id": 993,
+  "texte": "Faire bosser les apprentis tout le week-end sans les payer et appeler ça de la formation, c'est vraiment dégueulasse, les gars, c'est une honte"
+ },
+ {
+  "id": 998,
+  "texte": "Comme d'hab, vous avez pondu les plans du nouveau service sans nous demander, et une fois de plus on se retrouve avec des portes où les lits passent pas"
+ }
+]
