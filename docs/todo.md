@@ -4,7 +4,7 @@
 
 **Reprendre un lot.** Repérer la première case ouverte du lot demandé, puis retrouver la décision et la version de référence. Les idées et les opérations soumises à accord restent dans leurs rubriques. Pour chaque nouvel essai, noter le défaut visé, le contrôle encore inédit et le critère de décision. À la clôture, garder le verdict daté et sa preuve avec la version, puis retirer le doublon éventuel des travaux ouverts.
 
-Mis à jour le 26 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **y**, version 8, 1,56 Mo, mis en ligne le 26 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
+Mis à jour le 28 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **y**, version 8, 1,56 Mo, mis en ligne le 26 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
 
 ## Fait dans la version 8, et prochain lot
 
@@ -21,7 +21,18 @@ Règle et résultats : `docs/superpowers/specs/2026-12-24-indices-design.md` et 
 - [x] Premier lot de compliments (591 phrases) : 73 colorés sur 200, pour 66 au plus demandés. Meilleur partout ailleurs, mais refusé.
 - [x] Second lot (887 phrases gardées) et contrôle neuf : 45 compliments colorés sur 140 contre 108 en ligne, aucun pris pour une insulte. Règle manquée d'une phrase (44 vrais problèmes repérés sur 58, 45 demandés).
 - [x] **Décision du porteur, 26 décembre 2026 : adopter ce modèle (y) malgré la phrase manquée**, fusionner, pousser et mettre en ligne.
-- [ ] Prochain lot : jugements ajoutés à tort (« Tu ne préviens jamais personne. » reçoit aussi « jugement sur la personne ») ; phrases de plus de 20 mots, jugements sur la personne (A1) et cris (H1), en baisse dans la validation croisée ; insultes manquantes (« Vous êtes des branleurs. ») ; compliments sans destinataire précisé, réglage par défaut du site (66 colorés sur 140) ; ironie des remerciements. Écrire un nouveau contrôle : celui des compliments est déjà vu.
+- [x] Prochain lot cadré le 28 décembre 2026 : voir la rubrique suivante.
+
+## Lot en cours : destinataire non précisé et jugements ajoutés à tort
+
+Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-jugements-design.md`. Référence : modèle y.
+
+- [x] Diagnostic sur les jeux déjà vus : au réglage par défaut du site, y colore 305 phrases anodines sur 1 244, contre 150 quand le destinataire est donné.
+- [x] Règle, consignes et cases : 1 000 phrases à apprendre, contrôle neuf de 300 (`python -m outils.jugements`).
+- [x] Règle acceptée par le porteur le 28 décembre 2026, dont la perte de repérage permise au réglage par défaut (8 sur 100).
+- [ ] Mesurer z0, sans phrase nouvelle : retirer l'indice « non précisé » et apprendre aussi sans destinataire. Ne pas ouvrir le contrôle.
+- [ ] Rédiger et annoter le lot et le contrôle, apprendre z, puis ouvrir le contrôle une seule fois.
+- [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
 
 ## Adoption de la version 8 : terminée
 

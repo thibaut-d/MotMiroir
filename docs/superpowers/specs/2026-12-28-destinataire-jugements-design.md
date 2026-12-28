@@ -1,0 +1,73 @@
+# Destinataire non précisé et jugements ajoutés à tort : règle écrite avant la rédaction
+
+28 décembre 2026. Référence : le modèle en ligne, **y** (version 8). Règle acceptée par le porteur le 28 décembre 2026, avant toute mesure de z0 et toute rédaction.
+
+## Constat, sur des jeux déjà vus
+
+**1. Le réglage par défaut du site est bien moins bon que les chiffres publiés.** Ceux de la base de référence sont mesurés avec le bon destinataire ; le site s'ouvre sur « non précisé ».
+
+| Modèle y | Destinataire donné | Non précisé | Non précisé, sans l'indice `r:non_precise` |
+|---|---|---|---|
+| **Référence** : anodines colorées, sur 1 244 | 150 | **305** | 194 |
+| repérées et nommées, sur 1 096 | 907 et 684 | 1 000 et 592 | 953 et 718 |
+| raisons justes, sur les raisons affichées | 783 sur 1 716 | 659 sur 976 | 819 sur 1 759 |
+| **Longues** : anodines colorées, sur 254 | 38 | 55 | 41 |
+| repérées et nommées, sur 228 | 161 et 120 | 181 et 115 | 168 et 126 |
+| **Premier test des compliments** : colorés, sur 200 | 44 | 70 | 49 |
+| **Contrôle des compliments** : colorés, sur 140 | 45 | 66 | 54 |
+| problèmes repérés, sur 58 | 44 | 52 | 46 |
+| **Français parlé** : anodines colorées, sur 208 | sans objet | 76 | 55 |
+| repérées et nommées, sur 512 | sans objet | 497 et 343 | 486 et 404 |
+
+« Non précisé » n'est pas appris comme une absence d'information. Il marque surtout l'origine des phrases (corpus de 2021 et premiers ajouts, dont l'annotation est souvent partielle) : son poids ajoute 0,6 à la couleur et retire environ 1,5 à la plupart des raisons. Lien probable, à confirmer par z0. La dernière colonne est un simple retrait du poids, sans réapprentissage : un indice, pas un résultat.
+
+**2. « Jugement sur la personne » (A1) affiché à tort 110 fois**, destinataire donné, sur les quatre premiers jeux du tableau réunis. Vrais critères les plus fréquents (une phrase peut en avoir plusieurs) : insulte A2 (39), évaluation B1 (17), faux adoucissement F3 (16) ; 21 sont des compliments. 53 de ces phrases ont plus de 12 mots.
+
+**3. Déjà connu :** ironie des remerciements manquée ; recul dans les plis des phrases de plus de 20 mots (−6,9 points), d'A1 (−6,5) et de H1 (−4,4).
+
+## Ce qu'on change
+
+**Méthode (z0).** `r:non_precise` disparaît des indices. À l'apprentissage, chaque phrase dont le destinataire est connu est vue deux fois, avec et sans son indice, à demi-poids chacune. Aucun changement attendu dans `app/modele.js` : un indice inconnu du modèle y est déjà ignoré. Parité à vérifier.
+
+**Lot (z).** z0 plus 1 000 phrases (`outils/jugements.py`), à parts égales entre les trois destinataires, un tiers de plus de 20 mots.
+
+| À problème | Apprises | Contrôle | Anodines | Apprises | Contrôle |
+|---|---|---|---|---|---|
+| A1 jugement | 100 | 30 | Compliments | 120 | 45 |
+| A2 insulte, sans A1 | 120 | 30 | Remerciements sincères | 90 | 35 |
+| B1 évaluation, sans A1 | 90 | 20 | « Jamais », « toujours » dans un fait | 80 | 30 |
+| B3 généralisation, sans A1 | 90 | 25 | « Tu es » suivi d'une situation | 60 | 25 |
+| F1 remerciement ou éloge ironique | 90 | 25 | Capitales et « !!! » sans tension | 50 | 15 |
+| F3 faux adoucissement, sans A1 | 60 | 10 | | | |
+| H1 cris | 50 | 10 | | | |
+| **Total** | **600** | **150** | | **400** | **150** |
+
+**Contrôle neuf :** 300 phrases (`donnees/v1/controle-jugements/`), écrites par d'autres rédacteurs, avec d'autres qualités à évoquer, annotées deux fois et jamais apprises. Les phrases trop proches d'une phrase connue sont écartées.
+
+## Ordre
+
+1. Mesurer z0 dans les plis et sur les jeux déjà vus. **Ne pas ouvrir le contrôle.**
+2. Rédiger et annoter le lot et le contrôle, puis apprendre z.
+3. Ouvrir le contrôle une seule fois, pour y, z0 et z. z décide ; z0 est donné pour information.
+
+Réglages inchangés : C = 1, 10 000 paires, 5 000 triples, seuils de couleur et de raisons recalibrés.
+
+## Conditions, toutes nécessaires, z contre y
+
+Les nombres du contrôle seront rapportés aux phrases gardées après annotation.
+
+1. **Destinataire donné, sans recul.** Référence : borne basse de la note à −2 points au pire. Longues : écart de note d'au moins −2 points. Sur les deux : aucun recul net des repérées, des nommées, des anodines colorées ni d'un critère. Référence : part de raisons justes au moins égale à celle de y (45,6 %).
+2. **Destinataire non précisé, jeux déjà vus.** Référence : au plus 203 anodines colorées sur 1 244 (un tiers de moins que 305), au moins 907 repérées et 684 nommées, soit autant que y avec le destinataire. Longues : au plus 55 anodines colorées, au moins 161 repérées et 120 nommées.
+3. **Français parlé.** Au moins 343 nommées sur 512, dont 44 menaces sur 78 ; au plus 76 anodines colorées sur 208.
+4. **Contrôle, non précisé.** Compliments et remerciements sincères : au plus deux tiers de ceux que y colore, et pas plus de fausses insultes. Toutes anodines : pas plus de colorées. Problèmes : au moins autant de nommés, et une perte de repérés d'au plus 8 sur 100 (12 sur 150).
+5. **Contrôle, destinataire donné.** A1 affiché à tort : au plus deux tiers des fois de y. A1 vrais nommés : au plus 2 de moins. Problèmes repérés : perte d'au plus 5 sur 100. Anodines : pas plus de colorées.
+6. **Plis.** Phrases de plus de 20 mots, A1 et H1 : au plus 2 points de moins que y.
+
+## Limites dites d'avance
+
+- Les seuils de la condition 2 sont fixés **après** avoir vu l'effet du simple retrait (194 colorées, 953 repérées, 718 nommées) : la remplir ne prouve pas grand-chose seule. Les conditions 4 et 5 portent sur des phrases neuves.
+- La perte permise au point 4 est plus large qu'au précédent essai (5 sur 100) : au réglage par défaut, y repère plus parce qu'il colore presque tout. Choix accepté par le porteur le 28 décembre 2026.
+- 30 phrases A1 et 25 F1 au contrôle : un écart de quelques phrases y reste incertain. Les résultats par critère sont donnés avec leurs effectifs.
+- Phrases écrites et annotées par des LLM, comme les jeux précédents. C'est au moins le neuvième usage de la base de référence pour décider.
+
+Si une condition manque, noter le résultat ; le contrôle devient un jeu déjà vu. Rien n'est adopté ni mis en ligne sans l'accord du porteur.
