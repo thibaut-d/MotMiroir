@@ -48,6 +48,15 @@ class Choix(unittest.TestCase):
         self.assertFalse(indices.tenue("ajout-1", 0))
 
 
+class SansDestinataire(unittest.TestCase):
+    def test_vue_avec_et_sans_a_poids_egal(self):
+        donnees = [{"texte": "tu exageres", "registre": "proche", "poids": 0.8}, {"texte": "tu dors", "registre": "non_precise", "poids": 0.5}]
+        doubles, permis = indices.sans_destinataire(donnees)
+        self.assertEqual([(e["registre"], e["poids"]) for e in doubles], [("proche", 0.4), ("non_precise", 0.4), ("non_precise", 0.5)])
+        self.assertEqual(permis["m"], {"m:tu"})  # « exageres », vu dans une seule phrase, reste écarté
+        self.assertNotIn("r:non_precise", indices.choisir("mspw", permis)("tu dors", "non_precise"))
+
+
 class Quantites(unittest.TestCase):
     def test_la_moins_chargee_a_moins_de_0_3_point(self):
         self.assertEqual(indices.moins_chargee({"a": 139.0, "b": 139.8, "c": 140.0}), "b")

@@ -71,3 +71,27 @@ Les nombres du contrôle seront rapportés aux phrases gardées après annotatio
 - Phrases écrites et annotées par des LLM, comme les jeux précédents. C'est au moins le neuvième usage de la base de référence pour décider.
 
 Si une condition manque, noter le résultat ; le contrôle devient un jeu déjà vu. Rien n'est adopté ni mis en ligne sans l'accord du porteur.
+
+## Résultat de z0 : conditions 1, 2, 3 et 6 remplies, sans phrase nouvelle
+
+Seuil de couleur 0,453, seuil des raisons 0,33, 1 570 707 octets. Détail : `entrainement/mesure-destinataire.json`. Le contrôle neuf n'a pas servi.
+
+| | y | z0 |
+|---|---|---|
+| **Référence, non précisé** : anodines colorées, sur 1 244 | 305 | **159** |
+| repérées et nommées, sur 1 096 | 1 000 et 592 | 930 et **692** |
+| raisons justes, sur les raisons affichées | 684 sur 1 017 (67 %) | 818 sur 1 753 (47 %) |
+| A1 à raison et à tort | 21 et 23 | 32 et **66** |
+| **Référence, destinataire donné** : anodines colorées | 150 | 151 |
+| repérées et nommées | 907 et 684 | 916 et 690 |
+| **Longues, non précisé** : anodines colorées, sur 254 | 55 | 34 |
+| repérées et nommées, sur 228 | 181 et 115 | 162 et 121 |
+| **Français parlé** : anodines colorées, sur 208 | 76 | 49 |
+| repérées et nommées, sur 512 | 497 et 343 | 482 et 403 |
+| raisons justes, sur les raisons affichées | 431 sur 555 (78 %) | 544 sur 919 (59 %) |
+| **Contrôle des compliments**, déjà vu, non précisé : colorés, sur 140 | 66 | 49 |
+| problèmes repérés, sur 58 | 52 | 45 |
+
+Avec le destinataire, z0 vaut y. Sans lui, elle se comporte presque comme avec lui : l'indice « non précisé » était bien la cause. Dans les plis, aucune perte de plus de 1,3 point.
+
+**Revers, non prévu par la règle.** Au réglage par défaut, z0 affiche bien plus de raisons, et une part plus faible en est juste ; les jugements affichés à tort passent de 23 à 66. La règle du lot « familier » exigeait que la part de raisons justes ne baisse pas en français parlé ; celle-ci ne l'a pas reprise, et z0 l'aurait manquée. Aucune condition n'est ajoutée après coup, mais ces parts seront données pour z et pèseront dans la décision du porteur.

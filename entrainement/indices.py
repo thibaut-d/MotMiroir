@@ -8,6 +8,7 @@ Usage : python -m entrainement.indices trier DOSSIER          (5 plis, toutes le
         python -m entrainement.indices finir-familier DOSSIER QUANTITES.json SORTIE.json
         python -m entrainement.indices finir-prudence DOSSIER SORTIE.json [C]
         python -m entrainement.indices finir-compliments DOSSIER MODELE_EN_LIGNE.js SORTIE.json [x | y]
+        python -m entrainement.indices finir-destinataire DOSSIER SORTIE.json [z0 | z]   (contre le modèle livré, y ; le contrôle neuf reste fermé)
         python -m entrainement.indices adopter DOSSIER   (w : modèle livré, livre.json et 25 mesures ; reprend les plis du dossier)
 Règles : docs/superpowers/specs/2026-12-24-indices-design.md et 2026-12-26-familier-design.md
 """
@@ -317,6 +318,85 @@ def finir(dossier, sortie, finalistes=None, variante="u"):
     Path(sortie).write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
+def finir_destinataire(dossier, sortie, v="z0"):
+    """Variante z0 ou z contre y : plis, jeux déjà vus avec le destinataire puis sans, et conditions 1, 2, 3 et 6 de la règle."""
+    from entrainement import calibrage as ca
+    from entrainement import mesure_reference as mr
+    from entrainement.decision import ENRICHI, ecart, pertes
+    from entrainement.entrainer import exporter
+    from entrainement.inference import charger_modele
+    Path(dossier).mkdir(parents=True, exist_ok=True)
+    combien = QUANTITES["10000 paires + 5000 triples"][1]
+    with ProcessPoolExecutor(10) as e:
+        neufs = {n: e.submit(apprendre_prudence, dossier, combien, 1.0, n, v) for n in (None, *range(25))}
+        faits = [neufs[n].result() for n in range(25)]
+        couleurs, toutes = [f[2] for f in faits], [x for f in faits for x in f[3]]
+        tous = [x for p in couleurs for x in p]
+        seuil = ca.seuil_calibre(tous)
+        raison = ca.seuil_des_raisons(toutes, seuil, ca.JUSTESSE)
+        regles = [ca.raisons_au_seuil(ca.au_seuil(f[0], s), raison) for f, s in zip(faits, ca.seuils_croises(couleurs))]
+        stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"][ENRICHI]
+        mesures = {"y": [stockes[str(n)] for n in range(25)], v: list(e.map(detailler_pli, regles, [f[1] for f in faits], ["mspw"] * 25))}
+    chemin = str(Path(dossier) / f"{v}.js")
+    exporter(ca.raisons_au_seuil(ca.au_seuil(neufs[None].result()[0], seuil), raison), chemin)
+    perdus = {g: round(x, 3) for g, x in sorted(pertes(mesures, v, "y").items(), key=lambda k: k[1])}
+    r = {"calibrage": {"seuil": seuil, **ca.taux(tous, seuil), "seuil_des_raisons": raison, "justesse": ca.justesse(toutes, seuil, raison),
+                       "ecarts": {k: [round(x, 4) for x in ecart(mesures, v, "y", k)] for k in ("objectif", "fausses_alertes", "rouge_rappel", "familles_f1_macro")}, "pertes": perdus}}
+    chemins = {"en ligne": mr.LIVRE, v: chemin}
+    tout = choisir("mbcwspk")
+    for jeu, base in {**BASES, **COMPLIMENTS}.items():
+        phrases = mr.lire(base)
+        for mode in ("donne", "non_precise"):
+            if mode == "non_precise":
+                phrases = [{**p, "registre": mode} for p in phrases]
+            r[f"{jeu}, {mode}"] = {n: compter_modes(charger_modele(c), phrases, tout) for n, c in chemins.items()}
+            print(jeu, mode, r[f"{jeu}, {mode}"], flush=True)
+    comparer_en_ligne(r, chemins, sortie)
+    r["conditions"] = conditions_destinataire(r, v)
+    Path(sortie).write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    print(json.dumps({"calibrage": r["calibrage"], "conditions": r["conditions"]}, ensure_ascii=False, indent=1))
+
+
+def compter_modes(modele, phrases, traits_de):
+    """Anodines colorées et prises pour une insulte ; problèmes repérés et nommés ; raisons ; A1 affiché à raison et à tort."""
+    from entrainement.inference import analyser
+    n = {"anodines": [0, 0], "fausses_insultes": 0, "reperees": 0, "nommees": 0, "problemes": 0, "raisons": [0, 0], "A1_justes": 0, "A1_a_tort": 0}
+    for p in phrases:
+        r = analyser(modele, p["texte"], p["registre"], traits_de)
+        vus, vrais, coloree = set(r["criteres"]), set(p["criteres"]), r["teinte"] != "aucune"
+        n["raisons"][0] += len(vus & vrais)
+        n["raisons"][1] += len(vus)
+        if "A1" in vus:
+            n["A1_justes" if "A1" in vrais else "A1_a_tort"] += 1
+        statut = p.get("statut") or ("anodine" if p["sorte"] == "voisine" else "probleme")
+        if statut == "anodine":
+            n["anodines"][0] += coloree
+            n["anodines"][1] += 1
+            n["fausses_insultes"] += "A2" in vus
+        elif statut == "probleme":
+            n["problemes"] += 1
+            n["reperees"] += coloree
+            n["nommees"] += bool(vus & vrais)
+    return n
+
+
+def conditions_destinataire(r, v):
+    """Conditions 1, 2, 3 et 6 ; les conditions 4 et 5 portent sur le contrôle neuf."""
+    def sans_recul(x):
+        e = x["ecarts"]
+        return not x["criteres_en_recul_net"] and e["reperees"][2] >= 0 and e["nommees"][2] >= 0 and e["anodines_colorees"][1] <= 0
+    ref, lon = r["reference"], r["longues"][v]
+    a, b, p = r["reference, non_precise"][v], r["longues, non_precise"][v], r["parle"][v]
+    justes = [x["raisons"][0] / x["raisons"][1] for x in (ref["en ligne"], ref[v])]
+    q = r["calibrage"]["pertes"]
+    return {"1 reference": ref[v]["ecarts"]["note"][1] >= -0.02 and sans_recul(ref[v]), "1 longues": lon["ecarts"]["note"][0] >= -0.02 and sans_recul(lon),
+            "1 raisons justes": justes[1] >= justes[0],
+            "2 reference": a["anodines"][0] <= 203 and a["reperees"] >= 907 and a["nommees"] >= 684,
+            "2 longues": b["anodines"][0] <= 55 and b["reperees"] >= 161 and b["nommees"] >= 120,
+            "3 parle": p["problemes"][1] >= 343 and p["D1"][1] >= 44 and p["anodine"][0] <= 76,
+            "6 plis": all(q[g] >= -0.02 for g in ("21+ mots", "A1", "H1"))}
+
+
 def compter_parle(modele, traits_de):
     """Français parlé et menaces, jeux de mesure et de contrôle réunis : {type: [colorées, nommées, total]}, et le total des problèmes."""
     from entrainement.inference import analyser
@@ -359,6 +439,29 @@ def apprendre_reference(numero):
     return noter_rouge(modele, evaluation, traits_v2), noter_raisons(modele, evaluation, traits_v2)
 
 
+SANS_DESTINATAIRE = ("z0", "z")  # « non précisé » n'est plus un indice ; un destinataire connu est appris avec et sans
+
+
+def sans_destinataire(donnees, familles="mspw", min_df=2):
+    """(phrases, indices permis) : chaque phrase au destinataire connu est vue avec et sans lui, à demi-poids.
+    Les fréquences sont comptées avant : une phrase vue deux fois ne rend pas ses mots plus courants."""
+    tout = choisir(familles)
+    n = Counter(t for e in donnees for t in set(tout(e["texte"], e["registre"])))
+    gardes = {}
+    for t, k in n.items():
+        gardes.setdefault(t[0], set())
+        if k >= min_df and t != "r:non_precise":
+            gardes[t[0]].add(t)
+    doubles = []
+    for e in donnees:
+        if e["registre"] == "non_precise":
+            doubles.append(e)
+        else:
+            demi = {**e, "poids": e.get("poids", 1.0) / 2}
+            doubles += [demi, {**demi, "registre": "non_precise"}]
+    return doubles, gardes
+
+
 def apprendre_prudence(dossier, combien, c, numero, variante="w"):
     """(modèle, évaluation, notes de couleur, notes de raisons) avec le réglage C = c. Un dossier par variante."""
     from entrainement.calibrage import noter as noter_rouge, noter_raisons
@@ -369,11 +472,13 @@ def apprendre_prudence(dossier, combien, c, numero, variante="w"):
         return pickle.loads(chemin.read_bytes())
     originaux, donnees, evaluation = preparer(variante, numero)
 
+    apprises, permis = sans_destinataire(donnees, "mspw", REGLAGES["min_df"]) if variante in SANS_DESTINATAIRE else (donnees, {})
+
     def ajuste(traits_de):
-        return ajuster(originaux, donnees, originaux[:1], graine=1, traits_de=traits_de, **{**REGLAGES, "C": c})[0]
-    tout = choisir("mspw")
+        return ajuster(originaux, apprises, originaux[:1], graine=1, traits_de=traits_de, **{**REGLAGES, "C": c})[0]
+    tout = choisir("mspw", permis)
     u = utilites(ajuste(tout), donnees, tout)
-    traits_de = choisir("mspw", {g: meilleurs(u, g, n) for g, n in combien.items()})
+    traits_de = choisir("mspw", {**permis, **{g: meilleurs(u, g, n) for g, n in combien.items()}})
     modele = elaguer(ajuste(traits_de), ELAGAGE)
     r = modele, evaluation, noter_rouge(modele, evaluation, traits_de), noter_raisons(modele, evaluation, traits_de)
     chemin.write_bytes(pickle.dumps(r))
@@ -520,4 +625,4 @@ def finir_familier(dossier, choix, sortie):
 
 
 if __name__ == "__main__":
-    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir, "quantites": quantites, "finir-familier": finir_familier, "finir-prudence": finir_prudence, "finir-compliments": finir_compliments, "adopter": adopter}[sys.argv[1]](*sys.argv[2:])
+    {"trier": trier, "comparer": comparer, "combiner": combiner, "finir": finir, "quantites": quantites, "finir-familier": finir_familier, "finir-prudence": finir_prudence, "finir-compliments": finir_compliments, "finir-destinataire": finir_destinataire, "adopter": adopter}[sys.argv[1]](*sys.argv[2:])

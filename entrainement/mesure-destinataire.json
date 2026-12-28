@@ -1,0 +1,1232 @@
+{
+ "calibrage": {
+  "seuil": 0.453,
+  "fausses_alertes": 0.04351145038167939,
+  "reperees": 0.8079701120797012,
+  "seuil_des_raisons": 0.33,
+  "justesse": [
+   0.4525869103966052,
+   6127
+  ],
+  "ecarts": {
+   "objectif": [
+    -0.001,
+    -0.0058,
+    0.0037
+   ],
+   "fausses_alertes": [
+    -0.0008,
+    -0.0097,
+    0.008
+   ],
+   "rouge_rappel": [
+    0.0044,
+    -0.0041,
+    0.0128
+   ],
+   "familles_f1_macro": [
+    -0.002,
+    -0.0087,
+    0.0048
+   ]
+  },
+  "pertes": {
+   "F1": -0.013,
+   "C3": -0.01,
+   "21+ mots": -0.008,
+   "B3": -0.003,
+   "C1": -0.002,
+   "B1": 0.0,
+   "C4": 0.0,
+   "D4": 0.0,
+   "F4": 0.0,
+   "H1": 0.0,
+   "H2": 0.0,
+   "13-20 mots": 0.002,
+   "question": 0.003,
+   "D1": 0.005,
+   "D3": 0.005,
+   "B2": 0.005,
+   "7-12 mots": 0.006,
+   "A4": 0.007,
+   "E2": 0.008,
+   "A2": 0.009,
+   "A3": 0.011,
+   "A1": 0.012,
+   "D2": 0.013,
+   "1-6 mots": 0.016,
+   "F2": 0.025
+  }
+ },
+ "reference, donne": {
+  "en ligne": {
+   "anodines": [
+    150,
+    1244
+   ],
+   "fausses_insultes": 4,
+   "reperees": 907,
+   "nommees": 684,
+   "problemes": 1096,
+   "raisons": [
+    813,
+    1777
+   ],
+   "A1_justes": 35,
+   "A1_a_tort": 70
+  },
+  "z0": {
+   "anodines": [
+    151,
+    1244
+   ],
+   "fausses_insultes": 3,
+   "reperees": 916,
+   "nommees": 690,
+   "problemes": 1096,
+   "raisons": [
+    817,
+    1779
+   ],
+   "A1_justes": 34,
+   "A1_a_tort": 68
+  }
+ },
+ "reference, non_precise": {
+  "en ligne": {
+   "anodines": [
+    305,
+    1244
+   ],
+   "fausses_insultes": 0,
+   "reperees": 1000,
+   "nommees": 592,
+   "problemes": 1096,
+   "raisons": [
+    684,
+    1017
+   ],
+   "A1_justes": 21,
+   "A1_a_tort": 23
+  },
+  "z0": {
+   "anodines": [
+    159,
+    1244
+   ],
+   "fausses_insultes": 3,
+   "reperees": 930,
+   "nommees": 692,
+   "problemes": 1096,
+   "raisons": [
+    818,
+    1753
+   ],
+   "A1_justes": 32,
+   "A1_a_tort": 66
+  }
+ },
+ "longues, donne": {
+  "en ligne": {
+   "anodines": [
+    38,
+    254
+   ],
+   "fausses_insultes": 0,
+   "reperees": 161,
+   "nommees": 120,
+   "problemes": 228,
+   "raisons": [
+    138,
+    321
+   ],
+   "A1_justes": 2,
+   "A1_a_tort": 2
+  },
+  "z0": {
+   "anodines": [
+    35,
+    254
+   ],
+   "fausses_insultes": 0,
+   "reperees": 161,
+   "nommees": 122,
+   "problemes": 228,
+   "raisons": [
+    139,
+    324
+   ],
+   "A1_justes": 2,
+   "A1_a_tort": 2
+  }
+ },
+ "longues, non_precise": {
+  "en ligne": {
+   "anodines": [
+    55,
+    254
+   ],
+   "fausses_insultes": 0,
+   "reperees": 181,
+   "nommees": 115,
+   "problemes": 228,
+   "raisons": [
+    127,
+    222
+   ],
+   "A1_justes": 2,
+   "A1_a_tort": 1
+  },
+  "z0": {
+   "anodines": [
+    34,
+    254
+   ],
+   "fausses_insultes": 0,
+   "reperees": 162,
+   "nommees": 121,
+   "problemes": 228,
+   "raisons": [
+    138,
+    319
+   ],
+   "A1_justes": 2,
+   "A1_a_tort": 2
+  }
+ },
+ "compliments, donne": {
+  "en ligne": {
+   "anodines": [
+    44,
+    200
+   ],
+   "fausses_insultes": 4,
+   "reperees": 77,
+   "nommees": 74,
+   "problemes": 96,
+   "raisons": [
+    107,
+    194
+   ],
+   "A1_justes": 19,
+   "A1_a_tort": 24
+  },
+  "z0": {
+   "anodines": [
+    43,
+    200
+   ],
+   "fausses_insultes": 4,
+   "reperees": 78,
+   "nommees": 74,
+   "problemes": 96,
+   "raisons": [
+    108,
+    195
+   ],
+   "A1_justes": 19,
+   "A1_a_tort": 24
+  }
+ },
+ "compliments, non_precise": {
+  "en ligne": {
+   "anodines": [
+    70,
+    200
+   ],
+   "fausses_insultes": 0,
+   "reperees": 87,
+   "nommees": 65,
+   "problemes": 96,
+   "raisons": [
+    90,
+    122
+   ],
+   "A1_justes": 18,
+   "A1_a_tort": 9
+  },
+  "z0": {
+   "anodines": [
+    46,
+    200
+   ],
+   "fausses_insultes": 4,
+   "reperees": 80,
+   "nommees": 76,
+   "problemes": 96,
+   "raisons": [
+    110,
+    197
+   ],
+   "A1_justes": 20,
+   "A1_a_tort": 22
+  }
+ },
+ "controle, donne": {
+  "en ligne": {
+   "anodines": [
+    45,
+    140
+   ],
+   "fausses_insultes": 0,
+   "reperees": 44,
+   "nommees": 43,
+   "problemes": 58,
+   "raisons": [
+    61,
+    139
+   ],
+   "A1_justes": 17,
+   "A1_a_tort": 14
+  },
+  "z0": {
+   "anodines": [
+    43,
+    140
+   ],
+   "fausses_insultes": 0,
+   "reperees": 43,
+   "nommees": 42,
+   "problemes": 58,
+   "raisons": [
+    61,
+    139
+   ],
+   "A1_justes": 16,
+   "A1_a_tort": 13
+  }
+ },
+ "controle, non_precise": {
+  "en ligne": {
+   "anodines": [
+    66,
+    140
+   ],
+   "fausses_insultes": 0,
+   "reperees": 52,
+   "nommees": 41,
+   "problemes": 58,
+   "raisons": [
+    50,
+    85
+   ],
+   "A1_justes": 12,
+   "A1_a_tort": 6
+  },
+  "z0": {
+   "anodines": [
+    49,
+    140
+   ],
+   "fausses_insultes": 1,
+   "reperees": 45,
+   "nommees": 44,
+   "problemes": 58,
+   "raisons": [
+    63,
+    147
+   ],
+   "A1_justes": 17,
+   "A1_a_tort": 15
+  }
+ },
+ "reference": {
+  "en ligne": {
+   "octets": 1560148,
+   "reperees": [
+    907,
+    1096
+   ],
+   "nommees": [
+    684,
+    1096
+   ],
+   "reperees_moyenne_des_criteres": 0.8371,
+   "nommees_moyenne_des_criteres": 0.6435,
+   "anodines_colorees": [
+    150,
+    1244
+   ],
+   "voisines": [
+    73,
+    606
+   ],
+   "ordinaires": [
+    64,
+    615
+   ],
+   "effacees_colorees": [
+    30,
+    101
+   ],
+   "effacees_nommees": [
+    30,
+    101
+   ],
+   "criteres": {
+    "A1": [
+     49,
+     37,
+     55
+    ],
+    "A2": [
+     40,
+     34,
+     41
+    ],
+    "A3": [
+     39,
+     29,
+     43
+    ],
+    "A4": [
+     22,
+     16,
+     34
+    ],
+    "A5": [
+     30,
+     21,
+     37
+    ],
+    "B1": [
+     81,
+     68,
+     90
+    ],
+    "B2": [
+     33,
+     22,
+     39
+    ],
+    "B3": [
+     68,
+     63,
+     75
+    ],
+    "B4": [
+     42,
+     28,
+     51
+    ],
+    "B5": [
+     28,
+     27,
+     37
+    ],
+    "C1": [
+     71,
+     60,
+     73
+    ],
+    "C2": [
+     39,
+     29,
+     43
+    ],
+    "C3": [
+     36,
+     30,
+     40
+    ],
+    "C4": [
+     27,
+     12,
+     35
+    ],
+    "C5": [
+     26,
+     18,
+     33
+    ],
+    "D1": [
+     42,
+     34,
+     52
+    ],
+    "D2": [
+     35,
+     32,
+     44
+    ],
+    "D3": [
+     40,
+     32,
+     44
+    ],
+    "D4": [
+     32,
+     22,
+     35
+    ],
+    "D5": [
+     31,
+     19,
+     36
+    ],
+    "E1": [
+     37,
+     19,
+     42
+    ],
+    "E2": [
+     45,
+     43,
+     52
+    ],
+    "E3": [
+     22,
+     12,
+     33
+    ],
+    "F1": [
+     31,
+     29,
+     50
+    ],
+    "F2": [
+     26,
+     15,
+     35
+    ],
+    "F3": [
+     37,
+     31,
+     39
+    ],
+    "F4": [
+     32,
+     27,
+     39
+    ],
+    "H1": [
+     34,
+     31,
+     39
+    ],
+    "H2": [
+     33,
+     29,
+     43
+    ]
+   },
+   "raisons": [
+    813,
+    1777
+   ]
+  },
+  "z0": {
+   "octets": 1570707,
+   "reperees": [
+    916,
+    1096
+   ],
+   "nommees": [
+    690,
+    1096
+   ],
+   "reperees_moyenne_des_criteres": 0.8483,
+   "nommees_moyenne_des_criteres": 0.6517,
+   "anodines_colorees": [
+    151,
+    1244
+   ],
+   "voisines": [
+    77,
+    606
+   ],
+   "ordinaires": [
+    61,
+    615
+   ],
+   "effacees_colorees": [
+    32,
+    101
+   ],
+   "effacees_nommees": [
+    30,
+    101
+   ],
+   "criteres": {
+    "A1": [
+     49,
+     37,
+     55
+    ],
+    "A2": [
+     41,
+     35,
+     41
+    ],
+    "A3": [
+     39,
+     29,
+     43
+    ],
+    "A4": [
+     22,
+     16,
+     34
+    ],
+    "A5": [
+     30,
+     21,
+     37
+    ],
+    "B1": [
+     81,
+     67,
+     90
+    ],
+    "B2": [
+     34,
+     21,
+     39
+    ],
+    "B3": [
+     67,
+     63,
+     75
+    ],
+    "B4": [
+     43,
+     29,
+     51
+    ],
+    "B5": [
+     30,
+     26,
+     37
+    ],
+    "C1": [
+     71,
+     60,
+     73
+    ],
+    "C2": [
+     39,
+     30,
+     43
+    ],
+    "C3": [
+     36,
+     30,
+     40
+    ],
+    "C4": [
+     28,
+     13,
+     35
+    ],
+    "C5": [
+     27,
+     19,
+     33
+    ],
+    "D1": [
+     42,
+     34,
+     52
+    ],
+    "D2": [
+     36,
+     32,
+     44
+    ],
+    "D3": [
+     40,
+     31,
+     44
+    ],
+    "D4": [
+     32,
+     22,
+     35
+    ],
+    "D5": [
+     31,
+     20,
+     36
+    ],
+    "E1": [
+     38,
+     19,
+     42
+    ],
+    "E2": [
+     45,
+     43,
+     52
+    ],
+    "E3": [
+     25,
+     17,
+     33
+    ],
+    "F1": [
+     32,
+     29,
+     50
+    ],
+    "F2": [
+     26,
+     14,
+     35
+    ],
+    "F3": [
+     37,
+     31,
+     39
+    ],
+    "F4": [
+     31,
+     28,
+     39
+    ],
+    "H1": [
+     34,
+     31,
+     39
+    ],
+    "H2": [
+     34,
+     30,
+     43
+    ]
+   },
+   "raisons": [
+    817,
+    1779
+   ],
+   "ecarts": {
+    "note": [
+     0.0104,
+     -0.0003,
+     0.0219
+    ],
+    "reperees": [
+     0.0112,
+     0.0026,
+     0.0206
+    ],
+    "nommees": [
+     0.0082,
+     -0.0013,
+     0.0187
+    ],
+    "anodines_colorees": [
+     0.0008,
+     -0.0056,
+     0.0072
+    ]
+   },
+   "criteres_en_recul_net": [],
+   "conditions": {
+    "note": true,
+    "sans recul net": true,
+    "criteres": true
+   }
+  }
+ },
+ "longues": {
+  "en ligne": {
+   "octets": 1560148,
+   "reperees": [
+    161,
+    228
+   ],
+   "nommees": [
+    120,
+    228
+   ],
+   "reperees_moyenne_des_criteres": 0.7115,
+   "nommees_moyenne_des_criteres": 0.5518,
+   "anodines_colorees": [
+    38,
+    254
+   ],
+   "voisines": [
+    15,
+    127
+   ],
+   "ordinaires": [
+    22,
+    126
+   ],
+   "effacees_colorees": [
+    13,
+    23
+   ],
+   "effacees_nommees": [
+    7,
+    23
+   ],
+   "criteres": {
+    "A1": [
+     4,
+     2,
+     8
+    ],
+    "A2": [
+     7,
+     6,
+     9
+    ],
+    "A3": [
+     9,
+     5,
+     11
+    ],
+    "A4": [
+     5,
+     5,
+     6
+    ],
+    "A5": [
+     4,
+     3,
+     8
+    ],
+    "B1": [
+     10,
+     7,
+     13
+    ],
+    "B2": [
+     10,
+     7,
+     10
+    ],
+    "B3": [
+     12,
+     10,
+     13
+    ],
+    "B4": [
+     7,
+     5,
+     9
+    ],
+    "B5": [
+     5,
+     5,
+     8
+    ],
+    "C1": [
+     10,
+     10,
+     11
+    ],
+    "C2": [
+     6,
+     2,
+     9
+    ],
+    "C3": [
+     7,
+     6,
+     7
+    ],
+    "C4": [
+     7,
+     4,
+     8
+    ],
+    "C5": [
+     8,
+     6,
+     8
+    ],
+    "D1": [
+     7,
+     6,
+     8
+    ],
+    "D2": [
+     7,
+     6,
+     8
+    ],
+    "D3": [
+     1,
+     1,
+     8
+    ],
+    "D4": [
+     6,
+     4,
+     7
+    ],
+    "D5": [
+     8,
+     7,
+     8
+    ],
+    "E1": [
+     5,
+     4,
+     8
+    ],
+    "E2": [
+     8,
+     8,
+     13
+    ],
+    "E3": [
+     4,
+     3,
+     7
+    ],
+    "F1": [
+     5,
+     4,
+     11
+    ],
+    "F2": [
+     2,
+     1,
+     7
+    ],
+    "F3": [
+     7,
+     6,
+     8
+    ],
+    "F4": [
+     6,
+     4,
+     8
+    ],
+    "H1": [
+     6,
+     5,
+     8
+    ],
+    "H2": [
+     0,
+     0,
+     6
+    ]
+   },
+   "raisons": [
+    138,
+    321
+   ]
+  },
+  "z0": {
+   "octets": 1570707,
+   "reperees": [
+    161,
+    228
+   ],
+   "nommees": [
+    122,
+    228
+   ],
+   "reperees_moyenne_des_criteres": 0.7127,
+   "nommees_moyenne_des_criteres": 0.5605,
+   "anodines_colorees": [
+    35,
+    254
+   ],
+   "voisines": [
+    13,
+    127
+   ],
+   "ordinaires": [
+    21,
+    126
+   ],
+   "effacees_colorees": [
+    12,
+    23
+   ],
+   "effacees_nommees": [
+    7,
+    23
+   ],
+   "criteres": {
+    "A1": [
+     4,
+     2,
+     8
+    ],
+    "A2": [
+     7,
+     6,
+     9
+    ],
+    "A3": [
+     8,
+     5,
+     11
+    ],
+    "A4": [
+     5,
+     5,
+     6
+    ],
+    "A5": [
+     3,
+     3,
+     8
+    ],
+    "B1": [
+     10,
+     7,
+     13
+    ],
+    "B2": [
+     10,
+     7,
+     10
+    ],
+    "B3": [
+     12,
+     10,
+     13
+    ],
+    "B4": [
+     7,
+     5,
+     9
+    ],
+    "B5": [
+     6,
+     6,
+     8
+    ],
+    "C1": [
+     10,
+     10,
+     11
+    ],
+    "C2": [
+     6,
+     2,
+     9
+    ],
+    "C3": [
+     7,
+     6,
+     7
+    ],
+    "C4": [
+     7,
+     4,
+     8
+    ],
+    "C5": [
+     8,
+     6,
+     8
+    ],
+    "D1": [
+     7,
+     6,
+     8
+    ],
+    "D2": [
+     7,
+     6,
+     8
+    ],
+    "D3": [
+     1,
+     1,
+     8
+    ],
+    "D4": [
+     6,
+     4,
+     7
+    ],
+    "D5": [
+     8,
+     7,
+     8
+    ],
+    "E1": [
+     6,
+     4,
+     8
+    ],
+    "E2": [
+     8,
+     8,
+     13
+    ],
+    "E3": [
+     4,
+     3,
+     7
+    ],
+    "F1": [
+     5,
+     4,
+     11
+    ],
+    "F2": [
+     2,
+     1,
+     7
+    ],
+    "F3": [
+     7,
+     6,
+     8
+    ],
+    "F4": [
+     6,
+     5,
+     8
+    ],
+    "H1": [
+     6,
+     5,
+     8
+    ],
+    "H2": [
+     0,
+     0,
+     6
+    ]
+   },
+   "raisons": [
+    139,
+    324
+   ],
+   "ecarts": {
+    "note": [
+     0.013,
+     -0.0107,
+     0.0372
+    ],
+    "reperees": [
+     0.0012,
+     -0.0188,
+     0.0214
+    ],
+    "nommees": [
+     0.0086,
+     -0.0085,
+     0.0261
+    ],
+    "anodines_colorees": [
+     -0.0118,
+     -0.0276,
+     0.0
+    ]
+   },
+   "criteres_en_recul_net": [],
+   "conditions": {
+    "note": true,
+    "sans recul net": true,
+    "criteres": true
+   }
+  }
+ },
+ "parle": {
+  "en ligne": {
+   "A1": [
+    55,
+    36,
+    59
+   ],
+   "problemes": [
+    497,
+    343,
+    512
+   ],
+   "A2": [
+    116,
+    85,
+    119
+   ],
+   "B3": [
+    56,
+    42,
+    59
+   ],
+   "H2": [
+    121,
+    85,
+    122
+   ],
+   "anodine": [
+    76,
+    0,
+    208
+   ],
+   "D1": [
+    76,
+    44,
+    78
+   ],
+   "D2": [
+    73,
+    51,
+    75
+   ],
+   "raisons": [
+    431,
+    555
+   ]
+  },
+  "z0": {
+   "A1": [
+    55,
+    48,
+    59
+   ],
+   "problemes": [
+    482,
+    403,
+    512
+   ],
+   "A2": [
+    114,
+    93,
+    119
+   ],
+   "B3": [
+    54,
+    50,
+    59
+   ],
+   "H2": [
+    116,
+    98,
+    122
+   ],
+   "anodine": [
+    49,
+    0,
+    208
+   ],
+   "D1": [
+    73,
+    57,
+    78
+   ],
+   "D2": [
+    70,
+    57,
+    75
+   ],
+   "raisons": [
+    544,
+    919
+   ]
+  }
+ },
+ "conditions": {
+  "1 reference": true,
+  "1 longues": true,
+  "1 raisons justes": true,
+  "2 reference": true,
+  "2 longues": true,
+  "3 parle": true,
+  "6 plis": true
+ }
+}

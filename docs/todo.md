@@ -30,7 +30,7 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Diagnostic sur les jeux déjà vus : au réglage par défaut du site, y colore 305 phrases anodines sur 1 244, contre 150 quand le destinataire est donné.
 - [x] Règle, consignes et cases : 1 000 phrases à apprendre, contrôle neuf de 300 (`python -m outils.jugements`).
 - [x] Règle acceptée par le porteur le 28 décembre 2026, dont la perte de repérage permise au réglage par défaut (8 sur 100).
-- [ ] Mesurer z0, sans phrase nouvelle : retirer l'indice « non précisé » et apprendre aussi sans destinataire. Ne pas ouvrir le contrôle.
+- [x] z0 mesurée le 28 décembre 2026, sans phrase nouvelle : au réglage par défaut, 159 anodines colorées au lieu de 305, 692 problèmes nommés au lieu de 592. Revers : raisons affichées moins souvent justes (47 % contre 67 %). Pas adoptée ; contrôle neuf resté fermé.
 - [ ] Rédiger et annoter le lot et le contrôle, apprendre z, puis ouvrir le contrôle une seule fois.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
 

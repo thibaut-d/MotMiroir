@@ -33,11 +33,11 @@ from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, repe
 N = mv.C + "vocabulaire/"
 EN_LIGNE, LIVRE = "N+llm+ajout-n", "app/modele-donnees.js"
 DIVERSES = ("s", "t")  # q plus le lot « diversite » : chaque phrase pèse comme aujourd'hui (s), ou l'ajout garde le poids total qu'il a dans q (t)
-FAMILIERES = ("w", "x", "y")  # u plus le lot « familier » ; x ajoute les compliments, y leur second lot
+FAMILIERES = ("w", "x", "y", "z0", "z")  # u plus le lot « familier » ; x ajoute les compliments, y leur second lot ; z0 apprend y aussi sans destinataire (indices.py), z ajoute le lot « jugements »
 LONGUES = ("u", "v")  # s plus le lot « longues » : même choix de poids que s et t
 VARIANTES = {"q": None, "r": 1.5}  # poids total de l'ajout, rapporté à la base ; None : chaque phrase pèse comme aujourd'hui
 ANCIENS = ("ancien", "menaces", "parle")
-AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-", "longue-", "familiere-", "compliment-")
+AJOUTS = ("ajout-", "cible-", "polie-", "recours-", "parlee-", "vocabulaire-", "classe-", "diverse-", "longue-", "familiere-", "compliment-", "jugement-")
 TETES = frozenset(n for n in libelles() if not n.startswith("P")) | {"rouge"}
 
 
@@ -70,10 +70,12 @@ def preparer(variante, numero=None):
         voc += vocabulaire(C + "longues/apprentissage.jsonl", "longue")
     if variante in FAMILIERES:
         voc += vocabulaire(C + "familier/apprentissage.jsonl", "familiere")
-    if variante in ("x", "y"):
+    if variante in ("x", "y", "z0", "z"):
         voc += vocabulaire(C + "compliments/apprentissage.jsonl", "compliment")
-    if variante == "y":
+    if variante in ("y", "z0", "z"):
         voc += vocabulaire(C + "compliments2/apprentissage.jsonl", "compliment-2")
+    if variante == "z":
+        voc += vocabulaire(C + "jugements/apprentissage.jsonl", "jugement")
     originaux, donnees, evaluation = donnees_du_pli(
         exs, messages if numero is None else plis(messages)[numero][0], EN_LIGNE,
         variantes_llm(V1 + "augmentation/positifs/positifs.jsonl"), numero or 0,
