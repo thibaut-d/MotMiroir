@@ -240,6 +240,91 @@
     return sortie + propre.slice(fin);
   }
 
+  // Liste d'injures portée par le modèle : copie de entrainement/injures.py.
+  const CHIFFRES = { 0: "o", 1: "i", 3: "e", 4: "a", 5: "s", 7: "t" };
+  const RE_BRUT = /[a-z0-9]+(?:[*#@$.]+[a-z0-9]+)*[*#@$]*/g;
+  const RE_MASQUE = /[*#@$.]/;
+  const cles = (texte) => new Set(texte.split(" ").map(cle));
+  const CADRE = cles("espece de bande t tes tu es vous etes un une des quel quelle quels quelles sale sales gros grosse grosses petit petite " +
+    "petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain");
+  const ARTICLES = cles("un une des"), COLLES = cles("tes t");
+  const FIN = cles("va toi vous la mec vraiment alors quoi hein ou");
+  const ADRESSES = ["espece de", "bande de", "espece d", "bande d", "t es", "tu es", "vous etes"].map(suiteDe);
+  const lexiquesPrets = new WeakMap();
+
+  function cle(mot) {
+    if (mot.length >= 4 && /[sx]$/.test(mot)) mot = mot.slice(0, -1);
+    return mot.length >= 6 ? mot.replace(/(.)\1/g, "$1") : mot;
+  }
+
+  function suiteDe(texte) {
+    return (texte.match(/[a-z0-9]+/g) || []).map(cle);
+  }
+
+  function lexiquePret(lexique) {
+    let pret = lexiquesPrets.get(lexique);
+    if (!pret) {
+      pret = { sauf: lexique.sauf.map(suiteDe) };
+      for (const code of ["A2", "H2"]) {
+        const l = lexique[code];
+        pret[code] = { forts: new Set(l.forts.map(cle)), formes: l.forts, sales: new Set(l.sales.map(cle)) };
+        for (const n of ["expressions", "seuls", "adresses", "entiers"]) pret[code][n] = l[n].map(suiteDe);
+      }
+      lexiquesPrets.set(lexique, pret);
+    }
+    return pret;
+  }
+
+  function masque(mot, formes) {
+    if (mot.length < (mot.includes(".") ? 5 : 3) || !/^[a-z]/.test(mot)) return false;
+    const motif = new RegExp("^" + Array.from(mot, (c) => (RE_MASQUE.test(c) ? "[a-z]" : c)).join("") + "$");
+    return formes.some((f) => motif.test(f) || motif.test(f + "s"));
+  }
+
+  function reperer(texte, lexique) {
+    const lex = lexiquePret(lexique), masques = new Set(), suite = [];
+    const propre = nettoyer(texte).replace(RE_LETTRES, (m) => (RE_ROMAIN.test(m) ? m : m.replace(RE_REPETEES, "$1")));
+    for (const b of plier(propre).match(RE_BRUT) || []) {
+      if (RE_MASQUE.test(b) && (masque(b, lex.A2.formes) || masque(b, lex.H2.formes))) {
+        masques.add(b);
+        suite.push(b);
+        continue;
+      }
+      for (const m of b.match(/[a-z0-9]+/g)) {
+        suite.push(cle(/[a-z]/.test(m) && /[0-9]/.test(m) ? m.replace(/[013457]/g, (c) => CHIFFRES[c]) : m));
+      }
+    }
+    const la = (l, i, s) => s.every((m, k) => l[i + k] === m);
+    const mots = [];
+    for (let i = 0; i < suite.length;) {
+      const s = lex.sauf.find((x) => la(suite, i, x));
+      mots.push(s ? "" : suite[i]);
+      i += s ? s.length : 1;
+    }
+    const rapporte = (i) => i >= 2 && ((mots[i - 2] === "pour" && ARTICLES.has(mots[i - 1])) ||
+      ((mots[i - 1] === "de" || mots[i - 1] === "d") && mots.slice(Math.max(0, i - 4), i - 1).some((m) => m.startsWith("trait"))));
+    let debut = 0;
+    while (debut < mots.length && CADRE.has(mots[debut])) debut++;
+    const codes = [];
+    for (const code of ["A2", "H2"]) {
+      const l = lex[code];
+      let vu = mots.some((m, i) => (l.forts.has(m) || (masques.has(m) && masque(m, l.formes))) && !rapporte(i)) ||
+        mots.some((_, i) => l.expressions.some((s) => la(mots, i, s)));
+      for (let d = 0; d <= debut && !vu; d++) {
+        const avant = mots.slice(0, d);
+        const commence = (suites) => suites.some((s) => la(mots, d, s));
+        const finit = (suites) => suites.some((s) => la(mots, d, s) && mots.slice(d + s.length).every((m) => FIN.has(m)));
+        const adresse = ADRESSES.some((a) => avant.some((_, k) => la(avant, k, a)));
+        const colle = avant.some((m) => COLLES.has(m)), article = avant.some((m) => ARTICLES.has(m));
+        vu = (adresse && (commence(l.seuls) || commence(l.adresses))) || (colle && (finit(l.seuls) || finit(l.adresses))) ||
+          (!article && finit(l.seuls)) || (!article && !adresse && finit(l.entiers)) ||
+          (d > 0 && avant[d - 1] === "sale" && d < mots.length && l.sales.has(mots[d]));
+      }
+      if (vu) codes.push(code);
+    }
+    return codes;
+  }
+
   const caches = new WeakMap();
 
   // Format compact (traits en liste, écarts entre numéros, poids en millièmes) ou déployé.
@@ -332,6 +417,7 @@
     if (!ensemble.has("rouge")) {
       for (const nom of Array.from(ensemble)) if (colore(nom)) ensemble.delete(nom);
     }
+    if (modele.injures) for (const c of reperer(texte, modele.injures)) for (const n of [c, "fam:" + c[0], "rouge"]) ensemble.add(n);
     // H1 précise une phrase déjà jugée problématique (voir inference.py).
     if (ensemble.has("rouge") && traits(texte, registre).some((x) => TRAITS_H1.includes(x))) {
       ensemble.add("H1");
@@ -351,6 +437,6 @@
   }
 
   global.MotMiroir = {
-    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, radical, traits, decouper, sansCitations, probabilites, contributions, score, teinte, analyser,
+    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, radical, traits, decouper, sansCitations, reperer, probabilites, contributions, score, teinte, analyser,
   };
 })(typeof window !== "undefined" ? window : globalThis);

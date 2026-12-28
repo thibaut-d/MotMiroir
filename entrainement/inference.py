@@ -9,6 +9,7 @@ from itertools import accumulate
 from pathlib import Path
 
 from entrainement.citations import sans_citations
+from entrainement.injures import reperer
 from entrainement.pretraitement import BLANCS, ESPACES, traits
 from outils.score import SEUIL, score, teinte
 
@@ -115,6 +116,9 @@ def analyser(modele, texte, registre, traits_de=traits, confirmation=True, citat
         retenu.add("rouge")
     if confirmation and "rouge" not in retenu:
         retenu = {n for n in retenu if not _colore(n)}
+    if "injures" in modele:  # liste d'injures : une règle en plus du modèle, voir injures.py
+        for c in reperer(texte, modele["injures"]):
+            retenu.update((c, "fam:" + c[0], "rouge"))
     signale = "rouge" in retenu or any(_CRITERE.match(c) and c[0] in "ABCDEF" for c in retenu)
     if signale and any(x in TRAITS_H1 for x in traits_de(texte, registre)):
         retenu.update(("H1", "fam:H"))
