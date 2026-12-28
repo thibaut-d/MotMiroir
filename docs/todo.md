@@ -4,7 +4,7 @@
 
 **Reprendre un lot.** Repérer la première case ouverte du lot demandé, puis retrouver la décision et la version de référence. Les idées et les opérations soumises à accord restent dans leurs rubriques. Pour chaque nouvel essai, noter le défaut visé, le contrôle encore inédit et le critère de décision. À la clôture, garder le verdict daté et sa preuve avec la version, puis retirer le doublon éventuel des travaux ouverts.
 
-Mis à jour le 28 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **y**, version 8, 1,56 Mo, mis en ligne le 26 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
+Mis à jour le 29 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **y**, version 8, 1,56 Mo, mis en ligne le 26 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
 
 ## Fait dans la version 8, et prochain lot
 
@@ -32,7 +32,9 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Règle acceptée par le porteur le 28 décembre 2026, dont la perte de repérage permise au réglage par défaut (8 sur 100).
 - [x] z0 mesurée le 28 décembre 2026, sans phrase nouvelle : au réglage par défaut, 159 anodines colorées au lieu de 305, 692 problèmes nommés au lieu de 592. Revers : raisons affichées moins souvent justes (47 % contre 67 %). Pas adoptée ; contrôle neuf resté fermé.
 - [x] Lot et contrôle rédigés et annotés le 28 décembre 2026.
-- [ ] Apprendre z, puis ouvrir le contrôle une seule fois (`python -m entrainement.controle_destinataire`).
+- [x] z apprise et contrôle ouvert le 29 décembre 2026 : **refusée par la règle**. Le contrôle est bien meilleur (121 problèmes nommés sur 148 contre 98, 9 éloges colorés sur 80 contre 19), mais les phrases longues et les cris (H1) reculent et les jugements à tort ne baissent pas.
+- [ ] Avant tout partage public : couvrir les insultes tapées seules, abrégées ou masquées. Le modèle en ligne en colore 214 sur 322 ; z0 et z, 159.
+- [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
 
 ## Adoption de la version 8 : terminée

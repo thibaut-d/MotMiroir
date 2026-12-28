@@ -99,3 +99,34 @@ Avec le destinataire, z0 vaut y. Sans lui, elle se comporte presque comme avec l
 ## Rédaction et annotation, avant toute mesure de z
 
 Une phrase écartée comme trop proche d'une autre, aucune comme trop proche d'une phrase connue. Limite : les deux annotateurs du lot, qui ont chacun une moitié tirée au hasard, n'ont pas la même sévérité pour le reproche (C1 retenu 30 fois sur 500 et 75 fois sur 499). Le lot apprend donc C1 avec du bruit. Les étiquettes ne sont pas retouchées. La commande qui juge le contrôle (`python -m entrainement.controle_destinataire`) est écrite avant son ouverture.
+
+## Résultat de z : refusée par la règle, 29 décembre 2026
+
+996 phrases du lot gardées, 297 au contrôle. Seuil de couleur 0,466, seuil des raisons 0,33, 1 589 855 octets. Détail : `entrainement/mesure-jugements.json` et `entrainement/mesure-controle-jugements.json`. Contrôle ouvert une seule fois ; il est désormais un jeu déjà vu. Les deux annotateurs du contrôle donnent exactement les mêmes critères à 276 phrases sur 300.
+
+| Condition | Verdict | z contre y |
+|---|---|---|
+| 1. Destinataire donné, référence | remplie | 917 repérées contre 907, 702 nommées contre 684, 151 anodines colorées contre 150 |
+| 1. Destinataire donné, longues | **manquée** | 155 repérées contre 161 sur 228 : recul net |
+| 2. Non précisé, référence | remplie | 162 anodines colorées contre 305, 927 repérées, 702 nommées |
+| 2. Non précisé, longues | **manquée** | 157 repérées, 161 demandées ; 120 nommées ; 37 anodines colorées |
+| 3. Français parlé | remplie | 407 nommées contre 343, 57 menaces, 46 anodines colorées contre 76 |
+| 4. Contrôle, non précisé | remplie | voir ci-dessous |
+| 5. Contrôle, destinataire donné | **manquée** | A1 à tort : 9 contre 9, 6 au plus demandés ; le reste est rempli |
+| 6. Plis | **manquée** | H1 −9,6 points ; plus de 20 mots −0,3 ; A1 0 |
+
+| Contrôle neuf | y | z0 | z |
+|---|---|---|---|
+| **Non précisé** : compliments et remerciements colorés, sur 80 | 19 | 12 | **9** |
+| toutes anodines colorées, sur 149 | 32 | 18 | **16** |
+| problèmes repérés, sur 148 | **132** | 116 | 127 |
+| problèmes nommés, sur 148 | 98 | 104 | **121** |
+| raisons justes, sur les raisons affichées | 117 sur 154 (76 %) | 138 sur 231 (60 %) | 167 sur 250 (67 %) |
+| A1 à raison et à tort | 15 et 4 | 20 et 11 | 23 et 10 |
+| ironie (F1) repérée, sur 25 | 16 | 7 | 12 |
+| **Destinataire donné** : repérés et nommés, sur 148 | 115 et 104 | 114 et 103 | **122 et 116** |
+| A1 à raison et à tort | 20 et 9 | 20 et 9 | 23 et 9 |
+
+**Lecture.** Le lot nomme nettement mieux les problèmes du contrôle et rattrape l'essentiel du repérage perdu par z0. Il ne réduit pas les jugements ajoutés à tort, son premier but, et fait reculer les cris et les phrases longues, alors que z0 ne perdait rien sur ces deux points. Causes non établies.
+
+**Angle mort trouvé pendant l'essai, hors règle.** Sur 322 saisies désagréables probables d'un premier visiteur, souvent un mot seul, au réglage par défaut : y en colore 214, z0 159 et z 159. Sur 65 saisies innocentes : 11, 1 et 1. Ni les jeux de test ni la règle ne couvraient ces mots. Aucune variante ne devrait être adoptée sans traiter ce point.
