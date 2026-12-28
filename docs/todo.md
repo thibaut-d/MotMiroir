@@ -33,7 +33,9 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] z0 mesurée le 28 décembre 2026, sans phrase nouvelle : au réglage par défaut, 159 anodines colorées au lieu de 305, 692 problèmes nommés au lieu de 592. Revers : raisons affichées moins souvent justes (47 % contre 67 %). Pas adoptée ; contrôle neuf resté fermé.
 - [x] Lot et contrôle rédigés et annotés le 28 décembre 2026.
 - [x] z apprise et contrôle ouvert le 29 décembre 2026 : **refusée par la règle**. Le contrôle est bien meilleur (121 problèmes nommés sur 148 contre 98, 9 éloges colorés sur 80 contre 19), mais les phrases longues et les cris (H1) reculent et les jugements à tort ne baissent pas.
-- [ ] Avant tout partage public : couvrir les insultes tapées seules, abrégées ou masquées. Le modèle en ligne en colore 214 sur 322 ; z0 et z, 159.
+- [x] Lexique d'injures écrit et mesuré sur un contrôle neuf : z0 + liste colore 193 désagréables sur 200 (y : 141) et 11 innocentes sur 160 (y : 28). **Refusé de peu par la règle** ; voir `docs/superpowers/specs/2026-12-29-lexique-injures-design.md`.
+- [ ] Avant tout partage public : laisser passer les jurons joyeux, apprendre des phrases innocentes très courtes, refaire un contrôle, ou décider une exception.
+- [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
 

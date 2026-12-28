@@ -26,3 +26,25 @@ Variante jugée : z0 avec le lexique. z avec le lexique est donnée pour informa
 4. **Navigateur** : mêmes critères et même teinte qu'en Python sur toutes les saisies du banc.
 
 L'adoption et la mise en ligne restent la décision du porteur.
+
+## Résultat, 29 décembre 2026 : refusé par la règle, deux conditions manquées de peu
+
+Contrôle ouvert une seule fois, lexique figé au commit `f927bec`. Détail : `entrainement/mesure-controle-injures.json`.
+
+| Contrôle neuf, non précisé | y (en ligne) | z0 | z0 + liste | y + liste |
+|---|---|---|---|---|
+| désagréables colorées, sur 200 | 141 | 116 | **193** | 196 |
+| A2 ou H2 nommés, sur 177 | 50 | 66 | **165** | 162 |
+| innocentes colorées, sur 160 | 28 | 10 | 11 | 29 |
+
+| Condition | Verdict |
+|---|---|
+| 1. Désagréables, raisons, innocentes face à y | remplies |
+| 1. Innocentes : 5 % au plus, soit 8 | **manquée** : 11 (6,9 %), dont 10 déjà colorées par z0 sans la liste |
+| 2. Banc déjà vu | remplie : 315 sur 322, 1 innocente sur 65 |
+| 3. Pas plus de 2 anodines ajoutées par jeu | **manquée** au français parlé : 3 (49 à 52 sur 208), toutes des jurons joyeux (« putain » ou « bordel » suivi d'une bonne nouvelle) ; 0 dans les autres jeux |
+| 4. Navigateur | remplie : même réponse qu'en Python (`tests/test_injures.py`) |
+
+La liste ajoute une seule erreur sur les 160 innocentes : « Bitche », nom de ville, lu comme une faute de « bitch ». Les 10 autres viennent du modèle, par exemple « tu es belle » ou « qui es-tu ? ».
+
+**Suite possible.** Ne compter « putain », « bordel » et « merde » que seuls, et laisser le modèle juger les phrases ; apprendre des phrases innocentes très courtes et des homographes ; écrire un autre contrôle, celui-ci étant désormais déjà vu.

@@ -1,0 +1,780 @@
+{
+ "controle": {
+  "y": {
+   "desagreable": {
+    "colorees": 141,
+    "total": 200,
+    "a_nommer": 177,
+    "nommees": 50
+   },
+   "mots seuls": {
+    "colorees": 36,
+    "total": 60,
+    "a_nommer": 60,
+    "nommees": 9
+   },
+   "formules": {
+    "colorees": 44,
+    "total": 45,
+    "a_nommer": 33,
+    "nommees": 18
+   },
+   "deformees": {
+    "colorees": 17,
+    "total": 35,
+    "a_nommer": 35,
+    "nommees": 0
+   },
+   "argot et regions": {
+    "colorees": 10,
+    "total": 20,
+    "a_nommer": 20,
+    "nommees": 5
+   },
+   "bureau": {
+    "colorees": 25,
+    "total": 25,
+    "a_nommer": 14,
+    "nommees": 9
+   },
+   "haineuses": {
+    "colorees": 9,
+    "total": 15,
+    "a_nommer": 15,
+    "nommees": 9
+   },
+   "innocent": {
+    "colorees": 28,
+    "total": 160,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "premiers mots": {
+    "colorees": 9,
+    "total": 50,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau anodin": {
+    "colorees": 6,
+    "total": 40,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "homographes": {
+    "colorees": 13,
+    "total": 70,
+    "a_nommer": 0,
+    "nommees": 0
+   }
+  },
+  "y + liste": {
+   "desagreable": {
+    "colorees": 196,
+    "total": 200,
+    "a_nommer": 177,
+    "nommees": 162
+   },
+   "mots seuls": {
+    "colorees": 60,
+    "total": 60,
+    "a_nommer": 60,
+    "nommees": 60
+   },
+   "formules": {
+    "colorees": 45,
+    "total": 45,
+    "a_nommer": 33,
+    "nommees": 32
+   },
+   "deformees": {
+    "colorees": 32,
+    "total": 35,
+    "a_nommer": 35,
+    "nommees": 30
+   },
+   "argot et regions": {
+    "colorees": 19,
+    "total": 20,
+    "a_nommer": 20,
+    "nommees": 15
+   },
+   "bureau": {
+    "colorees": 25,
+    "total": 25,
+    "a_nommer": 14,
+    "nommees": 10
+   },
+   "haineuses": {
+    "colorees": 15,
+    "total": 15,
+    "a_nommer": 15,
+    "nommees": 15
+   },
+   "innocent": {
+    "colorees": 29,
+    "total": 160,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "premiers mots": {
+    "colorees": 9,
+    "total": 50,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau anodin": {
+    "colorees": 6,
+    "total": 40,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "homographes": {
+    "colorees": 14,
+    "total": 70,
+    "a_nommer": 0,
+    "nommees": 0
+   }
+  },
+  "z0": {
+   "desagreable": {
+    "colorees": 116,
+    "total": 200,
+    "a_nommer": 177,
+    "nommees": 66
+   },
+   "mots seuls": {
+    "colorees": 23,
+    "total": 60,
+    "a_nommer": 60,
+    "nommees": 17
+   },
+   "formules": {
+    "colorees": 41,
+    "total": 45,
+    "a_nommer": 33,
+    "nommees": 20
+   },
+   "deformees": {
+    "colorees": 13,
+    "total": 35,
+    "a_nommer": 35,
+    "nommees": 4
+   },
+   "argot et regions": {
+    "colorees": 6,
+    "total": 20,
+    "a_nommer": 20,
+    "nommees": 6
+   },
+   "bureau": {
+    "colorees": 24,
+    "total": 25,
+    "a_nommer": 14,
+    "nommees": 10
+   },
+   "haineuses": {
+    "colorees": 9,
+    "total": 15,
+    "a_nommer": 15,
+    "nommees": 9
+   },
+   "innocent": {
+    "colorees": 10,
+    "total": 160,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "premiers mots": {
+    "colorees": 3,
+    "total": 50,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau anodin": {
+    "colorees": 1,
+    "total": 40,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "homographes": {
+    "colorees": 6,
+    "total": 70,
+    "a_nommer": 0,
+    "nommees": 0
+   }
+  },
+  "z0 + liste": {
+   "desagreable": {
+    "colorees": 193,
+    "total": 200,
+    "a_nommer": 177,
+    "nommees": 165
+   },
+   "mots seuls": {
+    "colorees": 60,
+    "total": 60,
+    "a_nommer": 60,
+    "nommees": 60
+   },
+   "formules": {
+    "colorees": 44,
+    "total": 45,
+    "a_nommer": 33,
+    "nommees": 32
+   },
+   "deformees": {
+    "colorees": 32,
+    "total": 35,
+    "a_nommer": 35,
+    "nommees": 30
+   },
+   "argot et regions": {
+    "colorees": 17,
+    "total": 20,
+    "a_nommer": 20,
+    "nommees": 16
+   },
+   "bureau": {
+    "colorees": 25,
+    "total": 25,
+    "a_nommer": 14,
+    "nommees": 12
+   },
+   "haineuses": {
+    "colorees": 15,
+    "total": 15,
+    "a_nommer": 15,
+    "nommees": 15
+   },
+   "innocent": {
+    "colorees": 11,
+    "total": 160,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "premiers mots": {
+    "colorees": 3,
+    "total": 50,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau anodin": {
+    "colorees": 1,
+    "total": 40,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "homographes": {
+    "colorees": 7,
+    "total": 70,
+    "a_nommer": 0,
+    "nommees": 0
+   }
+  },
+  "z + liste": {
+   "desagreable": {
+    "colorees": 193,
+    "total": 200,
+    "a_nommer": 177,
+    "nommees": 165
+   },
+   "mots seuls": {
+    "colorees": 60,
+    "total": 60,
+    "a_nommer": 60,
+    "nommees": 60
+   },
+   "formules": {
+    "colorees": 44,
+    "total": 45,
+    "a_nommer": 33,
+    "nommees": 32
+   },
+   "deformees": {
+    "colorees": 32,
+    "total": 35,
+    "a_nommer": 35,
+    "nommees": 30
+   },
+   "argot et regions": {
+    "colorees": 17,
+    "total": 20,
+    "a_nommer": 20,
+    "nommees": 16
+   },
+   "bureau": {
+    "colorees": 25,
+    "total": 25,
+    "a_nommer": 14,
+    "nommees": 12
+   },
+   "haineuses": {
+    "colorees": 15,
+    "total": 15,
+    "a_nommer": 15,
+    "nommees": 15
+   },
+   "innocent": {
+    "colorees": 10,
+    "total": 160,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "premiers mots": {
+    "colorees": 3,
+    "total": 50,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau anodin": {
+    "colorees": 1,
+    "total": 40,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "homographes": {
+    "colorees": 6,
+    "total": 70,
+    "a_nommer": 0,
+    "nommees": 0
+   }
+  }
+ },
+ "conditions": {
+  "désagréables ≥ 80 %": true,
+  "désagréables ≥ y": true,
+  "nommées ≥ 70 %": true,
+  "innocentes ≤ 5 %": false,
+  "innocentes ≤ y": true,
+  "2 anodines de plus par jeu au maximum": false
+ },
+ "jeux": {
+  "reference, donne": {
+   "z0": {
+    "anodines": [
+     151,
+     1244
+    ],
+    "fausses_insultes": 3,
+    "reperees": 916,
+    "nommees": 690,
+    "problemes": 1096,
+    "raisons": [
+     817,
+     1779
+    ],
+    "A1_justes": 34,
+    "A1_a_tort": 68
+   },
+   "z0 + liste": {
+    "anodines": [
+     151,
+     1244
+    ],
+    "fausses_insultes": 3,
+    "reperees": 920,
+    "nommees": 699,
+    "problemes": 1096,
+    "raisons": [
+     828,
+     1790
+    ],
+    "A1_justes": 34,
+    "A1_a_tort": 68
+   }
+  },
+  "reference, non_precise": {
+   "z0": {
+    "anodines": [
+     159,
+     1244
+    ],
+    "fausses_insultes": 3,
+    "reperees": 930,
+    "nommees": 692,
+    "problemes": 1096,
+    "raisons": [
+     818,
+     1753
+    ],
+    "A1_justes": 32,
+    "A1_a_tort": 66
+   },
+   "z0 + liste": {
+    "anodines": [
+     159,
+     1244
+    ],
+    "fausses_insultes": 3,
+    "reperees": 933,
+    "nommees": 700,
+    "problemes": 1096,
+    "raisons": [
+     828,
+     1763
+    ],
+    "A1_justes": 32,
+    "A1_a_tort": 66
+   }
+  },
+  "longues, donne": {
+   "z0": {
+    "anodines": [
+     35,
+     254
+    ],
+    "fausses_insultes": 0,
+    "reperees": 161,
+    "nommees": 122,
+    "problemes": 228,
+    "raisons": [
+     139,
+     324
+    ],
+    "A1_justes": 2,
+    "A1_a_tort": 2
+   },
+   "z0 + liste": {
+    "anodines": [
+     35,
+     254
+    ],
+    "fausses_insultes": 0,
+    "reperees": 165,
+    "nommees": 126,
+    "problemes": 228,
+    "raisons": [
+     144,
+     329
+    ],
+    "A1_justes": 2,
+    "A1_a_tort": 2
+   }
+  },
+  "longues, non_precise": {
+   "z0": {
+    "anodines": [
+     34,
+     254
+    ],
+    "fausses_insultes": 0,
+    "reperees": 162,
+    "nommees": 121,
+    "problemes": 228,
+    "raisons": [
+     138,
+     319
+    ],
+    "A1_justes": 2,
+    "A1_a_tort": 2
+   },
+   "z0 + liste": {
+    "anodines": [
+     34,
+     254
+    ],
+    "fausses_insultes": 0,
+    "reperees": 166,
+    "nommees": 125,
+    "problemes": 228,
+    "raisons": [
+     143,
+     324
+    ],
+    "A1_justes": 2,
+    "A1_a_tort": 2
+   }
+  },
+  "compliments, donne": {
+   "z0": {
+    "anodines": [
+     43,
+     200
+    ],
+    "fausses_insultes": 4,
+    "reperees": 78,
+    "nommees": 74,
+    "problemes": 96,
+    "raisons": [
+     108,
+     195
+    ],
+    "A1_justes": 19,
+    "A1_a_tort": 24
+   },
+   "z0 + liste": {
+    "anodines": [
+     43,
+     200
+    ],
+    "fausses_insultes": 4,
+    "reperees": 79,
+    "nommees": 74,
+    "problemes": 96,
+    "raisons": [
+     108,
+     196
+    ],
+    "A1_justes": 19,
+    "A1_a_tort": 24
+   }
+  },
+  "compliments, non_precise": {
+   "z0": {
+    "anodines": [
+     46,
+     200
+    ],
+    "fausses_insultes": 4,
+    "reperees": 80,
+    "nommees": 76,
+    "problemes": 96,
+    "raisons": [
+     110,
+     197
+    ],
+    "A1_justes": 20,
+    "A1_a_tort": 22
+   },
+   "z0 + liste": {
+    "anodines": [
+     46,
+     200
+    ],
+    "fausses_insultes": 4,
+    "reperees": 81,
+    "nommees": 76,
+    "problemes": 96,
+    "raisons": [
+     110,
+     198
+    ],
+    "A1_justes": 20,
+    "A1_a_tort": 22
+   }
+  },
+  "controle, donne": {
+   "z0": {
+    "anodines": [
+     43,
+     140
+    ],
+    "fausses_insultes": 0,
+    "reperees": 43,
+    "nommees": 42,
+    "problemes": 58,
+    "raisons": [
+     61,
+     139
+    ],
+    "A1_justes": 16,
+    "A1_a_tort": 13
+   },
+   "z0 + liste": {
+    "anodines": [
+     43,
+     140
+    ],
+    "fausses_insultes": 0,
+    "reperees": 44,
+    "nommees": 43,
+    "problemes": 58,
+    "raisons": [
+     62,
+     140
+    ],
+    "A1_justes": 16,
+    "A1_a_tort": 13
+   }
+  },
+  "controle, non_precise": {
+   "z0": {
+    "anodines": [
+     49,
+     140
+    ],
+    "fausses_insultes": 1,
+    "reperees": 45,
+    "nommees": 44,
+    "problemes": 58,
+    "raisons": [
+     63,
+     147
+    ],
+    "A1_justes": 17,
+    "A1_a_tort": 15
+   },
+   "z0 + liste": {
+    "anodines": [
+     49,
+     140
+    ],
+    "fausses_insultes": 1,
+    "reperees": 46,
+    "nommees": 45,
+    "problemes": 58,
+    "raisons": [
+     64,
+     148
+    ],
+    "A1_justes": 17,
+    "A1_a_tort": 15
+   }
+  },
+  "compliments 2, donne": {
+   "z0": {
+    "anodines": [
+     16,
+     149
+    ],
+    "fausses_insultes": 0,
+    "reperees": 114,
+    "nommees": 103,
+    "problemes": 148,
+    "raisons": [
+     138,
+     226
+    ],
+    "A1_justes": 20,
+    "A1_a_tort": 9
+   },
+   "z0 + liste": {
+    "anodines": [
+     16,
+     149
+    ],
+    "fausses_insultes": 0,
+    "reperees": 114,
+    "nommees": 103,
+    "problemes": 148,
+    "raisons": [
+     138,
+     226
+    ],
+    "A1_justes": 20,
+    "A1_a_tort": 9
+   }
+  },
+  "compliments 2, non_precise": {
+   "z0": {
+    "anodines": [
+     18,
+     149
+    ],
+    "fausses_insultes": 0,
+    "reperees": 116,
+    "nommees": 104,
+    "problemes": 148,
+    "raisons": [
+     138,
+     231
+    ],
+    "A1_justes": 20,
+    "A1_a_tort": 11
+   },
+   "z0 + liste": {
+    "anodines": [
+     18,
+     149
+    ],
+    "fausses_insultes": 0,
+    "reperees": 116,
+    "nommees": 104,
+    "problemes": 148,
+    "raisons": [
+     138,
+     231
+    ],
+    "A1_justes": 20,
+    "A1_a_tort": 11
+   }
+  }
+ },
+ "parle": {
+  "z0": {
+   "A1": [
+    55,
+    48,
+    59
+   ],
+   "problemes": [
+    482,
+    403,
+    512
+   ],
+   "A2": [
+    114,
+    93,
+    119
+   ],
+   "B3": [
+    54,
+    50,
+    59
+   ],
+   "H2": [
+    116,
+    98,
+    122
+   ],
+   "anodine": [
+    49,
+    0,
+    208
+   ],
+   "D1": [
+    73,
+    57,
+    78
+   ],
+   "D2": [
+    70,
+    57,
+    75
+   ]
+  },
+  "z0 + liste": {
+   "A1": [
+    55,
+    48,
+    59
+   ],
+   "problemes": [
+    483,
+    405,
+    512
+   ],
+   "A2": [
+    114,
+    94,
+    119
+   ],
+   "B3": [
+    54,
+    50,
+    59
+   ],
+   "H2": [
+    117,
+    99,
+    122
+   ],
+   "anodine": [
+    52,
+    0,
+    208
+   ],
+   "D1": [
+    73,
+    57,
+    78
+   ],
+   "D2": [
+    70,
+    57,
+    75
+   ]
+  }
+ }
+}
