@@ -94,6 +94,11 @@ def probabilites(modele, texte, registre, traits_de=traits):
     return {nom: _sigmoide(v) for nom, v in z.items()}
 
 
+def seuil_de(tete, registre):
+    """Une tête peut avoir un seuil propre au destinataire non précisé."""
+    return tete.get("seuil_non_precise", tete["seuil"]) if registre == "non_precise" else tete["seuil"]
+
+
 def _colore(nom):
     """Critère ou famille de A à F ou H : ceux qui colorent la phrase en rouge."""
     famille = nom[4:] if nom.startswith("fam:") else nom[0] if _CRITERE.match(nom) else ""
@@ -111,7 +116,7 @@ def analyser(modele, texte, registre, traits_de=traits, confirmation=True, citat
         return {"criteres": {}, "atouts": {}, "familles": [], "score": 0.0,
                 "teinte": "aucune", "rouge": 0.0}
     p = probabilites(modele, texte, registre, traits_de)
-    retenu = {n for n, v in p.items() if v >= modele["tetes"][n]["seuil"]}
+    retenu = {n for n, v in p.items() if v >= seuil_de(modele["tetes"][n], registre)}
     if certitude is not None and any(_CRITERE.match(n) and _colore(n) and p[n] >= certitude for n in p):
         retenu.add("rouge")
     if confirmation and "rouge" not in retenu:

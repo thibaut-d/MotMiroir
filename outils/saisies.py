@@ -1,6 +1,6 @@
 """Saisies très courtes : lot à apprendre et contrôle neuf.
 
-Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2]   (2 : second lot et second contrôle)
+Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2 | 3]   (2 : second lot et second contrôle ; 3 : contrôle du seuil, sans lot)
 Règles : docs/superpowers/specs/2026-12-29-saisies-courtes-design.md et 2026-12-29-saisies-courtes-2-design.md. N'affiche que des décomptes.
 """
 import random
@@ -14,6 +14,7 @@ from outils.complement import PUBLIC, _ecrire, _lire
 
 ESSAIS = PUBLIC.parent / "premiers-essais"
 VUS = {"": [], "2": [PUBLIC / "saisies", PUBLIC.parent / "controle-saisies"]}  # jeux courts qu'un lot ne doit pas répéter
+DEJA = {"": [], "2": ["controle-saisies"], "3": ["controle-saisies", "controle-saisies2"]}  # contrôles déjà ouverts
 SANS_PROBLEME = ("premiers mots", "sens propre", "juron joyeux", "bureau", "innocente voisine")
 LONGUE = 5  # à partir de cinq mots, la ressemblance suffit ; en dessous, seule l'identité écarte
 
@@ -56,7 +57,7 @@ def main(action, numero=""):
         print(Counter((p["famille"], *p["rejets"]) for p in phrases))
     elif action == "reunir-controle":
         # Tout ce qui est appris (lot « saisies » compris, à réunir d'abord), puis tout ce qui a déjà servi à mesurer.
-        mesurees = [f for d in ("premiers-essais", "reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements", *(["controle-saisies"] if numero else []))
+        mesurees = [f for d in ("premiers-essais", "reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements", *DEJA[numero])
                     for f in (PUBLIC.parent / d).glob("*.jsonl")]
         phrases = trier(_lire(controle / "redaction.json"), rf.connues() + [p for f in mesurees for p in rf._jsonl(f) if "texte" in p])
         _ecrire(controle / "phrases.json", phrases)

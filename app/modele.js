@@ -426,13 +426,18 @@
     return famille !== "" && "ABCDEFH".includes(famille);
   }
 
+  // Une tête peut avoir un seuil propre au destinataire non précisé.
+  function seuilDe(tete, registre) {
+    return registre === "non_precise" && "seuil_non_precise" in tete ? tete.seuil_non_precise : tete.seuil;
+  }
+
   function analyser(modele, texte, registre) {
     texte = sansCitations(texte);
     if (!RE_LETTRE_OU_CHIFFRE.test(texte)) {
       return { criteres: {}, atouts: {}, familles: [], score: 0.0, teinte: "aucune", rouge: 0.0 };
     }
     const p = probabilites(modele, texte, registre);
-    const ensemble = new Set(Object.keys(p).filter((n) => p[n] >= modele.tetes[n].seuil));
+    const ensemble = new Set(Object.keys(p).filter((n) => p[n] >= seuilDe(modele.tetes[n], registre)));
     // Rien n'est coloré si la tête rouge dit non ; la famille G et les atouts n'en dépendent pas.
     if (!ensemble.has("rouge")) {
       for (const nom of Array.from(ensemble)) if (colore(nom)) ensemble.delete(nom);

@@ -1,0 +1,24 @@
+# Un seuil de couleur propre au destinataire non précisé
+
+29 décembre 2026. Accepté par le porteur : ajouter à [s2](2026-12-29-saisies-courtes-2-design.md) un seuil de 0,40 quand le destinataire n'est pas précisé, puis le vérifier sur un contrôle neuf avant toute proposition de mise en ligne. Règle écrite avant la rédaction du contrôle.
+
+## Ce qui change
+
+Variante **s3** = s2, sans nouvel apprentissage, avec `seuil_non_precise` = 0,40 sur la tête « rouge ». Destinataire donné : 0,467, inchangé. Sans cette clé, un modèle se comporte comme avant : le modèle en ligne ne bouge pas.
+
+La valeur vient des jeux déjà ouverts, contrôle de s2 compris. Elle ne sera pas retouchée après l'ouverture du nouveau contrôle.
+
+## Contrôle neuf `controle-saisies3`
+
+500 saisies, 250 désagréables et 250 innocentes, mêmes consignes et mêmes proportions que le précédent, à l'arrondi près. Rédacteur isolé, étiqueteur à l'aveugle, saisies connues écartées. Ouvert une seule fois.
+
+## Les gains sont confirmés si, s3 contre y (en ligne), non précisé
+
+1. au moins 85 % des désagréables sont colorées ;
+2. et pas plus de 5 points de moins que y ;
+3. au moins 70 % des A2 ou H2 sont nommées ;
+4. au plus 10 % des innocentes sont colorées, et au plus la moitié de y ;
+5. même réponse dans le navigateur qu'en Python ;
+6. avec le destinataire donné, même réponse que s2.
+
+**Ces conditions sont plus souples que celles de s1 et de s2** (5 % d'innocentes, pas moins de désagréables que y). Elles ne disent donc pas que s3 passe l'ancienne règle, dont le verdict sera donné à côté. s3 garde aussi les défauts connus de s2 : cris (H1 −3,7 points dans les plis), jugements à tort (11 contre 9), jurons joyeux. L'adopter restera une exception, décidée par le porteur.
