@@ -44,7 +44,10 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] **Décision du porteur, 29 décembre 2026 : adopter s3 par exception**, pousser `main` et mettre en ligne.
 - [x] Compliments et rejets très courts (variante **s4**, 29 décembre 2026) : **refusée par la règle**, presque sans effet. 33 innocentes colorées sur 120 contre 34. Voir `docs/superpowers/specs/2026-12-29-compliments-rejets-courts-design.md`.
 - [x] Compliments au réglage par défaut (variante **s5**, 29 décembre 2026) : **refusée par la règle**, malgré un gain. Compliments colorés à tort : 26 sur 110 contre 42 en ligne ; 5 faux compliments repérés de moins, 5 anodines du français parlé de plus. Voir `docs/superpowers/specs/2026-12-29-eloges-design.md`.
-- [ ] Décision du porteur sur s5 : adoption par exception ou nouvel essai. À l'adoption, ajouter la liste d'éloges dans `indices.py adopter`.
+- [x] Décision du porteur, 29 décembre 2026 : adopter s5 par exception et préparer la mise en ligne en local, sans pousser ni toucher au site.
+- [x] Préparation locale de la version 10 (s5) : modèle, mesures, cours, Méthode, Expérience, rapport et post.
+- [ ] Refaire l'avis enregistré des exemples « collegue » et « voisin » : le modèle n'y signale plus les mêmes critères. Deux appels payants à OpenAI, accord du porteur nécessaire. `outils.preparer_site` refuse le site d'ici là.
+- [ ] Décision du porteur : pousser `main` et mettre la version 10 en ligne.
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
@@ -73,7 +76,7 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 
 ## Côté porteur, sans urgence
 
-- [ ] Relire dans le post LinkedIn la phrase qui donne 17 % puis 12 %, et le nouvel exemple « Tu es un trésor », puis le publier quand il le souhaite.
+- [ ] Relire dans le post LinkedIn la phrase qui donne 16 % puis 12 %, et le nouvel exemple « Tu es un puits de science », puis le publier quand il le souhaite.
 - [ ] Fixer un plafond de dépense chez OpenAI.
 - [ ] Essayer la page sur iPhone.
 

@@ -35,7 +35,7 @@ EXPLIQUE = ("entrainement/pretraitement.py", "entrainement/citations.py", "entra
             "entrainement/finaliser.py", "entrainement/indices.py", "entrainement/decision.py", "entrainement/lexiques.json", "outils/score.py")
 CONTROLE = RACINE / "entrainement/mesure-livre.json"
 A, B = "Tu arrives toujours en retard.", "Le bus arrive toujours en retard."
-TRESOR = "Tu es un trésor."
+SCIENCE = "Tu es un puits de science."
 CHIEN, HOMME = "Le chien mord l'homme.", "L'homme mord le chien."
 REGISTRE = "non_precise"
 FAMILLES = {"m": "Mots", "s": "Radicaux", "p": "Paires de radicaux voisins", "w": "Suites de trois mots", "e": "Émojis, par classe",
@@ -332,7 +332,7 @@ def valeurs():
     assez = [c for c in ordre if effectifs[c] >= 30]
     (colorees, total_b), nommees = controle["reperees"], controle["nommees"][0]
     exemple = {"A2": 2, "B3": 1}
-    p_chien, p_homme, p_tresor = mo.p(CHIEN), mo.p(HOMME), mo.p(TRESOR)
+    p_chien, p_homme, p_science = mo.p(CHIEN), mo.p(HOMME), mo.p(SCIENCE)
     prenom = mo.mot("<prenom>")
     paires = {t: mo.w(t) for t in sorted(set(traits(CHIEN, REGISTRE)) ^ set(traits(HOMME, REGISTRE)))}
     radicaux_a, mots_a = (sum(w for t, w in actifs if t[0] == g) for g in "sm")
@@ -342,7 +342,7 @@ def valeurs():
     verifier({
         "la première phrase est colorée en clair, avec le seul critère B3": (ra["teinte"], list(ra["criteres"])) == ("clair", ["B3"]),
         "la seconde n'est pas colorée": rb["teinte"] == "aucune",
-        "« Tu es un trésor. » est colorée": p_tresor >= mo.seuil,
+        "« Tu es un puits de science. » est colorée": p_science >= mo.seuil,
         "le chien et l'homme ont la même probabilité": abs(p_chien - p_homme) < 1e-9 and set(traits(CHIEN, REGISTRE)) != set(traits(HOMME, REGISTRE)),
         "« tu » pousse vers oui": mo.w("m:tu") > 0,
         "« toujours » compte quatre fois moins pour le problème que pour la généralisation": 0 < 4 * mo.mot("toujours") < mo.mot("toujours", "B3"),
@@ -352,8 +352,9 @@ def valeurs():
         "les paires et suites du chien et de l'homme n'ont pas de poids": not any(paires.values()),
         "les mots et les radicaux de l'exemple poussent vers oui": min(radicaux_a, mots_a) > 0,
         "le corpus de 2021 pèse la moitié des messages fictifs": abs(livre["sources"]["historique"]["poids"] / livre["sources"]["base"]["poids"] - 0.5) < 0.01,
-        "« Tu es un trésor. » passe pour un jugement sur la personne": list(mo.analyse(TRESOR)["criteres"]) == ["A1"],
-        "une liste d'injures accompagne le modèle": bool(m.get("injures")),
+        "« Tu es un puits de science. » passe pour un jugement sur la personne": list(mo.analyse(SCIENCE)["criteres"]) == ["A1"],
+        "une liste d'injures et une liste d'éloges accompagnent le modèle": bool(m.get("injures")) and bool(m.get("eloges")),
+        "la liste d'éloges lève l'alerte sur « Tu es un trésor. »": mo.p("Tu es un trésor.") >= mo.seuil and mo.analyse("Tu es un trésor.")["teinte"] == "aucune",
         "les traits du schéma de L'essentiel ont le bon signe": all(mo.w(t, q) * s > 0 for (t, q), s in schema.items()),
         "le seuil du problème et celui des critères sont calibrés, les autres valent 0,5": mo.seuil == livre["calibrage"]["seuil"] < 0.5 and mo.raisons == livre["calibrage"]["seuil_des_raisons"] < 0.5
             and all(t["seuil"] == (mo.raisons if n in parcourus and n != "H1" else 0.5) for n, t in m["tetes"].items() if n != "rouge" and not n.startswith("G")),
@@ -394,7 +395,7 @@ def valeurs():
         "meilleurs": ", ".join(f"{m['libelles'][c].split(' (')[0].split(',')[0].lower()} ({nombre(parcourus[c], 2)})" for c in assez[:3]),
         "pires": ", ".join(f"{m['libelles'][c].split(' (')[0].split(',')[0].lower()} ({nombre(parcourus[c], 2)})" for c in assez[-3:]),
         "tableau_f1": tableau(("Critère", "Phrases", "F1"), [(f"{c} · {escape(m['libelles'][c], quote=False)}", effectifs[c], nombre(parcourus[c], 2)) for c in ordre], (1, 2)),
-        "p_tresor": pour_cent(p_tresor), "p_chien": pour_cent(p_chien), "w_prenom": nombre(prenom, 2, True),
+        "p_science": pour_cent(p_science), "p_chien": pour_cent(p_chien), "w_prenom": nombre(prenom, 2, True),
         "ex_rappel": pour_cent(47 / 60), "ex_precision": pour_cent(47 / 62), "ex_f1": nombre(f1_simple(47 / 62, 47 / 60), 2), "ex_alertes": pour_cent(15 / 140),
         "ko": entier(round(poids_ko)),
         "fig_chaine": fig_chaine(mo), "fig_matrice": fig_matrice(mo), "fig_sigmoide": fig_sigmoide(mo), "fig_reseau": fig_reseau(mo),

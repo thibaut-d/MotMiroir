@@ -8,6 +8,7 @@
 | Transformer le texte | [Python](../entrainement/pretraitement.py) et [navigateur](../app/modele.js) | [Prétraitement](../tests/test_pretraitement.py) puis [parité](../tests/test_parite_js.py) |
 | Produire et interpréter les sorties | [Entraînement](../entrainement/entrainer.py), [calibrage](../entrainement/calibrage.py), [inférence](../entrainement/inference.py) | [Calibrage](../tests/test_calibrage.py) et [inférence](../tests/test_inference.py) |
 | Rattraper les insultes que le modèle ne connaît pas, après l’inférence | [Règle](../entrainement/injures.py), [liste](../entrainement/injures.json) et [navigateur](../app/modele.js) | [Injures](../tests/test_injures.py) et [seuil sans destinataire](../tests/test_seuil.py) |
+| Lever l’alerte sur un compliment court, après l’inférence | [Règle](../entrainement/eloges.py), [liste](../entrainement/eloges.json) et [navigateur](../app/modele.js) | [Éloges](../tests/test_eloges.py) |
 | Présenter une remarque et permettre sa révision | [Avis](../app/avis.js), [éditeur](../app/editeur.js), [page](../app/page.js) | [Avis](../tests/test_avis_js.py) et [éditeur](../tests/test_editeur_js.py) |
 | Examiner une demande d’aide distante | [Consigne](../serveur/consigne.py), [fournisseurs](../serveur/fournisseurs.py) | [Service](../tests/test_service.py) et [fournisseurs](../tests/test_fournisseurs.py) avec réponses simulées |
 

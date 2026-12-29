@@ -62,3 +62,7 @@ L'adoption et la mise en ligne restent la décision du porteur.
 Les autres sont remplies, parité comprise (4 125 textes, aucune différence). Hors condition, en validation croisée, les phrases de 1 à 6 mots perdent 3,5 points et les insultes (A2) 2,7 points, liste d'injures non comprise. Référence sans destinataire : 697 problèmes bien nommés contre 718.
 
 **Lecture.** La liste d'éloges est sûre mais étroite : elle ne corrige que 3 des 41 innocentes que le modèle colore ici. Le gain vient surtout du poids. Les compliments restants racontent un fait (« ta confiture de figues est à tomber ») : ni une liste de mots, ni un sac de mots ne les sépare bien d'un reproche.
+
+## Décision, 29 décembre 2026
+
+Le porteur adopte s5 par exception (version 10), malgré les trois conditions manquées. L'accord couvre l'adoption et la préparation locale ; le push, la mise en ligne et les appels à OpenAI restent à autoriser.

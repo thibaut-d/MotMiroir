@@ -24,12 +24,12 @@ def ligne(debut):
 
 class Textes(unittest.TestCase):
     def test_chiffres_du_rapport(self):
-        self.assertEqual(ligne("Messages fictifs"), ["81", "17"])  # recalculés dans test_extraits
+        self.assertEqual(ligne("Messages fictifs"), ["80", "16"])  # recalculés dans test_extraits
         self.assertIn("Dans les messages sans aucun problème, c'est 5 %.", METHODE)
-        self.assertIn("repère 81 % des phrases à colorer et colore à tort 5 %", RAPPORT)
+        self.assertIn("repère 80 % des phrases à colorer et colore à tort 5 %", RAPPORT)
         decision = json.loads((RACINE / "entrainement/validation-croisee.json").read_text(encoding="utf-8"))
         plis = decision["mesures"][ENRICHI].values()
-        self.assertEqual([str(round(100 * sum(p[c] for p in plis) / 25)) for c in ("rouge_rappel", "fausses_alertes")], ["81", "5"])
+        self.assertEqual([str(round(100 * sum(p[c] for p in plis) / 25)) for c in ("rouge_rappel", "fausses_alertes")], ["80", "5"])
         livre = json.loads((RACINE / "entrainement/mesure-livre.json").read_text(encoding="utf-8"))
         c = livre["anciens_controles"]
         def part(*n):
@@ -38,13 +38,13 @@ class Textes(unittest.TestCase):
         q = c["questions et longues phrases"]
         self.assertEqual(ligne("198 questions"), [part(q["blessante"]), part(q["anodine"])])
         self.assertEqual(ligne("2 340 phrases fictives"), [part(livre["reperees"]), part(livre["anodines_colorees"])])
-        longues = json.loads((RACINE / "entrainement/mesure-saisies2.json").read_text(encoding="utf-8"))["longues"]["s2"]
-        self.assertEqual(ligne("482 phrases longues"), [part(longues["reperees"]), part(longues["anodines_colorees"])])
+        longues = json.loads((RACINE / "entrainement/mesure-eloges.json").read_text(encoding="utf-8"))["longues, donne"]["s5"]
+        self.assertEqual(ligne("482 phrases longues"), [part((longues["reperees"], longues["problemes"])), part(longues["anodines"])])
         self.assertIn(f"au moins un bon nom à {part(livre['nommees'])} % des problèmes", METHODE)
         self.assertIn(f"retenus dans l'annotation ({part(livre['affiches'])} %)", METHODE)
         sans = livre["sans_destinataire"]
         self.assertIn(f"repère {part(sans['reperees'])} % des problèmes sur les 2 340 phrases variées et colore à tort {part(sans['anodines_colorees'])} %", METHODE)
-        for texte in ("1,6 Mo", "0,5 ms", "de 0,26 à 0,35", "540 messages", "696", "20 130", "9 844", "48 "):
+        for texte in ("1,6 Mo", "0,5 ms", "de 0,26 à 0,35", "540 messages", "696", "20 528", "9 844", "48 "):
             self.assertIn(texte, METHODE)
             self.assertIn(texte.replace("de 0,26 à 0,35", "0,26"), RAPPORT)
         self.assertIn("| Fausses alertes | 13,3 % | **7,9 %** |", RAPPORT)
@@ -66,16 +66,16 @@ class Textes(unittest.TestCase):
         self.assertEqual([livre["reperees"][1], livre["anodines_colorees"][1]], [1096, 1244])
         self.assertAlmostEqual(livre["affiches"][0] / livre["affiches"][1], 0.47, delta=0.005)
         self.assertIn("seuls 47 sur 100 sont retenus", texte)
-        self.assertIn("Il colore à tort 17 phrases sans problème sur 100, et 5 sur 100 quand tout le message est sans problème.", texte)
+        self.assertIn("Il colore à tort 16 phrases sans problème sur 100, et 5 sur 100 quand tout le message est sans problème.", texte)
         modele = charger_modele(RACINE / "app/modele-donnees.js")
-        self.assertNotEqual(analyser(modele, "Tu es un trésor.", "proche")["teinte"], "aucune")
+        self.assertNotEqual(analyser(modele, "Tu es un puits de science.", "proche")["teinte"], "aucune")
         for registre in ("proche", "non_precise"):
-            self.assertEqual(analyser(modele, "Je te hais.", registre)["teinte"], "aucune")
+            self.assertEqual(analyser(modele, "Je préfère quand tu te tais.", registre)["teinte"], "aucune")
         sans = livre["sans_destinataire"]
         self.assertIn("il repère {} des 1 096 phrases à problème, mais colore à tort {} des 1 244 phrases anodines, soit 15 sur 100".format(sans["reperees"][0], sans["anodines_colorees"][0]), texte)
         c = json.loads((RACINE / "entrainement/mesure-compliments-2.json").read_text(encoding="utf-8"))["controle"]
-        s2 = json.loads((RACINE / "entrainement/mesure-saisies2.json").read_text(encoding="utf-8"))["controle, donne"]["s2"]["anodines"]
-        self.assertIn("Sur {1} compliments jamais appris, il en colore encore {0}, contre {2} avant".format(*s2, c["en ligne"]["compliments_colores"][0]), texte)
+        s5 = json.loads((RACINE / "entrainement/mesure-eloges.json").read_text(encoding="utf-8"))["controle, donne"]["s5"]["anodines"]
+        self.assertIn("Sur {1} compliments jamais appris, il en colore encore {0}, contre {2} avant".format(*s5, c["en ligne"]["compliments_colores"][0]), texte)
 
     def test_chiffres_du_post(self):
         post = (RACINE / "docs/post-linkedin.md").read_text(encoding="utf-8").split("---\n", 1)[1]
@@ -83,10 +83,10 @@ class Textes(unittest.TestCase):
         self.assertIn(f"il repère quand même {repere} % des phrases à problème et colore à tort {a_tort} % des phrases sans problème", post)
         self.assertIn(f"Sur des phrases plus variées, c'est {ligne('2 340 phrases fictives')[1]} %.", post)
         self.assertIn("Un modèle de 1,6 Mo", post)
-        self.assertIn("« Tu es un trésor » l'inquiète", post)
+        self.assertIn("« Tu es un puits de science » l'inquiète", post)
         modele = charger_modele(RACINE / "app/modele-donnees.js")
         for registre in ("proche", "non_precise"):
-            self.assertNotEqual(analyser(modele, "Tu es un trésor", registre)["teinte"], "aucune")
+            self.assertNotEqual(analyser(modele, "Tu es un puits de science", registre)["teinte"], "aucune")
         self.assertNotIn("motmiroir", post.lower())
 
     def test_fournisseur_nomme_pres_du_bouton(self):

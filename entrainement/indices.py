@@ -532,6 +532,7 @@ def adopter(dossier):
     from entrainement import calibrage as ca
     from entrainement import mesure_vocabulaire as mvo
     from entrainement.controle_seuil import avec_seuil
+    from entrainement.eloges import lire as lire_eloges
     from entrainement.injures import lire as lire_injures
     from entrainement.decision import ENRICHI, PRUDENCE
     from entrainement.donnees import exemples
@@ -547,8 +548,8 @@ def adopter(dossier):
         seuil = ca.seuil_calibre(tous)
         raison = ca.seuil_des_raisons(toutes, seuil, ca.JUSTESSE)
         mesures = list(e.map(detailler, [ca.raisons_au_seuil(ca.au_seuil(f[0], s), raison) for f, s in zip(faits, ca.seuils_croises([f[2] for f in faits]))], [f[1] for f in faits], [traits] * 25))
-        # La liste d'injures et le seuil sans destinataire s'ajoutent au modèle livré ; les plis, eux, jugent le modèle seul.
-        modele = {**avec_seuil(ca.raisons_au_seuil(ca.au_seuil(final.result()[0], seuil), raison)), "injures": lire_injures()}
+        # Les listes d'injures et d'éloges et le seuil sans destinataire s'ajoutent au modèle livré ; les plis, eux, jugent le modèle seul.
+        modele = {**avec_seuil(ca.raisons_au_seuil(ca.au_seuil(final.result()[0], seuil), raison)), "injures": lire_injures(), "eloges": lire_eloges()}
     messages = len({x["message"] for x in exemples("donnees/v1/base.jsonl") if x["split"] != "test"})
     modele = {**modele, "pretraitement": PRETRAITEMENT_VERSION, "version": f"base-v1/{ENRICHI}/{messages}-messages/" + modele["version"]}
     exporter(modele, mvo.LIVRE)

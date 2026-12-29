@@ -1,14 +1,14 @@
 {
- "modele": "60d8236370358d4d",
+ "modele": "2eab74f2edf98cc8",
  "calibrage": {
-  "seuil": 0.467,
+  "seuil": 0.488,
   "plafond": 0.044,
   "fausses_alertes": 0.0439,
-  "reperees": 0.8035,
+  "reperees": 0.8,
   "seuil_des_raisons": 0.35,
-  "justesse_des_raisons": 0.4554
+  "justesse_des_raisons": 0.451
  },
- "version": "base-v1/N+llm+ajout-s2/540-messages/C-1.0/graine-1/min_df-2/elague-0.01",
+ "version": "base-v1/N+llm+ajout-s5/540-messages/C-1.0/graine-1/min_df-2/elague-0.01",
  "sources": {
   "base": {
    "phrases": 2247,
@@ -67,8 +67,8 @@
    "poids": 587.7
   },
   "saisie": {
-   "phrases": 1423,
-   "poids": 839.7
+   "phrases": 1821,
+   "poids": 3657.9
   },
   "historique": {
    "phrases": 9844,
@@ -81,132 +81,132 @@
  },
  "reponses": {
   "A1": {
-   "oui": 976,
-   "connues": 22916
+   "oui": 1060,
+   "connues": 23302
   },
   "A2": {
-   "oui": 933,
-   "connues": 22831
+   "oui": 934,
+   "connues": 23219
   },
   "A3": {
-   "oui": 845,
-   "connues": 22863
+   "oui": 937,
+   "connues": 23223
   },
   "A4": {
    "oui": 317,
-   "connues": 23069
+   "connues": 23467
   },
   "A5": {
-   "oui": 130,
-   "connues": 22972
+   "oui": 132,
+   "connues": 23367
   },
   "B1": {
    "oui": 912,
-   "connues": 23024
+   "connues": 23419
   },
   "B2": {
    "oui": 307,
-   "connues": 22921
+   "connues": 23317
   },
   "B3": {
-   "oui": 1228,
-   "connues": 22936
+   "oui": 1240,
+   "connues": 23326
   },
   "B4": {
-   "oui": 168,
-   "connues": 22964
+   "oui": 170,
+   "connues": 23361
   },
   "B5": {
    "oui": 83,
-   "connues": 22986
+   "connues": 23384
   },
   "C1": {
    "oui": 1177,
-   "connues": 22811
+   "connues": 23209
   },
   "C2": {
    "oui": 141,
-   "connues": 22900
+   "connues": 23285
   },
   "C3": {
    "oui": 640,
-   "connues": 23330
+   "connues": 23725
   },
   "C4": {
    "oui": 81,
-   "connues": 22984
+   "connues": 23381
   },
   "C5": {
    "oui": 74,
-   "connues": 22988
+   "connues": 23386
   },
   "D1": {
    "oui": 701,
-   "connues": 22871
+   "connues": 23266
   },
   "D2": {
-   "oui": 354,
-   "connues": 22980
+   "oui": 355,
+   "connues": 23377
   },
   "D3": {
-   "oui": 646,
-   "connues": 22850
+   "oui": 656,
+   "connues": 23242
   },
   "D4": {
    "oui": 173,
-   "connues": 22969
+   "connues": 23367
   },
   "D5": {
    "oui": 191,
-   "connues": 23027
+   "connues": 23425
   },
   "E1": {
-   "oui": 152,
-   "connues": 22969
+   "oui": 154,
+   "connues": 23365
   },
   "E2": {
    "oui": 406,
-   "connues": 22895
+   "connues": 23293
   },
   "E3": {
    "oui": 87,
-   "connues": 22977
+   "connues": 23373
   },
   "F1": {
    "oui": 951,
-   "connues": 23147
+   "connues": 23542
   },
   "F2": {
    "oui": 347,
-   "connues": 23038
+   "connues": 23436
   },
   "F3": {
    "oui": 217,
-   "connues": 22969
+   "connues": 23367
   },
   "F4": {
-   "oui": 271,
-   "connues": 22941
+   "oui": 272,
+   "connues": 23325
   },
   "G1": {
    "oui": 110,
-   "connues": 22968
+   "connues": 23366
   },
   "G2": {
    "oui": 108,
-   "connues": 22963
+   "connues": 23361
   },
   "G3": {
    "oui": 37,
-   "connues": 22984
+   "connues": 23382
   },
   "H1": {
    "oui": 513,
-   "connues": 22943
+   "connues": 23341
   },
   "H2": {
    "oui": 331,
-   "connues": 23016
+   "connues": 23410
   },
   "P1": {
    "oui": 537,
@@ -237,40 +237,40 @@
    "connues": 3339
   },
   "fam:A": {
-   "oui": 2991,
-   "connues": 22895
+   "oui": 3170,
+   "connues": 23283
   },
   "fam:B": {
-   "oui": 2476,
-   "connues": 22941
+   "oui": 2490,
+   "connues": 23327
   },
   "fam:C": {
    "oui": 2072,
-   "connues": 23066
+   "connues": 23447
   },
   "fam:D": {
-   "oui": 1927,
-   "connues": 22932
+   "oui": 1938,
+   "connues": 23320
   },
   "fam:E": {
-   "oui": 640,
-   "connues": 22866
+   "oui": 642,
+   "connues": 23260
   },
   "fam:F": {
-   "oui": 1760,
-   "connues": 23152
+   "oui": 1761,
+   "connues": 23533
   },
   "fam:G": {
    "oui": 244,
-   "connues": 22939
+   "connues": 23337
   },
   "fam:H": {
    "oui": 842,
-   "connues": 22971
+   "connues": 23365
   },
   "rouge": {
-   "oui": 16921,
-   "connues": 32917
+   "oui": 17110,
+   "connues": 33315
   }
  }
 }

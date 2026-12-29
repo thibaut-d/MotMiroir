@@ -4,7 +4,7 @@ Statut au 22 décembre 2026 : texte accepté, publication reportée à une péri
 
 Vérifié le 22 décembre 2026 sur 15 vrais appels à GPT-6.1 Sol : de 0,14 à 0,74 centime par avis, et le LLM corrige bien le compliment et l'ironie des exemples. Le site est en ligne.
 
-**Nom, chiffres et exemple repris le 26 décembre 2026**, d'après la version 8 du modèle. Le reste du texte n'a pas changé. À relire par le porteur : la phrase sur les 17 % et les 12 %, et l'exemple « Tu es un trésor », qui remplace « Tu es un ange », mieux compris maintenant. La phrase sur les données d'apprentissage a été retirée à sa demande ; la page Méthode les décrit. `tests/test_textes.py` échoue si un chiffre ou l'exemple devient faux.
+**Chiffres et exemple repris le 29 décembre 2026**, d'après la version 10 du modèle (nom repris le 26). Le reste du texte n'a pas changé. À relire par le porteur : la phrase sur les 16 % et les 12 %, et l'exemple « Tu es un puits de science », qui remplace « Tu es un trésor », mieux compris maintenant. La phrase sur les données d'apprentissage a été retirée à sa demande ; la page Méthode les décrit. `tests/test_textes.py` échoue si un chiffre ou l'exemple devient faux.
 
 ---
 
@@ -14,7 +14,7 @@ Alors j'ai construit Le pèse-mots, une démo qui aide à relire un message dél
 
 Un modèle de 1,6 Mo tourne d'abord dans votre navigateur. Il relit chaque phrase, gratuitement, sans rien envoyer. Si vous voulez un avis plus fin, vous demandez au LLM : un clic, moins d'un centime.
 
-Mon petit modèle ne comprend rien à ce qu'il lit. « Tu es un trésor » l'inquiète, et l'ironie lui échappe. En validation croisée, il repère quand même 81 % des phrases à problème et colore à tort 17 % des phrases sans problème. Sur des phrases plus variées, c'est 12 %.
+Mon petit modèle ne comprend rien à ce qu'il lit. « Tu es un puits de science » l'inquiète, et l'ironie lui échappe. En validation croisée, il repère quand même 80 % des phrases à problème et colore à tort 16 % des phrases sans problème. Sur des phrases plus variées, c'est 12 %.
 
 Ce qui m'a le plus servi : écrire ma règle de décision avant de mesurer. Plusieurs de mes idées n'y ont pas survécu, et je les raconte aussi.
 

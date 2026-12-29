@@ -15,16 +15,16 @@
   <p>Envoyer chaque phrase à un LLM marcherait, mais il faudrait payer et transmettre le texte à chaque fois. Cette démo essaie une cascade : un modèle minuscule fait le premier tri sur l'appareil, et le LLM ne sert que pour les cas où l'on en a besoin.</p>
 
   <h2>Les données</h2>
-  <p>Le petit modèle a appris sur 540 messages fictifs, annotés phrase par phrase selon une grille de 32 critères : généralisation, menace, sous-entendu, etc. S'y ajoutent 696 variantes pour les cas rares et 20 130 phrases écrites pour corriger ses erreurs, comme les questions, l'ironie, les reproches polis, le français parlé, les mots qui lui manquaient, des phrases ordinaires aux sujets variés, des phrases longues et des compliments. Tout cela a été écrit par des LLM, qui ont aussi annoté les messages et vérifié les phrases ajoutées par échantillons.</p>
+  <p>Le petit modèle a appris sur 540 messages fictifs, annotés phrase par phrase selon une grille de 32 critères : généralisation, menace, sous-entendu, etc. S'y ajoutent 696 variantes pour les cas rares et 20 528 phrases écrites pour corriger ses erreurs, comme les questions, l'ironie, les reproches polis, le français parlé, les mots qui lui manquaient, des phrases ordinaires aux sujets variés, des phrases longues et des compliments. Tout cela a été écrit par des LLM, qui ont aussi annoté les messages et vérifié les phrases ajoutées par échantillons.</p>
   <p>Il apprend enfin sur 9 844 phrases d'un corpus annoté en 2021 pour une première version du projet. Ce corpus n'est pas publié.</p>
   <p>Pour reconnaître les prénoms, le modèle utilise une liste tirée du <a href="https://www.insee.fr/fr/statistiques/8595130?sommaire=8595113">Fichier des prénoms de l'INSEE</a> (naissances de 1900 à 2025), sous Licence Ouverte.</p>
 
   <h2>Le petit modèle</h2>
   <p>C'est un sac de mots : il regarde quels mots, radicaux, paires de mots et suites de trois mots sont présents, puis 48 régressions logistiques décident. Il pèse 1,6 Mo et répond en 0,5 ms environ, mesuré sur un ordinateur. Le même calcul existe en Python et en JavaScript, et un test vérifie que les deux donnent le même résultat. Le <a href="cours.html">cours détaillé</a> explique chaque étape.</p>
-  <p>Une liste d'insultes courantes, écrite à la main, passe après lui : elle rattrape celles qu'il ne connaît pas, même un peu déformées.</p>
+  <p>Une liste d'insultes courantes, écrite à la main, passe après lui : elle rattrape celles qu'il ne connaît pas, même un peu déformées. Une seconde liste, de mots élogieux, retire la couleur de quelques compliments courts qu'il prend pour des reproches.</p>
 
   <h2>Ce qui a marché, et ce qui n'a pas marché</h2>
-  <p>Chaque règle de décision a été écrite avant la mesure. Voici treize idées essayées ; deux ont été abandonnées.</p>
+  <p>Chaque règle de décision a été écrite avant la mesure. Voici quatorze idées essayées ; deux ont été abandonnées.</p>
   <div class="tableau"><table>
     <thead><tr><th scope="col">Idée</th><th scope="col">Effet mesuré</th><th scope="col">Décision</th></tr></thead>
     <tbody>
@@ -39,6 +39,7 @@
       <tr><td>Ajouter 1 478 phrases, surtout des compliments, que le modèle prenait pour des reproches</td><td>sur 198 phrases mises de côté : compliments colorés à tort, de 77 % à 32 % ; vrais problèmes de même forme repérés, de 83 % à 76 %</td><td>gardée au deuxième essai, en dérogeant à notre règle : il manquait un problème repéré, le plus souvent de l'ironie</td></tr>
       <tr><td>Apprendre chaque phrase avec et sans son destinataire, et ajouter 2 419 phrases : jugements, attaques sans gros mot et messages très courts, avec leurs voisines sans problème</td><td>sur les 2 340 phrases variées, sans préciser le destinataire : phrases sans problème colorées à tort, de 25 % à 12 % ; problèmes bien nommés, de 54 % à 64 % ; problèmes repérés, de 91 % à 84 %</td><td>gardée au troisième lot, en dérogeant à notre règle : entre autres, il manquait des attaques repérées et les phrases criées reculaient</td></tr>
       <tr><td>Ajouter une liste d'insultes, et un seuil plus bas quand le destinataire n'est pas précisé</td><td>sur 377 messages très courts, jamais vus : désagréables colorés, de 84 % à 90 % ; sans problème colorés à tort, de 22 % à 8 %</td><td>gardée ; conditions remplies, mais plus souples que celles des essais précédents</td></tr>
+      <tr><td>Ajouter 398 phrases très courtes, compliments et rejets, qui comptent douze fois plus que les autres, et une liste de mots élogieux</td><td>sur 370 messages très courts, jamais vus, sans préciser le destinataire : sans problème colorés à tort, de 31 % à 21 % ; désagréables colorés, faux compliments compris, de 82 % à 80 %</td><td>gardée au deuxième essai, en dérogeant à notre règle : la baisse visée était de moitié, et quelques faux compliments ne sont plus repérés</td></tr>
       <tr><td>Fabriquer des variantes avec des synonymes et des fautes de frappe</td><td>aucun gain démontré</td><td>abandonnée</td></tr>
       <tr><td>Ajouter des paires de phrases presque identiques, l'une anodine, l'autre non</td><td>aucune baisse démontrée des fausses alertes</td><td>abandonnée</td></tr>
     </tbody>
@@ -48,19 +49,19 @@
   <div class="tableau"><table>
     <thead><tr><th scope="col">Mesuré sur</th><th scope="col">Phrases à problème repérées</th><th scope="col">Phrases sans problème colorées à tort</th></tr></thead>
     <tbody>
-      <tr><td>Messages fictifs, en validation croisée</td><td class="nombre">81 %</td><td class="nombre">17 %</td></tr>
-      <tr><td>2 340 phrases fictives très variées, réparties entre les 32 critères</td><td class="nombre">83 %</td><td class="nombre">12 %</td></tr>
-      <tr><td>482 phrases longues fictives, de 20 à 60 mots</td><td class="nombre">71 %</td><td class="nombre">13 %</td></tr>
-      <tr><td>187 phrases de 2021 mises de côté</td><td class="nombre">91 %</td><td class="nombre">19 %</td></tr>
-      <tr><td>198 questions et longues phrases fictives mises de côté</td><td class="nombre">96 %</td><td class="nombre">12 %</td></tr>
-      <tr><td>356 phrases fictives en français parlé mises de côté</td><td class="nombre">96 %</td><td class="nombre">27 %</td></tr>
+      <tr><td>Messages fictifs, en validation croisée</td><td class="nombre">80 %</td><td class="nombre">16 %</td></tr>
+      <tr><td>2 340 phrases fictives très variées, réparties entre les 32 critères</td><td class="nombre">82 %</td><td class="nombre">12 %</td></tr>
+      <tr><td>482 phrases longues fictives, de 20 à 60 mots</td><td class="nombre">71 %</td><td class="nombre">14 %</td></tr>
+      <tr><td>187 phrases de 2021 mises de côté</td><td class="nombre">92 %</td><td class="nombre">18 %</td></tr>
+      <tr><td>198 questions et longues phrases fictives mises de côté</td><td class="nombre">95 %</td><td class="nombre">11 %</td></tr>
+      <tr><td>356 phrases fictives en français parlé mises de côté</td><td class="nombre">96 %</td><td class="nombre">29 %</td></tr>
     </tbody>
   </table></div>
-  <p>Sur les messages fictifs, les 17 % portent sur toutes les phrases sans problème. Dans les messages sans aucun problème, c'est 5 %. C'est ce second chiffre que nous suivons d'un essai à l'autre, et que cite le tableau des idées.</p>
-  <p>Ces chiffres supposent, sauf pour les phrases de 2021 et les questions, que le destinataire est indiqué. Sans lui, le réglage par défaut du site, le modèle repère 87 % des problèmes sur les 2 340 phrases variées et colore à tort 15 % des phrases sans problème.</p>
-  <p>Nous visions 15 % au plus de fausses alertes sur les phrases de 2021. Le modèle n'y arrive pas encore, mais il en colorait 44 % au départ. Nous l'avons donc gardé, en dérogeant à notre règle. Il s'en est éloigné au fil des versions, de 22 % à 33 %, avant de redescendre à 19 % aujourd'hui. En français parlé, il colore encore à tort 27 % des phrases sans problème, contre 38 % avec la version précédente. Les 2 340 phrases variées, les 482 phrases longues, un jeu de français parlé et deux jeux de compliments ont servi à choisir la dernière version. Les phrases ajoutées en dernier ont été écrites avec la même méthode qu'elles, sur d'autres sujets : le gain mesuré peut donc être un peu flatteur. Les trois lignes suivantes viennent d'anciens contrôles, déjà utilisés : elles sont données pour information.</p>
-  <p>Repérer n'est pas nommer. Sur les phrases variées, il donne au moins un bon nom à 64 % des problèmes. Parmi les noms qu'il affiche, moins de la moitié sont retenus dans l'annotation (47 %).</p>
-  <p>Le modèle ne comprend pas les phrases. « Tu es un trésor » ressemble pour lui à « Tu es un égoïste », et l'ironie lui échappe. L'outil suit une grille : il ne sait pas comment une personne précise recevra votre message.</p>
+  <p>Sur les messages fictifs, les 16 % portent sur toutes les phrases sans problème. Dans les messages sans aucun problème, c'est 5 %. C'est ce second chiffre que nous suivons d'un essai à l'autre, et que cite le tableau des idées.</p>
+  <p>Ces chiffres supposent, sauf pour les phrases de 2021 et les questions, que le destinataire est indiqué. Sans lui, le réglage par défaut du site, le modèle repère 86 % des problèmes sur les 2 340 phrases variées et colore à tort 15 % des phrases sans problème.</p>
+  <p>Nous visions 15 % au plus de fausses alertes sur les phrases de 2021. Le modèle n'y arrive pas encore, mais il en colorait 44 % au départ. Nous l'avons donc gardé, en dérogeant à notre règle. Il s'en est éloigné au fil des versions, de 22 % à 33 %, avant de redescendre à 18 % aujourd'hui. En français parlé, il colore encore à tort 29 % des phrases sans problème, contre 27 % avec la version précédente. Les 2 340 phrases variées, les 482 phrases longues, un jeu de français parlé et deux jeux de compliments ont servi à choisir la dernière version. Les phrases ajoutées en dernier ont été écrites avec la même méthode qu'elles, sur d'autres sujets : le gain mesuré peut donc être un peu flatteur. Les trois lignes suivantes viennent d'anciens contrôles, déjà utilisés : elles sont données pour information.</p>
+  <p>Repérer n'est pas nommer. Sur les phrases variées, il donne au moins un bon nom à 62 % des problèmes. Parmi les noms qu'il affiche, moins de la moitié sont retenus dans l'annotation (47 %).</p>
+  <p>Le modèle ne comprend pas les phrases. « Tu es un puits de science » ressemble pour lui à « Tu es un égoïste », et l'ironie lui échappe. L'outil suit une grille : il ne sait pas comment une personne précise recevra votre message.</p>
 
   <h2>Pourquoi il n'y a pas de match contre le LLM</h2>
   <p>Les étiquettes des messages ont été écrites par des modèles Claude, pas par des personnes. S'en servir pour noter un autre LLM mesurerait surtout son accord avec Claude. La démo montre seulement ce que le second avis confirme, corrige ou ajoute.</p>
