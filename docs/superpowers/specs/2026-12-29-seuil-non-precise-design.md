@@ -22,3 +22,7 @@ La valeur vient des jeux déjà ouverts, contrôle de s2 compris. Elle ne sera p
 6. avec le destinataire donné, même réponse que s2.
 
 **Ces conditions sont plus souples que celles de s1 et de s2** (5 % d'innocentes, pas moins de désagréables que y). Elles ne disent donc pas que s3 passe l'ancienne règle, dont le verdict sera donné à côté. s3 garde aussi les défauts connus de s2 : cris (H1 −3,7 points dans les plis), jugements à tort (11 contre 9), jurons joyeux. L'adopter restera une exception, décidée par le porteur.
+
+## Défaut trouvé avant l'ouverture : des numéros qui trahissaient l'intention
+
+Le premier étiqueteur a signalé que les numéros suivaient l'ordre du rédacteur : désagréables jusqu'à 250, innocentes ensuite. Ses étiquettes ne sont donc pas vraiment aveugles ; elles sont gardées à part (`etiquettes-numeros-visibles.json`) et ne servent pas au verdict. Les saisies ont reçu de nouveaux numéros tirés au hasard, et un autre étiqueteur a tout repris, contrôle fermé. L'outil renumérote désormais après le mélange. Les deux contrôles de saisies courtes précédents ont été étiquetés avec ce défaut : leur accord presque parfait (200 sur 201, 259 sur 260) prouve moins qu'annoncé.

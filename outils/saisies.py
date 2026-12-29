@@ -36,6 +36,15 @@ def trier(phrases, connues):
     return sortie
 
 
+def melanger(phrases, graine=2129):
+    """(phrases, liste à étiqueter) : nouveaux numéros après le mélange, car l'ordre du rédacteur trahit son intention."""
+    s = [p for p in phrases if not p["rejets"]]
+    random.Random(graine).shuffle(s)
+    numeros = {p["id"]: n for n, p in enumerate(s, 1)}
+    return ([{**p, "numero": numeros[p["id"]]} if p["id"] in numeros else p for p in phrases],
+            [{"id": numeros[p["id"]], "texte": p["texte"]} for p in s])
+
+
 def accorder(phrases, notes):
     """Seules comptent les saisies où l'étiqueteur, qui ignore l'intention, s'accorde avec le rédacteur."""
     par_id = {n["id"]: n for n in notes}
@@ -60,13 +69,14 @@ def main(action, numero=""):
         mesurees = [f for d in ("premiers-essais", "reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements", *DEJA[numero])
                     for f in (PUBLIC.parent / d).glob("*.jsonl")]
         phrases = trier(_lire(controle / "redaction.json"), rf.connues() + [p for f in mesurees for p in rf._jsonl(f) if "texte" in p])
+        phrases, s = melanger(phrases)
         _ecrire(controle / "phrases.json", phrases)
-        s = [{"id": p["id"], "texte": p["texte"]} for p in phrases if not p["rejets"]]
-        random.Random(2129).shuffle(s)
         _ecrire(controle / "a-etiqueter.json", s)
         print(Counter((p["attendu"], p["famille"], *p["rejets"]) for p in phrases))
     elif action == "trancher":
-        phrases = accorder(_lire(controle / "phrases.json"), _lire(controle / "etiquettes.json"))
+        phrases = _lire(controle / "phrases.json")
+        ids = {p.get("numero", p["id"]): p["id"] for p in phrases if not p["rejets"]}
+        phrases = accorder(phrases, [{**n, "id": ids[n["id"]]} for n in _lire(controle / "etiquettes.json")])
         _ecrire(controle / "controle.jsonl", phrases, lignes=True)
         print(Counter((p["attendu"], *p["rejets"]) for p in phrases))
     else:

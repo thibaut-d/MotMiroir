@@ -8,13 +8,19 @@ from entrainement.controle_saisies import neuf
 from entrainement.entrainer import exporter
 from entrainement.inference import charger_modele
 from entrainement.injures import lire
-from outils.saisies import accorder, trier
+from outils.saisies import accorder, melanger, trier
 
 
 class Saisies(unittest.TestCase):
     def test_doublons(self):
         r = trier([{"texte": "Bonjour !"}, {"texte": "salut toi"}, {"texte": "Salut toi."}], [{"texte": "bonjour"}])
         self.assertEqual([bool(p["rejets"]) for p in r], [True, False, True])
+
+    def test_numeros_sans_indice(self):
+        p, s = melanger([{"id": i, "texte": str(i), "rejets": ["déjà connue"] if i == 3 else []} for i in range(1, 41)])
+        self.assertEqual([x["id"] for x in s], list(range(1, 40)))
+        self.assertNotEqual([x["texte"] for x in s], sorted((x["texte"] for x in s), key=int))
+        self.assertEqual({x["numero"]: x["texte"] for x in p if not x["rejets"]}, {x["id"]: x["texte"] for x in s})
 
     def test_accord(self):
         p = [{"id": 1, "attendu": "innocent", "critere": None, "rejets": []}, {"id": 2, "attendu": "innocent", "critere": None, "rejets": ["déjà connue"]}]
