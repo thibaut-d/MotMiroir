@@ -48,7 +48,7 @@
     return ligne;
   }
 
-  const seuil = Math.round(M.tetes.rouge.seuil * 1000) / 10;
+  const seuil = Math.round(MM.seuilDe(M.tetes.rouge, "non_precise") * 1000) / 10;
   $("cours-seuil").textContent = "seuil : " + seuil.toLocaleString("fr-FR") + " %";
 
   function rendre(texte) {

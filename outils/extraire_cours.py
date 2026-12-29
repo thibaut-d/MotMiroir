@@ -43,7 +43,7 @@ FAMILLES = {"m": "Mots", "s": "Radicaux", "p": "Paires de radicaux voisins", "w"
 MATRICE = ("m:tu", "m:bus", "m:toujours", "p:tu_arriv", "p:en_retard", "s:arriv", "m:merci", "t:?")
 CARTE = ("m:tu", "m:toujours", "m:jamais", "m:si", "m:merci", "m:espece", "t:maj", "t:?")
 QUESTIONS = (("rouge", "Problème"), ("A2", "Insulte"), ("B3", "Général."), ("D1", "Menace"), ("C1", "Reproche"))
-AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse", "longue", "familiere", "compliment")
+AJOUTS = ("complement", "ajout", "cible", "polie", "recours", "parlee", "vocabulaire", "classe", "diverse", "longue", "familiere", "compliment", "jugement", "saisie")
 
 
 def empreinte(octets):
@@ -352,7 +352,8 @@ def valeurs():
         "les paires et suites du chien et de l'homme n'ont pas de poids": not any(paires.values()),
         "les mots et les radicaux de l'exemple poussent vers oui": min(radicaux_a, mots_a) > 0,
         "le corpus de 2021 pèse la moitié des messages fictifs": abs(livre["sources"]["historique"]["poids"] / livre["sources"]["base"]["poids"] - 0.5) < 0.01,
-        "« Tu es un trésor. » n'a aucun critère et reçoit le plancher": mo.analyse(TRESOR)["criteres"] == {} and mo.analyse(TRESOR)["score"] == SEUIL,
+        "« Tu es un trésor. » passe pour un jugement sur la personne": list(mo.analyse(TRESOR)["criteres"]) == ["A1"],
+        "une liste d'injures accompagne le modèle": bool(m.get("injures")),
         "les traits du schéma de L'essentiel ont le bon signe": all(mo.w(t, q) * s > 0 for (t, q), s in schema.items()),
         "le seuil du problème et celui des critères sont calibrés, les autres valent 0,5": mo.seuil == livre["calibrage"]["seuil"] < 0.5 and mo.raisons == livre["calibrage"]["seuil_des_raisons"] < 0.5
             and all(t["seuil"] == (mo.raisons if n in parcourus and n != "H1" else 0.5) for n, t in m["tetes"].items() if n != "rouge" and not n.startswith("G")),
@@ -386,7 +387,8 @@ def valeurs():
         "rappel_min": pour_cent(min(x["rouge_rappel"] for x in vc.values())), "rappel_max": pour_cent(max(x["rouge_rappel"] for x in vc.values())),
         "part_anodines": pour_cent(1 - a_probleme / len(base)),
         "phrases_base": entier(len(base)), "messages": len({e["message"] for e in base}), "geles": len({e["message"] for e in toutes if e["split"] == "test"}),
-        "colorees": entier(colorees), "nommees": entier(nommees), "blessantes": entier(total_b), "seuil_rouge": nombre(mo.seuil, 3), "plafond": pour_cent(livre["calibrage"]["plafond"], 1), "nommees_pc": pour_cent(nommees / total_b),
+        "colorees": entier(colorees), "nommees": entier(nommees), "blessantes": entier(total_b), "seuil_rouge": nombre(mo.seuil, 3), "seuil_defaut": nombre(m["tetes"]["rouge"]["seuil_non_precise"], 2),
+        "colorees_defaut": entier(controle["sans_destinataire"]["reperees"][0]), "a_tort_defaut": entier(sum(controle["sans_destinataire"]["anodines_colorees"][:1])), "anodines": entier(controle["anodines_colorees"][1]), "plafond": pour_cent(livre["calibrage"]["plafond"], 1), "nommees_pc": pour_cent(nommees / total_b),
         "voisines_colorees": controle["voisines"][0], "voisines": controle["voisines"][1], "ordinaires_colorees": controle["ordinaires"][0], "ordinaires": controle["ordinaires"][1],
         "affiches_justes": pour_cent(controle["affiches"][0] / controle["affiches"][1]),
         "meilleurs": ", ".join(f"{m['libelles'][c].split(' (')[0].split(',')[0].lower()} ({nombre(parcourus[c], 2)})" for c in assez[:3]),

@@ -11,14 +11,14 @@ from pathlib import Path
 
 from entrainement.controle_injures import LIVRE, compter, verdict as ancienne_regle
 from entrainement.controle_saisies import lire_saisies
+from entrainement.decision import SEUIL_NON_PRECISE
 from entrainement.inference import analyser, charger_modele
 from entrainement.injures import lire
 
-SEUIL = 0.40
 NEUF = Path("donnees/v1/controle-saisies3/controle.jsonl")
 
 
-def avec_seuil(modele, seuil=SEUIL):
+def avec_seuil(modele, seuil=SEUIL_NON_PRECISE):
     return {**modele, "tetes": {**modele["tetes"], "rouge": {**modele["tetes"]["rouge"], "seuil_non_precise": seuil}}}
 
 

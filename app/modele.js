@@ -462,6 +462,6 @@
   }
 
   global.MotMiroir = {
-    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, radical, traits, decouper, sansCitations, reperer, probabilites, contributions, score, teinte, analyser,
+    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, radical, traits, decouper, sansCitations, reperer, probabilites, contributions, score, teinte, seuilDe, analyser,
   };
 })(typeof window !== "undefined" ? window : globalThis);

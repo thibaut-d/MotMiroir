@@ -82,8 +82,8 @@
   taper("Tu mens. Soit vous déplacez la voiture, soit je préviens la mairie.");
   egal($("#resume").textContent, "1 phrase à revoir sur 2, et une piste à vérifier.", "piste et phrase signalée");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Tu mens.");
-  vrai(texteFiche().includes(G.familles.B.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
+  taper("Tu te trompes.");
+  vrai(texteFiche().includes(G.familles.A.court) && !texteFiche().includes(G.general), "sans raison retenue : la famille la plus proche");
   vrai(!$("#fiche .citee"), "une seule phrase signalée : pas de rappel");
   taper("Tu mens. Ta gueule.");
   vrai($("#fiche .citee") && $("#fiche .citee").textContent.length > 5, "plusieurs phrases signalées : la phrase choisie est rappelée");
@@ -142,7 +142,7 @@
   egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 81], [100, 17]], "grilles de points");
   // Le mini-cours : ses nombres sont ceux du modèle.
   const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
-  const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE, SEUIL_COULEUR = MO.tetes.rouge.seuil * 100;
+  const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE, SEUIL_COULEUR = MM.seuilDe(MO.tetes.rouge, "non_precise") * 100;
   for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un trésor.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
     for (const tete of ["rouge", "B3", "fam:A"]) {
       const c = MM.contributions(MO, t, "proche", tete), somme = c.indices.reduce((x, [, w]) => x + w, c.depart);

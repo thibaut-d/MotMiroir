@@ -102,6 +102,7 @@ def mesurer_livre():
     r = decompte(phrases, observer(modele, phrases))
     vus = [(set(analyser(modele, p["texte"], p["registre"])["criteres"]), set(p["criteres"])) for p in phrases]
     r = {"modele": hashlib.sha256(Path(LIVRE).read_bytes()).hexdigest()[:16], **r,
+         "sans_destinataire": decompte(phrases, observer(modele, [{**p, "registre": "non_precise"} for p in phrases])),
          "affiches": [sum(len(a & b) for a, b in vus), sum(len(a) for a, _ in vus)],
          "anciens_controles": {"corpus de 2021": compter_controle(modele, lignes("archives-locales/complement/controle-historique.jsonl"), "non_precise"),
                                "questions et longues phrases": compter_controle(modele, lignes("donnees/v1/complement/controle.jsonl"), "non_precise"),

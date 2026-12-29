@@ -26,3 +26,15 @@ La valeur vient des jeux déjà ouverts, contrôle de s2 compris. Elle ne sera p
 ## Défaut trouvé avant l'ouverture : des numéros qui trahissaient l'intention
 
 Le premier étiqueteur a signalé que les numéros suivaient l'ordre du rédacteur : désagréables jusqu'à 250, innocentes ensuite. Ses étiquettes ne sont donc pas vraiment aveugles ; elles sont gardées à part (`etiquettes-numeros-visibles.json`) et ne servent pas au verdict. Les saisies ont reçu de nouveaux numéros tirés au hasard, et un autre étiqueteur a tout repris, contrôle fermé. L'outil renumérote désormais après le mélange. Les deux contrôles de saisies courtes précédents ont été étiquetés avec ce défaut : leur accord presque parfait (200 sur 201, 259 sur 260) prouve moins qu'annoncé.
+
+## Résultat, 29 décembre 2026 : gains confirmés
+
+Contrôle ouvert une seule fois. Les deux lectures s'accordent sur les 377 saisies gardées : 164 désagréables et 213 innocentes.
+
+| Sans destinataire | y (en ligne) | s2 | s3 |
+|---|---|---|---|
+| Désagréables colorées, sur 164 | 138 | 144 | **148** (90 %) |
+| A2 ou H2 nommées, sur 46 | 12 | 36 | **36** (78 %) |
+| Innocentes colorées, sur 213 | 47 | 14 | **16** (7,5 %) |
+
+Les six conditions sont remplies. De l'ancienne règle, seule la limite de 5 % d'innocentes est manquée. Innocentes encore colorées : 7 premiers mots, 5 jurons joyeux, 2 mots au sens propre et 2 phrases de bureau. Décomptes : `entrainement/mesure-controle-seuil.json`. L'adoption reste à décider par le porteur.

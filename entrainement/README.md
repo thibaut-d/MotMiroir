@@ -1,8 +1,35 @@
 # Modèle léger
 
-26 décembre 2026, version 8. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 17 711 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md), [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md), [vocabulaire et classes](../docs/superpowers/specs/2026-12-23-vocabulaire-design.md), [base de test de référence](../docs/superpowers/specs/2026-12-24-base-reference-design.md), [diversité](../docs/superpowers/specs/2026-12-24-diversite-design.md), [phrases longues](../docs/superpowers/specs/2026-12-24-phrases-longues-design.md), [indices](../docs/superpowers/specs/2026-12-24-indices-design.md), [français parlé](../docs/superpowers/specs/2026-12-26-familier-design.md) et [compliments](../docs/superpowers/specs/2026-12-26-compliments-design.md). Les versions précédentes sont dans l'historique Git.
+29 décembre 2026, version 9. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 20 130 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md), [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md), [vocabulaire et classes](../docs/superpowers/specs/2026-12-23-vocabulaire-design.md), [base de test de référence](../docs/superpowers/specs/2026-12-24-base-reference-design.md), [diversité](../docs/superpowers/specs/2026-12-24-diversite-design.md), [phrases longues](../docs/superpowers/specs/2026-12-24-phrases-longues-design.md), [indices](../docs/superpowers/specs/2026-12-24-indices-design.md), [français parlé](../docs/superpowers/specs/2026-12-26-familier-design.md), [compliments](../docs/superpowers/specs/2026-12-26-compliments-design.md), [destinataire et jugements](../docs/superpowers/specs/2026-12-28-destinataire-jugements-design.md), [liste d'injures](../docs/superpowers/specs/2026-12-29-lexique-injures-design.md), [saisies courtes](../docs/superpowers/specs/2026-12-29-saisies-courtes-2-design.md) et [seuil sans destinataire](../docs/superpowers/specs/2026-12-29-seuil-non-precise-design.md). Les versions précédentes sont dans l'historique Git.
 
 **En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 1,6 Mo compressé et analyse une phrase en 0,5 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 81 % des phrases à colorer et colore à tort 5 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+
+## Version 9 : messages très courts, insultes et destinataire non précisé
+
+Variante **s3**, préparée le 29 décembre 2026 ; son adoption attend la décision du porteur.
+
+- **Apprentissage :** chaque phrase est apprise avec et sans son destinataire. 2 419 phrases de plus : 996 sur les jugements, 1 423 saisies très courtes et leurs voisines.
+- **Liste d'injures :** une règle appliquée après le modèle ([injures.py](injures.py), [injures.json](injures.json)).
+- **Réglages :** couleur 0,467, ou 0,40 quand le destinataire n'est pas précisé ; raisons 0,35.
+
+| | Version 8 | Version 9 |
+|---|---|---|
+| **Contrôle neuf, sans destinataire** : désagréables colorées | 138 sur 164 | **148 sur 164** |
+| Insultes et jurons bien nommés | 12 sur 46 | **36 sur 46** |
+| Innocentes colorées | 47 sur 213 | **16 sur 213** |
+| **Base de référence, sans destinataire** : problèmes colorés | **1 000 sur 1 096** | 949 sur 1 096 |
+| Problèmes bien nommés | 592 sur 1 096 | **718 sur 1 096** |
+| Phrases anodines colorées | 305 sur 1 244 | **189 sur 1 244** |
+| **Base de référence, destinataire donné** : problèmes colorés | 907 sur 1 096 | 910 sur 1 096 |
+| Problèmes bien nommés | 684 sur 1 096 | 696 sur 1 096 |
+| Phrases anodines colorées | 150 sur 1 244 | 147 sur 1 244 |
+| Critères affichés retenus par l'annotation | 813 sur 1 777 (46 %) | 831 sur 1 758 (47 %) |
+| Phrases longues : problèmes colorés, anodines colorées | 161 sur 228, 38 sur 254 | 161 sur 228, 34 sur 254 |
+
+- **Ne passe pas la règle d'origine.** s2 est refusée : désagréables, innocentes, cris et jugements à tort. s3 remplit des conditions plus souples, écrites avant l'ouverture du contrôle ; l'ancienne limite de 5 % d'innocentes colorées est manquée (7,5 %).
+- **Défauts gardés :** cris (H1) 3,7 points de moins dans les plis, jurons joyeux colorés 5 fois sur 30, jugements sur la personne ajoutés à tort, raisons affichées moins souvent justes sans destinataire.
+- **Le contrôle est favorable à la liste et au lot :** mêmes consignes de rédaction que les précédents, écrites par LLM. Rien n'est mesuré sur de vrais messages.
+- **Livraison :** `python -m entrainement.indices adopter DOSSIER`, qui ajoute la liste et le seuil, puis `python -m entrainement.mesure_reference --livre`.
 
 ## Version 8 : radicaux, français parlé et compliments
 
