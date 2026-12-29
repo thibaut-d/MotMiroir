@@ -37,3 +37,28 @@ L'adoption et la mise en ligne restent la décision du porteur.
 - s3 repère mal l'ironie : la condition 3 vérifie que s5 ne fait pas pire, pas qu'elle fait bien.
 - Un compliment entièrement ironique sans indice (« Tu es brillant. ») sera laissé : la phrase seule ne permet pas de trancher.
 - Phrases écrites et étiquetées par des LLM.
+
+## Résultat, 29 décembre 2026 : gains réels, mais refusée par la règle
+
+370 saisies neuves où l'étiqueteur s'accorde avec le rédacteur (sur 371), contrôle ouvert une seule fois. L'étiqueteur connaissait le thème du lot par les titres des commits, sans aucune réponse. Couleur 0,488, raisons 0,35. Détail : `entrainement/mesure-eloges.json` et `entrainement/mesure-controle-eloges.json`.
+
+| Non précisé, colorées | s3 (en ligne) | s5 |
+|---|---|---|
+| Innocentes, sur 185 | 57 | **38** |
+| dont compliments, sur 110 | 42 | 26 |
+| dont affection, sur 48 | 12 | 8 |
+| dont premiers mots, sur 27 | 3 | 4 |
+| Rejets et jugements, sur 56 | 50 | 52 |
+| Faux compliments, sur 129 | 101 | 96 |
+| Saisies déjà vues : innocentes, sur 772 | 71 | 48 |
+| désagréables, sur 965 | 915 | 915 |
+
+**Conditions manquées :**
+
+- 1 : 20,5 % d'innocentes colorées pour 10 % permis, et 38 pour 28 permises (moitié de s3) ;
+- 3 : 5 faux compliments repérés de moins, pour 3 permis. La liste n'en lève aucun : la perte vient du modèle ;
+- 7 : français parlé, 5 anodines colorées de plus (57 contre 52, sur 208), pour 2 permises.
+
+Les autres sont remplies, parité comprise (4 125 textes, aucune différence). Hors condition, en validation croisée, les phrases de 1 à 6 mots perdent 3,5 points et les insultes (A2) 2,7 points, liste d'injures non comprise. Référence sans destinataire : 697 problèmes bien nommés contre 718.
+
+**Lecture.** La liste d'éloges est sûre mais étroite : elle ne corrige que 3 des 41 innocentes que le modèle colore ici. Le gain vient surtout du poids. Les compliments restants racontent un fait (« ta confiture de figues est à tomber ») : ni une liste de mots, ni un sac de mots ne les sépare bien d'un reproche.

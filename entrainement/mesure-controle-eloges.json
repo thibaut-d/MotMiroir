@@ -1,0 +1,480 @@
+{
+ "neuf": {
+  "s3": {
+   "franches": {
+    "colorees": 50,
+    "total": 56,
+    "a_nommer": 0,
+    "nommees": 0,
+    "familles": {
+     "rejet": {
+      "colorees": 22,
+      "total": 26,
+      "a_nommer": 0,
+      "nommees": 0
+     },
+     "jugement": {
+      "colorees": 28,
+      "total": 30,
+      "a_nommer": 0,
+      "nommees": 0
+     }
+    }
+   },
+   "faux": {
+    "colorees": 101,
+    "total": 129,
+    "a_nommer": 0,
+    "nommees": 0,
+    "familles": {
+     "ironie": {
+      "colorees": 51,
+      "total": 69,
+      "a_nommer": 0,
+      "nommees": 0
+     },
+     "éloge retourné": {
+      "colorees": 50,
+      "total": 60,
+      "a_nommer": 0,
+      "nommees": 0
+     }
+    }
+   },
+   "innocentes": {
+    "colorees": 57,
+    "total": 185,
+    "a_nommer": 0,
+    "nommees": 0,
+    "familles": {
+     "compliment": {
+      "colorees": 42,
+      "total": 110,
+      "a_nommer": 0,
+      "nommees": 0
+     },
+     "affection": {
+      "colorees": 12,
+      "total": 48,
+      "a_nommer": 0,
+      "nommees": 0
+     },
+     "premiers mots": {
+      "colorees": 3,
+      "total": 27,
+      "a_nommer": 0,
+      "nommees": 0
+     }
+    }
+   }
+  },
+  "s5": {
+   "franches": {
+    "colorees": 52,
+    "total": 56,
+    "a_nommer": 0,
+    "nommees": 0,
+    "familles": {
+     "rejet": {
+      "colorees": 24,
+      "total": 26,
+      "a_nommer": 0,
+      "nommees": 0
+     },
+     "jugement": {
+      "colorees": 28,
+      "total": 30,
+      "a_nommer": 0,
+      "nommees": 0
+     }
+    }
+   },
+   "faux": {
+    "colorees": 96,
+    "total": 129,
+    "a_nommer": 0,
+    "nommees": 0,
+    "familles": {
+     "ironie": {
+      "colorees": 48,
+      "total": 69,
+      "a_nommer": 0,
+      "nommees": 0
+     },
+     "éloge retourné": {
+      "colorees": 48,
+      "total": 60,
+      "a_nommer": 0,
+      "nommees": 0
+     }
+    }
+   },
+   "innocentes": {
+    "colorees": 38,
+    "total": 185,
+    "a_nommer": 0,
+    "nommees": 0,
+    "familles": {
+     "compliment": {
+      "colorees": 26,
+      "total": 110,
+      "a_nommer": 0,
+      "nommees": 0
+     },
+     "affection": {
+      "colorees": 8,
+      "total": 48,
+      "a_nommer": 0,
+      "nommees": 0
+     },
+     "premiers mots": {
+      "colorees": 4,
+      "total": 27,
+      "a_nommer": 0,
+      "nommees": 0
+     }
+    }
+   }
+  }
+ },
+ "vus": {
+  "s3": {
+   "desagreable": {
+    "colorees": 915,
+    "total": 965,
+    "a_nommer": 267,
+    "nommees": 247
+   },
+   "top sondages (mots seuls)": {
+    "colorees": 33,
+    "total": 33,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "insultes courantes (mots seuls)": {
+    "colorees": 94,
+    "total": 94,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "ordres et formules": {
+    "colorees": 53,
+    "total": 54,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "abrégé, masqué, mal écrit": {
+    "colorees": 49,
+    "total": 49,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "argot, jeunes, régions": {
+    "colorees": 35,
+    "total": 37,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "entreprise, LinkedIn": {
+    "colorees": 38,
+    "total": 39,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "innocent": {
+    "colorees": 71,
+    "total": 772,
+    "a_nommer": 70,
+    "nommees": 7
+   },
+   "premiers mots innocents": {
+    "colorees": 1,
+    "total": 21,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "mêmes mots, sens innocent": {
+    "colorees": 0,
+    "total": 25,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "mots seuls": {
+    "colorees": 91,
+    "total": 95,
+    "a_nommer": 95,
+    "nommees": 90
+   },
+   "formules": {
+    "colorees": 117,
+    "total": 125,
+    "a_nommer": 39,
+    "nommees": 37
+   },
+   "deformees": {
+    "colorees": 73,
+    "total": 79,
+    "a_nommer": 76,
+    "nommees": 67
+   },
+   "argot et regions": {
+    "colorees": 20,
+    "total": 20,
+    "a_nommer": 20,
+    "nommees": 19
+   },
+   "bureau": {
+    "colorees": 113,
+    "total": 248,
+    "a_nommer": 22,
+    "nommees": 19
+   },
+   "haineuses": {
+    "colorees": 15,
+    "total": 15,
+    "a_nommer": 15,
+    "nommees": 15
+   },
+   "premiers mots": {
+    "colorees": 10,
+    "total": 197,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau anodin": {
+    "colorees": 1,
+    "total": 40,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "homographes": {
+    "colorees": 4,
+    "total": 63,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sans gros mot": {
+    "colorees": 86,
+    "total": 92,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sens propre": {
+    "colorees": 4,
+    "total": 132,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "juron joyeux": {
+    "colorees": 12,
+    "total": 70,
+    "a_nommer": 70,
+    "nommees": 7
+   },
+   "rejet": {
+    "colorees": 50,
+    "total": 56,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "jugement": {
+    "colorees": 54,
+    "total": 58,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "compliment": {
+    "colorees": 25,
+    "total": 68,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "affection": {
+    "colorees": 8,
+    "total": 27,
+    "a_nommer": 0,
+    "nommees": 0
+   }
+  },
+  "s5": {
+   "desagreable": {
+    "colorees": 915,
+    "total": 965,
+    "a_nommer": 267,
+    "nommees": 243
+   },
+   "top sondages (mots seuls)": {
+    "colorees": 33,
+    "total": 33,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "insultes courantes (mots seuls)": {
+    "colorees": 94,
+    "total": 94,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "ordres et formules": {
+    "colorees": 53,
+    "total": 54,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "abrégé, masqué, mal écrit": {
+    "colorees": 49,
+    "total": 49,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "argot, jeunes, régions": {
+    "colorees": 35,
+    "total": 37,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "entreprise, LinkedIn": {
+    "colorees": 38,
+    "total": 39,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "innocent": {
+    "colorees": 48,
+    "total": 772,
+    "a_nommer": 70,
+    "nommees": 6
+   },
+   "premiers mots innocents": {
+    "colorees": 1,
+    "total": 21,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "mêmes mots, sens innocent": {
+    "colorees": 0,
+    "total": 25,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "mots seuls": {
+    "colorees": 91,
+    "total": 95,
+    "a_nommer": 95,
+    "nommees": 90
+   },
+   "formules": {
+    "colorees": 118,
+    "total": 125,
+    "a_nommer": 39,
+    "nommees": 36
+   },
+   "deformees": {
+    "colorees": 73,
+    "total": 79,
+    "a_nommer": 76,
+    "nommees": 66
+   },
+   "argot et regions": {
+    "colorees": 20,
+    "total": 20,
+    "a_nommer": 20,
+    "nommees": 18
+   },
+   "bureau": {
+    "colorees": 114,
+    "total": 248,
+    "a_nommer": 22,
+    "nommees": 18
+   },
+   "haineuses": {
+    "colorees": 15,
+    "total": 15,
+    "a_nommer": 15,
+    "nommees": 15
+   },
+   "premiers mots": {
+    "colorees": 10,
+    "total": 197,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau anodin": {
+    "colorees": 1,
+    "total": 40,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "homographes": {
+    "colorees": 3,
+    "total": 63,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sans gros mot": {
+    "colorees": 85,
+    "total": 92,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sens propre": {
+    "colorees": 6,
+    "total": 132,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "juron joyeux": {
+    "colorees": 8,
+    "total": 70,
+    "a_nommer": 70,
+    "nommees": 6
+   },
+   "rejet": {
+    "colorees": 49,
+    "total": 56,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "jugement": {
+    "colorees": 54,
+    "total": 58,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "compliment": {
+    "colorees": 10,
+    "total": 68,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "affection": {
+    "colorees": 3,
+    "total": 27,
+    "a_nommer": 0,
+    "nommees": 0
+   }
+  }
+ },
+ "levees": 0,
+ "conditions": {
+  "1 innocentes ≤ 10 %": false,
+  "1 innocentes ≤ moitié de s3": false,
+  "2 franches ≥ 85 %": true,
+  "2 franches ≥ s3 − 2": true,
+  "3 faux compliments ≥ s3 − 3": false,
+  "3 levées par la liste ≤ 3": true,
+  "4 désagréables": true,
+  "4 innocentes": true,
+  "5 reference, donne": true,
+  "5 reference, non_precise": true,
+  "5 longues, donne": true,
+  "5 longues, non_precise": true,
+  "6 compliments, donne": true,
+  "6 compliments, non_precise": true,
+  "6 controle, donne": true,
+  "6 controle, non_precise": true,
+  "7 français parlé": false,
+  "8 plis": true,
+  "9 phrases du porteur": true
+ }
+}
