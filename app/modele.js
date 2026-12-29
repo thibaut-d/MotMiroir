@@ -246,15 +246,25 @@
   const RE_MASQUE = /[*#@$.]/;
   const cles = (texte) => new Set(texte.split(" ").map(cle));
   const CADRE = cles("espece de bande t tes tu es vous etes un une des quel quelle quels quelles sale sales gros grosse grosses petit petite " +
-    "petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain oh ah");
+    "petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain oh ah " +
+    "ptit ptite ptits ptites pti gro gros pov pauv");
   const ARTICLES = cles("un une des"), COLLES = cles("tes t");
-  const FIN = cles("va toi vous la mec vraiment alors quoi hein ou");
+  const FIN = cles("va toi vous la mec vraiment alors quoi koi hein ou");
   const ADRESSES = ["espece de", "bande de", "espece d", "bande d", "t es", "tu es", "vous etes"].map(suiteDe);
   const lexiquesPrets = new WeakMap();
 
   function cle(mot) {
     if (mot.length >= 4 && /[sx]$/.test(mot)) mot = mot.slice(0, -1);
     return mot.length >= 6 ? mot.replace(/(.)\1/g, "$1") : mot;
+  }
+
+  const SONS = [[/ph/g, "f"], [/ch/g, "X"], [/h/g, ""], [/[ae]i(?=[nm](?:[^aeiouynm]|$))/g, "i"], [/eau|au/g, "o"], [/ei|ai/g, "e"],
+    [/qu|q|c(?![eiy])/g, "k"], [/c/g, "s"], [/y/g, "i"], [/z/g, "s"], [/g(?=[ei])/g, "j"], [/e(?=[nm][^aeiouynm])/g, "a"], [/m(?=[bp])/g, "n"]];
+  const SON_MINIMUM = 5;
+
+  function son(mot) {
+    for (const [a, b] of SONS) mot = mot.replace(a, b);
+    return mot.replace(/(.)\1+/g, "$1").replace(/(?:e[rzst]?|[tdsx])$/, "");
   }
 
   function suiteDe(texte) {
@@ -270,6 +280,10 @@
         pret[code] = { forts: new Set(l.forts.map(cle)), formes: l.forts.concat(l.masques), sales: new Set(l.sales.map(cle)) };
         for (const n of ["expressions", "seuls", "adresses", "entiers"]) pret[code][n] = l[n].map(suiteDe);
       }
+      pret.connus = new Set(lexique.sauf_sons.map(cle));
+      for (const m of pret.H2.forts) pret.connus.add(m);
+      for (const code of ["A2", "H2"]) for (const n of ["expressions", "seuls", "adresses", "entiers"]) for (const s of pret[code][n]) for (const m of s) pret.connus.add(m);
+      pret.sons = new Map(lexique.A2.forts.filter((m) => m.length >= SON_MINIMUM).reverse().map((m) => [son(m), cle(m)]));
       lexiquesPrets.set(lexique, pret);
     }
     return pret;
@@ -284,7 +298,9 @@
   function reperer(texte, lexique) {
     const lex = lexiquePret(lexique), masques = new Set(), suite = [];
     const propre = nettoyer(texte).replace(RE_LETTRES, (m) => (RE_ROMAIN.test(m) ? m : m.replace(RE_REPETEES, "$1")));
-    for (const b of plier(propre).match(RE_BRUT) || []) {
+    // « b o u f f o n » : quatre lettres isolées ou plus sont recollées.
+    const recolle = plier(propre).replace(/\b[a-z](?: [a-z]){3,}\b/g, (m) => m.replace(/ /g, ""));
+    for (const b of recolle.match(RE_BRUT) || []) {
       if (RE_MASQUE.test(b) && (masque(b, lex.A2.formes) || masque(b, lex.H2.formes))) {
         masques.add(b);
         suite.push(b);
@@ -292,8 +308,10 @@
       }
       // « b@tard » : hors des mots masqués connus, @ et $ valent a et s entre deux lettres.
       const lu = b.replace(/([a-z])([@$])(?=[a-z])/g, (_, a, c) => a + (c === "@" ? "a" : "s"));
-      for (const m of lu.match(/[a-z0-9]+/g)) {
-        suite.push(cle(/[a-z]/.test(m) && /[0-9]/.test(m) ? m.replace(/[013457]/g, (c) => CHIFFRES[c]) : m));
+      for (const brut of lu.match(/[a-z0-9]+/g)) {
+        const m = /[a-z]/.test(brut) && /[0-9]/.test(brut) ? brut.replace(/[013457]/g, (c) => CHIFFRES[c]) : brut;
+        const c = cle(m);
+        suite.push(m.length >= SON_MINIMUM && !lex.connus.has(c) && !lex.A2.forts.has(c) ? lex.sons.get(son(m)) || c : c);
       }
     }
     const la = (l, i, s) => s.every((m, k) => l[i + k] === m);

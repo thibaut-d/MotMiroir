@@ -19,11 +19,18 @@ _MOT = re.compile(r"[a-z0-9]+(?:[*#@$.]+[a-z0-9]+)*[*#@$]*")
 _MASQUE = re.compile(r"[*#@$.]")
 _CHIFFRES = str.maketrans("013457", "oieast")
 CADRE = frozenset("""espece de bande t tes tu es vous etes un une des quel quelle quels quelles sale sales gros grosse grosses petit petite
-petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain oh ah""".split())
+petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain oh ah
+ptit ptite ptits ptites pti gro gros pov pauv""".split())
 ARTICLES = frozenset("un une des".split())
-FIN = frozenset("va toi vous la mec vraiment alors quoi hein ou".split())
+FIN = frozenset("va toi vous la mec vraiment alors quoi koi hein ou".split())
 ADRESSES = (("espece", "de"), ("bande", "de"), ("espece", "d"), ("bande", "d"), ("t", "es"), ("tu", "es"), ("vous", "etes"))
 COLLES = frozenset(("tes", "t"))  # « tes con » : aussi un possessif, donc seulement si le mot finit la saisie
+
+
+# Remplacements dans l'ordre ; mêmes expressions dans app/modele.js, sans regard en arrière (anciens iPhone).
+SONS = (("ph", "f"), ("ch", "X"), ("h", ""), ("[ae]i(?=[nm](?:[^aeiouynm]|$))", "i"), ("eau|au", "o"), ("ei|ai", "e"), ("qu|q|c(?![eiy])", "k"),
+        ("c", "s"), ("y", "i"), ("z", "s"), ("g(?=[ei])", "j"), ("e(?=[nm][^aeiouynm])", "a"), ("m(?=[bp])", "n"))
+SON_MINIMUM = 5  # lettres ; en dessous, la prononciation rapproche trop de mots
 
 
 def cle(mot):
@@ -31,6 +38,13 @@ def cle(mot):
     if len(mot) >= 4 and mot[-1] in "sx":
         mot = mot[:-1]
     return re.sub(r"(.)\1", r"\1", mot) if len(mot) >= 6 else mot
+
+
+def son(mot):
+    """Prononciation approchée, pour « cretain » ou « enfoirrer ». Trop large pour les mots à double sens (« taré » et « tard »)."""
+    for a, b in SONS:
+        mot = re.sub(a, b, mot)
+    return re.sub("(?:e[rzst]?|[tdsx])$", "", re.sub(r"(.)\1+", r"\1", mot))
 
 
 def _suite(texte):
@@ -46,6 +60,9 @@ def _index(source):
         sortie[code] = {"forts": {cle(m) for m in l["forts"]}, "formes": l["forts"] + l["masques"], "expressions": [_suite(x) for x in l["expressions"]],
                         "seuls": [_suite(x) for x in l["seuls"]], "adresses": [_suite(x) for x in l["adresses"]],
                         "entiers": [_suite(x) for x in l["entiers"]], "sales": {cle(m) for m in l["sales"]}}
+    listes = [sortie[c][n] for c in ("A2", "H2") for n in ("expressions", "seuls", "adresses", "entiers")]
+    sortie["connus"] = {cle(m) for m in lex["sauf_sons"]} | sortie["H2"]["forts"] | {m for l in listes for s in l for m in s}
+    sortie["sons"] = {son(m): cle(m) for m in reversed(lex["A2"]["forts"]) if len(m) >= SON_MINIMUM}
     return sortie
 
 
@@ -64,7 +81,9 @@ def _commence(mots, i, suites):
 def reperer(texte, lexique):
     """Codes trouvés, parmi A2 et H2. `texte` a déjà perdu ses citations ; `lexique` est le contenu de injures.json."""
     lex = _index(json.dumps(lexique, ensure_ascii=False))
-    bruts = _MOT.findall(_plier(_LETTRES.sub(_reduire, nettoyer(texte))))
+    # « b o u f f o n » : quatre lettres isolées ou plus sont recollées.
+    colle_lettres = re.sub(r"\b[a-z](?: [a-z]){3,}\b", lambda m: m[0].replace(" ", ""), _plier(_LETTRES.sub(_reduire, nettoyer(texte))), flags=re.ASCII)
+    bruts = _MOT.findall(colle_lettres)
     mots, masques = [], []
     for b in bruts:
         if _MASQUE.search(b) and any(_masque(b, lex[c]["formes"]) for c in ("A2", "H2")):
@@ -74,7 +93,9 @@ def reperer(texte, lexique):
         # « b@tard » : hors des mots masqués connus, @ et $ valent a et s entre deux lettres.
         b = re.sub("(?<=[a-z])[@$](?=[a-z])", lambda m: "a" if m[0] == "@" else "s", b)
         for m in re.findall("[a-z0-9]+", b):
-            mots.append(cle(m.translate(_CHIFFRES) if re.search("[a-z]", m) and re.search("[0-9]", m) else m))
+            m = m.translate(_CHIFFRES) if re.search("[a-z]", m) and re.search("[0-9]", m) else m
+            c = cle(m)
+            mots.append(lex["sons"].get(son(m), c) if len(m) >= SON_MINIMUM and c not in lex["connus"] and c not in lex["A2"]["forts"] else c)
     mots = tuple(mots)
     i, gardes = 0, []
     while i < len(mots):

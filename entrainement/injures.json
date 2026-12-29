@@ -451,6 +451,8 @@
    "boches",
    "bouffon",
    "bouffons",
+   "boufon",
+   "boufons",
    "boulet",
    "boulets",
    "bourricot",
@@ -502,11 +504,13 @@
    "cornichon",
    "couillon",
    "couillons",
+   "couyon",
    "crapule",
    "crapules",
    "cretinus",
    "crosseur",
    "cul",
+   "debil",
    "debile",
    "debiles",
    "dechet",
@@ -544,13 +548,16 @@
    "goujats",
    "gredin",
    "gredins",
+   "gro por",
    "gros cave",
+   "gros por",
    "guidoune",
    "guignol",
    "guignols",
    "harpie",
    "has been",
    "hysterique",
+   "idio",
    "idiot",
    "idiote",
    "idiotes",
@@ -651,12 +658,14 @@
    "sale bete",
    "sangsue",
    "sociopathe",
+   "stupid",
    "stupide",
    "stupides",
    "suceuse",
    "ta race",
    "taborniau",
    "tabornio",
+   "tach",
    "tapette",
    "tapettes",
    "tare",
@@ -747,6 +756,7 @@
    "singe",
    "sorciere",
    "tache",
+   "tachon",
    "tanche",
    "tata",
    "tete a claques",
@@ -774,6 +784,10 @@
    "feignants",
    "ferme la",
    "fermez la",
+   "gras du bide",
+   "gros lourd",
+   "gros sac",
+   "grosse vache",
    "horrible",
    "hypocrite",
    "hypocrites",
@@ -904,7 +918,11 @@
    "voleur",
    "youpin"
   ],
-  "masques": []
+  "masques": [
+   "con",
+   "conne",
+   "cons"
+  ]
  },
  "H2": {
   "forts": [
@@ -1102,5 +1120,10 @@
   "merde pour ton",
   "pute borgne",
   "tout pour ta gueule"
+ ],
+ "sauf_sons": [
+  "cabas",
+  "hostie",
+  "salo"
  ]
 }

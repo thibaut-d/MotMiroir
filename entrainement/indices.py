@@ -8,7 +8,7 @@ Usage : python -m entrainement.indices trier DOSSIER          (5 plis, toutes le
         python -m entrainement.indices finir-familier DOSSIER QUANTITES.json SORTIE.json
         python -m entrainement.indices finir-prudence DOSSIER SORTIE.json [C]
         python -m entrainement.indices finir-compliments DOSSIER MODELE_EN_LIGNE.js SORTIE.json [x | y]
-        python -m entrainement.indices finir-destinataire DOSSIER SORTIE.json [z0 | z | s1]   (contre le modèle livré, y ; le contrôle neuf reste fermé)
+        python -m entrainement.indices finir-destinataire DOSSIER SORTIE.json [z0 | z | s1 | s2]   (contre le modèle livré, y ; le contrôle neuf reste fermé)
         python -m entrainement.indices adopter DOSSIER   (w : modèle livré, livre.json et 25 mesures ; reprend les plis du dossier)
 Règles : docs/superpowers/specs/2026-12-24-indices-design.md et 2026-12-26-familier-design.md
 """
@@ -339,7 +339,7 @@ def finir_destinataire(dossier, sortie, v="z0"):
         mesures = {"y": [stockes[str(n)] for n in range(25)], v: list(e.map(detailler_pli, regles, [f[1] for f in faits], ["mspw"] * 25))}
     chemin = str(Path(dossier) / f"{v}.js")
     final = ca.raisons_au_seuil(ca.au_seuil(neufs[None].result()[0], seuil), raison)
-    if v == "s1":  # la liste d'injures fait partie du candidat ; les plis, eux, jugent le modèle seul
+    if v in ("s1", "s2"):  # la liste d'injures fait partie du candidat ; les plis, eux, jugent le modèle seul
         from entrainement.injures import lire as lire_injures
         final = {**final, "injures": lire_injures()}
     exporter(final, chemin)
@@ -443,7 +443,7 @@ def apprendre_reference(numero):
     return noter_rouge(modele, evaluation, traits_v2), noter_raisons(modele, evaluation, traits_v2)
 
 
-SANS_DESTINATAIRE = ("z0", "z", "s1")  # « non précisé » n'est plus un indice ; un destinataire connu est appris avec et sans
+SANS_DESTINATAIRE = ("z0", "z", "s1", "s2")  # « non précisé » n'est plus un indice ; un destinataire connu est appris avec et sans
 
 
 def sans_destinataire(donnees, familles="mspw", min_df=2):
