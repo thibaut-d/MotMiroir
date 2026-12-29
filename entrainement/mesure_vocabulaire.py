@@ -33,8 +33,9 @@ from entrainement.validation_croisee import REGLAGES, donnees_du_pli, plis, repe
 N = mv.C + "vocabulaire/"
 EN_LIGNE, LIVRE = "N+llm+ajout-n", "app/modele-donnees.js"
 DIVERSES = ("s", "t")  # q plus le lot « diversite » : chaque phrase pèse comme aujourd'hui (s), ou l'ajout garde le poids total qu'il a dans q (t)
-FAMILIERES = ("w", "x", "y", "z0", "z", "s1", "s2", "s4", "s5")  # u plus le lot « familier » ; x ajoute les compliments, y leur second lot ; z0 apprend y aussi sans destinataire (indices.py), z ajoute le lot « jugements », s1 le lot « saisies »
+FAMILIERES = ("w", "x", "y", "z0", "z", "s1", "s2", "s4", "s5", "s6")  # u plus le lot « familier » ; x ajoute les compliments, y leur second lot ; z0 apprend y aussi sans destinataire (indices.py), z ajoute le lot « jugements », s1 le lot « saisies »
 POIDS_COURTES = 12  # règle : 2026-12-29-eloges-design.md
+POIDS_IMAGES = 4  # règle : 2026-12-30-images-apprises-design.md
 LONGUES = ("u", "v")  # s plus le lot « longues » : même choix de poids que s et t
 VARIANTES = {"q": None, "r": 1.5}  # poids total de l'ajout, rapporté à la base ; None : chaque phrase pèse comme aujourd'hui
 ANCIENS = ("ancien", "menaces", "parle")
@@ -71,18 +72,20 @@ def preparer(variante, numero=None):
         voc += vocabulaire(C + "longues/apprentissage.jsonl", "longue")
     if variante in FAMILIERES:
         voc += vocabulaire(C + "familier/apprentissage.jsonl", "familiere")
-    if variante in ("x", "y", "z0", "z", "s1", "s2", "s4", "s5"):
+    if variante in ("x", "y", "z0", "z", "s1", "s2", "s4", "s5", "s6"):
         voc += vocabulaire(C + "compliments/apprentissage.jsonl", "compliment")
-    if variante in ("y", "z0", "z", "s1", "s2", "s4", "s5"):
+    if variante in ("y", "z0", "z", "s1", "s2", "s4", "s5", "s6"):
         voc += vocabulaire(C + "compliments2/apprentissage.jsonl", "compliment-2")
-    if variante in ("z", "s1", "s2", "s4", "s5"):
+    if variante in ("z", "s1", "s2", "s4", "s5", "s6"):
         voc += vocabulaire(C + "jugements/apprentissage.jsonl", "jugement")
-    if variante in ("s1", "s2", "s4", "s5"):
+    if variante in ("s1", "s2", "s4", "s5", "s6"):
         voc += vocabulaire(C + "saisies/apprentissage.jsonl", "saisie")
-    if variante in ("s2", "s4", "s5"):
+    if variante in ("s2", "s4", "s5", "s6"):
         voc += vocabulaire(C + "saisies2/apprentissage.jsonl", "saisie-2")
-    if variante in ("s4", "s5"):
+    if variante in ("s4", "s5", "s6"):
         voc += vocabulaire(C + "saisies4/apprentissage.jsonl", "saisie-4")
+    if variante == "s6":
+        voc += vocabulaire(C + "saisies7/apprentissage.jsonl", "saisie-7")
     originaux, donnees, evaluation = donnees_du_pli(
         exs, messages if numero is None else plis(messages)[numero][0], EN_LIGNE,
         variantes_llm(V1 + "augmentation/positifs/positifs.jsonl"), numero or 0,
@@ -96,8 +99,10 @@ def preparer(variante, numero=None):
     gardees = n - len(voc) + avant if variante in ("t", "v") else n  # phrases qui fixent le poids total
     part = (VARIANTES.get(variante, None if variante in DIVERSES + LONGUES + FAMILIERES else 1.5) or 1.5 * gardees / (n - len(voc))) / 1.5
     donnees = [{**e, "poids": e["poids"] * part} if str(e["message"]).startswith(AJOUTS) else e for e in donnees]
-    if variante == "s5":  # phrases très courtes et très probables : quelques indices chacune, donc un poids plus fort
+    if variante in ("s5", "s6"):  # phrases très courtes et très probables : quelques indices chacune, donc un poids plus fort
         donnees = [{**e, "poids": e["poids"] * POIDS_COURTES} if str(e["message"]).startswith("saisie-4-") else e for e in donnees]
+    if variante == "s6":
+        donnees = [{**e, "poids": e["poids"] * POIDS_IMAGES} if str(e["message"]).startswith("saisie-7-") else e for e in donnees]
     return originaux, donnees, evaluation
 
 
