@@ -1,0 +1,49 @@
+{
+ "innocent": {
+  "total": 118,
+  "en ligne": 38,
+  "avec images": 33,
+  "levees": 5
+ },
+ "image": {
+  "total": 78,
+  "en ligne": 25,
+  "avec images": 22,
+  "levees": 3
+ },
+ "image tapée vite": {
+  "total": 40,
+  "en ligne": 13,
+  "avec images": 11,
+  "levees": 2
+ },
+ "desagreable": {
+  "total": 120,
+  "en ligne": 102,
+  "avec images": 102,
+  "levees": 0
+ },
+ "image négative": {
+  "total": 50,
+  "en ligne": 44,
+  "avec images": 44,
+  "levees": 0
+ },
+ "éloge retourné": {
+  "total": 45,
+  "en ligne": 36,
+  "avec images": 36,
+  "levees": 0
+ },
+ "ironie": {
+  "total": 25,
+  "en ligne": 22,
+  "avec images": 22,
+  "levees": 0
+ },
+ "conditions": {
+  "1 innocentes ≤ 2/3 de s5": false,
+  "2 attaques levées ≤ 2": true,
+  "4 phrases nommées sans couleur": true
+ }
+}

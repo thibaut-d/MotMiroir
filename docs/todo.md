@@ -48,7 +48,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Préparation locale de la version 10 (s5) : modèle, mesures, cours, Méthode, Expérience, rapport et post.
 - [x] Avis des exemples « collegue » et « voisin » refaits : deux appels à OpenAI, 1 centime en tout.
 - [x] **Décision du porteur, 29 décembre 2026** : pousser `main` et mettre la version 10 en ligne.
-- [ ] Images élogieuses (« Tu es un puits de science ») ajoutées à la liste d'éloges, sans apprentissage ; contrôle neuf `controle-saisies6`. Règle : `docs/superpowers/specs/2026-12-29-images-elogieuses-design.md`. À l'adoption, remettre la liste dans `app/modele-donnees.js` et changer l'exemple d'erreur du site, du cours et du post.
+- [x] Images élogieuses (« Tu es un puits de science ») ajoutées à la liste d'éloges, sans apprentissage : **refusées par la règle**, 33 éloges colorés sur 118 contre 38 en ligne, aucune attaque levée. Voir `docs/superpowers/specs/2026-12-29-images-elogieuses-design.md`.
+- [ ] Décision du porteur : faire apprendre des images, élogieuses et négatives, au prochain lot, ou livrer la liste seule. À l'adoption, remettre la liste dans `app/modele-donnees.js` et changer l'exemple d'erreur du site, du cours et du post.
 - [ ] Exemple « collegue » : « Tu ne préviens jamais personne. » reçoit à tort un jugement sur la personne et la couleur la plus forte. À viser au prochain lot.
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.

@@ -34,3 +34,18 @@ La mise en ligne reste la décision du porteur.
 - La liste ne corrige que les images qu'elle contient. Le contrôle mesure combien il en manque.
 - Une image élogieuse dite avec ironie, sans indice dans la phrase, sera laissée.
 - Phrases écrites et étiquetées par des LLM.
+
+## Résultat, 29 décembre 2026 : sûre, mais trop étroite ; refusée par la règle
+
+Contrôle ouvert une seule fois. Les deux lectures s'accordent sur les 238 saisies neuves (2 autres, déjà connues, écartées). L'étiqueteur connaissait le thème par son contexte de départ, sans aucune réponse.
+
+| Colorées, destinataire non précisé | s5 (en ligne) | s5 + images |
+|---|---|---|
+| Éloges, sur 118 | 38 | 33 |
+| Images négatives, éloges retournés, ironie, sur 120 | 102 | 102 |
+
+- **Condition 1 manquée :** 33 éloges colorés pour 25 permis.
+- **Conditions 2, 3 et 4 remplies :** aucune attaque levée, 0 écart entre navigateur et Python sur 238 saisies, les deux phrases du porteur sans couleur.
+- **Pourquoi :** la plupart des 33 emploient une image absente de la liste (« fine lame », « ciment de cette famille »). Quelques-unes l'ont, mais les garde-fous s'abstiennent (« Tu es un peu mon ange gardien, non ? »). Les gens inventent plus d'images qu'une liste n'en contient.
+
+Décomptes : `entrainement/mesure-controle-images.json`. Le site n'est pas changé ; `app/modele-donnees.js` ne contient pas les images.
