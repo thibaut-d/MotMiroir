@@ -1816,5 +1816,139 @@
    "conseil": "Vous pouvez garder le constat précis des aboiements et indiquer leur effet concret sur vous. Pour favoriser une solution, vous gagneriez à formuler une demande claire en laissant place à une réponse, sans alternative menaçante ni remerciement sarcastique.",
    "alerte": "aucune"
   }
+ },
+ {
+  "nom": "exemple:collegue",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-29",
+  "cout": 7874,
+  "cout_connu": true,
+  "duree": 6.7,
+  "erreur": null,
+  "demande": {
+   "registre": "professionnel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Salut Karim.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Tu arrives toujours en retard aux réunions.",
+     "signale": [
+      "B3"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Tu ne préviens jamais personne.",
+     "signale": [
+      "A1",
+      "B3",
+      "B4"
+     ]
+    },
+    {
+     "n": 4,
+     "texte": "Est-ce qu'on peut en parler cet après-midi ?",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous généralisez les retards avec « toujours », ce qui risque de détourner la discussion vers les exceptions."
+    },
+    {
+     "n": 3,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous formulez un constat absolu avec « jamais personne », qui peut être reçu comme un reproche excessif."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous proposez clairement un échange, ce qui facilite la discussion. Pour que votre remarque soit mieux entendue dans ce cadre professionnel, vous pouvez vous appuyer sur des retards précis et indiquer ce que vous attendez concernant la ponctualité et la façon de prévenir.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "exemple:voisin",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-29",
+  "cout": 2365,
+  "cout_connu": true,
+  "duree": 6.6,
+  "erreur": null,
+  "demande": {
+   "registre": "formel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Soit vous le faites taire, soit j'appelle la mairie.",
+     "signale": [
+      "D1"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Merci d'avance pour votre immense sens du respect.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "D1",
+      "D2"
+     ],
+     "remarque": "Vous présentez le recours à la mairie comme une menace dans une alternative qui ferme la discussion."
+    },
+    {
+     "n": 3,
+     "verdict": "manque",
+     "criteres": [
+      "F1"
+     ],
+     "remarque": "Vous semblez louer le respect de votre voisin, mais le contexte donne à ce compliment une tonalité sarcastique."
+    }
+   ],
+   "conseil": "Vous exposez clairement le problème et sa durée. Pour favoriser une résolution, vous pourriez préciser les horaires concernés et demander une mesure concrète tout en laissant une place à l'échange. Vous gagneriez à éviter l'alternative menaçante et le compliment ironique, qui risquent de braquer votre voisin.",
+   "alerte": "aucune"
+  }
  }
 ]

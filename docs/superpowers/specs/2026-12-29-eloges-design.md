@@ -65,4 +65,4 @@ Les autres sont remplies, parité comprise (4 125 textes, aucune différence). H
 
 ## Décision, 29 décembre 2026
 
-Le porteur adopte s5 par exception (version 10), malgré les trois conditions manquées. L'accord couvre l'adoption et la préparation locale ; le push, la mise en ligne et les appels à OpenAI restent à autoriser.
+Le porteur adopte s5 par exception (version 10), malgré les trois conditions manquées. Il a ensuite autorisé les deux avis à refaire avec OpenAI, le push et la mise en ligne.

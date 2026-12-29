@@ -28,7 +28,9 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 3,
       "texte": "Tu ne préviens jamais personne.",
       "signale": [
-       "B3"
+       "A1",
+       "B3",
+       "B4"
       ]
      },
      {
@@ -52,7 +54,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous présentez les retards comme systématiques, ce qui risque de déplacer la discussion vers les exceptions."
+      "remarque": "Vous généralisez les retards avec « toujours », ce qui risque de détourner la discussion vers les exceptions."
      },
      {
       "n": 3,
@@ -60,7 +62,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous affirmez une absence totale de prévenance, ce qui peut être reçu comme un reproche excessif."
+      "remarque": "Vous formulez un constat absolu avec « jamais personne », qui peut être reçu comme un reproche excessif."
      },
      {
       "n": 4,
@@ -69,7 +71,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous pouvez appuyer votre remarque sur des réunions précises et indiquer les conséquences concrètes des retards ou de l'absence de préavis. Vous proposez déjà un échange cet après-midi, ce qui ouvre utilement la discussion.",
+    "conseil": "Vous proposez clairement un échange, ce qui facilite la discussion. Pour que votre remarque soit mieux entendue dans ce cadre professionnel, vous pouvez vous appuyer sur des retards précis et indiquer ce que vous attendez concernant la ponctualité et la façon de prévenir.",
     "alerte": "aucune"
    }
   }
@@ -160,9 +162,7 @@ window.MOTMIROIR_EXEMPLES = [
      {
       "n": 1,
       "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines.",
-      "signale": [
-       "B3"
-      ]
+      "signale": []
      },
      {
       "n": 2,
@@ -182,9 +182,9 @@ window.MOTMIROIR_EXEMPLES = [
     "phrases": [
      {
       "n": 1,
-      "verdict": "fausse_alerte",
+      "verdict": "rien",
       "criteres": [],
-      "remarque": "Vous décrivez une fréquence sur une période précise, sans généralisation excessive si ce constat est exact."
+      "remarque": ""
      },
      {
       "n": 2,
@@ -199,13 +199,12 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 3,
       "verdict": "manque",
       "criteres": [
-       "F1",
-       "A1"
+       "F1"
       ],
-      "remarque": "Vous semblez ironiser sur le respect de votre voisin, ce qui risque de transformer votre plainte en attaque personnelle."
+      "remarque": "Vous semblez louer le respect de votre voisin, mais le contexte donne à ce compliment une tonalité sarcastique."
      }
     ],
-    "conseil": "Vous pouvez garder le constat précis des aboiements et indiquer leur effet concret sur vous. Pour favoriser une solution, vous gagneriez à formuler une demande claire en laissant place à une réponse, sans alternative menaçante ni remerciement sarcastique.",
+    "conseil": "Vous exposez clairement le problème et sa durée. Pour favoriser une résolution, vous pourriez préciser les horaires concernés et demander une mesure concrète tout en laissant une place à l'échange. Vous gagneriez à éviter l'alternative menaçante et le compliment ironique, qui risquent de braquer votre voisin.",
     "alerte": "aucune"
    }
   }

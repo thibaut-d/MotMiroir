@@ -46,8 +46,9 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Compliments au réglage par défaut (variante **s5**, 29 décembre 2026) : **refusée par la règle**, malgré un gain. Compliments colorés à tort : 26 sur 110 contre 42 en ligne ; 5 faux compliments repérés de moins, 5 anodines du français parlé de plus. Voir `docs/superpowers/specs/2026-12-29-eloges-design.md`.
 - [x] Décision du porteur, 29 décembre 2026 : adopter s5 par exception et préparer la mise en ligne en local, sans pousser ni toucher au site.
 - [x] Préparation locale de la version 10 (s5) : modèle, mesures, cours, Méthode, Expérience, rapport et post.
-- [ ] Refaire l'avis enregistré des exemples « collegue » et « voisin » : le modèle n'y signale plus les mêmes critères. Deux appels payants à OpenAI, accord du porteur nécessaire. `outils.preparer_site` refuse le site d'ici là.
-- [ ] Décision du porteur : pousser `main` et mettre la version 10 en ligne.
+- [x] Avis des exemples « collegue » et « voisin » refaits : deux appels à OpenAI, 1 centime en tout.
+- [x] **Décision du porteur, 29 décembre 2026** : pousser `main` et mettre la version 10 en ligne.
+- [ ] Exemple « collegue » : « Tu ne préviens jamais personne. » reçoit à tort un jugement sur la personne et la couleur la plus forte. À viser au prochain lot.
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
