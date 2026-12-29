@@ -8,7 +8,7 @@ from entrainement.controle_saisies import neuf
 from entrainement.entrainer import exporter
 from entrainement.inference import charger_modele
 from entrainement.injures import lire
-from outils.saisies import accorder, melanger, trier
+from outils.saisies import accorder, melanger, reprises, trier
 
 
 class Saisies(unittest.TestCase):
@@ -21,6 +21,10 @@ class Saisies(unittest.TestCase):
         self.assertEqual([x["id"] for x in s], list(range(1, 40)))
         self.assertNotEqual([x["texte"] for x in s], sorted((x["texte"] for x in s), key=int))
         self.assertEqual({x["numero"]: x["texte"] for x in p if not x["rejets"]}, {x["id"]: x["texte"] for x in s})
+
+    def test_reprises(self):
+        lots = [[{"id": 1, "texte": "a", "rejets": ["déjà connue"]}, {"id": 2, "texte": "b", "rejets": []}], [{"id": 1, "texte": "c", "rejets": ["déjà connue"]}]]
+        self.assertEqual([(p["id"], p["texte"], p["rejets"]) for p in reprises(lots)], [(1001, "a", []), (2001, "c", [])])
 
     def test_accord(self):
         p = [{"id": 1, "attendu": "innocent", "critere": None, "rejets": []}, {"id": 2, "attendu": "innocent", "critere": None, "rejets": ["déjà connue"]}]

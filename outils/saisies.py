@@ -1,7 +1,7 @@
 """Saisies très courtes : lot à apprendre et contrôle neuf.
 
-Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2 | 3]   (2 : second lot et second contrôle ; 3 : contrôle du seuil, sans lot)
-Règles : docs/superpowers/specs/2026-12-29-saisies-courtes-design.md et 2026-12-29-saisies-courtes-2-design.md. N'affiche que des décomptes.
+Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2 | 3 | 4]   (2 : second lot et second contrôle ; 3 : contrôle du seuil, sans lot ; 4 : compliments et rejets)
+Règles : docs/superpowers/specs/2026-12-29-saisies-courtes-design.md 2026-12-29-saisies-courtes-2-design.md et 2026-12-29-compliments-rejets-courts-design.md. N'affiche que des décomptes.
 """
 import random
 import sys
@@ -14,8 +14,9 @@ from outils.complement import PUBLIC, _ecrire, _lire
 
 ESSAIS = PUBLIC.parent / "premiers-essais"
 VUS = {"": [], "2": [PUBLIC / "saisies", PUBLIC.parent / "controle-saisies"]}  # jeux courts qu'un lot ne doit pas répéter
-DEJA = {"": [], "2": ["controle-saisies"], "3": ["controle-saisies", "controle-saisies2"]}  # contrôles déjà ouverts
-SANS_PROBLEME = ("premiers mots", "sens propre", "juron joyeux", "bureau", "innocente voisine")
+DEJA = {"": [], "2": ["controle-saisies"], "3": ["controle-saisies", "controle-saisies2"], "4": ["controle-saisies", "controle-saisies2", "controle-saisies3"]}  # contrôles déjà ouverts
+SANS_PROBLEME = ("premiers mots", "sens propre", "juron joyeux", "bureau", "innocente voisine", "compliment", "affection")
+EN_SERVICE = ("reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements")  # bases qui jugent encore
 LONGUE = 5  # à partir de cinq mots, la ressemblance suffit ; en dessous, seule l'identité écarte
 
 
@@ -34,6 +35,11 @@ def trier(phrases, connues):
         ensembles.append(_mots(p))
         sortie.append({**p, "rejets": rejets})
     return sortie
+
+
+def reprises(lots):
+    """Phrases des lots précédents écartées parce qu'un banc, depuis ouvert, les contenait : les plus courantes, justement."""
+    return [{**p, "id": 1000 * n + p["id"], "rejets": []} for n, l in enumerate(lots, 1) for p in l if p["rejets"] == ["déjà connue"]]
 
 
 def melanger(phrases, graine=2129):
@@ -57,8 +63,14 @@ def accorder(phrases, notes):
 def main(action, numero=""):
     lot, controle = PUBLIC / f"saisies{numero}", PUBLIC.parent / f"controle-saisies{numero}"
     if action == "reunir-lot":
-        vus = [p for d in (ESSAIS, *VUS[numero]) for f in d.glob("*.jsonl") for p in rf._jsonl(f)]
-        phrases = trier([p for f in sorted(lot.glob("redaction*.json")) for p in _lire(f)], vus)
+        nouvelles = [p for f in sorted(lot.glob("redaction*.json")) for p in _lire(f)]
+        if numero == "4":  # les bancs déjà ouverts n'écartent plus rien ; ce qui est appris et ce qui juge encore, si
+            lots = [rf._jsonl(PUBLIC / d / "apprentissage.jsonl") for d in ("saisies", "saisies2")]
+            vus = [p for l in lots for p in l if not p["rejets"]] + [p for d in EN_SERVICE for f in (PUBLIC.parent / d).glob("*.jsonl") for p in rf._jsonl(f) if "texte" in p]
+            nouvelles += reprises(lots)
+        else:
+            vus = [p for d in (ESSAIS, *VUS[numero]) for f in d.glob("*.jsonl") for p in rf._jsonl(f)]
+        phrases = trier(nouvelles, vus)
         for p in phrases:
             if bool(p["criteres"]) == (p["famille"] in SANS_PROBLEME):
                 raise ValueError(f"critères incohérents : {p['id']}")
