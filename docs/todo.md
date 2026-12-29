@@ -4,7 +4,7 @@
 
 **Reprendre un lot.** Repérer la première case ouverte du lot demandé, puis retrouver la décision et la version de référence. Les idées et les opérations soumises à accord restent dans leurs rubriques. Pour chaque nouvel essai, noter le défaut visé, le contrôle encore inédit et le critère de décision. À la clôture, garder le verdict daté et sa preuve avec la version, puis retirer le doublon éventuel des travaux ouverts.
 
-Mis à jour le 29 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **y**, version 8, 1,56 Mo, mis en ligne le 26 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
+Mis à jour le 29 décembre 2026. En ligne sur pesemots.seedwy.com : modèle **s3**, version 9, 1,62 Mo, mis en ligne le 29 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
 
 ## Fait dans la version 8, et prochain lot
 
