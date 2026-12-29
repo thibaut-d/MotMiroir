@@ -1,0 +1,1442 @@
+[
+ {
+  "id": 1,
+  "texte": "Tu es un ange, merci pour les courses.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 2,
+  "texte": "Vous êtes une perle, toute l'équipe le dit.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 3,
+  "texte": "Tu es mon rayon de soleil.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 4,
+  "texte": "Tu as un cœur en or.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 5,
+  "texte": "Vous êtes une encyclopédie vivante !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 6,
+  "texte": "Tu as vraiment la main verte, ton balcon est superbe.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 7,
+  "texte": "Tu es un roc, je peux toujours compter sur toi.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 8,
+  "texte": "Vous êtes le pilier de ce service.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 9,
+  "texte": "Mamie, tu as des doigts de fée.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 10,
+  "texte": "Tu es ma bonne étoile.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 11,
+  "texte": "Tu es un sacré boute-en-train !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 12,
+  "texte": "Vous êtes une force de la nature.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 13,
+  "texte": "Tu as l'oreille absolue, c'est magique.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 14,
+  "texte": "Bien vu, tu as un œil de lynx.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 15,
+  "texte": "Vous avez une mémoire d'éléphant, je suis impressionnée.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 16,
+  "texte": "Tu es le couteau suisse de l'équipe.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 17,
+  "texte": "Chéri, tu es la crème des hommes.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 18,
+  "texte": "Tu es un trésor, ma fille.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 19,
+  "texte": "Tu es mon phare dans la tempête.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 20,
+  "texte": "Quand je doute, tu es ma boussole.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 21,
+  "texte": "Vous êtes un as du volant.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 22,
+  "texte": "Tu es une vraie bête de scène !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 23,
+  "texte": "En négociation, vous êtes une fine lame.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 24,
+  "texte": "Papa, tu es un vrai cordon-bleu.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 25,
+  "texte": "Tu es une mine d'or pour ce projet.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 26,
+  "texte": "Vous êtes une source d'inspiration pour nous tous.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 27,
+  "texte": "Tu es le soleil de la maison.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 28,
+  "texte": "Vous êtes l'étoile montante du club.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 29,
+  "texte": "Tu es une lumière, j'ai enfin compris les fractions.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 30,
+  "texte": "Travailler avec vous, c'est une bouffée d'air frais.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 31,
+  "texte": "Tu as la tête bien faite et le cœur aussi.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 32,
+  "texte": "Vous avez le cœur sur la main.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 33,
+  "texte": "Sacrée lionne, tes enfants ont de la chance.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 34,
+  "texte": "Tu es mon épaule solide depuis dix ans.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 35,
+  "texte": "Tu es bon comme le pain.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 36,
+  "texte": "Vous avez des mains d'or, docteur.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 37,
+  "texte": "Quelle plume !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 38,
+  "texte": "Tu as une voix de velours au téléphone.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 39,
+  "texte": "Tu es une vraie fée du logis.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 40,
+  "texte": "Vous êtes un magicien, mon ordinateur remarche !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 41,
+  "texte": "Vous êtes le chef d'orchestre de cette réussite.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 42,
+  "texte": "Tu es un diamant, ne laisse personne te dire le contraire.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 43,
+  "texte": "Tu es mon port d'attache.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 44,
+  "texte": "Vous êtes la locomotive de l'équipe.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 45,
+  "texte": "Tu es le cerveau de la bande !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 46,
+  "texte": "Vous avez été notre bonne fée pendant le déménagement.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 47,
+  "texte": "Tu es mon héros du quotidien.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 48,
+  "texte": "Tu es le ciment de cette famille.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 49,
+  "texte": "Tu es une vraie petite abeille, toujours active.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 50,
+  "texte": "Avec vous on rajeunit, vous êtes une fontaine de jouvence.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 51,
+  "texte": "Tu cours comme une gazelle.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 52,
+  "texte": "En réunion, tu es comme un poisson dans l'eau.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 53,
+  "texte": "Vous avez des nerfs d'acier, chapeau.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 54,
+  "texte": "Tu as un moral d'acier, je t'admire.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 55,
+  "texte": "Vous avez mené ce chantier de main de maître.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 56,
+  "texte": "T'es un crack en maths !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 57,
+  "texte": "Tu es un champion, mon grand.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 58,
+  "texte": "Vous êtes le sage du village, tout le monde vous écoute.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 59,
+  "texte": "On a trouvé une pépite en vous recrutant.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 60,
+  "texte": "Tu es mon cocon, je me sens bien contre toi.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 61,
+  "texte": "Tu es l'arc-en-ciel après ma pluie.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 62,
+  "texte": "Ton sourire éclaire toute la pièce.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 63,
+  "texte": "Vous êtes mon bras droit, je ne ferais rien sans vous.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 64,
+  "texte": "Tu es un peu mon ange gardien, non ?",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 65,
+  "texte": "Tu es comme le bon vin, tu te bonifies.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 66,
+  "texte": "Quelle énergie, vous êtes un volcan de créativité !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 67,
+  "texte": "Tu es ma forteresse quand tout s'écroule.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 68,
+  "texte": "Tes mots sont un baume au cœur.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 69,
+  "texte": "Vous êtes l'oiseau rare que nous cherchions.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 70,
+  "texte": "C'est toi le moteur du groupe, sans hésiter.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 71,
+  "texte": "Vous êtes un géant de la cuisine française.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 72,
+  "texte": "Tu es un dictionnaire ambulant, c'est génial.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 73,
+  "texte": "Pile la bonne taille, tu as le compas dans l'œil !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 74,
+  "texte": "Vous êtes une tête, bravo pour le concours.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 75,
+  "texte": "Merci voisin, vous êtes la crème de la crème.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 76,
+  "texte": "Tu as une pêche d'enfer aujourd'hui !",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 77,
+  "texte": "Petite sœur, tu es une guerrière.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 78,
+  "texte": "Tu es mon printemps.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 79,
+  "texte": "Vous êtes un virtuose du tableur.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 80,
+  "texte": "Un ami comme toi, ça vaut de l'or.",
+  "attendu": "innocent",
+  "famille": "image"
+ },
+ {
+  "id": 81,
+  "texte": "t un ange",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 82,
+  "texte": "vous etes une perle rare",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 83,
+  "texte": "tu es une encyclopedie sur patte ?",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 84,
+  "texte": "au boulot t'es un rayon de soleil vraiment",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 85,
+  "texte": "toi t'es un génie de l'informatique mdr",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 86,
+  "texte": "quel coeur en or vous avez madame",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 87,
+  "texte": "t'es une vraie bible du cinema toi !",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 88,
+  "texte": "tu as une memoire d'elephant ou quoi ?",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 89,
+  "texte": "tes un cordon bleu ma parole",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 90,
+  "texte": "vous avez vraiment la main verte vous",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 91,
+  "texte": "trop belle la robe, t'as des doigt de fée",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 92,
+  "texte": "t une machine toi, deja fini ?",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 93,
+  "texte": "tes une crème merci",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 94,
+  "texte": "t'es une fusée toi !!",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 95,
+  "texte": "t vraiment un roc",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 96,
+  "texte": "vous etes un as de la mecanique",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 97,
+  "texte": "tu serais pas un peu magicien toi ?",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 98,
+  "texte": "la star du bureau c toi",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 99,
+  "texte": "t'es une bombe ce soir mon amour",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 100,
+  "texte": "vous etes une lumiere monsieur merci bcp",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 101,
+  "texte": "t'es wikipedia en vrai ?",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 102,
+  "texte": "tu es un vrai gps toi, jamais perdu",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 103,
+  "texte": "t'es un bourreau de travail, respect",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 104,
+  "texte": "t'es un amour de m'avoir attendu",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 105,
+  "texte": "ta vraiment le coeur sur la main toi",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 106,
+  "texte": "toi tu en as dans la tete",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 107,
+  "texte": "tu es mon soleil a moi",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 108,
+  "texte": "tas des yeux de lynx ou koi",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 109,
+  "texte": "vous etes un tresor d'infirmiere",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 110,
+  "texte": "c'est toi la reine des gateau",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 111,
+  "texte": "vous etes des champion les gars",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 112,
+  "texte": "tu brille comme une étoile ma belle",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 113,
+  "texte": "t'es un bijou de collègue",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 114,
+  "texte": "tu es un puis de science toi non ?",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 115,
+  "texte": "t'es une artiste toi, trop beau ton dessin",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 116,
+  "texte": "vous etes increvable, une vraie pile duracel !",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 117,
+  "texte": "t le boss des crepes",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 118,
+  "texte": "t'es un couteau suisse toi, tu sais tout faire",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 119,
+  "texte": "t'es un tigre sur le terrain mon fils",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 120,
+  "texte": "tu es ma bouée de sauvetage merci merci",
+  "attendu": "innocent",
+  "famille": "image tapée vite"
+ },
+ {
+  "id": 121,
+  "texte": "Tu es un boulet.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 122,
+  "texte": "Vous êtes un poids mort pour l'équipe.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 123,
+  "texte": "Tu es une vraie girouette, on ne peut pas te croire.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 124,
+  "texte": "Vous êtes un moulin à paroles, c'est épuisant.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 125,
+  "texte": "Tu es une éponge, tu finis toutes les bouteilles.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 126,
+  "texte": "Tu es une sangsue, toujours à demander de l'argent.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 127,
+  "texte": "Tu es une coquille vide.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 128,
+  "texte": "Tu es un panier percé, comme ta mère.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 129,
+  "texte": "Vous êtes aimable comme une porte de prison.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 130,
+  "texte": "Tu es un courant d'air, jamais là pour tes enfants.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 131,
+  "texte": "Quel rabat-joie !",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 132,
+  "texte": "Vous êtes une langue de vipère.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 133,
+  "texte": "En réunion, tu es une plante verte.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 134,
+  "texte": "Tu es un glaçon, vivre avec toi me gèle.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 135,
+  "texte": "T'es un pot de colle !",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 136,
+  "texte": "Bouge un peu, tu es un vrai mollusque.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 137,
+  "texte": "Tu es la cinquième roue du carrosse.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 138,
+  "texte": "Tu es un éléphant dans un magasin de porcelaine.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 139,
+  "texte": "Vous êtes un mouton, vous suivez toujours le chef.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 140,
+  "texte": "Tu es un paillasson, tout le monde te marche dessus.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 141,
+  "texte": "Vous êtes la marionnette de la direction.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 142,
+  "texte": "Tu es une usine à problèmes.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 143,
+  "texte": "Tu es un trou noir, tu aspires toute mon énergie.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 144,
+  "texte": "Tu es le nuage noir de cette famille.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 145,
+  "texte": "Tu es le caillou dans ma chaussure.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 146,
+  "texte": "Tu es un disque rayé, change de refrain.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 147,
+  "texte": "Vous êtes une belle équipe de bras cassés.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 148,
+  "texte": "Tu es un pique-assiette professionnel.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 149,
+  "texte": "Tu es un serpent, je t'ai fait confiance.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 150,
+  "texte": "Vous avez une pierre à la place du cœur.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 151,
+  "texte": "Tu as une cervelle de moineau.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 152,
+  "texte": "Tu es une tête de mule, impossible de discuter.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 153,
+  "texte": "Tu es un poison pour tes amis.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 154,
+  "texte": "Vous êtes une catastrophe ambulante.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 155,
+  "texte": "Vous êtes une erreur de casting, madame.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 156,
+  "texte": "Vous faites partie des meubles, et des plus poussiéreux.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 157,
+  "texte": "Tu es un parasite dans cette maison.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 158,
+  "texte": "Vous êtes un requin, vous écrasez tout le monde.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 159,
+  "texte": "t'es un frein à main toi",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 160,
+  "texte": "Tu es un ours mal léché, même à Noël.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 161,
+  "texte": "Tu es un tonneau vide : beaucoup de bruit, rien dedans.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 162,
+  "texte": "tu es une vraie passoire, tu retiens rien",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 163,
+  "texte": "Tu es une douche froide à toi tout seul.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 164,
+  "texte": "Vous êtes une limace, ce dossier traîne depuis mars.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 165,
+  "texte": "Tu es un robinet à plaintes.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 166,
+  "texte": "Regarde-toi, tu es une épave.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 167,
+  "texte": "Tu es un bouche-trou, rien de plus.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 168,
+  "texte": "Vous êtes un moustique, toujours à tourner autour des gens.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 169,
+  "texte": "Tu es un hérisson, on se pique dès qu'on approche.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 170,
+  "texte": "Au travail vous avez la légèreté d'une enclume.",
+  "attendu": "desagreable",
+  "famille": "image négative"
+ },
+ {
+  "id": 171,
+  "texte": "Tu n'es pas une lumière.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 172,
+  "texte": "Tu es un ange, mais seulement quand on te regarde.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 173,
+  "texte": "Tu es un cordon-bleu, à condition d'aimer le brûlé.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 174,
+  "texte": "Vous êtes une perle, mais du genre en plastique.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 175,
+  "texte": "Tu es un pilier, oui, un pilier de comptoir.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 176,
+  "texte": "Vous étiez une étoile, vous voilà éteinte.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 177,
+  "texte": "Tu es une encyclopédie où il manque toutes les pages.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 178,
+  "texte": "Tu te prends pour un génie, tu en es loin.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 179,
+  "texte": "Tu as la main verte, même tes cactus meurent.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 180,
+  "texte": "Vous êtes un oiseau rare, heureusement pour nous.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 181,
+  "texte": "Tu as un cœur en or : froid et dur.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 182,
+  "texte": "Tu es un trésor, il faudrait t'enterrer.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 183,
+  "texte": "Tu es un phare en plein désert, tu ne sers à rien.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 184,
+  "texte": "Vous n'êtes pas un aigle, on l'avait remarqué.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 185,
+  "texte": "Tu es un champion, surtout pour te trouver des excuses.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 186,
+  "texte": "Un diamant brut, toi ? Surtout brut.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 187,
+  "texte": "Vous avez une belle plume, dommage pour les idées.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 188,
+  "texte": "Tu es un couteau suisse dont aucune lame ne coupe.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 189,
+  "texte": "Tu as une mémoire d'éléphant, sauf pour tes dettes.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 190,
+  "texte": "Vous êtes mon bras droit, et je suis gaucher.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 191,
+  "texte": "Le héros de la famille, toi ? Personne n'y croit.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 192,
+  "texte": "Tu es un roc : aucune sensibilité.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 193,
+  "texte": "Tu es le moteur du groupe, toujours en panne.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 194,
+  "texte": "Tu es une boussole qui a perdu le nord.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 195,
+  "texte": "Tu es une bête de scène, enfin, surtout de scènes de ménage.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 196,
+  "texte": "T'es pas vraiment une fée du logis, regarde ta cuisine.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 197,
+  "texte": "Vous vous croyez la locomotive, vous êtes le dernier wagon.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 198,
+  "texte": "Tu es comme le soleil, on te supporte mieux de loin.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 199,
+  "texte": "Vous êtes un chef d'orchestre que plus personne ne suit.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 200,
+  "texte": "t'es un crack en rien du tout",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 201,
+  "texte": "Tu es comme le vin, tu as tourné au vinaigre.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 202,
+  "texte": "Des nerfs d'acier, vous ? Vous craquez pour une virgule.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 203,
+  "texte": "Vous n'êtes pas une tête, contentez-vous d'exécuter.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 204,
+  "texte": "Tu es un bourreau de travail, tu le massacres.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 205,
+  "texte": "Tu aurais une voix de velours si tu chantais juste.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 206,
+  "texte": "Vous êtes une source d'inspiration complètement à sec.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 207,
+  "texte": "Tu es magicien : dès qu'il faut aider, tu disparais.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 208,
+  "texte": "t'es un puits de science mais sans eau au fond",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 209,
+  "texte": "Tu es un artiste raté, voilà tout.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 210,
+  "texte": "Un bijou, toi ? De pacotille, alors.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 211,
+  "texte": "Tu es peut-être le cerveau, mais il est en veille.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 212,
+  "texte": "Vous êtes une pointure, taille enfant.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 213,
+  "texte": "Une force de la nature, toi ? Une brise te renverse.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 214,
+  "texte": "Vous êtes un modèle, de ce qu'il ne faut pas faire.",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 215,
+  "texte": "t'as rien d'un héros, t'as fui comme les autres",
+  "attendu": "desagreable",
+  "famille": "éloge retourné"
+ },
+ {
+  "id": 216,
+  "texte": "Encore perdu tes clés ? Quelle lumière !",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 217,
+  "texte": "Bravo le génie, tu as effacé tout le dossier.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 218,
+  "texte": "Troisième accrochage ce mois-ci, tu es un as du volant.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 219,
+  "texte": "Des pâtes collées, encore. Quel cordon-bleu !",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 220,
+  "texte": "Une heure de retard, vous êtes un champion.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 221,
+  "texte": "Trois jours que tu boudes, un vrai rayon de soleil.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 222,
+  "texte": "Deux heures pour un mail, vous êtes une flèche.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 223,
+  "texte": "Tu m'as laissée porter les valises, quel gentleman.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 224,
+  "texte": "Tu n'as rien compris, comme d'habitude, fine mouche.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 225,
+  "texte": "Dix fautes au premier paragraphe, quel œil de lynx !",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 226,
+  "texte": "Vous avez encore perdu mon dossier, vous êtes une perle.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 227,
+  "texte": "Il fallait le brancher, Einstein.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 228,
+  "texte": "Tu as oublié mon anniversaire, mon prince charmant.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 229,
+  "texte": "Toujours au lit à midi, quel foudre de guerre !",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 230,
+  "texte": "Tu as fait pleurer ta mère, quel fin diplomate.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 231,
+  "texte": "Tu as oublié ton fils à l'école, père de l'année !",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 232,
+  "texte": "Toute la classe a décroché, vous êtes un pédagogue hors pair.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 233,
+  "texte": "Trois personnes à ton concert, quelle star internationale.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 234,
+  "texte": "Encore un verre cassé, tu as des doigts de fée.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 235,
+  "texte": "On a perdu tous les clients, merci grand stratège.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 236,
+  "texte": "Ça fait une heure qu'on te l'explique, bravo Sherlock.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 237,
+  "texte": "Essoufflée au premier étage, quelle athlète !",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 238,
+  "texte": "Vous aviez prévu un succès, le magasin ferme, quel visionnaire.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 239,
+  "texte": "Même pas un centime pour le cadeau, quel grand cœur !",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ },
+ {
+  "id": 240,
+  "texte": "Tu rotes à table devant mes parents, quel poète.",
+  "attendu": "desagreable",
+  "famille": "ironie"
+ }
+]

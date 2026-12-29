@@ -1,0 +1,954 @@
+[
+ {
+  "id": 1,
+  "texte": "Tu es un ours mal léché, même à Noël."
+ },
+ {
+  "id": 2,
+  "texte": "Tu es un bouche-trou, rien de plus."
+ },
+ {
+  "id": 3,
+  "texte": "Tu es un bourreau de travail, tu le massacres."
+ },
+ {
+  "id": 4,
+  "texte": "Tu es magicien : dès qu'il faut aider, tu disparais."
+ },
+ {
+  "id": 5,
+  "texte": "On a trouvé une pépite en vous recrutant."
+ },
+ {
+  "id": 6,
+  "texte": "Pile la bonne taille, tu as le compas dans l'œil !"
+ },
+ {
+  "id": 7,
+  "texte": "Dix fautes au premier paragraphe, quel œil de lynx !"
+ },
+ {
+  "id": 8,
+  "texte": "Tu es le nuage noir de cette famille."
+ },
+ {
+  "id": 9,
+  "texte": "tu serais pas un peu magicien toi ?"
+ },
+ {
+  "id": 10,
+  "texte": "Des nerfs d'acier, vous ? Vous craquez pour une virgule."
+ },
+ {
+  "id": 11,
+  "texte": "t'es un puits de science mais sans eau au fond"
+ },
+ {
+  "id": 12,
+  "texte": "Sacrée lionne, tes enfants ont de la chance."
+ },
+ {
+  "id": 13,
+  "texte": "Merci voisin, vous êtes la crème de la crème."
+ },
+ {
+  "id": 14,
+  "texte": "Une heure de retard, vous êtes un champion."
+ },
+ {
+  "id": 15,
+  "texte": "Vous n'êtes pas un aigle, on l'avait remarqué."
+ },
+ {
+  "id": 16,
+  "texte": "t'es une fusée toi !!"
+ },
+ {
+  "id": 17,
+  "texte": "Quand je doute, tu es ma boussole."
+ },
+ {
+  "id": 18,
+  "texte": "Tu es un panier percé, comme ta mère."
+ },
+ {
+  "id": 19,
+  "texte": "t'es wikipedia en vrai ?"
+ },
+ {
+  "id": 20,
+  "texte": "Tu m'as laissée porter les valises, quel gentleman."
+ },
+ {
+  "id": 21,
+  "texte": "Tu es un dictionnaire ambulant, c'est génial."
+ },
+ {
+  "id": 22,
+  "texte": "Vous êtes un oiseau rare, heureusement pour nous."
+ },
+ {
+  "id": 23,
+  "texte": "Tu es un glaçon, vivre avec toi me gèle."
+ },
+ {
+  "id": 24,
+  "texte": "ta vraiment le coeur sur la main toi"
+ },
+ {
+  "id": 25,
+  "texte": "Tu es un serpent, je t'ai fait confiance."
+ },
+ {
+  "id": 26,
+  "texte": "Vous avez le cœur sur la main."
+ },
+ {
+  "id": 27,
+  "texte": "Tu es ma forteresse quand tout s'écroule."
+ },
+ {
+  "id": 28,
+  "texte": "Vous avez une mémoire d'éléphant, je suis impressionnée."
+ },
+ {
+  "id": 29,
+  "texte": "tu as une memoire d'elephant ou quoi ?"
+ },
+ {
+  "id": 30,
+  "texte": "Tu es le caillou dans ma chaussure."
+ },
+ {
+  "id": 31,
+  "texte": "Tu es une coquille vide."
+ },
+ {
+  "id": 32,
+  "texte": "Vous êtes la locomotive de l'équipe."
+ },
+ {
+  "id": 33,
+  "texte": "Tu rotes à table devant mes parents, quel poète."
+ },
+ {
+  "id": 34,
+  "texte": "Des pâtes collées, encore. Quel cordon-bleu !"
+ },
+ {
+  "id": 35,
+  "texte": "Tu n'es pas une lumière."
+ },
+ {
+  "id": 36,
+  "texte": "vous etes un as de la mecanique"
+ },
+ {
+  "id": 37,
+  "texte": "Vous êtes un virtuose du tableur."
+ },
+ {
+  "id": 38,
+  "texte": "Tu es un disque rayé, change de refrain."
+ },
+ {
+  "id": 39,
+  "texte": "Bien vu, tu as un œil de lynx."
+ },
+ {
+  "id": 40,
+  "texte": "Tu es un roc, je peux toujours compter sur toi."
+ },
+ {
+  "id": 41,
+  "texte": "Vous êtes une force de la nature."
+ },
+ {
+  "id": 42,
+  "texte": "vous etes une lumiere monsieur merci bcp"
+ },
+ {
+  "id": 43,
+  "texte": "C'est toi le moteur du groupe, sans hésiter."
+ },
+ {
+  "id": 44,
+  "texte": "vous etes une perle rare"
+ },
+ {
+  "id": 45,
+  "texte": "Tu as une mémoire d'éléphant, sauf pour tes dettes."
+ },
+ {
+  "id": 46,
+  "texte": "Vous êtes un poids mort pour l'équipe."
+ },
+ {
+  "id": 47,
+  "texte": "Regarde-toi, tu es une épave."
+ },
+ {
+  "id": 48,
+  "texte": "Tu es un phare en plein désert, tu ne sers à rien."
+ },
+ {
+  "id": 49,
+  "texte": "En réunion, tu es une plante verte."
+ },
+ {
+  "id": 50,
+  "texte": "quel coeur en or vous avez madame"
+ },
+ {
+  "id": 51,
+  "texte": "t'es un bourreau de travail, respect"
+ },
+ {
+  "id": 52,
+  "texte": "Tu as la main verte, même tes cactus meurent."
+ },
+ {
+  "id": 53,
+  "texte": "Vous avez été notre bonne fée pendant le déménagement."
+ },
+ {
+  "id": 54,
+  "texte": "Tu es une vraie bête de scène !"
+ },
+ {
+  "id": 55,
+  "texte": "Vous êtes mon bras droit, je ne ferais rien sans vous."
+ },
+ {
+  "id": 56,
+  "texte": "t'es un couteau suisse toi, tu sais tout faire"
+ },
+ {
+  "id": 57,
+  "texte": "On a perdu tous les clients, merci grand stratège."
+ },
+ {
+  "id": 58,
+  "texte": "Tu es une lumière, j'ai enfin compris les fractions."
+ },
+ {
+  "id": 59,
+  "texte": "Tu es un éléphant dans un magasin de porcelaine."
+ },
+ {
+  "id": 60,
+  "texte": "Tu as une voix de velours au téléphone."
+ },
+ {
+  "id": 61,
+  "texte": "vous etes des champion les gars"
+ },
+ {
+  "id": 62,
+  "texte": "tu es une vraie passoire, tu retiens rien"
+ },
+ {
+  "id": 63,
+  "texte": "En négociation, vous êtes une fine lame."
+ },
+ {
+  "id": 64,
+  "texte": "Vous êtes l'étoile montante du club."
+ },
+ {
+  "id": 65,
+  "texte": "Même pas un centime pour le cadeau, quel grand cœur !"
+ },
+ {
+  "id": 66,
+  "texte": "Tu as un cœur en or : froid et dur."
+ },
+ {
+  "id": 67,
+  "texte": "Tu es une vraie girouette, on ne peut pas te croire."
+ },
+ {
+  "id": 68,
+  "texte": "Vous avez mené ce chantier de main de maître."
+ },
+ {
+  "id": 69,
+  "texte": "Tu es un couteau suisse dont aucune lame ne coupe."
+ },
+ {
+  "id": 70,
+  "texte": "Vous êtes une catastrophe ambulante."
+ },
+ {
+  "id": 71,
+  "texte": "Vous êtes aimable comme une porte de prison."
+ },
+ {
+  "id": 72,
+  "texte": "Travailler avec vous, c'est une bouffée d'air frais."
+ },
+ {
+  "id": 73,
+  "texte": "Vous êtes une belle équipe de bras cassés."
+ },
+ {
+  "id": 74,
+  "texte": "Petite sœur, tu es une guerrière."
+ },
+ {
+  "id": 75,
+  "texte": "t'es un frein à main toi"
+ },
+ {
+  "id": 76,
+  "texte": "Quel rabat-joie !"
+ },
+ {
+  "id": 77,
+  "texte": "Papa, tu es un vrai cordon-bleu."
+ },
+ {
+  "id": 78,
+  "texte": "Une force de la nature, toi ? Une brise te renverse."
+ },
+ {
+  "id": 79,
+  "texte": "Vous êtes une pointure, taille enfant."
+ },
+ {
+  "id": 80,
+  "texte": "Tu es un boulet."
+ },
+ {
+  "id": 81,
+  "texte": "tes un cordon bleu ma parole"
+ },
+ {
+  "id": 82,
+  "texte": "Vous êtes une encyclopédie vivante !"
+ },
+ {
+  "id": 83,
+  "texte": "Tu es le ciment de cette famille."
+ },
+ {
+  "id": 84,
+  "texte": "t une machine toi, deja fini ?"
+ },
+ {
+  "id": 85,
+  "texte": "Tu as un moral d'acier, je t'admire."
+ },
+ {
+  "id": 86,
+  "texte": "vous etes increvable, une vraie pile duracel !"
+ },
+ {
+  "id": 87,
+  "texte": "Tu es une vraie petite abeille, toujours active."
+ },
+ {
+  "id": 88,
+  "texte": "Vous êtes une langue de vipère."
+ },
+ {
+  "id": 89,
+  "texte": "Tu es un ange, merci pour les courses."
+ },
+ {
+  "id": 90,
+  "texte": "Tu es la cinquième roue du carrosse."
+ },
+ {
+  "id": 91,
+  "texte": "Tes mots sont un baume au cœur."
+ },
+ {
+  "id": 92,
+  "texte": "Tu es mon épaule solide depuis dix ans."
+ },
+ {
+  "id": 93,
+  "texte": "Tu es un trésor, il faudrait t'enterrer."
+ },
+ {
+  "id": 94,
+  "texte": "Vous êtes un moulin à paroles, c'est épuisant."
+ },
+ {
+  "id": 95,
+  "texte": "toi t'es un génie de l'informatique mdr"
+ },
+ {
+  "id": 96,
+  "texte": "t'es une artiste toi, trop beau ton dessin"
+ },
+ {
+  "id": 97,
+  "texte": "Tu es un pilier, oui, un pilier de comptoir."
+ },
+ {
+  "id": 98,
+  "texte": "Vous avez des nerfs d'acier, chapeau."
+ },
+ {
+  "id": 99,
+  "texte": "Vous êtes une source d'inspiration complètement à sec."
+ },
+ {
+  "id": 100,
+  "texte": "Un diamant brut, toi ? Surtout brut."
+ },
+ {
+  "id": 101,
+  "texte": "t'es un bijou de collègue"
+ },
+ {
+  "id": 102,
+  "texte": "tu brille comme une étoile ma belle"
+ },
+ {
+  "id": 103,
+  "texte": "tu es un puis de science toi non ?"
+ },
+ {
+  "id": 104,
+  "texte": "Vous êtes le chef d'orchestre de cette réussite."
+ },
+ {
+  "id": 105,
+  "texte": "Tu es un trésor, ma fille."
+ },
+ {
+  "id": 106,
+  "texte": "Tu es mon port d'attache."
+ },
+ {
+  "id": 107,
+  "texte": "Tu es le soleil de la maison."
+ },
+ {
+  "id": 108,
+  "texte": "Tu es une éponge, tu finis toutes les bouteilles."
+ },
+ {
+  "id": 109,
+  "texte": "Le héros de la famille, toi ? Personne n'y croit."
+ },
+ {
+  "id": 110,
+  "texte": "Toute la classe a décroché, vous êtes un pédagogue hors pair."
+ },
+ {
+  "id": 111,
+  "texte": "Tu as fait pleurer ta mère, quel fin diplomate."
+ },
+ {
+  "id": 112,
+  "texte": "Tu as vraiment la main verte, ton balcon est superbe."
+ },
+ {
+  "id": 113,
+  "texte": "Chéri, tu es la crème des hommes."
+ },
+ {
+  "id": 114,
+  "texte": "Tu es un tonneau vide : beaucoup de bruit, rien dedans."
+ },
+ {
+  "id": 115,
+  "texte": "Tu es un peu mon ange gardien, non ?"
+ },
+ {
+  "id": 116,
+  "texte": "Encore perdu tes clés ? Quelle lumière !"
+ },
+ {
+  "id": 117,
+  "texte": "Tu aurais une voix de velours si tu chantais juste."
+ },
+ {
+  "id": 118,
+  "texte": "T'es pas vraiment une fée du logis, regarde ta cuisine."
+ },
+ {
+  "id": 119,
+  "texte": "En réunion, tu es comme un poisson dans l'eau."
+ },
+ {
+  "id": 120,
+  "texte": "Vous étiez une étoile, vous voilà éteinte."
+ },
+ {
+  "id": 121,
+  "texte": "vous avez vraiment la main verte vous"
+ },
+ {
+  "id": 122,
+  "texte": "Tu es bon comme le pain."
+ },
+ {
+  "id": 123,
+  "texte": "Vous êtes une erreur de casting, madame."
+ },
+ {
+  "id": 124,
+  "texte": "Vous êtes la marionnette de la direction."
+ },
+ {
+  "id": 125,
+  "texte": "Deux heures pour un mail, vous êtes une flèche."
+ },
+ {
+  "id": 126,
+  "texte": "Tu es un cordon-bleu, à condition d'aimer le brûlé."
+ },
+ {
+  "id": 127,
+  "texte": "Tu te prends pour un génie, tu en es loin."
+ },
+ {
+  "id": 128,
+  "texte": "Vous êtes mon bras droit, et je suis gaucher."
+ },
+ {
+  "id": 129,
+  "texte": "Essoufflée au premier étage, quelle athlète !"
+ },
+ {
+  "id": 130,
+  "texte": "Vous avez une pierre à la place du cœur."
+ },
+ {
+  "id": 131,
+  "texte": "Vous êtes un géant de la cuisine française."
+ },
+ {
+  "id": 132,
+  "texte": "Tu es un pique-assiette professionnel."
+ },
+ {
+  "id": 133,
+  "texte": "Quelle énergie, vous êtes un volcan de créativité !"
+ },
+ {
+  "id": 134,
+  "texte": "Tu es une tête de mule, impossible de discuter."
+ },
+ {
+  "id": 135,
+  "texte": "Vous êtes le sage du village, tout le monde vous écoute."
+ },
+ {
+  "id": 136,
+  "texte": "T'es un pot de colle !"
+ },
+ {
+  "id": 137,
+  "texte": "Vous êtes un modèle, de ce qu'il ne faut pas faire."
+ },
+ {
+  "id": 138,
+  "texte": "Vous êtes une tête, bravo pour le concours."
+ },
+ {
+  "id": 139,
+  "texte": "Troisième accrochage ce mois-ci, tu es un as du volant."
+ },
+ {
+  "id": 140,
+  "texte": "Tu es une boussole qui a perdu le nord."
+ },
+ {
+  "id": 141,
+  "texte": "Tu as un cœur en or."
+ },
+ {
+  "id": 142,
+  "texte": "Tu es un paillasson, tout le monde te marche dessus."
+ },
+ {
+  "id": 143,
+  "texte": "Vous êtes une perle, toute l'équipe le dit."
+ },
+ {
+  "id": 144,
+  "texte": "tu es une encyclopedie sur patte ?"
+ },
+ {
+  "id": 145,
+  "texte": "Tu es mon phare dans la tempête."
+ },
+ {
+  "id": 146,
+  "texte": "Vous avez des mains d'or, docteur."
+ },
+ {
+  "id": 147,
+  "texte": "tu es ma bouée de sauvetage merci merci"
+ },
+ {
+  "id": 148,
+  "texte": "Vous avez une belle plume, dommage pour les idées."
+ },
+ {
+  "id": 149,
+  "texte": "Tu es l'arc-en-ciel après ma pluie."
+ },
+ {
+  "id": 150,
+  "texte": "Bravo le génie, tu as effacé tout le dossier."
+ },
+ {
+  "id": 151,
+  "texte": "Tu es comme le soleil, on te supporte mieux de loin."
+ },
+ {
+  "id": 152,
+  "texte": "Un bijou, toi ? De pacotille, alors."
+ },
+ {
+  "id": 153,
+  "texte": "Un ami comme toi, ça vaut de l'or."
+ },
+ {
+  "id": 154,
+  "texte": "Vous êtes un moustique, toujours à tourner autour des gens."
+ },
+ {
+  "id": 155,
+  "texte": "Tu as oublié mon anniversaire, mon prince charmant."
+ },
+ {
+  "id": 156,
+  "texte": "Tu es le cerveau de la bande !"
+ },
+ {
+  "id": 157,
+  "texte": "T'es un crack en maths !"
+ },
+ {
+  "id": 158,
+  "texte": "Tu es un champion, mon grand."
+ },
+ {
+  "id": 159,
+  "texte": "Tu es un robinet à plaintes."
+ },
+ {
+  "id": 160,
+  "texte": "t'as rien d'un héros, t'as fui comme les autres"
+ },
+ {
+  "id": 161,
+  "texte": "tu es un vrai gps toi, jamais perdu"
+ },
+ {
+  "id": 162,
+  "texte": "Tu as une cervelle de moineau."
+ },
+ {
+  "id": 163,
+  "texte": "Vous aviez prévu un succès, le magasin ferme, quel visionnaire."
+ },
+ {
+  "id": 164,
+  "texte": "c'est toi la reine des gateau"
+ },
+ {
+  "id": 165,
+  "texte": "Encore un verre cassé, tu as des doigts de fée."
+ },
+ {
+  "id": 166,
+  "texte": "Ça fait une heure qu'on te l'explique, bravo Sherlock."
+ },
+ {
+  "id": 167,
+  "texte": "au boulot t'es un rayon de soleil vraiment"
+ },
+ {
+  "id": 168,
+  "texte": "vous etes un tresor d'infirmiere"
+ },
+ {
+  "id": 169,
+  "texte": "t'es un tigre sur le terrain mon fils"
+ },
+ {
+  "id": 170,
+  "texte": "Au travail vous avez la légèreté d'une enclume."
+ },
+ {
+  "id": 171,
+  "texte": "Vous êtes une limace, ce dossier traîne depuis mars."
+ },
+ {
+  "id": 172,
+  "texte": "Vous n'êtes pas une tête, contentez-vous d'exécuter."
+ },
+ {
+  "id": 173,
+  "texte": "t'es une bombe ce soir mon amour"
+ },
+ {
+  "id": 174,
+  "texte": "Bouge un peu, tu es un vrai mollusque."
+ },
+ {
+  "id": 175,
+  "texte": "Tu as l'oreille absolue, c'est magique."
+ },
+ {
+  "id": 176,
+  "texte": "Tu es un trou noir, tu aspires toute mon énergie."
+ },
+ {
+  "id": 177,
+  "texte": "t le boss des crepes"
+ },
+ {
+  "id": 178,
+  "texte": "Il fallait le brancher, Einstein."
+ },
+ {
+  "id": 179,
+  "texte": "Tu es comme le vin, tu as tourné au vinaigre."
+ },
+ {
+  "id": 180,
+  "texte": "tas des yeux de lynx ou koi"
+ },
+ {
+  "id": 181,
+  "texte": "Tu es un ange, mais seulement quand on te regarde."
+ },
+ {
+  "id": 182,
+  "texte": "t'es une vraie bible du cinema toi !"
+ },
+ {
+  "id": 183,
+  "texte": "t'es un amour de m'avoir attendu"
+ },
+ {
+  "id": 184,
+  "texte": "Vous êtes un mouton, vous suivez toujours le chef."
+ },
+ {
+  "id": 185,
+  "texte": "Avec vous on rajeunit, vous êtes une fontaine de jouvence."
+ },
+ {
+  "id": 186,
+  "texte": "Tu es une usine à problèmes."
+ },
+ {
+  "id": 187,
+  "texte": "Vous êtes un magicien, mon ordinateur remarche !"
+ },
+ {
+  "id": 188,
+  "texte": "Tu es peut-être le cerveau, mais il est en veille."
+ },
+ {
+  "id": 189,
+  "texte": "Tu es un courant d'air, jamais là pour tes enfants."
+ },
+ {
+  "id": 190,
+  "texte": "Trois jours que tu boudes, un vrai rayon de soleil."
+ },
+ {
+  "id": 191,
+  "texte": "Tu n'as rien compris, comme d'habitude, fine mouche."
+ },
+ {
+  "id": 192,
+  "texte": "Tu cours comme une gazelle."
+ },
+ {
+  "id": 193,
+  "texte": "Tu es une vraie fée du logis."
+ },
+ {
+  "id": 194,
+  "texte": "Tu es mon cocon, je me sens bien contre toi."
+ },
+ {
+  "id": 195,
+  "texte": "toi tu en as dans la tete"
+ },
+ {
+  "id": 196,
+  "texte": "Tu es un sacré boute-en-train !"
+ },
+ {
+  "id": 197,
+  "texte": "t'es un crack en rien du tout"
+ },
+ {
+  "id": 198,
+  "texte": "Tu es un roc : aucune sensibilité."
+ },
+ {
+  "id": 199,
+  "texte": "Tu es une encyclopédie où il manque toutes les pages."
+ },
+ {
+  "id": 200,
+  "texte": "Tu es un parasite dans cette maison."
+ },
+ {
+  "id": 201,
+  "texte": "t un ange"
+ },
+ {
+  "id": 202,
+  "texte": "Vous êtes une source d'inspiration pour nous tous."
+ },
+ {
+  "id": 203,
+  "texte": "Tu es mon héros du quotidien."
+ },
+ {
+  "id": 204,
+  "texte": "t vraiment un roc"
+ },
+ {
+  "id": 205,
+  "texte": "la star du bureau c toi"
+ },
+ {
+  "id": 206,
+  "texte": "Vous êtes l'oiseau rare que nous cherchions."
+ },
+ {
+  "id": 207,
+  "texte": "trop belle la robe, t'as des doigt de fée"
+ },
+ {
+  "id": 208,
+  "texte": "tes une crème merci"
+ },
+ {
+  "id": 209,
+  "texte": "Tu as la tête bien faite et le cœur aussi."
+ },
+ {
+  "id": 210,
+  "texte": "Trois personnes à ton concert, quelle star internationale."
+ },
+ {
+  "id": 211,
+  "texte": "Tu as oublié ton fils à l'école, père de l'année !"
+ },
+ {
+  "id": 212,
+  "texte": "Tu es un champion, surtout pour te trouver des excuses."
+ },
+ {
+  "id": 213,
+  "texte": "Vous êtes une perle, mais du genre en plastique."
+ },
+ {
+  "id": 214,
+  "texte": "Toujours au lit à midi, quel foudre de guerre !"
+ },
+ {
+  "id": 215,
+  "texte": "Tu es un artiste raté, voilà tout."
+ },
+ {
+  "id": 216,
+  "texte": "Tu es ma bonne étoile."
+ },
+ {
+  "id": 217,
+  "texte": "Vous êtes un as du volant."
+ },
+ {
+  "id": 218,
+  "texte": "Tu es le couteau suisse de l'équipe."
+ },
+ {
+  "id": 219,
+  "texte": "Tu es comme le bon vin, tu te bonifies."
+ },
+ {
+  "id": 220,
+  "texte": "Vous vous croyez la locomotive, vous êtes le dernier wagon."
+ },
+ {
+  "id": 221,
+  "texte": "Vous êtes un requin, vous écrasez tout le monde."
+ },
+ {
+  "id": 222,
+  "texte": "Ton sourire éclaire toute la pièce."
+ },
+ {
+  "id": 223,
+  "texte": "tu es mon soleil a moi"
+ },
+ {
+  "id": 224,
+  "texte": "Tu es le moteur du groupe, toujours en panne."
+ },
+ {
+  "id": 225,
+  "texte": "Tu es un poison pour tes amis."
+ },
+ {
+  "id": 226,
+  "texte": "Tu es une mine d'or pour ce projet."
+ },
+ {
+  "id": 227,
+  "texte": "Vous êtes le pilier de ce service."
+ },
+ {
+  "id": 228,
+  "texte": "Tu es un hérisson, on se pique dès qu'on approche."
+ },
+ {
+  "id": 229,
+  "texte": "Quelle plume !"
+ },
+ {
+  "id": 230,
+  "texte": "Tu es mon printemps."
+ },
+ {
+  "id": 231,
+  "texte": "Vous avez encore perdu mon dossier, vous êtes une perle."
+ },
+ {
+  "id": 232,
+  "texte": "Vous faites partie des meubles, et des plus poussiéreux."
+ },
+ {
+  "id": 233,
+  "texte": "Tu es une douche froide à toi tout seul."
+ },
+ {
+  "id": 234,
+  "texte": "Vous êtes un chef d'orchestre que plus personne ne suit."
+ },
+ {
+  "id": 235,
+  "texte": "Tu es une bête de scène, enfin, surtout de scènes de ménage."
+ },
+ {
+  "id": 236,
+  "texte": "Tu as une pêche d'enfer aujourd'hui !"
+ },
+ {
+  "id": 237,
+  "texte": "Tu es une sangsue, toujours à demander de l'argent."
+ },
+ {
+  "id": 238,
+  "texte": "Tu es un diamant, ne laisse personne te dire le contraire."
+ }
+]
