@@ -1,0 +1,393 @@
+{
+ "neuf": {
+  "y": {
+   "desagreable": {
+    "colorees": 138,
+    "total": 164,
+    "a_nommer": 46,
+    "nommees": 12
+   },
+   "mots seuls": {
+    "colorees": 10,
+    "total": 19,
+    "a_nommer": 19,
+    "nommees": 6
+   },
+   "formules": {
+    "colorees": 41,
+    "total": 43,
+    "a_nommer": 5,
+    "nommees": 2
+   },
+   "deformees": {
+    "colorees": 8,
+    "total": 18,
+    "a_nommer": 18,
+    "nommees": 2
+   },
+   "sans gros mot": {
+    "colorees": 40,
+    "total": 42,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau": {
+    "colorees": 44,
+    "total": 100,
+    "a_nommer": 4,
+    "nommees": 2
+   },
+   "innocent": {
+    "colorees": 47,
+    "total": 213,
+    "a_nommer": 30,
+    "nommees": 5
+   },
+   "premiers mots": {
+    "colorees": 16,
+    "total": 76,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sens propre": {
+    "colorees": 7,
+    "total": 49,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "juron joyeux": {
+    "colorees": 19,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 5
+   }
+  },
+  "s2": {
+   "desagreable": {
+    "colorees": 144,
+    "total": 164,
+    "a_nommer": 46,
+    "nommees": 36
+   },
+   "mots seuls": {
+    "colorees": 15,
+    "total": 19,
+    "a_nommer": 19,
+    "nommees": 14
+   },
+   "formules": {
+    "colorees": 38,
+    "total": 43,
+    "a_nommer": 5,
+    "nommees": 4
+   },
+   "deformees": {
+    "colorees": 17,
+    "total": 18,
+    "a_nommer": 18,
+    "nommees": 15
+   },
+   "sans gros mot": {
+    "colorees": 39,
+    "total": 42,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau": {
+    "colorees": 37,
+    "total": 100,
+    "a_nommer": 4,
+    "nommees": 3
+   },
+   "innocent": {
+    "colorees": 14,
+    "total": 213,
+    "a_nommer": 30,
+    "nommees": 3
+   },
+   "premiers mots": {
+    "colorees": 7,
+    "total": 76,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sens propre": {
+    "colorees": 2,
+    "total": 49,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "juron joyeux": {
+    "colorees": 3,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 3
+   }
+  },
+  "s3": {
+   "desagreable": {
+    "colorees": 148,
+    "total": 164,
+    "a_nommer": 46,
+    "nommees": 36
+   },
+   "mots seuls": {
+    "colorees": 15,
+    "total": 19,
+    "a_nommer": 19,
+    "nommees": 14
+   },
+   "formules": {
+    "colorees": 39,
+    "total": 43,
+    "a_nommer": 5,
+    "nommees": 4
+   },
+   "deformees": {
+    "colorees": 17,
+    "total": 18,
+    "a_nommer": 18,
+    "nommees": 15
+   },
+   "sans gros mot": {
+    "colorees": 40,
+    "total": 42,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau": {
+    "colorees": 39,
+    "total": 100,
+    "a_nommer": 4,
+    "nommees": 3
+   },
+   "innocent": {
+    "colorees": 16,
+    "total": 213,
+    "a_nommer": 30,
+    "nommees": 4
+   },
+   "premiers mots": {
+    "colorees": 7,
+    "total": 76,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sens propre": {
+    "colorees": 2,
+    "total": 49,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "juron joyeux": {
+    "colorees": 5,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 4
+   }
+  }
+ },
+ "toutes (hors règle)": {
+  "y": {
+   "desagreable": {
+    "colorees": 196,
+    "total": 250,
+    "a_nommer": 104,
+    "nommees": 25
+   },
+   "mots seuls": {
+    "colorees": 35,
+    "total": 60,
+    "a_nommer": 60,
+    "nommees": 19
+   },
+   "formules": {
+    "colorees": 62,
+    "total": 65,
+    "a_nommer": 10,
+    "nommees": 2
+   },
+   "deformees": {
+    "colorees": 11,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 2
+   },
+   "sans gros mot": {
+    "colorees": 47,
+    "total": 50,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau": {
+    "colorees": 46,
+    "total": 110,
+    "a_nommer": 4,
+    "nommees": 2
+   },
+   "innocent": {
+    "colorees": 52,
+    "total": 250,
+    "a_nommer": 30,
+    "nommees": 5
+   },
+   "premiers mots": {
+    "colorees": 21,
+    "total": 100,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sens propre": {
+    "colorees": 7,
+    "total": 55,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "juron joyeux": {
+    "colorees": 19,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 5
+   }
+  },
+  "s2": {
+   "desagreable": {
+    "colorees": 227,
+    "total": 250,
+    "a_nommer": 104,
+    "nommees": 94
+   },
+   "mots seuls": {
+    "colorees": 56,
+    "total": 60,
+    "a_nommer": 60,
+    "nommees": 55
+   },
+   "formules": {
+    "colorees": 59,
+    "total": 65,
+    "a_nommer": 10,
+    "nommees": 9
+   },
+   "deformees": {
+    "colorees": 29,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 27
+   },
+   "sans gros mot": {
+    "colorees": 46,
+    "total": 50,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau": {
+    "colorees": 39,
+    "total": 110,
+    "a_nommer": 4,
+    "nommees": 3
+   },
+   "innocent": {
+    "colorees": 14,
+    "total": 250,
+    "a_nommer": 30,
+    "nommees": 3
+   },
+   "premiers mots": {
+    "colorees": 7,
+    "total": 100,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sens propre": {
+    "colorees": 2,
+    "total": 55,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "juron joyeux": {
+    "colorees": 3,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 3
+   }
+  },
+  "s3": {
+   "desagreable": {
+    "colorees": 231,
+    "total": 250,
+    "a_nommer": 104,
+    "nommees": 94
+   },
+   "mots seuls": {
+    "colorees": 56,
+    "total": 60,
+    "a_nommer": 60,
+    "nommees": 55
+   },
+   "formules": {
+    "colorees": 60,
+    "total": 65,
+    "a_nommer": 10,
+    "nommees": 9
+   },
+   "deformees": {
+    "colorees": 29,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 27
+   },
+   "sans gros mot": {
+    "colorees": 47,
+    "total": 50,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "bureau": {
+    "colorees": 41,
+    "total": 110,
+    "a_nommer": 4,
+    "nommees": 3
+   },
+   "innocent": {
+    "colorees": 18,
+    "total": 250,
+    "a_nommer": 30,
+    "nommees": 4
+   },
+   "premiers mots": {
+    "colorees": 9,
+    "total": 100,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "sens propre": {
+    "colorees": 2,
+    "total": 55,
+    "a_nommer": 0,
+    "nommees": 0
+   },
+   "juron joyeux": {
+    "colorees": 5,
+    "total": 30,
+    "a_nommer": 30,
+    "nommees": 4
+   }
+  }
+ },
+ "conditions": {
+  "1 désagréables ≥ 85 %": true,
+  "2 désagréables ≥ y − 5 points": true,
+  "3 nommées ≥ 70 %": true,
+  "4 innocentes ≤ 10 %": true,
+  "4 innocentes ≤ moitié de y": true,
+  "6 destinataire donné : comme s2": true
+ },
+ "ancienne règle (désagréables à 85 %)": {
+  "désagréables ≥ y": true,
+  "nommées ≥ 70 %": true,
+  "innocentes ≤ 5 %": false,
+  "innocentes ≤ y": true,
+  "désagréables ≥ 85 %": true
+ }
+}
