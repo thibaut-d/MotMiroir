@@ -1,7 +1,7 @@
 """Saisies très courtes : lot à apprendre et contrôle neuf.
 
-Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher
-Règle : docs/superpowers/specs/2026-12-29-saisies-courtes-design.md. N'affiche que des décomptes.
+Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2]   (2 : second lot et second contrôle)
+Règles : docs/superpowers/specs/2026-12-29-saisies-courtes-design.md et 2026-12-29-saisies-courtes-2-design.md. N'affiche que des décomptes.
 """
 import random
 import sys
@@ -12,8 +12,9 @@ from outils import reference as rf
 from outils.cible import _mots, _proche, forme
 from outils.complement import PUBLIC, _ecrire, _lire
 
-LOT, CONTROLE, ESSAIS = PUBLIC / "saisies", PUBLIC.parent / "controle-saisies", PUBLIC.parent / "premiers-essais"
-SANS_PROBLEME = ("premiers mots", "sens propre", "juron joyeux", "bureau")
+ESSAIS = PUBLIC.parent / "premiers-essais"
+VUS = {"": [], "2": [PUBLIC / "saisies", PUBLIC.parent / "controle-saisies"]}  # jeux courts qu'un lot ne doit pas répéter
+SANS_PROBLEME = ("premiers mots", "sens propre", "juron joyeux", "bureau", "innocente voisine")
 LONGUE = 5  # à partir de cinq mots, la ressemblance suffit ; en dessous, seule l'identité écarte
 
 
@@ -43,28 +44,29 @@ def accorder(phrases, notes):
                                    "rejets": [] if par_id[p["id"]]["attendu"] == p["attendu"] else ["désaccord"]} for p in phrases]
 
 
-def main(action):
+def main(action, numero=""):
+    lot, controle = PUBLIC / f"saisies{numero}", PUBLIC.parent / f"controle-saisies{numero}"
     if action == "reunir-lot":
-        vus = [p for f in ESSAIS.glob("*.jsonl") for p in rf._jsonl(f)]
-        phrases = trier(_lire(LOT / "redaction.json"), vus)
+        vus = [p for d in (ESSAIS, *VUS[numero]) for f in d.glob("*.jsonl") for p in rf._jsonl(f)]
+        phrases = trier([p for f in sorted(lot.glob("redaction*.json")) for p in _lire(f)], vus)
         for p in phrases:
             if bool(p["criteres"]) == (p["famille"] in SANS_PROBLEME):
                 raise ValueError(f"critères incohérents : {p['id']}")
-        _ecrire(LOT / "apprentissage.jsonl", phrases, lignes=True)
+        _ecrire(lot / "apprentissage.jsonl", phrases, lignes=True)
         print(Counter((p["famille"], *p["rejets"]) for p in phrases))
     elif action == "reunir-controle":
         # Tout ce qui est appris (lot « saisies » compris, à réunir d'abord), puis tout ce qui a déjà servi à mesurer.
-        mesurees = [f for d in ("premiers-essais", "reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements")
+        mesurees = [f for d in ("premiers-essais", "reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements", *(["controle-saisies"] if numero else []))
                     for f in (PUBLIC.parent / d).glob("*.jsonl")]
-        phrases = trier(_lire(CONTROLE / "redaction.json"), rf.connues() + [p for f in mesurees for p in rf._jsonl(f) if "texte" in p])
-        _ecrire(CONTROLE / "phrases.json", phrases)
+        phrases = trier(_lire(controle / "redaction.json"), rf.connues() + [p for f in mesurees for p in rf._jsonl(f) if "texte" in p])
+        _ecrire(controle / "phrases.json", phrases)
         s = [{"id": p["id"], "texte": p["texte"]} for p in phrases if not p["rejets"]]
         random.Random(2129).shuffle(s)
-        _ecrire(CONTROLE / "a-etiqueter.json", s)
+        _ecrire(controle / "a-etiqueter.json", s)
         print(Counter((p["attendu"], p["famille"], *p["rejets"]) for p in phrases))
     elif action == "trancher":
-        phrases = accorder(_lire(CONTROLE / "phrases.json"), _lire(CONTROLE / "etiquettes.json"))
-        _ecrire(CONTROLE / "controle.jsonl", phrases, lignes=True)
+        phrases = accorder(_lire(controle / "phrases.json"), _lire(controle / "etiquettes.json"))
+        _ecrire(controle / "controle.jsonl", phrases, lignes=True)
         print(Counter((p["attendu"], *p["rejets"]) for p in phrases))
     else:
         raise SystemExit(__doc__)
