@@ -34,7 +34,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Lot et contrôle rédigés et annotés le 28 décembre 2026.
 - [x] z apprise et contrôle ouvert le 29 décembre 2026 : **refusée par la règle**. Le contrôle est bien meilleur (121 problèmes nommés sur 148 contre 98, 9 éloges colorés sur 80 contre 19), mais les phrases longues et les cris (H1) reculent et les jugements à tort ne baissent pas.
 - [x] Lexique d'injures écrit et mesuré sur un contrôle neuf : z0 + liste colore 193 désagréables sur 200 (y : 141) et 11 innocentes sur 160 (y : 28). **Refusé de peu par la règle** ; voir `docs/superpowers/specs/2026-12-29-lexique-injures-design.md`.
-- [ ] Avant tout partage public : laisser passer les jurons joyeux, apprendre des phrases innocentes très courtes, refaire un contrôle, ou décider une exception.
+- [x] Jurons joyeux, lot de saisies très courtes et contrôle neuf (variante **s1**, 29 décembre 2026) : 3 innocentes colorées sur 117 contre 23, mais 64 désagréables sur 83 contre 66. **Refusée par la règle** ; voir `docs/superpowers/specs/2026-12-29-saisies-courtes-design.md`.
+- [ ] Avant tout partage public : le porteur décide d'adopter s1 par exception, ou demande un autre lot (insultes déformées, renvois, mépris de bureau) et un autre contrôle.
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.

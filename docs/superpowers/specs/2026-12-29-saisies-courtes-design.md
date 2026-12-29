@@ -42,3 +42,36 @@ L'adoption et la mise en ligne restent la décision du porteur.
 - La condition A1 est assouplie après avoir vu z la manquer : ce but-là est abandonné ici, pas atteint.
 - Les conditions 2 à 5 portent sur des jeux déjà vus. Seule la première mesure des saisies neuves.
 - Phrases écrites et étiquetées par des LLM ; un contrôle filtré par accord garde les cas les plus nets.
+
+## Résultat, 29 décembre 2026 : refusée par la règle
+
+446 phrases du lot gardées sur 480. Contrôle : 201 saisies nouvelles sur 300, dont 200 où l'étiqueteur s'accorde avec le rédacteur. Seuil de couleur 0,466, seuil des raisons 0,34, 1 598 592 octets. Détail : `entrainement/mesure-saisies.json` et `entrainement/mesure-controle-saisies.json`. Contrôle ouvert une seule fois ; il est désormais déjà vu.
+
+| Non précisé | y (en ligne) | z0 + liste | s1 + liste |
+|---|---|---|---|
+| **Contrôle neuf** : désagréables colorées, sur 83 | **66** | 61 | 64 |
+| A2 nommées, sur 23 | 4 | 14 | 14 |
+| innocentes colorées, sur 117 | 23 | 11 | **3** |
+| **Banc**, déjà vu : désagréables, sur 322 | 214 | 315 | 314 |
+| innocentes, sur 65 | 11 | 1 | 0 |
+| **Contrôle précédent**, déjà vu : désagréables, sur 200 | 141 | 198 | 196 |
+| innocentes, sur 160 | 28 | 10 | 7 |
+
+| Condition | Verdict |
+|---|---|
+| 1. Désagréables : 85 %, et pas moins que y | **manquée** : 64 sur 83 (77 %), contre 66 |
+| 1. A2 ou H2 nommées : 70 % | **manquée** : 14 sur 23 (61 %) |
+| 1. Innocentes : 5 %, et pas plus que y | remplie : 3 sur 117 |
+| 2. Banc et contrôle précédent | remplie |
+| 3. Référence, français parlé, longues avec destinataire | remplies |
+| 3. Longues, non précisé | **manquée d'une phrase** : 160 repérées, 161 demandées |
+| 3. Plis | **manquée** : H1 −9,6 points ; plus de 20 mots −0,5 ; A1 +0,9 |
+| 4. Contrôle des jugements | remplie : 122 nommées sur 148 contre 98 ; éloges colorés 9 sur 80 contre 19 |
+| 5. Liste | remplie : 0 anodine ajoutée |
+| 6. Navigateur | remplie : même réponse avec s1 sur 1 588 textes |
+
+**Lecture.** Le lot règle les fausses alertes des premières saisies. Le contrôle écarte les saisies déjà connues, donc les insultes les plus courantes : il mesure les moins attendues. Sur les 300 saisies rédigées, connues comprises (hors règle, donné pour information), s1 colore 128 désagréables sur 150 contre 106, et 4 innocentes sur 150 contre 26. Restent manqués : 5 insultes déformées sur 10, 6 formules sur 19, 5 phrases de mépris de bureau sur 20.
+
+**Revers connu.** Au réglage par défaut, sur la base de référence : 910 problèmes repérés contre 1 000, mais 691 nommés contre 592 et 162 anodines colorées contre 305. Les raisons affichées sont moins souvent justes (47 % contre 67 %), comme avec z0.
+
+**Erreur corrigée dans le verdict.** `s1.js` porte déjà la liste ; la colonne « s1 sans liste » l'utilisait donc aussi, et la condition 5 ne vérifiait rien. Corrigé et recalculé après l'ouverture, sans effet sur les autres conditions.

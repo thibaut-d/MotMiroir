@@ -19,6 +19,7 @@ DEJA = {"compliments 2": "donnees/v1/controle-jugements/reference.jsonl"}
 
 def modele_de(chemin, liste):
     m = charger_modele(chemin)
+    m = {c: v for c, v in m.items() if c != "injures"}  # un candidat peut déjà porter la liste
     return {**m, "injures": lire()} if liste else m
 
 

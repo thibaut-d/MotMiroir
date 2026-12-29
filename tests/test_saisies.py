@@ -1,7 +1,13 @@
 """Saisies très courtes : tri des doublons, accord des étiquettes, et conditions du verdict."""
+import tempfile
 import unittest
+from pathlib import Path
 
+from entrainement.controle_injures import modele_de
 from entrainement.controle_saisies import neuf
+from entrainement.entrainer import exporter
+from entrainement.inference import charger_modele
+from entrainement.injures import lire
 from outils.saisies import accorder, trier
 
 
@@ -16,6 +22,13 @@ class Saisies(unittest.TestCase):
         self.assertEqual(accorder(p, [{"id": 1, "attendu": "innocent", "critere": None}])[0]["rejets"], [])
         with self.assertRaises(ValueError):
             accorder(p, [])
+
+    def test_sans_liste_retire_celle_du_candidat(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = str(Path(d) / "m.js")
+            exporter({**charger_modele("app/modele-donnees.js"), "injures": lire()}, f)
+            self.assertNotIn("injures", modele_de(f, False))
+            self.assertIn("injures", modele_de(f, True))
 
     def test_conditions(self):
         def n(d, i, nommees):
