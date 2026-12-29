@@ -433,7 +433,8 @@
 
   // Compliments courts et sincères : copie de entrainement/eloges.py.
   const cachesEloges = new WeakMap();
-  const SIGNES_ELOGES = ["?", '"', "..."];
+  const SIGNES_ELOGES = ['"', "..."];
+  const SUJETS_ELOGES = ["tu es", "tu est", "tu et", "t es", "t est", "vous etes"];
 
   function cleEloge(m) {
     if (m.length > 3 && "sx".includes(m[m.length - 1])) m = m.slice(0, -1);
@@ -441,12 +442,12 @@
   }
 
   function elogieuse(texte, modele) {
-    const lexique = modele.eloges, propre = nettoyer(texte);
+    const lexique = modele.eloges, propre = nettoyer(texte), question = propre.includes("?");
     if (SIGNES_ELOGES.some((s) => propre.includes(s)) || emojis(texte).some((e) => !lexique.emojis.includes(e))) return false;
     let lex = cachesEloges.get(lexique);
     if (!lex) {
-      lex = { expressions: lexique.expressions.map((x) => x.split(" ")) };
-      for (const n of ["francs", "ambigus", "bloqueurs", "neutres"]) lex[n] = new Set(lexique[n].split(" ").map(cleEloge));
+      lex = { expressions: lexique.expressions.map((x) => x.split(" ")), images: (lexique.images || []).map((x) => x.split(" ").map(cleEloge)) };
+      for (const n of ["francs", "ambigus", "bloqueurs", "neutres", "renforts"]) lex[n] = new Set((lexique[n] || "").split(" ").map(cleEloge));
       cachesEloges.set(lexique, lex);
     }
     const m = mots(texte).map((w) => w.replace(/'+$/, "")).filter(Boolean);
@@ -455,14 +456,22 @@
     m.forEach((_, i) => {
       for (const x of lex.expressions) if (x.every((w, k) => m[i + k] === w)) x.forEach((_, k) => pris.add(i + k));
     });
+    const cles = m.map(cleEloge);
+    let imagee = false;
+    cles.forEach((_, i) => {
+      for (const x of lex.images) if (x.every((c, k) => cles[i + k] === c)) { imagee = true; x.forEach((_, k) => pris.add(i + k)); }
+    });
+    // Une question ne passe que si elle dit seulement « tu es (image) ? » ; « quel puits de science » est souvent ironique.
+    if (question && !(imagee && m.some((w, i) => SUJETS_ELOGES.includes(w + " " + m[i + 1])))) return false;
+    if (imagee && cles.some((c) => c === "quel" || c === cleEloge("quelle"))) return false;
     const reste = m.map((w, i) => [i, w, cleEloge(w)]).filter(([i]) => !pris.has(i));
     if (reste.some(([, , c]) => lex.bloqueurs.has(c))) return false;
     // « t'es plus belle » nie, « la plus belle » non ; « si » en tête pose une condition.
     if (reste.some(([i, w]) => (w === "plus" && (i === 0 || !["la", "le", "les"].includes(m[i - 1]))) || (w === "si" && i === 0))) return false;
     if (!pris.size && !reste.some(([, , c]) => lex.francs.has(c))) return false;
     const { index, inverse } = preparer(modele);
-    const autres = reste.filter(([, , c]) => !lex.neutres.has(c) && !lex.francs.has(c) && !lex.ambigus.has(c));
-    return autres.length <= lexique.autres && autres.every(([, w]) => {
+    const autres = reste.filter(([, , c]) => !lex.neutres.has(c) && !lex.francs.has(c) && !lex.ambigus.has(c) && !(imagee && lex.renforts.has(c)));
+    return autres.length <= (question ? 0 : lexique.autres) && autres.every(([, w]) => {
       const connus = ["m:" + w, "s:" + radical(w)].filter((t) => index.has(t));
       const somme = connus.reduce((s, t) => s + ((inverse.get(index.get(t)) || []).find(([nom]) => nom === "rouge") || [0, 0])[1], 0);
       return connus.length > 0 && somme <= lexique.poids;
