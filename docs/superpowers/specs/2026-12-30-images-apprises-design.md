@@ -30,5 +30,34 @@ L'adoption et la mise en ligne restent la décision du porteur.
 ## Limites dites d'avance
 
 - Devant une image jamais vue, un sac de mots ne sait pas si elle est gentille ou méchante. Le lot peut seulement l'amener à moins se méfier de « tu es un… », au risque de manquer des images négatives neuves : d'où la condition 2.
-- Le choix du poids use les jeux déjà ouverts, dont la condition 4 se sert aussi : elle est donc un peu flatteuse.
+- Le choix du poids emploie les jeux déjà ouverts, dont la condition 4 se sert aussi : elle est donc un peu flatteuse.
 - Phrases écrites et étiquetées par des LLM.
+
+## Résultat, 30 décembre 2026 : gains confirmés, mais condition 5 manquée de peu
+
+Poids 4, choisi par la règle : 25 éloges imagés colorés contre 24 avec le poids 12 sur le contrôle 6. Contrôle ouvert une seule fois : 290 saisies neuves, les deux lectures s'accordent sur toutes. Couleur 0,474, raisons 0,36.
+
+| Colorées, destinataire non précisé | s5 (en ligne) | s6 |
+|---|---|---|
+| Éloges imagés, sur 148 | 49 | **30** |
+| dont image neuve, sur 75 | 24 | 22 |
+| Attaques imagées, sur 120 | 80 | **88** |
+| dont image neuve, sur 52 | 35 | 35 |
+| Généralisations, sur 22 | 21 | 22 |
+| Saisies déjà vues : innocentes, sur 1 073 | 124 | 119 |
+| désagréables, sur 1 270 | 1 165 | 1 164 |
+
+**Condition 5 manquée, dans ses quatre volets**, de 1 à 2 phrases chaque fois :
+
+| | s5 | s6 | Limite |
+|---|---|---|---|
+| Référence, destinataire donné : anodines colorées, sur 1 244 | 152 | 165 | 164 |
+| Référence, non précisé : anodines colorées | 188 | 202 | 200 |
+| Phrases longues, donné : anodines colorées, sur 254 | 35 | 38 | 37 |
+| Phrases longues, non précisé : problèmes repérés, sur 228 | 171 | 165 | 167 |
+
+Sur la référence, s6 repère aussi un peu moins de problèmes : 893 contre 900 avec destinataire, 935 contre 946 sans.
+
+**Toutes les autres conditions sont remplies.** La liste ne lève aucune attaque. « Tu ne préviens jamais personne. » n'a plus de jugement sur la personne.
+
+**Lecture.** Le gain vient des images apprises ou listées : 8 éloges colorés sur 73, contre 25. Sur les images neuves, presque rien ne bouge (22 contre 24) : le modèle retient des images, il n'apprend pas à en comprendre de nouvelles. Détail : `entrainement/mesure-images.json` et `entrainement/mesure-controle-images-apprises.json`.
