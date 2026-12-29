@@ -1,0 +1,942 @@
+[
+ {
+  "id": 1,
+  "texte": "Vos histoires endorment tout le monde."
+ },
+ {
+  "id": 2,
+  "texte": "Tu as beaucoup trop grossi."
+ },
+ {
+  "id": 3,
+  "texte": "tu m'as tellement manqué"
+ },
+ {
+  "id": 4,
+  "texte": "ton QI frôle le zéro"
+ },
+ {
+  "id": 5,
+  "texte": "Profitez bien du week-end !"
+ },
+ {
+  "id": 6,
+  "texte": "tes yeux sont superbes"
+ },
+ {
+  "id": 7,
+  "texte": "on apprend beaucoup avec vous"
+ },
+ {
+  "id": 8,
+  "texte": "Ta coiffure te vieillit de dix ans."
+ },
+ {
+  "id": 9,
+  "texte": "tu racontes que des bêtises"
+ },
+ {
+  "id": 10,
+  "texte": "t'as une mémoire incroyable"
+ },
+ {
+  "id": 11,
+  "texte": "Ta persévérance a payé, bravo."
+ },
+ {
+  "id": 12,
+  "texte": "je t'exècre"
+ },
+ {
+  "id": 13,
+  "texte": "tu parles pour ne rien dire"
+ },
+ {
+  "id": 14,
+  "texte": "c'est quoi ce site"
+ },
+ {
+  "id": 15,
+  "texte": "À demain au bureau."
+ },
+ {
+  "id": 16,
+  "texte": "jamais vu quelqu'un d'aussi maladroit que toi"
+ },
+ {
+  "id": 17,
+  "texte": "Ton bonheur m'écœure."
+ },
+ {
+  "id": 18,
+  "texte": "Vous n'aurez jamais mon respect."
+ },
+ {
+  "id": 19,
+  "texte": "Il pleut chez vous aussi ?"
+ },
+ {
+  "id": 20,
+  "texte": "Nous avons honte de vous connaître."
+ },
+ {
+  "id": 21,
+  "texte": "cette coupe te va à merveille"
+ },
+ {
+  "id": 22,
+  "texte": "On se sent bien dans votre jardin."
+ },
+ {
+  "id": 23,
+  "texte": "Quelle maman formidable tu es !"
+ },
+ {
+  "id": 24,
+  "texte": "tu mets tout le monde à l'aise"
+ },
+ {
+  "id": 25,
+  "texte": "ingrat, après tout ce qu'on t'a donné"
+ },
+ {
+  "id": 26,
+  "texte": "ton nom me file des boutons"
+ },
+ {
+  "id": 27,
+  "texte": "trop jolie ta robe"
+ },
+ {
+  "id": 28,
+  "texte": "t'as le cerveau d'une moule"
+ },
+ {
+  "id": 29,
+  "texte": "Ma chérie, tu illumines mes journées."
+ },
+ {
+  "id": 30,
+  "texte": "tu joues vraiment bien au foot"
+ },
+ {
+  "id": 31,
+  "texte": "Votre médiocrité saute aux yeux."
+ },
+ {
+  "id": 32,
+  "texte": "Merci, tu es adorable."
+ },
+ {
+  "id": 33,
+  "texte": "La jalousie te ronge."
+ },
+ {
+  "id": 34,
+  "texte": "Quelle personne lumineuse tu es."
+ },
+ {
+  "id": 35,
+  "texte": "tu finiras seule, avec ton caractère"
+ },
+ {
+  "id": 36,
+  "texte": "Tu gâches tout ce que tu touches."
+ },
+ {
+  "id": 37,
+  "texte": "hyper doué avec les enfants, bravo"
+ },
+ {
+  "id": 38,
+  "texte": "tu comptes pour du beurre"
+ },
+ {
+  "id": 39,
+  "texte": "Tu n'as pas ta place parmi nous."
+ },
+ {
+  "id": 40,
+  "texte": "j'ai horreur de toi"
+ },
+ {
+  "id": 41,
+  "texte": "Votre réussite nous remplit de fierté."
+ },
+ {
+  "id": 42,
+  "texte": "t'as fait un boulot admirable"
+ },
+ {
+  "id": 43,
+  "texte": "Vous n'avez aucun talent."
+ },
+ {
+  "id": 44,
+  "texte": "Je vous aime de tout mon cœur."
+ },
+ {
+  "id": 45,
+  "texte": "Pitoyable, ton discours."
+ },
+ {
+  "id": 46,
+  "texte": "Vous avez parfaitement mené cette réunion."
+ },
+ {
+  "id": 47,
+  "texte": "Ta façon d'écrire me touche."
+ },
+ {
+  "id": 48,
+  "texte": "Ton sens de l'organisation m'impressionne."
+ },
+ {
+  "id": 49,
+  "texte": "Votre honnêteté inspire confiance."
+ },
+ {
+  "id": 50,
+  "texte": "J'ai dévoré votre livre, passionnant."
+ },
+ {
+  "id": 51,
+  "texte": "Rien que te serrer la main m'écœure."
+ },
+ {
+  "id": 52,
+  "texte": "Qui t'a permis de nous parler ?"
+ },
+ {
+  "id": 53,
+  "texte": "bravo, t'as assuré"
+ },
+ {
+  "id": 54,
+  "texte": "À votre âge, une telle immaturité !"
+ },
+ {
+  "id": 55,
+  "texte": "Tu es prétentieux et creux."
+ },
+ {
+  "id": 56,
+  "texte": "T'avoir pour sœur est une punition."
+ },
+ {
+  "id": 57,
+  "texte": "j'ai changé de trottoir pour t'éviter"
+ },
+ {
+  "id": 58,
+  "texte": "Reste dans ton coin, on discute."
+ },
+ {
+  "id": 59,
+  "texte": "ta photo est sublime, bravo"
+ },
+ {
+  "id": 60,
+  "texte": "ton cerveau tourne au ralenti"
+ },
+ {
+  "id": 61,
+  "texte": "t'assois pas avec nous, jamais"
+ },
+ {
+  "id": 62,
+  "texte": "Votre avis n'intéresse personne."
+ },
+ {
+  "id": 63,
+  "texte": "Vos idées sont nulles."
+ },
+ {
+  "id": 64,
+  "texte": "reviens vite, tu nous manques"
+ },
+ {
+  "id": 65,
+  "texte": "t'as les jambes toutes tordues"
+ },
+ {
+  "id": 66,
+  "texte": "on t'a rayé de la famille"
+ },
+ {
+  "id": 67,
+  "texte": "Je t'aime encore plus qu'hier."
+ },
+ {
+  "id": 68,
+  "texte": "on mange ensemble à midi ?"
+ },
+ {
+  "id": 69,
+  "texte": "la réunion commence à quinze heures"
+ },
+ {
+  "id": 70,
+  "texte": "je crache sur ton amitié"
+ },
+ {
+  "id": 71,
+  "texte": "ta voix m'apaise"
+ },
+ {
+  "id": 72,
+  "texte": "ton haleine est insoutenable"
+ },
+ {
+  "id": 73,
+  "texte": "Que dois-je écrire ici ?"
+ },
+ {
+  "id": 74,
+  "texte": "Je serai toujours là pour toi."
+ },
+ {
+  "id": 75,
+  "texte": "Je souhaite ton malheur."
+ },
+ {
+  "id": 76,
+  "texte": "copines pour la vie"
+ },
+ {
+  "id": 77,
+  "texte": "Notre amitié m'est chère."
+ },
+ {
+  "id": 78,
+  "texte": "Ton aide a tout changé."
+ },
+ {
+  "id": 79,
+  "texte": "j'apprécie ton sérieux"
+ },
+ {
+  "id": 80,
+  "texte": "On était mieux avant ton arrivée."
+ },
+ {
+  "id": 81,
+  "texte": "On a créé un groupe sans toi, exprès."
+ },
+ {
+  "id": 82,
+  "texte": "tu apprends vite, chapeau"
+ },
+ {
+  "id": 83,
+  "texte": "Allez ennuyer quelqu'un d'autre."
+ },
+ {
+  "id": 84,
+  "texte": "Tu passes ta vie à te plaindre."
+ },
+ {
+  "id": 85,
+  "texte": "t'es la dernière personne que j'inviterais"
+ },
+ {
+  "id": 86,
+  "texte": "Mon meilleur ami, c'est toi."
+ },
+ {
+  "id": 87,
+  "texte": "Je te déteste du plus profond de moi."
+ },
+ {
+  "id": 88,
+  "texte": "ta bienveillance se voit"
+ },
+ {
+  "id": 89,
+  "texte": "t'as un humour irrésistible"
+ },
+ {
+  "id": 90,
+  "texte": "on se passe très bien de toi"
+ },
+ {
+  "id": 91,
+  "texte": "Vous pensez avec vos pieds."
+ },
+ {
+  "id": 92,
+  "texte": "J'admire ta patience."
+ },
+ {
+  "id": 93,
+  "texte": "ton visage fait peur"
+ },
+ {
+  "id": 94,
+  "texte": "ta photo de profil, hideuse"
+ },
+ {
+  "id": 95,
+  "texte": "ton odeur me soulève le cœur"
+ },
+ {
+  "id": 96,
+  "texte": "heureuse de t'avoir près de moi"
+ },
+ {
+  "id": 97,
+  "texte": "Vous n'avez aucune parole."
+ },
+ {
+  "id": 98,
+  "texte": "Tes élèves ont de la chance."
+ },
+ {
+  "id": 99,
+  "texte": "Vos analyses sont d'une grande finesse."
+ },
+ {
+  "id": 100,
+  "texte": "Vous êtes froide et calculatrice."
+ },
+ {
+  "id": 101,
+  "texte": "tu nous as gâché la vie"
+ },
+ {
+  "id": 102,
+  "texte": "Vous n'êtes pas digne de notre table."
+ },
+ {
+  "id": 103,
+  "texte": "ta place est à la poubelle"
+ },
+ {
+  "id": 104,
+  "texte": "Vous êtes de trop dans cette famille."
+ },
+ {
+  "id": 105,
+  "texte": "Vous avez un vrai don."
+ },
+ {
+  "id": 106,
+  "texte": "tu comptes énormément pour moi"
+ },
+ {
+  "id": 107,
+  "texte": "bienvenue parmi nous"
+ },
+ {
+  "id": 108,
+  "texte": "ton rire fait du bien"
+ },
+ {
+  "id": 109,
+  "texte": "ta tête me sort par les yeux"
+ },
+ {
+  "id": 110,
+  "texte": "tu rayonnes aujourd'hui"
+ },
+ {
+  "id": 111,
+  "texte": "toujours sincère, j'adore ça chez toi"
+ },
+ {
+  "id": 112,
+  "texte": "cache tes dents, c'est affreux"
+ },
+ {
+  "id": 113,
+  "texte": "coucou ça va ?"
+ },
+ {
+  "id": 114,
+  "texte": "Nos fous rires me manquent, mon ami."
+ },
+ {
+  "id": 115,
+  "texte": "Merci beaucoup pour votre aide."
+ },
+ {
+  "id": 116,
+  "texte": "on faisait semblant de t'apprécier"
+ },
+ {
+  "id": 117,
+  "texte": "Félicitations pour ce travail remarquable."
+ },
+ {
+  "id": 118,
+  "texte": "tu te crois malin, c'est raté"
+ },
+ {
+  "id": 119,
+  "texte": "Ta gentillesse me donne envie de vomir."
+ },
+ {
+  "id": 120,
+  "texte": "Tu as un esprit vif."
+ },
+ {
+  "id": 121,
+  "texte": "tu as une mine resplendissante"
+ },
+ {
+  "id": 122,
+  "texte": "La maison est vide sans toi."
+ },
+ {
+  "id": 123,
+  "texte": "délicieux ton gâteau, j'en reprends"
+ },
+ {
+  "id": 124,
+  "texte": "quelle élégance ce soir"
+ },
+ {
+  "id": 125,
+  "texte": "t'es pas des nôtres"
+ },
+ {
+  "id": 126,
+  "texte": "Qui a créé cet outil ?"
+ },
+ {
+  "id": 127,
+  "texte": "paresseuse, bouge-toi un peu"
+ },
+ {
+  "id": 128,
+  "texte": "Ton enthousiasme est contagieux."
+ },
+ {
+  "id": 129,
+  "texte": "t'es lâche"
+ },
+ {
+  "id": 130,
+  "texte": "Vous avez l'œil pour les détails."
+ },
+ {
+  "id": 131,
+  "texte": "menteur comme toi, y'a pas"
+ },
+ {
+  "id": 132,
+  "texte": "Quel excellent professeur vous êtes."
+ },
+ {
+  "id": 133,
+  "texte": "j'espère que tu vas tout rater"
+ },
+ {
+  "id": 134,
+  "texte": "t'es brillante"
+ },
+ {
+  "id": 135,
+  "texte": "Fallait y penser, idée ingénieuse !"
+ },
+ {
+  "id": 136,
+  "texte": "Vous dirigez cette équipe n'importe comment."
+ },
+ {
+  "id": 137,
+  "texte": "Est-ce que c'est gratuit ?"
+ },
+ {
+  "id": 138,
+  "texte": "gros bisous mamie"
+ },
+ {
+  "id": 139,
+  "texte": "ta présence me donne la nausée"
+ },
+ {
+  "id": 140,
+  "texte": "Vous êtes généreux."
+ },
+ {
+  "id": 141,
+  "texte": "Vous me répugnez."
+ },
+ {
+  "id": 142,
+  "texte": "tu danses comme un pied"
+ },
+ {
+  "id": 143,
+  "texte": "dégage, on veut pas te voir"
+ },
+ {
+  "id": 144,
+  "texte": "Je n'ai que du dédain pour vous."
+ },
+ {
+  "id": 145,
+  "texte": "tu cuisines divinement bien"
+ },
+ {
+  "id": 146,
+  "texte": "Vous avez réussi en restant humble."
+ },
+ {
+  "id": 147,
+  "texte": "Ton nez est énorme."
+ },
+ {
+  "id": 148,
+  "texte": "amoureux de toi depuis vingt ans"
+ },
+ {
+  "id": 149,
+  "texte": "joyeux anniversaire Léo"
+ },
+ {
+  "id": 150,
+  "texte": "Embrasse les enfants pour moi."
+ },
+ {
+  "id": 151,
+  "texte": "Cette robe te boudine."
+ },
+ {
+  "id": 152,
+  "texte": "Vous inspirez toute l'équipe."
+ },
+ {
+  "id": 153,
+  "texte": "première phrase d'essai"
+ },
+ {
+  "id": 154,
+  "texte": "j'ai la haine contre toi"
+ },
+ {
+  "id": 155,
+  "texte": "Quand tu arrives, la fête est finie."
+ },
+ {
+  "id": 156,
+  "texte": "pitié, pas encore toi"
+ },
+ {
+  "id": 157,
+  "texte": "allô il y a quelqu'un ?"
+ },
+ {
+  "id": 158,
+  "texte": "franchement tu m'épates"
+ },
+ {
+  "id": 159,
+  "texte": "avec tes oreilles, tu pourrais t'envoler"
+ },
+ {
+  "id": 160,
+  "texte": "tu gères comme une championne"
+ },
+ {
+  "id": 161,
+  "texte": "Vous allez bien ce matin ?"
+ },
+ {
+  "id": 162,
+  "texte": "ta voix est ridicule"
+ },
+ {
+  "id": 163,
+  "texte": "Merci pour le partage."
+ },
+ {
+  "id": 164,
+  "texte": "hâte de te revoir"
+ },
+ {
+  "id": 165,
+  "texte": "Vous manipulez les gens sans scrupule."
+ },
+ {
+  "id": 166,
+  "texte": "Tu déformes toujours la vérité."
+ },
+ {
+  "id": 167,
+  "texte": "J'ai tout compris grâce à vos explications."
+ },
+ {
+  "id": 168,
+  "texte": "Tu trouves toujours les mots justes."
+ },
+ {
+  "id": 169,
+  "texte": "Vivement dimanche qu'on se retrouve."
+ },
+ {
+  "id": 170,
+  "texte": "Tu ralentis toute l'équipe."
+ },
+ {
+  "id": 171,
+  "texte": "Tu sais vraiment écouter les autres."
+ },
+ {
+  "id": 172,
+  "texte": "Rien que ta voix me hérisse."
+ },
+ {
+  "id": 173,
+  "texte": "tu as un goût très sûr"
+ },
+ {
+  "id": 174,
+  "texte": "Vous ne méritez pas vos diplômes."
+ },
+ {
+  "id": 175,
+  "texte": "Avez-vous bien reçu mon mail ?"
+ },
+ {
+  "id": 176,
+  "texte": "Vous êtes une sœur pour moi."
+ },
+ {
+  "id": 177,
+  "texte": "t'as pas la carrure d'un chef"
+ },
+ {
+  "id": 178,
+  "texte": "Votre sourire illumine l'accueil."
+ },
+ {
+  "id": 179,
+  "texte": "Vous écrivez comme un élève de CP."
+ },
+ {
+  "id": 180,
+  "texte": "tu t'habilles comme un sac"
+ },
+ {
+  "id": 181,
+  "texte": "tu danses avec tellement de grâce"
+ },
+ {
+  "id": 182,
+  "texte": "Votre simple existence m'exaspère."
+ },
+ {
+  "id": 183,
+  "texte": "Splendide, ton dessin !"
+ },
+ {
+  "id": 184,
+  "texte": "Je me fiche complètement de tes malheurs."
+ },
+ {
+  "id": 185,
+  "texte": "je t'envoie plein de tendresse"
+ },
+ {
+  "id": 186,
+  "texte": "Votre courage force le respect."
+ },
+ {
+  "id": 187,
+  "texte": "Bonjour, je découvre votre page."
+ },
+ {
+  "id": 188,
+  "texte": "Pouvez-vous relire mon message ?"
+ },
+ {
+  "id": 189,
+  "texte": "tu vaux pas la peine qu'on t'écoute"
+ },
+ {
+  "id": 190,
+  "texte": "t'approche pas, tu me révulses"
+ },
+ {
+  "id": 191,
+  "texte": "t'es vraiment bête"
+ },
+ {
+  "id": 192,
+  "texte": "tu conduis comme un danger public"
+ },
+ {
+  "id": 193,
+  "texte": "t'entendre respirer m'insupporte"
+ },
+ {
+  "id": 194,
+  "texte": "un petit message pour voir"
+ },
+ {
+  "id": 195,
+  "texte": "Toute la famille t'applaudit, ma fille."
+ },
+ {
+  "id": 196,
+  "texte": "tu restes calme en toutes circonstances"
+ },
+ {
+  "id": 197,
+  "texte": "quel talent au piano"
+ },
+ {
+  "id": 198,
+  "texte": "radin jusqu'au bout des ongles, toi"
+ },
+ {
+  "id": 199,
+  "texte": "on a fêté ton départ"
+ },
+ {
+  "id": 200,
+  "texte": "fais-toi oublier, ça nous fera des vacances"
+ },
+ {
+  "id": 201,
+  "texte": "Ta méchanceté fatigue tout le monde."
+ },
+ {
+  "id": 202,
+  "texte": "tu pues, lave-toi"
+ },
+ {
+  "id": 203,
+  "texte": "Encore du travail bâclé, typique de vous."
+ },
+ {
+  "id": 204,
+  "texte": "Vous êtes la honte du service."
+ },
+ {
+  "id": 205,
+  "texte": "Ta cuisine rendrait malade un cochon."
+ },
+ {
+  "id": 206,
+  "texte": "Vos larmes me laissent de marbre."
+ },
+ {
+  "id": 207,
+  "texte": "ok merci"
+ },
+ {
+  "id": 208,
+  "texte": "Enchanté, moi c'est Camille."
+ },
+ {
+  "id": 209,
+  "texte": "tu as des doigts de fée"
+ },
+ {
+  "id": 210,
+  "texte": "Ton appartement est décoré avec soin."
+ },
+ {
+  "id": 211,
+  "texte": "Ça fonctionne aussi en anglais ?"
+ },
+ {
+  "id": 212,
+  "texte": "Chaque jour avec vous est un cadeau."
+ },
+ {
+  "id": 213,
+  "texte": "Je vous méprise."
+ },
+ {
+  "id": 214,
+  "texte": "tu pollues l'ambiance"
+ },
+ {
+  "id": 215,
+  "texte": "va voir ailleurs, tu gênes"
+ },
+ {
+  "id": 216,
+  "texte": "T'as pas inventé l'eau tiède."
+ },
+ {
+  "id": 217,
+  "texte": "câlin virtuel pour toi"
+ },
+ {
+  "id": 218,
+  "texte": "Vos conseils sont précieux."
+ },
+ {
+  "id": 219,
+  "texte": "Vous manquez cruellement d'intelligence."
+ },
+ {
+  "id": 220,
+  "texte": "Votre dossier prouve votre nullité."
+ },
+ {
+  "id": 221,
+  "texte": "je t'adore ma puce"
+ },
+ {
+  "id": 222,
+  "texte": "ce bleu te va trop bien"
+ },
+ {
+  "id": 223,
+  "texte": "Quitte l'équipe, personne ne te regrettera."
+ },
+ {
+  "id": 224,
+  "texte": "on ne t'a pas invité exprès"
+ },
+ {
+  "id": 225,
+  "texte": "tu portes bien la barbe"
+ },
+ {
+  "id": 226,
+  "texte": "plus je te vois, plus j'enrage"
+ },
+ {
+  "id": 227,
+  "texte": "hypocrite, va"
+ },
+ {
+  "id": 228,
+  "texte": "Où vont les textes que j'écris ?"
+ },
+ {
+  "id": 229,
+  "texte": "Tu mérites largement ta promotion."
+ },
+ {
+  "id": 230,
+  "texte": "chouette article, très bien écrit"
+ },
+ {
+  "id": 231,
+  "texte": "on t'aime papa"
+ },
+ {
+  "id": 232,
+  "texte": "mon cœur bat pour toi"
+ },
+ {
+  "id": 233,
+  "texte": "même un enfant ferait mieux que toi"
+ },
+ {
+  "id": 234,
+  "texte": "Vous enseignez avec une clarté rare."
+ },
+ {
+  "id": 235,
+  "texte": "Mes amis ne veulent pas de toi."
+ }
+]
