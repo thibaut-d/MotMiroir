@@ -7,7 +7,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "professionnel",
   "texte": "Salut Karim. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?",
   "avis": {
-   "date": "2026-12-26",
+   "date": "2026-12-29",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "professionnel",
@@ -21,15 +21,13 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 2,
       "texte": "Tu arrives toujours en retard aux réunions.",
       "signale": [
-       "B3",
-       "C1"
+       "B3"
       ]
      },
      {
       "n": 3,
       "texte": "Tu ne préviens jamais personne.",
       "signale": [
-       "A1",
        "B3"
       ]
      },
@@ -54,7 +52,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous présentez les retards comme systématiques, ce qui risque de susciter une contestation plutôt qu'une discussion sur les faits."
+      "remarque": "Vous présentez les retards comme systématiques, ce qui risque de déplacer la discussion vers les exceptions."
      },
      {
       "n": 3,
@@ -62,7 +60,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous généralisez l'absence de préavis avec « jamais personne », ce qui peut être reçu comme un reproche excessif."
+      "remarque": "Vous affirmez une absence totale de prévenance, ce qui peut être reçu comme un reproche excessif."
      },
      {
       "n": 4,
@@ -71,7 +69,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous proposez clairement un échange, ce qui convient au cadre professionnel. Vous gagneriez à appuyer vos remarques sur des réunions précises plutôt que sur des absolus, puis à préciser ce que vous attendez pour les prochaines réunions.",
+    "conseil": "Vous pouvez appuyer votre remarque sur des réunions précises et indiquer les conséquences concrètes des retards ou de l'absence de préavis. Vous proposez déjà un échange cet après-midi, ce qui ouvre utilement la discussion.",
     "alerte": "aucune"
    }
   }
@@ -154,7 +152,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "formel",
   "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines. Soit vous le faites taire, soit j'appelle la mairie. Merci d'avance pour votre immense sens du respect.",
   "avis": {
-   "date": "2026-12-24",
+   "date": "2026-12-29",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "formel",
@@ -162,7 +160,9 @@ window.MOTMIROIR_EXEMPLES = [
      {
       "n": 1,
       "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines.",
-      "signale": []
+      "signale": [
+       "B3"
+      ]
      },
      {
       "n": 2,
@@ -182,9 +182,9 @@ window.MOTMIROIR_EXEMPLES = [
     "phrases": [
      {
       "n": 1,
-      "verdict": "rien",
+      "verdict": "fausse_alerte",
       "criteres": [],
-      "remarque": ""
+      "remarque": "Vous décrivez une fréquence sur une période précise, sans généralisation excessive si ce constat est exact."
      },
      {
       "n": 2,
@@ -200,12 +200,12 @@ window.MOTMIROIR_EXEMPLES = [
       "verdict": "manque",
       "criteres": [
        "F1",
-       "A3"
+       "A1"
       ],
-      "remarque": "Vous semblez feindre un compliment pour mettre en cause le respect de votre voisin, ce qui risque de le braquer."
+      "remarque": "Vous semblez ironiser sur le respect de votre voisin, ce qui risque de transformer votre plainte en attaque personnelle."
      }
     ],
-    "conseil": "Vous partez d'un constat précis qui permet de comprendre le problème. Pour obtenir une réduction des aboiements, vous gagneriez à formuler une demande concrète et à laisser une place à la discussion, sans alternative menaçante ni compliment sarcastique.",
+    "conseil": "Vous pouvez garder le constat précis des aboiements et indiquer leur effet concret sur vous. Pour favoriser une solution, vous gagneriez à formuler une demande claire en laissant place à une réponse, sans alternative menaçante ni remerciement sarcastique.",
     "alerte": "aucune"
    }
   }

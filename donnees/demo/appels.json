@@ -1681,5 +1681,140 @@
    "conseil": "Vous proposez clairement un échange, ce qui convient au cadre professionnel. Vous gagneriez à appuyer vos remarques sur des réunions précises plutôt que sur des absolus, puis à préciser ce que vous attendez pour les prochaines réunions.",
    "alerte": "aucune"
   }
+ },
+ {
+  "nom": "exemple:collegue",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-29",
+  "cout": 7779,
+  "cout_connu": true,
+  "duree": 6.5,
+  "erreur": null,
+  "demande": {
+   "registre": "professionnel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Salut Karim.",
+     "signale": []
+    },
+    {
+     "n": 2,
+     "texte": "Tu arrives toujours en retard aux réunions.",
+     "signale": [
+      "B3"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Tu ne préviens jamais personne.",
+     "signale": [
+      "B3"
+     ]
+    },
+    {
+     "n": 4,
+     "texte": "Est-ce qu'on peut en parler cet après-midi ?",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous présentez les retards comme systématiques, ce qui risque de déplacer la discussion vers les exceptions."
+    },
+    {
+     "n": 3,
+     "verdict": "confirme",
+     "criteres": [
+      "B3"
+     ],
+     "remarque": "Vous affirmez une absence totale de prévenance, ce qui peut être reçu comme un reproche excessif."
+    },
+    {
+     "n": 4,
+     "verdict": "rien",
+     "criteres": [],
+     "remarque": ""
+    }
+   ],
+   "conseil": "Vous pouvez appuyer votre remarque sur des réunions précises et indiquer les conséquences concrètes des retards ou de l'absence de préavis. Vous proposez déjà un échange cet après-midi, ce qui ouvre utilement la discussion.",
+   "alerte": "aucune"
+  }
+ },
+ {
+  "nom": "exemple:voisin",
+  "modele": "GPT-6.1 Sol",
+  "date": "2026-12-29",
+  "cout": 2513,
+  "cout_connu": true,
+  "duree": 5.4,
+  "erreur": null,
+  "demande": {
+   "registre": "formel",
+   "phrases": [
+    {
+     "n": 1,
+     "texte": "Bonjour, votre chien aboie tous les soirs depuis deux semaines.",
+     "signale": [
+      "B3"
+     ]
+    },
+    {
+     "n": 2,
+     "texte": "Soit vous le faites taire, soit j'appelle la mairie.",
+     "signale": [
+      "D1"
+     ]
+    },
+    {
+     "n": 3,
+     "texte": "Merci d'avance pour votre immense sens du respect.",
+     "signale": []
+    }
+   ]
+  },
+  "reponse": {
+   "phrases": [
+    {
+     "n": 1,
+     "verdict": "fausse_alerte",
+     "criteres": [],
+     "remarque": "Vous décrivez une fréquence sur une période précise, sans généralisation excessive si ce constat est exact."
+    },
+    {
+     "n": 2,
+     "verdict": "confirme",
+     "criteres": [
+      "D1",
+      "D2"
+     ],
+     "remarque": "Vous présentez le recours à la mairie comme une menace dans une alternative qui ferme la discussion."
+    },
+    {
+     "n": 3,
+     "verdict": "manque",
+     "criteres": [
+      "F1",
+      "A1"
+     ],
+     "remarque": "Vous semblez ironiser sur le respect de votre voisin, ce qui risque de transformer votre plainte en attaque personnelle."
+    }
+   ],
+   "conseil": "Vous pouvez garder le constat précis des aboiements et indiquer leur effet concret sur vous. Pour favoriser une solution, vous gagneriez à formuler une demande claire en laissant place à une réponse, sans alternative menaçante ni remerciement sarcastique.",
+   "alerte": "aucune"
+  }
  }
 ]

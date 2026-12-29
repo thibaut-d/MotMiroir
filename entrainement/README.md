@@ -6,7 +6,7 @@
 
 ## Version 9 : messages très courts, insultes et destinataire non précisé
 
-Variante **s3**, préparée le 29 décembre 2026 ; son adoption attend la décision du porteur.
+Variante **s3**, adoptée par exception le 29 décembre 2026, sur décision du porteur.
 
 - **Apprentissage :** chaque phrase est apprise avec et sans son destinataire. 2 419 phrases de plus : 996 sur les jugements, 1 423 saisies très courtes et leurs voisines.
 - **Liste d'injures :** une règle appliquée après le modèle ([injures.py](injures.py), [injures.json](injures.json)).

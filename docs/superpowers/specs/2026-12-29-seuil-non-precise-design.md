@@ -37,4 +37,4 @@ Contrôle ouvert une seule fois. Les deux lectures s'accordent sur les 377 saisi
 | A2 ou H2 nommées, sur 46 | 12 | 36 | **36** (78 %) |
 | Innocentes colorées, sur 213 | 47 | 14 | **16** (7,5 %) |
 
-Les six conditions sont remplies. De l'ancienne règle, seule la limite de 5 % d'innocentes est manquée. Innocentes encore colorées : 7 premiers mots, 5 jurons joyeux, 2 mots au sens propre et 2 phrases de bureau. Décomptes : `entrainement/mesure-controle-seuil.json`. L'adoption reste à décider par le porteur.
+Les six conditions sont remplies. De l'ancienne règle, seule la limite de 5 % d'innocentes est manquée. Innocentes encore colorées : 7 premiers mots, 5 jurons joyeux, 2 mots au sens propre et 2 phrases de bureau. Décomptes : `entrainement/mesure-controle-seuil.json`. Le porteur a décidé le 29 décembre 2026 d'adopter s3 par exception.

@@ -40,8 +40,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Décision du porteur, 29 décembre 2026 : ajouter à s2 un seuil de 0,40 quand le destinataire n'est pas précisé (variante **s3**) et le vérifier sur un contrôle neuf.
 - [x] Contrôle neuf de 377 saisies pour s3, ouvert une fois le 29 décembre 2026 : **conditions remplies**, 148 désagréables sur 164 (y : 138) et 16 innocentes sur 213 (y : 47). Voir `docs/superpowers/specs/2026-12-29-seuil-non-precise-design.md`.
 - [x] Préparation locale de la version 9 (s3) : modèle, mesures, cours, Méthode, Expérience et rapport.
-- [ ] Refaire l'avis enregistré des exemples « collegue » et « voisin » : le modèle n'y signale plus les mêmes critères. Deux appels payants à OpenAI, accord du porteur nécessaire. `outils.preparer_site` refuse le site d'ici là.
-- [ ] Décision du porteur : adopter s3 par exception, pousser `main`, mettre en ligne.
+- [x] Avis des exemples « collegue » et « voisin » refaits : deux appels à OpenAI, 1 centime en tout.
+- [x] **Décision du porteur, 29 décembre 2026 : adopter s3 par exception**, pousser `main` et mettre en ligne.
 - [ ] Phrases courtes encore manquées, à viser au prochain lot : « Je te hais. », « Je te crache dessus. ».
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
