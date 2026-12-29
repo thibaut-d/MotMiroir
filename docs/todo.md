@@ -36,7 +36,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Lexique d'injures écrit et mesuré sur un contrôle neuf : z0 + liste colore 193 désagréables sur 200 (y : 141) et 11 innocentes sur 160 (y : 28). **Refusé de peu par la règle** ; voir `docs/superpowers/specs/2026-12-29-lexique-injures-design.md`.
 - [x] Jurons joyeux, lot de saisies très courtes et contrôle neuf (variante **s1**, 29 décembre 2026) : 3 innocentes colorées sur 117 contre 23, mais 64 désagréables sur 83 contre 66. **Refusée par la règle** ; voir `docs/superpowers/specs/2026-12-29-saisies-courtes-design.md`.
 - [x] Décision du porteur, 29 décembre 2026 : ne pas adopter s1 par exception, enrichir encore la base.
-- [ ] Second lot (variante **s2**, 1 000 phrases : renvois, menaces familières, rejet, mépris de bureau, et autant de voisines innocentes) et contrôle neuf de 400 saisies ; règle : `docs/superpowers/specs/2026-12-29-saisies-courtes-2-design.md`.
+- [x] Second lot (variante **s2**, 1 000 phrases : renvois, menaces familières, rejet, mépris de bureau, et autant de voisines innocentes) et contrôle neuf de 400 saisies ; règle : `docs/superpowers/specs/2026-12-29-saisies-courtes-2-design.md`. **Refusée par la règle** : 90 désagréables sur 109 (y : 96), 10 innocentes sur 150 (y : 32).
+- [ ] Décision du porteur : adopter s2, avec un seuil plus bas (0,40) quand le destinataire n'est pas précisé. Ce seuil a été choisi après l'ouverture du contrôle ; il reste à vérifier sur un contrôle neuf, ou à accepter par exception.
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
