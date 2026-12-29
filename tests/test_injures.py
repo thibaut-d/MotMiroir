@@ -15,10 +15,10 @@ RACINE = Path(__file__).resolve().parent.parent
 ESSAIS = [json.loads(l)["texte"] for l in (RACINE / "donnees/v1/premiers-essais/essais.jsonl").read_text(encoding="utf-8").splitlines()]
 VUES = {
     "A2": ["Connard", "c*nnard", "CONNNARD !!", "fdp", "va te faire foutre", "Espèce de gland", "t'es un gland", "sale porc", "tes con",
-           "Franchement tu es un connard et tu le sais.", "bâtard", "s4lope", "vous êtes des clowns", "p***"],
-    "H2": ["merde", "m*rde", "Putain, j'ai raté mon train", "tabarnak", "ptn"],
+           "Franchement tu es un connard et tu le sais.", "bâtard", "s4lope", "vous êtes des clowns", "p***", "b@tard", "bitches", "gros cave"],
+    "H2": ["merde", "m*rde", "tabarnak", "ptn", "Putain !!", "oh merde", "putain de merde"],
 }
-LAISSEES = ["Le gland tombe du chêne.", "J'ai pris un bâtard à la boulangerie.", "Il m'a traité de connard.", "Quelle gueule de bois !",
+LAISSEES = ["Putain trop bien !!", "Bordel, on a gagné !", "Merde, j'ai raté mon train", "On visite Bitche demain", "jean@exemple.fr", "Le gland tombe du chêne.", "J'ai pris un bâtard à la boulangerie.", "Il m'a traité de connard.", "Quelle gueule de bois !",
             "T'es crevé, repose-toi.", "Tes moules sont trop cuites.", "un clown", "Le porc est en promotion.", "Je suis juif", "Un chili con carne",
             "Tu es un ami.", "Vous êtes malade depuis hier", "On m'a pris pour un imbécile.", "La pédale de frein est dure.", "La ferme de mon oncle", "", "***", "1/2"]
 SONDE = """

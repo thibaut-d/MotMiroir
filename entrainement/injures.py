@@ -19,7 +19,7 @@ _MOT = re.compile(r"[a-z0-9]+(?:[*#@$.]+[a-z0-9]+)*[*#@$]*")
 _MASQUE = re.compile(r"[*#@$.]")
 _CHIFFRES = str.maketrans("013457", "oieast")
 CADRE = frozenset("""espece de bande t tes tu es vous etes un une des quel quelle quels quelles sale sales gros grosse grosses petit petite
-petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain""".split())
+petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain oh ah""".split())
 ARTICLES = frozenset("un une des".split())
 FIN = frozenset("va toi vous la mec vraiment alors quoi hein ou".split())
 ADRESSES = (("espece", "de"), ("bande", "de"), ("espece", "d"), ("bande", "d"), ("t", "es"), ("tu", "es"), ("vous", "etes"))
@@ -43,7 +43,7 @@ def _index(source):
     sortie = {"sauf": [_suite(x) for x in lex["sauf"]]}
     for code in ("A2", "H2"):
         l = lex[code]
-        sortie[code] = {"forts": {cle(m) for m in l["forts"]}, "formes": l["forts"], "expressions": [_suite(x) for x in l["expressions"]],
+        sortie[code] = {"forts": {cle(m) for m in l["forts"]}, "formes": l["forts"] + l["masques"], "expressions": [_suite(x) for x in l["expressions"]],
                         "seuls": [_suite(x) for x in l["seuls"]], "adresses": [_suite(x) for x in l["adresses"]],
                         "entiers": [_suite(x) for x in l["entiers"]], "sales": {cle(m) for m in l["sales"]}}
     return sortie
@@ -71,6 +71,8 @@ def reperer(texte, lexique):
             masques.append(b)
             mots.append(b)
             continue
+        # « b@tard » : hors des mots masqués connus, @ et $ valent a et s entre deux lettres.
+        b = re.sub("(?<=[a-z])[@$](?=[a-z])", lambda m: "a" if m[0] == "@" else "s", b)
         for m in re.findall("[a-z0-9]+", b):
             mots.append(cle(m.translate(_CHIFFRES) if re.search("[a-z]", m) and re.search("[0-9]", m) else m))
     mots = tuple(mots)

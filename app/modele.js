@@ -246,7 +246,7 @@
   const RE_MASQUE = /[*#@$.]/;
   const cles = (texte) => new Set(texte.split(" ").map(cle));
   const CADRE = cles("espece de bande t tes tu es vous etes un une des quel quelle quels quelles sale sales gros grosse grosses petit petite " +
-    "petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain");
+    "petits petites pauvre pauvres vieux vieil vieille grand grande trop vraiment si tellement tres juste mais toi eh he et hey wesh putain oh ah");
   const ARTICLES = cles("un une des"), COLLES = cles("tes t");
   const FIN = cles("va toi vous la mec vraiment alors quoi hein ou");
   const ADRESSES = ["espece de", "bande de", "espece d", "bande d", "t es", "tu es", "vous etes"].map(suiteDe);
@@ -267,7 +267,7 @@
       pret = { sauf: lexique.sauf.map(suiteDe) };
       for (const code of ["A2", "H2"]) {
         const l = lexique[code];
-        pret[code] = { forts: new Set(l.forts.map(cle)), formes: l.forts, sales: new Set(l.sales.map(cle)) };
+        pret[code] = { forts: new Set(l.forts.map(cle)), formes: l.forts.concat(l.masques), sales: new Set(l.sales.map(cle)) };
         for (const n of ["expressions", "seuls", "adresses", "entiers"]) pret[code][n] = l[n].map(suiteDe);
       }
       lexiquesPrets.set(lexique, pret);
@@ -290,7 +290,9 @@
         suite.push(b);
         continue;
       }
-      for (const m of b.match(/[a-z0-9]+/g)) {
+      // « b@tard » : hors des mots masqués connus, @ et $ valent a et s entre deux lettres.
+      const lu = b.replace(/([a-z])([@$])(?=[a-z])/g, (_, a, c) => a + (c === "@" ? "a" : "s"));
+      for (const m of lu.match(/[a-z0-9]+/g)) {
         suite.push(cle(/[a-z]/.test(m) && /[0-9]/.test(m) ? m.replace(/[013457]/g, (c) => CHIFFRES[c]) : m));
       }
     }
