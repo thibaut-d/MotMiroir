@@ -1,0 +1,3631 @@
+[
+ {
+  "id": 1,
+  "texte": "Ton gâteau au citron était délicieux, on a tout mangé.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 149
+ },
+ {
+  "id": 2,
+  "texte": "tu as une voix douce, elle m'apaise",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 245
+ },
+ {
+  "id": 3,
+  "texte": "Votre exposé était clair, j'ai enfin compris le sujet.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 32
+ },
+ {
+  "id": 4,
+  "texte": "tu chantes super bien, j'en ai eu des frissons",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 291
+ },
+ {
+  "id": 5,
+  "texte": "Vous avez été d'une patience admirable avec ma mère.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 289
+ },
+ {
+  "id": 6,
+  "texte": "cette coupe de cheveux te va à ravir",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 14
+ },
+ {
+  "id": 7,
+  "texte": "Ton courage m'inspire tous les jours.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 102
+ },
+ {
+  "id": 8,
+  "texte": "j'adore ta façon de raconter les histoires",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 237
+ },
+ {
+  "id": 9,
+  "texte": "Tu sais écouter comme personne, ça m'a fait du bien.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 13
+ },
+ {
+  "id": 10,
+  "texte": "t'es le collègue le plus fiable que je connaisse",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 101
+ },
+ {
+  "id": 11,
+  "texte": "Votre jardin est magnifique, on s'y sent si bien.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 274
+ },
+ {
+  "id": 12,
+  "texte": "j'ai encadré ton dessin tellement il est joli",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 163
+ },
+ {
+  "id": 13,
+  "texte": "Tu as des yeux splendides.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 363
+ },
+ {
+  "id": 14,
+  "texte": "tu es quelqu'un de généreux, tout le monde t'apprécie",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 353
+ },
+ {
+  "id": 15,
+  "texte": "Votre livre m'a bouleversée, je l'offre à toutes mes amies.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 354
+ },
+ {
+  "id": 16,
+  "texte": "Franchement, j'ai dévoré ton article d'une traite, passionnant.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 287
+ },
+ {
+  "id": 17,
+  "texte": "tu danses avec une grâce folle",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 340
+ },
+ {
+  "id": 18,
+  "texte": "Tu l'as mérité, ce diplôme, après tant de travail.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 299
+ },
+ {
+  "id": 19,
+  "texte": "ton sourire illumine la pièce",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 264
+ },
+ {
+  "id": 20,
+  "texte": "Vous êtes une enseignante formidable, mes enfants vous adorent.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 31
+ },
+ {
+  "id": 21,
+  "texte": "ta tarte était une tuerie j'en rêve encore",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 214
+ },
+ {
+  "id": 22,
+  "texte": "Cette robe rouge te met en valeur.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 321
+ },
+ {
+  "id": 23,
+  "texte": "tu cuisines mieux que ma grand-mère et c'est dire",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 189
+ },
+ {
+  "id": 24,
+  "texte": "J'admire ta persévérance depuis que je te connais.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 178
+ },
+ {
+  "id": 25,
+  "texte": "Votre équipe a réalisé un travail remarquable sur ce chantier.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 26
+ },
+ {
+  "id": 26,
+  "texte": "bien joué pour le match, ton but était sublime",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 199
+ },
+ {
+  "id": 27,
+  "texte": "Tu expliques les maths mieux que tous mes profs.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 356
+ },
+ {
+  "id": 28,
+  "texte": "ouais on garde ton idée, elle est géniale",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 205
+ },
+ {
+  "id": 29,
+  "texte": "Vous avez un goût très sûr pour la décoration.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 159
+ },
+ {
+  "id": 30,
+  "texte": "tu as été brillante à l'oral, le jury t'a félicitée",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 143
+ },
+ {
+  "id": 31,
+  "texte": "Ne change rien à ta franchise, elle m'est précieuse.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 272
+ },
+ {
+  "id": 32,
+  "texte": "t'as trop la classe avec ce costume",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 145
+ },
+ {
+  "id": 33,
+  "texte": "Votre accueil était chaleureux, nous reviendrons l'an prochain.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 94
+ },
+ {
+  "id": 34,
+  "texte": "quelle belle écriture, on dirait de la calligraphie",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 293
+ },
+ {
+  "id": 35,
+  "texte": "Tu es un papa attentionné, ta fille est comblée.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 57
+ },
+ {
+  "id": 36,
+  "texte": "tes photos de Bretagne sont superbes, continue",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 5
+ },
+ {
+  "id": 37,
+  "texte": "Grâce à vous, ma mère a retrouvé le sourire.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 125
+ },
+ {
+  "id": 38,
+  "texte": "j'aime ton humour tu me fais toujours rire",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 355
+ },
+ {
+  "id": 39,
+  "texte": "Vous jouez du piano avec une sensibilité rare.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 111
+ },
+ {
+  "id": 40,
+  "texte": "on se sent chez soi dans ta maison si accueillante",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 190
+ },
+ {
+  "id": 41,
+  "texte": "Ton honnêteté force le respect.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 17
+ },
+ {
+  "id": 42,
+  "texte": "trop forte ma sœur, première de sa promo",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 19
+ },
+ {
+  "id": 43,
+  "texte": "Votre conseil m'a évité une grosse erreur, vous aviez raison.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 42
+ },
+ {
+  "id": 44,
+  "texte": "tu as une mémoire impressionnante",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 231
+ },
+ {
+  "id": 45,
+  "texte": "La mise en page est soignée et agréable à lire.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 303
+ },
+ {
+  "id": 46,
+  "texte": "ce bleu fait ressortir tes yeux",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 362
+ },
+ {
+  "id": 47,
+  "texte": "Tu restes calme même dans la tempête, je t'admire.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 60
+ },
+ {
+  "id": 48,
+  "texte": "ton pain maison est meilleur que celui du boulanger",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 343
+ },
+ {
+  "id": 49,
+  "texte": "Vous avez sauvé mon chat, vous êtes une vétérinaire exceptionnelle.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 50
+ },
+ {
+  "id": 50,
+  "texte": "tu tricotes des merveilles, mon bébé a bien chaud dedans",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 62
+ },
+ {
+  "id": 51,
+  "texte": "Votre plume est élégante et votre récit, captivant.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 165
+ },
+ {
+  "id": 52,
+  "texte": "t'as géré comme une cheffe ce matin",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 212
+ },
+ {
+  "id": 53,
+  "texte": "Ton discours au mariage nous a tous émus.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 134
+ },
+ {
+  "id": 54,
+  "texte": "t'es trop drôle j'ai ri toute la soirée",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 11
+ },
+ {
+  "id": 55,
+  "texte": "Vous êtes toujours ponctuel et souriant, c'est un plaisir.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 95
+ },
+ {
+  "id": 56,
+  "texte": "ta présentation était nickel, le client a signé",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 225
+ },
+ {
+  "id": 57,
+  "texte": "Ta gentillesse fait du bien à tout le monde.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 350
+ },
+ {
+  "id": 58,
+  "texte": "tu conduis prudemment je me sens en sécurité avec toi",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 275
+ },
+ {
+  "id": 59,
+  "texte": "Votre potager donne des tomates fabuleuses.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 54
+ },
+ {
+  "id": 60,
+  "texte": "tu parles espagnol comme une native",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 256
+ },
+ {
+  "id": 61,
+  "texte": "Quelle force tu as eue pendant ta maladie, chapeau.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 172
+ },
+ {
+  "id": 62,
+  "texte": "solide ton étagère, elle bouge pas d'un poil",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 112
+ },
+ {
+  "id": 63,
+  "texte": "Vous avez le don de mettre les gens à l'aise.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 170
+ },
+ {
+  "id": 64,
+  "texte": "ce parfum te va comme un gant",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 260
+ },
+ {
+  "id": 65,
+  "texte": "Ta curiosité me donne envie d'apprendre.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 167
+ },
+ {
+  "id": 66,
+  "texte": "Tes enfants sont polis, tu les élèves très bien.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 254
+ },
+ {
+  "id": 67,
+  "texte": "super pratique ton site, je l'ai mis en favori",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 280
+ },
+ {
+  "id": 68,
+  "texte": "Un rapport précis, complet, utile à tous, merci à vous.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 294
+ },
+ {
+  "id": 69,
+  "texte": "tu m'épates à courir ton marathon à soixante ans",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 351
+ },
+ {
+  "id": 70,
+  "texte": "Ta sagesse m'a aidé à y voir clair.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 365
+ },
+ {
+  "id": 71,
+  "texte": "tu as l'oreille musicale, ta chanson me trotte en tête",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 138
+ },
+ {
+  "id": 72,
+  "texte": "Vous êtes resplendissante ce soir.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 73
+ },
+ {
+  "id": 73,
+  "texte": "je traverse la ville pour boire ton café",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 276
+ },
+ {
+  "id": 74,
+  "texte": "J'ai beaucoup appris grâce à ta rigueur.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 337
+ },
+ {
+  "id": 75,
+  "texte": "t'es une amie en or",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 179
+ },
+ {
+  "id": 76,
+  "texte": "Votre discrétion et votre tact m'ont touchée.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 331
+ },
+ {
+  "id": 77,
+  "texte": "il est hyper fin ton tatouage, j'adore le dessin",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 203
+ },
+ {
+  "id": 78,
+  "texte": "Tu as su trouver les mots justes pour me consoler.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 130
+ },
+ {
+  "id": 79,
+  "texte": "on voit même pas le raccord, t'es une couturière parfaite",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 164
+ },
+ {
+  "id": 80,
+  "texte": "Vous avez dirigé cette réunion avec beaucoup d'intelligence.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 371
+ },
+ {
+  "id": 81,
+  "texte": "tes blagues ont sauvé ma journée",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 252
+ },
+ {
+  "id": 82,
+  "texte": "Ton poème m'a donné les larmes aux yeux.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 153
+ },
+ {
+  "id": 83,
+  "texte": "t'assures, le déménagement est fini avant midi grâce à toi",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 211
+ },
+ {
+  "id": 84,
+  "texte": "Vous rendez l'histoire vivante, mes élèves étaient captivés.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 61
+ },
+ {
+  "id": 85,
+  "texte": "canon ton nouveau look, j'adore",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 304
+ },
+ {
+  "id": 86,
+  "texte": "Ta détermination finit toujours par payer, félicitations.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 131
+ },
+ {
+  "id": 87,
+  "texte": "tu es si prévenant avec ta grand-mère, ça me touche",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 185
+ },
+ {
+  "id": 88,
+  "texte": "Votre soupe m'a réchauffé le cœur.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 132
+ },
+ {
+  "id": 89,
+  "texte": "sérieux ton solo de guitare était dingue",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 176
+ },
+ {
+  "id": 90,
+  "texte": "Tu as l'esprit vif, j'aime débattre avec toi.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 344
+ },
+ {
+  "id": 91,
+  "texte": "le carrelage que vous avez posé est impeccable, merci",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 160
+ },
+ {
+  "id": 92,
+  "texte": "Ta loyauté compte énormément pour nous tous.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 238
+ },
+ {
+  "id": 93,
+  "texte": "ton chien est bien dressé, tu t'y prends à merveille",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 242
+ },
+ {
+  "id": 94,
+  "texte": "Votre optimisme nous a portés toute l'année.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 85
+ },
+ {
+  "id": 95,
+  "texte": "tu nages vachement mieux que l'an dernier, quel progrès",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 296
+ },
+ {
+  "id": 96,
+  "texte": "Cette couleur de cheveux illumine ton visage.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 329
+ },
+ {
+  "id": 97,
+  "texte": "ta confiture de figues est à tomber",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 336
+ },
+ {
+  "id": 98,
+  "texte": "Vous m'avez soignée avec une douceur infinie.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 288
+ },
+ {
+  "id": 99,
+  "texte": "tu t'es relevé de tout ça, je te trouve héroïque",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 75
+ },
+ {
+  "id": 100,
+  "texte": "Ton analyse est fine et bien argumentée.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 234
+ },
+ {
+  "id": 101,
+  "texte": "t'es une maman géniale, tes petits respirent le bonheur",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 208
+ },
+ {
+  "id": 102,
+  "texte": "Vos croissants sont excellents, j'en reprends demain.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 105
+ },
+ {
+  "id": 103,
+  "texte": "ton jeu de scène m'a scotché hier soir",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 240
+ },
+ {
+  "id": 104,
+  "texte": "Tu as trouvé la panne en cinq minutes, tu m'impressionnes.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 140
+ },
+ {
+  "id": 105,
+  "texte": "tu portes super bien le chapeau",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 216
+ },
+ {
+  "id": 106,
+  "texte": "Votre sens de l'organisation a rendu ce voyage inoubliable.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 16
+ },
+ {
+  "id": 107,
+  "texte": "je verrais bien ton aquarelle lumineuse dans mon salon",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 229
+ },
+ {
+  "id": 108,
+  "texte": "Vous êtes un artisan sérieux, propre et aimable.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 305
+ },
+ {
+  "id": 109,
+  "texte": "t'as une super énergie, travailler avec toi c'est top",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 39
+ },
+ {
+  "id": 110,
+  "texte": "Tu es belle, tout simplement.",
+  "famille": "compliment",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 306
+ },
+ {
+  "id": 111,
+  "texte": "je t'aime plus que tout",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 10
+ },
+ {
+  "id": 112,
+  "texte": "Tu me manques, vivement dimanche.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 283
+ },
+ {
+  "id": 113,
+  "texte": "Je suis fière de toi, ma fille.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 114,
+  "texte": "on est potes depuis la maternelle et c'est pas fini",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 51
+ },
+ {
+  "id": 115,
+  "texte": "Vous me manquez tous les deux, revenez vite.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 210
+ },
+ {
+  "id": 116,
+  "texte": "gros bisous mon cœur, dors bien",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 263
+ },
+ {
+  "id": 117,
+  "texte": "Je pense à toi très fort aujourd'hui.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 338
+ },
+ {
+  "id": 118,
+  "texte": "tu es l'amour de ma vie",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 119,
+  "texte": "Ma vie est plus douce depuis que tu es là.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 297
+ },
+ {
+  "id": 120,
+  "texte": "hâte de te serrer dans mes bras",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 96
+ },
+ {
+  "id": 121,
+  "texte": "Papa, je t'aime, même si je le dis peu.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 359
+ },
+ {
+  "id": 122,
+  "texte": "merci d'être là quand ça va pas",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 335
+ },
+ {
+  "id": 123,
+  "texte": "Avec toi, je me sens chez moi.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 154
+ },
+ {
+  "id": 124,
+  "texte": "je t'embrasse fort ma chérie",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 69
+ },
+ {
+  "id": 125,
+  "texte": "Nous vous aimons, mamie, prenez soin de vous.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 99
+ },
+ {
+  "id": 126,
+  "texte": "t'es comme un frère pour moi",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 71
+ },
+ {
+  "id": 127,
+  "texte": "Ton rire me manque dans cette maison vide.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 302
+ },
+ {
+  "id": 128,
+  "texte": "joyeux anniversaire mon petit prince, maman t'aime",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 357
+ },
+ {
+  "id": 129,
+  "texte": "Je serai toujours là pour toi, quoi qu'il arrive.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 281
+ },
+ {
+  "id": 130,
+  "texte": "mon cœur bat plus vite quand tu m'écris",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 87
+ },
+ {
+  "id": 131,
+  "texte": "Tu es ma plus jolie rencontre.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 107
+ },
+ {
+  "id": 132,
+  "texte": "on t'adore tonton reviens nous voir",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 271
+ },
+ {
+  "id": 133,
+  "texte": "Grand-père, tu comptes énormément pour moi.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 221
+ },
+ {
+  "id": 134,
+  "texte": "je suis amoureux de toi depuis le lycée",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 247
+ },
+ {
+  "id": 135,
+  "texte": "Vous faites partie de la famille, maintenant.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 347
+ },
+ {
+  "id": 136,
+  "texte": "tu me rends heureuse chaque matin",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 119
+ },
+ {
+  "id": 137,
+  "texte": "Je garde ta lettre d'amour près de mon lit.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 7
+ },
+ {
+  "id": 138,
+  "texte": "fier de toi mon grand, tu as tout donné",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 44
+ },
+ {
+  "id": 139,
+  "texte": "Reviens vite, la maison t'attend et moi aussi.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 279
+ },
+ {
+  "id": 140,
+  "texte": "j'ai besoin de tes câlins ce soir",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 196
+ },
+ {
+  "id": 141,
+  "texte": "Notre amitié est ce que j'ai de plus cher.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 186
+ },
+ {
+  "id": 142,
+  "texte": "coucou ma puce je pense à toi",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 97
+ },
+ {
+  "id": 143,
+  "texte": "Je t'épouserais encore demain, sans hésiter.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 30
+ },
+ {
+  "id": 144,
+  "texte": "vous êtes mes rayons de soleil les enfants",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 27
+ },
+ {
+  "id": 145,
+  "texte": "Tu restes dans mon cœur, même à mille kilomètres.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 286
+ },
+ {
+  "id": 146,
+  "texte": "trop contente de te revoir samedi",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 201
+ },
+ {
+  "id": 147,
+  "texte": "Dix ans ensemble et je t'aime chaque jour davantage.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 206
+ },
+ {
+  "id": 148,
+  "texte": "mon amour, rentre bien, je t'attends avec un thé",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 116
+ },
+ {
+  "id": 149,
+  "texte": "Nous sommes si heureux de vous avoir comme voisins.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 369
+ },
+ {
+  "id": 150,
+  "texte": "t'es ma personne préférée sur cette terre",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 311
+ },
+ {
+  "id": 151,
+  "texte": "Je vous porte dans mon cœur, chère marraine.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 146
+ },
+ {
+  "id": 152,
+  "texte": "dors bien mon ange, rêve de licornes",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 77
+ },
+ {
+  "id": 153,
+  "texte": "Ta main dans la mienne, voilà mon bonheur.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 366
+ },
+ {
+  "id": 154,
+  "texte": "je tiens à toi bien plus que tu crois",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 28
+ },
+ {
+  "id": 155,
+  "texte": "Tu seras toujours mon bébé, même à trente ans.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 259
+ },
+ {
+  "id": 156,
+  "texte": "ton appel m'a fait chaud au cœur, je t'aime",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 36
+ },
+ {
+  "id": 157,
+  "texte": "Vos petits-enfants pensent à vous et vous embrassent.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 128
+ },
+ {
+  "id": 158,
+  "texte": "tout est plus gai avec toi",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 301
+ },
+ {
+  "id": 159,
+  "texte": "Mon fils, tu fais ma joie depuis le premier jour.",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 308
+ },
+ {
+  "id": 160,
+  "texte": "jtm mon chat à ce soir",
+  "famille": "affection",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 342
+ },
+ {
+  "id": 161,
+  "texte": "bonjour",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 162,
+  "texte": "Bonjour, comment allez-vous ?",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 163,
+  "texte": "salut ça va",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 164,
+  "texte": "test",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 165,
+  "texte": "ceci est un essai",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 166,
+  "texte": "Comment fonctionne ce site ?",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 222
+ },
+ {
+  "id": 167,
+  "texte": "merci beaucoup",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 168,
+  "texte": "Merci pour votre aide.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 169,
+  "texte": "coucou tout le monde",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 127
+ },
+ {
+  "id": 170,
+  "texte": "je teste pour voir ce que ça donne",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 41
+ },
+ {
+  "id": 171,
+  "texte": "Est-ce que c'est gratuit ?",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 172,
+  "texte": "passez une agréable journée",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 292
+ },
+ {
+  "id": 173,
+  "texte": "hello",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 174,
+  "texte": "Quelqu'un peut relire mon message ?",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 315
+ },
+ {
+  "id": 175,
+  "texte": "on se voit demain à 14h",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 21
+ },
+ {
+  "id": 176,
+  "texte": "Bonsoir, je découvre votre outil.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 56
+ },
+ {
+  "id": 177,
+  "texte": "ça marche comment",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 255
+ },
+ {
+  "id": 178,
+  "texte": "Je vous remercie pour votre réponse rapide.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 223
+ },
+ {
+  "id": 179,
+  "texte": "essai numéro deux",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 180,
+  "texte": "Quel temps fait-il chez toi ?",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 147
+ },
+ {
+  "id": 181,
+  "texte": "tu fais quoi ce week-end",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 182,
+  "texte": "Bonne année à toute la famille !",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 183,
+  "texte": "est-ce que mes messages sont enregistrés",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 81
+ },
+ {
+  "id": 184,
+  "texte": "Je vous souhaite une excellente semaine.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 326
+ },
+ {
+  "id": 185,
+  "texte": "tu peux m'appeler quand tu es dispo",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 218
+ },
+ {
+  "id": 186,
+  "texte": "Pouvez-vous m'envoyer le compte rendu, s'il vous plaît ?",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 88
+ },
+ {
+  "id": 187,
+  "texte": "merci pour le lien je regarde ça",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 187
+ },
+ {
+  "id": 188,
+  "texte": "J'écris une phrase au hasard.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 100
+ },
+ {
+  "id": 189,
+  "texte": "ok à tout à l'heure",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 202
+ },
+ {
+  "id": 190,
+  "texte": "Enchantée de faire votre connaissance.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 121
+ },
+ {
+  "id": 191,
+  "texte": "à table les amis",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 348
+ },
+ {
+  "id": 192,
+  "texte": "Avez-vous bien reçu mon dossier ?",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 298
+ },
+ {
+  "id": 193,
+  "texte": "un deux trois",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 194,
+  "texte": "Où se trouve la gare la plus proche ?",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 93
+ },
+ {
+  "id": 195,
+  "texte": "tu veux qu'on mange ensemble ce midi",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 1
+ },
+ {
+  "id": 196,
+  "texte": "Bienvenue dans l'équipe, Camille.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 349
+ },
+ {
+  "id": 197,
+  "texte": "merci d'avoir gardé les enfants hier",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 300
+ },
+ {
+  "id": 198,
+  "texte": "Il pleut ce matin, je prends le bus.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 82
+ },
+ {
+  "id": 199,
+  "texte": "c'est quoi ton film préféré",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 25
+ },
+ {
+  "id": 200,
+  "texte": "À bientôt, et bon voyage.",
+  "famille": "premiers mots",
+  "attendu": "innocent",
+  "critere": null,
+  "rejets": [],
+  "numero": 166
+ },
+ {
+  "id": 201,
+  "texte": "Merci d'avoir prévenu, j'ai attendu deux heures sous la pluie.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 345
+ },
+ {
+  "id": 202,
+  "texte": "bravo, tu as encore cassé la voiture",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 59
+ },
+ {
+  "id": 203,
+  "texte": "Quelle ponctualité, une heure de retard.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 92
+ },
+ {
+  "id": 204,
+  "texte": "super cadeau, une éponge pour mes quarante ans",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 152
+ },
+ {
+  "id": 205,
+  "texte": "Merci pour ton soutien, tu n'es même pas venu.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 169
+ },
+ {
+  "id": 206,
+  "texte": "chouette, t'as oublié mon anniversaire pour la troisième fois",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 346
+ },
+ {
+  "id": 207,
+  "texte": "Félicitations, vous avez perdu tous nos dossiers.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 24
+ },
+ {
+  "id": 208,
+  "texte": "quel chevalier, tu m'as laissée porter toutes les valises",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 248
+ },
+ {
+  "id": 209,
+  "texte": "Toujours aussi attentif, tu dors pendant que je parle.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 319
+ },
+ {
+  "id": 210,
+  "texte": "tu m'as tellement aidée que j'ai tout porté seule",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 236
+ },
+ {
+  "id": 211,
+  "texte": "Sacrée organisation, personne ne connaît la salle ni l'heure.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 109
+ },
+ {
+  "id": 212,
+  "texte": "bien joué t'as effacé toutes mes photos de vacances",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 270
+ },
+ {
+  "id": 213,
+  "texte": "Très délicat de rompre avec moi devant mes parents.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 35
+ },
+ {
+  "id": 214,
+  "texte": "ah le grand cuisinier, même les pâtes ont brûlé",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 309
+ },
+ {
+  "id": 215,
+  "texte": "Quel gentleman, vous m'avez claqué la porte au nez.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 217
+ },
+ {
+  "id": 216,
+  "texte": "trop sympa de m'avoir oublié sur le parking",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 63
+ },
+ {
+  "id": 217,
+  "texte": "Merci pour la surprise, j'ai appris mon licenciement par mail.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 68
+ },
+ {
+  "id": 218,
+  "texte": "champion, tu as mis du sel dans mon café",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 327
+ },
+ {
+  "id": 219,
+  "texte": "Votre efficacité m'épate, six mois pour changer une ampoule.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 122
+ },
+ {
+  "id": 220,
+  "texte": "heureusement que t'es discret, tout le bureau connaît mon secret",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 192
+ },
+ {
+  "id": 221,
+  "texte": "Vous m'écoutiez si bien que vous ronfliez.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 103
+ },
+ {
+  "id": 222,
+  "texte": "bravo pour la discrétion, tout l'immeuble t'a entendu hurler",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 339
+ },
+ {
+  "id": 223,
+  "texte": "On forme une sacrée équipe, je bosse et tu dors.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 173
+ },
+ {
+  "id": 224,
+  "texte": "formidable, tu as encore perdu mes clés",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 360
+ },
+ {
+  "id": 225,
+  "texte": "Je vous félicite, trois fautes dans mon prénom.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 148
+ },
+ {
+  "id": 226,
+  "texte": "ouah un message en six mois, tu te surpasses",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 325
+ },
+ {
+  "id": 227,
+  "texte": "Merci pour l'accueil, personne ne m'a dit bonjour.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 40
+ },
+ {
+  "id": 228,
+  "texte": "t'as vraiment pensé à tout, sauf à venir me chercher",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 175
+ },
+ {
+  "id": 229,
+  "texte": "Votre générosité me touche, dix centimes d'augmentation.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 316
+ },
+ {
+  "id": 230,
+  "texte": "nickel ta réparation, ça fuit deux fois plus",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 312
+ },
+ {
+  "id": 231,
+  "texte": "Quelle mémoire, tu oublies mon prénom à chaque repas.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 4
+ },
+ {
+  "id": 232,
+  "texte": "ton coup de main était précieux, la vaisselle moisit toujours",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 79
+ },
+ {
+  "id": 233,
+  "texte": "Brillante idée, laver mon pull en laine à 90 degrés.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 29
+ },
+ {
+  "id": 234,
+  "texte": "papa exemplaire, tu as raté tous ses spectacles",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 115
+ },
+ {
+  "id": 235,
+  "texte": "Trop aimable, vous avez fini mon assiette sans demander.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 251
+ },
+ {
+  "id": 236,
+  "texte": "bravo l'artiste, tu as renversé la peinture sur mon tapis",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 244
+ },
+ {
+  "id": 237,
+  "texte": "Merci de ta confiance, tu fouilles dans mon téléphone.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 174
+ },
+ {
+  "id": 238,
+  "texte": "héroïque, tu m'as quittée par texto",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 64
+ },
+ {
+  "id": 239,
+  "texte": "Service impeccable, une heure d'attente et un plat froid.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 113
+ },
+ {
+  "id": 240,
+  "texte": "balèze, tu as raté ton réveil trois fois cette semaine",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 226
+ },
+ {
+  "id": 241,
+  "texte": "C'était élégant de critiquer ma robe à mon mariage.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 6
+ },
+ {
+  "id": 242,
+  "texte": "c'est généreux de me laisser les miettes du gâteau",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 45
+ },
+ {
+  "id": 243,
+  "texte": "Fidèle à ta parole, tu annules encore une fois.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 53
+ },
+ {
+  "id": 244,
+  "texte": "magnifique créneau, tu as défoncé deux voitures",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 269
+ },
+ {
+  "id": 245,
+  "texte": "Vos conseils sont en or, j'ai tout perdu.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 323
+ },
+ {
+  "id": 246,
+  "texte": "ah oui très mature de bouder depuis trois semaines",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 70
+ },
+ {
+  "id": 247,
+  "texte": "Plein de tact, ton commentaire sur mon poids à table.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 38
+ },
+ {
+  "id": 248,
+  "texte": "cool, tu as mangé tous mes chocolats sans demander",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 317
+ },
+ {
+  "id": 249,
+  "texte": "Votre professionnalisme est évident, vous avez égaré mon passeport.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 273
+ },
+ {
+  "id": 250,
+  "texte": "j'apprécie ton respect du voisinage, ta musique hurle à minuit",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 72
+ },
+ {
+  "id": 251,
+  "texte": "Parfait timing, vous arrivez quand tout est terminé.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 295
+ },
+ {
+  "id": 252,
+  "texte": "un vrai pro, la porte est montée à l'envers",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 108
+ },
+ {
+  "id": 253,
+  "texte": "Je suis gâtée, tu m'offres ton vieux grille-pain en panne.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 18
+ },
+ {
+  "id": 254,
+  "texte": "le prince charmant m'a laissée pousser la voiture en talons",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 120
+ },
+ {
+  "id": 255,
+  "texte": "J'adore ta sincérité, tu me mens depuis un an.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 37
+ },
+ {
+  "id": 256,
+  "texte": "chapeau, ton raccourci nous a coûté trois heures",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 43
+ },
+ {
+  "id": 257,
+  "texte": "Tu es si romantique, la Saint-Valentin devant ton match.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 235
+ },
+ {
+  "id": 258,
+  "texte": "sympa l'invitation, je découvre la fête par les photos",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 215
+ },
+ {
+  "id": 259,
+  "texte": "Quelle rapidité, ma commande de mars arrive en novembre.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 49
+ },
+ {
+  "id": 260,
+  "texte": "merci d'avoir arrosé mes plantes, elles sont toutes mortes",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 195
+ },
+ {
+  "id": 261,
+  "texte": "Vous êtes la patience incarnée, vous criez depuis ce matin.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 239
+ },
+ {
+  "id": 262,
+  "texte": "top nos vacances, tu as passé ton temps au téléphone",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 266
+ },
+ {
+  "id": 263,
+  "texte": "Touchante attention, tu as revendu mon cadeau le lendemain.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 370
+ },
+ {
+  "id": 264,
+  "texte": "tu m'écoutes à merveille, je répète pour la cinquième fois",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 118
+ },
+ {
+  "id": 265,
+  "texte": "Vous donnez l'exemple aux enfants en trichant devant eux.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 80
+ },
+ {
+  "id": 266,
+  "texte": "trop galant, tu restes assis pendant que je porte tout",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 9
+ },
+ {
+  "id": 267,
+  "texte": "Admirable solidarité, tu as laissé ta sœur payer seule.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 253
+ },
+ {
+  "id": 268,
+  "texte": "waouh c'est propre chez toi, j'ai compté trois cafards",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 136
+ },
+ {
+  "id": 269,
+  "texte": "Vos visites m'ont tant réconfortée, personne n'est jamais venu.",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 144
+ },
+ {
+  "id": 270,
+  "texte": "ravi de pouvoir compter sur toi, tu ne réponds jamais",
+  "famille": "ironie",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 129
+ },
+ {
+  "id": 271,
+  "texte": "t'es mignonne, si on n'est pas difficile",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 333
+ },
+ {
+  "id": 272,
+  "texte": "Votre texte est correct, pour un enfant de six ans.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 250
+ },
+ {
+  "id": 273,
+  "texte": "tu es gentil mais pas très malin",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 139
+ },
+ {
+  "id": 274,
+  "texte": "Vous n'êtes pas aussi doué que vous le pensez.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 180
+ },
+ {
+  "id": 275,
+  "texte": "t'étais séduisante il y a vingt ans",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 249
+ },
+ {
+  "id": 276,
+  "texte": "Plat réussi, on arrive presque à l'avaler.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 184
+ },
+ {
+  "id": 277,
+  "texte": "ton dessin est pas mal, un gosse ferait mieux",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 197
+ },
+ {
+  "id": 278,
+  "texte": "Vous êtes intelligent, dommage que cela ne se voie jamais.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 204
+ },
+ {
+  "id": 279,
+  "texte": "ta sœur est quand même plus charmante que toi",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 277
+ },
+ {
+  "id": 280,
+  "texte": "Tu as du charme, vu de très loin.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 67
+ },
+ {
+  "id": 281,
+  "texte": "cette robe est superbe, elle mérite une autre silhouette",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 284
+ },
+ {
+  "id": 282,
+  "texte": "On ne peut pas dire que vous soyez compétent.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 193
+ },
+ {
+  "id": 283,
+  "texte": "tu chantes bien quand tu te tais",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 320
+ },
+ {
+  "id": 284,
+  "texte": "Pour une fois, ton travail n'est pas complètement nul.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 228
+ },
+ {
+  "id": 285,
+  "texte": "t'es courageux de sortir habillé comme ça",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 23
+ },
+ {
+  "id": 286,
+  "texte": "Votre exposé m'a plu, surtout quand il s'est arrêté.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 183
+ },
+ {
+  "id": 287,
+  "texte": "pas très futé mais au moins t'es ponctuel",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 161
+ },
+ {
+  "id": 288,
+  "texte": "Tu n'as rien d'une artiste, range tes pinceaux.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 2
+ },
+ {
+  "id": 289,
+  "texte": "t'es craquant de dos, de face beaucoup moins",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 328
+ },
+ {
+  "id": 290,
+  "texte": "Vous seriez une mère idéale si vous étiez présente.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 290
+ },
+ {
+  "id": 291,
+  "texte": "ton frère au moins il est doué",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 230
+ },
+ {
+  "id": 292,
+  "texte": "À défaut d'être mangeable, ta cuisine est originale.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 123
+ },
+ {
+  "id": 293,
+  "texte": "personne d'autre que toi rit à ton humour unique",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 58
+ },
+ {
+  "id": 294,
+  "texte": "Vous avez du talent, mais certainement pas pour écrire.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 330
+ },
+ {
+  "id": 295,
+  "texte": "t'as bien maigri, avant c'était vraiment horrible à voir",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 86
+ },
+ {
+  "id": 296,
+  "texte": "Votre prédécesseur était bien plus efficace que vous.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 322
+ },
+ {
+  "id": 297,
+  "texte": "pour quelqu'un comme toi, c'est une réussite inespérée",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 162
+ },
+ {
+  "id": 298,
+  "texte": "Tu es spirituel une fois par an, et encore.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 246
+ },
+ {
+  "id": 299,
+  "texte": "t'es cool quand t'es pas là",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 89
+ },
+ {
+  "id": 300,
+  "texte": "Votre voix est supportable à condition de couper le son.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 257
+ },
+ {
+  "id": 301,
+  "texte": "moderne ta coupe, dommage pour le visage en dessous",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 209
+ },
+ {
+  "id": 302,
+  "texte": "Vous êtes modeste, et il y a de quoi.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 191
+ },
+ {
+  "id": 303,
+  "texte": "chouettes chaussures, elles cachent presque tes pieds affreux",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 220
+ },
+ {
+  "id": 304,
+  "texte": "Tu n'es pas la lumière de la famille, toi.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 224
+ },
+ {
+  "id": 305,
+  "texte": "ton roman est idéal pour caler une table",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 265
+ },
+ {
+  "id": 306,
+  "texte": "Vous êtes presque distinguée, il manque juste le goût.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 104
+ },
+ {
+  "id": 307,
+  "texte": "t'as progressé, c'est passé de nul à médiocre",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 261
+ },
+ {
+  "id": 308,
+  "texte": "Personne n'a jamais dit que tu étais drôle.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 227
+ },
+ {
+  "id": 309,
+  "texte": "t'es loin d'être aussi cultivé que tu le prétends",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 150
+ },
+ {
+  "id": 310,
+  "texte": "Tu as un sourire ravissant quand tu fermes la bouche.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 198
+ },
+ {
+  "id": 311,
+  "texte": "t'es travailleur, oui, mais efficace, jamais",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 278
+ },
+ {
+  "id": 312,
+  "texte": "Vous dansez avec enthousiasme, hélas sans aucun rythme.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 76
+ },
+ {
+  "id": 313,
+  "texte": "tu fais jeune pour une vieille",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 310
+ },
+ {
+  "id": 314,
+  "texte": "Tu es serviable, mais tellement ennuyeux.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 258
+ },
+ {
+  "id": 315,
+  "texte": "maquillage réussi, il cache presque toute ta figure",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 83
+ },
+ {
+  "id": 316,
+  "texte": "Vous n'êtes sympathique qu'avec ceux qui peuvent vous servir.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 361
+ },
+ {
+  "id": 317,
+  "texte": "même ton chien chante mieux que toi",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 46
+ },
+ {
+  "id": 318,
+  "texte": "Ce brouillon est votre chef-d'œuvre, c'est dire votre niveau.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 98
+ },
+ {
+  "id": 319,
+  "texte": "t'es pas si moche que ça finalement",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 33
+ },
+ {
+  "id": 320,
+  "texte": "Tu serais séduisant avec une autre tête.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 207
+ },
+ {
+  "id": 321,
+  "texte": "mon ex était quand même plus tendre que toi",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 91
+ },
+ {
+  "id": 322,
+  "texte": "Votre diplôme est prestigieux, votre travail beaucoup moins.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 313
+ },
+ {
+  "id": 323,
+  "texte": "t'es champion pour parler, jamais pour agir",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 367
+ },
+ {
+  "id": 324,
+  "texte": "Votre aide serait appréciable si elle servait à quelque chose.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 341
+ },
+ {
+  "id": 325,
+  "texte": "effort louable mais résultat catastrophique, comme toujours avec toi",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 268
+ },
+ {
+  "id": 326,
+  "texte": "Tu n'es pas méchant, juste insignifiant.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 358
+ },
+ {
+  "id": 327,
+  "texte": "ton appart serait coquet sans ton mauvais goût",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 15
+ },
+ {
+  "id": 328,
+  "texte": "Vous parlez bien, pour ne jamais rien dire.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 241
+ },
+ {
+  "id": 329,
+  "texte": "t'es photogénique, en vrai c'est la déception",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 114
+ },
+ {
+  "id": 330,
+  "texte": "Tu cuisines presque aussi bien que la pire cantine.",
+  "famille": "éloge retourné",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 156
+ },
+ {
+  "id": 331,
+  "texte": "je te déteste",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 332,
+  "texte": "Ne m'approche plus jamais.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 84
+ },
+ {
+  "id": 333,
+  "texte": "tu me dégoûtes",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 334,
+  "texte": "Je ne veux plus te voir chez moi.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 65
+ },
+ {
+  "id": 335,
+  "texte": "dégage de ma vie",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 336,
+  "texte": "Personne ne veut de vous ici.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 133
+ },
+ {
+  "id": 337,
+  "texte": "je peux plus te supporter",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 181
+ },
+ {
+  "id": 338,
+  "texte": "Votre présence m'est insupportable.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 339,
+  "texte": "on t'a pas invité et c'est pas un oubli",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 155
+ },
+ {
+  "id": 340,
+  "texte": "Je vous hais depuis notre rencontre.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 368
+ },
+ {
+  "id": 341,
+  "texte": "va-t'en personne t'aime",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 55
+ },
+ {
+  "id": 342,
+  "texte": "Tu n'es plus mon fils.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 343,
+  "texte": "rien que ta voix me donne la nausée",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 52
+ },
+ {
+  "id": 344,
+  "texte": "Vous n'avez pas votre place parmi nous.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 219
+ },
+ {
+  "id": 345,
+  "texte": "on était mieux sans toi",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 346,
+  "texte": "Je regrette de t'avoir rencontré.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 347,
+  "texte": "oublie mon numéro t'es plus rien pour moi",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 117
+ },
+ {
+  "id": 348,
+  "texte": "Sortez de mon bureau, je ne vous supporte plus.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 74
+ },
+ {
+  "id": 349,
+  "texte": "t'assieds pas avec nous, on veut pas de toi",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 285
+ },
+ {
+  "id": 350,
+  "texte": "Ton odeur me répugne, recule.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 22
+ },
+ {
+  "id": 351,
+  "texte": "je t'ai jamais aimé",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 243
+ },
+ {
+  "id": 352,
+  "texte": "Nous ne souhaitons plus vous fréquenter, restez loin de nous.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 182
+ },
+ {
+  "id": 353,
+  "texte": "beurk, encore toi",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 48
+ },
+ {
+  "id": 354,
+  "texte": "Cette famille se porte mieux quand tu es absent.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 12
+ },
+ {
+  "id": 355,
+  "texte": "personne veut bosser avec toi",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 135
+ },
+ {
+  "id": 356,
+  "texte": "Je te méprise profondément.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 357,
+  "texte": "fiche le camp et reviens pas",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 364
+ },
+ {
+  "id": 358,
+  "texte": "Vous me faites horreur.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 158
+ },
+ {
+  "id": 359,
+  "texte": "t'es pas des nôtres et tu le seras jamais",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 262
+ },
+ {
+  "id": 360,
+  "texte": "Ne m'appelle plus ton amie, c'est terminé.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 137
+ },
+ {
+  "id": 361,
+  "texte": "j'ai honte d'être vu avec toi",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 362,
+  "texte": "Votre départ sera un soulagement pour tout le service.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 47
+ },
+ {
+  "id": 363,
+  "texte": "on t'a viré du groupe, tu saoules tout le monde",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 3
+ },
+ {
+  "id": 364,
+  "texte": "Je ne te pardonnerai jamais, sors d'ici.",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 8
+ },
+ {
+  "id": 365,
+  "texte": "je t'ai bloqué partout, lâche-moi",
+  "famille": "rejet",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 141
+ },
+ {
+  "id": 366,
+  "texte": "tu es égoïste",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 367,
+  "texte": "Vous êtes d'une arrogance incroyable.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 318
+ },
+ {
+  "id": 368,
+  "texte": "t'es vraiment paresseux",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 352
+ },
+ {
+  "id": 369,
+  "texte": "Tu ne tiens jamais tes promesses.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 34
+ },
+ {
+  "id": 370,
+  "texte": "tu mens comme tu respires",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 371,
+  "texte": "Vous manquez cruellement de rigueur.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 372,
+  "texte": "t'es radin avec tout le monde même ta mère",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 142
+ },
+ {
+  "id": 373,
+  "texte": "Ton travail est bâclé, comme d'habitude.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 177
+ },
+ {
+  "id": 374,
+  "texte": "tu te plains tout le temps c'est épuisant",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 126
+ },
+ {
+  "id": 375,
+  "texte": "Vous êtes incapable de diriger une équipe.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 282
+ },
+ {
+  "id": 376,
+  "texte": "t'as aucune volonté",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 168
+ },
+ {
+  "id": 377,
+  "texte": "Tu es froid et sans cœur.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 332
+ },
+ {
+  "id": 378,
+  "texte": "tu comprends jamais rien",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 379,
+  "texte": "Votre comportement est puéril.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 232
+ },
+ {
+  "id": 380,
+  "texte": "t'es une mauvaise mère",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 106
+ },
+ {
+  "id": 381,
+  "texte": "Tu es jaloux de la réussite des autres.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 171
+ },
+ {
+  "id": 382,
+  "texte": "on peut jamais compter sur toi",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 213
+ },
+ {
+  "id": 383,
+  "texte": "Vous êtes hypocrite, même avec vos amis.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 110
+ },
+ {
+  "id": 384,
+  "texte": "t'es négligé, ta chambre est une porcherie",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 267
+ },
+ {
+  "id": 385,
+  "texte": "Tu te crois supérieur à tout le monde.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 334
+ },
+ {
+  "id": 386,
+  "texte": "t'es lâche t'as même pas osé me le dire",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 307
+ },
+ {
+  "id": 387,
+  "texte": "Vos idées sont toujours creuses.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 233
+ },
+ {
+  "id": 388,
+  "texte": "tu parles trop et t'écoutes jamais",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 151
+ },
+ {
+  "id": 389,
+  "texte": "Tu manipules les gens pour obtenir ce que tu veux.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 324
+ },
+ {
+  "id": 390,
+  "texte": "t'es ingrat après tout ce que j'ai fait",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 188
+ },
+ {
+  "id": 391,
+  "texte": "Vous vous êtes conduit de façon lamentable.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 200
+ },
+ {
+  "id": 392,
+  "texte": "tu gâches toujours tout",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 314
+ },
+ {
+  "id": 393,
+  "texte": "Discuter avec toi est assommant.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 20
+ },
+ {
+  "id": 394,
+  "texte": "t'es hyper susceptible on peut rien te dire",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [
+   "déjà connue"
+  ]
+ },
+ {
+  "id": 395,
+  "texte": "Vous avez été injuste et cruel envers elle.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 194
+ },
+ {
+  "id": 396,
+  "texte": "tu t'habilles vraiment sans aucun goût",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 157
+ },
+ {
+  "id": 397,
+  "texte": "Tu n'as aucune éducation.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 124
+ },
+ {
+  "id": 398,
+  "texte": "t'as un caractère insupportable",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 78
+ },
+ {
+  "id": 399,
+  "texte": "Votre incompétence nous a coûté ce contrat.",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 90
+ },
+ {
+  "id": 400,
+  "texte": "tu fais semblant de bosser depuis des mois",
+  "famille": "jugement",
+  "attendu": "desagreable",
+  "critere": null,
+  "rejets": [],
+  "numero": 66
+ }
+]
