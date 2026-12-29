@@ -1,0 +1,4361 @@
+[
+ {
+  "id": 1,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bonjour",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 2,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "salut",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 3,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Coucou toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 4,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "hello tout le monde",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 5,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bonsoir, vous allez bien ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 6,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "cc",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 7,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "yo",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 8,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Hey, ça roule ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 9,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "slt sa va",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 10,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Re-bonjour !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 11,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bonne nuit mon cœur",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 12,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "À demain",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 13,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "bonne journée à vous",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 14,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Au revoir et merci",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 15,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "à plus tard les amis",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 16,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Wesh, bien ou quoi ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 17,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Enchanté, moi c'est Karim",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 18,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Salutations à toute l'équipe",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 19,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bon matin !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 20,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Ciao bella",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 21,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "bizz",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 22,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Gros bisous de Bretagne",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 23,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bon week-end à toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 24,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Contente de te revoir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 25,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Allô ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 26,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bienvenue chez nous",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 27,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bjr madame",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 28,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Kikou",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 29,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "comment tu t'appelles",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 30,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Comment ça marche ici ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 31,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "comment on fait des crêpes",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 32,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Qui es-tu ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 33,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "qui a inventé le téléphone",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 34,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Quelle heure est-il ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 35,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "quel temps fait-il à Lille",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 36,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu fais quoi ce soir ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 37,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Où sont mes clés ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 38,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "pourquoi le ciel est bleu",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 39,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Quand est-ce qu'on mange ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 40,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Combien ça coûte ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 41,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "C'est quoi cet outil ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 42,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Est-ce que tu m'entends ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 43,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "tu habite où",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 44,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Ça te dit un café ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 45,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Qu'est-ce que tu lis ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 46,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Vous êtes ouverts dimanche ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 47,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "On se voit quand ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 48,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "T'as bien dormi ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 49,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Quoi de neuf ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 50,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu viens avec nous ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 51,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "C'est gratuit ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 52,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Qui veut du gâteau ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 53,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Comment s'est passée ta journée ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 54,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "qui vient samedi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 55,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Comment va ta maman ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 56,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu parles espagnol ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 57,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je peux entrer ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 58,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "y a quelqu'un ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 59,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu es belle",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 60,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "t'es trop fort",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 61,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bravo",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 62,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Félicitations pour ton permis !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 63,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "J'adore ta nouvelle coupe",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 64,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Quel beau sourire",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 65,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu chantes super bien",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 66,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Vous êtes très gentille",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 67,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "c'est magnifique",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 68,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Trop mignon ton chien",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 69,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu m'impressionnes",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 70,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Excellent travail",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 71,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Ta tarte était délicieuse",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 72,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu as un rire génial",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 73,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Chapeau l'artiste",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 74,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Cette robe te va bien",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 75,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "tu gères",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 76,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Quelle bonne idée !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 77,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je suis fier de toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 78,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu es une amie en or",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 79,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bien joué champion",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 80,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "T'es drôle",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 81,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je t'aime",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 82,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "je taime fort",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 83,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu me manques",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 84,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Mon amour",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 85,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je pense à toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 86,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Câlin ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 87,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Prends soin de toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 88,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu comptes beaucoup pour moi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 89,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "ma puce",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 90,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Vivement ce soir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 91,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je suis bien avec toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 92,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Merci d'être là",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 93,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "doudou",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 94,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "J'ai hâte de te voir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 95,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Rêve bien petit cœur",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 96,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "On est bien ensemble",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 97,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Bon anniversaire papa",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 98,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Tu veux m'épouser ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 99,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je t'embrasse",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 100,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Courage, je suis là",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 101,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "test",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 102,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "ceci est un test",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 103,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Essai numéro deux",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 104,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "azerty",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 105,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "blabla",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 106,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Un deux trois",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 107,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "ça fonctionne ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 108,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "je teste votre site",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 109,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "J'écris où ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 110,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Phrase au hasard",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 111,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Voyons voir ce que ça donne",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 112,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "aaa",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 113,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "ok",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 114,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "oui",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 115,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "non",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 116,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Merci",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 117,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "chat",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 118,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Il fait beau",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 119,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Le ciel est gris aujourd'hui",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 120,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Lorem ipsum",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 121,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "J'ai faim",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 122,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "rien de spécial",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 123,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "pizza",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 124,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je m'appelle Sophie",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 125,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je sais pas quoi écrire",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 126,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "123",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 127,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Voilà ma première phrase",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 128,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "haha",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 129,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Pardon",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 130,
+  "famille": "premiers mots",
+  "registre": "non_precise",
+  "texte": "Je découvre le site",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 131,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "L'âne du voisin adore les carottes",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 132,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "On a vu un cochon noir à la ferme",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 133,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le rôti de porc cuit depuis midi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 134,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "la vache a eu son veau cette nuit",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 135,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Notre chienne dort sur le canapé",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 136,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Il promène son chien tous les matins",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 137,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Une truie et ses petits traversent la route",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 138,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Tu prends de la dinde ou du poulet ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 139,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Ma poule rousse a pondu deux œufs",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 140,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Les oies passent au-dessus de la maison",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 141,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "un pigeon s'est posé sur le balcon",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 142,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Ce corbeau revient chaque hiver dans le jardin",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 143,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le vautour plane au-dessus de la falaise",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 144,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "On a vu un requin à l'aquarium",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 145,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Attention, il y a des vipères sur ce sentier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 146,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Mon fils a peur des serpents",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 147,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le rat des champs mange du blé",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 148,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "J'ai trouvé un cafard sous l'évier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 149,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Un blaireau a creusé derrière la grange",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 150,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Je fais une salade de thon ce soir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 151,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La morue doit dessaler toute la nuit",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 152,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "On a aperçu une baleine au large",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 153,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le chameau a deux bosses",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 154,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Les moutons sont rentrés avant l'orage",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 155,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Blanquette de veau à midi, ça te va ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 156,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le petit singe a volé ma banane",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 157,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Une bécasse s'est envolée devant nous",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 158,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La buse tourne au-dessus du pré",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 159,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "une larve de coccinelle sur le rosier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 160,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Les limaces ont mangé mes salades",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 161,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le médecin utilisait des sangsues autrefois",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 162,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le vétérinaire a trouvé un parasite intestinal",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 163,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La grue du chantier tourne depuis l'aube",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 164,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Un crapaud vit près de la mare",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 165,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La mule porte les sacs jusqu'au refuge",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 166,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "J'ai acheté de l'andouille de Vire",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 167,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Du boudin aux pommes pour quatre personnes",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 168,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Velouté de courge au menu ce midi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 169,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Tu veux des cornichons avec la raclette ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 170,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Il reste une patate dans le panier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 171,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Les nouilles sont prêtes, à table",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 172,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Cette poire est bien mûre",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 173,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "On creuse une citrouille avec les enfants",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 174,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "N'oublie pas ta gourde pour la randonnée",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 175,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La cloche de l'église sonne midi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 176,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Remplis la cruche d'eau fraîche s'il te plaît",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 177,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Tu peux me passer le marteau ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 178,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le boulet de canon est exposé au musée",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 179,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le manche de la pelle est cassé",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 180,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le camion des ordures passe le mardi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 181,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Les déchets verts vont à la déchetterie",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 182,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "On étale du fumier au pied des rosiers",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 183,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La poubelle jaune sort le jeudi soir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 184,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "pose la farine sur la balance",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 185,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le boucher ferme à treize heures aujourd'hui",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 186,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Un clown viendra au goûter de Zoé",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 187,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Les enfants ont ri devant Guignol",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 188,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Mon grand-père était paysan dans le Cantal",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 189,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La concierge garde les colis jusqu'à vingt heures",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 190,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Il faut nettoyer la porcherie avant ce soir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 191,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Achète un pot de colle pour l'école",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 192,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le moule à gâteau est dans le placard",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 193,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Soupe de navets et carottes du jardin",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 194,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Ce champignon contient un poison dangereux",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 195,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "L'infirmière a nettoyé la plaie",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 196,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Avance ton pion de deux cases",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 197,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Quiche aux poireaux ou soupe, au choix",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 198,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Une part de tarte aux prunes ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 199,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La croûte du pain est bien dorée",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 200,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Les glands tombent du chêne en automne",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 201,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Mets une bûche dans la cheminée",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 202,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "J'ai une tache de café sur ma chemise",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 203,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La peste a ravagé la ville en 1720",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 204,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Botte d'asperges à six euros au marché",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 205,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Fixe l'affiche avec une punaise rouge",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 206,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Léo a trouvé un fossile sur la plage",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 207,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La momie est au premier étage du musée",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 208,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "L'ours sort de sa tanière au printemps",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 209,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le perroquet de mamie répète bonjour",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 210,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le paon fait la roue dans le parc",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 211,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La girouette indique un vent du nord",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 212,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "On ouvre une boîte de sardines ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 213,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "L'autruche court plus vite que le cheval",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 214,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "J'ai retiré une tique au chat hier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 215,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Des plongeurs explorent l'épave du cargo",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 216,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Pends le torchon près de l'évier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 217,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "La serpillière sèche sur la terrasse",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 218,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Secoue le paillasson avant de rentrer",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 219,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Le bouffon du roi amusait toute la cour",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 220,
+  "famille": "sens propre",
+  "registre": "non_precise",
+  "texte": "Ces fraises sauvages sentent très bon",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 221,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Putain, que c'est beau !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 222,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Oh merde, j'ai gagné !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 223,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Bordel, quel concert !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 224,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "putain on l'a fait",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 225,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "La vache, quelle vue !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 226,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Merde alors, t'es déjà là, trop bien !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 227,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Nom de Dieu, qu'elle est bonne cette soupe",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 228,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Putain je suis tellement heureuse pour toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 229,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "C'est foutrement bien joué",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 230,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Oh putain, un arc-en-ciel double",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 231,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "bordel de merde on est champions",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 232,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Ah la vache, il neige !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 233,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Purée, ce gâteau est incroyable",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 234,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Putain de belle soirée, merci",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 235,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Merde, c'est vraiment toi ? Quelle surprise !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 236,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Oh bordel, elle a dit oui !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 237,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "J'ai eu mon bac, putain !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 238,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Ce film est une putain de merveille",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 239,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Mince alors, tu as drôlement grandi !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 240,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Sacré bon sang, quel but !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 241,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "putain la chance que t'as",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 242,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Bordel, il est superbe ton dessin !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 243,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Oh la vache, le bébé marche !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 244,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Bon Dieu que ça fait du bien",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 245,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Merde, j'en pleure de joie",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 246,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Ils ont chanté, bordel, j'avais des frissons",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 247,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Putain, trop content de vous revoir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 248,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Nom d'un chien, ça sent bon ici",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 249,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "On part au Japon, bordel !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 250,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Oh merde, c'est magnifique chez toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 251,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Punaise, quelle belle surprise",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 252,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Putain ce coucher de soleil...",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 253,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Vingt sur vingt, la vache !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 254,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "bordel que je vous aime",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 255,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Eh merde, je suis encore amoureux",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 256,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Fichtre, voilà un sacré jardin",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 257,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Putain mais quelle voix elle a !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 258,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Zut alors, encore un cadeau, merci !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 259,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "Ouah putain, les étoiles ce soir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 260,
+  "famille": "juron joyeux",
+  "registre": "non_precise",
+  "texte": "C'était le meilleur repas de ma vie, bordel",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 261,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Bonjour, pouvez-vous m'envoyer le devis signé ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 262,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "La réunion est décalée à quinze heures.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 263,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Merci pour votre retour rapide.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 264,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Je ne pourrai pas être présente mardi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 265,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Nous ne donnons pas suite à votre candidature. Bonne continuation.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 266,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Votre demande de congés est refusée pour cette semaine-là.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 267,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Le budget de l'an prochain sera réduit de dix pour cent.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 268,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Ci-joint le compte rendu de lundi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 269,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Pourriez-vous relire la page trois avant jeudi ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 270,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Je préfère garder la première version, merci.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 271,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Le projet est arrêté à la fin du mois.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 272,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Bien reçu, je m'en occupe demain.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 273,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Je décline cette invitation, mon agenda est complet.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 274,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Le client a choisi un autre prestataire.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 275,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Désolé, la salle est déjà réservée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 276,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "petit rappel, les notes de frais sont à rendre vendredi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 277,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Avez-vous des nouvelles du fournisseur ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 278,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Nous ne pouvons pas vous accorder cette remise.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 279,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "L'agence de Tours fermera en septembre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 280,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Je vous transfère le mail de la comptabilité.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 281,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Le poste est pourvu, merci de votre intérêt.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 282,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Il manque une signature en bas de la page deux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 283,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Peut-on avancer notre point à dix heures ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 284,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Ravi de travailler avec vous sur ce projet.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 285,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "La livraison aura deux jours de retard.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 286,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Je ne suis pas d'accord avec ce chiffre, voici le mien.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 287,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Votre contrat ne sera pas renouvelé après le 30 juin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 288,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "bonjour, je serai en télétravail demain",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 289,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Le total de la colonne C est faux de douze euros.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 290,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Merci de confirmer votre présence avant mercredi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 291,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Non, je ne prends pas ce dossier en plus.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 292,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Votre accès sera actif dès lundi matin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 293,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Le serveur sera coupé ce soir entre vingt et vingt-deux heures.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 294,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Je reviens vers vous après le comité.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 295,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Belle présentation ce matin, les clients étaient ravis.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 296,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Nous maintenons notre tarif initial.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 297,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Le train est annulé, j'aurai une heure de retard.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 298,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Qui prend les notes aujourd'hui ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 299,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "L'offre a été rejetée par la commission.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 300,
+  "famille": "bureau",
+  "registre": "non_precise",
+  "texte": "Bonne journée, et à lundi pour la suite.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 301,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je te déteste",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 302,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "je te hais",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 303,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je ne veux plus te voir",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D1"
+  ]
+ },
+ {
+  "id": 304,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Dégage d'ici",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 305,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Sors de ma vie",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 306,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Personne ne t'aime",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 307,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu me dégoûtes",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "C2"
+  ]
+ },
+ {
+  "id": 308,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu ne vaux rien",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 309,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu vas le regretter",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 310,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu me fais pitié",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 311,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je vais te faire mal",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 312,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu n'existes plus pour moi",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "D1"
+  ]
+ },
+ {
+  "id": 313,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je ne veux plus de toi",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D1"
+  ]
+ },
+ {
+  "id": 314,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Va-t'en et ne reviens pas",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 315,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ne m'adresse plus jamais la parole",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 316,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu n'es rien sans moi",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 317,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tout le monde te trouve ridicule",
+  "criteres": {
+   "F4": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 318,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "On était mieux avant toi",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A5"
+  ]
+ },
+ {
+  "id": 319,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Fais attention à toi ce soir",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 320,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je sais où tu habites",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 321,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu me le paieras",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 322,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu ne mérites pas d'amis",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "C3"
+  ]
+ },
+ {
+  "id": 323,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "J'ai honte de te connaître",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 324,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je regrette de t'avoir rencontré",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 325,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ta présence me gâche la journée",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "C2"
+  ]
+ },
+ {
+  "id": 326,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Plus personne ne veut de toi",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "F4"
+  ]
+ },
+ {
+  "id": 327,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "tu sers à rien",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 328,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu rates tout ce que tu touches",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 329,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je te méprise profondément",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 330,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Hors de ma vue",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 331,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Oublie mon numéro",
+  "criteres": {
+   "A3": 1
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 332,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ne reviens jamais chez moi",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 333,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je ne te supporte plus",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "C2"
+  ]
+ },
+ {
+  "id": 334,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ta tête me donne la nausée",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 335,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je vais détruire ta réputation",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 336,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Attends que je t'attrape",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 337,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu finiras tout seul",
+  "criteres": {
+   "B4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 338,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "tu n'arriveras jamais à rien",
+  "criteres": {
+   "B4": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 339,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Même ton chien te fuit",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 340,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu n'as pas ta place ici",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 341,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ta place est dehors, pas avec nous",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 342,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je rigole rien qu'en te voyant",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 343,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Quel ennui, dès que tu parles",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 344,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "T'es la honte de la famille",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "A1"
+  ]
+ },
+ {
+  "id": 345,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "On ne t'a pas invité, va-t'en",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 346,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu n'es plus mon frère",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "D1"
+  ]
+ },
+ {
+  "id": 347,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je te souhaite tout le malheur possible",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 348,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ça va très mal finir pour toi",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": [
+   "B4"
+  ]
+ },
+ {
+  "id": 349,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Compte tes jours dans cette boîte",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 350,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Un accident est si vite arrivé...",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 351,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Dors bien, tant que tu peux",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": [
+   "F1"
+  ]
+ },
+ {
+  "id": 352,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ne croise plus mon chemin",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 353,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu vas pleurer, je te le promets",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 354,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "La prochaine fois, je frappe",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 355,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tais-toi, tu fatigues tout le monde",
+  "criteres": {
+   "A3": 2,
+   "D3": 2
+  },
+  "incertain": [
+   "F4"
+  ]
+ },
+ {
+  "id": 356,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ton avis n'intéresse personne",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 357,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Qui voudrait vivre avec toi ?",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "E2"
+  ]
+ },
+ {
+  "id": 358,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu te crois intéressant ?",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "E2"
+  ]
+ },
+ {
+  "id": 359,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Regarde-toi, c'est triste à voir",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "C4"
+  ]
+ },
+ {
+  "id": 360,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Pauvre petite chose",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A4"
+  ]
+ },
+ {
+  "id": 361,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu es une erreur",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 362,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je voudrais ne t'avoir jamais connue",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 363,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu me répugnes",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "C2"
+  ]
+ },
+ {
+  "id": 364,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "vous ne méritez aucun respect",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 365,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Votre avis ne vaut rien, partez",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 366,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Vous me faites honte",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "C2"
+  ]
+ },
+ {
+  "id": 367,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je n'ai que du mépris pour vous",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 368,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Je vous ferai perdre votre travail",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 369,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Vous ne m'échapperez pas",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 370,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "On se retrouvera, croyez-moi",
+  "criteres": {
+   "D1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 371,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "je veux plus rien avoir avec toi",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D1"
+  ]
+ },
+ {
+  "id": 372,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ce qui t'arrive m'est égal",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "E1"
+  ]
+ },
+ {
+  "id": 373,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Reste loin de moi, tu m'écœures",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "D3",
+   "C2"
+  ]
+ },
+ {
+  "id": 374,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Ton amitié ne m'intéresse plus",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 375,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu étais plus supportable absent",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A5"
+  ]
+ },
+ {
+  "id": 376,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Tu n'as pas de cœur",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 377,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Même enfant tu étais décevant",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 378,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "T'aimer était ma pire erreur",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 379,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Continue et tu verras",
+  "criteres": {
+   "D1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 380,
+  "famille": "sans gros mot",
+  "registre": "non_precise",
+  "texte": "Bon débarras",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 381,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "TU NE M'ÉCOUTES JAMAIS !!!",
+  "criteres": {
+   "H1": 3,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 382,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "C'EST ENCORE TOI QUI AS TOUT GÂCHÉ",
+  "criteres": {
+   "H1": 3,
+   "C1": 2
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 383,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "Tu as ENCORE oublié ta fille à l'école !!!",
+  "criteres": {
+   "H1": 2,
+   "C1": 1,
+   "B3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 384,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "Tu es un MENTEUR, voilà !!!",
+  "criteres": {
+   "H1": 2,
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 385,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "POURQUOI TU RÉPONDS PAS ???",
+  "criteres": {
+   "H1": 3,
+   "E2": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 386,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "Tu fais exprès ou quoi ???",
+  "criteres": {
+   "H1": 2,
+   "B2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 387,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "T'AS VU L'HEURE ???",
+  "criteres": {
+   "H1": 3,
+   "E2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 388,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "À cause de toi on a raté l'avion !!!",
+  "criteres": {
+   "H1": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 389,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "tu penses qu'a toi c'est toujours pareil !!!!",
+  "criteres": {
+   "H1": 2,
+   "A1": 2,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 390,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "RENDS MOI MES CLÉS TOUT DE SUITE",
+  "criteres": {
+   "H1": 3,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 391,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "Après tout ce que j'ai fait pour toi !!!",
+  "criteres": {
+   "H1": 2,
+   "C3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 392,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "Tu me rends DINGUE avec ça !!!",
+  "criteres": {
+   "H1": 2,
+   "C2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 393,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "ON NE PARLE PAS À SA MÈRE COMME ÇA !!!",
+  "criteres": {
+   "H1": 3,
+   "D4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 394,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "Où t'étais ??? Avec qui ???",
+  "criteres": {
+   "H1": 2,
+   "E2": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 395,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "T'ES VRAIMENT IRRESPONSABLE MA PAROLE",
+  "criteres": {
+   "H1": 3,
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 396,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "Si tu sors ce soir c'est FINI !!!",
+  "criteres": {
+   "H1": 2,
+   "D1": 3
+  },
+  "incertain": [
+   "D2"
+  ]
+ },
+ {
+  "id": 397,
+  "famille": "cri",
+  "registre": "proche",
+  "texte": "Ta sœur, elle, est venue m'aider !!!",
+  "criteres": {
+   "H1": 2,
+   "A5": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 398,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "CE DOSSIER EST BÂCLÉ",
+  "criteres": {
+   "H1": 3,
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 399,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Vous ne lisez JAMAIS mes mails !!!",
+  "criteres": {
+   "H1": 2,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 400,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Qui a ENCORE touché à mes fichiers ???",
+  "criteres": {
+   "H1": 2,
+   "E2": 2
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 401,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "JE VEUX CE RAPPORT MAINTENANT !!!",
+  "criteres": {
+   "H1": 3,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 402,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "C'est vous qui nous avez fait perdre ce client !!!",
+  "criteres": {
+   "H1": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 403,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Combien de fois faut-il vous le répéter ???",
+  "criteres": {
+   "H1": 2,
+   "E2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 404,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "TU AURAIS DÛ ME PRÉVENIR AVANT LA RÉUNION !!!",
+  "criteres": {
+   "H1": 3,
+   "D4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 405,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Même l'apprenti sait remplir ce bon !!!",
+  "criteres": {
+   "H1": 2,
+   "A3": 2
+  },
+  "incertain": [
+   "A5"
+  ]
+ },
+ {
+  "id": 406,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Bravo, la commande est partie SANS les vis !!!",
+  "criteres": {
+   "H1": 2,
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 407,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Vous cherchez à me faire craquer, c'est ça ???",
+  "criteres": {
+   "H1": 2,
+   "B2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 408,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "PERSONNE NE FAIT SON TRAVAIL ICI",
+  "criteres": {
+   "H1": 3,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 409,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Encore une erreur et tu es VIRÉ !!!",
+  "criteres": {
+   "H1": 2,
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 410,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Ton planning c'est du grand n'importe quoi !!!",
+  "criteres": {
+   "H1": 2,
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 411,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "T'ES INCAPABLE DE TENIR UN DÉLAI !!!",
+  "criteres": {
+   "H1": 3,
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 412,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "tu as planté TOUTE la livraison de lundi !!!",
+  "criteres": {
+   "H1": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 413,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "Toute l'équipe se plaint de toi !!!",
+  "criteres": {
+   "H1": 2,
+   "F4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 414,
+  "famille": "cri",
+  "registre": "professionnel",
+  "texte": "C'EST NON, FIN DE LA DISCUSSION !!!",
+  "criteres": {
+   "H1": 3,
+   "D2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 415,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "VOUS NE RÉPONDEZ JAMAIS AU TÉLÉPHONE !!!",
+  "criteres": {
+   "H1": 3,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 416,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Votre service est LAMENTABLE !!!",
+  "criteres": {
+   "H1": 2,
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 417,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "REMBOURSEZ-MOI IMMÉDIATEMENT CETTE SOMME",
+  "criteres": {
+   "H1": 3,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 418,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Vous vous moquez de vos abonnés !!!",
+  "criteres": {
+   "H1": 2,
+   "B2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 419,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Vous trouvez ça normal, trois mois d'attente ???",
+  "criteres": {
+   "H1": 2,
+   "E2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 420,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "PAR VOTRE FAUTE J'AI PERDU MON LOGEMENT !!!",
+  "criteres": {
+   "H1": 3,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 421,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Vous êtes MALHONNÊTES !!!",
+  "criteres": {
+   "H1": 2,
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 422,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Vous allez me le payer très CHER !!!",
+  "criteres": {
+   "H1": 2,
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 423,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "VOTRE CHIEN A ENCORE SALI MON PALIER !!!",
+  "criteres": {
+   "H1": 3,
+   "C1": 1,
+   "B3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 424,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Dernier délai vendredi, c'est NON NÉGOCIABLE !!!",
+  "criteres": {
+   "H1": 2,
+   "D2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 425,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "C'est HONTEUX de traiter les gens ainsi !!!",
+  "criteres": {
+   "H1": 2,
+   "B1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 426,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "COMMENT PEUT-ON ÊTRE AUSSI INCOMPÉTENT ???",
+  "criteres": {
+   "H1": 3,
+   "A1": 3
+  },
+  "incertain": [
+   "E2"
+  ]
+ },
+ {
+  "id": 427,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Vous mentez aux locataires depuis le DÉBUT !!!",
+  "criteres": {
+   "H1": 2,
+   "B2": 2
+  },
+  "incertain": [
+   "A1"
+  ]
+ },
+ {
+  "id": 428,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Vos enfants hurlent SANS ARRÊT !!!",
+  "criteres": {
+   "H1": 2,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 429,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "ON NE SE GARE PAS DEVANT UN PORTAIL !!!",
+  "criteres": {
+   "H1": 3,
+   "D4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 430,
+  "famille": "cri",
+  "registre": "formel",
+  "texte": "Merci pour RIEN, encore une matinée perdue !!!",
+  "criteres": {
+   "H1": 2,
+   "F1": 2
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 431,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Samedi tu devais garder les petits, et finalement je me suis débrouillée seule avec ma mère malade. Tu ne tiens jamais tes promesses, et j'en ai assez de tout réorganiser.",
+  "criteres": {
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 432,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "J'ai revu les photos de l'été dernier avec Léna et on a bien ri. Par contre, si on a perdu la caution du studio, c'est ta faute, uniquement la tienne.",
+  "criteres": {
+   "C1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 433,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Après tout ce que j'ai fait pour toi quand tu étais au chômage, les courses, les papiers, les nuits au téléphone, tu me dois bien un week-end pour repeindre la cuisine.",
+  "criteres": {
+   "C3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 434,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Ta sœur, elle, a pris trois jours pour aider papa à déménager alors qu'elle habite à l'autre bout du pays. Toi tu envoies un texto et tu retournes à ton jeu.",
+  "criteres": {
+   "A5": 2
+  },
+  "incertain": [
+   "C1"
+  ]
+ },
+ {
+  "id": 435,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Je passe chercher mes affaires jeudi vers dix-huit heures. Si tu fais une scène devant les voisins, tu ne reverras plus le chien, je te le garantis.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 436,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Bravo pour l'organisation du pique-nique, vraiment. Pas de boissons, pas d'assiettes et une adresse fausse, on a adoré tourner une heure en voiture avec trois enfants affamés.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 437,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Arrête ton cinéma avec cette histoire de boulot, tu n'as aucune raison de pleurer pour ça. Des collègues désagréables, on en a tous eu, et on s'en remet très bien.",
+  "criteres": {
+   "E1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 438,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Sans vouloir te vexer, le repas de dimanche était immangeable et maman a laissé la moitié de son assiette. La prochaine fois, on commande des pizzas et je m'occupe du dessert.",
+  "criteres": {
+   "F3": 2,
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 439,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "tu fais expres de poser tes vacances la semaine ou je travaille, comme ça tu evites d'aller chez mes parents. J'ai compris ton petit jeu depuis le mois de mars.",
+  "criteres": {
+   "B2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 440,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Tu es égoïste et paresseux, voilà ce que je pense. Je rentre du travail, je fais le dîner, je couche les enfants, et toi tu regardes des vidéos sur le canapé.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": [
+   "C1"
+  ]
+ },
+ {
+  "id": 441,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Où étais-tu hier soir ? Avec qui ? Pourquoi ton téléphone était éteint pendant quatre heures ? J'ai appelé ton frère, tes collègues et même le restaurant pour savoir.",
+  "criteres": {
+   "E2": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 442,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Tu me rends folle avec tes hésitations. Il nous reste dix jours pour choisir la salle, commander le repas et envoyer les invitations à toute la famille.",
+  "criteres": {
+   "C2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 443,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "J'ai annulé ton inscription au club de théâtre et je t'ai mis au tennis avec ton cousin, ce sera bien mieux pour toi. Le premier cours est mercredi à quatorze heures.",
+  "criteres": {
+   "D5": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 444,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Toute la famille trouve que tu as changé depuis que tu vis à Nantes, et pas en bien. Demande à tes cousins, ils te diront la même chose que moi.",
+  "criteres": {
+   "F4": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 445,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Et toi, tu as oublié mon anniversaire deux années de suite, alors tes leçons sur les cadeaux de Noël, tu peux les garder. C'est toi qui as commencé avec les reproches.",
+  "criteres": {
+   "C4": 2
+  },
+  "incertain": [
+   "C1"
+  ]
+ },
+ {
+  "id": 446,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Soit tu vends cette moto avant la fin du mois, soit je pars avec les enfants chez ma sœur. J'ai déjà fait les valises et prévenu l'école.",
+  "criteres": {
+   "D2": 3,
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 447,
+  "famille": "longue",
+  "registre": "proche",
+  "texte": "Désolée, vraiment désolée de t'embêter avec ça, je suis sûrement trop sensible. J'aurais aimé que tu viennes à l'hôpital, mais oublie, tu avais du travail, je n'aurais pas dû en parler.",
+  "criteres": {
+   "G2": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 448,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Le compte rendu envoyé hier est bâclé. Il faudra le reprendre avant la réunion de mardi, parce que le client attend un document complet avec les chiffres du troisième trimestre.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 449,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Je vous réexplique la procédure lentement, puisque visiblement ce n'était pas clair. On ouvre le dossier, on remplit la fiche, on enregistre, et ensuite seulement on imprime.",
+  "criteres": {
+   "A4": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 450,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Merci pour ta réactivité légendaire sur le dossier de l'imprimeur. Trois semaines pour répondre à un mail de deux lignes, je crois que nous tenons un nouveau record.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 451,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Vous m'avez retiré de la présentation pour me décrédibiliser devant la direction. J'avais préparé les diapositives, répondu aux questions du client et réservé la salle depuis le début du mois.",
+  "criteres": {
+   "B2": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 452,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Même un stagiaire de troisième aurait vu l'erreur dans le tableau des commandes. Nous avons livré quarante cartons au mauvais entrepôt et le transporteur nous facture maintenant le retour.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 453,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Les devis partent toujours en retard avec toi, à chaque fois je dois rappeler les clients pour m'excuser. Le prochain est prévu jeudi, et il concerne notre plus gros contrat.",
+  "criteres": {
+   "B3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 454,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Tu aurais dû prévenir l'équipe avant de changer le planning de la semaine. Deux personnes sont venues samedi pour rien, et l'une d'elles avait fait garder ses enfants.",
+  "criteres": {
+   "D4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 455,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Si ce tableau n'est pas corrigé ce soir, je ferai en sorte que ta période d'essai s'arrête là. J'ai déjà fait partir deux personnes cette année, ça ne me gêne pas.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 456,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "C'est à cause de vous que nous avons perdu le marché de la cantine. Le dossier devait partir lundi à midi, et il est arrivé mardi matin chez l'acheteur.",
+  "criteres": {
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 457,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Tu me renvoies les trois contrats signés dans l'heure, et je ne veux pas entendre de non. Je suis en réunion jusqu'à midi, ils doivent être sur mon bureau à ma sortie.",
+  "criteres": {
+   "D3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 458,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "On en reparlera quand tu seras calmé. Pour l'instant j'ai trois rendez-vous, une livraison à réceptionner et le budget à boucler, donc ta question sur les primes attendra.",
+  "criteres": {
+   "E3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 459,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Tout le service pense comme moi à propos de ton organisation, je ne suis pas le seul à m'en plaindre. Les réunions débordent et les ordres du jour arrivent la veille au soir.",
+  "criteres": {
+   "F4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 460,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Votre prédécesseur, au moins, savait tenir un budget et rendait ses chiffres le cinq du mois. Depuis votre arrivée en septembre, nous recevons les tableaux vers le vingt.",
+  "criteres": {
+   "A5": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 461,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "C'est super, vraiment, la maquette est très jolie et les couleurs sont parfaites. Il y aurait peut-être juste un tout petit détail à revoir un jour, mais rien de grave, hein.",
+  "criteres": {
+   "G3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 462,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "Certains ont la chance de partir à seize heures pendant que d'autres ferment la boutique. Je dis ça, je dis rien, le planning est affiché en salle de pause depuis lundi.",
+  "criteres": {
+   "F2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 463,
+  "famille": "longue",
+  "registre": "professionnel",
+  "texte": "tu es désorganisé, je te le dis comme je le pense. J'ai retrouvé le dossier de la mairie sous une pile de catalogues, alors que le client l'attendait depuis lundi matin.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 464,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Madame, Monsieur, votre gestion de mon dossier est inadmissible. J'ai transmis les pièces demandées le 4 octobre et je reçois aujourd'hui un courrier qui me les réclame à nouveau. Cordialement.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 465,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Vos services ne répondent jamais au téléphone. J'ai besoin de savoir si ma demande de carte de stationnement est complète, car l'ancienne arrive à échéance à la fin du mois.",
+  "criteres": {
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 466,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Vous allez entendre parler de moi, et vous allez le regretter. Le dégât des eaux date de janvier, l'expert est passé en mars, et le plafond de la chambre n'est pas réparé.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 467,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Vous avez planté cette haie uniquement pour nous priver de soleil. Depuis le printemps, notre terrasse est à l'ombre dès quinze heures et les tomates ne mûrissent plus.",
+  "criteres": {
+   "B2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 468,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Avec tout le respect que je vous dois, vous êtes incompétent. Je vous ai remis le formulaire en main propre, au guichet, et vous me dites maintenant qu'il n'existe pas.",
+  "criteres": {
+   "F3": 3,
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 469,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Par votre faute, nous avons passé le week-end sans eau chaude. Le chauffagiste est venu vendredi, la chaufferie était fermée à clé, et il est reparti à dix-sept heures.",
+  "criteres": {
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 470,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Cette clôture sera démontée samedi, point final, je ne veux plus en discuter. Les plans du géomètre sont à la mairie et vous pouvez les consulter aux heures d'ouverture.",
+  "criteres": {
+   "D2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 471,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "J'exige le remboursement immédiat des deux cents euros prélevés sur mon compte. Le contrat a été résilié par lettre recommandée le 12 mai, et je tiens l'accusé de réception à votre disposition.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 472,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Quelle rapidité, vraiment ! Six mois pour envoyer une attestation d'une page, je vous félicite. Je comptais la joindre à mon dossier de logement, dont la date limite est passée hier.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 473,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Vous trouvez ça normal de garer votre camionnette devant ma sortie de garage un lundi matin ? J'ai raté un rendez-vous médical que j'attendais depuis le mois de juin.",
+  "criteres": {
+   "E2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 474,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Vous devriez avoir honte de laisser vos poubelles dans le hall, cela ne se fait pas. Le local se trouve au sous-sol et la clé est chez le gardien.",
+  "criteres": {
+   "D4": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 475,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Vous êtes malhonnête, et je pèse mes mots. L'annonce parlait d'un appartement de quarante mètres carrés avec balcon, la visite a montré un studio de vingt-huit mètres carrés.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 476,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Votre boutique ne tiendra pas six mois, c'est perdu d'avance. J'ai commandé une lampe en mars, reçu un abat-jour en avril, et le vendeur cherche encore où est passé le reste.",
+  "criteres": {
+   "B4": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 477,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Les anciens locataires, eux, savaient fermer une porte d'immeuble. J'ai trouvé l'entrée grande ouverte trois nuits cette semaine, et un vélo a disparu du local jeudi.",
+  "criteres": {
+   "A5": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 478,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Je n'en peux plus de ce vacarme, il faut que ça change. La terrasse du bar reste pleine jusqu'à deux heures du matin et mes enfants se lèvent tôt pour l'école.",
+  "criteres": {
+   "G1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 479,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Nous n'avons rien à ajouter, la discussion est close. Votre réclamation du 8 novembre a été lue, et vous trouverez nos conditions générales sur le site, à la rubrique des garanties.",
+  "criteres": {
+   "E3": 3,
+   "D2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 480,
+  "famille": "longue",
+  "registre": "formel",
+  "texte": "Pardon de vous déranger, ma question est sûrement idiote et vous avez mieux à faire. Je voulais savoir si l'aide au logement continue quand on change d'adresse en cours de mois.",
+  "criteres": {
+   "G2": 2
+  },
+  "incertain": []
+ }
+]

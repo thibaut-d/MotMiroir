@@ -8,7 +8,7 @@ Usage : python -m entrainement.indices trier DOSSIER          (5 plis, toutes le
         python -m entrainement.indices finir-familier DOSSIER QUANTITES.json SORTIE.json
         python -m entrainement.indices finir-prudence DOSSIER SORTIE.json [C]
         python -m entrainement.indices finir-compliments DOSSIER MODELE_EN_LIGNE.js SORTIE.json [x | y]
-        python -m entrainement.indices finir-destinataire DOSSIER SORTIE.json [z0 | z]   (contre le modèle livré, y ; le contrôle neuf reste fermé)
+        python -m entrainement.indices finir-destinataire DOSSIER SORTIE.json [z0 | z | s1]   (contre le modèle livré, y ; le contrôle neuf reste fermé)
         python -m entrainement.indices adopter DOSSIER   (w : modèle livré, livre.json et 25 mesures ; reprend les plis du dossier)
 Règles : docs/superpowers/specs/2026-12-24-indices-design.md et 2026-12-26-familier-design.md
 """
@@ -338,7 +338,11 @@ def finir_destinataire(dossier, sortie, v="z0"):
         stockes = json.loads(Path("entrainement/validation-croisee.json").read_text(encoding="utf-8"))["mesures"][ENRICHI]
         mesures = {"y": [stockes[str(n)] for n in range(25)], v: list(e.map(detailler_pli, regles, [f[1] for f in faits], ["mspw"] * 25))}
     chemin = str(Path(dossier) / f"{v}.js")
-    exporter(ca.raisons_au_seuil(ca.au_seuil(neufs[None].result()[0], seuil), raison), chemin)
+    final = ca.raisons_au_seuil(ca.au_seuil(neufs[None].result()[0], seuil), raison)
+    if v == "s1":  # la liste d'injures fait partie du candidat ; les plis, eux, jugent le modèle seul
+        from entrainement.injures import lire as lire_injures
+        final = {**final, "injures": lire_injures()}
+    exporter(final, chemin)
     perdus = {g: round(x, 3) for g, x in sorted(pertes(mesures, v, "y").items(), key=lambda k: k[1])}
     r = {"calibrage": {"seuil": seuil, **ca.taux(tous, seuil), "seuil_des_raisons": raison, "justesse": ca.justesse(toutes, seuil, raison),
                        "ecarts": {k: [round(x, 4) for x in ecart(mesures, v, "y", k)] for k in ("objectif", "fausses_alertes", "rouge_rappel", "familles_f1_macro")}, "pertes": perdus}}
@@ -439,7 +443,7 @@ def apprendre_reference(numero):
     return noter_rouge(modele, evaluation, traits_v2), noter_raisons(modele, evaluation, traits_v2)
 
 
-SANS_DESTINATAIRE = ("z0", "z")  # « non précisé » n'est plus un indice ; un destinataire connu est appris avec et sans
+SANS_DESTINATAIRE = ("z0", "z", "s1")  # « non précisé » n'est plus un indice ; un destinataire connu est appris avec et sans
 
 
 def sans_destinataire(donnees, familles="mspw", min_df=2):
