@@ -431,6 +431,44 @@
     return registre === "non_precise" && "seuil_non_precise" in tete ? tete.seuil_non_precise : tete.seuil;
   }
 
+  // Compliments courts et sincères : copie de entrainement/eloges.py.
+  const cachesEloges = new WeakMap();
+  const SIGNES_ELOGES = ["?", '"', "..."];
+
+  function cleEloge(m) {
+    if (m.length > 3 && "sx".includes(m[m.length - 1])) m = m.slice(0, -1);
+    return m.length > 4 && m[m.length - 1] === "e" ? m.slice(0, -1) : m;
+  }
+
+  function elogieuse(texte, modele) {
+    const lexique = modele.eloges, propre = nettoyer(texte);
+    if (SIGNES_ELOGES.some((s) => propre.includes(s)) || emojis(texte).some((e) => !lexique.emojis.includes(e))) return false;
+    let lex = cachesEloges.get(lexique);
+    if (!lex) {
+      lex = { expressions: lexique.expressions.map((x) => x.split(" ")) };
+      for (const n of ["francs", "ambigus", "bloqueurs", "neutres"]) lex[n] = new Set(lexique[n].split(" ").map(cleEloge));
+      cachesEloges.set(lexique, lex);
+    }
+    const m = mots(texte).map((w) => w.replace(/'+$/, "")).filter(Boolean);
+    if (!m.length || m.length > lexique.longueur) return false;
+    const pris = new Set();
+    m.forEach((_, i) => {
+      for (const x of lex.expressions) if (x.every((w, k) => m[i + k] === w)) x.forEach((_, k) => pris.add(i + k));
+    });
+    const reste = m.map((w, i) => [i, w, cleEloge(w)]).filter(([i]) => !pris.has(i));
+    if (reste.some(([, , c]) => lex.bloqueurs.has(c))) return false;
+    // « t'es plus belle » nie, « la plus belle » non ; « si » en tête pose une condition.
+    if (reste.some(([i, w]) => (w === "plus" && (i === 0 || !["la", "le", "les"].includes(m[i - 1]))) || (w === "si" && i === 0))) return false;
+    if (!pris.size && !reste.some(([, , c]) => lex.francs.has(c))) return false;
+    const { index, inverse } = preparer(modele);
+    const autres = reste.filter(([, , c]) => !lex.neutres.has(c) && !lex.francs.has(c) && !lex.ambigus.has(c));
+    return autres.length <= lexique.autres && autres.every(([, w]) => {
+      const connus = ["m:" + w, "s:" + radical(w)].filter((t) => index.has(t));
+      const somme = connus.reduce((s, t) => s + ((inverse.get(index.get(t)) || []).find(([nom]) => nom === "rouge") || [0, 0])[1], 0);
+      return connus.length > 0 && somme <= lexique.poids;
+    });
+  }
+
   function analyser(modele, texte, registre) {
     texte = sansCitations(texte);
     if (!RE_LETTRE_OU_CHIFFRE.test(texte)) {
@@ -442,7 +480,13 @@
     if (!ensemble.has("rouge")) {
       for (const nom of Array.from(ensemble)) if (colore(nom)) ensemble.delete(nom);
     }
-    if (modele.injures) for (const c of reperer(texte, modele.injures)) for (const n of [c, "fam:" + c[0], "rouge"]) ensemble.add(n);
+    if (modele.injures) {
+      const injures = reperer(texte, modele.injures);
+      for (const c of injures) for (const n of [c, "fam:" + c[0], "rouge"]) ensemble.add(n);
+      if (modele.eloges && !injures.length && ensemble.has("rouge") && elogieuse(texte, modele)) {
+        for (const nom of Array.from(ensemble)) if (nom === "rouge" || colore(nom)) ensemble.delete(nom);
+      }
+    }
     // H1 précise une phrase déjà jugée problématique (voir inference.py).
     if (ensemble.has("rouge") && traits(texte, registre).some((x) => TRAITS_H1.includes(x))) {
       ensemble.add("H1");
@@ -462,6 +506,6 @@
   }
 
   global.MotMiroir = {
-    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, radical, traits, decouper, sansCitations, reperer, probabilites, contributions, score, teinte, seuilDe, analyser,
+    PRETRAITEMENT_VERSION, nettoyer, mots, emojis, radical, traits, decouper, sansCitations, reperer, elogieuse, probabilites, contributions, score, teinte, seuilDe, analyser,
   };
 })(typeof window !== "undefined" ? window : globalThis);

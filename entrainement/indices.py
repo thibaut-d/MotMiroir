@@ -339,12 +339,15 @@ def finir_destinataire(dossier, sortie, v="z0"):
         mesures = {"y": [stockes[str(n)] for n in range(25)], v: list(e.map(detailler_pli, regles, [f[1] for f in faits], ["mspw"] * 25))}
     chemin = str(Path(dossier) / f"{v}.js")
     final = ca.raisons_au_seuil(ca.au_seuil(neufs[None].result()[0], seuil), raison)
-    if v in ("s1", "s2", "s4"):  # la liste d'injures fait partie du candidat ; les plis, eux, jugent le modèle seul
+    if v in ("s1", "s2", "s4", "s5"):  # la liste d'injures fait partie du candidat ; les plis, eux, jugent le modèle seul
         from entrainement.injures import lire as lire_injures
         final = {**final, "injures": lire_injures()}
-    if v == "s4":  # comme le modèle livré
+    if v in ("s4", "s5"):  # comme le modèle livré
         from entrainement.controle_seuil import avec_seuil
         final = avec_seuil(final)
+    if v == "s5":
+        from entrainement.eloges import lire as lire_eloges
+        final = {**final, "eloges": lire_eloges()}
     exporter(final, chemin)
     perdus = {g: round(x, 3) for g, x in sorted(pertes(mesures, v, "y").items(), key=lambda k: k[1])}
     r = {"calibrage": {"seuil": seuil, **ca.taux(tous, seuil), "seuil_des_raisons": raison, "justesse": ca.justesse(toutes, seuil, raison),
@@ -446,7 +449,7 @@ def apprendre_reference(numero):
     return noter_rouge(modele, evaluation, traits_v2), noter_raisons(modele, evaluation, traits_v2)
 
 
-SANS_DESTINATAIRE = ("z0", "z", "s1", "s2", "s4")  # « non précisé » n'est plus un indice ; un destinataire connu est appris avec et sans
+SANS_DESTINATAIRE = ("z0", "z", "s1", "s2", "s4", "s5")  # « non précisé » n'est plus un indice ; un destinataire connu est appris avec et sans
 
 
 def sans_destinataire(donnees, familles="mspw", min_df=2):

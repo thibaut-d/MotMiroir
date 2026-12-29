@@ -43,7 +43,7 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Avis des exemples « collegue » et « voisin » refaits : deux appels à OpenAI, 1 centime en tout.
 - [x] **Décision du porteur, 29 décembre 2026 : adopter s3 par exception**, pousser `main` et mettre en ligne.
 - [x] Compliments et rejets très courts (variante **s4**, 29 décembre 2026) : **refusée par la règle**, presque sans effet. 33 innocentes colorées sur 120 contre 34. Voir `docs/superpowers/specs/2026-12-29-compliments-rejets-courts-design.md`.
-- [ ] Compliments au réglage par défaut : le modèle en ligne en colore 25 sur 68. À essayer, accord du porteur attendu : lot s4 à poids plus fort, liste de mots élogieux, contrôle neuf.
+- [ ] Compliments au réglage par défaut (variante **s5**) : le modèle en ligne en colore 25 sur 68. En cours : lot s4 à poids fort, liste de mots élogieux, contrôle neuf avec ironie. Règle : `docs/superpowers/specs/2026-12-29-eloges-design.md`. À l'adoption, ajouter la liste d'éloges dans `indices.py adopter`.
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
