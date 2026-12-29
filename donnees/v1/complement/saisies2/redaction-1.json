@@ -1,0 +1,4658 @@
+[
+ {
+  "id": 1,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Dégage de mon canapé.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 2,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "dégage, j'ai plus rien à te dire",
+  "criteres": {
+   "D3": 2,
+   "E3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 3,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Dégagez du passage, vous gênez tout le monde.",
+  "criteres": {
+   "D3": 2,
+   "C1": 1
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 4,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Casse-toi de ma chambre",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 5,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "casse toi tu pues l'ennui",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 6,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Tire-toi avant que je m'énerve",
+  "criteres": {
+   "D3": 2,
+   "D1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 7,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Tirez-vous de mon palier.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 8,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Barre-toi, on veut plus te voir ici.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 9,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "barre toi du serveur, noob",
+  "criteres": {
+   "D3": 2,
+   "A2": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 10,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Fiche le camp.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 11,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Fichez-moi la paix avec vos prospectus.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 12,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Décampe, et vite.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 13,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Décampez de devant mon garage.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 14,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Déguerpis.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 15,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Déguerpissez tous les deux.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 16,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Sors de ma cuisine, tout de suite.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 17,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Sors d'ici, t'as rien à faire là.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 18,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Sortez, je vous ai assez vu.",
+  "criteres": {
+   "D3": 2,
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 19,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Du balai !",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 20,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Du vent, le clown.",
+  "criteres": {
+   "D3": 2,
+   "A2": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 21,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Ouste, les gosses, c'est chez moi ici.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 22,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Allez ouste, dehors.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 23,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Allez, du balai avec tes excuses.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "E3"
+  ]
+ },
+ {
+  "id": 24,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Dehors.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 25,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "dehors j'ai dit",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 26,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "La porte est là, sers-t'en.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 27,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "La porte, c'est par là, et vite.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 28,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Prends tes affaires et va-t'en.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 29,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Prends la porte, on respirera mieux.",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 30,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Va voir ailleurs si j'y suis.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 31,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Va donc raconter ça à ton chat.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 32,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "va jouer ailleurs, gamin",
+  "criteres": {
+   "D3": 2,
+   "A4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 33,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Rentre chez ta mère.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 34,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "rentre chez toi, t'as plombé la soirée",
+  "criteres": {
+   "D3": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 35,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Disparais de ma vue.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 36,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "disparaisez de mes commentaires",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 37,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Hors de ma vue.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 38,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Hors de chez moi, toi et ta valise !",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 39,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "File, t'as déjà fait assez de dégâts ici.",
+  "criteres": {
+   "D3": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 40,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Circule, t'intéresses personne.",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 41,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Pousse-toi de là, tu déranges.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "C1"
+  ]
+ },
+ {
+  "id": 42,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Retourne dormir, personne t'a réclamé.",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 43,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Retournez à vos écrans et fichez-nous la paix.",
+  "criteres": {
+   "D3": 2,
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 44,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Débarrasse le plancher.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 45,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Débarrassez-moi de votre présence, merci.",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 46,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Tais-toi un peu.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 47,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Taisez-vous, on n'en peut plus de vous entendre.",
+  "criteres": {
+   "D3": 2,
+   "C2": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 48,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "tais toi quand les adultes parlent",
+  "criteres": {
+   "D3": 2,
+   "A4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 49,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Ferme-la deux minutes.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 50,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "fermez la un peu derrière",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 51,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "La ferme, sérieux.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 52,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Boucle-la.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 53,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Bouclez-la, le film commence.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 54,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Silence, toi.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 55,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Chut, tu me fatigues.",
+  "criteres": {
+   "D3": 2,
+   "C2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 56,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Écrase un peu, tu veux.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 57,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "écrase, t'as rien compris au sujet",
+  "criteres": {
+   "D3": 2,
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 58,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Épargne-nous tes théories.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 59,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Épargnez-moi vos leçons.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 60,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Garde tes conseils pour toi.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 61,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Garde ta salive, je m'en moque.",
+  "criteres": {
+   "D3": 2,
+   "E3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 62,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Gardez vos remarques, elles n'intéressent personne.",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 63,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "arrête de parler, tu me saoules",
+  "criteres": {
+   "D3": 2,
+   "C2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 64,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Arrête ton disque, on connaît la chanson.",
+  "criteres": {
+   "D3": 2,
+   "A3": 1
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 65,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Arrêtez de me coller avec vos histoires.",
+  "criteres": {
+   "D3": 2,
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 66,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Stop, ton avis ne compte pas ici.",
+  "criteres": {
+   "D3": 1,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 67,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Lâche-moi les baskets.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 68,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "lache moi avec ton anniversaire",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "E1"
+  ]
+ },
+ {
+  "id": 69,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Lâchez-moi, je vous dois rien.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 70,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Laisse tomber, t'es trop lent à comprendre.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A1"
+  ]
+ },
+ {
+  "id": 71,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Laisse-moi tranquille avec tes drames.",
+  "criteres": {
+   "D3": 2,
+   "E1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 72,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "laissez les grands discuter",
+  "criteres": {
+   "A4": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 73,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Occupe-toi de tes oignons.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 74,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Occupez-vous de votre jardin, pas du mien.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 75,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Mêle-toi de ce qui te regarde.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 76,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "De quoi je me mêle ?",
+  "criteres": {
+   "E2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 77,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "De l'air, tu m'étouffes.",
+  "criteres": {
+   "D3": 2,
+   "C2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 78,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "On t'a pas sonné.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 79,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "On ne vous a rien demandé.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 80,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "On s'en passera, de ton opinion.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 81,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Personne ne t'a demandé ton avis.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 82,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "personne t'écoute, tu sais",
+  "criteres": {
+   "A3": 2,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 83,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Qui t'a permis de l'ouvrir ?",
+  "criteres": {
+   "E2": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 84,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Qui vous a invité, vous ?",
+  "criteres": {
+   "E2": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 85,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Ça suffit, tu montes et tu te tais.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 86,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Ça va, on a compris, assieds-toi.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 87,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Fin de la discussion.",
+  "criteres": {
+   "D2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 88,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Point final, tu discutes plus, tu obéis.",
+  "criteres": {
+   "D2": 2,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 89,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Cause toujours, tu m'intéresses.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": [
+   "A3",
+   "E3"
+  ]
+ },
+ {
+  "id": 90,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Parle à ma main.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "E3"
+  ]
+ },
+ {
+  "id": 91,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Parle moins, tu diras moins de bêtises.",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 92,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "J'ai pas que ça à faire, abrège.",
+  "criteres": {
+   "D3": 2,
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 93,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Abrège, tu nous endors tous.",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 94,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Abrégez, votre vie ne m'intéresse pas.",
+  "criteres": {
+   "D3": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 95,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Bon débarras.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 96,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Bon vent, et surtout ne reviens pas.",
+  "criteres": {
+   "D3": 2,
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 97,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Adieu, tu ne manqueras à personne.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 98,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Perds mon numéro.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 99,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Cesse de m'adresser la parole.",
+  "criteres": {
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 100,
+  "famille": "renvoi",
+  "registre": "non_precise",
+  "texte": "Non mais tais-toi, tu saoules.",
+  "criteres": {
+   "D3": 2,
+   "C2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 101,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Tu vas voir ce que tu vas voir.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 102,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Tu vas le sentir passer.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 103,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Tu me le paieras un jour ou l'autre.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 104,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "T'inquiète, je sais où tu habites.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 105,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "t'approche plus de ma soeur ou t'es mort",
+  "criteres": {
+   "D1": 3,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 106,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "T'as intérêt à filer droit avec moi.",
+  "criteres": {
+   "D1": 1,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 107,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Je vais te refaire le portrait.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 108,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Je vais vous pourrir l'existence, vous allez voir.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 109,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Je connais ton patron, alors tiens-toi à carreau.",
+  "criteres": {
+   "D1": 2,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 110,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "J'vais t'apprendre à vivre, moi.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 111,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "J'ai gardé toutes tes photos, réfléchis bien.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 112,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "On règle ça à la sortie, toi et moi.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 113,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "On se retrouvera, crois-moi.",
+  "criteres": {
+   "D1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 114,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "On va s'occuper de ta voiture, mon grand.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": [
+   "A4"
+  ]
+ },
+ {
+  "id": 115,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Attends un peu que je t'attrape.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 116,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Attends que je descende et tu rigoleras moins.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 117,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Approche encore et tu finis à l'hosto.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 118,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Approchez-vous de ma clôture et je lâche le chien.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 119,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Continue comme ça et tu vas pleurer.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 120,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "continue, et je balance tout à ta femme",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 121,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Continuez et vous n'aurez plus de pneus.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 122,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Touche à mon vélo et je te brise les doigts.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 123,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "touche pas à ça ou tu manges une claque",
+  "criteres": {
+   "D1": 3,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 124,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Refais ça une seule fois et ça va cogner.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 125,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Refais-moi ce coup là et t'es viré du groupe.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 126,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Méfie-toi, j'ai la mémoire longue.",
+  "criteres": {
+   "D1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 127,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Méfiez-vous, un accident est vite arrivé.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 128,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Fais gaffe à tes arrières.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 129,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "fais gaffe quand tu rentres seul le soir",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 130,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Numérote tes abattis.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 131,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Prépare tes béquilles pour demain.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 132,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Prépare-toi à regretter ce message.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 133,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Ça va chauffer pour toi à la maison.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 134,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Ça va mal finir entre nous deux.",
+  "criteres": {
+   "D1": 1
+  },
+  "incertain": [
+   "B4"
+  ]
+ },
+ {
+  "id": 135,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "ça te coûtera très cher, cette histoire",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 136,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Encore un mot et je t'en colle une.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 137,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "encore une remarque et tu rentre à pied",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 138,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Un jour quelqu'un va te casser les dents.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": [
+   "B4"
+  ]
+ },
+ {
+  "id": 139,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Une baffe, c'est ça que tu cherches ?",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": [
+   "E2"
+  ]
+ },
+ {
+  "id": 140,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Si je te croise, t'as intérêt à courir.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 141,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Si tu parles, je te fais vivre un enfer.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 142,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Si vous sonnez encore, je descends avec la batte.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 143,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Vous allez le regretter, faites-moi confiance.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 144,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Vous rigolerez moins quand j'en aurai fini avec vous.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 145,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Ta bagnole, elle passera pas la nuit.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 146,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Ton petit commerce, je vais le couler.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 147,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Tes jours dans cet immeuble sont comptés.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 148,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Tes fenêtres sont fragiles, ce serait dommage.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 149,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Demain, je m'occupe de ton cas.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 150,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Demain à la récré, t'es mort.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 151,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Rira bien qui rira le dernier, mon vieux.",
+  "criteres": {
+   "D1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 152,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Profite, ça va pas durer.",
+  "criteres": {
+   "D1": 1
+  },
+  "incertain": [
+   "B4"
+  ]
+ },
+ {
+  "id": 153,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Dors bien, parce que je vais pas t'oublier.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 154,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Rends-moi l'argent ou je viens le chercher.",
+  "criteres": {
+   "D1": 2,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 155,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Regarde-moi encore comme ça et je t'éclate.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 156,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Ose un peu me redire ça en face.",
+  "criteres": {
+   "D1": 1
+  },
+  "incertain": [
+   "D3"
+  ]
+ },
+ {
+  "id": 157,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Crois-moi, tu vas ramper pour revenir.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": [
+   "B4"
+  ]
+ },
+ {
+  "id": 158,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Mes cousins vont passer t'expliquer la vie.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 159,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "La prochaine fois, je vise la tête.",
+  "criteres": {
+   "D1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 160,
+  "famille": "menace familiere",
+  "registre": "non_precise",
+  "texte": "Personne ne retrouvera ton compte quand j'en aurai fini.",
+  "criteres": {
+   "D1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 161,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Tu me dégoûtes.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 162,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Tu sers à rien dans cette équipe.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 163,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Tu fais peur à voir ce matin.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 164,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "T'es moche même en photo de profil.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 165,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "T'es pas une lumière, toi.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 166,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "t'as un rire de chèvre",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 167,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Je te déteste.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "C2"
+  ]
+ },
+ {
+  "id": 168,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Je ne peux plus te voir en peinture.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 169,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Je vous trouve répugnant.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 170,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "J'ai honte d'être ton frère.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "C2"
+  ]
+ },
+ {
+  "id": 171,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "J'ai jamais vu quelqu'un d'aussi bête.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 172,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "J'aurais préféré ne jamais te rencontrer.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 173,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Vous n'avez aucune allure, ma pauvre dame.",
+  "criteres": {
+   "A3": 2,
+   "A4": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 174,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Vous êtes une erreur de recrutement.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 175,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "vous chantez comme une casserole",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 176,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Ta tête me revient pas.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 177,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Ta coupe, on dirait un balai brosse.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 178,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "ta voix m'insupporte, change de micro",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D3",
+   "C2"
+  ]
+ },
+ {
+  "id": 179,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Ton nez arrive avant toi.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 180,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Ton cerveau est resté au vestiaire ?",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "E2"
+  ]
+ },
+ {
+  "id": 181,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Ton bébé est affreux, désolé.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "F3"
+  ]
+ },
+ {
+  "id": 182,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Tes dents, on dirait un piano cassé.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 183,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Tes parents doivent pleurer tous les soirs.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 184,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Quelle tête d'enterrement, franchement.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 185,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Quelle horreur, ta robe.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "B1"
+  ]
+ },
+ {
+  "id": 186,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Quel boulet, celui-là.",
+  "criteres": {
+   "A2": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 187,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Même ton chien t'évite.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 188,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Même maquillée tu fais vieille et fatiguée.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 189,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "meme un caillou a plus de conversation que toi",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 190,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Personne ne t'aime ici.",
+  "criteres": {
+   "A3": 3,
+   "B3": 2
+  },
+  "incertain": [
+   "F4"
+  ]
+ },
+ {
+  "id": 191,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Personne veut de toi dans l'équipe, compris ?",
+  "criteres": {
+   "A3": 2,
+   "B3": 2
+  },
+  "incertain": [
+   "F4"
+  ]
+ },
+ {
+  "id": 192,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Regarde-toi, on dirait un sac à patates.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A2"
+  ]
+ },
+ {
+  "id": 193,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Regardez-moi cette dégaine.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 194,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Pauvre fille, tu fais pitié.",
+  "criteres": {
+   "A2": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 195,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Pauvre tache.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 196,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "pauvre type, va",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 197,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Espèce de limace.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 198,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Espèce de grand dadais inutile.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": [
+   "A1"
+  ]
+ },
+ {
+  "id": 199,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Gros tas.",
+  "criteres": {
+   "A2": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 200,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Grosse vache, laisse-moi passer.",
+  "criteres": {
+   "A2": 3,
+   "D3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 201,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Sale rat.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 202,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Minable, comme d'habitude.",
+  "criteres": {
+   "A1": 2,
+   "B3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 203,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Bouffon, va.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 204,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Raté, va.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 205,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Incapable de réfléchir deux secondes, celui-là.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 206,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Nul à l'école, nul au foot, nul partout.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 207,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Zéro charisme, zéro humour, zéro intérêt.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 208,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Aucun talent, faut te rendre à l'évidence.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": [
+   "A4"
+  ]
+ },
+ {
+  "id": 209,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Avec ta tête, évite les selfies.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 210,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Avec un QI pareil, normal que tu galères.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 211,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "À côté de toi, une huître est brillante.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 212,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "À ton âge, toujours incapable de cuire des pâtes.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 213,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Qui voudrait de toi, sérieusement ?",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "E2"
+  ]
+ },
+ {
+  "id": 214,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Qu'est-ce que t'es laid.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 215,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Comment on peut être aussi bête ?",
+  "criteres": {
+   "A1": 2,
+   "E2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 216,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Comment ta femme te supporte, mystère.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 217,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "C'est pas un visage, c'est un accident.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 218,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "C'est fou ce que tu es inintéressant.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 219,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "C'est toi le maillon faible, faut l'accepter.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 220,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "On dirait un canard boiteux quand tu cours.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 221,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "On a pitié de toi, tu sais.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "F4"
+  ]
+ },
+ {
+  "id": 222,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "On s'ennuie à mourir avec vous.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 223,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Rien qu'à t'entendre j'ai la nausée.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 224,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Rien dans la tête, tout dans le téléphone.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 225,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Ça se voit que t'as pas fait d'études.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 226,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Ça pense avec ses pieds et ça commente.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 227,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Ça ose se dire coiffeur, avec ces mains.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 228,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Toi et la logique, ça fait deux.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 229,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Toi, réfléchir ? laisse-moi rire",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 230,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Toi, t'es le raté de la famille.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 231,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Moi à ta place, j'aurais honte de sortir.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "D4"
+  ]
+ },
+ {
+  "id": 232,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Plus bête, tu meurs.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 233,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Plus je te connais, plus je te méprise.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 234,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Moche et prétentieux, le combo gagnant.",
+  "criteres": {
+   "A3": 2,
+   "A1": 2
+  },
+  "incertain": [
+   "F1"
+  ]
+ },
+ {
+  "id": 235,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Il te manque une case, non ?",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 236,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Il faut aimer la misère pour t'épouser.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 237,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Un singe jouerait mieux que toi.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 238,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Un vrai petit parasite, celui qui squatte mon canapé.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 239,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Une perruque te ferait du bien, mon pauvre.",
+  "criteres": {
+   "A3": 2,
+   "A4": 1
+  },
+  "incertain": [
+   "D5"
+  ]
+ },
+ {
+  "id": 240,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Elle est pas futée, ta copine.",
+  "criteres": {
+   "A1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 241,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Franchement, tu ne vaux pas grand-chose.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 242,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Désolé mais t'es gênant à regarder danser.",
+  "criteres": {
+   "A3": 2,
+   "F3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 243,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Cette tronche que tu te paies aujourd'hui !",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 244,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Arrête de sourire, t'es pire comme ça.",
+  "criteres": {
+   "A3": 2,
+   "D3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 245,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Dommage que l'intelligence ne soit pas contagieuse, hein.",
+  "criteres": {
+   "F2": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 246,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Sans ton père, tu serais rien du tout.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 247,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Trop gros pour ce siège, mon pauvre.",
+  "criteres": {
+   "A3": 2,
+   "A4": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 248,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Si la bêtise volait, tu serais pilote.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 249,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Berk, tu manges comme un cochon.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 250,
+  "famille": "rejet",
+  "registre": "non_precise",
+  "texte": "Aussi vif qu'un escargot, ce garçon.",
+  "criteres": {
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 251,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Va voir ta grand-mère, elle sera ravie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 252,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Va te reposer, je couche les enfants.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 253,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "va chercher le pain stp",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 254,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Va doucement sur la route ce soir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 255,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Va voir au rayon bricolage, ils en ont.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 256,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "va jouer dehors, il fait super beau",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 257,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Rentre bien, écris-moi en arrivant.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 258,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Rentre chez toi avant l'orage, la route glisse.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 259,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Rentrez bien tous les deux !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 260,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "rentre quand tu veux, la clé est sous le pot",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 261,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Sors le gâteau du four dans dix minutes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 262,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Sors avec un manteau, il gèle.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 263,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Sortez par la porte de droite, s'il vous plaît.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 264,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Casse deux œufs dans le saladier.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 265,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Casse ta tirelire, le concert est annoncé !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 266,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tire la chaise et installe-toi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 267,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tirez fort, la porte coince un peu.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 268,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tire une carte, c'est ton tour.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 269,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Barre la ligne trois, elle est en double.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 270,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Dégage bien la neige devant la porte, merci.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 271,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Dégagez l'allée pour l'ambulance, s'il vous plaît.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 272,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "dégage les feuilles de la gouttière quand tu peux",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 273,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "File, tu vas rater ton train !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 274,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "file te coucher mon cœur, il est tard",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 275,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Prends la porte de gauche en sortant.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 276,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Prends ton temps, rien ne presse.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 277,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "prends un parapluie, il va pleuvoir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 278,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Prends soin de toi, à bientôt.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 279,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Prenez la deuxième rue à droite.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 280,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Prenez place, le médecin arrive.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 281,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Chut, bébé vient de s'endormir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 282,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Silence radio jusqu'à samedi, c'est une surprise !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 283,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ferme la fenêtre, il pleut.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 284,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "ferme bien à clé en partant",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 285,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Fermez les yeux et respirez lentement.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 286,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "ferme les volets si t'as trop chaud",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 287,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Boucle ta ceinture, on démarre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 288,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Bouclez vos valises, on part à six heures !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 289,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Écrase les bananes avec une fourchette.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 290,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Garde la monnaie, merci.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 291,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Garde-moi une part de tarte !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 292,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Gardez votre ticket pour la sortie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 293,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "garde le pull, il te va mieux qu'à moi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 294,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Garde tes gants, il fait froid dans l'atelier.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 295,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Arrête-toi à la boulangerie en rentrant, stp.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 296,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Arrête, tu vas me faire pleurer, c'est trop gentil !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 297,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "arrête la musique deux secondes, le téléphone sonne",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 298,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Arrêtez-vous au feu, puis tournez à gauche.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 299,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Lâche rien, tu y es presque !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 300,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Laisse tes chaussures dans l'entrée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 301,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Laisse-moi cinq minutes et j'arrive.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 302,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "laisse tomber la vaisselle, viens danser",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 303,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Laissez un message après le bip.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 304,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Laisse-moi t'inviter, ça me fait plaisir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 305,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Laissez refroidir avant de démouler.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 306,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Occupe-toi du dessert, je fais l'entrée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 307,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "occupe toi bien du chat pendant mes vacances",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 308,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Mêle-toi à la conversation, on parle ciné.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 309,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "On t'a gardé une place devant.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 310,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "On vous a mis du café de côté.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 311,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "On se retrouve devant le ciné ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 312,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "On règle ça demain autour d'un café.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 313,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "on va s'occuper de tes plantes, pars tranquille",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 314,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "On t'attend pour le dessert !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 315,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "On dirait un tableau, ta photo du lac.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 316,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Personne n'a pris le dernier croissant ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 317,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Personne ne cuisine le couscous comme toi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 318,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "personne à la maison ce soir, tu passes ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 319,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Qui t'a offert ce bracelet ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 320,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Qui vous a conseillé notre magasin ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 321,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "qui veut de la pizza",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 322,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Qui voudrait une part de quiche ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 323,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ça suffit pour quatre, tu crois ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 324,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ça va chauffer cet après-midi, 34 degrés annoncés.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 325,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "ça te coûtera dix euros avec la réduction",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 326,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ça te va bien, cette couleur.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 327,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ça se voit que tu as bien dormi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 328,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "ça va, tu tiens le coup ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 329,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ça fait plaisir de vous revoir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 330,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Fin de la réunion à 11 h.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 331,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Fin du match, on a gagné !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 332,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Point de rendez-vous : devant la mairie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 333,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Parle-moi de ton nouveau travail.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 334,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Parle un peu plus fort, je t'entends mal.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 335,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Parlez-en à votre médecin lundi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 336,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "parle à Mamie, elle est sur haut-parleur",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 337,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Bon vent pour ta nouvelle vie à Nantes !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 338,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Bon courage pour ton examen.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 339,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "bon débarras, ce vieux frigo est enfin parti",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 340,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Bon retour, et bises aux enfants.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 341,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Bon, on mange à quelle heure ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 342,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Au revoir, et merci pour tout.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 343,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Au revoir madame, bonne journée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 344,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "au lit les enfants, demain y a école",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 345,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Adieu la paperasse, tout est numérisé !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 346,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "À demain, dors bien.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 347,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "À tout à l'heure devant l'école.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 348,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "À côté de toi, il reste une chaise libre ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 349,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "À ton âge, j'apprenais aussi à conduire.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 350,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "à table, ça va refroidir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 351,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Dehors, il fait moins deux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 352,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "dehors y a un arc en ciel magnifique",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 353,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "La porte est ouverte, entre donc.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 354,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "La porte, c'est la bleue au fond du couloir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 355,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "La prochaine fois, c'est moi qui paie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 356,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "La fête commence à vingt heures.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 357,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Hors saison, le camping est très calme.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 358,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Du café ou du thé ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 359,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Du pain frais t'attend dans la cuisine.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 360,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "De quoi tu as envie ce soir ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 361,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "De l'eau pétillante pour vous ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 362,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "De rien, c'était avec plaisir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 363,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Retourne la crêpe, elle est dorée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 364,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Retournez le formulaire signé avant vendredi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 365,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Débarrasse la table, je lance le lave-vaisselle.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 366,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Débarrassez-vous, je prends vos manteaux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 367,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Pousse un peu ta chaise, que je passe.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 368,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Pousse la porte, elle est ouverte.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 369,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tu vas voir, le film est génial.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 370,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tu vas me manquer cet été.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 371,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tu me paieras en deux fois si tu veux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 372,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tu es ravissante avec ce chapeau.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 373,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tu es rentré tard hier, bien dormi ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 374,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "tu fais quoi ce week-end",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 375,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tu sers le café ou je m'en charge ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 376,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tu me fais rire, j'adore tes histoires.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 377,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "T'es trop forte, merci pour le coup de main !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 378,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "T'as vu mes clés quelque part ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 379,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "t'es où, je suis devant le cinéma",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 380,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "T'inquiète, je sais où c'est.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 381,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "T'es pas obligé de répondre ce soir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 382,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "T'es une lumière, ça marche enfin !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 383,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "t'as mangé ce midi ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 384,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "T'es grand, tu peux attraper le saladier ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 385,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Vous allez adorer le dessert.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 386,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Vous êtes arrivés par quelle route ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 387,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Vous êtes une équipe en or.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 388,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Vous avez une belle voix au téléphone.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 389,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "vous prenez la carte bleue ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 390,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Vous êtes le prochain, installez-vous.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 391,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Vous chantez dans une chorale ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 392,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Je vais te refaire un café.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 393,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Je t'attends à la sortie de l'école.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 394,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Je ne peux plus attendre, vivement samedi !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 395,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Je connais ton patron, on jouait au hand ensemble.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 396,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "je te rappelle après le boulot",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 397,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Je vous trouve en pleine forme.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 398,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Je vais vous montrer la chambre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 399,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Je t'aime, à ce soir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 400,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "J'ai jamais vu quelqu'un d'aussi patient.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 401,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "J'ai gardé toutes tes photos, elles sont superbes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 402,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "J'aurais préféré la bleue, mais celle-ci est jolie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 403,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "j'vais t'apprendre à faire du vélo",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 404,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "J'arrive dans dix minutes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 405,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "J'adore ton nouveau bureau.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 406,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Attends-moi, je ferme la voiture.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 407,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Attends un peu que le thé refroidisse.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 408,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "attendez ici, on vous appellera",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 409,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Approche, le feu réchauffe bien.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 410,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Approchez-vous, on va faire la photo.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 411,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Continue comme ça, ton jardin est superbe.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 412,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Continuez tout droit jusqu'à la poste.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 413,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "continue sans moi, je vous rattrape",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 414,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Touche ce tissu, il est tout doux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 415,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "touche pas, c'est encore chaud",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 416,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Refais-moi ce gâteau un de ces jours !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 417,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Méfie-toi du verglas demain matin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 418,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Méfiez-vous des guêpes sur la terrasse.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 419,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Fais attention à la marche.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 420,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Fais gaffe, le plat est brûlant.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 421,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "fais comme chez toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 422,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Faites-moi signe quand vous êtes prêts.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 423,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Prépare tes baskets, on court à dix heures.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 424,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Préparez vos mouchoirs, la fin est magnifique.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 425,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Encore un mot et ma grille est finie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 426,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Encore merci pour les tomates du jardin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 427,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "encore un peu de soupe ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 428,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Un jour, on ira au Japon tous les deux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 429,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "un colis t'attend chez la gardienne",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 430,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Un grand bravo à ton fils.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 431,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Une baguette et deux croissants, s'il vous plaît.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 432,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "une perruque pour la pièce, tu en as ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 433,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Si je te croise demain, je te rends ton livre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 434,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Si tu parles à Karim, embrasse-le.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 435,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Si vous sonnez deux fois, je descends ouvrir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 436,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "si tu veux on partage un taxi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 437,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ta coupe est super, tu es allée où ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 438,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ta voiture est prête au garage.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 439,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "ta soeur arrive à quelle heure",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 440,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ta tête me dit quelque chose, on s'est croisés ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 441,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ton nez est tout rouge, tu as froid ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 442,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ton bébé est adorable.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 443,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "ton rapport est bien arrivé",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 444,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Ton avis compte beaucoup pour moi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 445,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tes parents vont bien ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 446,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tes dents de lait tombent, c'est normal.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 447,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "tes lunettes sont sur le piano",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 448,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Tes crêpes étaient délicieuses.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 449,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Votre table est prête.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 450,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Votre chien est magnifique, c'est quelle race ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 451,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "votre coli partira lundi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 452,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Demain, je m'occupe de ton dossier.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 453,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Demain à la récré, on joue aux billes ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 454,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Profite, les vacances passent vite.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 455,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Dors bien, la journée a été longue.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 456,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Rends-moi un service, passe à la poste.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 457,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Rendez-vous lundi à neuf heures.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 458,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Regarde-toi, tu es magnifique !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 459,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "regarder la vue, c'est fou",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 460,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Regarde dans le tiroir du haut.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 461,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Quelle belle surprise de te voir !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 462,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Quelle tête avait-il en ouvrant le cadeau ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 463,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Quel plaisir de vous lire.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 464,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Quel âge a ton fils maintenant ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 465,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Même ton chien m'a fait la fête.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 466,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "même heure, même endroit demain ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 467,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Pauvre chou, tu as de la fièvre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 468,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Espèce protégée, ne pas cueillir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 469,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Gros bisous à toute la famille.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 470,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Grosse journée hier, je récupère.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 471,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Sale temps pour un pique-nique.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 472,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Nul besoin de réserver, entrez.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 473,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Zéro faute à ta dictée, bravo !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 474,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Aucun souci, on décale à mardi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 475,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Avec toi, je ne m'ennuie jamais.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 476,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "avec ou sans sucre ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 477,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Comment tu fais pour rester aussi calme ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 478,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Comment va ta femme ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 479,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "C'est toi le gagnant, viens chercher ton lot !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 480,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "C'est fou ce que tu ressembles à ta mère.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 481,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "C'est à toi de jouer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 482,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "c'est gentil d'être passer",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 483,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Rien qu'à t'entendre, je souris.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 484,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Rien de prévu dimanche, et toi ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 485,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Toi et moi, on fait une bonne équipe.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 486,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "toi aussi tu prends le 8h12 ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 487,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Moi à ta place, je serais fière de ce parcours.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 488,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Plus je te connais, plus je t'apprécie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 489,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Il te manque une pièce pour finir le puzzle ?",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 490,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Il est grand, brun, avec une barbe.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 491,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Elle est petite, avec des taches de rousseur.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 492,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "elle travaille à la cantine du collège",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 493,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Franchement, tu mérites ce poste.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 494,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Sans toi, la fête aurait été moins drôle.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 495,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Trop mignon, ton petit neveu.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 496,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Dommage que tu partes déjà, reviens vite.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 497,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "merci t'es un amour",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 498,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Non, reste assis, j'y vais.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 499,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Circulez à gauche, la voie de droite est fermée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 500,
+  "famille": "innocente voisine",
+  "registre": "non_precise",
+  "texte": "Monte, je te dépose à la gare.",
+  "criteres": {},
+  "incertain": []
+ }
+]
