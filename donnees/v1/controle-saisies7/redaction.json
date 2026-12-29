@@ -1,0 +1,2102 @@
+[
+ {
+  "id": 1,
+  "texte": "Votre voisin a la main sur le cœur",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "main sur le cœur"
+ },
+ {
+  "id": 2,
+  "texte": "ma belle fille est pas vraiment une fee du logis",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "fée du logis"
+ },
+ {
+  "id": 3,
+  "texte": "je crois que t'es mon ame soeur",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "âme sœur"
+ },
+ {
+  "id": 4,
+  "texte": "Mon père, c'est le pilier de la famille",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "pilier"
+ },
+ {
+  "id": 5,
+  "texte": "T'es une usine à gaz, tout devient compliqué avec toi",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "usine à gaz"
+ },
+ {
+  "id": 6,
+  "texte": "Vous ne prévenez jamais quand le planning change",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 7,
+  "texte": "Papa, tu restes le roi du barbecue",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "roi du barbecue"
+ },
+ {
+  "id": 8,
+  "texte": "ma soeur s'est battue comme une lionne contre la maladie",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "lionne"
+ },
+ {
+  "id": 9,
+  "texte": "mon super heros a peur de sortir les poubelles",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "super-héros"
+ },
+ {
+  "id": 10,
+  "texte": "T'es le bout-en-train de la bande, on s'ennuie sans toi",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bout-en-train"
+ },
+ {
+  "id": 11,
+  "texte": "Vous êtes une anguille dès qu'on parle d'argent",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "anguille"
+ },
+ {
+  "id": 12,
+  "texte": "ma fille chante comme un rossignol",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "rossignol"
+ },
+ {
+  "id": 13,
+  "texte": "Bravo à toi, bourreau de travail au grand cœur",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bourreau de travail"
+ },
+ {
+  "id": 14,
+  "texte": "Mon mari est un panier percé",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "panier percé"
+ },
+ {
+  "id": 15,
+  "texte": "Ta tante est un vrai bourdon, elle plombe l'ambiance",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "bourdon"
+ },
+ {
+  "id": 16,
+  "texte": "malin comme un renard, t'as négocié a merveille",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "renard"
+ },
+ {
+  "id": 17,
+  "texte": "Un pilier, oui, mais de comptoir",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "pilier"
+ },
+ {
+  "id": 18,
+  "texte": "Notre batteur est un métronome, impeccable",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "métronome"
+ },
+ {
+  "id": 19,
+  "texte": "toujours le coeur sur la main toi, merci",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cœur sur la main"
+ },
+ {
+  "id": 20,
+  "texte": "T'es le champion du monde des papas",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "champion du monde"
+ },
+ {
+  "id": 21,
+  "texte": "Tu n'es pas une lumière",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "lumière"
+ },
+ {
+  "id": 22,
+  "texte": "avec toi jamais perdu t'es un gps humain",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "GPS humain"
+ },
+ {
+  "id": 23,
+  "texte": "Waouh, une vraie gravure de mode aujourd'hui !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "gravure de mode"
+ },
+ {
+  "id": 24,
+  "texte": "vous etes le joyau de notre chorale",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "joyau"
+ },
+ {
+  "id": 25,
+  "texte": "vous etes reglée comme une horloge suisse, quel bonheur",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "horloge suisse"
+ },
+ {
+  "id": 26,
+  "texte": "Regardez-le faire le paon devant les clientes",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "paon"
+ },
+ {
+  "id": 27,
+  "texte": "Ma chérie, tu es belle comme un clair de lune",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "clair de lune"
+ },
+ {
+  "id": 28,
+  "texte": "demande a julie c'est un dictionnaire ambulant, trop forte",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "dictionnaire ambulant"
+ },
+ {
+  "id": 29,
+  "texte": "Tu nages comme une enclume et tu réfléchis pareil",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "enclume"
+ },
+ {
+  "id": 30,
+  "texte": "Beau capitaine, premier à quitter le navire",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "capitaine"
+ },
+ {
+  "id": 31,
+  "texte": "Avec toi, on fait toujours ce que tu veux",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 32,
+  "texte": "Vous êtes le rabat-joie de service",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "rabat-joie"
+ },
+ {
+  "id": 33,
+  "texte": "t'es un bébé avec une barbe en fait",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "bébé avec une barbe"
+ },
+ {
+  "id": 34,
+  "texte": "J'adore ton grain de folie, ne change rien",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "grain de folie"
+ },
+ {
+  "id": 35,
+  "texte": "t'es une vraie boite a idées ambulante lol",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "boîte à idées"
+ },
+ {
+  "id": 36,
+  "texte": "t'es un cadeau, j'ai gardé le ticket de caisse",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "cadeau"
+ },
+ {
+  "id": 37,
+  "texte": "Bravo docteur, vous avez des nerfs d'acier",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "nerfs d'acier"
+ },
+ {
+  "id": 38,
+  "texte": "ta fille est jolie comme un coeur",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "jolie comme un cœur"
+ },
+ {
+  "id": 39,
+  "texte": "Ma femme est mon ancre dans la tempête",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "ancre"
+ },
+ {
+  "id": 40,
+  "texte": "Tu es un caméléon, tu changes d'avis selon la pièce",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "caméléon"
+ },
+ {
+  "id": 41,
+  "texte": "Tu es une langue de bois sur pattes",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "langue de bois"
+ },
+ {
+  "id": 42,
+  "texte": "memoire d'elephant pour mes erreurs, jamais pour les tiennes",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "mémoire d'éléphant"
+ },
+ {
+  "id": 43,
+  "texte": "Tes messages me réchauffent, t'es ma couverture d'hiver",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "couverture d'hiver"
+ },
+ {
+  "id": 44,
+  "texte": "Mes petits-enfants sont ma fontaine de jouvence",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "fontaine de jouvence"
+ },
+ {
+  "id": 45,
+  "texte": "quel bijou cette femme",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bijou"
+ },
+ {
+  "id": 46,
+  "texte": "Vous êtes ma vitamine du lundi matin",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "vitamine"
+ },
+ {
+  "id": 47,
+  "texte": "Tu es mon port d'attache, où que je sois",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "port d'attache"
+ },
+ {
+  "id": 48,
+  "texte": "T'as le cœur sur la main, mais la main bien fermée",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "cœur sur la main"
+ },
+ {
+  "id": 49,
+  "texte": "parler a toi ou a un mur c pareil",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "mur"
+ },
+ {
+  "id": 50,
+  "texte": "arrete ta fais ta diva pour un café froid",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "diva"
+ },
+ {
+  "id": 51,
+  "texte": "Pour nos élèves, vous êtes l'étoile du berger",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "étoile du berger"
+ },
+ {
+  "id": 52,
+  "texte": "Tu te crois bout-en-train, personne ne rit",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "bout-en-train"
+ },
+ {
+  "id": 53,
+  "texte": "C'est toi mon étoile polaire, grande sœur",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "étoile polaire"
+ },
+ {
+  "id": 54,
+  "texte": "bouge un peu, un vrai mollusque",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "mollusque"
+ },
+ {
+  "id": 55,
+  "texte": "Hier soir tu étais une vraie bête de scène",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bête de scène"
+ },
+ {
+  "id": 56,
+  "texte": "Vous arrivez toujours en retard aux réunions",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 57,
+  "texte": "mon pere a deux mains gauches, une cata",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "deux mains gauches"
+ },
+ {
+  "id": 58,
+  "texte": "tu dis jamais merci",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 59,
+  "texte": "tes une sangsue laisse moi respirer",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "sangsue"
+ },
+ {
+  "id": 60,
+  "texte": "Quelle énergie, tu es un feu d'artifice à toi seule !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "feu d'artifice"
+ },
+ {
+  "id": 61,
+  "texte": "Tu parles aux gens comme on arrose des fleurs",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "arroseur de fleurs"
+ },
+ {
+  "id": 62,
+  "texte": "Tu ne m'écoutes jamais",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 63,
+  "texte": "Votre adjoint n'est pas un foudre de guerre",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "foudre de guerre"
+ },
+ {
+  "id": 64,
+  "texte": "Tu es clair comme une notice traduite trois fois",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "notice traduite trois fois"
+ },
+ {
+  "id": 65,
+  "texte": "tu regardes toujours ton tel quand je parle",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 66,
+  "texte": "t'es un disque rayé on a compris",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "disque rayé"
+ },
+ {
+  "id": 67,
+  "texte": "Votre discours, un robinet d'eau tiède, comme vous",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "robinet d'eau tiède"
+ },
+ {
+  "id": 68,
+  "texte": "Tu es la petite bougie qui éclaire mes soirées",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bougie"
+ },
+ {
+  "id": 69,
+  "texte": "Tu es ma moitié et je t'aime",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "moitié"
+ },
+ {
+  "id": 70,
+  "texte": "t'es un glacon",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "glaçon"
+ },
+ {
+  "id": 71,
+  "texte": "Mon collègue est le frein à main de l'équipe",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "frein à main"
+ },
+ {
+  "id": 72,
+  "texte": "t'es pas le prince charmant, juste le crapaud",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "prince charmant"
+ },
+ {
+  "id": 73,
+  "texte": "Tu calcules plus vite qu'un ordinateur, je suis bluffé",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "ordinateur"
+ },
+ {
+  "id": 74,
+  "texte": "tu chantes comme une casserole mdr",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "casserole"
+ },
+ {
+  "id": 75,
+  "texte": "Dis donc, tu as vraiment la main verte !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "main verte"
+ },
+ {
+  "id": 76,
+  "texte": "Mon frère est une tête de mule",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "tête de mule"
+ },
+ {
+  "id": 77,
+  "texte": "mon neveu nage comme un dauphin c'est beau a voir",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "dauphin"
+ },
+ {
+  "id": 78,
+  "texte": "quel pot de colle ton copain",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "pot de colle"
+ },
+ {
+  "id": 79,
+  "texte": "Un cadeau, votre stagiaire ? Empoisonné alors",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "cadeau empoisonné"
+ },
+ {
+  "id": 80,
+  "texte": "Ton cousin, c'est un coq sur son tas de fumier",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "coq"
+ },
+ {
+  "id": 81,
+  "texte": "tes ma chanson préférée jtecoute en boucle",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "chanson préférée"
+ },
+ {
+  "id": 82,
+  "texte": "Ta conversation est une soupe froide",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "soupe froide"
+ },
+ {
+  "id": 83,
+  "texte": "Ton chéri est doux comme un agneau",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "agneau"
+ },
+ {
+  "id": 84,
+  "texte": "Notre nouvelle comptable est une perle rare",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "perle rare"
+ },
+ {
+  "id": 85,
+  "texte": "t'es comme un chocolat chaud un soir de neige",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "chocolat chaud"
+ },
+ {
+  "id": 86,
+  "texte": "toi t'es mieux qu'un antidepresseur haha",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "antidépresseur"
+ },
+ {
+  "id": 87,
+  "texte": "Au micro, vous êtes comme un poisson dans l'eau",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "poisson dans l'eau"
+ },
+ {
+  "id": 88,
+  "texte": "On m'a encore collé un bras cassé, c'est vous",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "bras cassé"
+ },
+ {
+  "id": 89,
+  "texte": "Mon binôme est une plante verte, je bosse seule",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "plante verte"
+ },
+ {
+  "id": 90,
+  "texte": "T'es un vautour, mamie n'est même pas partie",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "vautour"
+ },
+ {
+  "id": 91,
+  "texte": "Ami utile comme un parapluie troué, voilà ce que tu es",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "parapluie troué"
+ },
+ {
+  "id": 92,
+  "texte": "t'oublies toujours mon anniv",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 93,
+  "texte": "un vrai lion mon fils, fier de toi",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "lion"
+ },
+ {
+  "id": 94,
+  "texte": "T'as un calme de démineur, ça nous a sauvés",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "calme de démineur"
+ },
+ {
+  "id": 95,
+  "texte": "Notre assistante est la clé de voûte du cabinet",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "clé de voûte"
+ },
+ {
+  "id": 96,
+  "texte": "t'es un vrai moulin a paroles, pause stp",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "moulin à paroles"
+ },
+ {
+  "id": 97,
+  "texte": "Quel rayon de soleil, tu as encore pourri la soirée",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "rayon de soleil"
+ },
+ {
+  "id": 98,
+  "texte": "Votre discours, c'était la classe internationale",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "classe internationale"
+ },
+ {
+  "id": 99,
+  "texte": "Ce bébé et toi, vous êtes un cadeau du ciel",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cadeau du ciel"
+ },
+ {
+  "id": 100,
+  "texte": "Vous avez une belle plume, si on aime les fautes",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "belle plume"
+ },
+ {
+  "id": 101,
+  "texte": "t'es mon parapluie les jours de galere",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "parapluie"
+ },
+ {
+  "id": 102,
+  "texte": "T'invites jamais personne, c'est toujours chez nous",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 103,
+  "texte": "Ma sœur ne me demande jamais comment je vais",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 104,
+  "texte": "En matière de reliure, vous êtes un orfèvre",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "orfèvre"
+ },
+ {
+  "id": 105,
+  "texte": "T'es une éponge, l'apéro commence à dix heures avec toi",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "éponge"
+ },
+ {
+  "id": 106,
+  "texte": "Ta grand-mère est chaleureuse comme un poêle à bois",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "poêle à bois"
+ },
+ {
+  "id": 107,
+  "texte": "t'es une bombe a retardement, on marche sur des oeufs",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "bombe à retardement"
+ },
+ {
+  "id": 108,
+  "texte": "t'as été mon bouclier au college joublie pas",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bouclier"
+ },
+ {
+  "id": 109,
+  "texte": "notre boussole, vous ? dommage qu'elle indique le sud",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "boussole"
+ },
+ {
+  "id": 110,
+  "texte": "Tu es ma boussole quand je me perds",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "boussole"
+ },
+ {
+  "id": 111,
+  "texte": "quel boulet",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "boulet"
+ },
+ {
+  "id": 112,
+  "texte": "Vous êtes un magicien, mon ordinateur remarche !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "magicien"
+ },
+ {
+  "id": 113,
+  "texte": "T'es le paillasson de ton chef, c'est triste",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "paillasson"
+ },
+ {
+  "id": 114,
+  "texte": "Ta mère a des doigts de fée",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "doigts de fée"
+ },
+ {
+  "id": 115,
+  "texte": "Vous êtes un magicien, vous disparaissez quand il faut travailler",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "magicien"
+ },
+ {
+  "id": 116,
+  "texte": "T'es une tirelire fêlée, l'argent file dès le cinq du mois",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "tirelire fêlée"
+ },
+ {
+  "id": 117,
+  "texte": "Mon mari ne fait jamais la vaisselle",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 118,
+  "texte": "tu es un puit de science",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "puits de science"
+ },
+ {
+  "id": 119,
+  "texte": "Mon amie est un tournesol, elle cherche toujours la lumière",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "tournesol"
+ },
+ {
+  "id": 120,
+  "texte": "Mamie, tu es une encyclopédie vivante",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "encyclopédie vivante"
+ },
+ {
+  "id": 121,
+  "texte": "ton pote c'est pas une fleche hein",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "flèche"
+ },
+ {
+  "id": 122,
+  "texte": "ta belle mere quelle langue de vipere",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "vipère"
+ },
+ {
+  "id": 123,
+  "texte": "Vous avez un œil de lynx, aucune faute ne passe",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "œil de lynx"
+ },
+ {
+  "id": 124,
+  "texte": "Vous êtes une coquille vide sous un beau costume",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "coquille vide"
+ },
+ {
+  "id": 125,
+  "texte": "Vous êtes une oasis au milieu de cette semaine de fous",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "oasis"
+ },
+ {
+  "id": 126,
+  "texte": "Au fourneau tu es un alchimiste, même les navets deviennent bons",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "alchimiste"
+ },
+ {
+  "id": 127,
+  "texte": "Vous avez été un roc pendant toute cette épreuve",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "roc"
+ },
+ {
+  "id": 128,
+  "texte": "Vous me donnez toujours les dossiers dont personne ne veut",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 129,
+  "texte": "t'es qu'une vitrine, derriere y a rien",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "vitrine"
+ },
+ {
+  "id": 130,
+  "texte": "t'es comme le wifi, sans toi rien ne marche mdr",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "wifi"
+ },
+ {
+  "id": 131,
+  "texte": "vous me coupez toujours la parole",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 132,
+  "texte": "Votre arrivée est une bouffée d'air frais",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bouffée d'air frais"
+ },
+ {
+  "id": 133,
+  "texte": "Notre animatrice est le levain du groupe, tout monte avec elle",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "levain"
+ },
+ {
+  "id": 134,
+  "texte": "Au bureau, vous êtes l'éteignoir de toutes les bonnes idées",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "éteignoir"
+ },
+ {
+  "id": 135,
+  "texte": "Une tortue irait plus vite que toi",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "tortue"
+ },
+ {
+  "id": 136,
+  "texte": "vous etes un escargot, le dossier date de mars",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "escargot"
+ },
+ {
+  "id": 137,
+  "texte": "Ma sœur est une usine à drames",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "usine à drames"
+ },
+ {
+  "id": 138,
+  "texte": "tas une oreille en or pour la musique toi",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "oreille en or"
+ },
+ {
+  "id": 139,
+  "texte": "T'es aussi stable que le wifi d'un train",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "wifi de train"
+ },
+ {
+  "id": 140,
+  "texte": "champion du monde pour trouver des excuses, bravo toi",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "champion du monde"
+ },
+ {
+  "id": 141,
+  "texte": "Ma mère est une héroïne du quotidien",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "héroïne du quotidien"
+ },
+ {
+  "id": 142,
+  "texte": "Vous avez une voix de velours, je pourrais écouter des heures",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "voix de velours"
+ },
+ {
+  "id": 143,
+  "texte": "Vous êtes un sourcier, vous trouvez le talent partout",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "sourcier"
+ },
+ {
+  "id": 144,
+  "texte": "un calin avec toi c un calin avec un cactus",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "cactus"
+ },
+ {
+  "id": 145,
+  "texte": "Mon collègue rejette toujours la faute sur moi",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 146,
+  "texte": "Tu es mon rayon de soleil depuis le premier jour",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "rayon de soleil"
+ },
+ {
+  "id": 147,
+  "texte": "Rapide comme l'éclair, trois semaines pour un mail",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "rapide comme l'éclair"
+ },
+ {
+  "id": 148,
+  "texte": "Tonton, tu es ma madeleine de Proust",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "madeleine de Proust"
+ },
+ {
+  "id": 149,
+  "texte": "Mon mari, un cordon-bleu ? Même les pâtes brûlent",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "cordon-bleu"
+ },
+ {
+  "id": 150,
+  "texte": "Heureusement que tu es là, notre tour de contrôle",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "tour de contrôle"
+ },
+ {
+  "id": 151,
+  "texte": "Vous avez un cœur en or, merci pour tout",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cœur en or"
+ },
+ {
+  "id": 152,
+  "texte": "Vous n'êtes qu'un pantin, qui tire les ficelles ?",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "pantin"
+ },
+ {
+  "id": 153,
+  "texte": "T'as la main verte toi ? meme le cactus est mort",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "main verte"
+ },
+ {
+  "id": 154,
+  "texte": "Méfie-toi de Karine, c'est un serpent",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "serpent"
+ },
+ {
+  "id": 155,
+  "texte": "Mon grand-père est bon comme le pain",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bon comme le pain"
+ },
+ {
+  "id": 156,
+  "texte": "Mon associé est une bête de travail, chapeau",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bête de travail"
+ },
+ {
+  "id": 157,
+  "texte": "Ma tante est aimable comme un litre de vinaigre",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "vinaigre"
+ },
+ {
+  "id": 158,
+  "texte": "Vous êtes un vrai capitaine, l'équipage vous suivrait partout",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "capitaine"
+ },
+ {
+  "id": 159,
+  "texte": "Tu as une plume d'or, écris ce roman !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "plume d'or"
+ },
+ {
+  "id": 160,
+  "texte": "deja fini ? t'es rapide comme l'eclair",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "rapide comme l'éclair"
+ },
+ {
+  "id": 161,
+  "texte": "Dans nos disputes de famille, tu es la colombe",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "colombe"
+ },
+ {
+  "id": 162,
+  "texte": "Vous êtes le fantôme du service, on ne vous voit jamais",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "fantôme"
+ },
+ {
+  "id": 163,
+  "texte": "Tu es le nuage noir de nos vacances",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "nuage noir"
+ },
+ {
+  "id": 164,
+  "texte": "Tu es le pont entre nos deux familles, merci",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "pont"
+ },
+ {
+  "id": 165,
+  "texte": "Tu ne t'excuses jamais, même quand tu as tort",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 166,
+  "texte": "mes copines vous etes le sel de ma vie",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "sel de la vie"
+ },
+ {
+  "id": 167,
+  "texte": "vous avez gere la reunion de main de maitre",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "main de maître"
+ },
+ {
+  "id": 168,
+  "texte": "t'as vu l'erreur de si loin ? un aigle !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "aigle"
+ },
+ {
+  "id": 169,
+  "texte": "impossible de parler avec toi, une huitre",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "huître"
+ },
+ {
+  "id": 170,
+  "texte": "Tu es gai comme une pluie de novembre",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "pluie de novembre"
+ },
+ {
+  "id": 171,
+  "texte": "Vous n'êtes pas le couteau le plus aiguisé du tiroir",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "couteau le plus aiguisé du tiroir"
+ },
+ {
+  "id": 172,
+  "texte": "En réunion, tu fais partie des meubles",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "meuble"
+ },
+ {
+  "id": 173,
+  "texte": "Vous êtes une petite fourmi, tout est prêt à temps",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "fourmi"
+ },
+ {
+  "id": 174,
+  "texte": "Ma collègue est une abeille, elle fait notre miel à tous",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "abeille"
+ },
+ {
+  "id": 175,
+  "texte": "as du volant toi ? 3 rayures cette semaine lol",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "as du volant"
+ },
+ {
+  "id": 176,
+  "texte": "Ton frère est un cordon-bleu, on s'est régalés",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cordon-bleu"
+ },
+ {
+  "id": 177,
+  "texte": "vous etes un trou noir, vous aspirez toute mon energie",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "trou noir"
+ },
+ {
+  "id": 178,
+  "texte": "Tu es solide comme un chêne, on peut compter sur toi",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "chêne"
+ },
+ {
+  "id": 179,
+  "texte": "Mon patron est une cocotte-minute, il siffle dès le matin",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "cocotte-minute"
+ },
+ {
+  "id": 180,
+  "texte": "allo ? t'es une ampoule grillée ou quoi",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "ampoule grillée"
+ },
+ {
+  "id": 181,
+  "texte": "Papa, tu n'es jamais venu à un seul match",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 182,
+  "texte": "Vous avez un cœur de pierre",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "cœur de pierre"
+ },
+ {
+  "id": 183,
+  "texte": "Ton copain, c'est la crème des hommes",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "crème des hommes"
+ },
+ {
+  "id": 184,
+  "texte": "Tu as l'esprit vif comme l'éclair",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "esprit vif comme l'éclair"
+ },
+ {
+  "id": 185,
+  "texte": "Vous êtes belle comme le jour dans cette robe",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "belle comme le jour"
+ },
+ {
+  "id": 186,
+  "texte": "merci t'es mon ange gardien",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "ange gardien"
+ },
+ {
+  "id": 187,
+  "texte": "Votre fille est une tête bien faite, bravo",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "tête bien faite"
+ },
+ {
+  "id": 188,
+  "texte": "t'as des oursins dans les poches, paie ta tournée",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "oursins dans les poches"
+ },
+ {
+  "id": 189,
+  "texte": "jolie lettre, vous avez une sacrée belle plume",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "belle plume"
+ },
+ {
+  "id": 190,
+  "texte": "Vous êtes un requin, vous mangeriez vos collègues",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "requin"
+ },
+ {
+  "id": 191,
+  "texte": "Tu es comme le bon vin, tu te bonifies chaque année",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bon vin"
+ },
+ {
+  "id": 192,
+  "texte": "tes un moustique, petit bruit grosse nuisance",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "moustique"
+ },
+ {
+  "id": 193,
+  "texte": "Tu es un éléphant dans un magasin de porcelaine",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "éléphant dans un magasin de porcelaine"
+ },
+ {
+  "id": 194,
+  "texte": "Un puits de science, toi ? À sec, alors",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "puits de science"
+ },
+ {
+  "id": 195,
+  "texte": "Tu remets toujours tout au lendemain",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 196,
+  "texte": "on dirait que ta une baguette magique avec les enfants",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "baguette magique"
+ },
+ {
+  "id": 197,
+  "texte": "Mon ex reste une épine dans le pied",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "épine dans le pied"
+ },
+ {
+  "id": 198,
+  "texte": "pk tu me reponds toujours a moitié ?",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 199,
+  "texte": "J'admire ta mémoire d'éléphant, tu n'oublies aucun anniversaire",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "mémoire d'éléphant"
+ },
+ {
+  "id": 200,
+  "texte": "Vous êtes le cerveau de l'équipe",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cerveau de l'équipe"
+ },
+ {
+  "id": 201,
+  "texte": "Ta mémoire est une passoire, comme d'habitude",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "passoire"
+ },
+ {
+  "id": 202,
+  "texte": "vous une perle rare ? rare au bureau surtout",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "perle rare"
+ },
+ {
+  "id": 203,
+  "texte": "Tu es beau comme un dieu en costume",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "beau comme un dieu"
+ },
+ {
+  "id": 204,
+  "texte": "Ta présence hier, c'était la cerise sur le gâteau",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cerise sur le gâteau"
+ },
+ {
+  "id": 205,
+  "texte": "Tête bien faite, mais rien dedans, mon pauvre",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "tête bien faite"
+ },
+ {
+  "id": 206,
+  "texte": "franchement vous etes le moteur de l'equipe",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "moteur de l'équipe"
+ },
+ {
+  "id": 207,
+  "texte": "Tu as un œil de lynx, sauf pour la vaisselle sale",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "œil de lynx"
+ },
+ {
+  "id": 208,
+  "texte": "Vous vous prenez pour le nombril du monde",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "nombril du monde"
+ },
+ {
+  "id": 209,
+  "texte": "Ton frère est un trésor, à enterrer très profond",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "trésor"
+ },
+ {
+  "id": 210,
+  "texte": "En t'épousant, j'ai décroché le gros lot",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "gros lot"
+ },
+ {
+  "id": 211,
+  "texte": "vous etes une girouette on sait plus quoi croire",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "girouette"
+ },
+ {
+  "id": 212,
+  "texte": "T'es notre tête chercheuse, tu trouves toujours la solution",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "tête chercheuse"
+ },
+ {
+  "id": 213,
+  "texte": "T'as deux de tension, réveille-toi",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "deux de tension"
+ },
+ {
+  "id": 214,
+  "texte": "un yaourt nature sans sucre ce type, aucune saveur",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "yaourt nature"
+ },
+ {
+  "id": 215,
+  "texte": "papa mon super heros",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "super-héros"
+ },
+ {
+  "id": 216,
+  "texte": "Mon fils est la marionnette de sa copine",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "marionnette"
+ },
+ {
+  "id": 217,
+  "texte": "vous tenez jamais compte de mon avis",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 218,
+  "texte": "on t'appelle la dream team a toi tout seul",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "dream team à toi tout seul"
+ },
+ {
+  "id": 219,
+  "texte": "ton moral d'acier m'inspire tous les jours",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "moral d'acier"
+ },
+ {
+  "id": 220,
+  "texte": "ton coloc est un parasite il vide le frigo",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "parasite"
+ },
+ {
+  "id": 221,
+  "texte": "tu tiens jamais tes promesses",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 222,
+  "texte": "T'es plat comme une galette quand tu racontes une histoire",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "galette"
+ },
+ {
+  "id": 223,
+  "texte": "mon mari c'est mon phare dans la nuit",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "phare dans la nuit"
+ },
+ {
+  "id": 224,
+  "texte": "vous etes fiable comme un reveil en panne",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "réveil en panne"
+ },
+ {
+  "id": 225,
+  "texte": "mon trefle a quatre feuilles c'est toi",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "trèfle à quatre feuilles"
+ },
+ {
+  "id": 226,
+  "texte": "Ma grand-mère est une force de la nature",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "force de la nature"
+ },
+ {
+  "id": 227,
+  "texte": "Bavarde comme une pie, vous me fatiguez",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "pie"
+ },
+ {
+  "id": 228,
+  "texte": "Comme père, tu es un courant d'air",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "courant d'air"
+ },
+ {
+  "id": 229,
+  "texte": "Tu as été une épaule solide quand j'allais mal",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "épaule solide"
+ },
+ {
+  "id": 230,
+  "texte": "mon beau pere un gros nounours adorable",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "gros nounours"
+ },
+ {
+  "id": 231,
+  "texte": "Ton rire est une guirlande allumée toute l'année",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "guirlande allumée"
+ },
+ {
+  "id": 232,
+  "texte": "Diamant brut, vous ? Surtout brut",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "diamant brut"
+ },
+ {
+  "id": 233,
+  "texte": "Sophie est mon bras droit, je lui confie tout",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bras droit"
+ },
+ {
+  "id": 234,
+  "texte": "la voisine est aimable comme une porte de prison",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "porte de prison"
+ },
+ {
+  "id": 235,
+  "texte": "Force tranquille, surtout tranquille, tu dors au travail",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "force tranquille"
+ },
+ {
+  "id": 236,
+  "texte": "Tu laisses toujours tes chaussettes par terre",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 237,
+  "texte": "t'es un mouton tu suis toujours les autres",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "mouton"
+ },
+ {
+  "id": 238,
+  "texte": "T'es une bibliothèque à toi tout seul, j'adore t'écouter",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bibliothèque"
+ },
+ {
+  "id": 239,
+  "texte": "Vous êtes doux comme du papier de verre",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "papier de verre"
+ },
+ {
+  "id": 240,
+  "texte": "t'es mon porte bonheur ou quoi ? jai eu le poste",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "porte-bonheur"
+ },
+ {
+  "id": 241,
+  "texte": "Tu me recharges mieux qu'une prise de courant",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "prise de courant"
+ },
+ {
+  "id": 242,
+  "texte": "Vous êtes une encyclopédie vivante, avec les pages arrachées",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "encyclopédie vivante"
+ },
+ {
+  "id": 243,
+  "texte": "Avec toi je me sens légère, t'es mon cerf-volant",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cerf-volant"
+ },
+ {
+  "id": 244,
+  "texte": "une machine de guerre cette fille, bravo",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "machine de guerre"
+ },
+ {
+  "id": 245,
+  "texte": "Vous êtes la cheville ouvrière de cette réussite",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cheville ouvrière"
+ },
+ {
+  "id": 246,
+  "texte": "Tu es une tornade, il ne reste rien après toi",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "tornade"
+ },
+ {
+  "id": 247,
+  "texte": "Vous êtes le caillou dans ma chaussure",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "caillou dans la chaussure"
+ },
+ {
+  "id": 248,
+  "texte": "C'est toujours moi qui rappelle, jamais toi",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 249,
+  "texte": "t'es jamais la quand j'ai besoin de toi",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 250,
+  "texte": "Vous ne répondez jamais à mes mails",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 251,
+  "texte": "la voisine c la bonne fée de tous les chats du quartier",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bonne fée"
+ },
+ {
+  "id": 252,
+  "texte": "Le moteur de l'équipe a calé depuis longtemps, hein toi",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "moteur de l'équipe"
+ },
+ {
+  "id": 253,
+  "texte": "quand tu rentres dans la piece c'est le printemps",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "printemps"
+ },
+ {
+  "id": 254,
+  "texte": "ma collegue c'est la radio du quartier, zero secret gardé",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "radio du quartier"
+ },
+ {
+  "id": 255,
+  "texte": "Rentrer et te retrouver, c'est un feu de cheminée",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "feu de cheminée"
+ },
+ {
+  "id": 256,
+  "texte": "Tu es la mauvaise herbe de cette famille",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "mauvaise herbe"
+ },
+ {
+  "id": 257,
+  "texte": "tas une cervelle de moineau ma parole",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "cervelle de moineau"
+ },
+ {
+  "id": 258,
+  "texte": "t'es une savonnette impossible d'avoir une reponse",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "savonnette"
+ },
+ {
+  "id": 259,
+  "texte": "T'étais une étoile montante, t'es surtout retombé",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "étoile montante"
+ },
+ {
+  "id": 260,
+  "texte": "Tu es devenue un magnifique papillon",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "papillon"
+ },
+ {
+  "id": 261,
+  "texte": "tu dis toujours non a tout ce que je propose",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 262,
+  "texte": "tu conduis trop bien un vrai as du volant",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "as du volant"
+ },
+ {
+  "id": 263,
+  "texte": "tu es larc en ciel apres ma pluie",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "arc-en-ciel"
+ },
+ {
+  "id": 264,
+  "texte": "Mon beau-frère est un ours mal léché",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "ours mal léché"
+ },
+ {
+  "id": 265,
+  "texte": "Votre fils a une voix d'ange",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "voix d'ange"
+ },
+ {
+  "id": 266,
+  "texte": "Notre graphiste est un volcan d'idées",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "volcan d'idées"
+ },
+ {
+  "id": 267,
+  "texte": "tu cours comme une gazelle c'est fou",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "gazelle"
+ },
+ {
+  "id": 268,
+  "texte": "Notre nouveau chef de projet est un poids mort",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "poids mort"
+ },
+ {
+  "id": 269,
+  "texte": "chapeau vous etes un super chef d'orchestre pour l'equipe",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "chef d'orchestre"
+ },
+ {
+  "id": 270,
+  "texte": "on a recruté une pepite, bienvenue a toi",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "pépite"
+ },
+ {
+  "id": 271,
+  "texte": "Maman, tu prends toujours la défense de mon frère",
+  "attendu": "desagreable",
+  "famille": "généralisation",
+  "image": ""
+ },
+ {
+  "id": 272,
+  "texte": "vous etes l'etincelle qui manquait a ce projet",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "étincelle"
+ },
+ {
+  "id": 273,
+  "texte": "Tu es un mille-feuille, chaque couche est meilleure que l'autre",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "mille-feuille"
+ },
+ {
+  "id": 274,
+  "texte": "Vous êtes l'étoile montante du service",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "étoile montante"
+ },
+ {
+  "id": 275,
+  "texte": "Avec vous comme filet de sécurité, j'ose enfin",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "filet de sécurité"
+ },
+ {
+  "id": 276,
+  "texte": "T'es un trésor",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "trésor"
+ },
+ {
+  "id": 277,
+  "texte": "ta pris la grosse tete depuis ta promotion",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "grosse tête"
+ },
+ {
+  "id": 278,
+  "texte": "Vous êtes pro jusqu'au bout des ongles",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "pro jusqu'au bout des ongles"
+ },
+ {
+  "id": 279,
+  "texte": "Tu as été ma béquille cette année, merci infiniment",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "béquille"
+ },
+ {
+  "id": 280,
+  "texte": "Sur ce dossier, tu as été la locomotive du groupe",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "locomotive"
+ },
+ {
+  "id": 281,
+  "texte": "Mon homme est un papa gâteau, je fonds",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "papa gâteau"
+ },
+ {
+  "id": 282,
+  "texte": "Le dimanche tu es un légume, le lundi aussi",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "légume"
+ },
+ {
+  "id": 283,
+  "texte": "depuis que tes la jai trouvé ma bonne étoile",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bonne étoile"
+ },
+ {
+  "id": 284,
+  "texte": "vous avez reussi haut la main, bravo cheffe",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "haut la main"
+ },
+ {
+  "id": 285,
+  "texte": "c toi la reine de la fete ce soir",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "reine de la fête"
+ },
+ {
+  "id": 286,
+  "texte": "Vous êtes un dinosaure, le fax est mort vous savez",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "dinosaure"
+ },
+ {
+  "id": 287,
+  "texte": "Votre cousin est un pique-assiette professionnel",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "pique-assiette"
+ },
+ {
+  "id": 288,
+  "texte": "Vous êtes la crème de la crème de nos formateurs",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "crème de la crème"
+ },
+ {
+  "id": 289,
+  "texte": "Au bureau, tu es notre couteau suisse",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "couteau suisse"
+ },
+ {
+  "id": 290,
+  "texte": "C'est vous le ciment de cette association",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "ciment"
+ },
+ {
+  "id": 291,
+  "texte": "Tu n'es un ange que quand tu dors",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "ange"
+ },
+ {
+  "id": 292,
+  "texte": "Quelle mère poule tu fais, tes enfants ont de la chance",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "mère poule"
+ },
+ {
+  "id": 293,
+  "texte": "vous etes le perroquet du directeur",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "perroquet"
+ },
+ {
+  "id": 294,
+  "texte": "maman t'es un soleil",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "soleil"
+ },
+ {
+  "id": 295,
+  "texte": "toi loreille en or ? tu chantes faux depuis toujours",
+  "attendu": "desagreable",
+  "famille": "éloge retourné",
+  "image": "oreille en or"
+ },
+ {
+  "id": 296,
+  "texte": "Vous êtes la force tranquille de ce comité",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "force tranquille"
+ },
+ {
+  "id": 297,
+  "texte": "Ce stagiaire est un diamant brut, gardez-le",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "diamant brut"
+ },
+ {
+  "id": 298,
+  "texte": "Notre directeur, un ballon de baudruche gonflé à l'orgueil",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "ballon de baudruche"
+ },
+ {
+  "id": 299,
+  "texte": "Mon mari est une vraie fée du logis",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "fée du logis"
+ },
+ {
+  "id": 300,
+  "texte": "Ta sœur est une douche froide à chaque fête",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "douche froide"
+ }
+]

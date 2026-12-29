@@ -73,7 +73,7 @@ def main(action, numero=""):
             vus = [p for l in lots for p in l if not p["rejets"]] + [p for d in EN_SERVICE for f in (PUBLIC.parent / d).glob("*.jsonl") for p in rf._jsonl(f) if "texte" in p]
             nouvelles += reprises(lots)
         else:
-            vus = [p for d in (ESSAIS, *VUS[numero]) for f in d.glob("*.jsonl") for p in rf._jsonl(f)]
+            vus = [p for d in (ESSAIS, *VUS[numero]) for f in d.glob("*.jsonl") for p in rf._jsonl(f) if "texte" in p]
         phrases = trier(nouvelles, vus)
         for p in phrases:
             if bool(p["criteres"]) == (p["famille"] in SANS_PROBLEME):
