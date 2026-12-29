@@ -79,7 +79,7 @@ L'adoption et la mise en ligne restent la décision du porteur.
 | 5. Liste | remplie |
 | 6. Navigateur | remplie : 0 différence sur 2 686 textes |
 
-**Lecture.** Le lot répare les phrases longues et réduit le recul des cris. Sur les saisies neuves, il n'apporte que 2 désagréables de plus que s1 avec la même liste : ajouter des phrases rapporte de moins en moins. s2 colore 94 % des phrases à problème du lot qu'elle a apprises, contre 83 % sur le contrôle neuf : elle retient mieux qu'elle ne généralise.
+**Lecture.** Le lot répare les phrases longues et réduit le recul des cris. Sur les saisies neuves, il n'apporte que 2 désagréables de plus que s1 avec la même liste : ajouter des phrases rapporte de moins en moins. s2 colore 96 % des phrases à problème du lot (495 sur 518) qu'elle a apprises, contre 83 % sur le contrôle neuf : elle retient mieux qu'elle ne généralise.
 
 **Le seuil explique l'écart avec y (analyse faite après l'ouverture, donc pas une preuve).** y colore plus de désagréables parce qu'il colore plus de tout. À 32 innocentes colorées, comme y, s2 colorerait 105 désagréables sur 109, contre 96. Le seuil est calibré pour l'essentiel sur des phrases dont le destinataire est donné. Avec d'autres seuils, au réglage non précisé :
 
