@@ -48,3 +48,26 @@ Tout est rempli : adoption proposée au porteur. Sinon, s7 reste, et une excepti
 ## Liste d'éloges corrigée à part
 
 « Vous avez l'enthousiasme d'une serpillière. » n'est plus blanchie : la liste s'abstient devant « d'un » ou « d'une » suivi d'un mot qu'elle ne connaît pas. Sur 5 929 saisies déjà vues, c'est la seule réponse qui change. En local, pas encore en ligne.
+
+## Variante choisie avant l'ouverture : voie T
+
+`multilingual-e5-small` (licence MIT, révision 614241f6), 12 couches, affiné sur les 34 251 phrases de s7 en six passages. Vocabulaire réduit à 16 000 morceaux, poids arrondis à 4 bits : 17,7 Mo, 15 Mo compressés. Il ne décide que de la couleur : sa note s'ajoute à la moitié de celle de s7. Les raisons et les listes restent celles de s7.
+
+Essais sur les jeux déjà ouverts (« problème » seul, aire ; repérées à nombre égal d'anodines colorées) :
+
+| Jeu | s7 | s7 + réseau de vecteurs | modèle de langue + ½ s7 |
+|---|---|---|---|
+| Référence | 0,918 ; 936 | 0,928 ; 955 | **0,955 ; 1 022** |
+| Contrôle 4 | 0,941 ; 105 | 0,967 ; 110 | 0,974 ; 110 |
+| Contrôle 5 | 0,862 ; 146 | 0,895 ; 156 | **0,923 ; 170** |
+| Contrôle 6 | 0,851 ; 102 | 0,877 ; 104 | **0,928 ; 111** |
+| Contrôle 7 | 0,840 ; 109 | 0,863 ; 109 | **0,906 ; 124** |
+| Contrôle 8 | 0,914 ; 111 | 0,932 ; 114 | **0,974 ; 126** |
+
+- **Écartés :** 6 couches (moins bon), trois passages au lieu de six (un peu moins bon), raisons données par le modèle de langue (de 522 à 680 problèmes bien nommés sur 1 096 selon le réglage, contre 695 avec s7).
+- **Seuils :** 0,33 avec destinataire, 0,237 sans, à mi-chemin entre « autant d'anodines colorées » et « autant de problèmes repérés » que s7 sur les jeux déjà ouverts.
+- **Conditions 3 à 7 :** remplies, mais mesurées sur les jeux qui ont servi à choisir la variante et ses seuils. Elles sont donc un peu flatteuses.
+- **Condition 8 :** pas encore mesurée dans un navigateur.
+- **Une seule graine** pour la variante retenue.
+
+Fichier jugé : `langue.onnx`, SHA-256 `e967624b…dae10b10`. Code : `entrainement/langue.py`, `entrainement/controle_sens.py`, `entrainement/essais/langue_*.py`.
