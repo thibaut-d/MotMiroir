@@ -74,3 +74,5 @@ Contrôle ouvert une seule fois : 313 saisies neuves, un seul désaccord entre l
 **Trouvé en relisant** : « Vous avez l'enthousiasme d'une serpillière. » est jugée à 0,83 par le modèle, puis blanchie par la liste d'éloges, qui y lit « enthousiasme ». Le modèle en ligne ne la colore pas non plus. À corriger dans la liste : s'abstenir devant une comparaison en « d'un / d'une… ».
 
 Détail : `entrainement/mesure-constats.json` et `entrainement/mesure-controle-constats.json`.
+
+**Suite, 30 décembre 2026** : adoptée par exception sur décision du porteur (version 11), en ligne sous `20261230T160032Z`.
