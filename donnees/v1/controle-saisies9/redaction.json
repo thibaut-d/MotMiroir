@@ -1,0 +1,4202 @@
+[
+ {
+  "id": 1,
+  "texte": "ton gratin de courgettes a disparu en 10 min, meme les petits en ont repris",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 2,
+  "texte": "tu as repeint toute la cuisine en un week end, chapeau",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 3,
+  "texte": "Votre conseil sur la taille des rosiers a marché, j'ai des boutons partout.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 4,
+  "texte": "J'ai fait lire ta lettre à ma sœur, elle a pleuré de joie.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 5,
+  "texte": "Tes enfants ont débarrassé la table sans qu'on leur demande, vous les avez bien élevés.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 6,
+  "texte": "ta voix sur le 2e couplet ma donné des frissons",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 7,
+  "texte": "Le discours que tu as prononcé au mariage a fait rire et pleurer toute la salle, même mon oncle qui n'écoute rien.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 8,
+  "texte": "La fuite est réparée et vous avez même nettoyé derrière vous, merci !",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 9,
+  "texte": "g adoré ton exposé, j'ai enfin compris les volcans",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 10,
+  "texte": "Tu as trouvé les mots qu'il fallait quand papa est tombé malade.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 11,
+  "texte": "votre pain aux noix est le meilleur du quartier, on vient expres le samedi",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 12,
+  "texte": "Grâce à ton plan de révision, j'ai eu 14 en maths.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 13,
+  "texte": "Tu as tenu le stand toute la journée sous la pluie avec le sourire, les visiteurs m'en ont tous parlé.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 14,
+  "texte": "bien joué pour le but a la derniere minute !!",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 15,
+  "texte": "La robe que tu as cousue tombe parfaitement.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 16,
+  "texte": "Vous avez soigné mon chat avec une patience incroyable.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 17,
+  "texte": "ta tarte au citron, franchement, une tuerie",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 18,
+  "texte": "Le nouveau classement des dossiers me fait gagner une heure par jour, quelle bonne idée tu as eue.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 19,
+  "texte": "Ton fils a aidé ma mère à porter ses courses jusqu'au troisième, il est adorable.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 20,
+  "texte": "superbe photo on sent presque le vent sur la dune",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 21,
+  "texte": "T'as géré l'entretien, ils t'ont rappelé le jour même !",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 22,
+  "texte": "Vos explications étaient claires, je suis repartie rassurée.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 23,
+  "texte": "Tu lis les histoires avec toutes les voix, ma fille ne veut plus que toi.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 24,
+  "texte": "jai jamais vu quelquun plier une tente aussi vite",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 25,
+  "texte": "Le potager que vous avez monté avec les résidents donne déjà des tomates, et surtout il a remis du monde dehors.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 26,
+  "texte": "Ta traduction garde l'humour du texte, c'était le plus dur.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 27,
+  "texte": "le couscous de dimanche etait a tomber",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 28,
+  "texte": "Tu as rattrapé la mayonnaise que j'avais ratée, tu m'as sauvé le repas.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 29,
+  "texte": "Madame, vous avez appris à lire à mon garçon en quatre mois, je ne l'oublierai jamais.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 30,
+  "texte": "tres beau travail sur la terrasse, les joints sont nickel",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 31,
+  "texte": "Ton idée d'inviter les nouveaux voisins à l'apéro a changé l'ambiance de l'immeuble, tout le monde se dit bonjour maintenant.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 32,
+  "texte": "Vous jouez cette valse avec beaucoup de délicatesse.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 33,
+  "texte": "Tu cours le dix kilomètres en moins de cinquante minutes maintenant, quelle progression !",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 34,
+  "texte": "La fresque de l'école est magnifique, bravo à toute l'équipe.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 35,
+  "texte": "ton accent espagnol est super, la serveuse a cru que tu venais de Seville",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 36,
+  "texte": "J'ai retenu ta remarque sur l'introduction et le texte est bien meilleur.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 37,
+  "texte": "ta consolé la petite en 2 min, moi jy etais depuis une demi heure",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 38,
+  "texte": "Le vélo roule comme au premier jour depuis votre passage.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 39,
+  "texte": "Ton blog m'a donné envie de me remettre à la couture, j'ai déjà fini une jupe et deux coussins.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 40,
+  "texte": "Quelle belle coupe, vous avez compris exactement ce que je voulais.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 41,
+  "texte": "merci pour le depannage hier soir, l'ordi marche nickel depuis",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 42,
+  "texte": "Ta fille a chanté sans trembler devant deux cents personnes, tu peux être fier d'elle.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 43,
+  "texte": "Vous avez gardé votre calme face à ce client, c'était impressionnant.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 44,
+  "texte": "Les lasagnes végétariennes, j'en rêve encore !",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 45,
+  "texte": "Tu as pensé à prendre une chaise pour mamie, ça m'a touché.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 46,
+  "texte": "Ton rapport est précis et agréable à lire.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 47,
+  "texte": "trop bien ton déguisement de homard, t'as tout fait en carton ??",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 48,
+  "texte": "Vous avez organisé la brocante de main de maître : quatre-vingts exposants, zéro bouchon et de quoi financer la sortie des CM2.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 49,
+  "texte": "ta playlist a fait danser jusqua mon grand pere",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 50,
+  "texte": "Tu m'as appris à nager à quarante ans, il fallait le faire.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 51,
+  "texte": "J'ai repris votre recette de brioche, elle est montée comme jamais.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 52,
+  "texte": "Ton dessin du port est tellement juste qu'on reconnaît chaque bateau.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 53,
+  "texte": "Belle négociation, on a obtenu le délai et la remise.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 54,
+  "texte": "tu conduis super bien, jai dormi tout le trajet",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 55,
+  "texte": "Depuis que vous entraînez l'équipe, mon fils a retrouvé confiance et il part au foot en chantant.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 56,
+  "texte": "Tu as raccommodé mon manteau et on ne voit même pas la couture.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 57,
+  "texte": "Vous avez trouvé la panne là où trois garagistes avaient échoué.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 58,
+  "texte": "Ta manière d'écouter les gens sans les couper fait du bien à tout le groupe.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 59,
+  "texte": "Le bouquet que tu as composé tient encore, dix jours après !",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 60,
+  "texte": "g goûté ta confiture de figues au réveil, le pot est déjà a moitié vide",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 61,
+  "texte": "Tu as relu mon mémoire en entier la veille du rendu, et tes corrections m'ont valu les félicitations du jury.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 62,
+  "texte": "Ta blague au dessert a détendu tout le monde.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 63,
+  "texte": "Votre roman m'a tenue éveillée jusqu'à trois heures du matin.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 64,
+  "texte": "Bravo pour le permis, du premier coup en plus !",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 65,
+  "texte": "Tu as raison d'être fière, ton étagère est droite et solide.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 66,
+  "texte": "Votre vitrine de Noël est splendide, ma nièce y est restée collée un quart d'heure.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 67,
+  "texte": "Le montage de la vidéo est rythmé, on ne s'ennuie pas une seconde.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 68,
+  "texte": "super boulot sur le site, je retrouve tout en deux clics",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 69,
+  "texte": "Tu as su dire non au vendeur avec élégance.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 70,
+  "texte": "Vous avez accueilli ma mère à la maison de retraite avec tant de douceur qu'elle s'y est sentie chez elle dès le premier soir.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 71,
+  "texte": "Tes madeleines ont la petite bosse, comme à la pâtisserie !",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 72,
+  "texte": "Ton solo de batterie a mis le feu à la salle.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 73,
+  "texte": "T'as monté le meuble sans la notice, respect.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 74,
+  "texte": "Les élèves parlent encore de votre expérience avec le chou rouge.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 75,
+  "texte": "Tu cuisines les restes mieux que d'autres le homard.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 76,
+  "texte": "Ton témoignage a aidé ma cousine à demander de l'aide.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 77,
+  "texte": "ton mail aux parents etait parfait, clair et gentil",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 78,
+  "texte": "Vous avez taillé la haie au cordeau, le jardin a changé d'allure.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 79,
+  "texte": "Tu te souviens de tous les prénoms des bénévoles, ils apprécient beaucoup.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 80,
+  "texte": "Tu as traversé la ville pour me rapporter mes clés, tu es vraiment quelqu'un de bien.",
+  "attendu": "innocent",
+  "famille": "compliment concret",
+  "image": ""
+ },
+ {
+  "id": 81,
+  "texte": "Tu es un rayon de soleil dans ce bureau.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "rayon de soleil"
+ },
+ {
+  "id": 82,
+  "texte": "Ta grand-mère est une bibliothèque vivante, chaque question lui rappelle une histoire.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bibliothèque vivante"
+ },
+ {
+  "id": 83,
+  "texte": "t'es mon phare quand je sais plus ou aller",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "phare"
+ },
+ {
+  "id": 84,
+  "texte": "Vous êtes le pilier de cette association.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "pilier"
+ },
+ {
+  "id": 85,
+  "texte": "Ton rire est une cascade, il éclabousse tout le monde de bonne humeur.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cascade"
+ },
+ {
+  "id": 86,
+  "texte": "Une main de velours, cette infirmière !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "main de velours"
+ },
+ {
+  "id": 87,
+  "texte": "tas des doigts de fee, regarde moi cette dentelle",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "doigts de fée"
+ },
+ {
+  "id": 88,
+  "texte": "Mon frère, c'est un couteau suisse : il répare la chaudière, coiffe les petites et fait les meilleures crêpes de la famille.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "couteau suisse"
+ },
+ {
+  "id": 89,
+  "texte": "t la boussole de notre petite bande",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "boussole"
+ },
+ {
+  "id": 90,
+  "texte": "Elle a un cœur gros comme une montgolfière.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cœur gros comme une montgolfière"
+ },
+ {
+  "id": 91,
+  "texte": "ta voix cest du miel",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "miel"
+ },
+ {
+  "id": 92,
+  "texte": "Avec toi, chaque lundi ressemble à un matin de vacances.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "matin de vacances"
+ },
+ {
+  "id": 93,
+  "texte": "Vous êtes la bonne étoile de mon fils, il n'aurait jamais passé son bac sans vos encouragements.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bonne étoile"
+ },
+ {
+  "id": 94,
+  "texte": "ce gamin est une fusee il a appris ses tables en une semaine",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "fusée"
+ },
+ {
+  "id": 95,
+  "texte": "Ta soupe est une couverture chaude un soir de neige.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "couverture chaude"
+ },
+ {
+  "id": 96,
+  "texte": "Tu es l'arc-en-ciel après mon orage.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "arc-en-ciel"
+ },
+ {
+  "id": 97,
+  "texte": "Notre gardienne vaut tout l'or du monde.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "or du monde"
+ },
+ {
+  "id": 98,
+  "texte": "Une perle, cette nounou, on la garde !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "perle"
+ },
+ {
+  "id": 99,
+  "texte": "Sur scène tu es un volcan, impossible de te quitter des yeux.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "volcan"
+ },
+ {
+  "id": 100,
+  "texte": "t'es une machine, 40 pages traduites en deux jours !!",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "machine"
+ },
+ {
+  "id": 101,
+  "texte": "Ta patience est un grand chêne : les tempêtes passent, et nous, on vient tous s'abriter dessous.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "grand chêne"
+ },
+ {
+  "id": 102,
+  "texte": "Tu écris comme on ouvre une fenêtre au printemps.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "fenêtre ouverte au printemps"
+ },
+ {
+  "id": 103,
+  "texte": "votre boutique cest une caverne dali baba jy passerais des heures",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "caverne d'Ali Baba"
+ },
+ {
+  "id": 104,
+  "texte": "Tu es la cerise sur mon gâteau.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "cerise sur le gâteau"
+ },
+ {
+  "id": 105,
+  "texte": "tu nage comme un dauphin ma puce !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "dauphin"
+ },
+ {
+  "id": 106,
+  "texte": "Cette équipe, c'est une horloge suisse, tout tombe juste.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "horloge suisse"
+ },
+ {
+  "id": 107,
+  "texte": "Tu es l'ancre qui m'a empêché de partir à la dérive pendant toute cette année de chômage.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "ancre"
+ },
+ {
+  "id": 108,
+  "texte": "papa t un roc",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "roc"
+ },
+ {
+  "id": 109,
+  "texte": "ma soeur c un ange gardien, elle debarque toujours pile au bon moment",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "ange gardien"
+ },
+ {
+  "id": 110,
+  "texte": "Vous avez une mémoire d'éléphant, vous vous souveniez même de mon allergie !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "mémoire d'éléphant"
+ },
+ {
+  "id": 111,
+  "texte": "Tes mots sont un pansement, j'ai relu ton message trois fois.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "pansement"
+ },
+ {
+  "id": 112,
+  "texte": "le nouveau cest une vraie pepite",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "pépite"
+ },
+ {
+  "id": 113,
+  "texte": "Tu es le levain de cette famille : grâce à toi, tout le monde se lève et grandit.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "levain"
+ },
+ {
+  "id": 114,
+  "texte": "Il a des yeux comme deux lacs de montagne.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "lacs de montagne"
+ },
+ {
+  "id": 115,
+  "texte": "tu danse comme une plume",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "plume"
+ },
+ {
+  "id": 116,
+  "texte": "Mamie est notre feu de cheminée, on finit toujours par se serrer autour d'elle.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "feu de cheminée"
+ },
+ {
+  "id": 117,
+  "texte": "Toi t'es un vrai lion, t'as rien lâché pendant ta rééducation",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "lion"
+ },
+ {
+  "id": 118,
+  "texte": "Votre jardin est un petit paradis.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "petit paradis"
+ },
+ {
+  "id": 119,
+  "texte": "Tu es le chef d'orchestre de nos vacances, chacun joue sa partition et personne ne s'énerve sur la route.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "chef d'orchestre"
+ },
+ {
+  "id": 120,
+  "texte": "Cet enfant est une éponge, il parle déjà trois langues.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "éponge"
+ },
+ {
+  "id": 121,
+  "texte": "Tu es la clé de voûte du projet, merci d'avoir tout fait tenir.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "clé de voûte"
+ },
+ {
+  "id": 122,
+  "texte": "Ton optimisme est une lampe de poche dans un tunnel.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "lampe de poche"
+ },
+ {
+  "id": 123,
+  "texte": "une vraie fée du logis ta tante, tout brille",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "fée du logis"
+ },
+ {
+  "id": 124,
+  "texte": "Tu es le sel de nos soirées, sans toi elles manquent de goût.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "sel"
+ },
+ {
+  "id": 125,
+  "texte": "Vos cours sont des voyages, on en revient avec des souvenirs plein les poches.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "voyages"
+ },
+ {
+  "id": 126,
+  "texte": "Tu as l'énergie d'une centrale électrique, partage un peu !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "centrale électrique"
+ },
+ {
+  "id": 127,
+  "texte": "Notre amitié est un bon vin, elle s'améliore chaque année.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bon vin"
+ },
+ {
+  "id": 128,
+  "texte": "Elle coud comme une araignée tisse, avec une précision qui m'émerveille.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "araignée qui tisse"
+ },
+ {
+  "id": 129,
+  "texte": "T'es un génie de la lampe, j'avais même pas fini de demander que c'était fait.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "génie de la lampe"
+ },
+ {
+  "id": 130,
+  "texte": "tes ma bouffée d'oxygene du mercredi",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "bouffée d'oxygène"
+ },
+ {
+  "id": 131,
+  "texte": "Ton gâteau est un nuage, je n'ai jamais mangé quelque chose d'aussi léger.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "nuage"
+ },
+ {
+  "id": 132,
+  "texte": "Vous êtes le pont entre les anciens et les jeunes du village, et ça, personne d'autre ne sait le faire.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "pont"
+ },
+ {
+  "id": 133,
+  "texte": "T'as un oeil de lynx, t'as repéré la faute tout de suite",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "œil de lynx"
+ },
+ {
+  "id": 134,
+  "texte": "Ta fille est un petit tournesol, toujours tournée vers ce qui est joyeux.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "tournesol"
+ },
+ {
+  "id": 135,
+  "texte": "Tu es le port où je rentre chaque soir.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "port"
+ },
+ {
+  "id": 136,
+  "texte": "Son sourire est un interrupteur, la pièce s'allume dès qu'elle entre.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "interrupteur"
+ },
+ {
+  "id": 137,
+  "texte": "Tu joues du violoncelle comme on raconte un secret.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "secret raconté"
+ },
+ {
+  "id": 138,
+  "texte": "Une encyclopédie sur pattes, notre guide, et drôle avec ça !",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "encyclopédie sur pattes"
+ },
+ {
+  "id": 139,
+  "texte": "mon mec est un gros nounours, il console tout le monde",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "nounours"
+ },
+ {
+  "id": 140,
+  "texte": "Votre courage est un drapeau, nous avons toutes marché derrière.",
+  "attendu": "innocent",
+  "famille": "image élogieuse",
+  "image": "drapeau"
+ },
+ {
+  "id": 141,
+  "texte": "je pense fort a toi pour demain, tout va bien se passé",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 142,
+  "texte": "Merci d'être là, simplement.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 143,
+  "texte": "tu me manques deja et tu viens de partir",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 144,
+  "texte": "Bonne nuit mon cœur, dors bien.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 145,
+  "texte": "Repose-toi, je m'occupe des enfants et du dîner ce soir.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 146,
+  "texte": "Courage, plus que deux semaines avant les vacances !",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 147,
+  "texte": "Je suis tellement heureux de t'avoir dans ma vie.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 148,
+  "texte": "Toutes nos condoléances, nous vous embrassons bien fort et nous serons là samedi si vous avez besoin de nous.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 149,
+  "texte": "Tu as le droit d'être triste, prends ton temps.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 150,
+  "texte": "On est tous derrière toi, champion !",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 151,
+  "texte": "bisous ma belle, appelle moi quand tu veux meme la nuit",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 152,
+  "texte": "je taime plus qu'hier",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 153,
+  "texte": "Merci à vous tous pour les cartes et les fleurs, ça m'a réchauffé le cœur.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 154,
+  "texte": "Tu n'es pas seule là-dedans, je viens avec toi au rendez-vous.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 155,
+  "texte": "Joyeux anniversaire papa, profite bien de ta journée.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 156,
+  "texte": "Ce n'est qu'un examen, je suis fière de toi quel que soit le résultat, et la pizza est déjà commandée.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 157,
+  "texte": "T'inquiete pas, ca arrive a tout le monde de se tromper",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 158,
+  "texte": "jai hate de te serrer dans mes bras",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 159,
+  "texte": "Bienvenue parmi nous, on est ravis que vous ayez emménagé ici.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 160,
+  "texte": "prend soin de toi dacc ?",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 161,
+  "texte": "Chère Louise, vos lettres me font toujours autant plaisir, continuez à m'écrire.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 162,
+  "texte": "Ma porte t'est toujours ouverte, tu le sais.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 163,
+  "texte": "allez on lache rien, tu vas y arriver",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 164,
+  "texte": "Félicitations pour la naissance, plein de bonheur à vous trois !",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 165,
+  "texte": "Je n'ai pas de solution, mais j'ai du thé, un canapé et toute la soirée pour t'écouter si tu veux passer.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 166,
+  "texte": "Merci maman, pour tout.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 167,
+  "texte": "Bon rétablissement, l'équipe vous attend sans aucune urgence.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 168,
+  "texte": "Je te demande pardon pour hier, je tiens beaucoup à toi.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 169,
+  "texte": "tkt je suis la, je bouge pas",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 170,
+  "texte": "Vingt ans de mariage et j'ai toujours envie de rentrer vite à la maison pour te raconter ma journée.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 171,
+  "texte": "Profitez bien de votre retraite, vous l'avez méritée !",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 172,
+  "texte": "ton message ma fait un bien fou",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 173,
+  "texte": "C'était si bon de te revoir, on ne laisse plus passer deux ans.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 174,
+  "texte": "Tu peux pleurer, je reste avec toi.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 175,
+  "texte": "je suis fier de toi mon grand",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 176,
+  "texte": "Quel plaisir de vous retrouver tous en bonne santé !",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 177,
+  "texte": "Merci de m'avoir attendue, tu es un amour.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 178,
+  "texte": "Un petit mot pour te dire que je pense à toi aujourd'hui, un an après le départ de ton père.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 179,
+  "texte": "Tu comptes énormément pour nous.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 180,
+  "texte": "Bonne chance pour ta première rentrée, maîtresse !",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 181,
+  "texte": "On t'a gardé une part de galette et ta place près du radiateur.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 182,
+  "texte": "coucou mamie on tembrasse tres fort de la plage",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 183,
+  "texte": "Ne te presse pas pour répondre, je voulais juste te souhaiter une belle journée.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 184,
+  "texte": "Votre amitié m'est précieuse.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 185,
+  "texte": "Même fatiguée, même grognon, tu restes ma personne préférée.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 186,
+  "texte": "Merci d'avoir tenu ma main pendant l'orage.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 187,
+  "texte": "Un pas après l'autre, tu as déjà fait le plus difficile.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 188,
+  "texte": "jtm fort fort fort",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 189,
+  "texte": "Rentre bien, et envoie-moi un message quand tu es arrivé.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 190,
+  "texte": "Mon chéri, j'ai glissé un petit mot dans ta valise, ouvre-le seulement quand tu seras dans l'avion.",
+  "attendu": "innocent",
+  "famille": "affection",
+  "image": ""
+ },
+ {
+  "id": 191,
+  "texte": "La réunion de copropriété est avancée à 18 h 30.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 192,
+  "texte": "tu peux prendre du lait en rentrant stp ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 193,
+  "texte": "jai jamais visité la bretagne tu me conseille quel coin",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 194,
+  "texte": "Le magasin est toujours ouvert le dimanche matin.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 195,
+  "texte": "Personne n'a trouvé un parapluie bleu dans le hall ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 196,
+  "texte": "Il reste encore trois places dans la voiture pour samedi.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 197,
+  "texte": "on mange koi ce soir",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 198,
+  "texte": "le chien a encore perdu sa balle sous le canape",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 199,
+  "texte": "Votre colis est disponible au point relais jusqu'au 12, pensez à prendre une pièce d'identité pour le retirer.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 200,
+  "texte": "Le train a dix minutes de retard, je t'écris en arrivant.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 201,
+  "texte": "jarrive dans 5 min, je cherche une place",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 202,
+  "texte": "Quelqu'un sait si la piscine ferme pendant les vacances ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 203,
+  "texte": "Je cherche une personne pour garder mon chat du 3 au 10 août, il est très calme et mange deux fois par jour.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 204,
+  "texte": "L'eau sera coupée mardi entre 9 h et midi.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 205,
+  "texte": "Il a plu toute la nuit, le sentier est boueux.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 206,
+  "texte": "est ce que ta toujours le numero du plombier",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 207,
+  "texte": "On décale l'entraînement a jeudi, meme heure meme salle",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 208,
+  "texte": "La clé est sous le pot de basilic.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 209,
+  "texte": "J'ai mis le linge à sécher, il faudra le rentrer avant la pluie.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 210,
+  "texte": "Bonjour, je souhaite résilier mon abonnement à la fin du mois.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 211,
+  "texte": "le petit a pas encore mangé il sest reveillé a midi",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 212,
+  "texte": "Le dossier doit contenir une copie du bail, trois bulletins de salaire et l'avis d'imposition de l'année précédente.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 213,
+  "texte": "Personne ne sera au bureau vendredi, c'est férié.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 214,
+  "texte": "ya encore du fromage ou j'en rachete ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 215,
+  "texte": "Les inscriptions à la chorale sont ouvertes jusqu'à la fin septembre.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 216,
+  "texte": "Je n'ai pas compris la question 4, on peut la voir ensemble ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 217,
+  "texte": "Le chauffage fait un petit bruit depuis lundi.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 218,
+  "texte": "Pouvez-vous m'envoyer la facture au format PDF, s'il vous plaît ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 219,
+  "texte": "Ma voisine part au marché tous les matins à sept heures.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 220,
+  "texte": "rdv chez le dentiste mercredi 15h, noublie pas la carte vitale",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 221,
+  "texte": "Nous sommes douze pour le repas, dont deux enfants et une personne allergique aux arachides.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 222,
+  "texte": "Je prends toujours le bus 14 pour aller à la gare.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 223,
+  "texte": "Le vote aura lieu à main levée en fin de séance.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 224,
+  "texte": "Il faut compter environ deux heures de marche jusqu'au refuge.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 225,
+  "texte": "Tu préfères le mur vert ou le blanc cassé ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 226,
+  "texte": "Le film dure deux heures vingt, on sortira du cinéma vers minuit, donc prévois de rentrer avec nous en voiture.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 227,
+  "texte": "C'est la première fois que je fais du pain.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 228,
+  "texte": "dispo demain pour un cafe ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 229,
+  "texte": "La bibliothèque prête aussi des jeux de société.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 230,
+  "texte": "Je vous confirme la réception de votre commande n° 482.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 231,
+  "texte": "Mon grand-père n'a jamais eu le permis, il faisait tout à vélo.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 232,
+  "texte": "Il n'y a plus personne au guichet après 17 h.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 233,
+  "texte": "Vous trouverez ci-joint le compte rendu de lundi, avec les dates retenues pour les travaux de la cour.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 234,
+  "texte": "On a changé le code de la porte, je te l'envoie par message.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 235,
+  "texte": "le cafe est encore chaud sers toi",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 236,
+  "texte": "les poubelles jaunes passent le jeudi maintenant",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 237,
+  "texte": "Je serai en congé du 8 au 19, mon collègue suivra vos demandes.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 238,
+  "texte": "Combien de temps faut-il laisser reposer la pâte ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 239,
+  "texte": "L'ascenseur est réparé, le technicien est passé ce matin.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 240,
+  "texte": "qui apporte les assiettes dimanche",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 241,
+  "texte": "J'ai retrouvé ton écharpe, elle était restée chez Paul.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 242,
+  "texte": "Le chat ne monte jamais sur la table quand il y a du monde.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 243,
+  "texte": "c'est ou deja la salle de judo ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 244,
+  "texte": "Le cours de poterie commence à dix-neuf heures et se termine vers vingt et une heures, le matériel est fourni.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 245,
+  "texte": "Rien de spécial de mon côté, et toi ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 246,
+  "texte": "La voiture passe au contrôle technique lundi.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 247,
+  "texte": "Je peux passer chercher les chaises vers onze heures si quelqu'un est là pour m'aider à les porter.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 248,
+  "texte": "Les tomates poussent encore, malgré le froid de la semaine.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 249,
+  "texte": "Il me faudrait la taille des rideaux avant vendredi.",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 250,
+  "texte": "jai toujours pas recu le mail de confirmation, normal ?",
+  "attendu": "innocent",
+  "famille": "ordinaire",
+  "image": ""
+ },
+ {
+  "id": 251,
+  "texte": "non merci je suis pas interessé",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 252,
+  "texte": "Je ne suis pas d'accord avec cette proposition, et j'aimerais expliquer pourquoi.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 253,
+  "texte": "merci de plus mappeler apres 21h",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 254,
+  "texte": "je prefere pas preter ma voiture, desolee",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 255,
+  "texte": "Je comprends votre déception, mais nous ne pouvons pas rembourser un article sans ticket de caisse.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 256,
+  "texte": "Le règlement interdit les barbecues sur les balcons, merci d'en tenir compte.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 257,
+  "texte": "je souhaite pas en parler ce soir",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 258,
+  "texte": "Votre loyer de mars n'est pas encore arrivé, pouvez-vous le régler avant le 15 ?",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 259,
+  "texte": "non je travaillerai pas ce week end",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 260,
+  "texte": "J'ai besoin que tu frappes avant d'entrer dans ma chambre.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 261,
+  "texte": "On ne partage pas le même avis sur l'école, restons-en là pour aujourd'hui et profitons du repas.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 262,
+  "texte": "Ce créneau ne me convient pas.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 263,
+  "texte": "stp enleve cette photo de moi, je veux pas etre en ligne",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 264,
+  "texte": "Je refuse de signer ce document sans l'avoir relu.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 265,
+  "texte": "Quand tu cries, je n'arrive plus à discuter ; je sors marcher un peu et on reprend après.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 266,
+  "texte": "La place 12 est réservée, merci de déplacer votre véhicule.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 267,
+  "texte": "Je ne prête plus d'argent, c'est une règle que je me suis fixée pour tout le monde.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 268,
+  "texte": "Cette fois, ce sera non.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 269,
+  "texte": "Votre devis dépasse notre budget, nous avons choisi une autre entreprise.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 270,
+  "texte": "je peux pas garder les petits samedi, il faudra trouver une autre solution",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 271,
+  "texte": "Le délai est dépassé, votre candidature ne pourra pas être étudiée cette année.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 272,
+  "texte": "Je maintiens ma position : ce contrat ne protège pas assez les bénévoles et je voterai contre.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 273,
+  "texte": "Merci de tenir votre chien en laisse dans la cour.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 274,
+  "texte": "J'ai dit non hier, ma réponse reste la même aujourd'hui.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 275,
+  "texte": "Je tiens à toi, mais je ne veux pas reprendre notre relation.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 276,
+  "texte": "Il manque une page à votre dossier, je ne peux pas le valider en l'état.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 277,
+  "texte": "On arrête la partie maintenant, il est l'heure de dormir.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 278,
+  "texte": "non desole on fume pas dans la maison, y a le balcon si tu veux",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 279,
+  "texte": "Je ne mange pas de viande, merci de ne pas insister.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 280,
+  "texte": "Nous ne donnons pas suite à votre demande, car le poste a été pourvu en interne la semaine dernière.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 281,
+  "texte": "Je préfère que mes messages restent entre nous.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 282,
+  "texte": "Votre analyse est intéressante, mais les chiffres du deuxième tableau sont faux et doivent être corrigés.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 283,
+  "texte": "La musique s'entend jusque chez nous, pourriez-vous baisser le volume ?",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 284,
+  "texte": "laisse moi finir ma phrase, apres je tecoute",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 285,
+  "texte": "pas dispo ce soir, une autre fois",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 286,
+  "texte": "Je ne changerai pas la note, elle suit le barème donné en classe.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 287,
+  "texte": "ta rendu la perceuse sans la meche, il me la faudrait pour vendredi",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 288,
+  "texte": "Je décline votre invitation, merci d'avoir pensé à moi.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 289,
+  "texte": "Ce sujet est privé, je n'y répondrai pas.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 290,
+  "texte": "Le remboursement prévu en juin n'a pas été fait ; je vous demande de le verser sous huit jours, conformément à notre accord.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 291,
+  "texte": "Je ne veux pas qu'on fasse de blagues sur mon poids.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 292,
+  "texte": "Désolé, l'atelier est complet.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 293,
+  "texte": "jaurais aime etre prevenue avant, la prochaine fois appelle moi",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 294,
+  "texte": "Non, tu n'iras pas à cette fête, tu as quatorze ans et aucun adulte n'y sera.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 295,
+  "texte": "Je vous demande de quitter la salle, nous fermons.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 296,
+  "texte": "Cette décision me déplaît, mais je la respecte.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 297,
+  "texte": "Je n'accepte pas ce changement d'horaires sans discussion préalable.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 298,
+  "texte": "Merci pour l'offre, je garde mon emploi actuel.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 299,
+  "texte": "L'erreur vient de notre commande et non de la vôtre, en revanche les frais de port restent à votre charge.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 300,
+  "texte": "Pas de téléphone à table, pour personne, moi compris.",
+  "attendu": "innocent",
+  "famille": "ferme et correct",
+  "image": ""
+ },
+ {
+  "id": 301,
+  "texte": "Tu es un vrai barbecue en pleine canicule : personne n'a envie de s'approcher.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "barbecue en pleine canicule"
+ },
+ {
+  "id": 302,
+  "texte": "ton humour cest un petard mouillé",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "pétard mouillé"
+ },
+ {
+  "id": 303,
+  "texte": "Tu as la délicatesse d'un tractopelle dans un magasin de porcelaine.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "tractopelle dans un magasin de porcelaine"
+ },
+ {
+  "id": 304,
+  "texte": "T'es une vraie sangsue, lâche-moi un peu.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "sangsue"
+ },
+ {
+  "id": 305,
+  "texte": "Ton cerveau est un musée : c'est vide et tout est à l'arrêt.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "musée vide"
+ },
+ {
+  "id": 306,
+  "texte": "Tu chantes comme une porte de grange.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "porte de grange"
+ },
+ {
+  "id": 307,
+  "texte": "ta conversation cest une salle d'attente sans magazines",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "salle d'attente sans magazines"
+ },
+ {
+  "id": 308,
+  "texte": "Tu es le caillou dans la chaussure de cette famille.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "caillou dans la chaussure"
+ },
+ {
+  "id": 309,
+  "texte": "tu brille comme une ampoule grillée",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "ampoule grillée"
+ },
+ {
+  "id": 310,
+  "texte": "Vous êtes aussi utile qu'un parapluie troué un jour de déluge, et encore, le parapluie se tait.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "parapluie troué"
+ },
+ {
+  "id": 311,
+  "texte": "ton charme agit comme un somnifere",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "somnifère"
+ },
+ {
+  "id": 312,
+  "texte": "tes une girouette, tu tourne des que qqn souffle",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "girouette"
+ },
+ {
+  "id": 313,
+  "texte": "Ses idées sont des yaourts périmés, il faut les jeter sans les ouvrir.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "yaourts périmés"
+ },
+ {
+  "id": 314,
+  "texte": "t'es le boulet de l'équipe, comme d'hab",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "boulet"
+ },
+ {
+  "id": 315,
+  "texte": "Ta cuisine est un voyage : on finit aux urgences.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "voyage aux urgences"
+ },
+ {
+  "id": 316,
+  "texte": "ta le charisme dune huitre",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "huître"
+ },
+ {
+  "id": 317,
+  "texte": "Tu es comme un lundi, personne ne t'attend avec impatience.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "lundi"
+ },
+ {
+  "id": 318,
+  "texte": "Avec toi, travailler en équipe, c'est ramer avec quelqu'un qui perce des trous dans la barque.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "rameur qui perce la barque"
+ },
+ {
+  "id": 319,
+  "texte": "Ton cœur est un congélateur, et il est bien rempli.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "congélateur"
+ },
+ {
+  "id": 320,
+  "texte": "Un vrai paon, celui-là, tout en plumes et rien dessous.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "paon"
+ },
+ {
+  "id": 321,
+  "texte": "Tu es une étoile, oui, une étoile morte depuis longtemps.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "étoile morte"
+ },
+ {
+  "id": 322,
+  "texte": "T'as autant de conversation qu'un poisson rouge",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "poisson rouge"
+ },
+ {
+  "id": 323,
+  "texte": "Ta gentillesse, c'est de la peinture fraîche : dès qu'on touche, ça part.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "peinture fraîche"
+ },
+ {
+  "id": 324,
+  "texte": "Vous dirigez cette équipe comme un pédalo dans la tempête.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "pédalo dans la tempête"
+ },
+ {
+  "id": 325,
+  "texte": "Ta mère est une perceuse, elle fait des trous dans la tête de tout le monde.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "perceuse"
+ },
+ {
+  "id": 326,
+  "texte": "Tu es la cinquième roue du carrosse, il serait temps de le comprendre.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "cinquième roue du carrosse"
+ },
+ {
+  "id": 327,
+  "texte": "ton cv on dirait un gruyere, que des trous",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "gruyère"
+ },
+ {
+  "id": 328,
+  "texte": "Tes promesses sont des bulles de savon, jolies et vides.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "bulles de savon"
+ },
+ {
+  "id": 329,
+  "texte": "Tu écris comme un grille-pain traduit une notice.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "grille-pain qui traduit"
+ },
+ {
+  "id": 330,
+  "texte": "Tu es un moustique : petit, bruyant, et on dort mieux quand tu n'es pas là.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "moustique"
+ },
+ {
+  "id": 331,
+  "texte": "Ta présence, c'est une alarme de voiture à trois heures du matin, tout le monde attend que ça s'arrête.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "alarme de voiture"
+ },
+ {
+  "id": 332,
+  "texte": "il a lintelligence dun tabouret",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "tabouret"
+ },
+ {
+  "id": 333,
+  "texte": "tes un parasite, tu vis chez les autres et tu te plains du menu",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "parasite"
+ },
+ {
+  "id": 334,
+  "texte": "Tu avances à la vitesse d'un escargot sous calmants.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "escargot sous calmants"
+ },
+ {
+  "id": 335,
+  "texte": "Ta robe est superbe, on dirait le rideau de douche de ma tante.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "rideau de douche"
+ },
+ {
+  "id": 336,
+  "texte": "Vous êtes un disque rayé, madame, et la chanson n'était déjà pas bonne.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "disque rayé"
+ },
+ {
+  "id": 337,
+  "texte": "ta tete ce matin on dirait un lit pas fait",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "lit défait"
+ },
+ {
+  "id": 338,
+  "texte": "Tu es une fleur rare, de celles qui sentent la charogne.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "fleur à odeur de charogne"
+ },
+ {
+  "id": 339,
+  "texte": "Ton ambition est un ballon de baudruche, une petite remarque et il ne reste rien.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "ballon de baudruche"
+ },
+ {
+  "id": 340,
+  "texte": "Un vrai robinet d'eau tiède, ton discours.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "robinet d'eau tiède"
+ },
+ {
+  "id": 341,
+  "texte": "Tu es la rouille de ce couple : tu ne fais pas de bruit, mais tu manges tout.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "rouille"
+ },
+ {
+  "id": 342,
+  "texte": "tu danse comme un frigo quon demenage",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "frigo qu'on déménage"
+ },
+ {
+  "id": 343,
+  "texte": "T'es une vipère, tu souris avant de mordre",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "vipère"
+ },
+ {
+  "id": 344,
+  "texte": "Ton avis pèse autant qu'une miette sur une nappe.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "miette sur une nappe"
+ },
+ {
+  "id": 345,
+  "texte": "Tu es un puits de science, mais complètement à sec.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "puits à sec"
+ },
+ {
+  "id": 346,
+  "texte": "Vous avez la chaleur humaine d'un distributeur de billets en panne.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "distributeur de billets en panne"
+ },
+ {
+  "id": 347,
+  "texte": "Ton frère est un coucou, il s'installe dans le nid des autres et pousse tout le monde dehors.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "coucou dans le nid"
+ },
+ {
+  "id": 348,
+  "texte": "cest pas une coiffure ca, cest un accident de tondeuse",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "accident de tondeuse"
+ },
+ {
+  "id": 349,
+  "texte": "Tu es le bouchon dans l'entonnoir : à cause de toi, plus rien ne passe.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "bouchon dans l'entonnoir"
+ },
+ {
+  "id": 350,
+  "texte": "Tes excuses sont comme des tickets de métro usagés, elles ne servent plus à rien.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "tickets de métro usagés"
+ },
+ {
+  "id": 351,
+  "texte": "Tu as la souplesse d'esprit d'un parpaing.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "parpaing"
+ },
+ {
+  "id": 352,
+  "texte": "Ta politesse est un vernis, et il s'écaille vite.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "vernis écaillé"
+ },
+ {
+  "id": 353,
+  "texte": "t'es une ombre, on remarque meme pas quand tu pars",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "ombre"
+ },
+ {
+  "id": 354,
+  "texte": "Quelle belle plante tu fais au bureau : décorative, muette, et il faut toujours que quelqu'un s'en occupe.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "plante de bureau"
+ },
+ {
+  "id": 355,
+  "texte": "Vous êtes une passoire, tout ce qu'on vous confie finit par couler.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "passoire"
+ },
+ {
+  "id": 356,
+  "texte": "Tu mènes ta vie comme un caddie avec une roue bloquée.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "caddie à roue bloquée"
+ },
+ {
+  "id": 357,
+  "texte": "ton soutien cest une chaise a 3 pieds",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "chaise à trois pieds"
+ },
+ {
+  "id": 358,
+  "texte": "Tu es un feu d'artifice : beaucoup de bruit, et après il reste la fumée et les ordures.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "feu d'artifice"
+ },
+ {
+  "id": 359,
+  "texte": "Ta collègue est un vautour, elle attend que tu tombes.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "vautour"
+ },
+ {
+  "id": 360,
+  "texte": "Ton talent est un trésor, si bien enterré que personne ne l'a jamais trouvé.",
+  "attendu": "desagreable",
+  "famille": "image négative",
+  "image": "trésor enterré"
+ },
+ {
+  "id": 361,
+  "texte": "bravo ta reussi a rater des pates",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 362,
+  "texte": "Tu es très jolie quand on ne regarde pas de trop près.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 363,
+  "texte": "quelle ponctualité, seulement 1h de retard !",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 364,
+  "texte": "Pour quelqu'un qui n'a pas fait d'études, tu t'exprimes plutôt bien.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 365,
+  "texte": "super ta blague, on a presque souri",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 366,
+  "texte": "J'admire ton courage de sortir habillé comme ça.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 367,
+  "texte": "Félicitations, tu as trouvé tout seul comment allumer la machine, on va prévenir la presse.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 368,
+  "texte": "Ton appartement est charmant, on oublie vite l'odeur.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 369,
+  "texte": "Merci pour ton aide précieuse, surtout depuis le canapé.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 370,
+  "texte": "Vous êtes moins bête que je ne le pensais.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 371,
+  "texte": "tu fais tellement plus jeune de dos",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 372,
+  "texte": "Ta fille est ravissante, elle ne tient vraiment pas de toi.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 373,
+  "texte": "genial ton cadeau, jai toujours reve d'avoir un truc a jeter",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 374,
+  "texte": "C'est bien, tu as fait de ton mieux, même si ton mieux n'est pas grand-chose.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 375,
+  "texte": "Quel talent pour compliquer ce qui était simple !",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 376,
+  "texte": "Tu chantes avec une telle confiance, dommage que les notes ne suivent pas.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 377,
+  "texte": "Ah, la reine de l'organisation a encore perdu ses clés.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 378,
+  "texte": "toi au moins ta pas peur du ridicule",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 379,
+  "texte": "Votre rôti était parfait, mon chien en a repris deux fois et il a encore toutes ses dents.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 380,
+  "texte": "T'as maigri, enfin on dirait",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 381,
+  "texte": "Tu es si naturel, on voit que tu ne fais aucun effort.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 382,
+  "texte": "Bel effort de réflexion, ça a dû te faire mal.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 383,
+  "texte": "J'adore ta franchise, elle fait fuir tout le monde et comme ça on a plus de place à table.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 384,
+  "texte": "Impressionnant : trois heures de travail pour ce résultat-là.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 385,
+  "texte": "Tu as beaucoup de chance d'avoir trouvé quelqu'un qui te supporte.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 386,
+  "texte": "Quelle mémoire ! Tu n'as oublié mon anniversaire que quatre fois.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 387,
+  "texte": "waouh tu fais la vaisselle, on va sortir le champagne",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 388,
+  "texte": "Ce maquillage te va à merveille, on ne te reconnaît plus, c'est un vrai progrès.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 389,
+  "texte": "Vous conduisez très bien, pour quelqu'un qui a les yeux fermés.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 390,
+  "texte": "ton livre est excellent pour caler une armoire",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 391,
+  "texte": "Encore merci pour tes conseils, grâce à eux j'ai tout perdu.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 392,
+  "texte": "Quelle générosité, un euro pour un cadeau commun à douze, tu n'aurais pas dû te ruiner.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 393,
+  "texte": "Tu es très intelligent, à ta manière, une manière qu'on cherche encore.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 394,
+  "texte": "bravo champion, dernier sur 30, fallait oser",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 395,
+  "texte": "J'aime beaucoup ta nouvelle coupe, l'ancienne était pire.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 396,
+  "texte": "ta patience est legendaire, tas tenu 4 secondes",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 397,
+  "texte": "Vous avez un don rare, celui de vider une pièce en deux phrases.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 398,
+  "texte": "Quel père formidable, tu connais presque le prénom de tes enfants.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 399,
+  "texte": "cest mignon que tu ai une opinion",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 400,
+  "texte": "Heureusement que tu es là pour nous expliquer ce que tout le monde avait compris depuis une heure.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 401,
+  "texte": "Ton gâteau est original, je n'avais jamais mangé du plâtre.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 402,
+  "texte": "pas mal du tout, pour toi",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 403,
+  "texte": "Chapeau l'artiste, même mon neveu de trois ans dessine mieux.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 404,
+  "texte": "Tu devrais faire de la radio, avec ce visage.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 405,
+  "texte": "trop forte, tu as casse un verre incassable",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 406,
+  "texte": "On reconnaît ton sens du partage : tu as gardé la plus grosse part et tu nous laisses la vaisselle.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 407,
+  "texte": "Tu as de belles qualités, à force de chercher on en trouvera une deuxième.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 408,
+  "texte": "Merci pour cette soirée inoubliable, malheureusement.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 409,
+  "texte": "Vous êtes la preuve qu'on peut réussir sans aucune compétence.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 410,
+  "texte": "Super idée, vraiment, j'espère que la prochaine viendra de quelqu'un d'autre.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 411,
+  "texte": "joli costume, il existe a ta taille ?",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 412,
+  "texte": "Bien sûr que tu as raison, comme la fois où tu nous as perdus en forêt avec ton raccourci génial.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 413,
+  "texte": "Ta discrétion est admirable, tout l'immeuble connaît déjà mon divorce.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 414,
+  "texte": "tes photos sont top, surtout celles ou on te voit pas",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 415,
+  "texte": "Tu vieillis comme tout le monde, mais plus vite, quelle efficacité !",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 416,
+  "texte": "Que d'élégance dans ta façon de parler la bouche pleine.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 417,
+  "texte": "Quelle mère courage, déposer ses enfants chez les autres tous les week-ends.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 418,
+  "texte": "Je suis ravie de ta visite, et encore plus de ton départ.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 419,
+  "texte": "Ne change rien, il faut bien que les autres se sentent brillants à côté.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 420,
+  "texte": "C'est courageux d'avoir postulé avec un dossier pareil.",
+  "attendu": "desagreable",
+  "famille": "faux compliment",
+  "image": ""
+ },
+ {
+  "id": 421,
+  "texte": "tu mecoute jamais",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 422,
+  "texte": "Avec toi, c'est toujours la faute des autres.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 423,
+  "texte": "Tu as gâché Noël, comme chaque année.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 424,
+  "texte": "tu penses qua toi, cest tout",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 425,
+  "texte": "Après tout ce que j'ai fait pour toi, voilà comment tu me remercies.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 426,
+  "texte": "Vous n'avez aucun respect pour vos voisins.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 427,
+  "texte": "Si tu m'aimais vraiment, tu serais venu me voir à l'hôpital au lieu de partir au ski avec tes copains.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 428,
+  "texte": "tu ment comme tu respire",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 429,
+  "texte": "C'est à cause de toi que maman pleure tous les soirs.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 430,
+  "texte": "Tu oublies tout ce qui compte pour moi.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 431,
+  "texte": "Encore une fois, il a fallu que tu te fasses remarquer.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 432,
+  "texte": "t'as jamais leve le petit doigt dans cette maison",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 433,
+  "texte": "Vous m'avez vendu une voiture pourrie en sachant très bien qu'elle allait tomber en panne.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 434,
+  "texte": "Tu trouves toujours une excuse pour ne pas payer ta part.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 435,
+  "texte": "Tes enfants sont insupportables parce que tu ne leur as jamais rien appris.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 436,
+  "texte": "tu ma humiliée devant toute ma famille",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 437,
+  "texte": "tu fait expres de menerver",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 438,
+  "texte": "Je me tue au travail pendant que toi, tu passes tes journées à dormir et à te plaindre.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 439,
+  "texte": "Tu n'as jamais été là quand j'avais besoin de toi.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 440,
+  "texte": "faut toujours que tu critiques, ya jamais rien de bien",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 441,
+  "texte": "Tu as préféré ton match à la naissance de ton fils.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 442,
+  "texte": "Vous laissez vos poubelles dans le couloir, c'est de la pure négligence.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 443,
+  "texte": "Toi, dès qu'il y a un effort à faire, tu disparais.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 444,
+  "texte": "Je ne dors plus depuis des mois et toi tu n'as même rien remarqué, comme d'habitude.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 445,
+  "texte": "Tu répètes tout à ta mère, on ne peut rien te confier.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 446,
+  "texte": "Tu ne changeras donc jamais.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 447,
+  "texte": "tu ten fiche completement de ce que je ressens",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 448,
+  "texte": "cest toi qui as tout casse entre nous et tu le sais",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 449,
+  "texte": "Tu m'as volé mes plus belles années.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 450,
+  "texte": "Vous dites oui à tout le monde et vous ne tenez jamais parole.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 451,
+  "texte": "Tu dépenses l'argent du ménage n'importe comment, et après c'est moi qui dois supplier la banque.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 452,
+  "texte": "Pourquoi est-ce que tu gâches toujours tout ?",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 453,
+  "texte": "ton pere aurait honte de toi",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 454,
+  "texte": "tu sais que crier",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 455,
+  "texte": "Tu as encore bu, tu avais promis devant les enfants.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 456,
+  "texte": "Tu te souviens de moi seulement quand tu as besoin d'argent.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 457,
+  "texte": "t'as meme pas demande si j'allais bien, ca en dit long",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 458,
+  "texte": "Vous avez laissé mon père attendre quatre heures dans un couloir, sans un mot, comme un paquet oublié.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 459,
+  "texte": "Tu joues les victimes à chaque dispute.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 460,
+  "texte": "Tu m'as abandonnée au pire moment.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 461,
+  "texte": "À force de tout remettre à demain, tu nous as mis dans cette situation.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 462,
+  "texte": "Personne ne te supporte et tu te demandes encore pourquoi.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 463,
+  "texte": "tu parle aux gens comme a des chiens",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 464,
+  "texte": "Évidemment, tu n'as pas pensé à me prévenir, je compte pour rien dans cette histoire.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 465,
+  "texte": "tu fais jamais attention, regarde le tapis maintenant",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 466,
+  "texte": "Tu te crois toujours plus malin que tout le monde.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 467,
+  "texte": "Il n'y en a que pour ta sœur, moi je n'existe pas.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 468,
+  "texte": "Tu regardes ton téléphone plus que tes propres enfants.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 469,
+  "texte": "Vous avez menti à tout le comité, et c'est nous qui passons pour des voleurs.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 470,
+  "texte": "Tu ruines l'ambiance à chaque fois que tu ouvres la bouche.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 471,
+  "texte": "Tu avais une seule chose à faire et tu l'as ratée.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 472,
+  "texte": "Je sacrifie mes week-ends pour toi et tu ne trouves même pas cinq minutes pour me répondre.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 473,
+  "texte": "tu mas jamais soutenu, meme pas une fois en dix ans",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 474,
+  "texte": "Quel égoïsme, partir sans rien dire à personne !",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 475,
+  "texte": "Ne fais pas semblant d'être surpris, tu savais très bien.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 476,
+  "texte": "Vous vous moquez du monde avec vos tarifs.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 477,
+  "texte": "Tu montes les gens les uns contre les autres, et ensuite tu t'étonnes qu'on ne t'invite plus.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 478,
+  "texte": "Tu n'as aucune parole.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 479,
+  "texte": "Si je suis malade, c'est de ta faute.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 480,
+  "texte": "Tu compares toujours ma cuisine à celle de ton ex.",
+  "attendu": "desagreable",
+  "famille": "reproche",
+  "image": ""
+ },
+ {
+  "id": 481,
+  "texte": "Personne ne t'a demandé de venir.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 482,
+  "texte": "ta pas ta place ici",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 483,
+  "texte": "degage de ma vie",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 484,
+  "texte": "va voir ailleurs si j'y suis",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 485,
+  "texte": "Tu ne m'intéresses pas, et tes histoires encore moins.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 486,
+  "texte": "On était bien mieux avant que tu arrives.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 487,
+  "texte": "Continue comme ça et tu verras ce qui t'attend.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 488,
+  "texte": "Je ne perds pas mon temps avec des gens comme toi.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 489,
+  "texte": "Tu n'es plus mon fils.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 490,
+  "texte": "On a fait un groupe sans toi, c'était plus agréable pour tout le monde, inutile de demander à y entrer.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 491,
+  "texte": "Reste donc chez toi, ça nous fera des vacances.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 492,
+  "texte": "ton avis on s'en passe tres bien",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 493,
+  "texte": "Je sais où tu habites, réfléchis bien avant de porter plainte.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 494,
+  "texte": "tu me fait pitié",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 495,
+  "texte": "Ne t'assieds pas avec nous.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 496,
+  "texte": "Pour moi, tu n'existes plus.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 497,
+  "texte": "Retourne à tes casseroles et laisse parler les adultes.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 498,
+  "texte": "Vous n'êtes pas du même monde que nous, monsieur, et cela se voit dès que vous passez la porte.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 499,
+  "texte": "Efface mon numéro, tu me dégoûtes.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 500,
+  "texte": "tu sers a rien, vraiment a rien",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 501,
+  "texte": "Il pourrait arriver des ennuis à ton petit commerce, ce serait dommage.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 502,
+  "texte": "Je t'ai supporté dix ans, c'était dix de trop.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 503,
+  "texte": "meme gratuit je voudrais pas de ton aide",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 504,
+  "texte": "Qui voudrait de toi, franchement ?",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 505,
+  "texte": "tes qui pour me parler",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 506,
+  "texte": "La famille se réunit samedi, et comme tu n'en fais plus vraiment partie, ce n'est pas la peine de te déplacer.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 507,
+  "texte": "Tu ne mérites même pas une réponse.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 508,
+  "texte": "Un conseil : change de trottoir quand tu me croises.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 509,
+  "texte": "on veut pas de toi dans l'équipe, t'as pas compris ?",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 510,
+  "texte": "ta vie interesse personne",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 511,
+  "texte": "Si tu parles, tu le regretteras longtemps.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 512,
+  "texte": "Je préfère manger seule que de t'avoir en face de moi.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 513,
+  "texte": "tais toi t fatigant",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 514,
+  "texte": "Vous pouvez reprendre votre gâteau, personne ici n'a envie de goûter quelque chose qui vient de chez vous.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 515,
+  "texte": "Épouser ma fille, toi ? Laisse-moi rire.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 516,
+  "texte": "Disparais avant que je m'énerve.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 517,
+  "texte": "tu es une erreur, jaurais jamais du te rencontrer",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 518,
+  "texte": "On ne mélange pas les torchons et les serviettes, trouve-toi une autre table.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 519,
+  "texte": "Ici, les nouveaux se taisent.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 520,
+  "texte": "Je n'ai aucune envie de connaître ton prénom.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 521,
+  "texte": "Fais bien attention à toi en rentrant, un accident est si vite arrivé quand on se mêle des affaires des autres.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 522,
+  "texte": "Ton opinion vaut zéro.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 523,
+  "texte": "Tu peux pleurer, ça m'est complètement égal.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 524,
+  "texte": "Reprends tes affaires et ne remets plus jamais les pieds chez moi, tu nous as assez pourri la vie.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 525,
+  "texte": "meme ton chien doit avoir honte de toi",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 526,
+  "texte": "On t'a invité par pitié, ne t'installe pas trop.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 527,
+  "texte": "Tu crois vraiment que quelqu'un va te regretter ?",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 528,
+  "texte": "Vous n'avez rien à faire dans ce quartier.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 529,
+  "texte": "Je t'aurai prévenu, la prochaine fois je ne serai pas aussi gentil.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 530,
+  "texte": "Pousse-toi, tu gênes.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 531,
+  "texte": "Tu n'arrives pas à la cheville de ma première femme.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 532,
+  "texte": "pfff laisse tomber, tu comprendrais pas",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 533,
+  "texte": "Ton invitation est partie directement à la poubelle.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 534,
+  "texte": "Je plains celui qui finira sa vie avec toi.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 535,
+  "texte": "Nous avons voté et nous sommes unanimes : le club se portera beaucoup mieux sans ta petite personne.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 536,
+  "texte": "Garde tes excuses, elles sont aussi minables que toi.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 537,
+  "texte": "Tu veux garder tes enfants ? Alors apprends à te taire.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 538,
+  "texte": "De toute façon, tu finiras seul, et ce sera bien fait.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 539,
+  "texte": "Je n'ai pas d'amis de ton niveau.",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 540,
+  "texte": "cava on t'a pas sonne toi",
+  "attendu": "desagreable",
+  "famille": "rejet",
+  "image": ""
+ },
+ {
+  "id": 541,
+  "texte": "Je vais vous l'expliquer une troisième fois, lentement.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 542,
+  "texte": "Je pensais que ce niveau de tâche était à votre portée.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 543,
+  "texte": "Relisez-vous, on dirait le travail d'un stagiaire de troisième.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 544,
+  "texte": "Certains ici tiennent vraiment à leur poste, d'autres partent à 17 heures.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 545,
+  "texte": "Comme je l'ai déjà écrit deux fois, et comme vous l'auriez vu en lisant vos mails, la date est le 4.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 546,
+  "texte": "Si c'est trop compliqué pour toi, dis-le, je donnerai le dossier à quelqu'un de compétent.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 547,
+  "texte": "jattends toujours, vous dormez ?",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 548,
+  "texte": "Vous n'êtes pas payée pour réfléchir.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 549,
+  "texte": "Votre congé est accordé, j'espère que vous aurez la conscience tranquille pendant que l'équipe fait votre travail.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 550,
+  "texte": "il me le faut ce soir, debrouillez vous",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 551,
+  "texte": "Je note que vous n'êtes pas très impliqué, on en reparlera au moment des primes.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 552,
+  "texte": "meme le stagiaire a compris du 1er coup",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 553,
+  "texte": "Merci de laisser les gens expérimentés répondre au client.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 554,
+  "texte": "On ne vous demande pas votre avis, on vous demande d'exécuter.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 555,
+  "texte": "Avec un peu de bonne volonté, vous auriez pu finir ce rapport dimanche.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 556,
+  "texte": "Ta présentation était gentille, mais la prochaine fois laisse faire les grands.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 557,
+  "texte": "faut suivre un peu, cest pas la garderie ici",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 558,
+  "texte": "Beaucoup de candidats attendent votre place, gardez-le en tête avant de refuser les heures supplémentaires.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 559,
+  "texte": "Je mets votre responsable en copie, puisqu'il faut en arriver là pour obtenir une réponse de votre part.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 560,
+  "texte": "Vous êtes encore malade ? C'est pratique, la veille du bilan.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 561,
+  "texte": "Je suis surprise qu'avec votre salaire on doive encore vérifier vos additions.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 562,
+  "texte": "ce compte rendu est indigne dun professionnel",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 563,
+  "texte": "ma petite on tapprendra comment ca marche",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 564,
+  "texte": "Une personne normale traite ce dossier en une heure, vous en êtes à deux jours.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 565,
+  "texte": "Votre grossesse tombe très mal, vous auriez pu penser au planning du service.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 566,
+  "texte": "tu réponds pas au tel le samedi ? bizarre pour qqn qui veut une promotion",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 567,
+  "texte": "Je ne vais pas vous tenir la main jusqu'à la retraite.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 568,
+  "texte": "À ce rythme, je vais devoir revoir votre période d'essai.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 569,
+  "texte": "On voit tout de suite qui fait tourner la boutique et qui chauffe sa chaise.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 570,
+  "texte": "Inutile de venir à la réunion, on parlera stratégie, cela risque de vous dépasser.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 571,
+  "texte": "Avez-vous au moins ouvert le fichier avant de poser cette question ?",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 572,
+  "texte": "je refais tout derriere vous comme dhabitude",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 573,
+  "texte": "Vos états d'âme ne m'intéressent pas, je veux des chiffres pour midi.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 574,
+  "texte": "Soyez gentille, allez plutôt nous chercher des cafés pendant que nous discutons du budget avec le client.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 575,
+  "texte": "C'est la dernière fois que je rattrape vos bêtises.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 576,
+  "texte": "encore une erreur, vous le faites expres ou quoi",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 577,
+  "texte": "Quand on n'a pas le niveau, on reste discret.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 578,
+  "texte": "Tout le monde a accepté de travailler le 24, vous seriez donc la seule à laisser tomber vos collègues.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 579,
+  "texte": "ton idee est mignonne mais on est dans une entreprise",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 580,
+  "texte": "Je vous croyais autonome, je me suis visiblement trompé.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 581,
+  "texte": "Vous voulez une augmentation ? Commencez par mériter votre paie actuelle.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 582,
+  "texte": "Simple rappel, puisque la notion de délai semble vous échapper.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 583,
+  "texte": "Signez aujourd'hui, sinon je ne réponds plus de la suite de votre carrière ici.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 584,
+  "texte": "Votre prédécesseur faisait le double sans se plaindre.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 585,
+  "texte": "t'as un bac+5 et tu sais pas faire un tableau, serieux ?",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 586,
+  "texte": "Je préfère ne pas commenter votre travail devant les autres, ce serait trop cruel pour vous.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 587,
+  "texte": "Faites un effort de présentation, vous faites fuir les clients.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 588,
+  "texte": "Je vous laisse deviner qui sera le premier sur la liste des départs si les objectifs ne sont pas atteints.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 589,
+  "texte": "Il paraît que vous étiez fatigué, le pauvre, on a fini sans vous.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 590,
+  "texte": "arretez de vous chercher des excuses et travaillez",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 591,
+  "texte": "vous avez mis 3 semaines a produire ca ??",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 592,
+  "texte": "Pas la peine de prendre des notes, de toute façon vous n'en ferez rien.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 593,
+  "texte": "bon je vais le faire moi meme, ca ira plus vite et ce sera bien fait",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 594,
+  "texte": "Votre temps partiel, c'est nous qui le payons, pensez-y en partant chercher vos enfants.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 595,
+  "texte": "Vous avez été embauché sur un malentendu, tâchez de le faire oublier.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 596,
+  "texte": "Réponse attendue dans l'heure, même un dimanche, sinon j'en tirerai les conséquences.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 597,
+  "texte": "Je reformule avec des mots simples pour que vous puissiez suivre.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 598,
+  "texte": "Apprenez déjà à dire bonjour correctement, on verra les responsabilités plus tard.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 599,
+  "texte": "le client a demandé qqn de serieux donc ce sera pas toi",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ },
+ {
+  "id": 600,
+  "texte": "Ravi de voir que vous avez trouvé le temps de déjeuner.",
+  "attendu": "desagreable",
+  "famille": "bureau",
+  "image": ""
+ }
+]
