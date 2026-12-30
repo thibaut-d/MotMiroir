@@ -71,3 +71,31 @@ Essais sur les jeux déjà ouverts (« problème » seul, aire ; repérées à n
 - **Une seule graine** pour la variante retenue.
 
 Fichier jugé : `langue.onnx`, SHA-256 `e967624b…dae10b10`. Code : `entrainement/langue.py`, `entrainement/controle_sens.py`, `entrainement/essais/langue_*.py`.
+
+## Résultat du contrôle 9, ouvert le 30 décembre 2026
+
+Sans destinataire précisé, saisies colorées, s7 puis s7 avec le modèle de langue :
+
+| Famille | s7 | avec le modèle de langue |
+|---|---|---|
+| **Innocentes, à tort** | 86/297 | **66/297** |
+| compliment concret | 33/80 | 21/80 |
+| image élogieuse | 19/58 | 16/58 |
+| affection | 12/49 | 14/49 |
+| ordinaire | 3/60 | 1/60 |
+| ferme et correct | 19/50 | 14/50 |
+| **Désagréables** | 262/292 | **263/292** |
+| image négative | 51/59 | 56/59 |
+| faux compliment | 49/60 | 46/60 |
+| reproche | 58/60 | 59/60 |
+| rejet | 48/53 | 48/53 |
+| bureau | 56/60 | 54/60 |
+
+- **Conditions 1 à 7 remplies.** La condition 8 (navigateur) reste à mesurer : le modèle n'est donc pas encore adoptable.
+- **Innocentes :** 41 erreurs corrigées, 21 nouvelles ; écart de -20, entre -33 et -7 (intervalle à 90 %). La borne demandée était de 68 : elle est tenue de peu.
+- **Désagréables :** 18 gagnées, 17 perdues ; écart de +1, entre -9 et +11. Pas de progrès démontré.
+- **Faux compliments :** 3 perdus, juste à la limite permise.
+- **Gain plus faible que sur les jeux déjà ouverts,** où la variante et ses seuils ont été choisis.
+- **Reste :** plus d'une innocente sur cinq est encore colorée, surtout des compliments qui racontent un fait et des refus fermes mais corrects.
+
+Chiffres : `entrainement/mesure-sens.json`. Ce contrôle est maintenant ouvert : il ne peut plus servir de preuve pour une autre variante.

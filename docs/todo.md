@@ -77,7 +77,9 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [ ] Réduire les fausses alertes sur les phrases longues, surtout au-delà de 45 mots.
 - [ ] Agrandir la base de test des phrases longues : avec 228 problèmes, l'incertitude est de 5 points de chaque côté.
 - [x] Essai des vecteurs de mots refait avec la base enrichie : un petit réseau ajouté à s7 trie mieux sur les six jeux déjà ouverts. Voir `docs/superpowers/specs/2026-12-30-sens-des-mots-design.md`.
-- [ ] Choisir entre ce réseau (V) et un petit modèle de langue français (T, téléchargements à accorder), puis ouvrir une seule fois le contrôle neuf `controle-saisies9`. Contrôle rédigé et étiqueté à l'aveugle, encore fermé : aucun modèle n'a été mesuré dessus.
+- [x] Petit modèle de langue (T) retenu pour la couleur, contrôle 9 ouvert le 30 décembre 2026 : conditions 1 à 7 remplies, innocentes colorées 66 contre 86 sur 297, désagréables 263 contre 262 sur 292. Même règle.
+- [ ] Condition 8, navigateur : moteur d'exécution, taille totale, vitesse, mêmes teintes qu'en Python, chargement après l'affichage. Puis décision du porteur sur l'adoption et la mise en ligne.
+- [ ] Prochain lot : compliments qui racontent un fait, refus fermes et corrects, petits mots d'affection.
 - [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF : il décrit encore les anciens indices.
 
 ## Ménage, avec accord du porteur
