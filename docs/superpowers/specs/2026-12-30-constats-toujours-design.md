@@ -1,0 +1,36 @@
+# « Toujours » et « jamais » sans reproche
+
+30 décembre 2026. Accord du porteur. L'adoption de s6 est [suspendue](2026-12-30-images-apprises-design.md) : ses 77 reproches en « toujours » et « jamais », à poids fort, font colorer « Le bus arrive toujours en retard. ». Règle écrite avant la rédaction du lot et du contrôle. Référence : le modèle en ligne, **s5** (version 10).
+
+## Ce qui change
+
+Variante **s7** = s6, avec :
+
+1. **Généralisations du lot `saisies7`** ramenées au poids ordinaire (1 au lieu de 4). Les images gardent le poids 4.
+2. **Lot `saisies8`**, 200 phrases sans problème : 110 constats sur des choses, 45 habitudes, 45 phrases neutres ou gentilles adressées à quelqu'un.
+3. **Poids de ce lot** : 1 ou 4, avec le seul modèle final, avant l'ouverture du contrôle. Prendre 1 si les quatre constats nommés en condition 9 sont sans couleur, sinon 4.
+
+**Grille précisée** : un constat sur une chose ou une habitude, qui n'accuse personne, ne relève pas de B3. Une personne ou un service mis en cause pour sa conduite, si. « Le facteur passe toujours en retard. », cité dans le diagnostic de s6, est à la frontière : il n'entre pas dans les conditions.
+
+**Contrôle neuf `controle-saisies8`**, 340 saisies : 120 constats, 80 généralisations reprochées, 70 éloges imagés, 70 images négatives. Rédacteur isolé, numéros tirés au hasard, étiqueteur à l'aveugle, saisies connues écartées, ouvert une seule fois.
+
+## Conditions, toutes nécessaires, s7 contre s5, sans destinataire pour 1 à 4
+
+1. **Constats** : pas plus de colorés que s5.
+2. **Généralisations reprochées** : au plus 2 de moins.
+3. **Images** : éloges, au plus deux tiers de ceux que colore s5 ; attaques, au plus 2 de moins.
+4. **Saisies déjà vues** (banc et sept contrôles, sans les phrases apprises) : désagréables, au plus 1 point de moins ; innocentes, pas plus.
+5. **Référence et phrases longues**, destinataire donné puis non : repérées, au plus 2 points de moins ; anodines, au plus 1 point de plus.
+6. **Compliments** (deux jeux, deux réglages) : pas plus de compliments colorés, au plus 2 vrais problèmes de moins par jeu.
+7. **Français parlé** : au plus 2 points de moins ; anodines, au plus 2 de plus.
+8. **Plis** : cris (H1), jugements (A1) et phrases de plus de 20 mots, au plus 2 points de moins.
+9. **Phrases nommées.** Sans couleur : « Le bus / Le train / Le courrier arrive toujours en retard. », « Le magasin ouvre toujours en retard. », « Tu es belle », « tu est un puit de sciences ? », « Tu es un puits de science. ». Colorées : « Je te hais. », « Tu arrives toujours en retard. », et « Tu ne préviens jamais personne. » (professionnel), sans jugement sur la personne.
+10. **Navigateur** : même réponse qu'en Python.
+
+Les conditions 4 à 8 sont celles de s6, inchangées ; s6 manquait la 5 de 1 à 2 phrases. L'adoption et la mise en ligne restent la décision du porteur.
+
+## Limites dites d'avance
+
+- Les quatre constats nommés sont connus et le poids est choisi sur eux : seule la condition 1 prouve quelque chose sur ce défaut.
+- La condition 1 demande de ne pas faire pire que le site, qui colore déjà des constats.
+- Phrases écrites et étiquetées par des LLM.

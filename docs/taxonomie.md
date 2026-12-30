@@ -504,6 +504,7 @@ La famille B regroupe les phrases qui présentent comme un fait ce qui est une i
   - La généralisation sur un groupe auquel appartient le destinataire (« vous, les propriétaires… »).
 - **N'inclut pas.**
   - Un « toujours » exact et vérifiable (« le bus passe toujours à 8 h 10 ») : 0 [ROSENBERG-2015, p. 31]. Un absolu borné à une série précise (« à chacun de mes trois appels cette semaine ») : 0, P1 possible. Un absolu non borné qui porte sur un service ou une procédure, et peut être exact (« à chaque appel, on me renvoie vers un autre service ») : B3 gravité 1. Sur la conduite du destinataire, l'absolu non borné garde la gravité de la fiche.
+  - Un constat sur une chose, un horaire ou une habitude, qui n'accuse personne et ne plaint pas un mauvais traitement (« le bus arrive toujours en retard », « il pleut toujours le lundi ») : 0. Dès qu'une personne ou un service est mis en cause pour sa conduite (« la mairie ne répond jamais »), le critère s'applique.
   - Une fréquence réelle et datée (« c'est la troisième fois ce mois-ci ») : P1.
   - Le « tout le monde pense comme moi », qui invoque des tiers pour appuyer un avis : F4. Si un absolu sur la personne est aussi présent, F4 et B3.
   - La prédiction (« ça finira toujours mal ») : B4.
