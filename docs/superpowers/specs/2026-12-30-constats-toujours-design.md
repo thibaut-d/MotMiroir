@@ -44,6 +44,8 @@ Avec les 200 phrases, la condition 9 échoue aux deux poids, sur le seul modèle
 
 **Changement** : 60 constats de plus dans `saisies8` (`redaction-2.json`), écrits avec les mots des reproches (« en retard », « arrive », « ouvre », « commence », « répond », « marche »…). Bus, train, courrier et magasin en sont exclus, pour que les phrases nommées ne soient pas apprises par cœur. Toute phrase trop proche du contrôle est retirée du lot. Le poids se choisit de nouveau, 1 puis 4, par la même règle. Les conditions ne changent pas. Si aucun poids ne remplit la condition 9, le contrôle reste fermé et s7 est refusée.
 
+**Choix après le complément** (260 phrases) : **poids 1**. Bus 0,17, train 0,23, courrier 0,29, magasin 0,25 : sans couleur. « Tu arrives toujours en retard. » passe de 0,84 (s5) à 0,73 et reste coloré ; au poids 4, il tomberait à 0,56.
+
 ## Limites dites d'avance
 
 - Les quatre constats nommés sont connus et le poids est choisi sur eux : seule la condition 1 prouve quelque chose sur ce défaut.
