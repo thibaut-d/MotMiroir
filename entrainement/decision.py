@@ -26,7 +26,7 @@ RECOURS = {"N+llm+ajout-i": (0.5, 1), "N+llm+ajout-j": (0.5, 1.5)}  # corpus, aj
 # Français parlé, en plus des précédentes : nommer le problème, pas seulement le repérer.
 PARLEES = {"N+llm+ajout-k": (0.5, 1), "N+llm+ajout-l": (0.5, 1.5),  # corpus, ajout
            "N+llm+ajout-m": (0.5, 1), "N+llm+ajout-n": (0.5, 1.5)}
-ENRICHI = "N+llm+ajout-s5"  # modèle livré : ajout-y, appris avec et sans destinataire, plus les jugements et les saisies courtes, les dernières à poids fort ; listes d'injures et d'éloges en plus (injures.py, eloges.py)
+ENRICHI = "N+llm+ajout-s7"  # modèle livré : ajout-y, appris avec et sans destinataire, plus les jugements, les saisies courtes et les images, à poids fort, et les constats en « toujours » ; listes d'injures et d'éloges en plus (injures.py, eloges.py)
 SEUIL_NON_PRECISE = 0.40  # seuil de couleur quand le destinataire n'est pas précisé
 PRUDENCE = 1.0  # réglage C du modèle livré
 AVEC_ABSENTS = ("N+llm+ajout-m", "N+llm+ajout-n")  # les phrases ajoutées disent aussi « non »

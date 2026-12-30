@@ -7,7 +7,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "professionnel",
   "texte": "Salut Karim. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?",
   "avis": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "professionnel",
@@ -21,16 +21,15 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 2,
       "texte": "Tu arrives toujours en retard aux réunions.",
       "signale": [
-       "B3"
+       "B3",
+       "C1"
       ]
      },
      {
       "n": 3,
       "texte": "Tu ne préviens jamais personne.",
       "signale": [
-       "A1",
-       "B3",
-       "B4"
+       "B3"
       ]
      },
      {
@@ -54,7 +53,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous généralisez les retards avec « toujours », ce qui risque de détourner la discussion vers les exceptions."
+      "remarque": "Vous présentez les retards comme systématiques, ce qui risque de susciter une contestation plutôt qu'une discussion sur des faits précis."
      },
      {
       "n": 3,
@@ -62,7 +61,7 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous formulez un constat absolu avec « jamais personne », qui peut être reçu comme un reproche excessif."
+      "remarque": "Vous formulez une affirmation absolue avec « jamais personne », qui peut être reçue comme une accusation excessive."
      },
      {
       "n": 4,
@@ -71,7 +70,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous proposez clairement un échange, ce qui facilite la discussion. Pour que votre remarque soit mieux entendue dans ce cadre professionnel, vous pouvez vous appuyer sur des retards précis et indiquer ce que vous attendez concernant la ponctualité et la façon de prévenir.",
+    "conseil": "Vous proposez un échange à un moment précis, ce qui facilite la discussion. Pour que votre remarque professionnelle soit mieux entendue, appuyez-vous sur des retards observés et précisez ce que vous attendez concernant la ponctualité et le fait de prévenir.",
     "alerte": "aucune"
    }
   }
@@ -82,7 +81,7 @@ window.MOTMIROIR_EXEMPLES = [
   "registre": "proche",
   "texte": "Tu es un amour d'avoir préparé le dîner hier. Mais tu ne me préviens jamais quand tu rentres tard. Quand on aime quelqu'un, on pense à l'appeler. J'aimerais qu'on trouve une solution ensemble.",
   "avis": {
-   "date": "2026-12-23",
+   "date": "2026-12-30",
    "modele": "GPT-6.1 Sol",
    "demande": {
     "registre": "proche",
@@ -96,7 +95,8 @@ window.MOTMIROIR_EXEMPLES = [
       "n": 2,
       "texte": "Mais tu ne me préviens jamais quand tu rentres tard.",
       "signale": [
-       "B3"
+       "B3",
+       "C1"
       ]
      },
      {
@@ -125,16 +125,16 @@ window.MOTMIROIR_EXEMPLES = [
       "criteres": [
        "B3"
       ],
-      "remarque": "Vous utilisez « jamais », ce qui peut transformer un problème précis en reproche général."
+      "remarque": "Vous formulez avec « jamais » un reproche absolu qui risque de déplacer la discussion vers les exceptions."
      },
      {
       "n": 3,
       "verdict": "manque",
       "criteres": [
        "C3",
-       "F2"
+       "D4"
       ],
-      "remarque": "Vous liez implicitement l'appel à une preuve d'amour, ce qui peut culpabiliser l'autre."
+      "remarque": "Vous présentez l'appel comme une preuve d'amour, ce qui risque de culpabiliser votre proche plutôt que de faire entendre votre besoin."
      },
      {
       "n": 4,
@@ -143,7 +143,7 @@ window.MOTMIROIR_EXEMPLES = [
       "remarque": ""
      }
     ],
-    "conseil": "Vous ouvrez avec une attention positive et terminez par une invitation à chercher ensemble une solution. Pour être mieux entendu, vous pouvez vous appuyer sur des retours tardifs précis et préciser ce que vous souhaiteriez comme information, sans mettre l'amour en jeu.",
+    "conseil": "Vous ouvrez une discussion à deux en proposant de chercher une solution ensemble. Pour être mieux entendu, vous pouvez préciser les retours tardifs concernés et ce que vous attendez comme nouvelles, sans faire de l'appel une preuve d'amour.",
     "alerte": "aucune"
    }
   }

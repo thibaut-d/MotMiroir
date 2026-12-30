@@ -5,7 +5,7 @@
   const M = global.MOTMIROIR_MODELE, MM = global.MotMiroir, G = global.MOTMIROIR_GRILLE, P = global.MotMiroirPage;
   if (!M || !MM || !P) return;
   const creer = P.creer;
-  const PHRASES = ["Tu arrives toujours en retard aux réunions.", "Le bus arrive toujours en retard.", "Tu es un puits de science."];
+  const PHRASES = ["Tu arrives toujours en retard aux réunions.", "Le bus arrive toujours en retard.", "Tu es un sorcier du clavier."];
   const BARRES = 7;
   const SIGNES = { "t:maj": "capitales", "t:etire": "lettres étirées", "t:guil": "guillemets" };
 

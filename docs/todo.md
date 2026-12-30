@@ -53,7 +53,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Variante **s6** : lot `saisies7` (676 phrases) et contrôle neuf `controle-saisies7`. Éloges imagés colorés : 30 sur 148 contre 49 ; attaques imagées : 88 sur 120 contre 80. **Refusée par la règle**, de 1 à 2 phrases, sur la référence et les phrases longues. Voir `docs/superpowers/specs/2026-12-30-images-apprises-design.md`.
 - [x] Décision du porteur, 30 décembre 2026 : adopter s6 par exception. **Suspendue avant la mise en ligne** : s6 colore « Le bus arrive toujours en retard. », à cause des généralisations du lot. Livraison préparée gardée dans un `git stash`.
 - [x] Accord du porteur, 30 décembre 2026 : variante **s7**, lot `saisies8` (260 phrases) et contrôle neuf `controle-saisies8`. Le bus, le train, le courrier et le magasin en retard ne sont plus colorés ; constats colorés 18 sur 114 contre 24, éloges imagés 10 sur 68 contre 18. **Refusée par la règle** pour 3 phrases longues sur 228. Voir `docs/superpowers/specs/2026-12-30-constats-toujours-design.md`.
-- [ ] Décision du porteur : adopter s7 par exception ou non. À l'adoption, reprendre les textes du `git stash` avec les chiffres de s7, changer l'exemple d'erreur du site, du cours et du post, et refaire les avis « Karim, collègue » et « Votre conjoint » (OpenAI, avec accord).
+- [x] **Décision du porteur, 30 décembre 2026** : adopter s7 par exception (version 11), refaire les deux avis avec OpenAI, pousser `main` et mettre le site à jour.
+- [x] Version 11 (s7) préparée : modèle, mesures, cours, Méthode, Expérience, rapport et post repris ; avis « Karim, collègue » et « Votre conjoint » refaits (1 centime).
 - [ ] Liste d'éloges : ne pas blanchir une comparaison comme « Vous avez l'enthousiasme d'une serpillière. ».
 - [ ] Exemple « collegue » : « Tu ne préviens jamais personne. » reçoit à tort un jugement sur la personne et la couleur la plus forte. À viser au prochain lot.
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
@@ -84,7 +85,7 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 
 ## Côté porteur, sans urgence
 
-- [ ] Relire dans le post LinkedIn la phrase qui donne 16 % puis 12 %, et le nouvel exemple « Tu es un puits de science », puis le publier quand il le souhaite.
+- [ ] Relire dans le post LinkedIn la phrase qui donne 79 %, 16 % puis 12 %, et le nouvel exemple « Tu es un sorcier du clavier », puis le publier quand il le souhaite.
 - [ ] Fixer un plafond de dépense chez OpenAI.
 - [ ] Essayer la page sur iPhone.
 

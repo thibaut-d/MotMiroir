@@ -1,8 +1,35 @@
 # Modèle léger
 
-29 décembre 2026, version 10. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 20 528 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md), [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md), [vocabulaire et classes](../docs/superpowers/specs/2026-12-23-vocabulaire-design.md), [base de test de référence](../docs/superpowers/specs/2026-12-24-base-reference-design.md), [diversité](../docs/superpowers/specs/2026-12-24-diversite-design.md), [phrases longues](../docs/superpowers/specs/2026-12-24-phrases-longues-design.md), [indices](../docs/superpowers/specs/2026-12-24-indices-design.md), [français parlé](../docs/superpowers/specs/2026-12-26-familier-design.md), [compliments](../docs/superpowers/specs/2026-12-26-compliments-design.md), [destinataire et jugements](../docs/superpowers/specs/2026-12-28-destinataire-jugements-design.md), [liste d'injures](../docs/superpowers/specs/2026-12-29-lexique-injures-design.md), [saisies courtes](../docs/superpowers/specs/2026-12-29-saisies-courtes-2-design.md), [seuil sans destinataire](../docs/superpowers/specs/2026-12-29-seuil-non-precise-design.md) et [éloges](../docs/superpowers/specs/2026-12-29-eloges-design.md). Les versions précédentes sont dans l'historique Git.
+30 décembre 2026, version 11. Le modèle est entraîné sur la [base v1](../donnees/v1/README.md), hors test gelé (540 messages), sur 696 variantes écrites par LLM, sur 9 844 phrases d'un corpus de 2021 gardé hors de Git, et sur 21 464 phrases écrites pour corriger ses erreurs. Conceptions : [nettoyage et augmentation](../docs/superpowers/specs/2026-12-21-nettoyage-augmentation-design.md), [corpus de 2021](../docs/superpowers/specs/2026-12-22-corpus-historique-design.md) , [complément de la base](../docs/superpowers/specs/2026-12-23-complement-base-design.md), [nommer le problème](../docs/superpowers/specs/2026-12-23-nommer-experience-propositions-design.md), [vocabulaire et classes](../docs/superpowers/specs/2026-12-23-vocabulaire-design.md), [base de test de référence](../docs/superpowers/specs/2026-12-24-base-reference-design.md), [diversité](../docs/superpowers/specs/2026-12-24-diversite-design.md), [phrases longues](../docs/superpowers/specs/2026-12-24-phrases-longues-design.md), [indices](../docs/superpowers/specs/2026-12-24-indices-design.md), [français parlé](../docs/superpowers/specs/2026-12-26-familier-design.md), [compliments](../docs/superpowers/specs/2026-12-26-compliments-design.md), [destinataire et jugements](../docs/superpowers/specs/2026-12-28-destinataire-jugements-design.md), [liste d'injures](../docs/superpowers/specs/2026-12-29-lexique-injures-design.md), [saisies courtes](../docs/superpowers/specs/2026-12-29-saisies-courtes-2-design.md), [seuil sans destinataire](../docs/superpowers/specs/2026-12-29-seuil-non-precise-design.md), [éloges](../docs/superpowers/specs/2026-12-29-eloges-design.md), [images](../docs/superpowers/specs/2026-12-30-images-apprises-design.md) et [constats](../docs/superpowers/specs/2026-12-30-constats-toujours-design.md). Les versions précédentes sont dans l'historique Git.
 
-**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 1,6 Mo compressé et analyse une phrase en 0,5 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 80 % des phrases à colorer et colore à tort 5 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+**En bref.** Un modèle de type sac de mots tourne dans le navigateur. Il pèse 1,6 Mo compressé et analyse une phrase en 0,5 ms. Ses sorties sont identiques en Python et en JavaScript. En validation croisée, le modèle repère 79 % des phrases à colorer et colore à tort 5 % des phrases des messages sans problème, contre 73 % et 8 % pour la version 2. Ce n'est pas encore un outil utilisable.
+
+## Version 11 : images, « toujours » et « jamais » sans reproche
+
+Variante **s7**, adoptée par exception le 30 décembre 2026, sur décision du porteur.
+
+- **Apprentissage :** 936 phrases de plus. 599 images élogieuses ou négatives aux mêmes débuts de phrase, avec un poids multiplié par 4 ; 77 généralisations sans jugement et 260 constats, habitudes et phrases gentilles en « toujours » et « jamais », à poids normal.
+- **Liste d'éloges :** elle contient aussi des images (« puits de science »), et tolère la question « tu es (image) ? ».
+- **Réglages :** couleur 0,502, ou 0,40 quand le destinataire n'est pas précisé ; raisons 0,36.
+
+| | Version 10 | Version 11 |
+|---|---|---|
+| **Contrôle neuf, sans destinataire** : constats sans reproche colorés | 24 sur 114 | **18 sur 114** |
+| Éloges imagés colorés | 18 sur 68 | **10 sur 68** |
+| Généralisations reprochées colorées | **60 sur 67** | 58 sur 67 |
+| Images négatives colorées | 47 sur 64 | **51 sur 64** |
+| **Base de référence, sans destinataire** : problèmes colorés | **946 sur 1 096** | 938 sur 1 096 |
+| Problèmes bien nommés | **697 sur 1 096** | 684 sur 1 096 |
+| Phrases anodines colorées | **188 sur 1 244** | 200 sur 1 244 |
+| **Base de référence, destinataire donné** : problèmes colorés | **900 sur 1 096** | 884 sur 1 096 |
+| Problèmes bien nommés | **685 sur 1 096** | 670 sur 1 096 |
+| Phrases anodines colorées | 152 sur 1 244 | 152 sur 1 244 |
+| **Phrases longues, sans destinataire** : problèmes colorés | **171 sur 228** | 164 sur 228 |
+
+- **Ne passe pas la règle.** Condition 5 manquée dans un volet : phrases longues sans destinataire, 164 problèmes repérés pour 167 demandés.
+- **Défauts gardés :** phrases gentilles en « à chaque fois » ou « toujours », images jamais apprises ; « l'enthousiasme d'une serpillière » est blanchi à tort par la liste d'éloges.
+- **Essai précédent :** s6, sans les constats et avec les généralisations à poids fort, colorait « Le bus arrive toujours en retard. ». Adoption suspendue avant la mise en ligne.
+- **Limite de la mesure :** saisies écrites et étiquetées par des LLM.
 
 ## Version 10 : compliments et rejets courts
 

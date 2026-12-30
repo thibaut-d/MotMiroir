@@ -65,7 +65,7 @@
 
   revenir(); exemple("couple");
   $("#registre").value = "professionnel"; $("#registre").dispatchEvent(new Event("change"));
-  taper("Tu es un puits de science.");
+  taper("Tu es un sorcier du clavier.");
   vrai([G.familles.A, ...Object.keys(G.criteres).filter((c) => c[0] === "A").map((c) => G.criteres[c])].some((x) => texteFiche().includes(x.court)), "famille seule : son conseil");
   taper("Tu exagères.");
   vrai(texteFiche().includes(G.general), "conseil général");
@@ -139,11 +139,11 @@
   egal([zone.value, $("#registre").value, vues()], ["Mon brouillon à moi.", "formel", ["message"]], "brouillon rendu");
   P.aller("comprendre");
   egal([vues(), $$("[data-onglet][aria-current]").map((a) => a.dataset.onglet)], [["comprendre"], ["comprendre"]], "comprendre");
-  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 80], [100, 16]], "grilles de points");
+  egal($$(".points").map((x) => [x.children.length, x.querySelectorAll(".plein").length]), [[100, 79], [100, 16]], "grilles de points");
   // Le mini-cours : ses nombres sont ceux du modèle.
   const cours = (t) => { $("#cours-phrase").value = t; $("#cours-phrase").dispatchEvent(new Event("input")); };
   const MM = window.MotMiroir, MO = window.MOTMIROIR_MODELE, SEUIL_COULEUR = MM.seuilDe(MO.tetes.rouge, "non_precise") * 100;
-  for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un puits de science.", "Tu es un trésor.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
+  for (const t of ["Tu arrives toujours en retard aux réunions.", "Tu es un sorcier du clavier.", "Tu es un trésor.", "C'est NUL !!", "zzz", "Il m'a dit « tu es nul »."]) {
     for (const tete of ["rouge", "B3", "fam:A"]) {
       const c = MM.contributions(MO, t, "proche", tete), somme = c.indices.reduce((x, [, w]) => x + w, c.depart);
       vrai(Math.abs(1 / (1 + Math.exp(-somme)) - MM.probabilites(MO, t, "proche")[tete]) < 1e-9, "contributions " + tete + " : " + t);
@@ -159,7 +159,7 @@
   $$("#cours-choix button")[1].click();
   vrai($("#cours-jauge").value < SEUIL_COULEUR && $("#cours-verdict").textContent.includes("rien à signaler"), "le bus ne vexe personne");
   $$("#cours-choix button")[2].click();
-  vrai($("#cours-jauge").value >= SEUIL_COULEUR, "« Tu es un puits de science » inquiète le modèle");
+  vrai($("#cours-jauge").value >= SEUIL_COULEUR, "« Tu es un sorcier du clavier » inquiète le modèle");
   P.aller("coulisses");
   egal(vues(), ["comprendre"], "l'ancienne adresse marche encore");
   P.aller("ecrire");
