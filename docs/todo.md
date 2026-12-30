@@ -55,8 +55,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Accord du porteur, 30 décembre 2026 : variante **s7**, lot `saisies8` (260 phrases) et contrôle neuf `controle-saisies8`. Le bus, le train, le courrier et le magasin en retard ne sont plus colorés ; constats colorés 18 sur 114 contre 24, éloges imagés 10 sur 68 contre 18. **Refusée par la règle** pour 3 phrases longues sur 228. Voir `docs/superpowers/specs/2026-12-30-constats-toujours-design.md`.
 - [x] **Décision du porteur, 30 décembre 2026** : adopter s7 par exception (version 11), refaire les deux avis avec OpenAI, pousser `main` et mettre le site à jour.
 - [x] Version 11 (s7) préparée : modèle, mesures, cours, Méthode, Expérience, rapport et post repris ; avis « Karim, collègue » et « Votre conjoint » refaits (1 centime).
-- [ ] Liste d'éloges : ne pas blanchir une comparaison comme « Vous avez l'enthousiasme d'une serpillière. ».
-- [ ] Exemple « collegue » : « Tu ne préviens jamais personne. » reçoit à tort un jugement sur la personne et la couleur la plus forte. À viser au prochain lot.
+- [x] Liste d'éloges : « Vous avez l'enthousiasme d'une serpillière. » n'est plus blanchie. En local, à mettre en ligne avec la prochaine version.
+- [x] Exemple « collegue » : « Tu ne préviens jamais personne. » n'a plus de jugement sur la personne (s7).
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
 - [ ] README et site : dire que les chiffres publiés de la base de référence supposent le destinataire donné, et ajouter ceux du réglage par défaut.
@@ -76,7 +76,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [ ] Continuer à enrichir la base, surtout les classes les moins bien nommées et les phrases anodines.
 - [ ] Réduire les fausses alertes sur les phrases longues, surtout au-delà de 45 mots.
 - [ ] Agrandir la base de test des phrases longues : avec 228 problèmes, l'incertitude est de 5 points de chaque côté.
-- [ ] Refaire l'essai des vecteurs de mots avec la base enrichie.
+- [x] Essai des vecteurs de mots refait avec la base enrichie : un petit réseau ajouté à s7 trie mieux sur les six jeux déjà ouverts. Voir `docs/superpowers/specs/2026-12-30-sens-des-mots-design.md`.
+- [ ] Choisir entre ce réseau (V) et un petit modèle de langue français (T, téléchargements à accorder), puis ouvrir une seule fois le contrôle neuf `controle-saisies9`.
 - [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF : il décrit encore les anciens indices.
 
 ## Ménage, avec accord du porteur

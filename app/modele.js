@@ -468,6 +468,8 @@
     if (reste.some(([, , c]) => lex.bloqueurs.has(c))) return false;
     // « t'es plus belle » nie, « la plus belle » non ; « si » en tête pose une condition.
     if (reste.some(([i, w]) => (w === "plus" && (i === 0 || !["la", "le", "les"].includes(m[i - 1]))) || (w === "si" && i === 0))) return false;
+    // « le charme d'une porte de prison » se moque : une comparaison ne passe que si elle est élogieuse (« d'une reine »).
+    if (reste.some(([i, , c]) => i > 1 && m[i - 2] === "d" && ["un", "une"].includes(m[i - 1]) && !lex.francs.has(c) && !lex.ambigus.has(c) && !lex.neutres.has(c))) return false;
     if (!pris.size && !reste.some(([, , c]) => lex.francs.has(c))) return false;
     const { index, inverse } = preparer(modele);
     const autres = reste.filter(([, , c]) => !lex.neutres.has(c) && !lex.francs.has(c) && !lex.ambigus.has(c) && !(imagee && lex.renforts.has(c)));

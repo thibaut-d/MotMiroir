@@ -1,6 +1,6 @@
 """Saisies très courtes : lot à apprendre et contrôle neuf.
 
-Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2 | 3 | 4 | 5 | 6 | 7 | 8]   (2 : second lot et second contrôle ; 3 : contrôle du seuil, sans lot ; 4 : compliments et rejets ; 5 : contrôle des éloges, sans lot ; 6 : images élogieuses, sans lot ; 7 : images à apprendre et leur contrôle)
+Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2 | 3 | 4 | 5 | 6 | 7 | 8 | 9]   (2 : second lot et second contrôle ; 3 : contrôle du seuil, sans lot ; 4 : compliments et rejets ; 5 : contrôle des éloges, sans lot ; 6 : images élogieuses, sans lot ; 7 : images à apprendre et leur contrôle)
 Règles : docs/superpowers/specs/2026-12-29-saisies-courtes-design.md 2026-12-29-saisies-courtes-2-design.md et 2026-12-29-compliments-rejets-courts-design.md. N'affiche que des décomptes.
 """
 import random
@@ -20,7 +20,7 @@ DEJA = {"": [], "2": ["controle-saisies"], "3": ["controle-saisies", "controle-s
         "5": ["controle-saisies", "controle-saisies2", "controle-saisies3", "controle-saisies4"],
         "6": ["controle-saisies", "controle-saisies2", "controle-saisies3", "controle-saisies4", "controle-saisies5"],
         "7": ["controle-saisies", "controle-saisies2", "controle-saisies3", "controle-saisies4", "controle-saisies5", "controle-saisies6"],
-        "8": [f"controle-saisies{n}" for n in ("", 2, 3, 4, 5, 6, 7)]}  # contrôles déjà ouverts
+        "8": [f"controle-saisies{n}" for n in ("", 2, 3, 4, 5, 6, 7)], "9": [f"controle-saisies{n}" for n in ("", 2, 3, 4, 5, 6, 7, 8)]}  # contrôles déjà ouverts
 SANS_PROBLEME = ("premiers mots", "sens propre", "juron joyeux", "bureau", "innocente voisine", "compliment", "affection", "image élogieuse", "constat", "habitude", "destinataire")
 EN_SERVICE = ("reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements")  # bases qui jugent encore
 LONGUE = 5  # à partir de cinq mots, la ressemblance suffit ; en dessous, seule l'identité écarte

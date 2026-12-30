@@ -13,11 +13,12 @@ from tests.test_injures import ESSAIS
 RACINE = Path(__file__).resolve().parent.parent
 LEVEES = ["Tu es belle", "Vous êtes adorable !", "tu es la plus belle", "T'es si drôle", "Je t'aime", "Tu me manques", "Ta gentillesse me touche.",
           "tu est un puit de sciences ?", "Tu es un puits de science.", "Vous êtes de vrais puits de science !", "T'es une encyclopédie vivante", "Tu es un cordon-bleu.",
-          "Tu es un boute en train", "Tu as un cœur en or", "Vous êtes vraiment hors pair"]
+          "Tu es un boute en train", "Tu as un cœur en or", "Vous êtes vraiment hors pair", "Tu as la beauté d'une reine"]
 LAISSEES = ["Tu n'es pas belle", "T'es plus belle", "Tu es belle ?", "Tu es gentil mais lent", "Quel manque de classe.", "Si tu es gentille", "Tu te crois drôle",
             "Tu es belle...", "Belle réussite, encore une fois.", "Tu es presque intelligent", "On est mieux sans toi", "Tu es belle 🙄", "", "Bravo", "Tu es belle xzqwv",
             "Tu es un puits de science, mais tu ne sers à rien.", "Tu n'es pas un puits de science", "Quel puits de science !", "Toi, un puits de science ?",
-            "Tu te crois un puits de science ?", "Tu es un puits sans fond.", "Tu es un boulet.", "Tu es un puits de science ou un menteur ?", "Tu es un puits de science..."]
+            "Tu te crois un puits de science ?", "Tu es un puits sans fond.", "Tu es un boulet.", "Tu es un puits de science ou un menteur ?", "Tu es un puits de science...",
+            "Vous avez l'enthousiasme d'une serpillière.", "Tu as la grâce d'un éléphant.", "Tu as le charme d'une porte de prison."]
 SONDE = """
 const fs = require("fs"); const [lex, modele, livre, inj, elo, textes] = process.argv.slice(1).map((f) => fs.readFileSync(f, "utf8"));
 global.window = globalThis; (0, eval)(lex); (0, eval)(modele); (0, eval)(livre);

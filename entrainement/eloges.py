@@ -71,6 +71,10 @@ def elogieuse(texte, modele):
     # « t'es plus belle » nie, « la plus belle » non ; « si » en tête pose une condition.
     if any(w == "plus" and (i == 0 or m[i - 1] not in ("la", "le", "les")) or w == "si" and i == 0 for i, w, _ in reste):
         return False
+    # « le charme d'une porte de prison » se moque : une comparaison ne passe que si elle est élogieuse (« d'une reine »).
+    connus = lex["francs"] | lex["ambigus"] | lex["neutres"]
+    if any(m[i - 2:i] in (["d", "un"], ["d", "une"]) and c not in connus for i, _, c in reste if i > 1):
+        return False
     if not pris and not any(c in lex["francs"] for _, _, c in reste):
         return False
     index, poids = modele["traits"], _poids_rouge(modele)
