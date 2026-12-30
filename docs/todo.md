@@ -78,7 +78,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [ ] Agrandir la base de test des phrases longues : avec 228 problèmes, l'incertitude est de 5 points de chaque côté.
 - [x] Essai des vecteurs de mots refait avec la base enrichie : un petit réseau ajouté à s7 trie mieux sur les six jeux déjà ouverts. Voir `docs/superpowers/specs/2026-12-30-sens-des-mots-design.md`.
 - [x] Petit modèle de langue (T) retenu pour la couleur, contrôle 9 ouvert le 30 décembre 2026 : conditions 1 à 7 remplies, innocentes colorées 66 contre 86 sur 297, désagréables 263 contre 262 sur 292. Même règle.
-- [ ] Condition 8, navigateur : moteur d'exécution, taille totale, vitesse, mêmes teintes qu'en Python, chargement après l'affichage. Puis décision du porteur sur l'adoption et la mise en ligne.
+- [x] Condition 8, navigateur, mesurée le 31 décembre 2026 : 22,3 Mo, page utilisable tout de suite, mêmes réponses qu'en Python sur 1 489 textes. Vitesse : 48 ms en médiane, mais 132 ms au 95e centile sur un poste saturé, pour 100 permis.
+- [ ] Modèle de langue : remesurer la vitesse au calme, l'essayer sur iPhone, puis décision du porteur sur l'adoption et la mise en ligne.
 - [ ] Prochain lot : compliments qui racontent un fait, refus fermes et corrects, petits mots d'affection.
 - [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF : il décrit encore les anciens indices.
 

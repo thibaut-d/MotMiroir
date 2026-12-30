@@ -1,7 +1,8 @@
 """Sert la page et le service simulé sur http://localhost:8766, sans clé ni dépense.
 
-Usage : python -m outils.servir_demo   (les formulaires de contact ne partent nulle part)
+Usage : python -m outils.servir_demo [DOSSIER]   (les formulaires de contact ne partent nulle part)
 """
+import sys
 import tempfile
 from http.server import SimpleHTTPRequestHandler
 from pathlib import Path
@@ -12,10 +13,13 @@ from serveur.phrases import Phrases
 from serveur.propositions import Propositions
 from serveur.service import ENTETE_IP, Requete, creer_serveur
 
-APP = Path(__file__).resolve().parent.parent / "app"
+APP = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 and __name__ == "__main__" else Path(__file__).resolve().parent.parent / "app"
 # La même politique que deploy/motmiroir.caddy.
 CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; "
        "form-action 'self'; base-uri 'none'; frame-ancestors 'none'")
+
+if (APP / "langue" / "langue.onnx").exists():  # copie d'essai : exécuter le moteur demande cette permission
+    CSP = CSP.replace("script-src 'self'", "script-src 'self' 'wasm-unsafe-eval'")
 
 
 class Locale(Requete, SimpleHTTPRequestHandler):

@@ -4,7 +4,7 @@
   const $ = (id) => document.getElementById(id);
   const G = global.MOTMIROIR_GRILLE, EXEMPLES = global.MOTMIROIR_EXEMPLES;
   const zone = $("message"), registre = $("registre"), fiche = $("fiche"), resume = $("resume");
-  const M = global.MOTMIROIR_MODELE, MM = global.MotMiroir;
+  const M = global.MOTMIROIR_MODELE, MM = global.MotMiroir, L = global.MotMiroirLangue;
   const NIVEAUX = { clair: "À relire", moyen: "Peut mal passer", soutenu: "Risque fort", aucune: "Demande peu claire" };
   const RANG = { aucune: 0, clair: 1, moyen: 2, soutenu: 3 };
   const VERDICTS = { confirme: "Confirmé", fausse_alerte: "Fausse alerte", manque: "Ajouté par le LLM" };
@@ -38,9 +38,10 @@
   }
 
   function analyser(texte) {
-    const a = MM.analyser(M, texte, registre.value);
+    const lu = MM.sansCitations(texte), langue = L && L.note(lu, registre.value);
+    const a = MM.analyser(M, texte, registre.value, langue);
     a.g = a.familles.includes("G") || Object.keys(a.criteres).some((c) => c[0] === "G");
-    a.p = MM.probabilites(M, MM.sansCitations(texte), registre.value);
+    a.p = MM.probabilites(M, lu, registre.value, langue);
     a.piste = a.teinte !== "aucune" || a.g ? "" : Object.keys(G.criteres)
       .filter((c) => c[0] !== "G" && a.p[c] >= CERTITUDE).sort((x, y) => a.p[y] - a.p[x])[0] || "";
     return a;
@@ -266,6 +267,7 @@
     return;
   }
 
+  if (L) L.surNotes(() => editeur.reanalyser());
   $("saisie").addEventListener("click", () => aller("ecrire"));
   registre.addEventListener("change", () => editeur.reinitialiser());
   global.addEventListener("hashchange", () => router());

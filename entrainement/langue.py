@@ -1,6 +1,7 @@
 """Petit modèle de langue ajouté au sac de mots : fichier ONNX à 4 bits, lecture et mélange des notes.
 
 Usage : python -m entrainement.langue exporter POIDS.pt CONFIG_ET_JETONS SORTIE   (environnement archives-locales/langue/venv ; SORTIE : dossier)
+        python -m entrainement.langue navigateur LANGUE.onnx SORTIE.onnx   (mêmes poids, calcul rapide dans le navigateur)
 Règle : docs/superpowers/specs/2026-12-30-sens-des-mots-design.md
 
 La note de la couleur est celle du modèle de langue plus la moitié de celle du sac de mots, avant la courbe en S.
@@ -23,13 +24,13 @@ def entree(texte, registre):
 class Langue:
     """Notes du modèle de langue pour chaque question, avant la courbe en S ; gardées en mémoire."""
 
-    def __init__(self, dossier):
+    def __init__(self, dossier, fichier="langue.onnx"):
         import onnxruntime
         from tokenizers import Tokenizer
         d = Path(dossier)
         options = onnxruntime.SessionOptions()
         options.intra_op_num_threads = 4
-        self.session = onnxruntime.InferenceSession(str(d / "langue.onnx"), options, providers=["CPUExecutionProvider"])
+        self.session = onnxruntime.InferenceSession(str(d / fichier), options, providers=["CPUExecutionProvider"])
         self.jeton = Tokenizer.from_file(str(d / "jetons.json"))
         self.jeton.enable_truncation(LONGUEUR)
         self.tetes = json.loads((d / "tetes.json").read_text(encoding="utf-8"))
@@ -120,5 +121,34 @@ def exporter(poids, source, sortie):
     print("couches", couches, "octets", (sortie / "langue.onnx").stat().st_size)
 
 
+def navigateur(entree, sortie):
+    """Mêmes poids à 4 bits, dépliés une fois au chargement au lieu d'à chaque phrase : environ trois fois plus rapide dans le navigateur.
+
+    Le moteur ne sait pas déplier d'avance les blocs de 4 bits : un octet par poids, que la compression du site ramène à la même taille.
+    """
+    import onnx
+    from onnx import TensorProto as T, helper as h, numpy_helper as nh
+    modele = onnx.load(entree)
+    constantes, noeuds = {i.name: i for i in modele.graph.initializer}, []
+    for n in modele.graph.node:
+        if n.op_type != "MatMulNBits":
+            noeuds.append(n)
+            continue
+        a = {x.name: h.get_attribute_value(x) for x in n.attribute}
+        N, K, (x, b, p) = a["N"], a["K"], n.input
+        assert K % a["block_size"] == 0, "bloc incomplet"
+        octets = nh.to_array(constantes.pop(b)).reshape(N, -1, 1)
+        entiers = np.concatenate([octets & 15, octets >> 4], 2).astype(np.int8) - 8
+        pas = nh.to_array(constantes.pop(p))
+        constantes[b] = nh.from_array(entiers.reshape(N, -1, a["block_size"]), b)
+        constantes[p] = nh.from_array(pas.reshape(N, -1, 1), p)
+        constantes[f"forme.{N}.{K}"] = nh.from_array(np.array([N, K]), f"forme.{N}.{K}")
+        noeuds += [h.make_node("Cast", [b], [b + ".r"], to=T.FLOAT), h.make_node("Mul", [b + ".r", p], [b + ".m"]),
+                   h.make_node("Reshape", [b + ".m", f"forme.{N}.{K}"], [b + ".n"]), h.make_node("Transpose", [b + ".n"], [b + ".t"], perm=[1, 0]),
+                   h.make_node("MatMul", [x, b + ".t"], list(n.output))]
+    graphe = h.make_graph(noeuds, "langue", modele.graph.input, modele.graph.output, list(constantes.values()))
+    onnx.save(h.make_model(graphe, opset_imports=modele.opset_import, ir_version=modele.ir_version), sortie)
+
+
 if __name__ == "__main__":
-    {"exporter": exporter}[sys.argv[1]](*sys.argv[2:])
+    {"exporter": exporter, "navigateur": navigateur}[sys.argv[1]](*sys.argv[2:])

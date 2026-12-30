@@ -99,3 +99,24 @@ Sans destinataire précisé, saisies colorées, s7 puis s7 avec le modèle de la
 - **Reste :** plus d'une innocente sur cinq est encore colorée, surtout des compliments qui racontent un fait et des refus fermes mais corrects.
 
 Chiffres : `entrainement/mesure-sens.json`. Ce contrôle est maintenant ouvert : il ne peut plus servir de preuve pour une autre variante.
+
+## Condition 8, mesurée dans un navigateur les 30 et 31 décembre 2026
+
+Moteur : `onnxruntime-web` 1.31.1 (MIT), version WebAssembly simple, un seul fil. Copie locale du site, avec la politique de sécurité du site plus `'wasm-unsafe-eval'`.
+
+| Demandé | Mesuré | |
+|---|---|---|
+| 25 Mo compressés au plus | 22,3 Mo : modèle 16,5, moteur 3,8, sac de mots 1,6, jetons 0,4 | rempli |
+| Page utilisable avant la fin du chargement | page affichée en 0,75 s, modèle prêt ensuite (2 à 4 s, fichiers locaux) | rempli |
+| Mêmes teintes qu'en Python | 0 teinte et 0 raison différentes sur 1 489 textes ; mêmes morceaux sur 44 065 textes | rempli |
+| 100 ms au plus par phrase sur ce poste | meilleur de cinq essais sur 60 phrases : médiane 48, 95e centile 132, maximum 203 | **manqué sur les phrases longues** |
+
+- **Vitesse :** mesurée avec un processeur occupé à 100 % par d'autres calculs ; à refaire au calme. Le calcul est dans un processus séparé : il ne bloque pas la saisie.
+- **Fichier servi :** `langue-navigateur.onnx`, SHA-256 `4c0dc425…f260124a`. Mêmes poids que le fichier jugé, dépliés au chargement : le calcul sur 4 bits était trois à quatre fois plus lent dans le navigateur. Sans l'arrondi des calculs intermédiaires, quelques notes bougent.
+- **Conditions 1 à 7 recomptées avec le fichier servi, seuils inchangés :** toutes remplies, sans marge. Innocentes colorées 67 sur 297 (68 permises), désagréables 262 sur 292 (262 demandées), faux compliments 46 sur 60 (46 demandés). Chiffres : `entrainement/mesure-sens-navigateur.json`.
+- **Avis d'exemple :** les cinq demandes sont identiques, aucun avis à refaire.
+- **Économie de données :** si le navigateur la demande, le modèle n'est pas téléchargé et le sac de mots reste seul.
+- **Pas vérifié :** iPhone et Safari, mémoire sur téléphone, chargement en 4G.
+- **À faire pour une mise en ligne :** `'wasm-unsafe-eval'` dans `deploy/motmiroir.caddy`, compression des fichiers de `langue/` dans `outils/preparer_site.py`, licences du moteur et du modèle, textes et chiffres du site.
+
+Code : `app/langue/`, `outils/preparer_langue.py`, `tests/test_langue_js.py`. `app/index.html` n'appelle pas ces fichiers : le site ne change pas tant que la version n'est pas adoptée.

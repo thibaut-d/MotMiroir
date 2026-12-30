@@ -1,6 +1,6 @@
 """Réglage puis verdict du modèle de langue ajouté à s7, contre s7 seul (le modèle en ligne).
 
-Usage, avec archives-locales/langue/venv : python -m entrainement.controle_sens regler DOSSIER | neuf DOSSIER SORTIE.json   (DOSSIER : écrit par langue.py)
+Usage, avec archives-locales/langue/venv : python -m entrainement.controle_sens regler DOSSIER | neuf DOSSIER SORTIE.json | servi DOSSIER MESURE.json SORTIE.json   (DOSSIER : écrit par langue.py)
 Règle : docs/superpowers/specs/2026-12-30-sens-des-mots-design.md. « regler » ne lit que des jeux déjà ouverts ; « neuf » ouvre le contrôle, une seule fois.
 """
 import json
@@ -117,5 +117,18 @@ def neuf(dossier, sortie):
     print(json.dumps(c, ensure_ascii=False, indent=1))
 
 
+def servi(dossier, mesure, sortie):
+    """Recompte tout avec le fichier servi au navigateur, sans toucher aux seuils : mêmes poids que le fichier jugé, sans l'arrondi des calculs intermédiaires."""
+    juge, s7 = json.loads(Path(mesure).read_text(encoding="utf-8")), charger_modele(LIVRE)
+    m = avec_seuils({**s7, "langue": Langue(dossier, "langue-navigateur.onnx"), "part_du_sac": PART_DU_SAC}, juge["reglage"])
+    n = {"s7": juge["neuf"]["s7"], "langue": compter(m, gardees(lignes(NEUF)))}
+    r = {"neuf": n, "reglage": juge["reglage"], "langue": mesurer(m)}
+    r["conditions"] = conditions(juge["s7"], r["langue"], n)
+    Path(sortie).write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    for k in n["s7"]:
+        print(f"{k:22}", *(f"{v} {x[k]['colorees']}/{x[k]['total']}" for v, x in (("s7", n["s7"]), ("jugé", juge["neuf"]["langue"]), ("servi", n["langue"]))))
+    print(json.dumps(r["conditions"], ensure_ascii=False, indent=1))
+
+
 if __name__ == "__main__":
-    {"regler": regler, "neuf": neuf}[sys.argv[1]](*sys.argv[2:])
+    {"regler": regler, "neuf": neuf, "servi": servi}[sys.argv[1]](*sys.argv[2:])

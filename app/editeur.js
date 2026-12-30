@@ -95,6 +95,12 @@
     return {
       choisir(i) { choisie = i; peindre(); },
       terminer() { clearTimeout(minuterie); relire(true); }, // analyse aussi la phrase en cours
+      // Les phrases déjà lues sont jugées de nouveau : une note plus sûre vient d'arriver.
+      reanalyser() {
+        for (const s of phrases) if (s.analyse) cache.set(s.texte, s.analyse = options.analyser(s.texte));
+        peindre();
+        options.surChangement({ texte: zone.value, phrases, analyses });
+      },
       // Tout est à relire : registre changé, ou nouveau texte si `texte` est donné.
       reinitialiser(texte) {
         clearTimeout(minuterie);

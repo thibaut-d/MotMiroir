@@ -76,6 +76,10 @@ const couleurs = () => Array.from(calque.querySelectorAll(".phrase")).map((x) =>
   editeur.reinitialiser("Tu es nul. D'accord.");
   egal([zone.value, etat.phrases.every((p) => p.analyse)], ["Tu es nul. D'accord.", true], "texte posé par un exemple");
 
+  const avant = [etat.analyses, vues.length];
+  editeur.reanalyser();
+  egal([etat.analyses, vues.length - avant[1], couleurs().length], [avant[0], 2, 2], "une note plus sûre fait rejuger les phrases, sans les recompter");
+
   const long = Array.from({ length: 500 }, (_, i) => "Tu es toujours en retard au bureau " + i + ".").join(" ").slice(0, 20000);
   const vrai2 = document.createElement("div"), zone2 = zone.cloneNode();
   document.body.append(vrai2, zone2);
