@@ -29,6 +29,21 @@ Variante **s7** = s6, avec :
 
 Les conditions 4 à 8 sont celles de s6, inchangées ; s6 manquait la 5 de 1 à 2 phrases. L'adoption et la mise en ligne restent la décision du porteur.
 
+## Avenant, 30 décembre 2026, contrôle neuf encore fermé
+
+Avec les 200 phrases, la condition 9 échoue aux deux poids, sur le seul modèle final (seuils de s6, sans destinataire, coloré à partir de 0,40) :
+
+| Probabilité de problème | s5 | s6 | s7, poids 1 | s7, poids 4 |
+|---|---|---|---|---|
+| Le bus arrive toujours en retard. | 0,34 | 0,62 | 0,45 | 0,36 |
+| Le train arrive toujours en retard. | 0,42 | 0,71 | 0,55 | 0,47 |
+| Le courrier arrive toujours en retard. | 0,49 | 0,78 | 0,64 | 0,56 |
+| Le magasin ouvre toujours en retard. | 0,38 | 0,74 | 0,56 | 0,47 |
+
+**Cause** : dans les données apprises, « en retard » accompagne presque toujours un reproche, et le lot ne l'emploie qu'une fois. Les consignes ne demandaient pas les mots mêmes des reproches.
+
+**Changement** : 60 constats de plus dans `saisies8` (`redaction-2.json`), écrits avec les mots des reproches (« en retard », « arrive », « ouvre », « commence », « répond », « marche »…). Bus, train, courrier et magasin en sont exclus, pour que les phrases nommées ne soient pas apprises par cœur. Toute phrase trop proche du contrôle est retirée du lot. Le poids se choisit de nouveau, 1 puis 4, par la même règle. Les conditions ne changent pas. Si aucun poids ne remplit la condition 9, le contrôle reste fermé et s7 est refusée.
+
 ## Limites dites d'avance
 
 - Les quatre constats nommés sont connus et le poids est choisi sur eux : seule la condition 1 prouve quelque chose sur ce défaut.

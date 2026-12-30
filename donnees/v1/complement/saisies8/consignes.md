@@ -16,3 +16,12 @@ But : apprendre à un outil qui repère ce qui peut blesser dans un message fran
 - Pas de personne réelle. Écrire soi-même, sans gabarit ni script qui fabrique les phrases.
 
 Format : `[{"id": 1, "famille": "constat", "registre": "non_precise", "texte": "…", "criteres": {}, "incertain": []}]`, UTF-8 valide. Vérifier les quantités avec un petit script. Ne rien commiter.
+
+## Complément : 60 constats avec les mots des reproches
+
+`redaction-2.json`, id 201 à 260, famille `constat`, même format et mêmes interdictions. Le modèle associe à un reproche certains mots, quel que soit le sujet. Écrire des constats sur des choses qui emploient **ces mots mêmes** :
+
+- 30 avec l'expression exacte « en retard » (« arrive toujours en retard », « commence », « ouvre », « part », « passe », « est encore en retard »), sujets tous différents. **Sujets interdits : bus, car, train, courrier, magasin.**
+- 30 avec d'autres mots de reproche appliqués à des choses : « ne marche jamais », « ne répond jamais », « oublie », « fait toujours du bruit », « ne tient jamais », « comme d'habitude », « tout le temps », « encore »…
+
+De 4 à 12 mots. Aucune personne ni service mis en cause pour sa conduite. Un quart de saisies rapides.
