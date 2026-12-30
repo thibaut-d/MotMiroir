@@ -61,3 +61,20 @@ Sur la référence, s6 repère aussi un peu moins de problèmes : 893 contre 900
 **Toutes les autres conditions sont remplies.** La liste ne lève aucune attaque. « Tu ne préviens jamais personne. » n'a plus de jugement sur la personne.
 
 **Lecture.** Le gain vient des images apprises ou listées : 8 éloges colorés sur 73, contre 25. Sur les images neuves, presque rien ne bouge (22 contre 24) : le modèle retient des images, il n'apprend pas à en comprendre de nouvelles. Détail : `entrainement/mesure-images.json` et `entrainement/mesure-controle-images-apprises.json`.
+
+## Défaut trouvé après l'accord d'adoption : mise en ligne suspendue
+
+Le porteur avait accepté s6 par exception. En préparant la livraison, la vérification du cours a échoué : « Le bus arrive toujours en retard. », l'exemple de phrase sans reproche, est coloré. Aucune condition ne mesurait ce cas.
+
+**Cause : les 77 généralisations du lot**, à poids 4, sans phrases anodines en « toujours » ou « jamais » en face. Diagnostic sur le seul modèle final, seuils de s6, sans destinataire (0,40) :
+
+| Probabilité de problème | s5 | s6 | Généralisations à poids 1 | Sans elles |
+|---|---|---|---|---|
+| Le bus arrive toujours en retard. | 0,34 | 0,62 | 0,53 | 0,39 |
+| Le facteur passe toujours en retard. | 0,32 | 0,57 | 0,49 | 0,37 |
+| Le magasin ouvre toujours en retard. | 0,38 | 0,74 | 0,66 | 0,54 |
+| Le courrier arrive toujours en retard. | 0,49 | 0,78 | 0,71 | 0,57 |
+| Contrôle 6 : éloges colorés, sur 118 | 38 | 25 | 24 | 24 |
+| Contrôle 6 : attaques colorées, sur 120 | 102 | 99 | 101 | 100 |
+
+Le gain sur les images ne dépend donc pas des généralisations. Les retirer ne suffit pas : le magasin et le courrier restent au-dessus de s5. L'adoption préparée est gardée dans un `git stash`.

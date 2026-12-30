@@ -51,7 +51,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Images élogieuses (« Tu es un puits de science ») ajoutées à la liste d'éloges, sans apprentissage : **refusées par la règle**, 33 éloges colorés sur 118 contre 38 en ligne, aucune attaque levée. Voir `docs/superpowers/specs/2026-12-29-images-elogieuses-design.md`.
 - [x] Décision du porteur, 30 décembre 2026 : faire apprendre des images, élogieuses et négatives.
 - [x] Variante **s6** : lot `saisies7` (676 phrases) et contrôle neuf `controle-saisies7`. Éloges imagés colorés : 30 sur 148 contre 49 ; attaques imagées : 88 sur 120 contre 80. **Refusée par la règle**, de 1 à 2 phrases, sur la référence et les phrases longues. Voir `docs/superpowers/specs/2026-12-30-images-apprises-design.md`.
-- [ ] Décision du porteur sur s6 : adoption par exception ou non. À l'adoption, remettre la liste dans `app/modele-donnees.js` et changer l'exemple d'erreur du site, du cours et du post.
+- [x] Décision du porteur, 30 décembre 2026 : adopter s6 par exception. **Suspendue avant la mise en ligne** : s6 colore « Le bus arrive toujours en retard. », à cause des généralisations du lot. Livraison préparée gardée dans un `git stash`.
+- [ ] Décision du porteur : variante **s7**, avec des phrases anodines en « toujours » et « jamais » face aux généralisations, et un contrôle neuf de ce cas. À l'adoption, remettre la liste dans `app/modele-donnees.js` et changer l'exemple d'erreur du site, du cours et du post.
 - [ ] Exemple « collegue » : « Tu ne préviens jamais personne. » reçoit à tort un jugement sur la personne et la couleur la plus forte. À viser au prochain lot.
 - [ ] Si le lexique est adopté : l'ajouter à la section « décision » du mini-cours et à `docs/architecture.md`.
 - [ ] Comprendre le recul de H1 et des phrases longues dans z, puis décider avec le porteur. Écrire un nouveau contrôle.
