@@ -51,3 +51,26 @@ Avec les 200 phrases, la condition 9 échoue aux deux poids, sur le seul modèle
 - Les quatre constats nommés sont connus et le poids est choisi sur eux : seule la condition 1 prouve quelque chose sur ce défaut.
 - La condition 1 demande de ne pas faire pire que le site, qui colore déjà des constats.
 - Phrases écrites et étiquetées par des LLM.
+
+## Résultat, 30 décembre 2026 : défaut corrigé, condition 5 manquée dans un volet
+
+Contrôle ouvert une seule fois : 313 saisies neuves, un seul désaccord entre les deux lectures. Couleur 0,502, raisons 0,36.
+
+| Colorées, destinataire non précisé | s5 (en ligne) | s7 |
+|---|---|---|
+| Constats en « toujours » et « jamais », sur 114 | 24 | **18** |
+| Généralisations reprochées, sur 67 | 60 | 58 |
+| Éloges imagés, sur 68 | 18 | **10** |
+| Images négatives, sur 64 | 47 | **51** |
+| Saisies déjà vues : innocentes, sur 1 221 | 173 | **142** |
+| désagréables, sur 1 412 | 1 266 | 1 272 |
+
+**Manquée : phrases longues, non précisé**, 164 problèmes repérés sur 228 contre 171, pour 167 demandés. **Toutes les autres conditions sont remplies**, dont les phrases nommées : bus 0,17, train 0,23, courrier 0,29, magasin 0,25. Navigateur : 0 différence avec Python sur 5 600 textes.
+
+**Ce que s7 perd sur la référence** (dans les limites) : 884 problèmes repérés sur 1 096 contre 900 avec destinataire, 938 contre 946 sans ; anodines colorées, 152 sur 1 244 dans les deux cas avec destinataire, 200 contre 188 sans (la limite est 200) ; raisons bien nommées, 670 contre 685 et 684 contre 697. L'écart de repérage avec destinataire est net au rééchantillonnage.
+
+**Lecture.** Les deux généralisations perdues sont « Vous avez toujours quelque chose à redire. » et « Ma sœur ne rend jamais ce qu'elle emprunte. ». Les constats encore colorés s'adressent souvent à quelqu'un avec chaleur (« Tu me fais rire à chaque fois avec tes imitations. »).
+
+**Trouvé en relisant** : « Vous avez l'enthousiasme d'une serpillière. » est jugée à 0,83 par le modèle, puis blanchie par la liste d'éloges, qui y lit « enthousiasme ». Le modèle en ligne ne la colore pas non plus. À corriger dans la liste : s'abstenir devant une comparaison en « d'un / d'une… ».
+
+Détail : `entrainement/mesure-constats.json` et `entrainement/mesure-controle-constats.json`.
