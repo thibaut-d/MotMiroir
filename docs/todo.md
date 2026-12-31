@@ -81,7 +81,7 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Condition 8, navigateur, mesurée le 31 décembre 2026 : 22,3 Mo, page utilisable tout de suite, mêmes réponses qu'en Python sur 1 489 textes. Vitesse : 48 ms en médiane, mais 132 ms au 95e centile sur un poste saturé, pour 100 permis.
 - [x] Relecture à deux vitesses, page Préférences et banc commun des trois modes. Règle : `docs/superpowers/specs/2026-12-31-deux-vitesses-design.md`.
 - [ ] Modèle de langue : remesurer la vitesse au calme (`python -m entrainement.banc vitesse`) : les essais du porteur sur PC et sur Android en 4G sont bons (31 décembre 2026).
-- [ ] Sauvegarder `archives-locales/langue/livrable-12-6-1/` ailleurs que sur ce poste.
+- [x] Version de travail du modèle de langue (`archives-locales/langue/livrable-12-6-1/`) copiée le 31 décembre 2026 sur le serveur, dans `/srv/backups/motmiroir/langue-12-6-1/`, dossier privé hors du site ; empreintes vérifiées. À refaire à chaque nouvelle version.
 - [x] **Décision du porteur, 31 décembre 2026** : mettre les deux vitesses en ligne. Fait le jour même, politique de sécurité rechargée.
 - [ ] Décision du porteur à prendre à l'usage : garder « Deux vitesses » par défaut ou passer à « Modèle rapide seul » (défaut dans `courant()`, `app/modes.js`).
 - [ ] Cours détaillé : ajouter un chapitre sur le modèle de langue.

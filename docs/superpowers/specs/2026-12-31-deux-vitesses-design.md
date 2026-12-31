@@ -32,7 +32,7 @@ Il ne devient le mode par défaut qu'après un contrôle neuf et une décision d
 
 ## Fichiers hors de Git
 
-Le modèle et son moteur (43 Mo) s'installent avec `outils/preparer_langue.py`, qui contrôle leurs empreintes. `outils/preparer_site.py` refuse de préparer le site sans eux. Leur seule copie est dans `archives-locales/langue/`, sur le poste du porteur : à sauvegarder ailleurs.
+Le modèle et son moteur (43 Mo) s'installent avec `outils/preparer_langue.py`, qui contrôle leurs empreintes. `outils/preparer_site.py` refuse de préparer le site sans eux. L'original est dans `archives-locales/langue/`, sur le poste du porteur. Une copie de la version de travail est sur le serveur, dans `/srv/backups/motmiroir/langue-12-6-1/`, hors du site.
 
 ## Résultats du 31 décembre 2026
 
