@@ -1,6 +1,6 @@
 """Saisies très courtes : lot à apprendre et contrôle neuf.
 
-Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10]   (2 : second lot et second contrôle ; 3 : contrôle du seuil, sans lot ; 4 : compliments et rejets ; 5 : contrôle des éloges, sans lot ; 6 : images élogieuses, sans lot ; 7 : images à apprendre et leur contrôle)
+Usage : python -m outils.saisies reunir-lot | reunir-controle | trancher [2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11]   (2 : second lot et second contrôle ; 3 : contrôle du seuil, sans lot ; 4 : compliments et rejets ; 5 : contrôle des éloges, sans lot ; 6 : images élogieuses, sans lot ; 7 : images à apprendre et leur contrôle)
 Règles : docs/superpowers/specs/2026-12-29-saisies-courtes-design.md 2026-12-29-saisies-courtes-2-design.md et 2026-12-29-compliments-rejets-courts-design.md. N'affiche que des décomptes.
 """
 import random
@@ -15,14 +15,15 @@ from outils.complement import PUBLIC, _ecrire, _lire
 ESSAIS = PUBLIC.parent / "premiers-essais"
 VUS = {"": [], "2": [PUBLIC / "saisies", PUBLIC.parent / "controle-saisies"],
        "7": [PUBLIC.parent / d for d in ("reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements")]}
-VUS["8"] = [*VUS["7"], PUBLIC / "saisies7"]  # jeux courts qu'un lot ne doit pas répéter
+VUS["8"] = [*VUS["7"], PUBLIC / "saisies7"]
+VUS["9"] = [*VUS["8"], PUBLIC / "saisies8", *(PUBLIC.parent / f"controle-saisies{n}" for n in range(3, 11))]  # jeux courts qu'un lot ne doit pas répéter
 DEJA = {"": [], "2": ["controle-saisies"], "3": ["controle-saisies", "controle-saisies2"], "4": ["controle-saisies", "controle-saisies2", "controle-saisies3"],
         "5": ["controle-saisies", "controle-saisies2", "controle-saisies3", "controle-saisies4"],
         "6": ["controle-saisies", "controle-saisies2", "controle-saisies3", "controle-saisies4", "controle-saisies5"],
         "7": ["controle-saisies", "controle-saisies2", "controle-saisies3", "controle-saisies4", "controle-saisies5", "controle-saisies6"],
         "8": [f"controle-saisies{n}" for n in ("", 2, 3, 4, 5, 6, 7)], "9": [f"controle-saisies{n}" for n in ("", 2, 3, 4, 5, 6, 7, 8)],
-        "10": [f"controle-saisies{n}" for n in ("", 2, 3, 4, 5, 6, 7, 8, 9)]}  # contrôles déjà ouverts
-SANS_PROBLEME = ("premiers mots", "sens propre", "juron joyeux", "bureau", "innocente voisine", "compliment", "affection", "image élogieuse", "constat", "habitude", "destinataire")
+        "10": [f"controle-saisies{n}" for n in ("", 2, 3, 4, 5, 6, 7, 8, 9)], "11": [f"controle-saisies{n}" for n in ("", *range(2, 11))]}  # contrôles déjà ouverts
+SANS_PROBLEME = ("premiers mots", "sens propre", "juron joyeux", "bureau", "innocente voisine", "compliment", "affection", "image élogieuse", "constat", "habitude", "destinataire", "ferme et correct")
 EN_SERVICE = ("reference", "reference-longues", "reference-compliments", "controle-compliments", "controle-jugements")  # bases qui jugent encore
 LONGUE = 5  # à partir de cinq mots, la ressemblance suffit ; en dessous, seule l'identité écarte
 

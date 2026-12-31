@@ -87,3 +87,12 @@ Code : `entrainement/langue_francaise.py`, `entrainement/controle_grand.py`, `en
 - **Aire :** 0,871 en ligne, 0,916 pour le candidat.
 
 **Après l'ouverture, donc sans valeur de preuve :** avec un seuil de 0,80 au lieu de 0,591, le candidat colorerait 56 innocentes, 16 images élogieuses et 252 désagréables. Le réglage à mi-chemin a donné une partie du gain aux attaques. Restent surtout colorés des compliments qui racontent un fait et des images sincères. Le contrôle 10 ne peut plus servir de preuve pour une autre version.
+
+## Suite : lot « saisies9 », tête réapprise et contrôle 11, écrits avant la rédaction
+
+Accord du porteur le 31 décembre 2026. Le modèle figé et le sac de mots ne changent pas : seule la tête réapprend, avec 970 phrases de plus (650 gentilles ou fermes, 320 attaques construites pareil). Contrôle 11 : même recette que le contrôle 10, par d'autres rédacteurs, sans lien avec ceux du lot.
+
+- **Choix sur les jeux déjà ouverts, contrôle 10 compris :** poids du lot (1 ou 3 fois le poids ordinaire) et nombre de têtes dont on fait la moyenne (1 ou 3 : la tête est petite, le gros calcul reste unique).
+- **Seuil de couleur :** aux trois quarts du chemin, et non plus à mi-chemin, entre « autant d'anodines colorées » et « autant de problèmes repérés » que la version en ligne, du côté qui réduit les fausses alertes.
+- **Règle :** les conditions 1 à 7 du contrôle 10, inchangées, sur `controle-saisies11`, ouvert une seule fois pour une seule version.
+- **Tout rempli :** adoption proposée au porteur après un essai sur son téléphone Android. Sinon, exception ou abandon, à sa décision.
