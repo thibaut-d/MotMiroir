@@ -4,7 +4,7 @@
 
 **Reprendre un lot.** Repérer la première case ouverte du lot demandé, puis retrouver la décision et la version de référence. Les idées et les opérations soumises à accord restent dans leurs rubriques. Pour chaque nouvel essai, noter le défaut visé, le contrôle encore inédit et le critère de décision. À la clôture, garder le verdict daté et sa preuve avec la version, puis retirer le doublon éventuel des travaux ouverts.
 
-Mis à jour le 31 décembre 2026. En ligne sur pesemots.seedwy.com : relecture à deux vitesses (modèle rapide **s7**, version 11, 1,64 Mo, puis modèle de langue) et page Préférences, mises en ligne le 31 décembre 2026 (version précédente gardée sur le serveur). Les commits de cette version sont en local, à pousser avec accord du porteur.
+Mis à jour le 31 décembre 2026. En ligne sur pesemots.seedwy.com : relecture à deux vitesses (modèle rapide **s7**, version 11, 1,64 Mo, puis modèle de langue) et page Préférences, mises en ligne le 31 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
 
 ## Fait dans la version 8, et prochain lot
 
