@@ -26,31 +26,33 @@
     <h2>Le pari</h2>
     <ol class="parcours">
       <li><strong>Le petit d'abord.</strong> Il lit chaque phrase pendant que vous écrivez. Votre texte ne quitte pas l'appareil.</li>
-      <li><strong>Le gros ensuite, si vous le demandez.</strong> Un LLM relit alors le message entier et corrige le petit.</li>
+      <li><strong>Un moyen juste après.</strong> Un modèle de langue relit la phrase entière et corrige le petit, toujours sur votre appareil.</li>
+      <li><strong>Le gros enfin, si vous le demandez.</strong> Un LLM relit alors le message entier.</li>
       <li><strong>Tout se vérifie.</strong> Le petit modèle fait des additions : on peut montrer chaque poids. Les règles sont écrites avant les mesures, et les échecs sont publiés.</li>
     </ol>
 
     <h2>Ce que ça consomme</h2>
     <div class="relais">
       <div class="etape petit"><h3>Petit modèle, une phrase</h3><strong>0,00003 Wh</strong><p>Estimation haute : une milliseconde de calcul, à 100 watts. Nous en mesurons moins sur un ordinateur.</p></div>
+      <div class="etape petit"><h3>Modèle de langue, une phrase</h3><strong>0,004 Wh</strong><p>Estimation : 0,15 seconde de calcul, la médiane mesurée sur un ordinateur occupé, à 100 watts.</p></div>
       <div class="etape grand"><h3>Un LLM, une demande</h3><strong>0,24 Wh</strong><p>Valeur médiane publiée par Google pour Gemini, en mai 2025.</p></div>
     </div>
-    <p>Le second chiffre est environ 8 000 fois plus grand. Il faut pourtant lire cet écart avec prudence :</p>
+    <p>Le dernier chiffre est environ 8 000 fois plus grand que le premier, et 60 fois plus grand que le deuxième. Il faut pourtant lire ces écarts avec prudence :</p>
     <ul class="reserves">
-      <li>les deux ne font pas le même travail : le LLM comprend, le petit modèle réagit à des mots ;</li>
-      <li>ouvrir la page coûte plus que l'analyse : préparer le modèle prend environ 0,25 seconde sur cet ordinateur, soit près de 0,007 Wh, et il faut le télécharger une fois (1,6 Mo) ;</li>
+      <li>les trois ne font pas le même travail : le petit modèle réagit à des mots, le modèle de langue lit une phrase, le LLM comprend le message ;</li>
+      <li>ouvrir la page coûte plus que l'analyse : préparer le petit modèle prend environ 0,25 seconde sur cet ordinateur, soit près de 0,007 Wh, et il faut le télécharger (1,6 Mo) ; le modèle de langue pèse 64 Mo, et nous n'avons pas mesuré l'énergie de ce téléchargement ;</li>
       <li>le chiffre de Google vient de Google, sans contrôle extérieur, et ne compte ni l'entraînement ni votre appareil (<a href="https://arxiv.org/abs/2508.15734" target="_blank" rel="noopener">étude</a>). Ce n'est pas le LLM utilisé ici, dont la consommation n'est pas mesurée ;</li>
       <li>les phrases d'apprentissage ont été écrites par des LLM. Cette dépense-là existe, et nous ne l'avons pas mesurée.</li>
     </ul>
 
-    <h2>Ce qui marche</h2>
+    <h2>Ce qui marche, avec le petit modèle seul</h2>
     <ul class="reserves">
       <li><strong>Le premier tri.</strong> Sur nos messages fictifs, il repère 79 phrases à problème sur 100. Il colore à tort 16 phrases sans problème sur 100, et 5 sur 100 quand tout le message est sans problème.</li>
       <li><strong>Nommer une insulte.</strong> Il ne le faisait presque pas : 9 insultes sur 59 il y a peu, 45 sur 59 depuis que nous lui avons montré du français parlé et plus de vocabulaire, et ajouté une liste d'insultes.</li>
-      <li><strong>La vitesse et la discrétion.</strong> La réponse arrive pendant la frappe, sans connexion une fois la page ouverte.</li>
+      <li><strong>La vitesse et la discrétion.</strong> La réponse arrive dès la fin de la phrase, sans connexion une fois la page ouverte.</li>
     </ul>
 
-    <h2>Ce qui ne marche pas</h2>
+    <h2>Ce qui ne marche pas, avec le petit modèle seul</h2>
     <ul class="reserves">
       <li><strong>Il ne nomme bien que six problèmes sur dix.</strong> Sur 1 096 phrases à problème jamais apprises, il en colore 884 mais ne donne un bon nom que pour 670. Et parmi les noms qu'il affiche, seuls 46 sur 100 sont retenus dans nos annotations.</li>
       <li><strong>Il se méprend sur les compliments.</strong> Sur 140 compliments jamais appris, il en colore encore 32, contre 108 avant que nous lui en montrions. « Tu es un sorcier du clavier. » l'inquiète toujours. À l'inverse, « Je préfère quand tu te tais. » ne l'inquiète pas.</li>
@@ -59,8 +61,17 @@
       <li><strong>Il n'a jamais été mesuré sur de vrais messages.</strong> Nos phrases sont fictives, écrites et classées par des LLM.</li>
     </ul>
 
+    <h2>Ce qu'apporte le modèle de langue</h2>
+    <p>Mesuré sans dire à qui l'on écrit, comme dans le réglage par défaut du site :</p>
+    <ul class="reserves">
+      <li><strong>Moins de fausses alertes.</strong> Sur 291 messages courts sans problème, jamais vus, les deux modèles ensemble en colorent 28, contre 83 pour le petit seul. Sur les 1 244 phrases anodines, 94 au lieu de 200.</li>
+      <li><strong>De meilleures raisons.</strong> Sur les 1 096 phrases à problème, ils en repèrent 1 017 et donnent un bon nom à 753, contre 938 et 684 pour le petit seul.</li>
+      <li><strong>Mais il coûte plus.</strong> Il est 40 fois plus lourd à télécharger et beaucoup plus lent, et l'on ne peut plus montrer chaque poids. « Tu es un sorcier du clavier. » l'inquiète encore.</li>
+    </ul>
+    <p class="note">Les 1 244 et 1 096 phrases ont servi à régler les modèles : ces chiffres-là sont un peu flatteurs.</p>
+
     <h2>Ce que nous en retenons</h2>
-    <p>Un petit modèle ne remplace pas un LLM. Il peut faire le premier tri, tout de suite, gratuitement et sans rien envoyer. Le LLM garde les cas où le sens compte. C'est une réponse provisoire : l'expérience continue, et vous pouvez la contredire.</p>
+    <p>Un petit modèle ne remplace pas un LLM. Il peut faire le premier tri, tout de suite, gratuitement et sans rien envoyer. Un modèle de taille moyenne corrige une bonne part de ses erreurs, encore sur votre appareil. Le LLM garde les cas où le sens compte. C'est une réponse provisoire : l'expérience continue, et vous pouvez la contredire.</p>
     <p class="liens-suite"><a href="proposer.html" class="bouton">Le prendre en défaut</a> <a href="./#comprendre" class="bouton second">Voir comment il calcule</a> <a href="methode.html" class="bouton second">Lire la méthode</a></p>
   </article>
 

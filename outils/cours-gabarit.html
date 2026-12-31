@@ -17,7 +17,7 @@
   <nav class="sous-onglets" aria-label="Niveau"><a href="./#comprendre">L'essentiel</a><a href="cours.html" aria-current="page">Le cours détaillé</a></nav>
   <h1>Le cours détaillé</h1>
   <p class="chapeau">Comment un modèle de {{ko}} Ko repère une phrase qui peut blesser, du texte brut jusqu'à la mesure de ses erreurs.</p>
-  <p class="note">Ce cours explique le modèle rapide, un sac de mots. Dans le réglage par défaut, un modèle de langue relit ensuite chaque phrase et corrige sa couleur et ses raisons&nbsp;: voir les <a href="preferences.html">préférences</a>.</p>
+  <p class="note">Les sections 1 à 8 expliquent le modèle rapide, un sac de mots. Dans le réglage par défaut, un modèle de langue relit ensuite chaque phrase et corrige sa couleur et ses raisons&nbsp;: c'est la <a href="#langue">section 9</a>. Vous pouvez choisir le modèle dans les <a href="preferences.html">préférences</a>.</p>
   <p><strong>Pour qui ?</strong> Des étudiants, ou toute personne à l'aise avec une somme, une exponentielle et un logarithme. Pour une première approche, commencez par <a href="./#comprendre">L'essentiel</a>.</p>
   <p class="note">Les chiffres et les schémas de cette page sont tirés du modèle en ligne et de ses mesures. Version : <code>{{version}}</code>.</p>
 
@@ -30,6 +30,7 @@
     <li><a href="#decision">Des probabilités à la couleur</a></li>
     <li><a href="#mesurer">Mesurer honnêtement</a></li>
     <li><a href="#limites">Ce que le modèle ne peut pas voir</a></li>
+    <li><a href="#langue">Le second modèle, qui lit la phrase</a></li>
     <li><a href="#exercices">Exercices corrigés</a></li>
     <li><a href="#suite">Pour aller plus loin</a></li>
   </ol></nav>
@@ -144,9 +145,29 @@
     <li><strong>Les raccourcis.</strong> Un prénom rassure nettement le modèle ({{w_prenom}}). Rien dans la grille ne le justifie. C'est sans doute un hasard des exemples : il apprend ce qui prédit la réponse dans nos données, pas ce qui la cause.</li>
     <li><strong>Les erreurs de ses maîtres.</strong> Presque toutes les phrases récentes ont été écrites et classées par des LLM. Le modèle imite leurs jugements, et nos mesures disent surtout s'il les imite bien. Aucune ne porte sur de vrais messages d'aujourd'hui.</li>
   </ul>
-  <p>Un LLM lève une partie de ces limites, car il lit les mots dans leur contexte. Il coûte plus cher et reçoit votre texte. D'où la cascade du site : le petit modèle d'abord, le grand si vous le demandez.</p>
+  <p>Un modèle qui lit les mots dans leur contexte lève une partie de ces limites. Le site en utilise deux : un modèle de langue de taille moyenne, dans votre navigateur, et un LLM, si vous le demandez. Le LLM va plus loin, mais il coûte plus cher et reçoit votre texte.</p>
 
-  <h2 id="exercices">9. Exercices corrigés</h2>
+  <h2 id="langue">9. Le second modèle, qui lit la phrase</h2>
+  <p>Dans le réglage par défaut, un <strong>modèle de langue</strong> relit chaque phrase juste après le sac de mots. Il s'attaque aux trois premières limites : l'ordre, le sens et les combinaisons.</p>
+  <h3>Des morceaux, puis des voisins</h3>
+  <p>Il découpe la phrase en morceaux, pris dans une liste de {{l_morceaux}}. Un mot courant reste entier ; un mot plus rare est coupé : « boussole » devient « bous », « so » et « le ». Aucun mot n'est donc vraiment inconnu.</p>
+  <p>Chaque morceau devient une liste de 768 nombres. Ensuite, couche après couche, chaque morceau regarde les autres et ajuste ses nombres selon eux : c'est l'<strong>attention</strong>. À la sortie, le même mot n'a pas les mêmes nombres dans deux phrases différentes. L'ordre compte aussi, car la place de chaque morceau entre dans le calcul.</p>
+  <h3>Apprendre moins, en partant de plus loin</h3>
+  <p>Nous n'avons pas entraîné ce lecteur. C'est <a href="https://huggingface.co/almanach/camembertv2-base">CamemBERT v2</a>, un modèle français qui a appris sur de très nombreux textes avant de voir nos exemples. Nous gardons ses huit premières couches sur douze, sans changer ce qu'il a appris : les quatre dernières n'amélioraient pas nos résultats.</p>
+  <p>Nous avons seulement appris une <strong>tête</strong> : un petit réseau de 1,1 million de poids, qui lit les sorties de trois couches et répond aux 48 mêmes questions. Elle a vu les phrases du sac de mots, plus 967 autres, soit {{l_phrases}}. Nous en avons entraîné trois, avec des tirages au hasard différents, et nous prenons la moyenne de leurs réponses.</p>
+  <h3>Réunir les deux avis</h3>
+  <p>Chaque modèle donne un total <i>z</i> par question. On les additionne avant la courbe en S, et le sac de mots compte pour moitié :</p>
+  <math display="block"><mi>z</mi><mo>=</mo><msub><mi>z</mi><mtext>langue</mtext></msub><mo>+</mo><mn>{{l_part}}</mn><mo>×</mo><msub><mi>z</mi><mtext>sac</mtext></msub></math>
+  <p>Par exemple, si le sac de mots hésite vers « oui » avec +1 et que le modèle de langue répond nettement « non » avec −3, le total vaut −2,5 : la probabilité tombe à {{l_exemple}}. Cette somme sert pour la couleur et pour les critères qui colorent. Les seuils ont été réglés à nouveau : sans destinataire précisé, {{l_seuil}} pour la couleur et {{l_raisons}} pour les critères. Les deux listes écrites à la main s'appliquent ensuite, comme avant.</p>
+  <h3>Ce qu'il change</h3>
+  {{l_tableau}}
+  <p class="note">Sans destinataire précisé. Les 582 messages courts n'avaient jamais été vus. Les phrases variées ont servi à régler les deux modèles : leurs chiffres sont un peu flatteurs.</p>
+  <h3>Ce qu'il coûte</h3>
+  <p>Il faut télécharger {{l_mo}} Mo au lieu de {{l_mo_sac}}, bien que ses poids soient arrondis à 6 bits. Une phrase demande {{l_ms}} ms en médiane, au lieu d'environ une demi-milliseconde, mesurées sur un ordinateur déjà occupé. C'est pourquoi le sac de mots colore d'abord, et le modèle de langue corrige ensuite.</p>
+  <p>Surtout, on ne peut plus relire son calcul terme par terme. Et il se trompe encore : « Tu es un sorcier du clavier. » l'inquiète toujours, et « Je préfère quand tu te tais. » lui échappe. Il lit lui aussi chaque phrase seule, et il a appris des mêmes maîtres.</p>
+  <p class="retenir"><strong>À retenir.</strong> Un modèle déjà instruit sur beaucoup de textes a besoin de peu pour apprendre notre tâche. On y gagne le contexte de la phrase, on y perd la vitesse et la transparence.</p>
+
+  <h2 id="exercices">10. Exercices corrigés</h2>
   <ol class="exercices">
     <li><p>Une question a un biais de −1. La phrase contient trois indices, de poids +1,5, +0,8 et −0,3. Quelle est la probabilité ? Avec un seuil de 0,5, la phrase est-elle retenue ?</p>
       <details class="critere"><summary>Solution</summary><p><i>z</i> = −1 + 1,5 + 0,8 − 0,3 = 1. Donc <i>p</i> = 1 / (1 + <i>e</i><sup>−1</sup>) ≈ 0,73. C'est au-dessus de 0,5 : la réponse est oui.</p></details></li>
@@ -160,7 +181,7 @@
       <details class="critere"><summary>Solution</summary><p>Les paires et les suites de trois mots gardent un peu d'ordre, et le modèle en a déjà. Il lui manque des exemples qui contiennent « chien mord » ou « homme mord ». Le prix : le nombre de paires et de suites explose, et chacune devient rare. Il faut alors beaucoup plus d'exemples pour apprendre leurs poids.</p></details></li>
   </ol>
 
-  <h2 id="suite">10. Pour aller plus loin</h2>
+  <h2 id="suite">11. Pour aller plus loin</h2>
   <ul>
     <li>D. Jurafsky et J. H. Martin, <a href="https://web.stanford.edu/~jurafsky/slp3/"><i lang="en">Speech and Language Processing</i></a>, en ligne et en anglais. Un manuel de référence, avec un chapitre sur la régression logistique.</li>
     <li>La documentation de scikit-learn sur la <a href="https://scikit-learn.org/stable/modules/linear_model.html">régression logistique</a> et sur l'<a href="https://scikit-learn.org/stable/modules/feature_extraction.html">extraction d'indices d'un texte</a>. C'est la bibliothèque utilisée ici.</li>

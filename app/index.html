@@ -103,7 +103,7 @@
     <h1 tabindex="-1">Un modèle qui pèse les mots</h1>
     <p class="sous-titre">Jusqu'où peut aller un tout petit modèle, directement dans votre navigateur ?</p>
     <p>Le petit modèle ne comprend pas votre phrase. Il y cherche des indices, donne un poids à chacun, puis fait une addition. C'est ce qui le rend rapide, gratuit et facile à expliquer.</p>
-    <p>Dans le réglage par défaut, un second modèle lit ensuite la phrase entière et corrige la couleur. Cette page montre le calcul du premier. <a href="preferences.html">Comparer et choisir les modèles</a></p>
+    <p>Dans le réglage par défaut, un second modèle lit ensuite la phrase entière et corrige la couleur et les raisons. Cette page montre le calcul du premier. <a href="preferences.html">Comparer et choisir les modèles</a></p>
 
     <figure class="schema">
       <svg viewBox="-2 0 364 500" role="img" aria-labelledby="schema-titre schema-texte">
@@ -171,16 +171,19 @@
     </ol>
 
     <h2>Ce qu'il ne voit pas</h2>
-    <p>Essayez « Tu es un sorcier du clavier. » plus haut : le modèle s'inquiète, car dans ses exemples « tu » et « es un » précèdent souvent un reproche. Il connaît le poids des mots, pas leur sens. Un LLM lit la phrase entière dans son contexte, mais il coûte plus cher et reçoit votre texte.</p>
+    <p>Essayez « Tu es un sorcier du clavier. » plus haut : le modèle s'inquiète, car dans ses exemples « tu » et « es un » précèdent souvent un reproche. Il connaît le poids des mots, pas leur sens. Le second modèle lit la phrase entière et corrige beaucoup de ces erreurs, mais pas celle-ci. Un LLM va plus loin, mais il coûte plus cher et reçoit votre texte.</p>
     <div class="relais">
       <div class="etape petit"><h2>Petit modèle</h2><strong>0 $</strong><p>À chaque phrase, dans votre navigateur. Il réagit aux mots.</p></div>
+      <div class="etape petit"><h2>Modèle de langue</h2><strong>0 $</strong><p>Juste après, dans votre navigateur. Il lit la phrase entière.</p></div>
       <div class="etape grand"><h2>LLM</h2><strong>&lt; 1 centime</strong><p>À la demande, chez OpenAI. Il comprend le contexte.</p></div>
     </div>
     <h2>Ce que ça donne</h2>
+    <p>Le petit modèle seul, quand on lui dit à qui l'on écrit :</p>
     <figure class="mesure"><figcaption>79 phrases à problème repérées sur 100</figcaption><div class="points" data-nombre="79" aria-hidden="true"></div></figure>
     <figure class="mesure"><figcaption>16 phrases sans problème colorées à tort sur 100</figcaption><div class="points faux" data-nombre="16" aria-hidden="true"></div></figure>
     <p class="note">Mesuré sur des messages fictifs. Dans un message sans aucun problème, il se trompe moins : 5 phrases sur 100. Sur des phrases plus variées, il se trompe un peu moins : 12 sur 100.</p>
-    <h2>Huit idées testées</h2>
+    <p><strong>Avec le second modèle,</strong> les fausses alertes baissent nettement. Sur 582 messages courts et difficiles, jamais vus, sans préciser le destinataire : 28 messages sans problème colorés à tort sur 291, au lieu de 83, et 255 messages désagréables repérés sur 291, au lieu de 248.</p>
+    <h2>Neuf idées testées</h2>
     <ul class="idees">
       <li class="oui"><strong>Gardée</strong> Des exemples écrits par un LLM pour les cas rares</li>
       <li class="oui"><strong>Gardée</strong> Confirmer avant de colorer</li>
@@ -188,6 +191,7 @@
       <li class="oui"><strong>Gardée</strong> Du français parlé et plus de vocabulaire, pour mieux nommer</li>
       <li class="oui"><strong>Gardée</strong> Des radicaux et les suites de mots les plus utiles, au lieu de morceaux de trois lettres</li>
       <li class="oui"><strong>Gardée</strong> Des compliments, qu'il prenait pour des reproches</li>
+      <li class="oui"><strong>Gardée</strong> Un second modèle, qui lit la phrase entière</li>
       <li class="non"><strong>Abandonnée</strong> Synonymes et fautes de frappe</li>
       <li class="non"><strong>Abandonnée</strong> Paires de phrases presque identiques</li>
     </ul>

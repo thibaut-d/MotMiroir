@@ -12,7 +12,7 @@
 <main class="lecture">
   <p><a href="./#comprendre">Retour à la démo</a></p>
   <h1>Méthode et limites</h1>
-  <p>Envoyer chaque phrase à un LLM marcherait, mais il faudrait payer et transmettre le texte à chaque fois. Cette démo essaie une cascade : un modèle minuscule fait le premier tri sur l'appareil, et le LLM ne sert que pour les cas où l'on en a besoin.</p>
+  <p>Envoyer chaque phrase à un LLM marcherait, mais il faudrait payer et transmettre le texte à chaque fois. Cette démo essaie une cascade : un modèle minuscule colore tout de suite, un modèle de langue de taille moyenne relit et corrige, tous deux sur l'appareil, et le LLM ne sert que si on le demande.</p>
 
   <h2>Les données</h2>
   <p>Le petit modèle a appris sur 540 messages fictifs, annotés phrase par phrase selon une grille de 32 critères : généralisation, menace, sous-entendu, etc. S'y ajoutent 696 variantes pour les cas rares et 21 464 phrases écrites pour corriger ses erreurs, comme les questions, l'ironie, les reproches polis, le français parlé, les mots qui lui manquaient, des phrases ordinaires aux sujets variés, des phrases longues et des compliments. Tout cela a été écrit par des LLM, qui ont aussi annoté les messages et vérifié les phrases ajoutées par échantillons.</p>
@@ -24,7 +24,7 @@
   <p>Une liste d'insultes courantes, écrite à la main, passe après lui : elle rattrape celles qu'il ne connaît pas, même un peu déformées. Une seconde liste, de mots élogieux, retire la couleur de quelques compliments courts qu'il prend pour des reproches.</p>
 
   <h2>Le modèle de langue</h2>
-  <p>Dans le réglage par défaut, un second modèle relit chaque phrase entière et corrige sa couleur. C'est <a href="https://huggingface.co/almanach/camembertv2-base">CamemBERT v2</a> (licence MIT), un modèle français dont nous gardons huit couches sur douze, compressées mais sans les réentraîner. Nous avons seulement entraîné, par-dessus, trois petites têtes qui lisent ses calculs ; leur moyenne donne la réponse. Il tourne aussi dans votre navigateur, avec <a href="https://onnxruntime.ai">ONNX Runtime Web</a> (licence MIT). La couleur et les raisons viennent des deux modèles, le petit comptant pour moitié moins. Les tableaux de cette page mesurent le petit modèle seul ; la page <a href="preferences.html">Préférences</a> compare les deux et permet de choisir.</p>
+  <p>Dans le réglage par défaut, un second modèle relit chaque phrase entière et corrige sa couleur. C'est <a href="https://huggingface.co/almanach/camembertv2-base">CamemBERT v2</a> (licence MIT), un modèle français dont nous gardons huit couches sur douze, compressées mais sans les réentraîner. Nous avons seulement entraîné, par-dessus, trois petites têtes qui lisent ses calculs ; leur moyenne donne la réponse. Elles ont appris sur les mêmes phrases que le petit modèle, plus 967 autres, de même origine. Le <a href="cours.html#langue">cours détaillé</a> explique ce calcul. Il tourne aussi dans votre navigateur, avec <a href="https://onnxruntime.ai">ONNX Runtime Web</a> (licence MIT). La couleur et les raisons viennent des deux modèles, le petit comptant pour moitié moins. La page <a href="preferences.html">Préférences</a> compare les modèles et permet de choisir.</p>
 
   <h2>Ce qui a marché, et ce qui n'a pas marché</h2>
   <p>Chaque règle de décision a été écrite avant la mesure. Voici dix-sept idées essayées ; deux ont été abandonnées.</p>
@@ -69,11 +69,27 @@
   <p>Repérer n'est pas nommer. Sur les phrases variées, il donne au moins un bon nom à 61 % des problèmes. Parmi les noms qu'il affiche, moins de la moitié sont retenus dans l'annotation (46 %).</p>
   <p>Le modèle ne comprend pas les phrases. « Tu es un sorcier du clavier » ressemble pour lui à « Tu es un égoïste », et l'ironie lui échappe. L'outil suit une grille : il ne sait pas comment une personne précise recevra votre message.</p>
 
+  <h2>Les deux modèles ensemble</h2>
+  <p>Les limites ci-dessus sont celles du petit modèle seul. Voici ce que donne le réglage par défaut du site, sans destinataire précisé :</p>
+  <div class="tableau"><table>
+    <thead><tr><th scope="col">Mesuré sur</th><th scope="col">Petit modèle seul</th><th scope="col">Les deux</th></tr></thead>
+    <tbody>
+      <tr><td>582 messages courts jamais vus : sans problème, colorés à tort</td><td>29 %</td><td>10 %</td></tr>
+      <tr><td>Les mêmes : désagréables, repérés</td><td>85 %</td><td>88 %</td></tr>
+      <tr><td>Phrases variées : sans problème, colorées à tort</td><td>16 %</td><td>8 %</td></tr>
+      <tr><td>Phrases variées : problèmes repérés</td><td>86 %</td><td>93 %</td></tr>
+      <tr><td>Phrases variées : problèmes bien nommés</td><td>62 %</td><td>69 %</td></tr>
+      <tr><td>Phrases longues : problèmes repérés</td><td>72 %</td><td>86 %</td></tr>
+    </tbody>
+  </table></div>
+  <p>Seuls les 582 messages courts n'ont servi à aucun réglage. Les phrases variées et les phrases longues ont servi à choisir et à régler les modèles : leurs chiffres sont donc un peu flatteurs.</p>
+  <p>Le second modèle a aussi ses défauts. Il pèse 64 Mo, demande bien plus de calcul, et l'on ne peut pas montrer pourquoi il répond ainsi. Il n'a pas été essayé sur iPhone ni avec Safari. S'il ne peut pas se charger, le petit modèle répond seul.</p>
+
   <h2>Pourquoi il n'y a pas de match contre le LLM</h2>
   <p>Les étiquettes des messages ont été écrites par des modèles Claude, pas par des personnes. S'en servir pour noter un autre LLM mesurerait surtout son accord avec Claude. La démo montre seulement ce que le second avis confirme, corrige ou ajoute.</p>
 
   <h2 id="donnees">Vos données et le coût</h2>
-  <p>Le petit modèle travaille sur votre appareil : votre texte n'est pas envoyé. Il ne part que si vous demandez l'avis du LLM. Il passe alors par notre serveur, qui ne l'enregistre pas, puis va chez OpenAI (GPT-6.1 Sol), selon ses propres conditions. Si vous copiez la consigne dans un autre LLM, ce sont les conditions de ce dernier qui s'appliquent.</p>
+  <p>Le petit modèle et le modèle de langue travaillent sur votre appareil : votre texte n'est pas envoyé. Il ne part que si vous demandez l'avis du LLM. Il passe alors par notre serveur, qui ne l'enregistre pas, puis va chez OpenAI (GPT-6.1 Sol), selon ses propres conditions. Si vous copiez la consigne dans un autre LLM, ce sont les conditions de ce dernier qui s'appliquent.</p>
   <p>Le budget est de 10 $ par mois, avec 3 avis par adresse IP. Pour compter ces avis, le serveur garde une empreinte de votre adresse, pas l'adresse elle-même, et l'efface à la fin du mois. Des collègues derrière la même connexion partagent donc les mêmes avis. Nous comptons aussi, sans texte ni identité, les exemples ouverts, les avis affichés et les consignes copiées. Il n'y a pas de cookie. Si vous choisissez un modèle dans les préférences, ce choix est gardé dans votre navigateur et ne nous est pas envoyé.</p>
   <p>Si vous donnez votre avis sur la base, nous gardons la phrase relue, votre classement, votre remarque et votre pseudonyme si vous en mettez un, mais pas votre adresse. Rien n'est public avant notre décision. Si votre avis est retenu, il est publié avec la base. Sinon, la remarque et le pseudonyme sont effacés au bout d'un an. Pour faire supprimer un avis, donnez-nous le numéro affiché après l'envoi : <a href="contact.html">écrivez-nous</a>.</p>
   <p>Si vous <a href="proposer.html">proposez une phrase</a>, nous gardons le texte, la situation, votre ressenti et votre pseudonyme, mais pas votre adresse. Un tri automatique essaie de mettre à part les propos haineux et les menaces graves. Rien n'est public avant une relecture, faite par une personne ou par une IA sous son contrôle. Un texte refusé ou mis à part est effacé au bout de 30 jours, un texte resté sans suite au bout d'un an. D'une phrase publiée, nous ne gardons que la version publiée : votre texte d'origine est effacé 30 jours après. Un texte peut être gardé plus longtemps s'il doit être signalé aux autorités.</p>

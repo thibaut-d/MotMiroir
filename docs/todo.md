@@ -84,7 +84,7 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Version de travail du modèle de langue (`archives-locales/langue/livrable-12-6-1/`) copiée le 31 décembre 2026 sur le serveur, dans `/srv/backups/motmiroir/langue-12-6-1/`, dossier privé hors du site ; empreintes vérifiées. À refaire à chaque nouvelle version.
 - [x] **Décision du porteur, 31 décembre 2026** : mettre les deux vitesses en ligne. Fait le jour même, politique de sécurité rechargée.
 - [ ] Décision du porteur à prendre à l'usage : garder « Deux vitesses » par défaut ou passer à « Modèle rapide seul » (défaut dans `courant()`, `app/modes.js`).
-- [ ] Cours détaillé : ajouter un chapitre sur le modèle de langue.
+- [x] Pages publiques reprises le 1er janvier 2027 pour les deux modèles : accueil, L'expérience, Méthode, et un chapitre du cours sur le modèle de langue.
 - [x] CamemBERT figé à 8 couches avec une tête à nous, contrôle 10 ouvert le 31 décembre 2026 : désagréables 259 contre 246 sur 294, raisons retenues 189 contre 151, innocentes colorées 67 contre 75 (56 demandées). Refusé par la règle, 2 conditions sur 21. Voir `docs/superpowers/specs/2026-12-31-modele-plus-gros-design.md`.
 - [x] Tableau des Préférences : phrases ordinaires de la référence ajoutées le 31 décembre 2026.
 - [x] **Décision du porteur, 31 décembre 2026**, après son essai sur Android : mettre le modèle français en ligne. Page d'essai inaccessible depuis ; sa copie reste dans l'ancienne version `20261231T114718Z`, à supprimer avant un retour en arrière.

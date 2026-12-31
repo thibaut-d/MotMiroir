@@ -23,12 +23,14 @@ from entrainement.entrainer import ELAGAGE
 from entrainement.inference import analyser, charger_modele, probabilites
 from entrainement.pretraitement import radical, traits
 from entrainement.validation_croisee import REGLAGES, plis
+from outils.preparer_site import lire_js
 from outils.score import MOYEN, NIVEAU, POIDS, SEUIL, SOUTENU, score, teinte
 
 RACINE = Path(__file__).resolve().parent.parent
 GABARIT = RACINE / "outils" / "cours-gabarit.html"
 EMPREINTES = RACINE / "outils" / "cours-relu.json"
 PAGE = RACINE / "app" / "cours.html"
+BANC, REGLAGE = RACINE / "entrainement/banc.json", RACINE / "app/langue/reglage.js"  # le second modèle
 # Le code que le cours raconte.
 EXPLIQUE = ("entrainement/pretraitement.py", "entrainement/citations.py", "entrainement/entrainer.py",
             "entrainement/inference.py", "entrainement/donnees.py", "entrainement/validation_croisee.py",
@@ -363,6 +365,16 @@ def valeurs():
         "25 mesures": len(vc) == 25,
         "le contrôle est celui du modèle livré": controle["modele"] == livre["modele"],
     })
+    banc = json.loads(BANC.read_text(encoding="utf-8"))
+    melange, (rapide, deux) = lire_js(REGLAGE)["melange"], (banc["qualite"][n] for n in ("rapide", "deux-vitesses"))
+    part = lambda n, sur: pour_cent(n / sur)
+    court = lambda x, k: part(x["contrôle 11"][k]["colorees"], x["contrôle 11"][k]["total"])
+    varie = lambda x, k: part(x["reference, non_precise"][k], x["reference, non_precise"]["problemes"])
+    comparer = [("Messages courts sans problème, colorés à tort", *(court(x, "innocent") for x in (rapide, deux))),
+                ("Messages courts désagréables, repérés", *(court(x, "desagreable") for x in (rapide, deux))),
+                ("Phrases variées sans problème, colorées à tort", *(part(*x["reference, non_precise"]["anodines"]) for x in (rapide, deux))),
+                ("Phrases variées à problème, repérées", *(varie(x, "reperees") for x in (rapide, deux))),
+                ("Phrases variées à problème, bien nommées", *(varie(x, "nommees") for x in (rapide, deux)))]
     poids_ko = sum(len(gzip.compress((RACINE / "app" / f).read_bytes(), 9)) for f in ("modele-donnees.js", "lexiques.js")) / 1024
     f1_simple = lambda p, r: 2 * p * r / (p + r)
     v = {
@@ -398,6 +410,12 @@ def valeurs():
         "p_sorcier": pour_cent(p_sorcier), "p_chien": pour_cent(p_chien), "w_prenom": nombre(prenom, 2, True),
         "ex_rappel": pour_cent(47 / 60), "ex_precision": pour_cent(47 / 62), "ex_f1": nombre(f1_simple(47 / 62, 47 / 60), 2), "ex_alertes": pour_cent(15 / 140),
         "ko": entier(round(poids_ko)),
+        "l_morceaux": entier(32768),
+        "l_phrases": entier(tous["phrases"] + 967), "l_part": nombre(melange["part"], 1), "l_exemple": pour_cent(1 / (1 + math.exp(3 - melange["part"]))),
+        "l_seuil": nombre(melange["seuil_non_precise"], 2), "l_raisons": nombre(melange["raisons"], 2),
+        "l_tableau": tableau(("Mesuré sur", "Rapide seul", "Les deux"), comparer, (1, 2)),
+        "l_mo": entier(round(banc["vitesse"]["modes"]["deux-vitesses"]["mo"])), "l_mo_sac": nombre(banc["vitesse"]["modes"]["rapide"]["mo"], 1),
+        "l_ms": entier(round(banc["vitesse"]["modes"]["deux-vitesses"]["ms"])),
         "fig_chaine": fig_chaine(mo), "fig_matrice": fig_matrice(mo), "fig_sigmoide": fig_sigmoide(mo), "fig_reseau": fig_reseau(mo),
         "fig_carte": fig_carte(mo), "fig_perte": fig_perte(), "fig_regles": fig_regles(mo), "fig_plis": fig_plis(),
     }

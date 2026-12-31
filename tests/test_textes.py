@@ -77,6 +77,30 @@ class Textes(unittest.TestCase):
         constats = json.loads((RACINE / "entrainement/mesure-constats.json").read_text(encoding="utf-8"))["controle, donne"]["s7"]["anodines"]
         self.assertIn("Sur {1} compliments jamais appris, il en colore encore {0}, contre {2} avant".format(*constats, c["en ligne"]["compliments_colores"][0]), texte)
 
+    def test_chiffres_des_deux_modeles(self):
+        q = json.loads((RACINE / "entrainement/banc.json").read_text(encoding="utf-8"))["qualite"]
+        petit, deux = q["rapide"], q["deux-vitesses"]
+        ref, longues = "reference, non_precise", "longues, non_precise"
+        experience, accueil = (re.sub(r"<[^>]+>", "", x) for x in ((RACINE / "app/experience.html").read_text(encoding="utf-8").replace("\u00a0", " "), INDEX))
+        i, d = ([m["contrôle 11"][k]["colorees"] for m in (deux, petit)] for k in ("innocent", "desagreable"))
+        total = deux["contrôle 11"]["innocent"]["total"]
+        self.assertEqual(total, deux["contrôle 11"]["desagreable"]["total"])
+        self.assertIn(f"{i[0]} messages sans problème colorés à tort sur {total}, au lieu de {i[1]}, et {d[0]} messages désagréables repérés sur {total}, au lieu de {d[1]}.", accueil)
+        self.assertIn(f"Sur {total} messages courts sans problème, jamais vus, les deux modèles ensemble en colorent {i[0]}, contre {i[1]} pour le petit seul.", experience)
+        self.assertIn(f"Sur les 1 244 phrases anodines, {deux[ref]['anodines'][0]} au lieu de {petit[ref]['anodines'][0]}.", experience)
+        milliers = lambda n: f"{n:,}".replace(",", " ")
+        self.assertIn(f"ils en repèrent {milliers(deux[ref]['reperees'])} et donnent un bon nom à {deux[ref]['nommees']}, contre {petit[ref]['reperees']} et {petit[ref]['nommees']} pour le petit seul.", experience)
+        part = lambda n, t: str(round(100 * n / t))
+        for debut, valeurs in (
+            (f"{2 * total} messages courts jamais vus", [part(i[1], total), part(i[0], total)]),
+            ("Les mêmes : désagréables", [part(d[1], total), part(d[0], total)]),
+            ("Phrases variées : sans problème", [part(*m[ref]["anodines"]) for m in (petit, deux)]),
+            ("Phrases variées : problèmes repérés", [part(m[ref]["reperees"], m[ref]["problemes"]) for m in (petit, deux)]),
+            ("Phrases variées : problèmes bien nommés", [part(m[ref]["nommees"], m[ref]["problemes"]) for m in (petit, deux)]),
+            ("Phrases longues : problèmes repérés", [part(m[longues]["reperees"], m[longues]["problemes"]) for m in (petit, deux)]),
+        ):
+            self.assertEqual(ligne(debut), valeurs, debut)
+
     def test_chiffres_du_post(self):
         post = (RACINE / "docs/post-linkedin.md").read_text(encoding="utf-8").split("---\n", 1)[1]
         banc = json.loads((RACINE / "entrainement/banc.json").read_text(encoding="utf-8"))
