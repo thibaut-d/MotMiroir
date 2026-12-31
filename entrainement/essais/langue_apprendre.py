@@ -1,6 +1,7 @@
 """Petit modèle de langue, étape 2 : affine multilingual-e5-small sur les phrases de s7, puis note les jeux déjà ouverts.
 
-Usage : python entrainement/essais/langue_apprendre.py DOSSIER MODELE COUCHES PASSAGES GRAINE   (environnement archives-locales/langue/venv)
+Usage : python entrainement/essais/langue_apprendre.py DOSSIER MODELE COUCHES PASSAGES GRAINE [NOM PAS]   (environnement archives-locales/langue/venv)
+NOM distingue un autre modèle de départ ; PAS est la vitesse d'apprentissage (5e-5 par défaut).
 """
 import json
 import pickle
@@ -57,8 +58,8 @@ def noter(modele, jeton, textes):
     return sortie
 
 
-def main(S, source, couches, passages, graine):
-    S, NOM = Path(S), f"langue-{couches}-{passages}-{graine}"
+def main(S, source, couches, passages, graine, nom="", pas=PAS):
+    S, NOM, pas = Path(S), f"langue-{nom + '-' if nom else ''}{couches}-{passages}-{graine}", float(pas)
     couches, passages, graine = int(couches), int(passages), int(graine)
     random.seed(graine); np.random.seed(graine); torch.manual_seed(graine)
     debut = time.time()
@@ -73,7 +74,7 @@ def main(S, source, couches, passages, graine):
     sans = [n for n, _ in modele.named_parameters() if n.endswith("bias") or "LayerNorm" in n]
     optim = torch.optim.AdamW([{"params": [p for n, p in modele.named_parameters() if n not in sans and not n.startswith("tete")], "weight_decay": 0.01},
                                {"params": [p for n, p in modele.named_parameters() if n in sans and not n.startswith("tete")], "weight_decay": 0},
-                               {"params": modele.tete.parameters(), "lr": 1e-3, "weight_decay": 0.01}], lr=PAS)
+                               {"params": modele.tete.parameters(), "lr": 1e-3, "weight_decay": 0.01}], lr=pas)
     total = passages * (len(phrases) // LOT)
     rythme = torch.optim.lr_scheduler.LambdaLR(optim, lambda i: min((i + 1) / (0.06 * total), max(0.0, (total - i) / (0.94 * total))))
     echelle, n, cumul = torch.amp.GradScaler(gpu, enabled=gpu == "cuda"), 0, 0.0
