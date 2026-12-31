@@ -4,9 +4,12 @@ Usage : python entrainement/essais/langue_figee.py DOSSIER MODELE NOM GRAINE   (
 
 Quatre têtes, sur les couches 4, 8 et 12 : « lineaire » et « reseau » lisent la moyenne des morceaux de la phrase ;
 « attention » choisit elle-même les morceaux qui comptent ; « lecture » ajoute une petite couche qui relit la phrase entière.
+COUCHES_LUES=3,5,8 dans l'environnement ne lit que ces couches : celles d'après deviennent inutiles, et le calcul plus court.
+BITS=4 arrondit d'abord le modèle comme il sera servi : la tête apprend alors avec ses défauts.
 Mêmes phrases, poids et questions que langue_apprendre.py.
 """
 import json
+import os
 import pickle
 import random
 import sys
@@ -20,7 +23,7 @@ from transformers import AutoModel, AutoTokenizer
 
 from langue_apprendre import LONGUEUR, entree, gpu, taper_vite
 
-COUCHES, LOT = (4, 8, 12), 256
+COUCHES, LOT = tuple(map(int, os.environ.get("COUCHES_LUES", "4,8,12").split(","))), 256
 
 
 class Tete(nn.Module):
@@ -57,7 +60,11 @@ def main(S, source, nom, graine):
     phrases = [json.loads(l) for l in open(S / "langue.jsonl", encoding="utf-8")]
     tetes = json.loads((S / "tetes.json").read_text(encoding="utf-8"))
     jeton = AutoTokenizer.from_pretrained(source)
-    corps = AutoModel.from_pretrained(source, add_pooling_layer=False, dtype=torch.float16 if gpu == "cuda" else torch.float32).to(gpu).eval()
+    corps = AutoModel.from_pretrained(source, add_pooling_layer=False, dtype=torch.float32)
+    if "BITS" in os.environ:
+        from langue_serrer import serrer
+        print(f"arrondi : environ {serrer(corps, int(os.environ['BITS'])):.0f} Mo", flush=True)
+    corps = corps.to(gpu, torch.float16 if gpu == "cuda" else torch.float32).eval()
 
     def etats(textes):
         x = jeton(textes, padding=True, truncation=True, max_length=LONGUEUR, return_tensors="pt").to(gpu)
