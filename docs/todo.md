@@ -85,7 +85,9 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] **Décision du porteur, 31 décembre 2026** : mettre les deux vitesses en ligne. Fait le jour même, politique de sécurité rechargée.
 - [ ] Décision du porteur à prendre à l'usage : garder « Deux vitesses » par défaut ou passer à « Modèle rapide seul » (défaut dans `courant()`, `app/modes.js`).
 - [ ] Cours détaillé : ajouter un chapitre sur le modèle de langue.
-- [ ] Prochain lot : compliments qui racontent un fait, refus fermes et corrects, petits mots d'affection.
+- [x] CamemBERT figé à 8 couches avec une tête à nous, contrôle 10 ouvert le 31 décembre 2026 : désagréables 259 contre 246 sur 294, raisons retenues 189 contre 151, innocentes colorées 67 contre 75 (56 demandées). Refusé par la règle, 2 conditions sur 21. Voir `docs/superpowers/specs/2026-12-31-modele-plus-gros-design.md`.
+- [ ] Tableau des Préférences : ajouter les phrases ordinaires de la référence, remesurer les temps au calme.
+- [ ] Prochain lot : compliments qui racontent un fait, images sincères, refus fermes et corrects, petits mots d'affection ; puis réapprendre la seule tête et ouvrir un contrôle 11.
 - [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF : il décrit encore les anciens indices.
 
 ## Ménage, avec accord du porteur

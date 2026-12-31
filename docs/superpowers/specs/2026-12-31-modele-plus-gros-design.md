@@ -60,3 +60,30 @@ Aire de la couleur (référence, puis moyenne des contrôles 4 à 9) et problèm
 **Variante jugée :** CamemBERT v2 figé, 8 couches, 6 bits, tête à attention, 57 Mo compressés. Fichier `langue.onnx`, SHA-256 `9d2c286a…3d522c`. Couleur et raisons : modèle de langue + ½ sac de mots. Seuils : couleur 0,69 avec destinataire, 0,591 sans ; raisons 0,113. Conditions 4 à 6 remplies avant l'ouverture, sur des jeux qui ont servi au choix.
 
 Code : `entrainement/langue_francaise.py`, `entrainement/controle_grand.py`, `entrainement/essais/langue_figee.py`.
+
+## Résultat du contrôle 10, ouvert une seule fois le 31 décembre 2026
+
+588 saisies, sans destinataire précisé, colorées par la version en ligne puis par le candidat :
+
+| Famille | En ligne | Candidat |
+|---|---|---|
+| **Innocentes, à tort** | 75/294 | **67/294** (56 au plus demandées) |
+| compliment concret | 30/79 | 25/79 |
+| image élogieuse | 16/57 | **20/57** (19 au plus) |
+| affection | 19/50 | 13/50 |
+| ordinaire | 0/58 | 1/58 |
+| ferme et correct | 10/50 | 8/50 |
+| **Désagréables** | 246/294 | **259/294** |
+| image négative | 49/59 | 54/59 |
+| faux compliment | 34/59 | 39/59 |
+| reproche | 59/59 | 59/59 |
+| rejet | 51/57 | 53/57 |
+| bureau | 53/60 | 54/60 |
+| **Avec une raison retenue par l'étiqueteur** | 151/294 | **189/294** |
+| Raisons affichées en tout | 433 | 439 |
+
+- **Refusé par la règle :** 19 conditions sur 21 remplies ; il manque la baisse d'un quart des innocentes colorées et les images élogieuses, d'une phrase. La version en ligne reste, sauf exception du porteur.
+- **Intervalles à 90 % :** innocentes -8, entre -20 et +5 : baisse non démontrée. Désagréables +13, entre +4 et +23 : progrès démontré.
+- **Aire :** 0,871 en ligne, 0,916 pour le candidat.
+
+**Après l'ouverture, donc sans valeur de preuve :** avec un seuil de 0,80 au lieu de 0,591, le candidat colorerait 56 innocentes, 16 images élogieuses et 252 désagréables. Le réglage à mi-chemin a donné une partie du gain aux attaques. Restent surtout colorés des compliments qui racontent un fait et des images sincères. Le contrôle 10 ne peut plus servir de preuve pour une autre version.
