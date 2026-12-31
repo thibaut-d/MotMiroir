@@ -376,7 +376,7 @@
   }
 
   // `langue` : notes du petit modèle de langue et ses réglages (langue/client.js), quand elles sont connues.
-  // Avec `part`, il affine la couleur donnée par le sac de mots ; avec `seule`, il répond à tout sans lui.
+  // Avec `part`, il affine la couleur donnée par le sac de mots, et ses raisons si `raisons` leur donne un seuil ; avec `seule`, il répond à tout sans lui.
   function probabilites(modele, texte, registre, langue) {
     const { index, inverse } = preparer(modele);
     const actifs = new Set();
@@ -390,7 +390,7 @@
     }
     if (langue) {
       if (langue.seule) Object.assign(z, langue.notes);
-      else z.rouge = langue.notes.rouge + langue.part * z.rouge;
+      else for (const nom of Object.keys(z)) if (nom === "rouge" || langue.raisons && colore(nom)) z[nom] = langue.notes[nom] + langue.part * z[nom];
     }
     const p = {};
     for (const [nom, v] of Object.entries(z)) p[nom] = sigmoide(v);
@@ -492,7 +492,7 @@
       return { criteres: {}, atouts: {}, familles: [], score: 0.0, teinte: "aucune", rouge: 0.0 };
     }
     const p = probabilites(modele, texte, registre, langue);
-    const ensemble = new Set(Object.keys(p).filter((n) => p[n] >= seuilDe(langue && n === "rouge" ? langue : langue && langue.seule ? { seuil: langue.raisons } : modele.tetes[n], registre)));
+    const ensemble = new Set(Object.keys(p).filter((n) => p[n] >= seuilDe(langue && n === "rouge" ? langue : langue && langue.raisons && (langue.seule || colore(n)) ? { seuil: langue.raisons } : modele.tetes[n], registre)));
     // Rien n'est coloré si la tête rouge dit non ; la famille G et les atouts n'en dépendent pas.
     if (!ensemble.has("rouge")) {
       for (const nom of Array.from(ensemble)) if (colore(nom)) ensemble.delete(nom);

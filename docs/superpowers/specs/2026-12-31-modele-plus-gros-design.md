@@ -134,3 +134,12 @@ Aire de la couleur, avec ½ sac de mots (référence ; moyenne des contrôles 4 
 | Raisons affichées en tout | 390 | 376 |
 
 **Acceptée par la règle : 21 conditions sur 21.** Limites : phrases rédigées et étiquetées par des modèles, sans annotateur humain ; images négatives en léger recul (3 phrases, la tolérance maximale). Reste la condition 7, le navigateur, puis l'essai du porteur sur son téléphone Android.
+
+### Condition 7, dans le navigateur (31 décembre 2026)
+
+- **Découpage :** mêmes morceaux qu'en Python sur 4 285 textes.
+- **Couleurs :** pas tout à fait identiques. Contrôle 11 : 1 couleur différente sur 582 ; 300 autres phrases, en partie longues : 2 réponses différentes, dont 1 couleur. Les produits en entiers sont égaux ; des écarts d'un millionième dans le reste du calcul s'amplifient de couche en couche (0,07 en moyenne sur la note de couleur). Un autre appareil peut donc aussi différer très légèrement.
+- **Contrôle 11 compté avec le moteur du navigateur :** 29 innocentes, 255 désagréables, 182 raisons justes, 376 affichées. Les conditions 1 à 3 tiennent.
+- **À télécharger :** 65,6 Mo en tout, contre 21,9. Temps par phrase : environ 140 ms en médiane sur un PC saturé et trois calculs à la fois, 92 ms dans le navigateur sur six phrases courtes.
+
+La condition « mêmes couleurs qu'en Python » n'est donc pas remplie à la lettre : au porteur d'en juger avec l'essai Android. Copie d'essai : `outils/preparer_essai_modele.py`, déposée le 31 décembre 2026 dans un sous-dossier non annoncé de la version en ligne, à retirer après l'essai.

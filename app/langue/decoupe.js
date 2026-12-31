@@ -33,7 +33,58 @@
     return null;
   }
 
+  // Modèle français (CamemBERT v2) : le texte est coupé par des expressions régulières, puis chaque mot par le plus long morceau connu.
+  // Écrit sans « (?i:…) » ni \b, que les navigateurs ne comprennent pas tous ou limitent aux lettres sans accent.
+  function creerFrancais(jetons) {
+    const { vocab, max_input_chars_per_word: MAX } = jetons.model;
+    const [CLS, SEP, UNK] = ["[CLS]", "[SEP]", "[UNK]"].map((m) => vocab[m]);
+    const vocabulaire = new Map(Object.entries(vocab));
+    const lettre = String.raw`[\p{L}\p{M}\p{N}\p{Pc}]`;
+    const coupes = [
+      / {1,4}/gu,
+      new RegExp(String.raw`(?:(?<!${lettre})[cmnjstdlCMNJSTDL]|[qQ][uU]|[pP][uU][iI][sS][qQ][uU]|[lL][oO][rR][sS][qQ][uU]|[qQ][uU][eE][lL][qQ][uU]|[pP][rR][eE][sS][qQ][uU]|[qQ][uU][oO][iI][qQ][uU]|[jJ][uU][sS][qQ][uU])['´’]` +
+        String.raw`|['´’](?:[sdmtSDMT]|[lL][lL]|[vV][eE]|[rR][eE])(?!${lettre})|\p{P}{1,4}|[^\p{L}\p{N}\p{Z}]`, "gu"),
+      new RegExp(jetons.pre_tokenizer.pretokenizers[3].pattern.Regex, "gu"),
+    ];
+
+    function couper(bouts, regle) {
+      const sortie = [];
+      for (const b of bouts) {
+        let fin = 0;
+        for (const m of b.matchAll(regle)) {
+          if (m.index > fin) sortie.push(b.slice(fin, m.index));
+          sortie.push(m[0]);
+          fin = m.index + m[0].length;
+        }
+        if (fin < b.length) sortie.push(b.slice(fin));
+      }
+      return sortie;
+    }
+
+    function morceler(mot) {
+      const c = Array.from(mot), ids = [];
+      if (c.length > MAX) return [UNK];
+      for (let i = 0; i < c.length;) {
+        let j = c.length, id;
+        for (; j > i; j--) if ((id = vocabulaire.get((i ? "##" : "") + c.slice(i, j).join(""))) !== undefined) break;
+        if (j === i) return [UNK];
+        ids.push(id);
+        i = j;
+      }
+      return ids;
+    }
+
+    return function decouper(texte) {
+      const s = texte.replace(/\p{Z}/gu, " ").replace(/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\uFE0F]|\p{Cf}|\p{Co}|\p{Cs}/gu, "");
+      let bouts = couper(s ? [s] : [], coupes[0]).filter((b) => b !== " ");
+      for (const regle of coupes.slice(1)) bouts = couper(bouts, regle);
+      const ids = bouts.flatMap(morceler);
+      return [CLS, ...ids.slice(0, LONGUEUR - 2), SEP];
+    };
+  }
+
   function creer(jetons) {
+    if (jetons.model.type === "WordPiece") return creerFrancais(jetons);
     const t = table(jetons.normalizer.normalizers[0].precompiled_charsmap);
     const graphemes = new Intl.Segmenter("fr", { granularity: "grapheme" });
     const vocabulaire = new Map(jetons.model.vocab.map(([mot, note], i) => [mot, [i, note]]));

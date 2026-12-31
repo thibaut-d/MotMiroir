@@ -12,7 +12,7 @@ import unittest
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-JETONS = RACINE / "archives-locales" / "langue" / "livrable-12-6-1" / "jetons.json"
+JETONS = [RACINE / "archives-locales" / "langue" / d / "jetons.json" for d in ("livrable-12-6-1", "francais-8-1")]
 BIZARRES = ["", " ", "a", "É", "ﬁn de l’été… «\u00a0Œuvre\u00a0»", "Ｔｕ ｅｓ ｎｕｌ", "👩‍👩‍👧 bravo 🤦🏽‍♀️!!", "e\u0301te\u0301  a\u0300  la", "中文 et русский",
             "\u200bvide\ufeff", "½ ™ ①", "mot" * 80, "non " * 120, "\x07 bip", "ا هلا", "🇫🇷🇧🇪", "ç̧̧̧ z̴̢a̶l̷g̸o̵", "▁déjà▁là", "\tTab\u3000large"]
 JS = """
@@ -40,13 +40,18 @@ class Decoupe(unittest.TestCase):
             from tokenizers import Tokenizer
         except ImportError:
             self.skipTest("bibliothèque tokenizers absente")
-        if not JETONS.exists() or not shutil.which("node"):
+        jetons = [j for j in JETONS if j.exists()]
+        if not jetons or not shutil.which("node"):
             self.skipTest("modèle ou Node absent")
-        jeton = Tokenizer.from_file(str(JETONS))
+        for j in jetons:
+            with self.subTest(j.parent.name):
+                self.comparer(Tokenizer.from_file(str(j)), j)
+
+    def comparer(self, jeton, fichier):
         jeton.enable_truncation(96)
         textes = phrases()
         attendu = [e.ids for e in jeton.encode_batch(textes)]
-        r = subprocess.run(["node", "-e", JS, str(RACINE / "app" / "langue" / "decoupe.js"), str(JETONS)],
+        r = subprocess.run(["node", "-e", JS, str(RACINE / "app" / "langue" / "decoupe.js"), str(fichier)],
                            input=json.dumps(textes), capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(r.returncode, 0, r.stderr[-2000:])
         ecarts = [(t, a, b) for t, a, b in zip(textes, attendu, json.loads(r.stdout)) if a != b]
