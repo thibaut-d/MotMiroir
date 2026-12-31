@@ -37,3 +37,26 @@ Référence : la version en ligne, « Deux vitesses », avec ses listes. Sans de
 7. **Navigateur,** jugé à part : mêmes couleurs qu'en Python, page utilisable avant la fin du chargement. Taille, mémoire et vitesse sont mesurées et montrées au porteur, qui a écarté l'ancienne limite de 25 Mo ; pas de borne fixée ici.
 
 Tout est rempli : adoption proposée au porteur. Sinon, la version en ligne reste, et une exception se demande.
+
+## Résultats sur les jeux déjà ouverts, et variante choisie avant l'ouverture
+
+Aire de la couleur (référence, puis moyenne des contrôles 4 à 9) et problèmes bien nommés sur 1 092, à 1 753 raisons affichées. Une seule graine par essai.
+
+| | Seul | Avec ½ sac de mots | Bien nommés, avec ½ sac |
+|---|---|---|---|
+| Sac de mots | 0,918 ; 0,883 | | 714 |
+| Modèle en ligne (e5-small affiné) | 0,946 ; 0,929 | 0,956 ; 0,938 | 608 |
+| CamemBERT v2 affiné | 0,973 ; 0,967 | 0,977 ; 0,970 | 783 |
+| CamemBERT v2 figé, tête à attention, couches 4, 8, 12 | 0,969 ; 0,965 | 0,973 ; 0,966 | 772 |
+| **Le même, couches 3, 5, 8 : le modèle s'arrête à la 8e** | 0,970 ; 0,966 | 0,973 ; 0,968 | 779 |
+| Le même, servi en 6 bits | 0,969 ; 0,965 | 0,972 ; 0,966 | 776 |
+| sentence-camembert figé, tête à attention | 0,964 ; 0,957 | 0,969 ; 0,960 | 787 |
+| e5-small figé, tête à attention | 0,929 ; 0,910 | 0,944 ; 0,922 | 619 |
+
+- **La tête compte :** linéaire 0,928, petit réseau 0,956, attention 0,965 (CamemBERT v2 figé, seul).
+- **Affiner n'apporte presque rien de plus,** et le modèle figé permet de réapprendre la seule tête à chaque lot, sans changer le gros fichier.
+- **Moteur du navigateur** (Node, un fil, 30 phrases) : e5 actuel 59 ms et 466 Mo ; 12 couches dépliées 204 ms et 1,9 Go ; 8 couches en entiers 88 ms et 329 Mo. Quelques dimensions aux valeurs extrêmes sont calculées à part : sans cela, l'écart moyen des notes passe de 0,23 à 1,28.
+
+**Variante jugée :** CamemBERT v2 figé, 8 couches, 6 bits, tête à attention, 57 Mo compressés. Fichier `langue.onnx`, SHA-256 `9d2c286a…3d522c`. Couleur et raisons : modèle de langue + ½ sac de mots. Seuils : couleur 0,69 avec destinataire, 0,591 sans ; raisons 0,113. Conditions 4 à 6 remplies avant l'ouverture, sur des jeux qui ont servi au choix.
+
+Code : `entrainement/langue_francaise.py`, `entrainement/controle_grand.py`, `entrainement/essais/langue_figee.py`.

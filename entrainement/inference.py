@@ -94,8 +94,10 @@ def probabilites(modele, texte, registre, traits_de=traits):
             z[nom] += sum(a * b for a, b in zip(v, w))
     if modele.get("langue_seule"):  # le modèle de langue répond à tout, sans le sac de mots
         z = dict(modele["langue"](texte, registre))
-    elif "langue" in modele:  # petit modèle de langue : la couleur seulement, voir langue.py
-        z["rouge"] = modele["langue"](texte, registre)["rouge"] + modele["part_du_sac"] * z["rouge"]
+    elif "langue" in modele:  # modèle de langue : la couleur, et les raisons s'il les nomme mieux ; voir langue.py
+        notes = modele["langue"](texte, registre)
+        for nom in [n for n in z if n == "rouge" or modele.get("raisons_melangees") and _colore(n)]:
+            z[nom] = notes[nom] + modele["part_du_sac"] * z[nom]
     return {nom: _sigmoide(v) for nom, v in z.items()}
 
 

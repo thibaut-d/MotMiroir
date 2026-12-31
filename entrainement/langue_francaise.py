@@ -1,8 +1,11 @@
 """CamemBERT figé et tête apprise : fichiers ONNX pour le navigateur.
 
-Usage : python -m entrainement.langue_francaise exporter MODELE TETE.pt COUCHES SORTIE.onnx FORME   (environnement archives-locales/langue/venv)
+Usage : python -m entrainement.langue_francaise extremes MODELE PHRASES.jsonl   (une fois par modèle, avant la forme « octets »)
+        python -m entrainement.langue_francaise exporter MODELE TETE.pt COUCHES SORTIE.onnx FORME   (environnement archives-locales/langue/venv)
 COUCHES : celles que lit la tête, par exemple 4,8,12. FORME : « serre » (4 bits, calculés à chaque phrase : peu de mémoire)
-ou « deplie » (4 bits dépliés au chargement : plus rapide, mais quatre octets par poids en mémoire).
+« deplie » (4 bits dépliés au chargement : plus rapide, mais quatre octets par poids en mémoire)
+ou « octets » (8 bits, calculés en entiers : un octet par poids en mémoire, fichier plus gros ;
+« octets6 » n'en utilise que 6 : même mémoire, moins à télécharger).
 Règle : docs/superpowers/specs/2026-12-31-modele-plus-gros-design.md
 """
 import json
@@ -14,6 +17,35 @@ import numpy as np
 from entrainement.langue import BLOC, LONGUEUR, _blocs, _serrer
 
 
+A_PART = 32
+
+
+def extremes(source, phrases):
+    """Plus grande valeur de chaque dimension à l'entrée de chaque calcul, sur 3 000 phrases d'apprentissage : écrit MODELE/extremes.npz."""
+    import torch
+    from transformers import AutoModel, AutoTokenizer
+    jeton, r = AutoTokenizer.from_pretrained(source), {}
+    corps = AutoModel.from_pretrained(source, add_pooling_layer=False, dtype=torch.float32).eval()
+    gpu = "cuda" if torch.cuda.is_available() else "cpu"
+    corps.to(gpu)
+
+    def crochet(nom):
+        def voir(_, e):
+            m = e[0].detach().reshape(-1, e[0].shape[-1]).abs().amax(0)
+            r[nom] = torch.maximum(r[nom], m) if nom in r else m
+        return voir
+
+    for nom, m in corps.named_modules():
+        if isinstance(m, torch.nn.Linear) and not nom.endswith((".key", ".value")):
+            m.register_forward_pre_hook(crochet(nom))
+    textes = [json.loads(l)["texte"] for l in open(phrases, encoding="utf-8")]
+    textes = textes[::max(1, len(textes) // 3000)]
+    with torch.no_grad():
+        for t in textes:  # une par une : le remplissage aurait ses propres valeurs extrêmes
+            corps(**jeton(t, truncation=True, max_length=LONGUEUR, return_tensors="pt").to(gpu))
+    np.savez(Path(source) / "extremes.npz", **{k: v.cpu().numpy() for k, v in r.items()})
+
+
 def exporter(source, tete, couches, sortie, forme):
     import onnx
     import torch
@@ -23,8 +55,9 @@ def exporter(source, tete, couches, sortie, forme):
     P = {k.removeprefix("roberta."): v.float().numpy() for k, v in load_file(str(Path(source) / "model.safetensors")).items()}
     Q = {k: v.float().numpy() for k, v in torch.load(tete, map_location="cpu").items()}
     lues = [int(c) for c in couches.split(",")]
+    extremes = np.load(Path(source) / "extremes.npz") if forme.startswith("octets") else {}
     dim, nt = config["hidden_size"], config["num_attention_heads"]
-    noeuds, constantes, compteur = [], {}, iter(range(10**6))
+    noeuds, constantes, arrondis, compteur = [], {}, {}, iter(range(10**6))
 
     def const(nom, v):
         constantes.setdefault(nom, nh.from_array(np.asarray(v), nom))
@@ -37,8 +70,23 @@ def exporter(source, tete, couches, sortie, forme):
 
     def lineaire(x, nom):
         w = P[nom + ".weight"]
-        q, pas = _blocs(w)
         n, k = w.shape
+        if forme.startswith("octets"):
+            haut = 2 ** (int(forme[6:] or 8) - 1) - 1
+            if x not in arrondis:  # question, clé et valeur lisent la même entrée
+                # Quelques dimensions, toujours les mêmes, ont des valeurs extrêmes : calculées à part, elles n'écrasent plus les autres.
+                a_part = np.sort(np.argsort(-extremes[nom.replace(".key", ".query").replace(".value", ".query")])[:A_PART])
+                reste = np.ones(k, np.float32); reste[a_part] = 0
+                r = [f"v{next(compteur)}" for _ in range(3)]
+                noeuds.append(h.make_node("DynamicQuantizeLinear", [op("Mul", x, const(nom + ".reste", reste))], r))
+                arrondis[x] = r, a_part, op("Gather", x, const(nom + ".part", a_part), axis=2)
+            (xq, xs, xz), a_part, xp = arrondis[x]
+            v = w.copy(); v[:, a_part] = 0
+            pas = np.maximum(np.abs(v).max(1), 1e-8) / haut
+            y = op("Cast", op("MatMulInteger", xq, const(nom + ".b", np.round(v / pas[:, None]).astype(np.int8).T), xz), to=T.FLOAT)
+            y = op("Add", op("Mul", y, op("Mul", xs, const(nom + ".p", pas.astype(np.float32)))), op("MatMul", xp, op("Cast", const(nom + ".e", w[:, a_part].T.astype(np.float16)), to=T.FLOAT)))
+            return op("Add", y, const(nom + ".c", P[nom + ".bias"]))
+        q, pas = _blocs(w)
         if forme == "serre":
             y = op("MatMulNBits", x, const(nom + ".b", _serrer((q + 8).astype(np.uint8))), const(nom + ".p", pas.reshape(-1)),
                    domaine="com.microsoft", K=k, N=n, bits=4, block_size=BLOC, accuracy_level=4)
@@ -86,4 +134,4 @@ def exporter(source, tete, couches, sortie, forme):
 
 
 if __name__ == "__main__":
-    {"exporter": exporter}[sys.argv[1]](*sys.argv[2:])
+    {"exporter": exporter, "extremes": extremes}[sys.argv[1]](*sys.argv[2:])
