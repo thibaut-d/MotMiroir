@@ -4,7 +4,7 @@
 
 **Reprendre un lot.** Repérer la première case ouverte du lot demandé, puis retrouver la décision et la version de référence. Les idées et les opérations soumises à accord restent dans leurs rubriques. Pour chaque nouvel essai, noter le défaut visé, le contrôle encore inédit et le critère de décision. À la clôture, garder le verdict daté et sa preuve avec la version, puis retirer le doublon éventuel des travaux ouverts.
 
-Mis à jour le 31 décembre 2026. En ligne sur pesemots.seedwy.com : relecture à deux vitesses (modèle rapide **s7**, version 11, 1,64 Mo, puis modèle de langue) et page Préférences, mises en ligne le 31 décembre 2026 (version précédente gardée sur le serveur). `main` est à jour sur GitHub.
+Mis à jour le 31 décembre 2026. En ligne sur pesemots.seedwy.com : relecture à deux vitesses (modèle rapide **s7**, version 11, 1,64 Mo, puis modèle de langue français, CamemBERT v2 à 8 couches, environ 64 Mo) et page Préférences, mises en ligne le 31 décembre 2026 (version précédente gardée sur le serveur). Les commits de cette version sont en local, à pousser avec accord du porteur.
 
 ## Fait dans la version 8, et prochain lot
 
@@ -86,7 +86,9 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [ ] Décision du porteur à prendre à l'usage : garder « Deux vitesses » par défaut ou passer à « Modèle rapide seul » (défaut dans `courant()`, `app/modes.js`).
 - [ ] Cours détaillé : ajouter un chapitre sur le modèle de langue.
 - [x] CamemBERT figé à 8 couches avec une tête à nous, contrôle 10 ouvert le 31 décembre 2026 : désagréables 259 contre 246 sur 294, raisons retenues 189 contre 151, innocentes colorées 67 contre 75 (56 demandées). Refusé par la règle, 2 conditions sur 21. Voir `docs/superpowers/specs/2026-12-31-modele-plus-gros-design.md`.
-- [ ] Tableau des Préférences : ajouter les phrases ordinaires de la référence, remesurer les temps au calme.
+- [x] Tableau des Préférences : phrases ordinaires de la référence ajoutées le 31 décembre 2026.
+- [x] **Décision du porteur, 31 décembre 2026**, après son essai sur Android : mettre le modèle français en ligne. Page d'essai inaccessible depuis ; sa copie reste dans l'ancienne version `20261231T114718Z`, à supprimer avant un retour en arrière.
+- [ ] Sauvegarder `archives-locales/langue/francais-8-lot9-1/` sur le serveur, avec accord du porteur.
 - [x] Lot : compliments qui racontent un fait, images sincères, refus fermes et corrects, petits mots d'affection : fait le 31 décembre 2026 (lot `saisies9`). Contrôle 11 : innocentes colorées 28 contre 56 sur 291, désagréables 255 contre 247, 21 conditions sur 21. Reste l'essai Android, puis la décision du porteur. Le banc est à refaire (`python -m entrainement.banc mesurer`), machine au calme : `modele.js` et `decoupe.js` ont changé, et `tests.test_banc` le signale.
 - [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF : il décrit encore les anciens indices.
 
