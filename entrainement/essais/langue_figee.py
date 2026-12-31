@@ -4,6 +4,7 @@ Usage : python entrainement/essais/langue_figee.py DOSSIER MODELE NOM GRAINE   (
 
 Quatre têtes, sur les couches 4, 8 et 12 : « lineaire » et « reseau » lisent la moyenne des morceaux de la phrase ;
 « attention » choisit elle-même les morceaux qui comptent ; « lecture » ajoute une petite couche qui relit la phrase entière.
+TETES=attention,attention+2 n'apprend que celles-là, en même temps, sur les mêmes sorties.
 COUCHES_LUES=3,5,8 dans l'environnement ne lit que ces couches : celles d'après deviennent inutiles, et le calcul plus court.
 BITS=4 arrondit d'abord le modèle comme il sera servi : la tête apprend alors avec ses défauts.
 Mêmes phrases, poids et questions que langue_apprendre.py.
@@ -76,8 +77,8 @@ def main(S, source, nom, graine):
     w = np.array([p["poids"] for p in phrases]); w = torch.tensor(np.clip(w / w.mean(), 0.2, 4), dtype=torch.float32)
     parts = torch.ones(len(tetes)); parts[tetes.index("rouge")] = 12
     parts = (parts / parts.sum()).to(gpu)
-    genres = ("lineaire", "reseau", "attention", "lecture")
-    modeles = {g: Tete(g, corps.config.hidden_size, len(tetes)).to(gpu) for g in genres}
+    genres = tuple(os.environ.get("TETES", "lineaire,reseau,attention,lecture").split(","))  # « attention+2 » : la même tête, autre tirage
+    modeles = {g: Tete(g.split("+")[0], corps.config.hidden_size, len(tetes)).to(gpu) for g in genres}
     passages = 8
     total = passages * (len(phrases) // LOT)
     optims = {g: torch.optim.AdamW(m.parameters(), lr=1e-3 if g != "lecture" else 5e-4, weight_decay=0.02) for g, m in modeles.items()}

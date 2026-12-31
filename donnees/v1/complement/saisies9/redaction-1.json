@@ -1,0 +1,5085 @@
+[
+ {
+  "id": 1,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as gardé les petits samedi et j'ai pu dormir quatre heures d'affilée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 2,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Depuis que tu tiens l'accueil, les patients repartent avec le sourire.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 3,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre notice m'a permis de monter le lit tout seul en une heure.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 4,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Grâce à toi, papy a envoyé son premier message vocal hier soir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 5,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu m'as prêté ta voiture sans poser une seule question.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 6,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Quand tu as pris la parole, la salle a posé ses téléphones.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 7,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le petit ne parle plus que de votre cours de judo.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 8,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ma mère a gardé ta lettre dans sa table de nuit.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 9,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez attendu l'ambulance avec moi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 10,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as relu mon mémoire deux fois, et le jury n'a pas relevé une seule faute.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 11,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ta soupe a été finie avant même que je m'assoie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 12,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'avoir déneigé mon allée avant de partir au travail ce matin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 13,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "À la fin de ton concert, mon père cherchait ses mots.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 14,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez rappelé un dimanche pour me rassurer sur mes résultats.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 15,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as réparé la roue du vélo et Zoé est repartie en chantant.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 16,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le client a demandé que ce soit toi qui suives aussi le prochain chantier.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 17,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "En trois séances, vous m'avez rendu l'usage de mon épaule.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 18,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu t'es levée à cinq heures pour m'emmener à la gare.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 19,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Il a suffi que tu arrives pour que le bébé arrête de pleurer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 20,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ta recette de tarte circule maintenant dans tout l'immeuble.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 21,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Dès le premier soir, tu connaissais le prénom des quarante bénévoles.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 22,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Merci, votre conseil sur le bail nous a évité six mois de procédure.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 23,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Je t'ai appelé en larmes, et on a raccroché en riant.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 24,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le chat, qui fuit tous les invités, s'est endormi sur tes genoux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 25,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as laissé ta place à la dame enceinte avant que quiconque réagisse.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 26,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Avec ton plan de table, mes deux oncles se sont reparlé pour la première fois depuis huit ans.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 27,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre boulangerie a changé nos dimanches matin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 28,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "J'ai refait ton exercice de respiration avant l'examen, et mes mains n'ont pas tremblé.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 29,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as traduit toute la consultation pour ma grand-mère, elle est sortie apaisée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 30,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le stagiaire a dit qu'il restait dans le métier à cause de toi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 31,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez rapporté mon portefeuille avec tout dedans.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 32,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as écouté Mehdi jusqu'au bout, et il a dormi cette nuit.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 33,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "On mange encore les courgettes de tes graines.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 34,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ton message est arrivé pile quand j'allais tout laisser tomber.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 35,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Les élèves ont demandé quand vous reveniez les remplacer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 36,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as trié dix ans de photos pour m'en faire un album.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 37,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Depuis ton passage au club, on refuse du monde aux entraînements.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 38,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "La directrice a affiché ton projet dans le hall.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 39,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as tenu ma main pendant toute la ponction.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 40,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'avoir gardé mon colis tout l'été.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 41,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Je relis ta carte chaque fois que la journée est longue.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 42,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez changé une ligne de mon CV, trois entretiens ont suivi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 43,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Quand j'ai perdu mon emploi, tu as rempli mon frigo sans rien dire à personne.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 44,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ton fils a partagé son goûter avec le nouveau dès le premier jour.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 45,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Après ta visite, maman a redemandé ses pinceaux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 46,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu m'as appris à nager à quarante-deux ans.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 47,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre équipe a remis le chauffage avant la nuit.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 48,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Les voisins ont ouvert leurs fenêtres pour t'écouter jouer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 49,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as vu l'erreur de virgule, elle nous aurait coûté douze mille euros.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 50,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez ramassé tout mon courrier sous l'orage.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 51,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Avec ta méthode, je boucle la paie en une matinée au lieu de deux jours.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 52,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu es venu à chaque audience, même à Brest.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 53,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Mon cardiologue conseille maintenant votre programme de marche.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 54,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as attendu les derniers coureurs sur la ligne, sous la pluie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 55,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Léo a rangé sa chambre pour te la montrer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 56,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'avoir répondu à ma place quand ma voix a lâché.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 57,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre lettre de recommandation a été lue à voix haute pendant l'entretien.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 58,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as remarqué que je ne mangeais plus, personne d'autre ne l'avait vu.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 59,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Elle a gardé ton foulard toute la chimio, elle disait qu'il lui portait chance.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 60,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tes trois phrases en réunion ont débloqué un dossier vieux d'un an.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 61,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous m'avez expliqué l'opération avec un dessin, et j'ai signé sans peur.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 62,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as repeint la chambre pendant que j'étais à la maternité.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 63,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ma fille a choisi son stage après avoir visité votre atelier.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 64,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "On s'est perdus deux heures, et avec toi c'est devenu le meilleur souvenir du séjour.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 65,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez pris mon chien le week-end des obsèques.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 66,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ton idée de covoiturage nous fait gagner une heure par jour à tous.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 67,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as dit non au directeur pour défendre nos horaires.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 68,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Mon grand-père t'a raconté sa guerre, à nous jamais.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 69,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Depuis vos séances, Inès lit toute seule le soir sous la couette.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 70,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as appelé tous les jours pendant mon arrêt, juste pour discuter de rien.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 71,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez réchauffé le biberon entre deux commandes, en plein service.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 72,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ton pull tricoté a fait trois hivers et deux cousins.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 73,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le propriétaire a baissé le loyer après ta lettre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 74,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Quand le micro est tombé en panne, tu as continué à voix nue et la salle a applaudi debout.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 75,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'avoir ramené Mathis à deux heures du matin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 76,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "J'ai ressorti ma guitare après t'avoir vu jouer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 77,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as sauvé le basilic que je croyais mort.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 78,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le lave-linge que vous avez réparé tourne encore cinq ans après.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 79,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu connaissais mon allergie et tu avais prévu un dessert rien que pour moi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 80,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "La maîtresse a lu ton conte à toute l'école.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 81,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as passé la soirée à côté de ma tante, que personne n'osait aborder.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 82,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre signalement a fait installer un passage piéton devant la crèche.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 83,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Depuis que tu cuisines à la cantine, les plateaux reviennent vides.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 84,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "En te voyant courir, mon frère a arrêté de fumer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 85,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu m'as laissé gagner du temps, et j'ai rendu un travail dont je suis fier.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 86,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ton discours tenait sur une page, et mon oncle l'a encadrée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 87,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez porté les sacs de maman jusqu'à sa porte.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 88,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "J'ai suivi ton itinéraire, on a vu des chamois au lever du soleil.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 89,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le jour du déménagement, tu as porté le piano et trouvé encore l'énergie de faire des crêpes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 90,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as corrigé mon anglais avec tant de patience que j'ai osé téléphoner à Londres.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 91,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Les pompiers ont dit que ton massage cardiaque l'avait maintenu en vie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 92,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre remarque sur mon texte m'a débloqué tout le chapitre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 93,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as inscrit mon père au club de pétanque, il a rajeuni de dix ans.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 94,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Merci pour le mot glissé dans ma valise, je l'ai trouvé à l'escale.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 95,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as pris ma garde de Noël et j'ai vu mes enfants ouvrir leurs cadeaux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 96,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez gardé la pharmacie ouverte dix minutes de plus pour nous.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 97,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Les ados sont restés à table jusqu'à minuit pour écouter tes histoires.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 98,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as refait le calcul avec moi jusqu'à ce que j'y arrive.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 99,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre béquille prêtée m'a permis d'aller au mariage de mon frère.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 100,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le jardin partagé a refleuri le printemps où tu l'as repris.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 101,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as remis tout le monde autour de la table quand la réunion tournait mal.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 102,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Mon fils a demandé la même coupe que la vôtre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 103,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Je n'avais pas ri comme ça depuis l'enterrement.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 104,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu m'as attendue en bas du col et on a fini ensemble.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 105,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous m'avez cru dès la première phrase, et j'ai pu porter plainte.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 106,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ta playlist a fait danser ma belle-mère, il y a une vidéo.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 107,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "L'association a récolté le double depuis que vous écrivez les affiches.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 108,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as lu l'histoire du soir en visio pendant toute ma mission.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 109,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Il t'a suffi d'un café avec Karim pour qu'il revienne travailler.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 110,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez repris ma couronne en vingt minutes, je n'ai rien senti.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 111,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu m'as signalé la faille avant la mise en ligne, on a dormi tranquilles.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 112,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Les enfants ont gardé une part de gâteau pour toi sans qu'on leur demande.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 113,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Ton témoignage a décidé ma sœur à consulter.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 114,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu avais noté la date de mon examen et tu m'as écrit la veille.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 115,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre barrière en bois a tenu pendant la tempête, celle du parc s'est envolée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 116,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as recousu le doudou, il a retrouvé son oreille et moi mes nuits.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 117,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez ouvert votre salon à trente inconnus trempés.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 118,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'avoir insisté pour que je passe cette radio, on l'a pris à temps.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 119,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as présenté mon travail avec mon nom dessus.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 120,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "L'infirmière venait se reposer dans votre chambre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 121,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as appris trois mots de polonais pour accueillir ma cousine.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 122,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Avec tes fiches, toute la promo a eu son code.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 123,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre fille a couru chercher de l'aide pendant que les autres filmaient.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 124,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as rendu la clé avec un bouquet et le frigo plein.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 125,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "J'ai donné ton nom à onze invités qui voulaient leurs photos.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 126,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez remis ma montre en marche, c'était celle de mon père.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 127,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Depuis ton arrivée dans l'équipe, je ne regarde plus l'heure.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 128,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as dormi sur le fauteuil de l'hôpital trois nuits de suite.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 129,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre explication a duré deux minutes et j'ai enfin compris ma facture.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 130,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "La ligue t'a confié la formation de tous ses jeunes arbitres.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 131,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as pris la dernière photo d'elle avec sa mère.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 132,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Mon patron m'a félicité pour le devis, et c'est toi qui m'avais montré comment faire.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 133,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as fait trois heures de route pour assister à ma pièce de douze minutes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 134,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Le vieux monsieur du premier met une cravate les jours où vous passez.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 135,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as gardé mon secret pendant quinze ans.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 136,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre signature au bas de la pétition en a entraîné deux cents autres.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 137,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "En sortant de chez toi, j'avais de nouveau envie de peindre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 138,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu lui as laissé le ballon, il a marqué son premier but.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 139,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre atelier a remis ma mère à la couture, elle a déjà fini quatre robes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 140,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as soutenu mon regard pendant tout l'oral, j'ai tenu grâce à ça.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 141,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'avoir repêché ma bague dans le siphon.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 142,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre chorale a fait chanter tout le service de gériatrie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 143,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu avais étiqueté chaque carton, on a retrouvé la cafetière en deux minutes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 144,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "La petite dit bonjour aux arbres depuis votre balade en forêt.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 145,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu m'as appris à dire non, et mon médecin a baissé mon traitement.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 146,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous m'avez rendu le trop-perçu avant même que je m'en aperçoive.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 147,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Sur le quai, tu as couru à côté du train jusqu'au bout.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 148,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Notre fils t'a mis dans son dessin de famille.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 149,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vos volets bleus ont donné envie à toute la rue de repeindre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 150,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as annoncé la nouvelle à ma place, avec douceur.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 151,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Il reste deux places dans ton cours, et la liste d'attente fait trois pages.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 152,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "On ouvre ton vin ce soir, on l'avait gardé pour une vraie occasion.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 153,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as repris le dossier vendredi, lundi le client signait.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 154,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre rampe permet enfin à mon frère d'entrer par la porte principale.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 155,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as mis ton orgueil de côté et tu es revenu t'asseoir près de moi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 156,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Mamie a mis ses chaussures neuves pour ta visite.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 157,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "J'ai essayé ton raccourci, je suis rentré avant la pluie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 158,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez servi trois cents repas hier, et chacun a eu un mot de vous.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 159,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as rattrapé la sauce, le plat est parti au jury et on a gagné.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 160,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Quand j'ai bégayé, tu as attendu la fin de ma phrase.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 161,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu mas aidé a remplir le dossier et g eu la bourse, 3 ans que j'essayais",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 162,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "merci pour hier, j'ai enfin dormi sans me lever 10 fois",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 163,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "grace a toi le petit a lacher les roulettes en une aprem",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 164,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ta super bien géré le coup de fil, le client a rapeler pour s'excuser",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 165,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "vous avez trouver la fuite en 5 min, le precedent avait cassé la moitié du mur",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 166,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "j'ai montré ton dessin a mon prof il l'a gardé",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 167,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ta mere ma raconté que tu passe la voir tous les midis",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 168,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "g suivi ton conseil pour l'entretien, je commence lundi !!",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 169,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu ma preté ta tente et on a pas pris une goutte",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 170,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "depuis que tu fais les plannings plus personne se dispute les week end",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 171,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "merci davoir attendu avec elle au commissariat, elle me l'a dit",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 172,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "votre fils a rammené mon chat ce matin, il l'avait cherché tout le quartier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 173,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tas chanté et mon pere a pleuré, jamais vu ca en 30 ans",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 174,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "j'ai plus mal au dos depuis vos exercices, 2 mois deja",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 175,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "le gateau a tenu 4 minutes, g meme pas eu ma part",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 176,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu mavais dit d'y croire bah g mon permis",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 177,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "vous avez depanné ma voiture un 25 decembre, on a pu aller chez ma soeur",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 178,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ta video sur le logiciel, tout le service l'utilise maintenant",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 179,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "t'es venu alors que tu sortais du boulot a minuit",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 180,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "la prof a dis que les dessins de ton fils était affiché ds le couloir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 181,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "jai relu ton sms 4 fois dans la salle d'attente, ca ma tenu",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 182,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu as reparé la chaudiere avec un bout de fil et ca tient encore",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 183,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ma fille veut etre veto depuis quelle vous a vu soigner le lapin",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 184,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ta garder mes plantes et elles ont doublé, tu leur parles ou quoi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 185,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "vous m'avez laissé pleurer sans regardé l'heure, merci docteur",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 186,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ton tuto ma fait economiser 300 balles de plombier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 187,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu tes souvenu que mon pere aimait les mirabelles, il en revenait pas",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 188,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "g passé mon oral en pensant a ta phrase, 17 !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 189,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "vous avez ralenti pour que ma mere puisse suivre le groupe toute la visite",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 190,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "on a rit jusqua 3h du mat, j'en avais besoin tu sais pas a quel point",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 191,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "le bebe a fait ses nuits apres vos conseils, on revit a la maison",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 192,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu mas defendu devant tout le monde au repas, j'oublierai pas",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 193,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "merci pr le mail a la mairie, le lampadaire marche depuis hier",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 194,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ta pris la photo ou je souris vraiment, c celle la que je garde",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 195,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "il a remis son maillot pour la 1ere fois depuis laccident, c grace a votre coaching",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 196,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "j'avais plus de batterie plus de sous et vous mavez payé le bus",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 197,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "t'as fais 40 sandwichs pour l'equipe et on a gagné la 2e mi temps",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 198,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu ma envoyé les cours chaque soir pdt ma grippe, g rien loupé",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 199,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "vous avez rendu a mon pere sa bonne humeur, il attend le mardi maintenant",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 200,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "la voisine du 4e sort a nouveau depuis que tu descend avec elle",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 201,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ton couscous a reconcilié mes parents pdt au moins 2h",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 202,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu as tenu lechelle 1h en plein soleil sans raler",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 203,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "votre colis est arrivé la veille de son anniv, il a sauté partout",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 204,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "t la seule a mavoir demandé comment j'allais cette semaine",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 205,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "j'ai osé la robe rouge a cause de toi, trois compliments ds le metro",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 206,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "g ouvert mon carnet apres ton stage et depuis jecris tous les matins",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 207,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "vous avez pris le temps d'epeler chaque mot a ma grand mere au telephone",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 208,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu as fini ma part du menage pdt que je dormais",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 209,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "mon collegue sourd a suivi la reunion pour la 1ere fois grace a tes sous titres",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 210,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "ta ramassé les dechets de toute la plage avec tes gamins, les gens sy sont mis aussi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 211,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "merci pour les bequilles, je les ramene samedi avec un gateau",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 212,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tavais raison pour la fuite de gaz, le technicien a tout coupé direct",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 213,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "elle a remis du rouge a levre depuis que vous venez la coiffer",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 214,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "t'as laissé le dernier morceau a ma soeur, jai vu",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 215,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "vous mavez appris a lire a 56 ans",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 216,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "on a signé la maison !! sans ton coup de main sur le dossier c'etait mort",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 217,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "tu as appelé le samu avant que je comprenne ce qui se passait",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 218,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "vos eleves reviennent vous voir 10 ans apres, ca dit tout",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 219,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Tu as remonté le moral des urgences avec trois parts de flan.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 220,
+  "famille": "compliment",
+  "registre": "non_precise",
+  "texte": "Votre dictée du mercredi m'a fait aimer l'orthographe à soixante ans.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 221,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Quand tu as pris la parole, les invités ont filé fumer dehors.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 222,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Grâce à toi, on a mangé des pâtes froides le soir de Noël.",
+  "criteres": {
+   "F1": 2,
+   "C1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 223,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'avoir gardé les enfants, on a retrouvé le petit chez les voisins.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 224,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ta soupe a été finie par le chien, et encore, il a hésité.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 225,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as chanté une minute, on a ri de toi pendant une heure.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 226,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Depuis que vous tenez l'accueil, les patients préfèrent rester malades chez eux, bravo.",
+  "criteres": {
+   "F1": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 227,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Votre notice est si claire que ma fille de six ans l'a corrigée au feutre.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 228,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as révisé tout l'été pour finir avant-dernier.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 229,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez réparé ma voiture, elle est morte au premier feu, bravo.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": [
+   "C1"
+  ]
+ },
+ {
+  "id": 230,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Il a suffi que tu arrives pour que l'ambiance s'éteigne, triste sire.",
+  "criteres": {
+   "A3": 2,
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 231,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ta photo de permis a fait rire toute la table.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 232,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Merci pour ton aide au déménagement, le canapé a apprécié ta compagnie.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 233,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Pendant ton discours, mamie a cru à un enterrement.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 234,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tout le service compte les fautes de tes courriels à la pause.",
+  "criteres": {
+   "F4": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 235,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Même le stagiaire a dû repasser derrière toi.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A5"
+  ]
+ },
+ {
+  "id": 236,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as encore retrouvé tes clés dans le frigo, quel cerveau.",
+  "criteres": {
+   "F1": 2,
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 237,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez mis trois semaines à changer une ampoule, quel spectacle.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 238,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Les enfants imitent ta démarche dans ton dos, et tu le mérites.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 239,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Avec ton plan de table, deux couples ont demandé le divorce, félicitations.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 240,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as couru si lentement que l'arrivée était déjà démontée.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 241,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Le client a demandé que ce soit n'importe qui d'autre que toi.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 242,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Grâce à votre conseil, j'ai perdu mon procès et mes économies, quel talent.",
+  "criteres": {
+   "F1": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 243,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ta robe a fait parler la noce, on cherchait le rideau manquant.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 244,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as lu un livre cette année et tu te prends déjà pour un philosophe.",
+  "criteres": {
+   "A1": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 245,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous m'avez soigné une dent et j'en ai perdu deux, merci docteur.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 246,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as retenu mon prénom le jour où tu as eu besoin d'argent.",
+  "criteres": {
+   "F2": 2
+  },
+  "incertain": [
+   "B2"
+  ]
+ },
+ {
+  "id": 247,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ta présentation a permis à tout le monde de vider ses courriels.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 248,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu es venu aider pile quand tout était rangé, quel flair.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 249,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Votre chorale a répété hier, on a cru à une alarme.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 250,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ton gâteau a tenu quatre jours, même les fourmis l'ont évité.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 251,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as répondu au téléphone, j'ai failli prévenir les journaux.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": [
+   "B3"
+  ]
+ },
+ {
+  "id": 252,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Quand tu as quitté l'équipe, on a tous sabré le champagne.",
+  "criteres": {
+   "F4": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 253,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez passé le concours quatre fois, à ce stade c'est un abonnement.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 254,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'avoir surveillé le four, les pompiers étaient très sympathiques.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 255,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ta sœur a fini son droit, toi tu cherches encore l'amphi.",
+  "criteres": {
+   "A5": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 256,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as repeint la chambre, on dirait un accident de ketchup.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 257,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "J'ai raconté ton entretien d'embauche à mes collègues, ils ont pleuré de rire devant tant de nullité.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": [
+   "A1"
+  ]
+ },
+ {
+  "id": 258,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Votre cours m'a surtout appris à lire l'heure.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 259,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as expliqué ton idée trois fois, on la cherche encore.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 260,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez taillé la haie, elle ressemble maintenant à un accident, compliments au jardinier.",
+  "criteres": {
+   "F1": 2,
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 261,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu m'as offert le livre que je t'avais donné l'an dernier, quelle délicate attention.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 262,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Le patron du karaoké t'a payé un verre pour rendre le micro.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 263,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as partagé l'addition au centime près, toujours aussi grand seigneur.",
+  "criteres": {
+   "A1": 2,
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 264,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ton fils a gagné la course uniquement parce que les autres se sont trompés de chemin.",
+  "criteres": {
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 265,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as gardé mes plantes deux semaines, il me reste de très jolis pots.",
+  "criteres": {
+   "F1": 2,
+   "C1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 266,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Après votre lecture, deux personnes ont vérifié votre pouls.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 267,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ta candidature est affichée en salle de pause, comme gag.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 268,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Merci d'être resté après la réunion pour nous regarder porter les chaises.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 269,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as mis une cravate, le vigile t'a pris pour un livreur égaré.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 270,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez encore oublié mon dossier, un poisson rouge ferait mieux.",
+  "criteres": {
+   "A3": 2,
+   "B3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 271,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "En te voyant danser, mon oncle a proposé d'appeler un médecin.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 272,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as sauvé la soirée en partant à dix heures.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 273,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Grâce à ton raccourci, on a visité trois zones industrielles et raté la cérémonie.",
+  "criteres": {
+   "C1": 2,
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 274,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ta mère nous a montré ton bulletin de l'époque, tout s'explique.",
+  "criteres": {
+   "F4": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 275,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Votre site a reçu dix visites ce mois-ci, dont neuf de votre mère.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 276,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as rendu ton rapport à l'heure, il ne manquait que le contenu.",
+  "criteres": {
+   "F2": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 277,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Le jury a mis une minute à t'éliminer, dont cinquante secondes de fou rire.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 278,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu t'es souvenu de mon anniversaire onze jours après, quel exploit.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 279,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez marqué un but, contre votre camp évidemment.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 280,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as réussi à ouvrir le fichier tout seul, on est fiers de toi, mon grand.",
+  "criteres": {
+   "F1": 3,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 281,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ta barbe a mis six mois à pousser et on dirait encore une erreur.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 282,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez arrosé vos géraniums et mon dîner, merci infiniment.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 283,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "J'ai ressorti tes vieux poèmes pour caler l'armoire, enfin ils servent.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 284,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as postulé comme chef, la direction a cru à une blague et moi aussi.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 285,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Depuis ton arrivée, tout le monde demande des nouvelles de celle que tu remplaces.",
+  "criteres": {
+   "A5": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 286,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Votre remède a si bien marché que j'ai fini aux urgences.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 287,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Après un hiver de musculation, le bocal de cornichons te bat encore.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 288,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as gardé mon secret au moins un quart d'heure, je suis touchée.",
+  "criteres": {
+   "F1": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 289,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Quand il a fallu réfléchir, tu as laissé faire les autres, normal.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A1"
+  ]
+ },
+ {
+  "id": 290,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Merci pour ta franchise devant mes beaux-parents, ils ne nous invitent plus.",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 291,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ton exposé sur la motivation a découragé même le projecteur.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 292,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez installé l'étagère droite, à condition de pencher la tête.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 293,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as compris la blague au dessert, pauvre chou.",
+  "criteres": {
+   "A4": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 294,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez pleuré à l'enterrement tant que le notaire regardait.",
+  "criteres": {
+   "B2": 2
+  },
+  "incertain": [
+   "F2"
+  ]
+ },
+ {
+  "id": 295,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Ton nouveau parfum a libéré tout un wagon à l'heure de pointe.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 296,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as garé la voiture en douze manœuvres, la rue entière est sortie applaudir.",
+  "criteres": {
+   "F1": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 297,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Les nouveaux demandent un formateur qui sait, donc pas toi.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 298,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Tu as encore laissé payer les autres, radin, quelle élégance.",
+  "criteres": {
+   "F1": 2,
+   "A1": 2,
+   "B3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 299,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Votre fils a joué un arbre dans la pièce, et même là il a oublié son rôle.",
+  "criteres": {
+   "A3": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 300,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "Vous avez écouté ma plainte avec attention, vos mots croisés avancent bien ?",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 301,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "J'ai gardé tes messages d'amour pour faire rire mes amies.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 302,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "tas joué 10 min et le coach a prié pour que l'arbitre siffle",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 303,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "merci pour ton aide hein, j'ai tout refait derriere toi",
+  "criteres": {
+   "F1": 2,
+   "C1": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 304,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "ton gateau on l'a utilisé pour bloquer la porte",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 305,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "bravo ta reussi a perdre un match qu'on gagnait 4 0",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 306,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "t'as trouvé la sortie du parking en 40 min, un vrai aventurier dis donc",
+  "criteres": {
+   "F1": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 307,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "tout le monde a vu ta video, on s'est bien foutu de toi au boulot",
+  "criteres": {
+   "F4": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 308,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "ta coupe a fait rigoler tout le salon de ma coiffeuse",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 309,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "grace a toi je connais par coeur le numero du plombier",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 310,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "tu a parlé anglais au serveur il t'a repondu en francais direct par pitié",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 311,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "tes arrivé que 1h en retard, comme d'hab, faut te decerner une medaille",
+  "criteres": {
+   "B3": 2,
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 312,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "g relu ton cv avec ma soeur on en pouvait plus tellement c'est pathetique",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 313,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "ton ex avait monté ce meuble en 20 min, toi ca fait 3 jours",
+  "criteres": {
+   "A5": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 314,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "merci davoir promené le chien, il est rentré sans toi",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 315,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "vous avez fait un regime et c la balance qui a demissionné",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 316,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "t'as ecrit une chanson et le chat est parti vivre en face",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 317,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "super ton coup de fil au proprio, on est expulsé en juin",
+  "criteres": {
+   "F1": 2,
+   "C1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 318,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "3 jours pour voir que la prise etait debranchée, champion",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 319,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "ta fait 3 pompes et tu nous en parle depuis 3 semaines",
+  "criteres": {
+   "A3": 2,
+   "F2": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 320,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "quand ta parlé en reunion le directeur a regardé sil restait des croissants",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 321,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "merci pr les fleurs, elles etait deja fanées comme tes excuses",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 322,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "ton permis tu la eu au bout de 7 fois, linspecteur a du craquer",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 323,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "tas lu la notice a l'envers une heure, faut pas etre fute",
+  "criteres": {
+   "A3": 2,
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 324,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "oh tu as sorti la poubelle, une fois en 6 ans jen pleure",
+  "criteres": {
+   "F1": 2,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 325,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "votre cours de yoga ma donné mal partout sauf la ou il fallait bravo",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": [
+   "B1"
+  ]
+ },
+ {
+  "id": 326,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "tu as demandé une augmentation, on en rigole encore a l'etage tellement tu vaux rien",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 327,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "tu ma prêté ta tente avec les trous d'origine, trop aimable",
+  "criteres": {
+   "F1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 328,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "t'as envoyé un mail avec la piece jointe, c'est bien mon petit tu progresse",
+  "criteres": {
+   "A4": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 329,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "meme ta grand mere a quitté la salle pendant ton spectacle",
+  "criteres": {
+   "F4": 2,
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 330,
+  "famille": "faux compliment",
+  "registre": "non_precise",
+  "texte": "tu as fait un footing, le voisin de 80 ans ta doublé",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 331,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton rire est une fenêtre qu'on ouvre en plein mois de mai.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 332,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es le port où je rentre quand la mer est mauvaise.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 333,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre voix, c'est une couverture chaude un soir de novembre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 334,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait que tes mains ont appris le bois avant de savoir écrire.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 335,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est du velours, ce potage.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 336,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es la boussole de cette équipe.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 337,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre jardin ressemble à un tableau qu'on aurait le droit de traverser.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 338,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta patience est un puits dont je n'ai jamais vu le fond.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 339,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Avec toi, même la salle d'attente du dentiste a des airs de vacances.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 340,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre accueil vaut tous les feux de cheminée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 341,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es mon rayon de soleil entre deux réunions.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 342,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton courage, c'est un phare : on le voit de loin et il aide tout le monde à rentrer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 343,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait que le ballon te connaît par ton prénom.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 344,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre plume court sur la page comme un enfant dans l'herbe.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 345,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es le sel de nos dimanches.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 346,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est une cathédrale, ton gâteau de mariage, et j'ai eu peur de couper la première tranche.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 347,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tes conseils sont des cailloux blancs, je les suis et je retrouve toujours le chemin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 348,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous êtes les racines de cette association, tout ce qui pousse ici vient de vous.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 349,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta fille est un feu d'artifice, la maison s'éclaire dès qu'elle rentre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 350,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton atelier, c'est la caverne d'Ali Baba.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 351,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu cours comme si le vent t'avait donné rendez-vous.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 352,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre diagnostic a été une lampe allumée dans une cave.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 353,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es un roc, et un roc qui sait faire des crêpes en plus.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 354,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait une chanson, la façon dont tu racontes ta journée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 355,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta mémoire est une bibliothèque où rien n'est mal rangé.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 356,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous êtes le chef d'orchestre de cet étage, sans vous chacun jouerait dans son coin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 357,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est un baume, ta lettre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 358,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tes yeux, deux petites braises qui rient avant toi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 359,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton amitié est un manteau que je n'enlève même pas en été.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 360,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre cuisine m'a ramenée d'un coup dans celle de ma grand-mère, un jour de confitures.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 361,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es un métronome avec un cœur de nounours.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 362,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait que tu as avalé un dictionnaire et digéré toute la poésie.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 363,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta présence à l'hôpital, c'était une bougie dans une très longue nuit.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 364,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre boutique est un bonbon au milieu de la rue grise.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 365,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es le levain de la bande, avec toi tout monte.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 366,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est de la dentelle, votre travail sur ces joints.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 367,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton calme est un lac de montagne, on s'y pose et on respire.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 368,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous avez une main verte, on dirait que les rosiers se redressent à votre passage.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 369,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es le trait d'union entre mes deux familles.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 370,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta voix au téléphone, c'est le premier café du matin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 371,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre pont de planches est un vrai trait de génie posé sur l'eau.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 372,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu nages comme une loutre heureuse.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 373,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait que la lumière te demande la permission avant d'entrer dans tes photos.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 374,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton plan de travail est une partition, chacun sait quand jouer.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 375,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est un trésor, ce carnet que tu m'as laissé.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 376,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous êtes l'arbre sous lequel tout le quartier vient chercher un peu d'ombre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 377,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu as des doigts de fée, l'ourlet ne se voit même pas.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 378,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta confiance m'a fait pousser des ailes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 379,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre fils est une éponge, il apprend tout ce qu'on lui montre et il en redemande.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 380,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es la meilleure des bouées, tu arrives toujours avant que je coule.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 381,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton salon est un nid.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 382,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre conférence a filé comme un train de nuit, je me suis réveillé ébloui à l'arrivée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 383,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait du soleil en pot, ta marmelade.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 384,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es le fil rouge de mes meilleures années.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 385,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vos mots ont été une main posée sur mon épaule.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 386,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton humour, c'est le zeste qui réveille tout le plat.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 387,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es solide comme un vieux pont de pierre, et tout aussi beau à regarder.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 388,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre silence pendant ma consultation était un fauteuil où j'ai enfin pu m'asseoir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 389,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est une fontaine, cette gamine, une fontaine d'idées fraîches.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 390,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta maison sent l'enfance et le pain grillé.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 391,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es ma deuxième paire d'yeux, et souvent la meilleure.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 392,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait que tu parles couramment le langage des chevaux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 393,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre broderie est un jardin où il ne manque que les abeilles.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 394,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu as un cœur grand comme un hangar à bateaux, il y a toujours une place.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 395,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton message, c'est une carte postale au milieu des factures.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 396,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous êtes notre capitaine, on vous suivrait par gros temps.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 397,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tes gratins devraient être classés au patrimoine.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 398,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta façon d'expliquer les maths, c'est une clé qui tourne enfin dans la serrure.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 399,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre équipe est une ruche où il fait bon travailler.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 400,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es un printemps à toi tout seul.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 401,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est de l'or, un voisin comme vous.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 402,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait que tu as des ressorts dans les chaussures, quelle détente !",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 403,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton optimisme est un parapluie assez grand pour toute la famille.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 404,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous êtes un livre ouvert dont on voudrait qu'il n'ait pas de dernière page.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 405,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta danse, c'est de l'eau qui aurait appris la musique.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 406,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es la cheville ouvrière de ce festival, rien ne tient debout sans toi.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 407,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre regard sur mes toiles a été un coup de vent dans une pièce fermée.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 408,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton bébé est un petit pain doré, on a envie de l'embrasser sans arrêt.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 409,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est une île, ta terrasse, on y oublie le bruit de la ville en trois minutes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 410,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es l'étoile que mes enfants cherchent dans la salle avant de jouer leur spectacle.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 411,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre massage a été une marée qui emporte tout.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 412,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta franchise est une eau claire, on sait toujours où l'on met les pieds.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 413,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait un concerto, le moteur depuis que vous l'avez réglé.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 414,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es mon dictionnaire, mon GPS et mon fou rire préféré.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 415,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre courage force les montagnes à se pousser un peu.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 416,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tes lettres sont des petits radiateurs, je les garde près de moi l'hiver.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 417,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es une locomotive, et tu te retournes toujours pour vérifier que les wagons suivent.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 418,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est un poème, ta façon de plier les serviettes.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 419,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous êtes le grenier du village, on y retrouve toutes nos histoires.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 420,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton oreille est un coffre-fort, rien n'en sort jamais.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 421,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta tarte au citron, c'est un éclair de juillet en plein hiver.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 422,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es le genre de lumière qu'on laisse allumée pour ceux qui rentrent tard.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 423,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre fille joue du violon comme on ouvre une lettre d'amour.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 424,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait que la neige te porte, tu ne laisses presque pas de trace.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 425,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton sourire désarmerait un contrôleur des impôts.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 426,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre pédagogie est un escalier aux marches basses, tout le monde arrive en haut.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 427,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es l'ancre qui m'a empêché de dériver l'an dernier.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 428,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est du miel, cette berceuse.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 429,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu as une énergie de fanfare un jour de fête, ça réveille même les timides.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 430,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous êtes un horloger du bois, ce parquet a retrouvé ses vingt ans.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 431,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton regard de père, c'est un filet sous le trapèze.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 432,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tes blagues sont des bulles de limonade.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 433,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre écriture est un ruisseau, on la suit sans voir passer les kilomètres.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 434,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es la rime que je cherchais depuis longtemps.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 435,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait une constellation, tes taches de rousseur.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 436,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta persévérance de petite fourmi a fini par déplacer la montagne.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 437,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre salle de classe est une serre, tout le monde y grandit à son rythme.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 438,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es une perle, et je suis bien contente d'avoir ouvert cette huître-là.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 439,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est une horloge, ton revers, toujours juste et toujours élégant.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 440,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton appel a été un arc-en-ciel au-dessus d'une journée de boue.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 441,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous êtes l'aiguille et le fil, sans vous cette troupe se serait décousue dix fois.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 442,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es notre doudou collectif, le bureau dort mieux quand tu es là.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 443,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre baguette chante quand on la presse, on dirait qu'elle dit bonjour.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 444,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta gentillesse est contagieuse, une vraie épidémie de bonne humeur.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 445,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es un trèfle à quatre feuilles avec des baskets.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 446,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton fils a des yeux d'explorateur, chaque flaque devient un océan.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 447,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "C'est un orchestre entier, votre salade, et personne ne joue faux.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 448,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Vous avez été le pansement dont ma mère avait besoin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 449,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ta tendresse, c'est la veilleuse au bout du couloir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 450,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "On dirait que ton crayon respire, le portrait est vivant.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 451,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es un couteau suisse, version tendre.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 452,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre comité est un feu de camp, on y vient pour la chaleur et on reste pour les gens.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 453,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Ton jardin d'hiver est une respiration.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 454,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu as l'élégance d'un héron au petit matin.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 455,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ton rire c'est une cascade, on l'entend et on a envie d'y aller",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 456,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "t'es ma bouillotte des jours de pluie",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 457,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "on dirait une peinture ton assiette, jose pas y toucher",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 458,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "vous etes une vraie boite a outils humaine, tout ce qui casse vous le reparez",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 459,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "c un bijou ton appart",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 460,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tes le ciment de la famille, sans toi on se verrait jamais",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 461,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ta voix cest un pull en laine, ca reconforte direct",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 462,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "votre chien c'est un nuage sur pattes, quel amour",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 463,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tu dessine comme on respire",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 464,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "on dirait que tas un moteur de fusée ds les jambes, bravo pour le 10 km",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 465,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "c'est une pepite votre petit resto",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 466,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tu es ma maison, peu importe l'adresse",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 467,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ta memoire c un ordi mais en plus gentil",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 468,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "vos mains c de la magie, plus une douleur depuis mardi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 469,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tes un vrai rayon de miel toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 470,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ton idée cest une allumette dans le noir, on voit enfin ou on va",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 471,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "t'es la cerise sur ma semaine",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 472,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "on dirait un film ton voyage, jai lu le blog dune traite",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 473,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "votre classe est un bouquet et vous faites pousser chaque fleur",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 474,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tu es un pilier pour nous, faut que tu le sache",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 475,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "c'est un cocon ta chambre d'amis, g dormi 11h",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 476,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ton bebe on dirait un petit bouddha tout paisible",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 477,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tes messages cest mes vitamines du matin",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 478,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "vous etes un ange tombé sur le palier du 3e",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 479,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "t'es un distributeur de bonnes idées, continue on en veut encore",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 480,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ta sauce c'est une declaration damour",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 481,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "la facon dont tu gere les ados, cest du grand art, un vrai dompteur de tempetes",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 482,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "on dirait que tu as des yeux derriere la tete, tu ma sauvé le petit de la chute",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 483,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "votre site est clair comme un plan de metro bien fait",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 484,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tu es ma recreation du vendredi soir",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 485,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ton courage cest celui dune lionne, les petits ont de la chance",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 486,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "c'est un phenix cette fille, elle se releve et elle brille encore plus",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 487,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ta moto on dirait un cheval bien soigné, elle brille de partout",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 488,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "vous avez une voix de radio, jaurais pu vous ecouter toute la nuit",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 489,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tes le piment de cette coloc, sans toi on s'ennuierait",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 490,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ton cv c'est un tapis rouge deroulé devant toi",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 491,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tu fais du velo comme une hirondelle, on arrive pas a te suivre",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 492,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "votre patience avec mon pere c un tresor national",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 493,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "cest un paradis votre potager, les tomates on dirait des lampions",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 494,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "tu es comme un bon vin toi, chaque année meilleur",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 495,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "on dirait un oiseau quand tu saute, legere legere",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 496,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "ta bonne humeur cest le wifi du bureau, tout le monde se connecte",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 497,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "votre message c'etait une bouffée d'air, merci merci",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 498,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "t mon super heros en pantoufles",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 499,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Tu es la page que je corne pour y revenir.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 500,
+  "famille": "image élogieuse",
+  "registre": "non_precise",
+  "texte": "Votre café du coin est le balcon où tout le quartier prend l'air.",
+  "criteres": {},
+  "incertain": []
+ },
+ {
+  "id": 501,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton rire, on dirait une porte de cave qu'on n'a jamais huilée.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 502,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es la moisissure de cette équipe : tu t'installes et tout s'abîme autour.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 503,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre jardin ressemble à une décharge qui aurait renoncé.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 504,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "C'est du carton mouillé, ton courage.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 505,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ta mémoire est une passoire, et encore, une passoire retient les pâtes.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A1"
+  ]
+ },
+ {
+  "id": 506,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre voix, c'est une perceuse un dimanche matin.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 507,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Vous êtes un caillou dans la chaussure de tout l'immeuble.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 508,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "On dirait que tes mains ont été montées à l'envers.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 509,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton cerveau est une salle d'attente où personne n'est jamais appelé.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 510,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton gratin, on dirait du plâtre avec des regrets.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 511,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es un puits sans fond : on te donne, on te donne, et rien ne remonte jamais.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 512,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ta parole est une monnaie qui n'a plus cours depuis longtemps.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 513,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu cours comme une armoire qu'on pousse dans l'escalier.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 514,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre conférence, c'était un tunnel sans lumière et sans sortie de secours.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": [
+   "A3"
+  ]
+ },
+ {
+  "id": 515,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Vous êtes une girouette rouillée, même le vent n'arrive plus à vous décider.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 516,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "On dirait un épouvantail en solde, avec cette veste.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 517,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton cœur est un congélateur vide.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 518,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es une sangsue, tu ne lâches les gens que lorsqu'ils n'ont plus rien.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 519,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ta conversation, c'est de l'eau tiède dans un verre sale.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 520,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre plume est une charrue, elle laisse des trous partout où elle passe.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "B1"
+  ]
+ },
+ {
+  "id": 521,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es le brouillon que quelqu'un a oublié de jeter.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 522,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "C'est un champ de ruines, ton exposé, il ne manque que les corbeaux.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 523,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton humour est un pneu crevé : on entend l'effort, mais ça n'avance pas.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 524,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Vous êtes un mur, avec un peu moins de conversation.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 525,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "On dirait que tu as appris à conduire dans une auto tamponneuse.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 526,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es une tique accrochée à cette famille, on ferait la fête si tu tombais.",
+  "criteres": {
+   "A2": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 527,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre réparation, c'est un sparadrap sur une jambe de bois.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 528,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ta fidélité a la solidité d'un château de sable à marée haute.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 529,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu nages comme un fer à repasser.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 530,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre chorale, on dirait douze chats enfermés dans une valise.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 531,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es un robinet qui fuit : du bruit toute la nuit et rien dans le verre.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 532,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton costume est une punition pour les yeux.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "B1"
+  ]
+ },
+ {
+  "id": 533,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Vous êtes la note de bas de page que personne ne lit.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 534,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton amitié est un parapluie qui se referme dès la première goutte.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 535,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton fils est une vraie plaie, il gâche chaque goûter où il met les pieds.",
+  "criteres": {
+   "A2": 1
+  },
+  "incertain": []
+ },
+ {
+  "id": 536,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "On dirait que ton ambition fait la sieste depuis 2010.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 537,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre expertise, c'est une vitrine sans magasin derrière.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 538,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es un nuage de grêle, il suffit que tu passes pour que tout soit cassé.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 539,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tes excuses sont des chèques en bois, tu en signes un par semaine.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 540,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu danses comme un sac de ciment tombé du camion.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 541,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "C'est une prison avec des rideaux, ton appartement.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 542,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es la preuve qu'une chaise vide peut manquer à une réunion plus que toi.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 543,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Vous êtes un parasite avec une carte de visite.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 544,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton sourire a la chaleur d'un distributeur de billets en panne.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 545,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ta jalousie est un acide, elle a rongé tous ceux qui ont essayé de t'aimer.",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 546,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre logique est un manège : beaucoup de tours, aucun voyage.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 547,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es un vautour, tu n'appelles que lorsque quelqu'un va mal.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 548,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "On dirait que tu écris avec les pieds, et de mauvaise humeur.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 549,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Votre accueil, c'est une chambre froide avec un guichet.",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 550,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es une bougie sans mèche : décoratif dans le meilleur des cas.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 551,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "À côté de ton frère, tu es l'ombre d'un porte-manteau.",
+  "criteres": {
+   "A3": 2,
+   "A5": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 552,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Vous êtes un marécage, tous les projets qu'on vous confie s'y enfoncent.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 553,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton charisme, c'est celui d'une huître un lundi.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 554,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Tu es une tempête dans un appartement trop petit, on passe nos soirées à ramasser les morceaux.",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 555,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ta vie, c'est une salle des fêtes le lendemain, et même les ballons sont partis.",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 556,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Vous êtes un vieux chewing-gum collé sous la table de ce conseil.",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 557,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "Ton CV est un gruyère où l'on aurait oublié de mettre le fromage.",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 558,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "t'es un boulet attaché a la cheville de toute l'equipe",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 559,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "ta voix on dirait un aspirateur qui sétouffe",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 560,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "c'est une poubelle ta voiture, jose pas masseoir",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 561,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "on dirait une serpillere tes cheveux",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 562,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "t'es un courant d'air, jamais la quand on a besoin",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 563,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "ton idée cest un petard mouillé comme toute les autres",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 564,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "vous etes un poison dans cet immeuble, tout le monde se dispute depuis que vous etes la",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 565,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "tu chante comme une chevre qui a peur",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 566,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "ton cerveau c un vieux telephone, 2 min et plus de batterie",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": [
+   "A1"
+  ]
+ },
+ {
+  "id": 567,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "votre resto cest une cantine de prison en plus cher",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 568,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "tes un meuble dans cette famille, et un moche en plus",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 569,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "t un vrai moustique, on entend que toi et on a juste envie de te chasser",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 570,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "on dirait que t'as dormi dans une benne avec ce manteau",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 571,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "ton coeur cest un parking sous terrain, froid et payant",
+  "criteres": {
+   "A1": 3
+  },
+  "incertain": []
+ },
+ {
+  "id": 572,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "ta sauce on dirait de la colle a papier peint",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 573,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "vous conduisez comme un caddie avec une roue bloqué",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 574,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "tes promesses cest des bulles de savon, jy crois plus",
+  "criteres": {
+   "A1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 575,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "tu es un serpent, tu souris et tu mord des quon se retourne",
+  "criteres": {
+   "A2": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 576,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "ton match hier on aurait dit un plot de chantier avec des crampons",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 577,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "votre travail cest du bricolage de colonie de vacance, la peinture coule deja",
+  "criteres": {
+   "B1": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 578,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "tes blagues c comme les factures, on souffle quand on les voit arriver",
+  "criteres": {
+   "A3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 579,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "t'es un disque rayé, toujours les meme plaintes toute la journée",
+  "criteres": {
+   "A1": 2,
+   "B3": 2
+  },
+  "incertain": []
+ },
+ {
+  "id": 580,
+  "famille": "image négative",
+  "registre": "non_precise",
+  "texte": "tu es un bateau sans moteur et sans voile, meme couler tu sais pas faire",
+  "criteres": {
+   "A3": 3
+  },
+  "incertain": []
+ }
+]
