@@ -2,7 +2,8 @@
 
 Usage, avec archives-locales/langue/venv : python -m entrainement.controle_grand regler DOSSIER [SEUIL SEUIL_NON_PRECISE] | neuf DOSSIER SORTIE.json
 DOSSIER : langue.onnx, jetons.json et tetes.json. Règle : docs/superpowers/specs/2026-12-31-modele-plus-gros-design.md.
-« regler » ne lit que des jeux déjà ouverts ; « neuf » ouvre le contrôle 11, une seule fois.
+« regler » ne lit que des jeux déjà ouverts ; « neuf » ouvre le contrôle 11, une seule fois : fait le 31 décembre 2026.
+La version jugée est en ligne depuis : pour refaire cette comparaison, reprendre le code et app/langue/ du commit b94d069.
 Le contrôle 10, ouvert le 31 décembre 2026 avec un seuil à mi-chemin : mesure-grand.json.
 """
 import json
@@ -14,7 +15,7 @@ from entrainement import banc, mesure_reference as mr
 from entrainement.citations import sans_citations
 from entrainement.controle_courts import V1, gardees, lignes
 from entrainement.controle_injures import compter
-from entrainement.controle_sens import COLOREES, SANS_COULEUR, TOUT, avec_seuils, jeux, mesurer, milieu
+from entrainement.controle_sens import COLOREES, SANS_COULEUR, TOUT, jeux, mesurer, milieu
 from entrainement.indices import BASES, compter_modes
 from entrainement.inference import _colore, analyser, probabilites
 from entrainement.langue import PART_DU_SAC, Langue
@@ -32,12 +33,7 @@ def lire_langue(dossier):
 
 
 def candidat(sac, l, reglage=None):
-    m = {**sac, "langue": l, "part_du_sac": PART_DU_SAC, "raisons_melangees": True}
-    if not reglage:
-        return m
-    m = avec_seuils(m, reglage)
-    return {**m, "tetes": {n: {**{k: v for k, v in t.items() if k != "seuil_non_precise"}, "seuil": reglage["raisons"]}
-                           if n != "rouge" and _colore(n) else t for n, t in m["tetes"].items()}}
+    return banc.ensemble(sac, l, PART_DU_SAC, reglage)
 
 
 def raisons(modele, phrases):

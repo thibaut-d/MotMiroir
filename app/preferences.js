@@ -32,6 +32,7 @@
   const LIGNES = [
     ["Messages sans problème colorés à tort", (b) => sur(b.innocentes)],
     ["Messages désagréables repérés", (b) => sur(b.desagreables)],
+    ["Phrases ordinaires colorées à tort", (b) => sur(b.anodines)],
     ["Problèmes repérés avec au moins une bonne raison", (b) => sur(b.nommees)],
     ["Temps par phrase (médiane)", (b) => (b.premiere_ms ? duree(b.premiere_ms) + ", puis " : "") + duree(b.ms)],
     ["Temps maximal pour 95 phrases sur 100", (b) => duree(b.ms_95)],

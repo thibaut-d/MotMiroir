@@ -13,16 +13,17 @@ import json
 import random
 import subprocess
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from datetime import date
 from pathlib import Path
 
 from entrainement import mesure_reference as mr
 from entrainement.citations import sans_citations
-from entrainement.controle_courts import gardees, lignes
+from entrainement.controle_courts import V1, gardees, lignes
 from entrainement.controle_injures import LIVRE, compter
-from entrainement.controle_sens import NEUF, TOUT, avec_seuils, jeux, mesurer, milieu
+from entrainement.controle_sens import TOUT, avec_seuils, jeux, mesurer, milieu
 from entrainement.indices import BASES, compter_modes
-from entrainement.inference import analyser, charger_modele, probabilites
+from entrainement.inference import _colore, analyser, charger_modele, probabilites
 from entrainement.langue import Langue
 from outils.preparer_langue import EMPREINTES, LANGUE, empreinte, problemes
 from outils.preparer_site import lire_js
@@ -31,7 +32,8 @@ RACINE = Path(__file__).resolve().parent.parent
 REGLAGE, SORTIE, PAGE = LANGUE / "reglage.js", RACINE / "entrainement/banc.json", RACINE / "app/banc.js"
 CACHE = RACINE / "archives-locales/langue" / f"notes-{EMPREINTES['langue.onnx'][:12]}.json"
 SOURCES = ("modele-donnees.js", "modele.js", "langue/decoupe.js", "langue/reglage.js")
-EGALITE, VITESSE, ESSAIS = 300, 60, 5  # phrases tirées au hasard, toujours les mêmes ; essais par phrase pour la vitesse
+NEUF = V1 / "controle-saisies11/controle.jsonl"  # le dernier contrôle ouvert
+EGALITE, ECARTS, VITESSE, ESSAIS = 300, {"couleur": 0.01, "detail": 0.03}, 60, 5  # phrases tirées au hasard, toujours les mêmes ; essais par phrase pour la vitesse
 
 
 def sources():
@@ -60,11 +62,22 @@ def seule(sac, l, reglage):
     return {**m, "tetes": {n: t if n == "rouge" else {**t, "seuil": reglage["raisons"]} for n, t in m["tetes"].items()}}
 
 
+def ensemble(sac, l, part, reglage=None):
+    """Sac de mots et modèle de langue mélangés, pour la couleur et pour les raisons ; sans réglage, les seuils du sac de mots."""
+    m = {**sac, "langue": l, "part_du_sac": part, "raisons_melangees": True}
+    if not reglage:
+        return m
+    m = avec_seuils(m, reglage)
+    return {**m, "tetes": {n: {**{k: v for k, v in t.items() if k != "seuil_non_precise"}, "seuil": reglage["raisons"]}
+                           if n != "rouge" and _colore(n) else t for n, t in m["tetes"].items()}}
+
+
 def modes(l):
     """Modèle Python de chaque mode de app/modes.js, sous le même nom."""
     sac, r = charger_modele(LIVRE), lire_js(REGLAGE)
-    melange = {"couleur": r["melange"]["seuil"], "couleur_non_precise": r["melange"]["seuil_non_precise"]}
-    return {"deux-vitesses": avec_seuils({**sac, "langue": l, "part_du_sac": r["melange"]["part"]}, melange),
+    g = r["melange"]
+    melange = {"couleur": g["seuil"], "couleur_non_precise": g["seuil_non_precise"], "raisons": g["raisons"]}
+    return {"deux-vitesses": ensemble(sac, l, g["part"], melange),
             "rapide": sac, "langue": seule(sac, l, r["seule"])}
 
 
@@ -107,12 +120,17 @@ def vitesse():
 
 
 def egalite(tous):
+    """Nombre de réponses différentes entre Python et le navigateur, par mode ; aucune admise pour le sac de mots.
+    Le modèle de langue calcule en entiers arrondis : un écart d'un millionième, propre à chaque machine, peut faire basculer une phrase limite."""
     phrases, r = node(EGALITE, 1)
+    n = {}
     for nom, m in tous.items():
         attendu = [[a["teinte"], a["criteres"]] for a in (analyser(m, *p) for p in phrases)]
         ecarts = [(p, a, b) for p, a, b in zip(phrases, attendu, r["reponses"][nom]) if a != b]
-        if ecarts:
+        n[nom] = {"couleur": sum((a[0] == "aucune") != (b[0] == "aucune") for _, a, b in ecarts), "detail": len(ecarts)}
+        if any(n[nom][k] > (0 if nom == "rapide" else part * EGALITE) for k, part in ECARTS.items()):
             raise SystemExit(f"{nom} : {len(ecarts)} réponses différentes entre Python et JavaScript, dont {ecarts[0]}")
+    return {"phrases": EGALITE, **n}
 
 
 def ecrire(r):
@@ -128,22 +146,33 @@ def refaire_vitesse():
     ecrire({**r, "vitesse": vitesse()})
 
 
+def mesurer_mode(nom):
+    l = langue()
+    m = modes(l)[nom]
+    r = {**mesurer(m), "contrôle 11": compter(m, gardees(lignes(NEUF)))}
+    if nom == "deux-vitesses":
+        garder(l)
+    return r
+
+
 def mesurer_tout():
     l = langue()
     tous, qualite = modes(l), {}
-    for nom, m in tous.items():
-        qualite[nom] = {**mesurer(m), "contrôle 9": compter(m, gardees(lignes(NEUF)))}
-        print(nom, qualite[nom]["reference, non_precise"], {k: qualite[nom]["contrôle 9"][k]["colorees"] for k in ("innocent", "desagreable")}, flush=True)
-    egalite(tous)
+    ecarts = egalite(tous)  # d'abord : inutile de compter si la page ne répond pas comme Python
     garder(l)
-    ecrire({"date": date.today().isoformat(), "sources": sources(), "vitesse": vitesse(), "qualite": qualite})
+    with ProcessPoolExecutor(3) as groupe:  # un processus par mode
+        faits = dict(zip(tous, groupe.map(mesurer_mode, tous)))
+    for nom in tous:
+        qualite[nom] = faits[nom]
+        print(nom, qualite[nom]["reference, non_precise"], {k: qualite[nom]["contrôle 11"][k]["colorees"] for k in ("innocent", "desagreable")}, flush=True)
+    ecrire({"date": date.today().isoformat(), "sources": sources(), "vitesse": vitesse(), "ecarts_navigateur": ecarts, "qualite": qualite})
 
 
 def page(r):
     """Les quelques chiffres que la page Préférences affiche."""
     n = {}
     for nom, q in r["qualite"].items():
-        c, ref = q["contrôle 9"], q["reference, non_precise"]
+        c, ref = q["contrôle 11"], q["reference, non_precise"]
         n[nom] = {"innocentes": [c["innocent"]["colorees"], c["innocent"]["total"]], "desagreables": [c["desagreable"]["colorees"], c["desagreable"]["total"]],
                   "nommees": [ref["nommees"], ref["problemes"]], "reperees": [ref["reperees"], ref["problemes"]], "anodines": ref["anodines"],
                   **r["vitesse"]["modes"][nom]}

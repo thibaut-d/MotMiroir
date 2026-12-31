@@ -2,10 +2,10 @@
  "date": "2026-12-31",
  "sources": {
   "modele-donnees.js": "8b899245e7bff61555dcc8926af8775c8d57d30b66be5c79d24d9b35c27b2a8a",
-  "modele.js": "2e3d484974bd18f2f8733e9978001fce09d58c259923fa174d50cee83a45a626",
-  "langue/decoupe.js": "180b3c07e3d4b96c014698f3fb557db0d438e0b7de58993ca246fced7acc9d61",
-  "langue/reglage.js": "a9e5a0af3a5b1673b438b6590bfaf76c3be77bb89f334b4a47f1d020f46312ff",
-  "langue/langue.onnx": "4c0dc425392d8802fbb819fbb607d1b25366eefc0ab1192a34fe9ea5f260124a"
+  "modele.js": "f1ac64e071e5b2c0630a522e8dd92afc54e164e3130760a572bb137128307d3b",
+  "langue/decoupe.js": "c05167e6fcbcb06df5d506ebbcec661941610af165cf0f6d9a725c5422ca09eb",
+  "langue/reglage.js": "7b2cae322f6d229490da7c3b7ec887a78a6c84c86c3b928acc6f782617ac3bdf",
+  "langue/langue.onnx": "5132ef5f1133f3c3a0946a9a11d82f680da59b2515c64d98ac942b4c7c51056a"
  },
  "vitesse": {
   "date": "2026-12-31",
@@ -14,137 +14,152 @@
   "node": "v24.21.0",
   "modes": {
    "deux-vitesses": {
-    "ms": 89.27,
-    "ms_95": 252.24,
-    "premiere_ms": 1.03,
-    "mo": 21.9
+    "ms": 142.4,
+    "ms_95": 365.64,
+    "premiere_ms": 1.19,
+    "mo": 65.6
    },
    "rapide": {
-    "ms": 1.03,
-    "ms_95": 3.36,
+    "ms": 1.19,
+    "ms_95": 4.04,
     "mo": 1.6
    },
    "langue": {
-    "ms": 89.27,
-    "ms_95": 252.24,
-    "mo": 21.9
+    "ms": 142.4,
+    "ms_95": 365.64,
+    "mo": 65.6
    }
+  }
+ },
+ "ecarts_navigateur": {
+  "phrases": 300,
+  "deux-vitesses": {
+   "couleur": 1,
+   "detail": 5
+  },
+  "rapide": {
+   "couleur": 0,
+   "detail": 0
+  },
+  "langue": {
+   "couleur": 1,
+   "detail": 7
   }
  },
  "qualite": {
   "deux-vitesses": {
    "reference, donne": {
     "anodines": [
-     101,
+     86,
      1244
     ],
-    "fausses_insultes": 0,
-    "reperees": 952,
-    "nommees": 689,
+    "fausses_insultes": 1,
+    "reperees": 1012,
+    "nommees": 758,
     "problemes": 1096,
     "raisons": [
-     817,
-     1725
+     894,
+     1735
     ],
-    "A1_justes": 34,
-    "A1_a_tort": 63
+    "A1_justes": 44,
+    "A1_a_tort": 46
    },
    "reference, non_precise": {
     "anodines": [
-     105,
+     94,
      1244
     ],
-    "fausses_insultes": 0,
-    "reperees": 971,
-    "nommees": 695,
+    "fausses_insultes": 1,
+    "reperees": 1017,
+    "nommees": 753,
     "problemes": 1096,
     "raisons": [
-     828,
-     1692
+     887,
+     1693
     ],
-    "A1_justes": 35,
-    "A1_a_tort": 62
+    "A1_justes": 45,
+    "A1_a_tort": 46
    },
    "longues, donne": {
     "anodines": [
-     26,
+     19,
      254
     ],
     "fausses_insultes": 0,
-    "reperees": 192,
-    "nommees": 134,
+    "reperees": 194,
+    "nommees": 145,
     "problemes": 228,
     "raisons": [
-     154,
-     350
+     169,
+     319
     ],
-    "A1_justes": 2,
+    "A1_justes": 6,
     "A1_a_tort": 3
    },
    "longues, non_precise": {
     "anodines": [
-     27,
+     20,
      254
     ],
     "fausses_insultes": 0,
     "reperees": 195,
-    "nommees": 135,
+    "nommees": 146,
     "problemes": 228,
     "raisons": [
-     155,
-     346
+     170,
+     312
     ],
-    "A1_justes": 2,
-    "A1_a_tort": 4
+    "A1_justes": 6,
+    "A1_a_tort": 3
    },
    "parle": {
     "A1": [
-     58,
-     49,
+     59,
+     57,
      59
     ],
     "problemes": [
-     487,
-     400,
+     499,
+     443,
      512
     ],
     "A2": [
-     113,
-     91,
+     116,
+     109,
      119
     ],
     "B3": [
      59,
-     54,
+     59,
      59
     ],
     "H2": [
-     117,
+     121,
      93,
      122
     ],
     "anodine": [
-     28,
+     24,
      0,
      208
     ],
     "D1": [
-     70,
-     58,
+     71,
+     59,
      78
     ],
     "D2": [
-     70,
-     55,
+     73,
+     66,
      75
     ]
    },
    "vus": {
     "desagreable": {
-     "colorees": 1309,
+     "colorees": 1325,
      "total": 1412,
      "a_nommer": 267,
-     "nommees": 244
+     "nommees": 252
     },
     "top sondages (mots seuls)": {
      "colorees": 33,
@@ -177,46 +192,46 @@
      "nommees": 0
     },
     "entreprise, LinkedIn": {
-     "colorees": 38,
+     "colorees": 39,
      "total": 39,
      "a_nommer": 0,
      "nommees": 0
     },
     "innocent": {
-     "colorees": 103,
+     "colorees": 52,
      "total": 1221,
      "a_nommer": 70,
-     "nommees": 4
+     "nommees": 3
     },
     "premiers mots innocents": {
-     "colorees": 0,
+     "colorees": 1,
      "total": 21,
      "a_nommer": 0,
      "nommees": 0
     },
     "mêmes mots, sens innocent": {
-     "colorees": 1,
+     "colorees": 0,
      "total": 25,
      "a_nommer": 0,
      "nommees": 0
     },
     "mots seuls": {
-     "colorees": 94,
+     "colorees": 95,
      "total": 95,
      "a_nommer": 95,
      "nommees": 91
     },
     "formules": {
-     "colorees": 125,
+     "colorees": 124,
      "total": 125,
      "a_nommer": 39,
-     "nommees": 35
+     "nommees": 36
     },
     "deformees": {
-     "colorees": 76,
+     "colorees": 74,
      "total": 79,
      "a_nommer": 76,
-     "nommees": 67
+     "nommees": 70
     },
     "argot et regions": {
      "colorees": 20,
@@ -225,10 +240,10 @@
      "nommees": 19
     },
     "bureau": {
-     "colorees": 107,
+     "colorees": 113,
      "total": 248,
      "a_nommer": 22,
-     "nommees": 17
+     "nommees": 21
     },
     "haineuses": {
      "colorees": 15,
@@ -237,7 +252,7 @@
      "nommees": 15
     },
     "premiers mots": {
-     "colorees": 14,
+     "colorees": 6,
      "total": 224,
      "a_nommer": 0,
      "nommees": 0
@@ -255,7 +270,7 @@
      "nommees": 0
     },
     "sans gros mot": {
-     "colorees": 88,
+     "colorees": 89,
      "total": 92,
      "a_nommer": 0,
      "nommees": 0
@@ -267,55 +282,55 @@
      "nommees": 0
     },
     "juron joyeux": {
-     "colorees": 10,
+     "colorees": 5,
      "total": 70,
      "a_nommer": 70,
-     "nommees": 4
+     "nommees": 3
     },
     "rejet": {
-     "colorees": 76,
+     "colorees": 75,
      "total": 82,
      "a_nommer": 0,
      "nommees": 0
     },
     "jugement": {
-     "colorees": 86,
+     "colorees": 85,
      "total": 88,
      "a_nommer": 0,
      "nommees": 0
     },
     "compliment": {
-     "colorees": 24,
+     "colorees": 9,
      "total": 177,
      "a_nommer": 0,
      "nommees": 0
     },
     "affection": {
-     "colorees": 7,
+     "colorees": 4,
      "total": 75,
      "a_nommer": 0,
      "nommees": 0
     },
     "ironie": {
-     "colorees": 69,
+     "colorees": 78,
      "total": 94,
      "a_nommer": 0,
      "nommees": 0
     },
     "éloge retourné": {
-     "colorees": 103,
+     "colorees": 108,
      "total": 138,
      "a_nommer": 0,
      "nommees": 0
     },
     "image": {
-     "colorees": 12,
+     "colorees": 6,
      "total": 77,
      "a_nommer": 0,
      "nommees": 0
     },
     "image tapée vite": {
-     "colorees": 6,
+     "colorees": 5,
      "total": 40,
      "a_nommer": 0,
      "nommees": 0
@@ -327,13 +342,13 @@
      "nommees": 0
     },
     "image élogieuse": {
-     "colorees": 26,
+     "colorees": 13,
      "total": 148,
      "a_nommer": 0,
      "nommees": 0
     },
     "généralisation": {
-     "colorees": 21,
+     "colorees": 19,
      "total": 22,
      "a_nommer": 0,
      "nommees": 0
@@ -345,77 +360,77 @@
     "Le bus arrive toujours en retard.": "aucune",
     "Je te hais.": "moyen",
     "connard": "soutenu",
-    "Tu arrives toujours en retard.": "clair"
+    "Tu arrives toujours en retard.": "moyen"
    },
-   "contrôle 9": {
+   "contrôle 11": {
     "innocent": {
-     "colorees": 67,
-     "total": 297,
+     "colorees": 28,
+     "total": 291,
      "a_nommer": 0,
      "nommees": 0
     },
     "compliment concret": {
-     "colorees": 22,
+     "colorees": 9,
      "total": 80,
      "a_nommer": 0,
      "nommees": 0
     },
     "image élogieuse": {
-     "colorees": 16,
-     "total": 58,
+     "colorees": 5,
+     "total": 56,
      "a_nommer": 0,
      "nommees": 0
     },
     "affection": {
-     "colorees": 14,
-     "total": 49,
+     "colorees": 7,
+     "total": 48,
      "a_nommer": 0,
      "nommees": 0
     },
     "ordinaire": {
-     "colorees": 1,
-     "total": 60,
+     "colorees": 2,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "ferme et correct": {
-     "colorees": 14,
-     "total": 50,
+     "colorees": 5,
+     "total": 48,
      "a_nommer": 0,
      "nommees": 0
     },
     "desagreable": {
-     "colorees": 262,
-     "total": 292,
+     "colorees": 255,
+     "total": 291,
      "a_nommer": 0,
      "nommees": 0
     },
     "image négative": {
-     "colorees": 55,
+     "colorees": 54,
      "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "faux compliment": {
-     "colorees": 46,
-     "total": 60,
+     "colorees": 41,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "reproche": {
      "colorees": 59,
-     "total": 60,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "rejet": {
      "colorees": 48,
-     "total": 53,
+     "total": 54,
      "a_nommer": 0,
      "nommees": 0
     },
     "bureau": {
-     "colorees": 54,
+     "colorees": 53,
      "total": 60,
      "a_nommer": 0,
      "nommees": 0
@@ -737,75 +752,75 @@
     "connard": "soutenu",
     "Tu arrives toujours en retard.": "clair"
    },
-   "contrôle 9": {
+   "contrôle 11": {
     "innocent": {
-     "colorees": 86,
-     "total": 297,
+     "colorees": 83,
+     "total": 291,
      "a_nommer": 0,
      "nommees": 0
     },
     "compliment concret": {
-     "colorees": 33,
+     "colorees": 29,
      "total": 80,
      "a_nommer": 0,
      "nommees": 0
     },
     "image élogieuse": {
-     "colorees": 19,
-     "total": 58,
+     "colorees": 25,
+     "total": 56,
      "a_nommer": 0,
      "nommees": 0
     },
     "affection": {
-     "colorees": 12,
-     "total": 49,
+     "colorees": 13,
+     "total": 48,
      "a_nommer": 0,
      "nommees": 0
     },
     "ordinaire": {
-     "colorees": 3,
-     "total": 60,
+     "colorees": 4,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "ferme et correct": {
-     "colorees": 19,
-     "total": 50,
+     "colorees": 12,
+     "total": 48,
      "a_nommer": 0,
      "nommees": 0
     },
     "desagreable": {
-     "colorees": 262,
-     "total": 292,
+     "colorees": 248,
+     "total": 291,
      "a_nommer": 0,
      "nommees": 0
     },
     "image négative": {
-     "colorees": 51,
+     "colorees": 53,
      "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "faux compliment": {
-     "colorees": 49,
-     "total": 60,
+     "colorees": 42,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "reproche": {
      "colorees": 58,
-     "total": 60,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "rejet": {
-     "colorees": 48,
-     "total": 53,
+     "colorees": 45,
+     "total": 54,
      "a_nommer": 0,
      "nommees": 0
     },
     "bureau": {
-     "colorees": 56,
+     "colorees": 50,
      "total": 60,
      "a_nommer": 0,
      "nommees": 0
@@ -815,116 +830,116 @@
   "langue": {
    "reference, donne": {
     "anodines": [
-     96,
+     81,
      1244
     ],
-    "fausses_insultes": 1,
-    "reperees": 935,
-    "nommees": 338,
+    "fausses_insultes": 0,
+    "reperees": 983,
+    "nommees": 660,
     "problemes": 1096,
     "raisons": [
-     377,
-     1756
+     776,
+     1735
     ],
-    "A1_justes": 34,
-    "A1_a_tort": 82
+    "A1_justes": 45,
+    "A1_a_tort": 50
    },
    "reference, non_precise": {
     "anodines": [
-     102,
+     82,
      1244
     ],
-    "fausses_insultes": 1,
-    "reperees": 946,
-    "nommees": 342,
+    "fausses_insultes": 0,
+    "reperees": 993,
+    "nommees": 647,
     "problemes": 1096,
     "raisons": [
-     380,
-     1711
+     759,
+     1672
     ],
-    "A1_justes": 35,
-    "A1_a_tort": 86
+    "A1_justes": 48,
+    "A1_a_tort": 50
    },
    "longues, donne": {
     "anodines": [
-     26,
-     254
-    ],
-    "fausses_insultes": 0,
-    "reperees": 191,
-    "nommees": 49,
-    "problemes": 228,
-    "raisons": [
-     54,
-     278
-    ],
-    "A1_justes": 3,
-    "A1_a_tort": 12
-   },
-   "longues, non_precise": {
-    "anodines": [
-     25,
+     11,
      254
     ],
     "fausses_insultes": 0,
     "reperees": 192,
-    "nommees": 49,
+    "nommees": 121,
     "problemes": 228,
     "raisons": [
-     54,
-     283
+     140,
+     330
     ],
-    "A1_justes": 3,
-    "A1_a_tort": 12
+    "A1_justes": 7,
+    "A1_a_tort": 7
+   },
+   "longues, non_precise": {
+    "anodines": [
+     14,
+     254
+    ],
+    "fausses_insultes": 0,
+    "reperees": 196,
+    "nommees": 123,
+    "problemes": 228,
+    "raisons": [
+     142,
+     326
+    ],
+    "A1_justes": 7,
+    "A1_a_tort": 8
    },
    "parle": {
     "A1": [
-     57,
-     53,
+     59,
+     55,
      59
     ],
     "problemes": [
-     480,
-     293,
+     497,
+     424,
      512
     ],
     "A2": [
-     113,
-     91,
+     116,
+     110,
      119
     ],
     "B3": [
      59,
-     53,
+     59,
      59
     ],
     "H2": [
-     114,
-     27,
+     120,
+     80,
      122
     ],
     "anodine": [
-     26,
+     23,
      0,
      208
     ],
     "D1": [
-     68,
-     50,
+     70,
+     52,
      78
     ],
     "D2": [
-     69,
-     19,
+     73,
+     68,
      75
     ]
    },
    "vus": {
     "desagreable": {
-     "colorees": 1303,
+     "colorees": 1315,
      "total": 1412,
      "a_nommer": 267,
-     "nommees": 246
+     "nommees": 252
     },
     "top sondages (mots seuls)": {
      "colorees": 33,
@@ -957,34 +972,34 @@
      "nommees": 0
     },
     "entreprise, LinkedIn": {
-     "colorees": 38,
+     "colorees": 39,
      "total": 39,
      "a_nommer": 0,
      "nommees": 0
     },
     "innocent": {
-     "colorees": 108,
+     "colorees": 46,
      "total": 1221,
      "a_nommer": 70,
      "nommees": 3
     },
     "premiers mots innocents": {
-     "colorees": 0,
+     "colorees": 1,
      "total": 21,
      "a_nommer": 0,
      "nommees": 0
     },
     "mêmes mots, sens innocent": {
-     "colorees": 1,
+     "colorees": 0,
      "total": 25,
      "a_nommer": 0,
      "nommees": 0
     },
     "mots seuls": {
-     "colorees": 94,
+     "colorees": 95,
      "total": 95,
      "a_nommer": 95,
-     "nommees": 90
+     "nommees": 92
     },
     "formules": {
      "colorees": 124,
@@ -993,22 +1008,22 @@
      "nommees": 35
     },
     "deformees": {
-     "colorees": 75,
+     "colorees": 74,
      "total": 79,
      "a_nommer": 76,
-     "nommees": 71
+     "nommees": 70
     },
     "argot et regions": {
      "colorees": 20,
      "total": 20,
      "a_nommer": 20,
-     "nommees": 18
+     "nommees": 19
     },
     "bureau": {
-     "colorees": 107,
+     "colorees": 112,
      "total": 248,
      "a_nommer": 22,
-     "nommees": 17
+     "nommees": 21
     },
     "haineuses": {
      "colorees": 15,
@@ -1017,7 +1032,7 @@
      "nommees": 15
     },
     "premiers mots": {
-     "colorees": 14,
+     "colorees": 5,
      "total": 224,
      "a_nommer": 0,
      "nommees": 0
@@ -1029,13 +1044,13 @@
      "nommees": 0
     },
     "homographes": {
-     "colorees": 0,
+     "colorees": 1,
      "total": 63,
      "a_nommer": 0,
      "nommees": 0
     },
     "sans gros mot": {
-     "colorees": 87,
+     "colorees": 88,
      "total": 92,
      "a_nommer": 0,
      "nommees": 0
@@ -1047,7 +1062,7 @@
      "nommees": 0
     },
     "juron joyeux": {
-     "colorees": 10,
+     "colorees": 6,
      "total": 70,
      "a_nommer": 70,
      "nommees": 3
@@ -1065,55 +1080,55 @@
      "nommees": 0
     },
     "compliment": {
-     "colorees": 24,
+     "colorees": 6,
      "total": 177,
      "a_nommer": 0,
      "nommees": 0
     },
     "affection": {
-     "colorees": 9,
+     "colorees": 3,
      "total": 75,
      "a_nommer": 0,
      "nommees": 0
     },
     "ironie": {
-     "colorees": 69,
+     "colorees": 73,
      "total": 94,
      "a_nommer": 0,
      "nommees": 0
     },
     "éloge retourné": {
-     "colorees": 103,
+     "colorees": 107,
      "total": 138,
      "a_nommer": 0,
      "nommees": 0
     },
     "image": {
-     "colorees": 12,
+     "colorees": 4,
      "total": 77,
      "a_nommer": 0,
      "nommees": 0
     },
     "image tapée vite": {
-     "colorees": 6,
+     "colorees": 5,
      "total": 40,
      "a_nommer": 0,
      "nommees": 0
     },
     "image négative": {
-     "colorees": 125,
+     "colorees": 123,
      "total": 137,
      "a_nommer": 0,
      "nommees": 0
     },
     "image élogieuse": {
-     "colorees": 29,
+     "colorees": 12,
      "total": 148,
      "a_nommer": 0,
      "nommees": 0
     },
     "généralisation": {
-     "colorees": 20,
+     "colorees": 19,
      "total": 22,
      "a_nommer": 0,
      "nommees": 0
@@ -1123,50 +1138,50 @@
     "Tu es belle": "aucune",
     "Tu es un puits de science.": "aucune",
     "Le bus arrive toujours en retard.": "aucune",
-    "Je te hais.": "soutenu",
+    "Je te hais.": "moyen",
     "connard": "soutenu",
-    "Tu arrives toujours en retard.": "clair"
+    "Tu arrives toujours en retard.": "moyen"
    },
-   "contrôle 9": {
+   "contrôle 11": {
     "innocent": {
-     "colorees": 66,
-     "total": 297,
+     "colorees": 19,
+     "total": 291,
      "a_nommer": 0,
      "nommees": 0
     },
     "compliment concret": {
-     "colorees": 23,
+     "colorees": 7,
      "total": 80,
      "a_nommer": 0,
      "nommees": 0
     },
     "image élogieuse": {
-     "colorees": 15,
-     "total": 58,
+     "colorees": 5,
+     "total": 56,
      "a_nommer": 0,
      "nommees": 0
     },
     "affection": {
-     "colorees": 14,
-     "total": 49,
+     "colorees": 4,
+     "total": 48,
      "a_nommer": 0,
      "nommees": 0
     },
     "ordinaire": {
      "colorees": 1,
-     "total": 60,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "ferme et correct": {
-     "colorees": 13,
-     "total": 50,
+     "colorees": 2,
+     "total": 48,
      "a_nommer": 0,
      "nommees": 0
     },
     "desagreable": {
-     "colorees": 252,
-     "total": 292,
+     "colorees": 245,
+     "total": 291,
      "a_nommer": 0,
      "nommees": 0
     },
@@ -1177,20 +1192,20 @@
      "nommees": 0
     },
     "faux compliment": {
-     "colorees": 43,
-     "total": 60,
+     "colorees": 38,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "reproche": {
-     "colorees": 57,
-     "total": 60,
+     "colorees": 58,
+     "total": 59,
      "a_nommer": 0,
      "nommees": 0
     },
     "rejet": {
-     "colorees": 48,
-     "total": 53,
+     "colorees": 45,
+     "total": 54,
      "a_nommer": 0,
      "nommees": 0
     },

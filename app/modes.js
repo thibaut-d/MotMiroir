@@ -6,7 +6,7 @@
   // langue : null (sac de mots seul), « melange » (sac de mots, puis modèle de langue) ou « seule ». Voir langue/reglage.js.
   const LISTE = [
     { id: "deux-vitesses", nom: "Deux vitesses", langue: "melange",
-      texte: "Le modèle rapide colore tout de suite. Le modèle de langue relit ensuite la phrase entière et corrige la couleur." },
+      texte: "Le modèle rapide colore tout de suite. Le modèle de langue relit ensuite la phrase entière et corrige la couleur et les raisons." },
     { id: "rapide", nom: "Modèle rapide seul", langue: null,
       texte: "Il pèse les mots un par un. Presque rien à télécharger, mais plus de fausses alertes." },
     { id: "langue", nom: "Modèle de langue seul", langue: "seule",

@@ -147,7 +147,10 @@
     if (exemple && exemple.avis) {
       const a = exemple.avis;
       const date = new Date(a.date + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
-      montrer(V.controler(a.reponse, a.demande), { texte: exemple.texte, registre: exemple.registre, demande: a.demande },
+      // « Bien vu » ou « manqué » se juge sur les couleurs affichées, pas sur celles du jour de l'enregistrement.
+      P.terminer();
+      const actuelle = photographier().demande, demande = actuelle.phrases.length === a.demande.phrases.length ? actuelle : a.demande;
+      montrer(V.controler(a.reponse, demande), { texte: exemple.texte, registre: exemple.registre, demande },
         "Réponse enregistrée le " + date + " avec " + a.modele + ", sans appel.");
       P.compter("avis_enregistre");
       return;

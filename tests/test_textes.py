@@ -80,14 +80,15 @@ class Textes(unittest.TestCase):
     def test_chiffres_du_post(self):
         post = (RACINE / "docs/post-linkedin.md").read_text(encoding="utf-8").split("---\n", 1)[1]
         banc = json.loads((RACINE / "entrainement/banc.json").read_text(encoding="utf-8"))
-        c = banc["qualite"]["deux-vitesses"]["contrôle 9"]
+        c = banc["qualite"]["deux-vitesses"]["contrôle 11"]
         d, i = c["desagreable"], c["innocent"]
         self.assertIn(f"Sur {d['total'] + i['total']} phrases difficiles", post)
         self.assertIn(f"ils repèrent ensemble {round(100 * d['colorees'] / d['total'])} % des messages désagréables, "
                       f"mais colorent à tort {round(100 * i['colorees'] / i['total'])} % des messages innocents", post)
         vitesse = banc["vitesse"]["modes"]
         self.assertIn(f"Un premier modèle de {vitesse['rapide']['mo']} Mo".replace(".", ","), post)
-        self.assertAlmostEqual(vitesse["deux-vitesses"]["mo"] - vitesse["rapide"]["mo"], 20, delta=1)
+        self.assertAlmostEqual(vitesse["deux-vitesses"]["mo"] - vitesse["rapide"]["mo"], 64, delta=1)
+        self.assertIn("Un second, d'environ 64 Mo", post)
         self.assertIn("« Tu es un sorcier du clavier » les inquiète", post)
         modele = charger_modele(RACINE / "app/modele-donnees.js")
         for registre in ("proche", "non_precise"):

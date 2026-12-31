@@ -24,18 +24,19 @@ class Banc(unittest.TestCase):
 
     def test_reglage_complet(self):
         r = lire_js(REGLAGE)
-        self.assertEqual(set(r["melange"]), {"part", "seuil", "seuil_non_precise"})
+        self.assertEqual(set(r["melange"]), {"part", "seuil", "seuil_non_precise", "raisons"})
         self.assertEqual(set(r["seule"]), {"seule", "seuil", "seuil_non_precise", "raisons"})
 
     def test_chiffres_ecrits_dans_les_pages(self):
-        c = BANC["qualite"]["deux-vitesses"]["contrôle 9"]
-        s = BANC["qualite"]["rapide"]["contrôle 9"]
+        c = BANC["qualite"]["deux-vitesses"]["contrôle 11"]
+        neuf = json.loads((RACINE / "entrainement/mesure-grand-11.json").read_text(encoding="utf-8"))["neuf"]
+        s = neuf["en ligne"]
+        self.assertEqual({k: c[k]["colorees"] for k in ("innocent", "desagreable")}, {k: neuf["candidat"][k]["colorees"] for k in ("innocent", "desagreable")})
         texte = (RACINE / "app/preferences.html").read_text(encoding="utf-8").replace("&nbsp;", " ")
         self.assertIn(f"{c['innocent']['total'] + c['desagreable']['total']} messages courts", texte)
         methode = (RACINE / "app/methode.html").read_text(encoding="utf-8").replace("\u00a0", " ")
         part = lambda x: f"{round(100 * x['colorees'] / x['total'])} %"
-        self.assertIn(f"sans problème colorés à tort, de {part(s['innocent'])} à {part(c['innocent'])} ; désagréables repérés, {part(c['desagreable'])} dans les deux cas", methode)
-        self.assertEqual(part(s["desagreable"]), part(c["desagreable"]))
+        self.assertIn(f"sans problème colorés à tort, de {part(s['innocent'])} à {part(c['innocent'])} ; désagréables repérés, de {part(s['desagreable'])} à {part(c['desagreable'])}", methode)
 
 
 if __name__ == "__main__":

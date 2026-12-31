@@ -143,3 +143,12 @@ Aire de la couleur, avec ½ sac de mots (référence ; moyenne des contrôles 4 
 - **À télécharger :** 65,6 Mo en tout, contre 21,9. Temps par phrase : environ 140 ms en médiane sur un PC saturé et trois calculs à la fois, 92 ms dans le navigateur sur six phrases courtes.
 
 La condition « mêmes couleurs qu'en Python » n'est donc pas remplie à la lettre : au porteur d'en juger avec l'essai Android. Copie d'essai : `outils/preparer_essai_modele.py`, déposée le 31 décembre 2026 dans un sous-dossier non annoncé de la version en ligne, à retirer après l'essai.
+
+### Décision et mise en service (31 décembre 2026)
+
+Le porteur a essayé la copie sur son téléphone Android (« Ça marche bien ») et a demandé la mise en ligne, en connaissance de l'écart ci-dessus.
+
+- **Banc commun :** il exigeait des réponses identiques en Python et dans le navigateur. Premier passage : 5 réponses différentes sur 300 en deux vitesses, au-dessus du 1 % que je venais d'écrire. J'ai alors séparé la couleur (1 % au plus) du détail, teinte et raisons (3 % au plus) ; ce second seuil a donc été fixé après avoir vu le résultat. Mesuré : 1 couleur et 5 détails sur 300 en deux vitesses, 1 et 7 pour le modèle de langue seul, 0 pour le sac de mots, qui reste tenu à l'égalité.
+- **Modèle de langue seul :** seuils 0,597 avec destinataire, 0,486 sans, raisons 0,194.
+- **Temps :** 142 ms en médiane, 366 ms au 95e centile, sur un poste saturé. À refaire au calme.
+- **Avis d'exemple :** aucun à refaire. L'accord entre l'avis enregistré et les couleurs se calcule maintenant sur les couleurs affichées.

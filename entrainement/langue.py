@@ -5,7 +5,8 @@ Usage : python -m entrainement.langue exporter POIDS.pt CONFIG_ET_JETONS SORTIE 
 Règle : docs/superpowers/specs/2026-12-30-sens-des-mots-design.md
 
 La note de la couleur est celle du modèle de langue plus la moitié de celle du sac de mots, avant la courbe en S.
-Les raisons restent celles du sac de mots, qui les nomme mieux.
+Depuis le 31 décembre 2026, les raisons sont mélangées de la même façon (« raisons_melangees »). Le modèle en service vient de
+entrainement/langue_francaise.py ; les commandes ci-dessus refont l'ancien, multilingual-e5-small.
 """
 import json
 import sys
