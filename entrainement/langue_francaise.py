@@ -53,7 +53,8 @@ def exporter(source, tete, couches, sortie, forme):
     from safetensors.torch import load_file
     config = json.loads((Path(source) / "config.json").read_text(encoding="utf-8"))
     P = {k.removeprefix("roberta."): v.float().numpy() for k, v in load_file(str(Path(source) / "model.safetensors")).items()}
-    Q = {k: v.float().numpy() for k, v in torch.load(tete, map_location="cpu").items()}
+    # Plusieurs têtes, séparées par des virgules : la note est leur moyenne, le gros calcul reste unique.
+    Q = {f"{i}.{k}": v.float().numpy() for i, f in enumerate(tete.split(",")) for k, v in torch.load(f, map_location="cpu").items()}
     lues = [int(c) for c in couches.split(",")]
     extremes = np.load(Path(source) / "extremes.npz") if forme.startswith("octets") else {}
     dim, nt = config["hidden_size"], config["num_attention_heads"]
@@ -122,13 +123,15 @@ def exporter(source, tete, couches, sortie, forme):
         x = norme(op("Add", x, lineaire(y, c + "attention.output.dense")), c + "attention.output.LayerNorm", P, eps)
         x = norme(op("Add", x, lineaire(gelu(lineaire(x, c + "intermediate.dense")), c + "output.dense")), c + "output.LayerNorm", P, eps)
         etats[i + 1] = x
-    y = gelu(plein(op("Concat", *(norme(etats[c], f"normes.{i}", Q, 1e-5) for i, c in enumerate(lues)), axis=-1), "entree"))
-    a = op("Transpose", op("Softmax", plein(y, "regard"), axis=1), perm=[0, 2, 1])
-    r = op("Flatten", op("MatMul", a, y), axis=1)
-    r = plein(gelu(plein(r, "fin.1")), "fin.4")
-    noeuds.append(h.make_node("Identity", [r], ["notes"]))
+    avis = []
+    for t in range(len(tete.split(","))):
+        y = gelu(plein(op("Concat", *(norme(etats[c], f"{t}.normes.{i}", Q, 1e-5) for i, c in enumerate(lues)), axis=-1), f"{t}.entree"))
+        a = op("Transpose", op("Softmax", plein(y, f"{t}.regard"), axis=1), perm=[0, 2, 1])
+        r = op("Flatten", op("MatMul", a, y), axis=1)
+        avis.append(plein(gelu(plein(r, f"{t}.fin.1")), f"{t}.fin.4"))
+    noeuds.append(h.make_node("Mean", avis, ["notes"]))
     graphe = h.make_graph(noeuds, "langue", [h.make_tensor_value_info("ids", T.INT64, [1, "n"])],
-                          [h.make_tensor_value_info("notes", T.FLOAT, [1, len(Q["fin.4.bias"])])], list(constantes.values()))
+                          [h.make_tensor_value_info("notes", T.FLOAT, [1, len(Q["0.fin.4.bias"])])], list(constantes.values()))
     onnx.save(h.make_model(graphe, opset_imports=[h.make_opsetid("", 17), h.make_opsetid("com.microsoft", 1)], ir_version=10), sortie)
     print(sortie, Path(sortie).stat().st_size)
 

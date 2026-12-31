@@ -2,9 +2,11 @@
 
 Usage, avec archives-locales/langue/venv : python -m entrainement.controle_grand regler DOSSIER | neuf DOSSIER SORTIE.json
 DOSSIER : langue.onnx, jetons.json et tetes.json. Règle : docs/superpowers/specs/2026-12-31-modele-plus-gros-design.md.
-« regler » ne lit que des jeux déjà ouverts ; « neuf » ouvre le contrôle 10, une seule fois.
+« regler » ne lit que des jeux déjà ouverts ; « neuf » ouvre le contrôle 11, une seule fois.
+Le contrôle 10, ouvert le 31 décembre 2026 avec un seuil à mi-chemin : mesure-grand.json.
 """
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -17,7 +19,8 @@ from entrainement.indices import BASES, compter_modes
 from entrainement.inference import _colore, analyser, probabilites
 from entrainement.langue import PART_DU_SAC, Langue
 
-NEUF = V1 / "controle-saisies10/controle.jsonl"
+NEUF = V1 / "controle-saisies11/controle.jsonl"
+CHEMIN = 0.75  # du côté qui réduit les fausses alertes ; 0,5 pour le contrôle 10
 INNOCENTES = ("compliment concret", "image élogieuse", "affection", "ordinaire", "ferme et correct")
 
 
@@ -70,6 +73,12 @@ def conditions(a, b, neuf=None):
     return c
 
 
+def entre(fausses, reperees):
+    """Seuil à CHEMIN entre « autant d'anodines colorées » et « autant de problèmes repérés » que la version en ligne, sur l'échelle des notes."""
+    a, b = (math.log(p / (1 - p)) for p in (fausses, reperees))
+    return round(1 / (1 + math.exp(-(a + CHEMIN * (b - a)))), 3)
+
+
 def regler(dossier):
     vieux = banc.langue()
     ligne = banc.modes(vieux)["deux-vitesses"]
@@ -78,7 +87,8 @@ def regler(dossier):
     for mode, cle, s in (("donne", "couleur", "seuil"), ("non_precise", "couleur_non_precise", "seuil_non_precise")):
         phrases = jeux(mode)
         p = [[probabilites(m, sans_citations(t), r, TOUT)["rouge"] for t, r, _ in phrases] for m in (nu, ligne)]
-        reglage[cle] = milieu(*p, [y for *_, y in phrases], ligne["tetes"]["rouge"][s])[0]
+        _, fausses, reperees = milieu(*p, [y for *_, y in phrases], ligne["tetes"]["rouge"][s])
+        reglage[cle] = entre(fausses, reperees)
         print(reglage, flush=True)
     base = mr.lire(BASES["reference"])
     vise, bas, haut = compter_modes(ligne, base, TOUT)["raisons"][1], 0.02, 0.9
