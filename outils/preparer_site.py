@@ -9,6 +9,7 @@ import shutil
 from pathlib import Path
 
 from entrainement.inference import analyser, charger_modele, decouper
+from outils import preparer_langue
 from serveur.consigne import ReponseInvalide, controler
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -66,10 +67,13 @@ def preparer(app=APP, dist=RACINE / "dist"):
     shutil.rmtree(dist, ignore_errors=True)
     shutil.copytree(app, dist, ignore=shutil.ignore_patterns(*ECARTES))
     # Compressés d'avance au niveau maximal : Caddy, à la volée, donne un modèle plus lourd de 8 %.
-    for f in [f for f in dist.iterdir() if f.suffix in {".html", ".js", ".css"}]:
+    for f in [f for f in dist.rglob("*") if f.suffix in {".html", ".js", ".css", ".mjs", ".json", ".onnx", ".wasm"}]:
         f.with_name(f.name + ".gz").write_bytes(gzip.compress(f.read_bytes(), 9, mtime=0))
     return dist
 
 
 if __name__ == "__main__":
+    manque = preparer_langue.problemes()
+    if manque:
+        raise SystemExit("Modèle de langue à installer (outils/preparer_langue.py) :\n- " + "\n- ".join(manque))
     print(f"Prêt : {preparer()}")

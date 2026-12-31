@@ -1,43 +1,41 @@
-"""Copie locale du site avec le petit modèle de langue, pour l'essayer avant toute décision d'adoption.
+"""Installe dans app/langue/ les gros fichiers du modèle de langue, qui ne sont pas dans Git, et vérifie leurs empreintes.
 
-Usage : python -m outils.preparer_langue LIVRABLE MOTEUR SORTIE
-LIVRABLE : dossier écrit par entrainement/langue.py, avec langue-navigateur.onnx ; MOTEUR : dossier dist du paquet npm onnxruntime-web.
-Puis : python -m outils.servir_demo SORTIE
+Usage : python -m outils.preparer_langue LIVRABLE MOTEUR
+LIVRABLE : dossier écrit par entrainement/langue.py, avec langue-navigateur.onnx ; MOTEUR : dossier dist du paquet npm onnxruntime-web 1.31.1.
+Après un changement voulu de modèle ou de moteur : mettre les empreintes à jour ici, puis refaire le banc (entrainement/banc.py).
 """
-import gzip
-import json
+import hashlib
 import shutil
 import sys
 from pathlib import Path
 
-from entrainement.langue import PART_DU_SAC
-from outils.preparer_site import APP
+LANGUE = Path(__file__).resolve().parent.parent / "app" / "langue"
+EMPREINTES = {
+    "langue.onnx": "4c0dc425392d8802fbb819fbb607d1b25366eefc0ab1192a34fe9ea5f260124a",
+    "jetons.json": "fd30d0503b1b93f52e88dc40399c3427686bfa74ffccf0598f3f5464c6443a16",
+    "tetes.json": "5fed7975fdf596abc6d08002420b973e2ad17f233198dbbdc45efcf6c6e110d9",
+    "ort.wasm.bundle.min.mjs": "51bd7168175767324ab0acfcfc4ca94a096a3826e3ebac9ccc4f195eb865f8dd",
+    "ort-wasm-simd-threaded.wasm": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
+}
 
-MOTEUR = ("ort.wasm.bundle.min.mjs", "ort-wasm-simd-threaded.wasm")
-MODELE = {"langue-navigateur.onnx": "langue.onnx", "jetons.json": "jetons.json", "tetes.json": "tetes.json"}
-APPEL = '<script src="page.js" defer></script>'
+
+def empreinte(chemin):
+    return hashlib.sha256(Path(chemin).read_bytes()).hexdigest()
 
 
-def preparer(livrable, moteur, sortie):
-    livrable, sortie = Path(livrable), Path(sortie)
-    shutil.copytree(APP, sortie, dirs_exist_ok=True)
-    for dossier, noms in ((moteur, dict(zip(MOTEUR, MOTEUR))), (livrable, MODELE)):
-        for nom, servi in noms.items():
-            shutil.copy(Path(dossier) / nom, sortie / "langue" / servi)
-    r = json.loads((livrable / "reglage.json").read_text(encoding="utf-8"))["reglage"]
-    reglage = {"part": PART_DU_SAC, "seuil": r["couleur"], "seuil_non_precise": r["couleur_non_precise"]}
-    (sortie / "langue" / "reglage.js").write_text(f"window.MOTMIROIR_LANGUE = {json.dumps(reglage)};\n", encoding="utf-8", newline="\n")
-    html = (APP / "index.html").read_text(encoding="utf-8")
-    if html.count(APPEL) != 1:
-        raise SystemExit("index.html a changé : appel de page.js introuvable")
-    ajout = "".join(f'<script src="langue/{n}" defer></script>\n' for n in ("reglage.js", "client.js"))
-    (sortie / "index.html").write_text(html.replace(APPEL, ajout + APPEL), encoding="utf-8", newline="\n")
-    return {f.relative_to(sortie).as_posix(): len(gzip.compress(f.read_bytes(), 9))
-            for f in [sortie / "modele-donnees.js", *sorted((sortie / "langue").iterdir())]}
+def problemes(dossier=LANGUE):
+    """Fichiers absents ou différents de ceux qui ont été mesurés."""
+    return [f"langue/{nom} : {'absent' if not (Path(dossier) / nom).exists() else 'pas la version mesurée'}"
+            for nom, attendue in EMPREINTES.items()
+            if not (Path(dossier) / nom).exists() or empreinte(Path(dossier) / nom) != attendue]
+
+
+def installer(livrable, moteur):
+    for nom in EMPREINTES:
+        source = Path(moteur) / nom if nom.startswith("ort") else Path(livrable) / nom.replace("langue.onnx", "langue-navigateur.onnx")
+        shutil.copy(source, LANGUE / nom)
 
 
 if __name__ == "__main__":
-    tailles = preparer(*sys.argv[1:4])
-    for nom, octets in tailles.items():
-        print(f"{nom:45} {octets / 1e6:6.2f} Mo compressés")
-    print(f"{'total':45} {sum(tailles.values()) / 1e6:6.2f} Mo")
+    installer(*sys.argv[1:3])
+    print("\n".join(problemes()) or "Modèle de langue installé.")

@@ -38,7 +38,8 @@
   }
 
   function analyser(texte) {
-    const lu = MM.sansCitations(texte), langue = L && L.note(lu, registre.value);
+    const lu = MM.sansCitations(texte), langue = L && L.notes(lu, registre.value);
+    if (!langue && L && L.seule()) return { attente: true, teinte: "aucune", criteres: {}, atouts: {}, familles: [], score: 0, rouge: 0, g: false, p: {}, piste: "" };
     const a = MM.analyser(M, texte, registre.value, langue);
     a.g = a.familles.includes("G") || Object.keys(a.criteres).some((c) => c[0] === "G");
     a.p = MM.probabilites(M, lu, registre.value, langue);
@@ -142,6 +143,7 @@
 
   function afficher() {
     const n = etat.phrases.length, revoir = etat.phrases.filter(aRevoir), lues = etat.phrases.filter((p) => p.analyse).length;
+    const attente = etat.phrases.some((p) => p.analyse && p.analyse.attente);
     const pistes = revoir.filter(enPiste).length;
     const reste = revoir.filter((p) => (verdict(p) || {}).verdict !== "fausse_alerte").length - pistes;
     const suite = pistes > 1 ? pistes + " pistes à vérifier." : "une piste à vérifier.";
@@ -153,6 +155,7 @@
     rendreFiche();
     resume.textContent = !n ? "Chaque phrase est relue quand vous la terminez."
       : reste ? (reste > 1 ? reste + " phrases à revoir" : "1 phrase à revoir") + " sur " + n + (pistes ? ", et " + suite : ".")
+      : attente ? "Le modèle de langue relit votre message…"
       : pistes ? "Rien de net, mais " + suite
       : lues < n ? "Chaque phrase est relue quand vous la terminez."
       : "Rien n'est signalé. Cela ne garantit pas que le message passera bien.";
@@ -160,6 +163,16 @@
     global.MotMiroirAlerte.afficher($("encart"),
       alertes.includes("detresse") ? "detresse" : alertes.includes("menace") ? "menace" : "aucune");
     afficherCompteur();
+    afficherMoteur();
+  }
+
+  // Qui relit, selon les préférences et l'état du chargement.
+  function afficherMoteur() {
+    const mode = L ? L.mode().langue : null, etatLangue = mode && L.etat();
+    $("moteur").textContent = !mode ? "Relu par le modèle rapide."
+      : etatLangue === "absent" ? "Le modèle de langue n'a pas pu se charger : le modèle rapide travaille seul."
+      : etatLangue === "attente" ? "Le modèle de langue se charge…"
+      : mode === "seule" ? "Relu par le modèle de langue." : "Relu par le modèle rapide, puis par le modèle de langue.";
   }
 
   function afficherCompteur() {
@@ -267,7 +280,7 @@
     return;
   }
 
-  if (L) L.surNotes(() => editeur.reanalyser());
+  if (L) L.surChangement(() => editeur.reanalyser());
   $("saisie").addEventListener("click", () => aller("ecrire"));
   registre.addEventListener("change", () => editeur.reinitialiser());
   global.addEventListener("hashchange", () => router());

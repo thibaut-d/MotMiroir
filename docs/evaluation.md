@@ -38,3 +38,7 @@ Un essai volontaire en ligne mesure une autre chose. Les personnes qui demandent
 - Pour un scénario de rédaction identique, compter les recalculs et appels réseau. Comparer local seul, LLM à la demande et une référence théorique d’appel par phrase. Donner le coût initial d’augmentation, les jetons et le coût marginal. Éviter toute conclusion carbone sans mesure adaptée.
 - À chaque modification, rejouer les cas difficiles. Conserver version du corpus, empreinte du modèle, seuil, version de la consigne, résultats et causes des écarts. Tester à part la variabilité de nouveaux appels externes.
 - Présenter publiquement hypothèse, protocole, effectifs, résultats, exemple d’échec et décision. Les résultats restent à mesurer. Publier uniquement les éléments dont les droits de diffusion sont établis.
+
+## Banc commun des modes
+
+La page propose plusieurs modes de relecture. Après tout changement d'un modèle, d'un réglage ou du calcul, relancer `python -m entrainement.banc mesurer` : qualité et vitesse de chaque mode, sur les mêmes phrases. `tests/test_banc.py` refuse un banc périmé. Ce banc sert à voir un recul ; l'adoption demande toujours un contrôle neuf. Voir [la règle](superpowers/specs/2026-12-31-deux-vitesses-design.md).

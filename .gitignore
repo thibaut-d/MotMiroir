@@ -13,3 +13,8 @@ Thumbs.db
 .superpowers/
 donnees/*/a-annoter-*.json
 dist-essai/
+# Modèle de langue et son moteur : installés par outils/preparer_langue.py
+app/langue/*.onnx
+app/langue/*.json
+app/langue/*.mjs
+app/langue/*.wasm

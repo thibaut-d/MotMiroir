@@ -92,7 +92,9 @@ def probabilites(modele, texte, registre, traits_de=traits):
         v = modele["dense_de"](texte)
         for nom, w in modele["denses"].items():
             z[nom] += sum(a * b for a, b in zip(v, w))
-    if "langue" in modele:  # petit modèle de langue : la couleur seulement, voir langue.py
+    if modele.get("langue_seule"):  # le modèle de langue répond à tout, sans le sac de mots
+        z = dict(modele["langue"](texte, registre))
+    elif "langue" in modele:  # petit modèle de langue : la couleur seulement, voir langue.py
         z["rouge"] = modele["langue"](texte, registre)["rouge"] + modele["part_du_sac"] * z["rouge"]
     return {nom: _sigmoide(v) for nom, v in z.items()}
 

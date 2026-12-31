@@ -27,7 +27,7 @@ const fs = require("fs"), vm = require("vm");
 global.window = global;
 for (const f of ["lexiques.js", "modele.js", "modele-donnees.js"]) vm.runInThisContext(fs.readFileSync(process.argv[1] + "/" + f, "utf8"));
 console.log(JSON.stringify(JSON.parse(fs.readFileSync(0, "utf8")).map(([t, r, note]) => {
-  const a = MotMiroir.analyser(MOTMIROIR_MODELE, t, r, { note, part: 0.5, seuil: 0.33, seuil_non_precise: 0.237 });
+  const a = MotMiroir.analyser(MOTMIROIR_MODELE, t, r, { notes: { rouge: note }, part: 0.5, seuil: 0.33, seuil_non_precise: 0.237 });
   return [a.teinte, a.criteres, a.familles, a.rouge.toFixed(9)];
 })));
 """

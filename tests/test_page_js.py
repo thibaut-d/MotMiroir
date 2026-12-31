@@ -31,5 +31,11 @@ class PageJS(unittest.TestCase):
     def test_second_avis(self):
         verifier_index(self, "second-avis-essais.js")
 
+    def test_modes(self):
+        verifier_index(self, "modes-essais.js")
+
+    def test_preferences(self):
+        verifier_page(self, "preferences.html", "preferences-essais.js")
+
     def test_proposer(self):
         verifier_page(self, "proposer.html", "proposer-essais.js")

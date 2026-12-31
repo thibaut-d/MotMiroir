@@ -115,6 +115,7 @@ class Textes(unittest.TestCase):
         self.assertNotIn("github.com", INDEX)
         self.assertIn('href="contact.html"', INDEX)
         self.assertIn('href="methode.html"', INDEX)
+        self.assertIn('href="preferences.html"', INDEX)
 
     def test_ancien_nom_absent(self):
         # Les noms internes (window.MotMiroir…, MOTMIROIR_…) restent, dans les scripts seulement.
@@ -123,7 +124,7 @@ class Textes(unittest.TestCase):
 
     def test_marque_et_icone(self):
         self.assertTrue((RACINE / "app" / "icone.svg").is_file())
-        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html", "cours.html", "methode.html", "contact.html"):
+        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html", "cours.html", "preferences.html", "methode.html", "contact.html"):
             html = (RACINE / "app" / page).read_text(encoding="utf-8")
             self.assertIn('<link rel="icon" href="icone.svg"', html, page)
             marque = re.search(r'class="marque">(.*?)</(?:a|strong)>', html)
@@ -131,7 +132,7 @@ class Textes(unittest.TestCase):
                 self.assertEqual(re.sub(r"<[^>]+>", "", marque[1]), "Le pèse-mots", page)
 
     def test_memes_onglets_partout(self):
-        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html", "cours.html"):
+        for page in ("index.html", "contribuer.html", "proposer.html", "experience.html", "regles.html", "cours.html", "preferences.html"):
             html = (RACINE / "app" / page).read_text(encoding="utf-8")
             nav = re.search(r'<nav class="onglets".*?</nav>', html)[0]
             self.assertEqual(re.findall(r">([^<]+)</a>", nav), ["Relire", "Comprendre", "Contribuer", "L'expérience"], page)

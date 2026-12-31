@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Préférences – Le pèse-mots</title>
+<meta name="description" content="Choisir quel modèle relit vos messages dans votre navigateur, et comparer leur vitesse et leurs erreurs.">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="modes.js" defer></script>
+<script src="banc.js" defer></script>
+<script src="preferences.js" defer></script>
+</head>
+<body>
+<main class="lecture">
+  <header class="barre">
+    <a href="./" class="marque">Le pèse<span class="cache">-</span><svg viewBox="0 0 22 24" aria-hidden="true"><path d="M2 12.5L20 9.5"/><path d="M11 13.5l4 6.5H7z"/></svg>mots</a>
+    <nav class="onglets" aria-label="Pages"><a href="./">Relire</a><a href="./#comprendre">Comprendre</a><a href="contribuer.html">Contribuer</a><a href="experience.html">L'expérience</a></nav>
+  </header>
+  <h1>Préférences</h1>
+  <fieldset id="modes" class="modes"><legend>Quel modèle relit vos messages&nbsp;?</legend></fieldset>
+  <noscript><p>Ce réglage a besoin de JavaScript.</p></noscript>
+  <p id="etat" class="fort" role="status"></p>
+  <p class="note">Dans tous les cas, cette relecture se fait sur votre appareil, sans envoyer votre texte. Sans choix de votre part, si votre navigateur est en économie de données, seul le modèle rapide est utilisé.</p>
+
+  <h2>Comment ça marche</h2>
+  <p><strong>Le modèle rapide</strong> est un sac de mots. Chaque mot ou courte suite de mots ajoute ou retire des points, puis il fait la somme. Il répond aussitôt, et l'on peut voir ce qui a pesé dans sa réponse. Mais il ne connaît que les mots de ses exemples, pas leur sens. <a href="./#comprendre">Voir son calcul</a></p>
+  <p><strong>Le modèle de langue</strong> a d'abord appris sur de très nombreux textes, en plusieurs langues, avant de voir nos exemples. Il lit la phrase entière&nbsp;: le sens d'un mot y dépend de ses voisins. Il se trompe moins souvent sur les compliments, mais il est plus lourd, plus lent et plus difficile à expliquer. Votre navigateur peut le garder pour les visites suivantes.</p>
+  <p><strong>À deux vitesses</strong>, le modèle rapide colore la phrase dès que vous la terminez. Quand le modèle de langue a fini de la relire, la couleur peut changer. Le modèle rapide garde alors une demi-voix sur la couleur et donne les raisons affichées, qu'il nomme mieux.</p>
+  <p>Dans les trois modes, deux listes écrites à la main complètent les modèles&nbsp;: des insultes à signaler, et des mots élogieux qui retirent une couleur.</p>
+
+  <h2>Ce qu'ils valent</h2>
+  <div class="tableau"><table class="banc"><thead id="banc-tete"></thead><tbody id="banc"></tbody></table></div>
+  <p class="note">Mesuré le <span id="banc-date"></span>, sans préciser le destinataire, sur des phrases fictives&nbsp;: 589 messages courts pour les deux premières lignes, 1 096 phrases à problème pour la troisième. Ces dernières ont servi à régler les modèles, donc ce chiffre est un peu flatteur. Les temps viennent d'un ordinateur déjà occupé par d'autres calculs&nbsp;; ils seront plus courts sur une machine au repos, peut-être plus longs sur un téléphone. Nous refaisons ces mesures à chaque nouvelle version. <a href="methode.html">Méthode et limites</a></p>
+
+  <footer>
+    <p><a href="regles.html">Règles</a> <a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
+  </footer>
+</main>
+</body>
+</html>

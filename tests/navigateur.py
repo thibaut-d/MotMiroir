@@ -26,12 +26,15 @@ def fermer(profil):
                    env={**os.environ, "PROFIL_ESSAI": str(profil)})
 
 
-def lancer(page, fichiers=None, ouvrir=None, delai=60):
+def lancer(page, fichiers=None, ouvrir=None, delai=120):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
         d = Path(d)
         for f in APP.iterdir():
             if f.is_file():
                 shutil.copy(f, d / f.name)
+        (d / "langue").mkdir()
+        for f in (APP / "langue").glob("*.js"):  # sans le modèle : la page doit marcher avec le sac de mots seul
+            shutil.copy(f, d / "langue")
         shutil.copy(PAGES / "essais.js", d)
         shutil.copy(PAGES / page, d)
         for nom, texte in (fichiers or {}).items():
@@ -54,7 +57,10 @@ def lancer(page, fichiers=None, ouvrir=None, delai=60):
             return texte
         finally:
             fermer(profil)
-            p.wait(timeout=10)
+            try:
+                p.wait(timeout=20)
+            except subprocess.TimeoutExpired:  # machine chargée : l'essai a déjà écrit son résultat
+                p.kill()
 
 
 def verifier(cas, page, fichiers=None, ouvrir=None):

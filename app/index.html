@@ -15,6 +15,9 @@
 <script src="modele.js" defer></script>
 <script src="editeur.js" defer></script>
 <script src="modele-donnees.js" defer></script>
+<script src="modes.js" defer></script>
+<script src="langue/reglage.js" defer></script>
+<script src="langue/client.js" defer></script>
 <script src="page.js" defer></script>
 <script src="consigne.js" defer></script>
 <script src="avis.js" defer></script>
@@ -92,6 +95,7 @@
       </ol>
     </details>
     <p id="compteur" class="note"></p>
+    <p class="note"><span id="moteur"></span> <a href="preferences.html" target="_blank">Changer de modèle<span class="cache"> (nouvel onglet)</span></a></p>
   </section>
 
   <section id="v-comprendre" class="vue" hidden>
@@ -99,6 +103,7 @@
     <h1 tabindex="-1">Un modèle qui pèse les mots</h1>
     <p class="sous-titre">Jusqu'où peut aller un tout petit modèle, directement dans votre navigateur ?</p>
     <p>Le petit modèle ne comprend pas votre phrase. Il y cherche des indices, donne un poids à chacun, puis fait une addition. C'est ce qui le rend rapide, gratuit et facile à expliquer.</p>
+    <p>Dans le réglage par défaut, un second modèle lit ensuite la phrase entière et corrige la couleur. Cette page montre le calcul du premier. <a href="preferences.html">Comparer et choisir les modèles</a></p>
 
     <figure class="schema">
       <svg viewBox="-2 0 364 500" role="img" aria-labelledby="schema-titre schema-texte">
@@ -191,7 +196,7 @@
 
   <footer>
     <p>Le pèse-mots est une expérience de <a href="https://www.linkedin.com/in/thibautdeveraux" rel="author">Thibaut Deveraux</a>, ingénieur en IA. Voir aussi <a href="https://seedwy.com">Seedwy</a>.</p>
-    <p><a href="regles.html">Règles</a> <a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
+    <p><a href="preferences.html">Préférences</a> <a href="regles.html">Règles</a> <a href="methode.html#donnees">Vos données</a> <a href="contact.html">Contact</a></p>
   </footer>
 </main>
 </body>

@@ -14,16 +14,16 @@ ort.env.wasm.wasmPaths = { wasm: new URL("ort-wasm-simd-threaded.wasm", import.m
 const pret = (async () => {
   const [jetons, tetes, octets] = await Promise.all([lire("jetons.json", "json"), lire("tetes.json", "json"), lire("langue.onnx", "arrayBuffer")]);
   const session = await ort.InferenceSession.create(new Uint8Array(octets), { executionProviders: ["wasm"] });
-  return { session, decouper: globalThis.MotMiroirDecoupe.creer(jetons), rouge: tetes.indexOf("rouge") };
+  return { session, decouper: globalThis.MotMiroirDecoupe.creer(jetons), tetes };
 })();
 pret.then(() => postMessage({ pret: true }), (e) => postMessage({ echec: String(e) }));
 
 let file = Promise.resolve(); // une phrase à la fois
 onmessage = ({ data: entree }) => {
   file = file.then(async () => {
-    const { session, decouper, rouge } = await pret;
-    const debut = performance.now(), ids = decouper(entree);
+    const { session, decouper, tetes } = await pret;
+    const ids = decouper(entree);
     const { notes } = await session.run({ ids: new ort.Tensor("int64", BigInt64Array.from(ids, BigInt), [1, ids.length]) });
-    postMessage({ entree, note: notes.data[rouge], ms: performance.now() - debut });
+    postMessage({ entree, notes: Object.fromEntries(tetes.map((nom, i) => [nom, notes.data[i]])) });
   }).catch((e) => postMessage({ echec: String(e) }));
 };
