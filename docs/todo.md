@@ -80,7 +80,7 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [x] Petit modèle de langue (T) retenu pour la couleur, contrôle 9 ouvert le 30 décembre 2026 : conditions 1 à 7 remplies, innocentes colorées 66 contre 86 sur 297, désagréables 263 contre 262 sur 292. Même règle.
 - [x] Condition 8, navigateur, mesurée le 31 décembre 2026 : 22,3 Mo, page utilisable tout de suite, mêmes réponses qu'en Python sur 1 489 textes. Vitesse : 48 ms en médiane, mais 132 ms au 95e centile sur un poste saturé, pour 100 permis.
 - [x] Relecture à deux vitesses, page Préférences et banc commun des trois modes. Règle : `docs/superpowers/specs/2026-12-31-deux-vitesses-design.md`.
-- [ ] Modèle de langue : remesurer la vitesse au calme (`python -m entrainement.banc vitesse`), puis l’essayer sur Android en 4G (essai du porteur sur PC : bon, 31 décembre 2026).
+- [ ] Modèle de langue : remesurer la vitesse au calme (`python -m entrainement.banc vitesse`) : les essais du porteur sur PC et sur Android en 4G sont bons (31 décembre 2026).
 - [ ] Sauvegarder `archives-locales/langue/livrable-12-6-1/` ailleurs que sur ce poste.
 - [x] **Décision du porteur, 31 décembre 2026** : mettre les deux vitesses en ligne. Fait le jour même, politique de sécurité rechargée.
 - [ ] Décision du porteur à prendre à l'usage : garder « Deux vitesses » par défaut ou passer à « Modèle rapide seul » (défaut dans `courant()`, `app/modes.js`).
