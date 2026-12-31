@@ -96,3 +96,18 @@ Accord du porteur le 31 décembre 2026. Le modèle figé et le sac de mots ne ch
 - **Seuil de couleur :** aux trois quarts du chemin, et non plus à mi-chemin, entre « autant d'anodines colorées » et « autant de problèmes repérés » que la version en ligne, du côté qui réduit les fausses alertes.
 - **Règle :** les conditions 1 à 7 du contrôle 10, inchangées, sur `controle-saisies11`, ouvert une seule fois pour une seule version.
 - **Tout rempli :** adoption proposée au porteur après un essai sur son téléphone Android. Sinon, exception ou abandon, à sa décision.
+
+### Version choisie, avant l'ouverture du contrôle 11
+
+Aire de la couleur, avec ½ sac de mots (référence ; moyenne des contrôles 4 à 10 ; contrôle 10) et problèmes bien nommés sur 1 092 :
+
+| | Référence | Contrôles 4 à 10 | Contrôle 10 | Bien nommés |
+|---|---|---|---|---|
+| Tête d'avant le lot | 0,972 | 0,959 | 0,916 | 776 |
+| Lot au poids 1, une tête (trois tirages) | 0,972 à 0,973 | 0,960 à 0,962 | 0,928 à 0,931 | 769 à 775 |
+| **Lot au poids 1, moyenne des trois** | 0,974 | 0,963 | 0,932 | 776 |
+| Lot au poids 3, moyenne des trois | 0,975 | 0,962 | 0,934 | 769 |
+
+**Retenue :** poids 1, trois têtes, servie en 6 bits, 61 Mo compressés. `langue.onnx`, SHA-256 `5132ef5f…c51056a`. Le lot compte 967 phrases gardées sur 970.
+
+**Changement de réglage, décidé avant l'ouverture sur les seuls jeux ouverts.** Aux trois quarts du chemin (0,679 et 0,598), les phrases longues manquaient la condition 4 : 188 et 189 problèmes repérés, 190 et 193 demandés. Seuils retenus : **0,438 avec destinataire, 0,354 sans ; raisons 0,1**. Sur le contrôle 10, déjà ouvert : 45 innocentes et 255 désagréables colorées, contre 75 et 246 en ligne. Les conditions du contrôle 11 ne changent pas ; les conditions 4 à 6 sont remplies.

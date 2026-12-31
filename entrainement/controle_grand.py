@@ -1,6 +1,6 @@
 """Réglage puis verdict du CamemBERT figé (langue_francaise.py) contre la version en ligne, « Deux vitesses ».
 
-Usage, avec archives-locales/langue/venv : python -m entrainement.controle_grand regler DOSSIER | neuf DOSSIER SORTIE.json
+Usage, avec archives-locales/langue/venv : python -m entrainement.controle_grand regler DOSSIER [SEUIL SEUIL_NON_PRECISE] | neuf DOSSIER SORTIE.json
 DOSSIER : langue.onnx, jetons.json et tetes.json. Règle : docs/superpowers/specs/2026-12-31-modele-plus-gros-design.md.
 « regler » ne lit que des jeux déjà ouverts ; « neuf » ouvre le contrôle 11, une seule fois.
 Le contrôle 10, ouvert le 31 décembre 2026 avec un seuil à mi-chemin : mesure-grand.json.
@@ -79,12 +79,15 @@ def entre(fausses, reperees):
     return round(1 / (1 + math.exp(-(a + CHEMIN * (b - a)))), 3)
 
 
-def regler(dossier):
+def regler(dossier, *imposes):
+    """imposes : seuils de couleur, avec puis sans destinataire, quand le chemin aux trois quarts manque une condition sur les jeux ouverts."""
     vieux = banc.langue()
     ligne = banc.modes(vieux)["deux-vitesses"]
     sac, l = banc.charger_modele(banc.LIVRE), lire_langue(dossier)
-    nu, reglage = candidat(sac, l), {}
+    nu, reglage = candidat(sac, l), dict(zip(("couleur", "couleur_non_precise"), map(float, imposes)))
     for mode, cle, s in (("donne", "couleur", "seuil"), ("non_precise", "couleur_non_precise", "seuil_non_precise")):
+        if imposes:
+            break
         phrases = jeux(mode)
         p = [[probabilites(m, sans_citations(t), r, TOUT)["rouge"] for t, r, _ in phrases] for m in (nu, ligne)]
         _, fausses, reperees = milieu(*p, [y for *_, y in phrases], ligne["tetes"]["rouge"][s])
