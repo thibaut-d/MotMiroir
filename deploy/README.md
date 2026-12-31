@@ -49,9 +49,9 @@ docker exec hyphagraph-edge-caddy-1 caddy reload --config /etc/caddy/Caddyfile -
 
 Puis essayer depuis un téléphone : un exemple, un avis réel, un message de contact. **Sur un iPhone, vérifier que les couleurs tombent sur les bons mots** : Safari ajoute une marge aux zones de saisie, compensée dans `style.css` sans avoir été essayée sur un vrai appareil.
 
-## État au 30 décembre 2026
+## État au 31 décembre 2026
 
-En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261230T160032Z`, modèle `N+llm+ajout-s7` avec les listes d'injures et d'éloges et le seuil sans destinataire ; la précédente, `20261229T215525Z`, modèle `N+llm+ajout-s5`, est gardée pour un retour en arrière et marche avec le même service), service dans `/srv/motmiroir-service/`. Le 23 décembre 2026, les parties Comprendre et Contribuer ont été ajoutées ; l'image précédente du service reste sous l'étiquette `motmiroir-service:avant-contribuer`, à n'utiliser qu'avec les pages d'avant. Le même jour, le nom « Le pèse-mots », l'onglet L'expérience et la page Proposer une phrase ont suivi ; l'image d'avant est `motmiroir-service:avant-phrases`, à utiliser avec les pages `20261223T140402Z`.
+En ligne : page dans `/srv/seedwy/motmiroir/site/` (version `20261231T114718Z`, relecture à deux vitesses : modèle rapide `N+llm+ajout-s7`, puis modèle de langue ; la précédente, `20261230T160032Z`, modèle rapide seul, est gardée pour un retour en arrière et marche avec le même service et la même configuration de Caddy), service dans `/srv/motmiroir-service/`. Le 23 décembre 2026, les parties Comprendre et Contribuer ont été ajoutées ; l'image précédente du service reste sous l'étiquette `motmiroir-service:avant-contribuer`, à n'utiliser qu'avec les pages d'avant. Le même jour, le nom « Le pèse-mots », l'onglet L'expérience et la page Proposer une phrase ont suivi ; l'image d'avant est `motmiroir-service:avant-phrases`, à utiliser avec les pages `20261223T140402Z`.
 
 Pour changer la clé OpenAI, depuis le poste du porteur :
 
