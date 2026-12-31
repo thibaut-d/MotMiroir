@@ -111,3 +111,26 @@ Aire de la couleur, avec ½ sac de mots (référence ; moyenne des contrôles 4 
 **Retenue :** poids 1, trois têtes, servie en 6 bits, 61 Mo compressés. `langue.onnx`, SHA-256 `5132ef5f…c51056a`. Le lot compte 967 phrases gardées sur 970.
 
 **Changement de réglage, décidé avant l'ouverture sur les seuls jeux ouverts.** Aux trois quarts du chemin (0,679 et 0,598), les phrases longues manquaient la condition 4 : 188 et 189 problèmes repérés, 190 et 193 demandés. Seuils retenus : **0,438 avec destinataire, 0,354 sans ; raisons 0,1**. Sur le contrôle 10, déjà ouvert : 45 innocentes et 255 désagréables colorées, contre 75 et 246 en ligne. Les conditions du contrôle 11 ne changent pas ; les conditions 4 à 6 sont remplies.
+
+## Résultat du contrôle 11, ouvert une seule fois le 31 décembre 2026
+
+582 saisies, sans destinataire précisé, colorées par la version en ligne puis par la nouvelle :
+
+| Famille | En ligne | Nouvelle version |
+|---|---|---|
+| **Innocentes, à tort** | 56/291 | **28/291** (42 au plus demandées) |
+| compliment concret | 19/80 | 9/80 |
+| image élogieuse | 18/56 | 5/56 |
+| affection | 13/48 | 7/48 |
+| ordinaire | 1/59 | 2/59 |
+| ferme et correct | 5/48 | 5/48 |
+| **Désagréables** | 247/291 | **255/291** |
+| image négative | 57/59 | 54/59 |
+| faux compliment | 39/59 | 41/59 |
+| reproche | 58/59 | 59/59 |
+| rejet | 46/54 | 48/54 |
+| bureau | 47/60 | 53/60 |
+| **Avec une raison retenue par l'étiqueteur** | 151/291 | **183/291** |
+| Raisons affichées en tout | 390 | 376 |
+
+**Acceptée par la règle : 21 conditions sur 21.** Limites : phrases rédigées et étiquetées par des modèles, sans annotateur humain ; images négatives en léger recul (3 phrases, la tolérance maximale). Reste la condition 7, le navigateur, puis l'essai du porteur sur son téléphone Android.

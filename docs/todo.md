@@ -87,7 +87,7 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 - [ ] Cours détaillé : ajouter un chapitre sur le modèle de langue.
 - [x] CamemBERT figé à 8 couches avec une tête à nous, contrôle 10 ouvert le 31 décembre 2026 : désagréables 259 contre 246 sur 294, raisons retenues 189 contre 151, innocentes colorées 67 contre 75 (56 demandées). Refusé par la règle, 2 conditions sur 21. Voir `docs/superpowers/specs/2026-12-31-modele-plus-gros-design.md`.
 - [ ] Tableau des Préférences : ajouter les phrases ordinaires de la référence, remesurer les temps au calme.
-- [ ] Prochain lot : compliments qui racontent un fait, images sincères, refus fermes et corrects, petits mots d'affection ; puis réapprendre la seule tête et ouvrir un contrôle 11.
+- [x] Lot : compliments qui racontent un fait, images sincères, refus fermes et corrects, petits mots d'affection : fait le 31 décembre 2026 (lot `saisies9`). Contrôle 11 : innocentes colorées 28 contre 56 sur 291, désagréables 255 contre 247, 21 conditions sur 21. Reste l'essai Android, puis la décision du porteur.
 - [ ] Refaire la page 8 de `docs/modele-explique.pdf`, dépassée, puis tout le PDF : il décrit encore les anciens indices.
 
 ## Ménage, avec accord du porteur
