@@ -47,6 +47,23 @@ window.addEventListener("load", async () => {
   vrai(!$("resume").textContent.includes("relit"), "attente finie");
   egal(OUVRIERS.length, 1, "un seul chargement pour tous les modes");
 
+  // L'essentiel : la dernière étape montre la correction du second modèle.
+  passer("deux-vitesses");
+  OUVRIERS[0].repondre(-20);
+  egal(OUVRIERS[0].recus, [], "L'essentiel ne demande rien tant qu'il est fermé");
+  window.MotMiroirPage.aller("comprendre");
+  await attendre(50);
+  egal(OUVRIERS[0].recus, ["Tu arrives toujours en retard aux réunions."], "sa phrase est relue à l'ouverture");
+  vrai($("cours-relu").hidden && $("cours-langue").textContent.includes("relit"), "et l'attente est dite");
+  OUVRIERS[0].repondre(-20);
+  vrai(!$("cours-relu").hidden && $("cours-jauge-2").value === 0 && $("cours-jauge").value > 50, "la correction se voit : " + $("cours-langue").textContent);
+  vrai($("cours-verdict").textContent.includes("généralisation") && $("cours-final").textContent.includes("rien à signaler"), "l'avis final est celui des deux");
+  passer("rapide");
+  vrai($("cours-langue").textContent.startsWith("Étape sautée"), "modèle rapide seul : étape sautée");
+  passer("langue");
+  vrai($("cours-langue").textContent.includes("modèle de langue seul"), "modèle de langue seul : son total");
+  window.MotMiroirPage.aller("ecrire");
+
   const avertir = console.warn;
   console.warn = () => {};
   taper("Tu pars toujours en retard.");

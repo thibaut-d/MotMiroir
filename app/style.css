@@ -154,6 +154,11 @@ select { max-width: 100%; min-height: 2.75rem; padding: 0 0.5rem; background: va
 .relais { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.6rem; }
 .etape { background: var(--feuille); border-radius: 1rem; padding: 1rem; border-top: 0.4rem solid var(--clair); }
 .etape.grand { border-top-color: var(--renfort); }
+.etape.moyen { border-top-color: var(--moyen); }
+.relais.trois { list-style: none; margin: 0; padding: 0; grid-template-columns: repeat(3, 1fr); }
+.relais.trois h2 { font-size: 1.05rem; }
+.relais.trois strong { font-size: 1.2rem; }
+@media (max-width: 34rem) { .relais.trois { grid-template-columns: 1fr; } }
 .etape strong { display: block; margin: 0.4rem 0; font-size: 1.5rem; line-height: 1.1; }
 .etape p { color: var(--doux); font-size: 0.9rem; }
 .mesure { background: var(--feuille); border-radius: 1rem; padding: 1rem; }

@@ -100,15 +100,23 @@
 
   <section id="v-comprendre" class="vue" hidden>
     <nav class="sous-onglets" aria-label="Niveau"><a href="./#comprendre" aria-current="page">L'essentiel</a><a href="cours.html">Le cours détaillé</a></nav>
-    <h1 tabindex="-1">Un modèle qui pèse les mots</h1>
-    <p class="sous-titre">Jusqu'où peut aller un tout petit modèle, directement dans votre navigateur ?</p>
-    <p>Le petit modèle ne comprend pas votre phrase. Il y cherche des indices, donne un poids à chacun, puis fait une addition. C'est ce qui le rend rapide, gratuit et facile à expliquer.</p>
-    <p>Dans le réglage par défaut, un second modèle lit ensuite la phrase entière et corrige la couleur et les raisons. Cette page montre le calcul du premier. <a href="preferences.html">Comparer et choisir les modèles</a></p>
+    <h1 tabindex="-1">Deux modèles relisent vos phrases</h1>
+    <p class="sous-titre">Un très petit, puis un plus grand. Tous deux travaillent dans votre navigateur.</p>
+    <p>Aucun des deux n'envoie votre texte. Un LLM peut aussi donner son avis, mais seulement si vous le demandez.</p>
+    <ol class="relais trois">
+      <li class="etape petit"><h2>1. Le petit modèle</h2><strong>Tout de suite</strong><p>Il pèse les mots et colore la phrase. Il ne comprend pas ce qu'il lit. 1,6 Mo.</p></li>
+      <li class="etape moyen"><h2>2. Le modèle de langue</h2><strong>Juste après</strong><p>Il lit la phrase entière, puis corrige la couleur et les raisons. 64 Mo.</p></li>
+      <li class="etape grand"><h2>3. Un LLM</h2><strong>À la demande</strong><p>Il relit tout le message, chez OpenAI, pour moins d'un centime.</p></li>
+    </ol>
+    <p>Par exemple, le petit modèle s'inquiète de « Tu es ma boussole quand je me perds. » Le second lit toute la phrase et retire la couleur.</p>
+    <p class="note">C'est le réglage par défaut. Vous pouvez garder un seul des deux modèles dans les <a href="preferences.html">préférences</a>.</p>
 
+    <h2>1. Le petit modèle pèse les mots</h2>
+    <p>Il cherche des indices dans la phrase, donne un poids à chacun, puis fait une addition. C'est ce qui le rend rapide et facile à expliquer.</p>
     <figure class="schema">
-      <svg viewBox="-2 0 364 500" role="img" aria-labelledby="schema-titre schema-texte">
+      <svg viewBox="-2 0 364 432" role="img" aria-labelledby="schema-titre schema-texte">
         <title id="schema-titre">Schéma du petit modèle</title>
-        <desc id="schema-texte">La phrase est découpée en indices : mots, radicaux, paires et suites de trois mots. Chaque indice est relié à 48 questions par un poids positif ou négatif. Chaque question donne une probabilité. Si la question « pose problème ? » répond oui, la phrase est colorée et reçoit un conseil.</desc>
+        <desc id="schema-texte">La phrase est découpée en indices : mots, radicaux, paires et suites de trois mots. Chaque indice est relié à 48 questions par un poids positif ou négatif. Chaque question donne une probabilité. Si la question « pose problème ? » répond oui, la phrase reçoit une première couleur.</desc>
         <text class="rang" x="0" y="14">1. Votre phrase</text>
         <rect class="boite" x="0" y="24" width="360" height="44" rx="12"/>
         <text x="180" y="51" text-anchor="middle">Tu arrives toujours en retard</text>
@@ -131,16 +139,56 @@
         <text class="rang" x="0" y="342">4. 48 additions, 48 probabilités</text>
         <path class="fil" d="M180 352v26"/>
         <rect class="resultat" x="0" y="384" width="360" height="44" rx="12"/>
-        <text class="sur" x="180" y="411" text-anchor="middle">5. Une couleur et un conseil</text>
-        <path class="fil pointille" d="M180 428v24"/>
-        <rect class="renfort" x="0" y="455" width="360" height="40" rx="12"/>
-        <text class="sur" x="180" y="480" text-anchor="middle">Si vous le demandez : l'avis d'un LLM</text>
+        <text class="sur" x="180" y="411" text-anchor="middle">5. Une première couleur</text>
       </svg>
       <figcaption class="note">Exemple simplifié. « arriv- » est le radical d'« arrives » : il vaut aussi pour « arrivez » ou « arrivait ». Trait rouge plein : l'indice pousse vers « oui ». Trait bleu pointillé : vers « non ». Plus le trait est épais, plus l'indice compte.</figcaption>
     </figure>
 
-    <h2>Le cours, sur une vraie phrase</h2>
-    <p>Tout ce qui suit est calculé par le modèle, dans votre navigateur. Changez de phrase et regardez ce qui bouge.</p>
+    <h2>2. Le modèle de langue lit la phrase</h2>
+    <p>Il a d'abord appris le français sur de très nombreux textes. Pour lui, le sens d'un mot dépend de ses voisins : « perds » n'a pas le même effet dans un compliment et dans un reproche. Nous lui avons ensuite appris à répondre aux 48 mêmes questions.</p>
+    <figure class="schema">
+      <svg viewBox="-2 0 364 578" role="img" aria-labelledby="schema2-titre schema2-texte">
+        <title id="schema2-titre">Schéma du modèle de langue et de la décision finale</title>
+        <desc id="schema2-texte">La phrase est découpée en morceaux. Pendant huit couches de calcul, chaque morceau tient compte de tous les autres. Une dernière partie répond aux 48 questions. Son avis est ajouté à celui du petit modèle, qui compte pour moitié, et donne la couleur et les raisons. Un LLM peut ensuite relire le message, si vous le demandez.</desc>
+        <text class="rang" x="0" y="14">1. Votre phrase</text>
+        <rect class="boite" x="0" y="24" width="360" height="44" rx="12"/>
+        <text x="180" y="51" text-anchor="middle">Tu es ma boussole quand je me perds</text>
+        <path class="fil" d="M180 68v24"/>
+        <text class="rang" x="0" y="108">2. Chaque mot tient compte des autres</text>
+        <g class="reseau">
+          <path d="M34 156L34 226"/><path d="M34 156L124 226"/><path d="M34 156L220 226"/><path d="M34 156L317 226"/>
+          <path d="M124 156L34 226"/><path d="M124 156L124 226"/><path d="M124 156L220 226"/><path d="M124 156L317 226"/>
+          <path d="M220 156L34 226"/><path d="M220 156L124 226"/><path d="M220 156L220 226"/><path d="M220 156L317 226"/>
+          <path d="M317 156L34 226"/><path d="M317 156L124 226"/><path d="M317 156L220 226"/><path d="M317 156L317 226"/>
+        </g>
+        <rect class="indice" x="0" y="118" width="68" height="38" rx="19"/><text x="34" y="142" text-anchor="middle">tu</text>
+        <rect class="indice" x="78" y="118" width="92" height="38" rx="19"/><text x="124" y="142" text-anchor="middle">boussole</text>
+        <rect class="indice" x="180" y="118" width="80" height="38" rx="19"/><text x="220" y="142" text-anchor="middle">quand</text>
+        <rect class="indice" x="274" y="118" width="86" height="38" rx="19"/><text x="317" y="142" text-anchor="middle">perds</text>
+        <text class="rang fond" x="180" y="196" text-anchor="middle">8 fois de suite</text>
+        <rect class="indice" x="0" y="226" width="68" height="38" rx="19"/><text x="34" y="250" text-anchor="middle">tu</text>
+        <rect class="indice" x="78" y="226" width="92" height="38" rx="19"/><text x="124" y="250" text-anchor="middle">boussole</text>
+        <rect class="indice" x="180" y="226" width="80" height="38" rx="19"/><text x="220" y="250" text-anchor="middle">quand</text>
+        <rect class="indice" x="274" y="226" width="86" height="38" rx="19"/><text x="317" y="250" text-anchor="middle">perds</text>
+        <text class="rang" x="0" y="292">3. Les 48 mêmes questions</text>
+        <rect class="question" x="0" y="302" width="360" height="44" rx="12"/>
+        <text x="180" y="329" text-anchor="middle">Pose problème ? Nettement non</text>
+        <text class="rang" x="0" y="374">4. Les deux avis réunis</text>
+        <path class="fil" d="M180 346v10"/>
+        <rect class="question" x="0" y="384" width="174" height="52" rx="12"/><text x="87" y="406" text-anchor="middle"><tspan>Modèle de langue</tspan><tspan x="87" dy="17">compte pour 1</tspan></text>
+        <rect class="question" x="186" y="384" width="174" height="52" rx="12"/><text x="273" y="406" text-anchor="middle"><tspan>Petit modèle</tspan><tspan x="273" dy="17">compte pour ½</tspan></text>
+        <path class="fil" d="M87 436L170 460"/><path class="fil" d="M273 436L190 460"/>
+        <rect class="resultat" x="0" y="462" width="360" height="44" rx="12"/>
+        <text class="sur" x="180" y="489" text-anchor="middle">5. La couleur et les raisons affichées</text>
+        <path class="fil pointille" d="M180 506v24"/>
+        <rect class="renfort" x="0" y="533" width="360" height="40" rx="12"/>
+        <text class="sur" x="180" y="558" text-anchor="middle">Si vous le demandez : l'avis d'un LLM</text>
+      </svg>
+      <figcaption class="note">Exemple simplifié : quatre mots sur huit, et des traits tous pareils. En réalité, chaque lien a sa force, et elle change à chaque phrase. C'est pourquoi on ne peut pas montrer ce calcul terme par terme. <a href="cours.html#langue">Comment il fonctionne, en détail</a></figcaption>
+    </figure>
+
+    <h2>Le calcul, sur une vraie phrase</h2>
+    <p>Tout ce qui suit est calculé dans votre navigateur : le petit modèle d'abord, étape par étape, puis la correction du second. Changez de phrase et regardez ce qui bouge.</p>
     <div class="essai">
       <div id="cours-choix" class="choix-phrases" role="group" aria-label="Phrases proposées"></div>
       <label for="cours-phrase">Ou écrivez la vôtre</label>
@@ -165,24 +213,24 @@
       <li><h3>Répondre à 48 questions</h3>
         <p>Il refait ce calcul pour chaque question : pose-t-elle problème, puis 8 familles, 32 critères et 7 atouts. Si la première répond non, il ne signale aucun reproche. Seule une demande trop effacée reste signalée. Si elle répond oui, une règle simple signale aussi les capitales et la ponctuation répétée.</p>
         <p id="cours-verdict" class="fort" role="status"></p></li>
+      <li><h3>Faire relire la phrase entière</h3>
+        <p>Le modèle de langue donne son propre total. On y ajoute la moitié de celui du petit modèle, et c'est ce nouveau total qui décide.</p>
+        <p id="cours-langue" class="fort" role="status"></p>
+        <div id="cours-relu" hidden><div class="jauge-cours"><progress id="cours-jauge-2" max="100" value="0" aria-label="Probabilité après la relecture du modèle de langue"></progress><span id="cours-seuil-2" aria-hidden="true"></span></div>
+        <p id="cours-final" class="fort"></p></div></li>
       <li><h3>Apprendre les poids</h3>
-        <p>Personne ne les a écrits. On montre au modèle des milliers de phrases déjà classées, puis un calcul cherche les poids qui redonnent le mieux ces réponses. Si les exemples se trompent, il apprend l'erreur.</p>
+        <p>Personne n'a écrit ceux du petit modèle. On lui montre des milliers de phrases déjà classées, puis un calcul cherche les poids qui redonnent le mieux ces réponses. Le modèle de langue a appris de ces phrases et d'un millier d'autres, en plus de ce qu'il savait déjà du français. Si les exemples se trompent, tous deux apprennent l'erreur.</p>
         <p><a href="contribuer.html" class="bouton second">Corriger un exemple</a></p></li>
     </ol>
 
-    <h2>Ce qu'il ne voit pas</h2>
-    <p>Essayez « Tu es un sorcier du clavier. » plus haut : le modèle s'inquiète, car dans ses exemples « tu » et « es un » précèdent souvent un reproche. Il connaît le poids des mots, pas leur sens. Le second modèle lit la phrase entière et corrige beaucoup de ces erreurs, mais pas celle-ci. Un LLM va plus loin, mais il coûte plus cher et reçoit votre texte.</p>
-    <div class="relais">
-      <div class="etape petit"><h2>Petit modèle</h2><strong>0 $</strong><p>À chaque phrase, dans votre navigateur. Il réagit aux mots.</p></div>
-      <div class="etape petit"><h2>Modèle de langue</h2><strong>0 $</strong><p>Juste après, dans votre navigateur. Il lit la phrase entière.</p></div>
-      <div class="etape grand"><h2>LLM</h2><strong>&lt; 1 centime</strong><p>À la demande, chez OpenAI. Il comprend le contexte.</p></div>
-    </div>
+    <h2>Ce qu'ils ne voient pas</h2>
+    <p>Essayez « Tu es un sorcier du clavier. » plus haut : le petit modèle s'inquiète, car dans ses exemples « tu » et « es un » précèdent souvent un reproche. Il connaît le poids des mots, pas leur sens. Le second modèle lit la phrase entière et corrige beaucoup de ces erreurs, mais pas celle-ci. Un LLM va plus loin, mais il coûte plus cher et reçoit votre texte.</p>
     <h2>Ce que ça donne</h2>
-    <p>Le petit modèle seul, quand on lui dit à qui l'on écrit :</p>
+    <p><strong>Les deux modèles ensemble</strong> se trompent bien moins que le petit seul sur les phrases innocentes. Sur 582 messages courts et difficiles, jamais vus, sans préciser le destinataire : 28 messages sans problème colorés à tort sur 291, au lieu de 83, et 255 messages désagréables repérés sur 291, au lieu de 248.</p>
+    <p><strong>Le petit modèle seul</strong>, quand on lui dit à qui l'on écrit :</p>
     <figure class="mesure"><figcaption>79 phrases à problème repérées sur 100</figcaption><div class="points" data-nombre="79" aria-hidden="true"></div></figure>
     <figure class="mesure"><figcaption>16 phrases sans problème colorées à tort sur 100</figcaption><div class="points faux" data-nombre="16" aria-hidden="true"></div></figure>
     <p class="note">Mesuré sur des messages fictifs. Dans un message sans aucun problème, il se trompe moins : 5 phrases sur 100. Sur des phrases plus variées, il se trompe un peu moins : 12 sur 100.</p>
-    <p><strong>Avec le second modèle,</strong> les fausses alertes baissent nettement. Sur 582 messages courts et difficiles, jamais vus, sans préciser le destinataire : 28 messages sans problème colorés à tort sur 291, au lieu de 83, et 255 messages désagréables repérés sur 291, au lieu de 248.</p>
     <h2>Neuf idées testées</h2>
     <ul class="idees">
       <li class="oui"><strong>Gardée</strong> Des exemples écrits par un LLM pour les cas rares</li>

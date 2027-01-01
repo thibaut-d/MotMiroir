@@ -1,11 +1,12 @@
-// Le mini-cours : chaque étape montre le vrai calcul du petit modèle sur la phrase choisie.
+// Le mini-cours : chaque étape montre le vrai calcul du petit modèle sur la phrase choisie, puis la correction du modèle de langue.
 (function (global) {
   "use strict";
   const $ = (id) => document.getElementById(id);
-  const M = global.MOTMIROIR_MODELE, MM = global.MotMiroir, G = global.MOTMIROIR_GRILLE, P = global.MotMiroirPage;
+  const M = global.MOTMIROIR_MODELE, MM = global.MotMiroir, G = global.MOTMIROIR_GRILLE, P = global.MotMiroirPage, L = global.MotMiroirLangue;
   if (!M || !MM || !P) return;
   const creer = P.creer;
-  const PHRASES = ["Tu arrives toujours en retard aux réunions.", "Le bus arrive toujours en retard.", "Tu es un sorcier du clavier."];
+  const PHRASES = ["Tu arrives toujours en retard aux réunions.", "Le bus arrive toujours en retard.", "Tu es un sorcier du clavier.", "Tu es ma boussole quand je me perds."];
+  const PAUSE = 400; // ms sans frappe avant de demander la relecture
   const BARRES = 7;
   const SIGNES = { "t:maj": "capitales", "t:etire": "lettres étirées", "t:guil": "guillemets" };
 
@@ -48,15 +49,52 @@
     return ligne;
   }
 
-  const seuil = Math.round(MM.seuilDe(M.tetes.rouge, "non_precise") * 1000) / 10;
-  $("cours-seuil").textContent = "seuil : " + seuil.toLocaleString("fr-FR") + " %";
+  function placerSeuil(id, seuil) {
+    $(id).textContent = "seuil : " + (Math.round(seuil * 1000) / 10).toLocaleString("fr-FR") + " %";
+    $(id).style.left = seuil * 100 + "%";
+  }
+  placerSeuil("cours-seuil", MM.seuilDe(M.tetes.rouge, "non_precise"));
+
+  function conclure(a) {
+    const noms = [...Object.keys(a.criteres).map((x) => G.criteres[x].libelle),
+      ...a.familles.filter((f) => !Object.keys(a.criteres).some((x) => x[0] === f)).map((f) => G.familles[f].libelle)];
+    return a.teinte === "aucune" && !noms.length ? "rien à signaler."
+      : (noms.length ? noms.join(", ").toLowerCase() : "à relire, sans raison précise") + ".";
+  }
+
+  // La relecture : seulement quand cette page est ouverte, et après une pause dans la frappe.
+  let courante = "", attente = 0;
+  function relire() {
+    const phrase = MM.sansCitations(courante), mode = L ? L.mode().langue : null;
+    if ($("v-comprendre").hidden || !MM.mots(phrase).length) return;
+    const langue = mode ? L.notes(phrase, "non_precise") : undefined;
+    $("cours-relu").hidden = !langue;
+    if (!langue) {
+      $("cours-langue").textContent = !mode ? "Étape sautée : vous avez choisi le modèle rapide seul dans les préférences."
+        : L.etat() === "absent" ? "Le modèle de langue n'a pas pu se charger : le petit modèle décide seul."
+        : L.etat() === "attente" ? "Le modèle de langue se charge…" : "Le modèle de langue relit la phrase…";
+      return;
+    }
+    const sac = MM.contributions(M, phrase, "non_precise", "rouge").somme, lui = langue.notes.rouge;
+    const p = MM.probabilites(M, phrase, "non_precise", langue).rouge, pour = Math.round(p * 100);
+    $("cours-langue").textContent = langue.seule ? "Vous avez choisi le modèle de langue seul : total " + signe(lui) + ", soit " + pour + "\u00a0%."
+      : "Modèle de langue " + signe(lui) + ", moitié du petit modèle " + signe(langue.part * sac) + ", total " + signe(lui + langue.part * sac) + " : soit " + pour + "\u00a0%.";
+    $("cours-jauge-2").value = pour;
+    placerSeuil("cours-seuil-2", langue.seuil_non_precise);
+    $("cours-final").textContent = "Affiché au final : " + conclure(MM.analyser(M, courante, "non_precise", langue));
+  }
 
   function rendre(texte) {
     const phrase = MM.sansCitations(texte), mots = MM.mots(phrase), vide = !mots.length;
     $("cours-vide").hidden = !vide;
     $("cours").hidden = vide;
     for (const b of $("cours-choix").children) b.setAttribute("aria-pressed", String(b.textContent === texte));
+    courante = texte;
+    clearTimeout(attente);
     if (vide) return;
+    $("cours-relu").hidden = true;
+    $("cours-langue").textContent = "";
+    attente = setTimeout(relire, PAUSE);
     const c = MM.contributions(M, phrase, "non_precise", "rouge"), a = MM.analyser(M, texte, "non_precise");
     $("cours-mots").replaceChildren(...mots.flatMap((m) => [creer("span", "", lisible(m)), " "]));
     const n = c.indices.length;
@@ -71,12 +109,9 @@
     }));
     const pour = Math.round(c.p * 100);
     $("cours-somme").textContent = "Départ " + signe(c.depart) + ", indices " + signe(c.somme - c.depart) + ", total " + signe(c.somme)
-      + " : soit " + pour + " %.";
+      + " : soit " + pour + "\u00a0%.";
     $("cours-jauge").value = pour;
-    const noms = [...Object.keys(a.criteres).map((x) => G.criteres[x].libelle),
-      ...a.familles.filter((f) => !Object.keys(a.criteres).some((x) => x[0] === f)).map((f) => G.familles[f].libelle)];
-    $("cours-verdict").textContent = a.teinte === "aucune" && !noms.length ? "Ici : rien à signaler."
-      : "Ici : " + (noms.length ? noms.join(", ").toLowerCase() : "à relire, sans raison précise") + ".";
+    $("cours-verdict").textContent = "Avis du petit modèle : " + conclure(a);
   }
 
   for (const t of PHRASES) {
@@ -87,4 +122,6 @@
   }
   $("cours-phrase").addEventListener("input", () => rendre($("cours-phrase").value.trim() || PHRASES[0]));
   rendre(PHRASES[0]);
+  new MutationObserver(relire).observe($("v-comprendre"), { attributes: true, attributeFilter: ["hidden"] });
+  if (L) L.surChangement(relire);
 })(window);
