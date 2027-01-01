@@ -99,7 +99,8 @@ Règle, quantités et limites : `docs/superpowers/specs/2026-12-28-destinataire-
 ## Côté porteur, sans urgence
 
 - [ ] Relire dans le post LinkedIn la phrase qui donne 79 %, 16 % puis 12 %, et le nouvel exemple « Tu es un sorcier du clavier », puis le publier quand il le souhaite.
-- [ ] Fixer un plafond de dépense chez OpenAI.
+- [x] Plafond de dépense chez OpenAI fixé par le porteur : 20 € par mois sur la clé (1er janvier 2027).
+- [x] Prénom de l'exemple « collègue » : Thomas au lieu de Karim, pour ne pas associer un prénom arabe au seul reproche nommé de l'accueil (1er janvier 2027). L'avis enregistré n'a pas été redemandé au LLM : seul le prénom a changé dans sa demande, et sa réponse ne le cite pas.
 - [ ] Trouver quelqu’un pour essayer la page sur iPhone : le porteur n’en a pas, Safari n’a jamais été vérifié.
 
 ## Renommer MotMiroir en « Le pèse-mots »

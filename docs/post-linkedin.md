@@ -12,7 +12,7 @@ J'aime les LLM, mais je n'ai pas envie d'en appeler un à chaque phrase.
 
 Alors j'ai construit Le pèse-mots, une démo qui aide à relire un message délicat avant de l'envoyer.
 
-Un premier modèle de 1,6 Mo tourne dans votre navigateur et colore chaque phrase tout de suite. Un second, d'environ 64 Mo, se charge ensuite et corrige ses couleurs. C'est gratuit, et rien n'est envoyé. Si vous voulez un avis plus fin, vous demandez au LLM : un clic, moins d'un centime.
+Un premier modèle de 1,6 Mo tourne dans votre navigateur et colore chaque phrase tout de suite. Un second, d'environ 64 Mo, se charge ensuite et corrige ses couleurs. C'est gratuit, et votre texte ne quitte pas votre appareil. Si vous voulez un avis plus fin, vous demandez au LLM : un clic, moins d'un centime.
 
 Aucun des deux ne comprend vraiment ce qu'il lit. « Tu es un sorcier du clavier » les inquiète, et l'ironie leur échappe parfois. Sur 582 phrases difficiles, inventées pour les tester et jamais vues avant, ils repèrent ensemble 88 % des messages désagréables, mais colorent à tort 10 % des messages innocents.
 

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- Source de app/apercu.png, l'image montrée quand on partage le lien. La refaire : Edge sans fenêtre,
+     msedge --headless --window-size=1200,630 --screenshot=app/apercu.png outils/apercu.html -->
+<html lang="fr"><meta charset="utf-8"><title>Aperçu</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;overflow:hidden;background:#e9eff2;color:#10262e;font-family:"Segoe UI",system-ui,sans-serif;padding:58px 72px;display:flex;flex-direction:column;justify-content:space-between}
+.marque{display:flex;align-items:center;gap:20px;font-size:38px;font-weight:700}
+.marque svg{width:60px;height:60px}
+h1{font-size:72px;line-height:1.1;letter-spacing:-1.5px}
+.message{background:#fff;border-radius:26px;padding:30px 36px;font-size:36px;line-height:1.55}
+mark{background:#ffb35c;color:inherit;border-radius:8px;padding:3px 9px}
+.bas{font-size:29px;color:#4f656c}
+</style>
+<div class="marque"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0f4c5c"/><path d="M5.5 14.5l21-4.5" fill="none" stroke="#f3fafb" stroke-width="3.6" stroke-linecap="round"/><path d="M16 15.5l5.5 9.5h-11z" fill="#ffe08a"/></svg>Le pèse-mots</div>
+<h1>Ce message va-t-il bien passer ?</h1>
+<div class="message">Salut Thomas. <mark>Tu arrives toujours en retard aux réunions.</mark> Est-ce qu'on peut en parler cet après-midi ?</div>
+<div class="bas">Relisez un message délicat avant de l'envoyer. Gratuit, dans votre navigateur.</div>
+</html>

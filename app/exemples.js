@@ -3,9 +3,9 @@
 window.MOTMIROIR_EXEMPLES = [
  {
   "id": "collegue",
-  "titre": "Karim, collègue",
+  "titre": "Thomas, collègue",
   "registre": "professionnel",
-  "texte": "Salut Karim. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?",
+  "texte": "Salut Thomas. Tu arrives toujours en retard aux réunions. Tu ne préviens jamais personne. Est-ce qu'on peut en parler cet après-midi ?",
   "avis": {
    "date": "2026-12-30",
    "modele": "GPT-6.1 Sol",
@@ -14,7 +14,7 @@ window.MOTMIROIR_EXEMPLES = [
     "phrases": [
      {
       "n": 1,
-      "texte": "Salut Karim.",
+      "texte": "Salut Thomas.",
       "signale": []
      },
      {
