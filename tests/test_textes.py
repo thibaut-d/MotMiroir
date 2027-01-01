@@ -101,22 +101,16 @@ class Textes(unittest.TestCase):
         ):
             self.assertEqual(ligne(debut), valeurs, debut)
 
-    def test_chiffres_du_post(self):
+    def test_exemple_et_chiffre_du_post(self):
         post = (RACINE / "docs/post-linkedin.md").read_text(encoding="utf-8").split("---\n", 1)[1]
-        banc = json.loads((RACINE / "entrainement/banc.json").read_text(encoding="utf-8"))
-        c = banc["qualite"]["deux-vitesses"]["contrôle 11"]
-        d, i = c["desagreable"], c["innocent"]
-        self.assertIn(f"Sur {d['total'] + i['total']} phrases difficiles", post)
-        self.assertIn(f"ils repèrent ensemble {round(100 * d['colorees'] / d['total'])} % des messages désagréables, "
-                      f"mais colorent à tort {round(100 * i['colorees'] / i['total'])} % des messages innocents", post)
-        vitesse = banc["vitesse"]["modes"]
-        self.assertIn(f"Un premier modèle de {vitesse['rapide']['mo']} Mo".replace(".", ","), post)
-        self.assertAlmostEqual(vitesse["deux-vitesses"]["mo"] - vitesse["rapide"]["mo"], 64, delta=1)
-        self.assertIn("Un second, d'environ 64 Mo", post)
-        self.assertIn("« Tu es un sorcier du clavier » les inquiète", post)
-        modele = charger_modele(RACINE / "app/modele-donnees.js")
-        for registre in ("proche", "non_precise"):
-            self.assertNotEqual(analyser(modele, "Tu es un sorcier du clavier", registre)["teinte"], "aucune")
+        phrase = "Tu arrives toujours en retard aux réunions."
+        self.assertIn(f"« {phrase} »", post)
+        resultat = analyser(charger_modele(RACINE / "app/modele-donnees.js"), phrase, "non_precise")
+        self.assertNotEqual(resultat["teinte"], "aucune")
+        self.assertIn("« Généralisation. Dites plutôt quand, ou combien de fois. »", post)
+        self.assertIn('"court": "Dites plutôt quand, ou combien de fois."', (RACINE / "app/grille.js").read_text(encoding="utf-8"))
+        fois = re.search(r"environ (\d+) fois moins", INDEX)[0]
+        self.assertIn(f"{fois} d'électricité", post)
         self.assertNotIn("motmiroir", post.lower())
 
     def test_fournisseur_nomme_pres_du_bouton(self):
