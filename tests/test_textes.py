@@ -170,11 +170,11 @@ class Textes(unittest.TestCase):
     def test_electricite_de_l_accueil(self):
         experience = (RACINE / "app" / "experience.html").read_text(encoding="utf-8").replace("\u00a0", " ")
         petit, langue, llm = (float(x.replace(",", ".")) for x in re.findall(r"<strong>([\d,]+) Wh</strong>", experience))
-        message = 4 * (petit + langue)  # quatre phrases
+        message = petit + langue  # quatre phrases
         self.assertIn(f"Environ {message:.3f} Wh par message".replace(".", ","), INDEX)
         self.assertIn(f"Environ {llm:.2f} Wh par demande".replace(".", ","), INDEX)
-        self.assertIn(f"environ {llm / message:.0f} fois moins", INDEX)
-        self.assertIn(f"environ {llm / message:.0f} fois.", experience)
+        self.assertIn(f"environ {round(llm / message, -1):.0f} fois moins", INDEX)
+        self.assertIn(f"et {round(llm / langue, -1):.0f} fois plus grand que le deuxième", experience)
 
     def test_licence_et_effacement_annonces(self):
         avant = CONTRIBUER[:CONTRIBUER.index('id="envoyer"')]

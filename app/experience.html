@@ -33,14 +33,15 @@
 
     <h2>Ce que ça consomme</h2>
     <div class="relais">
-      <div class="etape petit"><h3>Petit modèle, une phrase</h3><strong>0,00003 Wh</strong><p>Estimation haute : une milliseconde de calcul, à 100 watts. Nous en mesurons moins sur un ordinateur.</p></div>
-      <div class="etape petit"><h3>Modèle de langue, une phrase</h3><strong>0,004 Wh</strong><p>Estimation : 0,15 seconde de calcul, la médiane mesurée sur un ordinateur occupé, à 100 watts.</p></div>
+      <div class="etape petit"><h3>Petit modèle, un message</h3><strong>0,00005 Wh</strong><p>Estimation haute : quatre phrases, une milliseconde de calcul chacune, à 45 watts.</p></div>
+      <div class="etape petit"><h3>Modèle de langue, un message</h3><strong>0,004 Wh</strong><p>Estimation : quatre phrases, 0,33 seconde de calcul mesurée en tout, à 45 watts.</p></div>
       <div class="etape grand"><h3>Un LLM, une demande</h3><strong>0,24 Wh</strong><p>Valeur médiane publiée par Google pour Gemini, en mai 2025.</p></div>
     </div>
-    <p>Le dernier chiffre est environ 8 000 fois plus grand que le premier, et 60 fois plus grand que le deuxième. Pour un message de quatre phrases, l'écart avec le modèle de langue tombe à environ 15 fois. Il faut pourtant lire ces écarts avec prudence :</p>
+    <p>Le dernier chiffre est environ 5 000 fois plus grand que le premier, et 60 fois plus grand que le deuxième. Il faut pourtant lire ces écarts avec prudence :</p>
     <ul class="reserves">
       <li>les trois ne font pas le même travail : le petit modèle réagit à des mots, le modèle de langue lit une phrase, le LLM comprend le message ;</li>
-      <li>ouvrir la page coûte plus que l'analyse : préparer le petit modèle prend environ 0,25 seconde sur cet ordinateur, soit près de 0,007 Wh, et il faut le télécharger (1,6 Mo) ; le modèle de langue pèse 64 Mo, et nous n'avons pas mesuré l'énergie de ce téléchargement ;</li>
+      <li>nous avons mesuré un temps de calcul, pas de l'électricité. Les 45 watts sont la puissance prévue pour toute la puce de notre ordinateur portable, alors que nos modèles n'en utilisent qu'un cœur sur huit : c'est sans doute trop. Mais une phrase modifiée est relue, ce que nous ne comptons pas ;</li>
+      <li>ouvrir la page coûte plus que l'analyse du petit modèle : le préparer prend environ 0,25 seconde sur cet ordinateur, soit près de 0,003 Wh, et il faut le télécharger (1,6 Mo) ; le modèle de langue pèse 64 Mo, et nous n'avons pas mesuré l'énergie de ce téléchargement ;</li>
       <li>le chiffre de Google vient de Google, sans contrôle extérieur, et ne compte ni l'entraînement ni votre appareil (<a href="https://arxiv.org/abs/2508.15734" target="_blank" rel="noopener">étude</a>). Ce n'est pas le LLM utilisé ici, dont la consommation n'est pas mesurée ;</li>
       <li>les phrases d'apprentissage ont été écrites par des LLM. Cette dépense-là existe, et nous ne l'avons pas mesurée.</li>
     </ul>
