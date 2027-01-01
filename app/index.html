@@ -45,7 +45,7 @@
   <section id="v-relire" class="vue">
     <h1 tabindex="-1">Ce message va‑t‑il bien passer ?</h1>
     <p class="sous-titre">Voyez quelle phrase peut coincer, comprenez pourquoi, et réécrivez-la avec vos mots.</p>
-    <p class="annonce"><strong>C'est une expérience :</strong> que peut-on faire avec de petits modèles presque gratuits, dans votre navigateur, avant d'avoir besoin d'un LLM ? <a href="experience.html">Lire la démarche</a></p>
+    <p class="annonce"><strong>C'est une expérience :</strong> que peut-on faire avec de petits modèles peu gourmands, dans votre navigateur, avant d'avoir besoin d'un LLM ? <a href="experience.html">Lire la démarche</a></p>
     <button type="button" id="saisie" class="saisie">Écrivez votre message…</button>
     <h2>Ou essayez avec un exemple</h2>
     <ul id="exemples" class="fils"></ul>
@@ -53,9 +53,10 @@
       <h2>L'expérience : petits modèles ou LLM ?</h2>
       <p>On confie souvent tout à un LLM, même une simple relecture. Ce site compare deux façons de faire, sur le même message.</p>
       <div class="relais">
-        <div class="etape petit"><h3>Dans votre navigateur</h3><strong>Presque gratuit</strong><p>Deux petits modèles colorent vos phrases et donnent une raison et une piste. Votre texte reste sur votre appareil.</p></div>
-        <div class="etape grand"><h3>Un LLM, si vous le demandez</h3><strong>Moins d'un centime par avis</strong><p>Il relit le message entier, confirme ou corrige les petits modèles. Votre texte lui est alors envoyé.</p></div>
+        <div class="etape petit"><h3>Dans votre navigateur</h3><strong>Environ 0,016 Wh par message</strong><p>Deux petits modèles colorent vos phrases et donnent une raison et une piste. Votre texte reste sur votre appareil.</p></div>
+        <div class="etape grand"><h3>Un LLM, si vous le demandez</h3><strong>Environ 0,24 Wh par demande</strong><p>Il relit le message entier, confirme ou corrige les petits modèles. Votre texte lui est alors envoyé.</p></div>
       </div>
+      <p class="note">Soit environ 15 fois moins d'électricité pour les petits modèles. C'est un ordre de grandeur : à gauche, notre estimation pour quatre phrases, sans le téléchargement ; à droite, la médiane publiée par Google pour Gemini, car la consommation du LLM utilisé ici n'est pas mesurée.</p>
       <p>Essayez une phrase, demandez l'avis du LLM, et voyez où les petits modèles suffisent et où ils se trompent.</p>
       <p class="liens-suite"><a href="experience.html" class="bouton second">Lire l'expérience et ses résultats</a></p>
     </section>
@@ -128,7 +129,7 @@
     <ol class="relais trois">
       <li class="etape petit"><h2>1. Le petit modèle</h2><strong>Tout de suite</strong><p>Il pèse les mots et colore la phrase. Il ne comprend pas ce qu'il lit. 1,6 Mo.</p></li>
       <li class="etape moyen"><h2>2. Le modèle de langue</h2><strong>Juste après</strong><p>Il lit la phrase entière, puis corrige la couleur et les raisons. 64 Mo.</p></li>
-      <li class="etape grand"><h2>3. Un LLM</h2><strong>À la demande</strong><p>Il relit tout le message, chez OpenAI, pour moins d'un centime.</p></li>
+      <li class="etape grand"><h2>3. Un LLM</h2><strong>À la demande</strong><p>Il relit tout le message, chez OpenAI, sur de gros serveurs.</p></li>
     </ol>
     <p>Par exemple, le petit modèle s'inquiète de « Tu es ma boussole quand je me perds. » Le second lit toute la phrase et retire la couleur.</p>
     <p class="note">C'est le réglage par défaut. Vous pouvez garder un seul des deux modèles dans les <a href="preferences.html">préférences</a>.</p>
