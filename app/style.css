@@ -22,7 +22,6 @@ h2 { font-size: 1.1rem; line-height: 1.25; }
 h1:focus { outline: none; }
 .sous-titre { color: var(--doux); font-size: 1.1rem; text-wrap: balance; }
 .vue > h1 + .sous-titre { margin-top: -0.6rem; }
-.annonce { border-left: 0.25rem solid var(--accent); padding-left: 0.8rem; }
 .demarche { margin-top: 2rem; display: grid; gap: 0.8rem; }
 .demarche .etape strong { font-size: 1.15rem; }
 a { color: var(--accent); }
